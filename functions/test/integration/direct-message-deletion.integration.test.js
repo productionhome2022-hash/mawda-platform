@@ -19,6 +19,7 @@ const {
 const { getFirestore, Timestamp } = require("firebase-admin/firestore");
 const { getStorage } = require("firebase-admin/storage");
 const { deleteMediaAssetForMessage } = require("../../lib/media");
+const { createDirectChatId } = require("../../lib/direct-chat-id");
 const { runChatMediaRetentionSweep } = require("../../lib/retention");
 const db = getFirestore();
 
@@ -130,7 +131,7 @@ test("member inbox is recent, unread-aware, and hides conversations when either 
     assert.equal(unreadInbox.chats[0].peerUid, alice);
     assert.equal(unreadInbox.chats[0].peerName, "Alice Inbox");
     assert.equal(unreadInbox.chats[0].hasUnread, true);
-    assert.equal(unreadInbox.chats[0].lastMessagePreview, "رسالة اختبار صندوق الوارد");
+    assert.equal(unreadInbox.chats[0].lastMessagePreview, "رسالة لاحقة لا تغير وضع الاحتفاظ");
 
     const messages = await getDirectMessages.run(memberRequest(bob, { chatId }));
     assert.equal(messages.messages.length, 1);
@@ -655,7 +656,8 @@ test("delete-for-me hides media only for the requester and preserves the shared 
       chatId: directChatId, messageId: directMessageId,
     }));
     assert.equal((await db.collection("users").doc(bob)
-      .collection("notifications").doc(directMessageId).get()).exists, false);
+      .collection("notifications").doc(directMessageId).get()).exists, true,
+      "delete-for-me must not remove the other participant notification");
     const [directBob, directAlice] = await Promise.all([
       getDirectMessages.run(memberRequest(bob, { chatId: directChatId })),
       getDirectMessages.run(memberRequest(alice, { chatId: directChatId })),
@@ -722,8 +724,8 @@ test("manual deletion re-sweeps canonical Storage paths after a retention tombst
     assert.equal((await preview.exists())[0], false);
     const tombstone = (await assetRef.get()).data();
     assert.equal(tombstone.status, "self_destructed");
-    assert.ok(tombstone.deletedObjectPaths.includes(objectPath));
-    assert.ok(tombstone.deletedObjectPaths.includes(previewPath));
+    assert.equal(tombstone.deletedObjectPaths, undefined,
+      "content-free tombstones must not retain Storage object paths");
   } finally {
     await Promise.all([
       assetRef.delete().catch(() => undefined),
@@ -833,7 +835,7 @@ test("expired temporary chats are hidden and reject new messages before the sche
   const suffix = Date.now().toString();
   const alice = "expired-alice-" + suffix;
   const bob = "expired-bob-" + suffix;
-  const chatId = id("expired-chat-" + suffix);
+  const chatId = createDirectChatId(alice, bob);
   const firstMessageAt = Timestamp.fromMillis(Date.now() - 5 * 60 * 60 * 1000);
   const chatRef = db.collection("directChats").doc(chatId);
   const messageRef = chatRef.collection("messages").doc(id("expired-message-" + suffix));
