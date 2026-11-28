@@ -653,7 +653,10 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
                                     padding: const EdgeInsets.only(top: 4),
                                     child: Text(message['content'] as String),
                                   ),
-                                if (canRequestDelete && messageId.isNotEmpty && message['isDeleted'] != true)
+                                if (message['senderUid'] == widget.currentUserId &&
+                                    ((message['type'] != null && message['type'] != 'text' && message['type'] != 'live_stream') ||
+                                     message['mediaId'] != null || message['mediaIds'] != null || message['attachments'] != null) &&
+                                    messageId.isNotEmpty && message['isDeleted'] != true)
                                   Align(
                                     alignment: AlignmentDirectional.centerEnd,
                                     child: TextButton.icon(
