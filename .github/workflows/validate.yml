@@ -88,6 +88,10 @@ jobs:
           java-version: "21"
       - name: Run media callable authorization and audit integration tests
         run: npm run test:media-integration
+      - name: Run mode-aware chat retention and temporary full-deletion integration tests
+        run: npm run test:retention-integration
+      - name: Run direct and room message deletion authorization integration tests
+        run: npm run test:message-deletion-integration
       - name: Run coin package gifting integration tests
         run: npm run test:coin-package-gifts-integration
       - name: Run featured advertising financial integration tests
