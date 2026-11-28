@@ -487,7 +487,7 @@ test("a legal hold hides the message while preventing media erasure; retry after
       (error) => error && error.code === "unavailable",
     );
     const pending = await messageRef.get();
-    assert.equal(pending.data().deletionPending, true);
+    assert.equal(pending.data().mediaDeletionPending, true);
     assert.equal((await notificationRef.get()).exists, false);
     assert.equal((await original.exists())[0], true);
     assert.equal((await preview.exists())[0], true);
