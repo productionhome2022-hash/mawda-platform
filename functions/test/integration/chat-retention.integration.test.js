@@ -493,7 +493,7 @@ test("temporary direct chat is fully deleted four hours after its first message 
   const receiptRef = chatRef.collection("readReceipts").doc(alice);
   const aliceNotification = db.collection("users").doc(alice).collection("notifications").doc("first");
   const bobNotification = db.collection("users").doc(bob).collection("notifications").doc("later");
-  const auditRef = db.collection("chatRetentionDeletionAudit").doc(chatId);
+  const auditRef = db.collection("chatRetentionDeletionAudit").doc(`${chatId}_${firstMessageAt.toMillis()}`);
   const mediaId = "80000000-0000-4000-8000-" + suffix.padStart(12, "0").slice(-12);
   const mediaObjectPath = `quarantine/${alice}/${mediaId}`;
   const mediaPreviewPath = `processed/${alice}/${mediaId}/preview.webp`;
@@ -550,7 +550,7 @@ test("temporary direct chat is fully deleted four hours after its first message 
     assert.equal((await bobNotification.get()).exists, false);
     assert.equal((await legacyChatRef.get()).exists, false);
     assert.equal((await legacyMessageRef.get()).exists, false);
-    const legacyAudit = (await db.collection("chatRetentionDeletionAudit").doc(legacyChatId).get()).data();
+    const legacyAudit = (await db.collection("chatRetentionDeletionAudit").doc(`${legacyChatId}_${legacyFirstMessageAt.toMillis()}`).get()).data();
     assert.equal(legacyAudit.firstMessageAt.toMillis(), legacyFirstMessageAt.toMillis());
     const audit = (await auditRef.get()).data();
     assert.equal(audit.outcome, "conversation_data_deleted_media_queued");
@@ -566,7 +566,7 @@ test("temporary direct chat is fully deleted four hours after its first message 
       mediaAssetRef.delete().catch(() => undefined),
       mediaBucket.file(mediaObjectPath).delete({ ignoreNotFound: true }).catch(() => undefined),
       mediaBucket.file(mediaPreviewPath).delete({ ignoreNotFound: true }).catch(() => undefined),
-      db.collection("chatRetentionDeletionAudit").doc(legacyChatId).delete().catch(() => undefined),
+      db.collection("chatRetentionDeletionAudit").doc(`${legacyChatId}_${legacyFirstMessageAt.toMillis()}`).delete().catch(() => undefined),
       aliceNotification.delete().catch(() => undefined),
       bobNotification.delete().catch(() => undefined),
       auditRef.delete().catch(() => undefined),
