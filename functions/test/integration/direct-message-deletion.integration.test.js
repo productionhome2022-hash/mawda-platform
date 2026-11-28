@@ -107,6 +107,14 @@ test("member inbox is recent, unread-aware, and hides conversations when either 
       retentionMode: "normal",
     }));
     chatId = sent.chatId;
+    assert.equal((await db.collection("directChats").doc(chatId).get()).data().retentionMode, "normal");
+    await sendDirectMessage.run(memberRequest(alice, {
+      recipientUid: bob,
+      text: "رسالة لاحقة لا تغير وضع الاحتفاظ",
+      clientMessageId: messageId + "-later",
+      retentionMode: "important",
+    }));
+    assert.equal((await db.collection("directChats").doc(chatId).get()).data().retentionMode, "normal");
 
     const unreadInbox = await getMyDirectChats.run(memberRequest(bob));
     assert.equal(unreadInbox.chats.length, 1);
