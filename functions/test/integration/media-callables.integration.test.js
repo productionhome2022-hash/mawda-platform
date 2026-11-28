@@ -1361,6 +1361,7 @@ test("manual-deletion tombstone retry sweeps a late safe derivative by exact obj
     uploaderType: "member",
     mediaPurpose: "chat",
     status: "manually_deleted",
+    retentionReconcileAt: Timestamp.fromMillis(Date.now() - 1000),
     deletedObjectPaths: [derivativePath],
   });
 
