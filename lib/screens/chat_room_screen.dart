@@ -520,9 +520,6 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
                     final senderUid = message['senderUid'] as String? ?? '';
                     final messageId = message['messageId'] as String? ?? '';
                     final isMe = senderUid == widget.currentUserId;
-                    final canRequestDelete = isMe || widget.isSuperAdmin ||
-                        widget.isRoomOwner || widget.isModerator;
-
                     return Align(
                       alignment: isMe ? Alignment.centerRight : Alignment.centerLeft,
                       child: ConstrainedBox(
