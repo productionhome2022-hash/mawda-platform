@@ -1,0 +1,92 @@
+name: Dependency Security Audit
+
+on:
+  push:
+    branches:
+      - codex/mawda-full-platform-implementation
+    paths:
+      - "functions/package.json"
+      - "functions/package-lock.json"
+      - ".github/workflows/dependency-security-audit.yml"
+  pull_request:
+    branches:
+      - codex/mawda-full-platform-implementation
+    paths:
+      - "functions/package.json"
+      - "functions/package-lock.json"
+      - ".github/workflows/dependency-security-audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  functions-dependency-audit:
+    name: Functions dependency audit (Node 22)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: functions
+    steps:
+      - name: Checkout exact source revision
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22 with npm cache
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: functions/package-lock.json
+
+      - name: Install locked dependency tree
+        run: npm ci
+
+      - name: Run npm audit and preserve machine-readable evidence
+        id: audit
+        shell: bash
+        run: |
+          set +e
+          npm audit --json > npm-audit.json
+          audit_exit=$?
+          echo "npm_audit_exit=$audit_exit" >> "$GITHUB_OUTPUT"
+          node <<'NODE'
+          const fs = require("node:fs");
+          const report = JSON.parse(fs.readFileSync("npm-audit.json", "utf8"));
+          const meta = report.metadata?.vulnerabilities ?? {};
+          const lines = [
+            "## Functions dependency security audit",
+            "",
+            "| Severity | Count |",
+            "|---|---:|",
+            ...["critical", "high", "moderate", "low", "info"].map((key) =>
+              `| ${key} | ${meta[key] ?? 0} |`
+            ),
+            "",
+            `Audit exit code: ${process.env.AUDIT_EXIT ?? "recorded separately"}`,
+            "",
+            "### Vulnerable package paths",
+            ""
+          ];
+          for (const [name, item] of Object.entries(report.vulnerabilities ?? {})) {
+            lines.push(`- **${name}** — ${item.severity}; direct: ${item.isDirect}; range: ${item.range}; fix: ${JSON.stringify(item.fixAvailable ?? null)}`);
+            for (const via of item.via ?? []) {
+              if (typeof via === "object") lines.push(`  - ${via.title ?? via.name}: ${via.url ?? "no advisory URL"}`);
+            }
+          }
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join("\n") + "\n");
+          NODE
+          exit 0
+
+      - name: Enforce no critical or high advisories
+        if: always()
+        run: |
+          node -e 'const r=require("./npm-audit.json"); const v=r.metadata?.vulnerabilities ?? {}; const c=v.critical ?? 0; const h=v.high ?? 0; console.log(JSON.stringify({critical:c,high:h,moderate:v.moderate??0,low:v.low??0})); if(c>0 || h>0) process.exit(1);'
+
+      - name: Upload npm audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: functions-npm-audit-${{ github.sha }}
+          path: functions/npm-audit.json
+          if-no-files-found: warn
+          retention-days: 14
