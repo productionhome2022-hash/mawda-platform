@@ -2675,6 +2675,13 @@ export const sendDirectMessage = onCall(async (request) => {
       }
       const sender = senderSnapshot.data() ?? {};
       const recipient = recipientSnapshot.data() ?? {};
+      const currentChatData = existingChat.data() ?? {};
+      if (currentChatData.retentionDeletionStatus === "deletion_pending" ||
+          (currentChatData.retentionMode === "temporary" &&
+           currentChatData.temporaryRetentionExpiresAt instanceof Timestamp &&
+           currentChatData.temporaryRetentionExpiresAt.toMillis() <= Date.now())) {
+        throw new HttpsError("failed-precondition", "انتهت مدة المحادثة المؤقتة ولا يمكن إرسال رسائل جديدة.");
+      }
       const ownerSession = hasPlatformOwnerSession((request.auth?.token ?? {}) as Record<string, unknown>, undefined, senderUid);
       const isBiometricallyVerified = hasActiveBiometricVerification(sender.biometricVerification, senderUid);
       try {
