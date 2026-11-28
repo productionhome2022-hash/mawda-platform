@@ -3138,9 +3138,6 @@ export const deleteDirectMessageForEveryone = onCall(async (request) => {
     if (!hasMediaReference) {
       throw new HttpsError("failed-precondition", "النصوص محمية ولا يملك أي طرف صلاحية حذفها.");
     }
-    if (!hasMediaReference) {
-      throw new HttpsError("failed-precondition", "نصوص الغرف محمية ولا يمكن حذفها يدوياً.");
-    }
     if (hasMediaReference) {
       const ids = new Set<string>();
       if (typeof data.mediaId === "string") ids.add(data.mediaId);
@@ -5718,6 +5715,9 @@ export const deleteRoomMessage = onCall(async (request) => {
       ["storagePath", "mediaPath", "mediaUrl", "downloadUrl", "attachments", "fileUrl"]
         .some((key) => data[key] !== undefined && data[key] !== null) ||
       data.mediaId !== undefined || data.mediaIds !== undefined;
+    if (!hasMediaReference) {
+      throw new HttpsError("failed-precondition", "نصوص الغرف محمية ولا يمكن حذفها يدوياً.");
+    }
     if (hasMediaReference) {
       const ids = new Set<string>();
       if (typeof data.mediaId === "string") ids.add(data.mediaId);
