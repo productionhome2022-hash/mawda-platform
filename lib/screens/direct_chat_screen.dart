@@ -424,10 +424,14 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
   Future<String?> _retentionModeForFirstMessage() async {
     final conversation = await _messagesFuture;
     final messages = conversation['messages'];
-    if (messages is List && messages.isNotEmpty) return null;
     final existingMode = conversation['retentionMode'];
+    if (messages is List && messages.isNotEmpty) {
+      return existingMode == 'temporary' || existingMode == 'normal' || existingMode == 'important'
+          ? existingMode as String
+          : 'normal';
+    }
     if (existingMode == 'temporary' || existingMode == 'normal' || existingMode == 'important') {
-      return null;
+      return existingMode as String;
     }
     return showDialog<String>(
       context: context,
