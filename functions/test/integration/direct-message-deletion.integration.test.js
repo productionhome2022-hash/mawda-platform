@@ -19,6 +19,7 @@ const {
 const { getFirestore, Timestamp } = require("firebase-admin/firestore");
 const { getStorage } = require("firebase-admin/storage");
 const { deleteMediaAssetForMessage } = require("../../lib/media");
+const { runChatMediaRetentionSweep } = require("../../lib/retention");
 const db = getFirestore();
 
 const id = (value) => createHash("sha256").update(value).digest("hex");
@@ -103,6 +104,7 @@ test("member inbox is recent, unread-aware, and hides conversations when either 
       recipientUid: bob,
       text: "رسالة اختبار صندوق الوارد",
       clientMessageId: messageId,
+      retentionMode: "normal",
     }));
     chatId = sent.chatId;
 
@@ -158,7 +160,7 @@ test("member inbox is recent, unread-aware, and hides conversations when either 
 });
 
 
-test("direct delete-for-me hides only for the caller and preserves peer copy", async () => {
+test("direct text is protected from manual deletion by either participant", async () => {
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   const suffix = Date.now().toString();
   const [alice, bob] = [`alice-${suffix}`, `bob-${suffix}`];
@@ -166,32 +168,23 @@ test("direct delete-for-me hides only for the caller and preserves peer copy", a
   const messageId = id(`message-${suffix}`);
   const chatRef = db.collection("directChats").doc(chatId);
   const messageRef = chatRef.collection("messages").doc(messageId);
-
   await chatRef.set({ participantUids: [alice, bob] });
-  await messageRef.set({
-    messageId, chatId, senderUid: alice, recipientUid: bob,
-    text: "private text", type: "text",
-  });
-
+  await messageRef.set({ messageId, chatId, senderUid: alice, recipientUid: bob, text: "protected private text", type: "text" });
   try {
-    const result = await deleteDirectMessageForMe.run(memberRequest(alice, { chatId, messageId }));
-    assert.equal(result.hiddenForRequester, true);
+    await assert.rejects(() => deleteDirectMessageForMe.run(memberRequest(alice, { chatId, messageId })),
+      (error) => error && error.code === "failed-precondition");
+    await assert.rejects(() => deleteDirectMessageForMe.run(memberRequest(bob, { chatId, messageId })),
+      (error) => error && error.code === "failed-precondition");
     const stored = await messageRef.get();
-    assert.deepEqual(stored.data().deletedForUids, [alice]);
-    assert.equal(stored.data().text, "private text");
-    await assert.rejects(
-      () => deleteDirectMessageForMe.run(memberRequest(id("outsider"), { chatId, messageId })),
-      (error) => error && error.code === "permission-denied",
-    );
+    assert.equal(stored.exists, true);
+    assert.equal(stored.data().text, "protected private text");
+    assert.equal(stored.data().deletedForUids, undefined);
   } finally {
     await Promise.all([chatRef.delete().catch(() => undefined), messageRef.delete().catch(() => undefined)]);
-    await db.collection("directMessageDeletionAudit")
-      .where("chatId", "==", chatId).get()
-      .then((snapshot) => Promise.all(snapshot.docs.map((doc) => doc.ref.delete())));
   }
 });
 
-test("direct delete-for-everyone removes text and notifications, redacts preview, and is idempotent", async () => {
+test("direct text cannot be deleted for everyone and notifications remain intact", async () => {
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   const suffix = Date.now().toString();
   const [alice, bob] = [`alice-${suffix}`, `bob-${suffix}`];
@@ -199,47 +192,20 @@ test("direct delete-for-everyone removes text and notifications, redacts preview
   const messageId = id(`message-everyone-${suffix}`);
   const chatRef = db.collection("directChats").doc(chatId);
   const messageRef = chatRef.collection("messages").doc(messageId);
-  const notifications = [alice, bob].map((uid) =>
-    db.collection("users").doc(uid).collection("notifications").doc(messageId),
-  );
-  const longText = "x".repeat(150);
+  const notificationRef = db.collection("users").doc(bob).collection("notifications").doc(messageId);
   const sentAt = Timestamp.now();
-  await chatRef.set({
-    participantUids: [alice, bob],
-    lastMessagePreview: longText.substring(0, 120),
-    lastMessageSenderUid: alice,
-    lastMessageAt: sentAt,
-  });
-  await messageRef.set({
-    messageId, chatId, senderUid: alice, recipientUid: bob,
-    text: longText, type: "text", createdAt: sentAt,
-  });
-  await notifications[1].set({ type: "direct_message", messageId });
-
+  await chatRef.set({ participantUids: [alice, bob], lastMessageAt: sentAt, lastMessageId: messageId });
+  await messageRef.set({ messageId, chatId, senderUid: alice, recipientUid: bob, text: "protected text", type: "text", createdAt: sentAt });
+  await notificationRef.set({ type: "direct_message", messageId, chatId });
   try {
-    const request = memberRequest(alice, { chatId, messageId });
-    const first = await deleteDirectMessageForEveryone.run(request);
-    assert.equal(first.deleted, true);
-    assert.equal(first.idempotentReplay, false);
-    assert.equal((await messageRef.get()).exists, false);
-    assert.equal((await notifications[1].get()).exists, false);
-    assert.equal((await chatRef.get()).data().lastMessagePreview, "تم حذف الرسالة");
-    assert.equal((await chatRef.get()).data().messageDeletionRevision, 1);
-
-    const replay = await deleteDirectMessageForEveryone.run(request);
-    assert.equal(replay.deleted, true);
-    assert.equal(replay.idempotentReplay, true);
-    assert.equal((await chatRef.get()).data().messageDeletionRevision, 1);
+    await assert.rejects(() => deleteDirectMessageForEveryone.run(memberRequest(alice, { chatId, messageId })),
+      (error) => error && error.code === "failed-precondition");
+    assert.equal((await messageRef.get()).exists, true);
+    assert.equal((await notificationRef.get()).exists, true);
+    assert.equal((await chatRef.get()).data().lastMessageId, messageId);
   } finally {
-    await Promise.all([
-      chatRef.delete().catch(() => undefined),
-      messageRef.delete().catch(() => undefined),
-      ...notifications.map((ref) => ref.delete().catch(() => undefined)),
-      ...[alice, bob].map((uid) => db.collection("users").doc(uid).delete().catch(() => undefined)),
-    ]);
-    await db.collection("directMessageDeletionAudit")
-      .where("chatId", "==", chatId).get()
-      .then((snapshot) => Promise.all(snapshot.docs.map((doc) => doc.ref.delete())));
+    await Promise.all([chatRef.delete().catch(() => undefined), messageRef.delete().catch(() => undefined), notificationRef.delete().catch(() => undefined)]);
+    await db.collection("users").doc(bob).delete().catch(() => undefined);
   }
 });
 
@@ -273,7 +239,7 @@ test("direct delete-for-everyone denies peer and refuses media records without d
   }
 });
 
-test("room delete-for-me is member-scoped and room delete-for-everyone erases text idempotently", async () => {
+test("room text is protected from manual deletion by sender and recipient", async () => {
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   const suffix = Date.now().toString();
   const [alice, bob] = [`room-alice-${suffix}`, `room-bob-${suffix}`];
@@ -282,33 +248,23 @@ test("room delete-for-me is member-scoped and room delete-for-everyone erases te
   const roomRef = db.collection("rooms").doc(roomId);
   const messageRef = roomRef.collection("messages").doc(messageId);
   await roomRef.set({ ownerUid: alice, status: "active" });
-  await Promise.all([alice, bob].map((uid) =>
-    roomRef.collection("members").doc(uid).set({ uid, role: "member" }),
-  ));
-  await messageRef.set({
-    messageId, senderUid: alice, content: "room text", type: "text", isDeleted: false,
-  });
-
+  await Promise.all([alice, bob].map((uid) => roomRef.collection("members").doc(uid).set({ uid, role: "member" })));
+  await messageRef.set({ messageId, senderUid: alice, content: "protected room text", type: "text", isDeleted: false });
   try {
-    const hidden = await deleteRoomMessageForMe.run(memberRequest(bob, { roomId, messageId }));
-    assert.equal(hidden.hiddenForRequester, true);
-    assert.deepEqual((await messageRef.get()).data().deletedForUids, [bob]);
-
-    const removed = await deleteRoomMessage.run(memberRequest(alice, { roomId, messageId }));
-    assert.equal(removed.deleted, true);
-    assert.equal((await messageRef.get()).exists, false);
-    const replay = await deleteRoomMessage.run(memberRequest(alice, { roomId, messageId }));
-    assert.equal(replay.idempotentReplay, true);
+    for (const uid of [alice, bob]) {
+      await assert.rejects(() => deleteRoomMessageForMe.run(memberRequest(uid, { roomId, messageId })),
+        (error) => error && error.code === "failed-precondition");
+    }
+    await assert.rejects(() => deleteRoomMessage.run(memberRequest(alice, { roomId, messageId })),
+      (error) => error && error.code === "failed-precondition");
+    assert.equal((await messageRef.get()).exists, true);
+    assert.equal((await messageRef.get()).data().content, "protected room text");
   } finally {
     await Promise.all([
-      roomRef.delete().catch(() => undefined),
-      messageRef.delete().catch(() => undefined),
+      roomRef.delete().catch(() => undefined), messageRef.delete().catch(() => undefined),
       roomRef.collection("members").doc(alice).delete().catch(() => undefined),
       roomRef.collection("members").doc(bob).delete().catch(() => undefined),
     ]);
-    await db.collection("roomAuditLogs")
-      .where("roomId", "==", roomId).get()
-      .then((snapshot) => Promise.all(snapshot.docs.map((doc) => doc.ref.delete())));
   }
 });
 
@@ -417,15 +373,19 @@ test("direct and room delete-for-everyone erase original and sanitized media gen
     assert.equal(directResult.deleted, true);
     assert.equal((await directMessageRef.get()).exists, false);
     const directTombstone = (await directAssetRef.get()).data();
-    assert.equal(directTombstone.status, "manually_deleted");
-    assert.ok(directTombstone.deletedObjectPaths.includes(directObjectPath));
-    assert.ok(directTombstone.deletedObjectPaths.includes(directPreviewPath));
+    assert.equal(directTombstone.status, "manual_deletion_pending");
+    assert.equal((await directOriginal.exists())[0], true);
+    assert.equal((await directPreview.exists())[0], true);
+    await runChatMediaRetentionSweep(["chat", "room"]);
+    assert.equal((await directAssetRef.get()).data().status, "manually_deleted");
     assert.equal((await directOriginal.exists())[0], false);
     assert.equal((await directPreview.exists())[0], false);
 
     // Simulate a still-live signed PUT capability replay after message deletion.
     await directOriginal.save(Buffer.from("late signed upload replay"), { resumable: false });
     await deleteMediaAssetForMessage(directMediaId, alice, "chat");
+    await directAssetRef.update({ retentionReconcileAt: Timestamp.fromMillis(Date.now() - 1000) });
+    await runChatMediaRetentionSweep(["chat", "room"]);
     assert.equal((await directOriginal.exists())[0], false);
 
     const roomResult = await deleteRoomMessage.run(
@@ -433,6 +393,8 @@ test("direct and room delete-for-everyone erase original and sanitized media gen
     );
     assert.equal(roomResult.deleted, true);
     assert.equal((await roomMessageRef.get()).exists, false);
+    assert.equal((await roomAssetRef.get()).data().status, "manual_deletion_pending");
+    await runChatMediaRetentionSweep(["chat", "room"]);
     assert.equal((await roomAssetRef.get()).data().status, "manually_deleted");
     assert.equal((await roomOriginal.exists())[0], false);
     assert.equal((await roomPreview.exists())[0], false);
@@ -516,6 +478,8 @@ test("a legal hold hides the message while preventing media erasure; retry after
     const retry = await deleteDirectMessageForEveryone.run(memberRequest(alice, { chatId, messageId }));
     assert.equal(retry.deleted, true);
     assert.equal((await messageRef.get()).exists, false);
+    assert.equal((await assetRef.get()).data().status, "manual_deletion_pending");
+    await runChatMediaRetentionSweep(["chat", "room"]);
     assert.equal((await assetRef.get()).data().status, "manually_deleted");
     assert.equal((await original.exists())[0], false);
     assert.equal((await preview.exists())[0], false);
@@ -586,6 +550,8 @@ test("delete-for-everyone erases video, audio and document assets in one message
     );
     assert.equal(result.deleted, true);
     assert.equal((await messageRef.get()).exists, false);
+    for (const item of media) assert.equal((await item.ref.get()).data().status, "manual_deletion_pending");
+    await runChatMediaRetentionSweep(["chat", "room"]);
     for (const item of media) {
       assert.equal((await item.ref.get()).data().status, "manually_deleted");
       assert.equal((await bucket.file(item.path).exists())[0], false);
@@ -667,7 +633,7 @@ test("delete-for-me hides media only for the requester and preserves the shared 
   ]);
 
   try {
-    await deleteDirectMessageForMe.run(memberRequest(bob, {
+    await deleteDirectMessageForMe.run(memberRequest(alice, {
       chatId: directChatId, messageId: directMessageId,
     }));
     assert.equal((await db.collection("users").doc(bob)
@@ -676,20 +642,20 @@ test("delete-for-me hides media only for the requester and preserves the shared 
       getDirectMessages.run(memberRequest(bob, { chatId: directChatId })),
       getDirectMessages.run(memberRequest(alice, { chatId: directChatId })),
     ]);
-    assert.equal(directBob.messages.some((message) => message.messageId === directMessageId), false);
-    assert.equal(directAlice.messages.some((message) => message.messageId === directMessageId), true);
+    assert.equal(directBob.messages.some((message) => message.messageId === directMessageId), true);
+    assert.equal(directAlice.messages.some((message) => message.messageId === directMessageId), false);
     assert.equal((await directAssetRef.get()).data().status, "security_approved");
     assert.equal((await directObject.exists())[0], true);
 
-    await deleteRoomMessageForMe.run(memberRequest(bob, {
+    await deleteRoomMessageForMe.run(memberRequest(alice, {
       roomId, messageId: roomMessageId,
     }));
     const [roomBob, roomAlice] = await Promise.all([
       getRoomMessages.run(memberRequest(bob, { roomId })),
       getRoomMessages.run(memberRequest(alice, { roomId })),
     ]);
-    assert.equal(roomBob.messages.some((message) => message.messageId === roomMessageId), false);
-    assert.equal(roomAlice.messages.some((message) => message.messageId === roomMessageId), true);
+    assert.equal(roomBob.messages.some((message) => message.messageId === roomMessageId), true);
+    assert.equal(roomAlice.messages.some((message) => message.messageId === roomMessageId), false);
     assert.equal((await roomAssetRef.get()).data().status, "security_approved");
     assert.equal((await roomObject.exists())[0], true);
   } finally {
@@ -732,11 +698,12 @@ test("manual deletion re-sweeps canonical Storage paths after a retention tombst
     createdAt: Timestamp.now(), retentionExpiresAt: Timestamp.now(),
   });
   try {
-    await deleteMediaAssetForMessage(mediaId, ownerUid, "chat");
+    await assetRef.update({ retentionReconcileAt: Timestamp.fromMillis(Date.now() - 1000) });
+    await runChatMediaRetentionSweep(["chat", "room"]);
     assert.equal((await original.exists())[0], false);
     assert.equal((await preview.exists())[0], false);
     const tombstone = (await assetRef.get()).data();
-    assert.equal(tombstone.status, "manually_deleted");
+    assert.equal(tombstone.status, "self_destructed");
     assert.ok(tombstone.deletedObjectPaths.includes(objectPath));
     assert.ok(tombstone.deletedObjectPaths.includes(previewPath));
   } finally {
