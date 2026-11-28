@@ -675,6 +675,20 @@
           "order": "ASCENDING"
         }
       ]
+    },
+    {
+      "collectionGroup": "directChats",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "retentionMode",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "temporaryRetentionExpiresAt",
+          "order": "ASCENDING"
+        }
+      ]
     }
   ],
   "fieldOverrides": []
