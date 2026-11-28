@@ -375,7 +375,7 @@ test("direct and room delete-for-everyone erase original and sanitized media gen
     }),
     directMessageRef.set({
       messageId: directMessageId, chatId: directChatId, senderUid: alice, recipientUid: bob,
-      type: "image", mediaId: directMediaId, mediaContentType: "image/webp", createdAt: now,
+      type: "image", mediaId: directMediaId, mediaContentType: "image/webp", text: "تعليق نصي محمي", createdAt: now,
     }),
     roomRef.set({ ownerUid: alice, status: "active" }),
   ]);
