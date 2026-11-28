@@ -2754,6 +2754,7 @@ export const sendDirectMessage = onCall(async (request) => {
         ...(isFirstMessage ? { firstMessageId: messageId } : {}),
         ...(retentionMode === "temporary" && isFirstMessage ? {
           temporaryRetentionStartedAt: firstMessageAt,
+          temporaryRetentionClockVersion: 1,
           temporaryRetentionExpiresAt: Timestamp.fromMillis(firstMessageAt.toMillis() + 4 * 60 * 60 * 1000),
         } : {}),
         lastMessageAt: createdAt,
