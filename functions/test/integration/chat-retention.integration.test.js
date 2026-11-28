@@ -18,6 +18,7 @@ test("mode-aware sweep deletes normal text at seven days, important text at thir
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   const old = Timestamp.fromMillis(Date.now() - 8 * 24 * 60 * 60 * 1000);
   const veryOld = Timestamp.fromMillis(Date.now() - 31 * 24 * 60 * 60 * 1000);
+  const temporaryRecent = Timestamp.fromMillis(Date.now() - 60 * 60 * 1000);
   const chatRef = db.collection("directChats").doc("retention-chat-test");
   const directMessageRef = chatRef.collection("messages").doc("direct-message-test");
   const roomMessageRef = db.collection("rooms").doc("retention-room-test")
@@ -43,7 +44,7 @@ test("mode-aware sweep deletes normal text at seven days, important text at thir
     retentionMode: "normal",
   }),
     importantChatRef.set({ retentionMode: "important", lastMessageAt: old, lastMessagePreview: "important preview" }),
-    temporaryChatRef.set({ retentionMode: "temporary", lastMessageAt: veryOld, lastMessagePreview: "temporary preview" }),
+    temporaryChatRef.set({ retentionMode: "temporary", temporaryRetentionStartedAt: temporaryRecent, temporaryRetentionExpiresAt: Timestamp.fromMillis(temporaryRecent.toMillis() + 4 * 60 * 60 * 1000), temporaryRetentionClockVersion: 1, lastMessageAt: temporaryRecent, lastMessagePreview: "temporary preview" }),
     corruptChatRef.set({ retentionMode: "unknown" }),
   ]);
   await directMessageRef.set({
@@ -57,7 +58,7 @@ test("mode-aware sweep deletes normal text at seven days, important text at thir
   await Promise.all([
     importantRecentMessageRef.set({ messageId: importantRecentMessageRef.id, text: "keep until thirty days", type: "text", createdAt: old }),
     importantExpiredMessageRef.set({ messageId: importantExpiredMessageRef.id, text: "delete after thirty days", type: "text", createdAt: veryOld }),
-    temporaryMessageRef.set({ messageId: temporaryMessageRef.id, text: "retain until full temporary chat expiry", type: "text", createdAt: veryOld }),
+    temporaryMessageRef.set({ messageId: temporaryMessageRef.id, text: "retain until full temporary chat expiry", type: "text", createdAt: temporaryRecent }),
     corruptMessageRef.set({ messageId: corruptMessageRef.id, text: "fail closed on corrupt mode", type: "text", createdAt: veryOld }),
   ]);
   await roomMessageRef.set({
