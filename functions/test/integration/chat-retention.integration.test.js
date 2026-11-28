@@ -109,7 +109,7 @@ test("mode-aware sweep deletes normal text at seven days, important text at thir
 });
 
 
-test("hourly chat-room media scope never touches independent media purposes", async () => {
+test("five-minute chat-room media scope never touches independent media purposes", async () => {
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   const suffix = Date.now().toString();
   const ownerUid = "retention-scope-owner-" + suffix;
@@ -558,5 +558,53 @@ test("temporary chat legal hold prevents full conversation deletion", async () =
     assert.equal((await chatRef.get()).data().retentionDeletionStatus, "legal_hold_blocked");
   } finally {
     await db.recursiveDelete(chatRef).catch(() => undefined);
+  }
+});
+
+
+test("media expiry tombstones delivery and hides the linked message before Storage destruction", async () => {
+  assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
+  assert.ok(process.env.FIREBASE_STORAGE_EMULATOR_HOST, "Storage emulator is required");
+  const suffix = Date.now().toString();
+  const ownerUid = "media-expiry-owner-" + suffix;
+  const chatId = "media-expiry-chat-" + suffix;
+  const messageId = "media-expiry-message-" + suffix;
+  const mediaId = "70000000-0000-4000-8000-" + suffix.padStart(12, "0").slice(-12);
+  const objectPath = `quarantine/${ownerUid}/${mediaId}`;
+  const previewPath = `processed/${ownerUid}/${mediaId}/preview.webp`;
+  const chatRef = db.collection("directChats").doc(chatId);
+  const messageRef = chatRef.collection("messages").doc(messageId);
+  const assetRef = db.collection("mediaAssets").doc(mediaId);
+  const bucket = getStorage().bucket();
+  await Promise.all([
+    bucket.file(objectPath).save(Buffer.from("expired media"), { resumable: false }),
+    bucket.file(previewPath).save(Buffer.from("expired preview"), { resumable: false }),
+    chatRef.set({ participantUids: [ownerUid, "media-expiry-peer-" + suffix] }),
+    messageRef.set({ messageId, senderUid: ownerUid, type: "attachment", mediaId, text: "", createdAt: Timestamp.now() }),
+    assetRef.set({
+      mediaId, ownerUid, mediaPurpose: "chat", uploaderType: "member",
+      objectPath, safePreviewPath: previewPath,
+      status: "security_approved",
+      linkedMessageId: messageId, linkedConversationId: chatId, linkedScope: "direct",
+      mediaSentAt: Timestamp.fromMillis(Date.now() - 5 * 60 * 60 * 1000),
+      retentionExpiresAt: Timestamp.fromMillis(Date.now() - 1000),
+      createdAt: Timestamp.fromMillis(Date.now() - 5 * 60 * 60 * 1000),
+    }),
+  ]);
+  try {
+    const result = await runChatMediaRetentionSweep(["chat"]);
+    assert.equal(result.failures, 0);
+    assert.equal((await assetRef.get()).data().status, "self_destructed");
+    assert.equal((await messageRef.get()).data().deletionPending, true);
+    assert.equal((await messageRef.get()).data().attachmentStatus, "expired");
+    assert.equal((await bucket.file(objectPath).exists())[0], false);
+    assert.equal((await bucket.file(previewPath).exists())[0], false);
+  } finally {
+    await Promise.all([
+      db.recursiveDelete(chatRef).catch(() => undefined),
+      assetRef.delete().catch(() => undefined),
+      bucket.file(objectPath).delete({ ignoreNotFound: true }).catch(() => undefined),
+      bucket.file(previewPath).delete({ ignoreNotFound: true }).catch(() => undefined),
+    ]);
   }
 });
