@@ -1119,7 +1119,7 @@ async function issueChatMediaDeliveryUrl(
       chatRef.get(), chatRef.collection("messages").doc(messageId).get(),
     ]);
     const chatData = chat.data() ?? {};
-    if (chatData.retentionDeletionStatus === "deletion_pending" ||
+    if (["deletion_pending", "legal_hold_blocked"].includes(String(chatData.retentionDeletionStatus)) ||
         (chatData.retentionMode === "temporary" && chatData.temporaryRetentionExpiresAt instanceof Timestamp &&
          chatData.temporaryRetentionExpiresAt.toMillis() <= Date.now())) {
       throw new HttpsError("not-found", "انتهت مدة المحادثة المؤقتة.");
