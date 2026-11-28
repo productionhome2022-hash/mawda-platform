@@ -5897,6 +5897,9 @@ export const deleteRoomMessage = onCall(async (request) => {
       throw new HttpsError("not-found", "الرسالة غير موجودة.");
     }
     const data = message.data() ?? {};
+    if (data.mediaDeletionStatus === "completed" && priorAudit.exists) {
+      return { kind: "replay" as const };
+    }
     if (data.senderUid !== uid) {
       throw new HttpsError("permission-denied", "يمكنك حذف وسائط رسائلك أنت فقط.");
     }
