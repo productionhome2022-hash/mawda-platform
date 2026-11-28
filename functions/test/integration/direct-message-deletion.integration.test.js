@@ -382,7 +382,7 @@ test("direct and room delete-for-everyone erase original and sanitized media gen
   await roomRef.collection("members").doc(alice).set({ uid: alice, role: "owner" });
   await roomMessageRef.set({
     messageId: roomMessageId, senderUid: alice, type: "image",
-    mediaId: roomMediaId, mediaContentType: "image/webp", createdAt: now,
+    mediaId: roomMediaId, mediaContentType: "image/webp", content: "تعليق غرفة محمي", createdAt: now,
   });
 
   try {
@@ -390,7 +390,10 @@ test("direct and room delete-for-everyone erase original and sanitized media gen
       memberRequest(alice, { chatId: directChatId, messageId: directMessageId }),
     );
     assert.equal(directResult.deleted, true);
-    assert.equal((await directMessageRef.get()).exists, false);
+    const directAfterDelete = (await directMessageRef.get()).data();
+    assert.equal(directAfterDelete.type, "text");
+    assert.equal(directAfterDelete.text, "تعليق نصي محمي");
+    assert.equal(directAfterDelete.mediaId, undefined);
     const directTombstone = (await directAssetRef.get()).data();
     assert.equal(directTombstone.status, "manual_deletion_pending");
     assert.equal((await directOriginal.exists())[0], true);
@@ -411,7 +414,10 @@ test("direct and room delete-for-everyone erase original and sanitized media gen
       memberRequest(alice, { roomId, messageId: roomMessageId }),
     );
     assert.equal(roomResult.deleted, true);
-    assert.equal((await roomMessageRef.get()).exists, false);
+    const roomAfterDelete = (await roomMessageRef.get()).data();
+    assert.equal(roomAfterDelete.type, "text");
+    assert.equal(roomAfterDelete.content, "تعليق غرفة محمي");
+    assert.equal(roomAfterDelete.mediaId, undefined);
     assert.equal((await roomAssetRef.get()).data().status, "manual_deletion_pending");
     await runChatMediaRetentionSweep(["chat", "room"]);
     assert.equal((await roomAssetRef.get()).data().status, "manually_deleted");
@@ -641,7 +647,7 @@ test("delete-for-me hides media only for the requester and preserves the shared 
     }),
     directMessageRef.set({
       messageId: directMessageId, senderUid: alice, recipientUid: bob,
-      type: "image", mediaId: directMediaId, createdAt: Timestamp.now(),
+      type: "image", mediaId: directMediaId, text: "تعليق خاص بالمرسل محفوظ", createdAt: Timestamp.now(),
     }),
     db.collection("users").doc(bob).collection("notifications").doc(directMessageId).set({
       notificationId: directMessageId, type: "direct_message", chatId: directChatId,
@@ -651,7 +657,7 @@ test("delete-for-me hides media only for the requester and preserves the shared 
     roomRef.collection("members").doc(bob).set({ uid: bob, role: "member" }),
     roomMessageRef.set({
       messageId: roomMessageId, senderUid: alice, type: "image",
-      mediaId: roomMediaId, createdAt: Timestamp.now(),
+      mediaId: roomMediaId, content: "تعليق غرفة محفوظ", createdAt: Timestamp.now(),
     }),
   ]);
 
@@ -666,8 +672,14 @@ test("delete-for-me hides media only for the requester and preserves the shared 
       getDirectMessages.run(memberRequest(bob, { chatId: directChatId })),
       getDirectMessages.run(memberRequest(alice, { chatId: directChatId })),
     ]);
-    assert.equal(directBob.messages.some((message) => message.messageId === directMessageId), true);
-    assert.equal(directAlice.messages.some((message) => message.messageId === directMessageId), false);
+    const directBobMessage = directBob.messages.find((message) => message.messageId === directMessageId);
+    const directAliceMessage = directAlice.messages.find((message) => message.messageId === directMessageId);
+    assert.ok(directBobMessage);
+    assert.equal(directBobMessage.mediaId, directMediaId);
+    assert.ok(directAliceMessage);
+    assert.equal(directAliceMessage.type, "text");
+    assert.equal(directAliceMessage.text, "تعليق خاص بالمرسل محفوظ");
+    assert.equal(directAliceMessage.mediaId, null);
     assert.equal((await directAssetRef.get()).data().status, "security_approved");
     assert.equal((await directObject.exists())[0], true);
 
@@ -678,8 +690,14 @@ test("delete-for-me hides media only for the requester and preserves the shared 
       getRoomMessages.run(memberRequest(bob, { roomId })),
       getRoomMessages.run(memberRequest(alice, { roomId })),
     ]);
-    assert.equal(roomBob.messages.some((message) => message.messageId === roomMessageId), true);
-    assert.equal(roomAlice.messages.some((message) => message.messageId === roomMessageId), false);
+    const roomBobMessage = roomBob.messages.find((message) => message.messageId === roomMessageId);
+    const roomAliceMessage = roomAlice.messages.find((message) => message.messageId === roomMessageId);
+    assert.ok(roomBobMessage);
+    assert.equal(roomBobMessage.mediaId, roomMediaId);
+    assert.ok(roomAliceMessage);
+    assert.equal(roomAliceMessage.type, "text");
+    assert.equal(roomAliceMessage.content, "تعليق غرفة محفوظ");
+    assert.equal(roomAliceMessage.mediaId, null);
     assert.equal((await roomAssetRef.get()).data().status, "security_approved");
     assert.equal((await roomObject.exists())[0], true);
   } finally {
