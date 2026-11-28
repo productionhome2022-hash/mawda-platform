@@ -672,8 +672,8 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
     final action = await showDialog<String>(
       context: context,
       builder: (dialogContext) => AlertDialog(
-        title: const Text('خيارات حذف الرسالة'),
-        content: const Text('اختر طريقة الحذف.'),
+        title: const Text('خيارات حذف الوسيط'),
+        content: const Text('اختر طريقة إزالة الوسيط من المحادثة.'),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(dialogContext),
