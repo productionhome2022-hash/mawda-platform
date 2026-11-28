@@ -784,19 +784,25 @@ export async function runTemporaryChatRetentionSweep(): Promise<{
           }
         }
 
-        // recursiveDelete covers messages, read receipts and any future chat
-        // subcollections; the independent audit record contains no message/media content.
-        await db.recursiveDelete(chatRef);
-        const auditId = chatRef.id;
-        await db.collection("chatRetentionDeletionAudit").doc(auditId).set({
-          chatId: auditId,
+        // Persist a content-free audit intent before recursive deletion so a
+        // crash cannot erase the evidence that cleanup was requested.
+        const auditRef = db.collection("chatRetentionDeletionAudit").doc(chatRef.id);
+        await auditRef.set({
+          chatId: chatRef.id,
           retentionMode: "temporary",
           firstMessageAt: prepared.firstMessageAt,
-          deletedAt: FieldValue.serverTimestamp(),
+          deletionStartedAt: FieldValue.serverTimestamp(),
           deletedMessageCount: messageIds.length,
           queuedMediaCount,
-          outcome: "conversation_data_deleted_media_queued",
+          outcome: "deletion_started",
           createdAt: FieldValue.serverTimestamp(),
+        }, { merge: true });
+        // recursiveDelete covers messages, read receipts and any future chat
+        // subcollections; the audit record contains no message/media content.
+        await db.recursiveDelete(chatRef);
+        await auditRef.set({
+          deletedAt: FieldValue.serverTimestamp(),
+          outcome: "conversation_data_deleted_media_queued",
         }, { merge: true });
         chats += 1;
         messages += messageIds.length;
