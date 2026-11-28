@@ -421,15 +421,54 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
     }
   }
 
+  Future<String?> _retentionModeForFirstMessage() async {
+    final conversation = await _messagesFuture;
+    final messages = conversation['messages'];
+    if (messages is List && messages.isNotEmpty) return null;
+    final existingMode = conversation['retentionMode'];
+    if (existingMode == 'temporary' || existingMode == 'normal' || existingMode == 'important') {
+      return null;
+    }
+    return showDialog<String>(
+      context: context,
+      barrierDismissible: false,
+      builder: (dialogContext) => AlertDialog(
+        title: const Text('اختيار وضع المحادثة'),
+        content: const Text('اختر وضع الاحتفاظ للمحادثة. هذا الاختيار يحدده مرسل أول رسالة ولا يمكن تغييره لاحقاً.'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, 'temporary'),
+            child: const Text('مؤقتة — 4 ساعات'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, 'normal'),
+            child: const Text('عادية — 7 أيام'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(dialogContext, 'important'),
+            child: const Text('مهمة — 30 يوماً'),
+          ),
+        ],
+      ),
+    );
+  }
+
   Future<void> _sendMessage() async {
     final text = _messageController.text.trim();
     if (text.isEmpty || _sending) return;
     setState(() => _sending = true);
     try {
+      final retentionMode = await _retentionModeForFirstMessage();
+      if (!mounted) return;
+      final conversation = await _messagesFuture;
+      final existingMessages = conversation['messages'];
+      if ((existingMessages is! List || existingMessages.isEmpty) && retentionMode == null &&
+          !(conversation['retentionMode'] == 'temporary' || conversation['retentionMode'] == 'normal' || conversation['retentionMode'] == 'important')) return;
       await FirebaseFunctions.instance.httpsCallable('sendDirectMessage').call({
         'recipientUid': _resolvedPeerUid,
         'text': text,
         'clientMessageId': const Uuid().v4(),
+        if (retentionMode != null) 'retentionMode': retentionMode,
       });
       if (!mounted) return;
       _messageController.clear();
@@ -458,6 +497,12 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
       maxHeight: 2048,
     );
     if (file == null || !mounted) return;
+    final retentionMode = await _retentionModeForFirstMessage();
+    if (!mounted) return;
+    final conversation = await _messagesFuture;
+    final existingMessages = conversation['messages'];
+    if ((existingMessages is! List || existingMessages.isEmpty) && retentionMode == null &&
+        !(conversation['retentionMode'] == 'temporary' || conversation['retentionMode'] == 'normal' || conversation['retentionMode'] == 'important')) return;
     setState(() => _sending = true);
     try {
       final mediaId = await _mediaService.uploadImage(file: file, purpose: 'chat');
@@ -466,6 +511,7 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
         recipientUid: _resolvedPeerUid,
         mediaId: mediaId,
         clientMessageId: const Uuid().v4(),
+        retentionMode: retentionMode,
       );
       if (!mounted) return;
       await _refresh();
@@ -512,6 +558,12 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
       );
       return;
     }
+    final retentionMode = await _retentionModeForFirstMessage();
+    if (!mounted) return;
+    final conversation = await _messagesFuture;
+    final existingMessages = conversation['messages'];
+    if ((existingMessages is! List || existingMessages.isEmpty) && retentionMode == null &&
+        !(conversation['retentionMode'] == 'temporary' || conversation['retentionMode'] == 'normal' || conversation['retentionMode'] == 'important')) return;
     setState(() => _sending = true);
     try {
       final mediaId = await _mediaService.uploadChatAttachment(
@@ -523,6 +575,7 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
         recipientUid: _resolvedPeerUid,
         mediaId: mediaId,
         clientMessageId: const Uuid().v4(),
+        retentionMode: retentionMode,
       );
       if (!mounted) return;
       await _refresh();
@@ -610,6 +663,9 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
   }
 
   Future<void> _deleteMessage(Map<String, dynamic> message) async {
+    final hasMedia = (message['type'] != null && message['type'] != 'text' && message['type'] != 'live_stream') ||
+        message['mediaId'] != null || message['mediaIds'] != null || message['attachments'] != null;
+    if (message['senderUid'] != widget.currentUserId || !hasMedia) return;
     final messageId = message['messageId'] as String? ?? '';
     if (messageId.isEmpty) return;
     final mine = message['senderUid'] == widget.currentUserId;
@@ -895,8 +951,8 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
                       ),
                     ],
                     const SizedBox(width: 4),
-                    IconButton(
-                      tooltip: 'حذف الرسالة',
+                    if (mine && ((message['type'] != null && message['type'] != 'text' && message['type'] != 'live_stream') || message['mediaId'] != null || message['mediaIds'] != null || message['attachments'] != null)) IconButton(
+                      tooltip: 'خيارات حذف الوسيط',
                       visualDensity: VisualDensity.compact,
                       padding: EdgeInsets.zero,
                       constraints: const BoxConstraints(minWidth: 32, minHeight: 32),
