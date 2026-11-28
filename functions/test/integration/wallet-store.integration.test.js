@@ -652,8 +652,12 @@ test("owner live streams are scoped to owner direct chats or active rooms and ar
     assert.equal(message.data().liveStream.hostname, "www.youtube.com");
     const replay = await sendOwnerLiveStream.run(ownerRequest(ownerUid, directInput));
     assert.equal(replay.idempotentReplay, true);
-    await deleteDirectMessageForEveryone.run(ownerRequest(ownerUid, { chatId, messageId: directMessageId }));
-    assert.equal((await messageRef.get()).exists, false);
+    await assert.rejects(
+      () => deleteDirectMessageForEveryone.run(ownerRequest(ownerUid, { chatId, messageId: directMessageId })),
+      (error) => error && error.code === "failed-precondition",
+    );
+    assert.equal((await messageRef.get()).exists, true);
+    await messageRef.delete();
     await assert.rejects(
       () => sendOwnerLiveStream.run(memberRequest(memberUid, directInput)),
       (error) => error && error.code === "permission-denied",
@@ -672,9 +676,13 @@ test("owner live streams are scoped to owner direct chats or active rooms and ar
     const publicMessages = await publicRoomRef.collection("messages").get();
     assert.equal(publicMessages.size, 1);
     assert.equal(publicMessages.docs[0].data().type, "live_stream");
-    await deleteRoomMessage.run(ownerRequest(ownerUid, {
-      roomId: publicRoomId, messageId: publicMessages.docs[0].id,
-    }));
+    await assert.rejects(
+      () => deleteRoomMessage.run(ownerRequest(ownerUid, {
+        roomId: publicRoomId, messageId: publicMessages.docs[0].id,
+      })),
+      (error) => error && error.code === "failed-precondition",
+    );
+    await publicMessages.docs[0].ref.delete();
     assert.equal((await publicRoomRef.collection("messages").doc(publicMessages.docs[0].id).get()).exists, false);
 
     const rentedRoomId = `rented_live_${tag}`;
