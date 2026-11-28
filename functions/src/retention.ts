@@ -6,7 +6,7 @@ import { defineString } from "firebase-functions/params";
 import { isExplicitNonProductionTarget } from "./nonproduction-target";
 import { logger } from "firebase-functions";
 import { mediaBucket } from "./media";
-import { CHAT_MEDIA_RETENTION_MS, resolveChatRetentionMode, isChatTextDeletionDue, chatTextRetentionMs, type ChatRetentionMode } from "./chat-retention-policy";
+import { CHAT_MEDIA_RETENTION_MS, TEMPORARY_CHAT_RETENTION_MS, resolveChatRetentionMode, isTemporaryChatDeletionDue, isChatTextDeletionDue, chatTextRetentionMs, type ChatRetentionMode } from "./chat-retention-policy";
 export { CHAT_MEDIA_RETENTION_MS } from "./chat-retention-policy";
 
 export const STICKER_MEDIA_RETENTION_MS = 60 * 60 * 1000;
@@ -599,6 +599,205 @@ export async function runChatTextRetentionSweep(): Promise<{ messages: number; f
   return { messages, failures };
 }
 
+/**
+ * Hides and recursively removes temporary direct conversations four hours
+ * after the first server-recorded message. Message activity never moves expiry.
+ * Active legal holds fail closed and defer the whole conversation.
+ */
+export async function runTemporaryChatRetentionSweep(): Promise<{
+  chats: number; messages: number; notifications: number; mediaAssets: number; failures: number;
+}> {
+  const db = getFirestore();
+  const now = Date.now();
+  const dueAt = Timestamp.fromMillis(now);
+  let chats = 0;
+  let messages = 0;
+  let notifications = 0;
+  let mediaAssets = 0;
+  let failures = 0;
+  let cursor: FirebaseFirestore.QueryDocumentSnapshot | undefined;
+
+  while (true) {
+    let query = db.collection("directChats")
+      .where("retentionMode", "==", "temporary")
+      .where("temporaryRetentionExpiresAt", "<=", dueAt)
+      .orderBy("temporaryRetentionExpiresAt", "asc")
+      .limit(RETENTION_BATCH_SIZE);
+    if (cursor) query = query.startAfter(cursor);
+    const page = await query.get();
+    if (page.empty) break;
+    cursor = page.docs[page.docs.length - 1];
+
+    for (const chatDoc of page.docs) {
+      const chatRef = chatDoc.ref;
+      try {
+        const prepared = await db.runTransaction(async (transaction) => {
+          const fresh = await transaction.get(chatRef);
+          if (!fresh.exists) return { ready: false as const, reason: "missing" as const };
+          const data = fresh.data() ?? {};
+          if (data.retentionMode !== "temporary") return { ready: false as const, reason: "mode_changed" as const };
+          if (data.retentionDeletionStatus === "completed") return { ready: false as const, reason: "completed" as const };
+          if (!(data.temporaryRetentionStartedAt instanceof Timestamp) ||
+              !(data.temporaryRetentionExpiresAt instanceof Timestamp)) {
+            throw new Error("TEMPORARY_CHAT_FIRST_MESSAGE_CLOCK_MISSING");
+          }
+          if (!isTemporaryChatDeletionDue(
+            data.retentionMode,
+            data.temporaryRetentionStartedAt.toMillis(),
+            now,
+          )) return { ready: false as const, reason: "not_due" as const };
+          if (data.legalHoldStatus === "active") {
+            transaction.update(chatRef, {
+              retentionDeletionStatus: "legal_hold_blocked",
+              retentionDeletionCheckedAt: FieldValue.serverTimestamp(),
+              updatedAt: FieldValue.serverTimestamp(),
+            });
+            return { ready: false as const, reason: "legal_hold" as const };
+          }
+          transaction.update(chatRef, {
+            retentionDeletionStatus: "deletion_pending",
+            retentionDeletionRequestedAt: FieldValue.serverTimestamp(),
+            retentionDeletionReason: "temporary_first_message_four_hour_expiry",
+            updatedAt: FieldValue.serverTimestamp(),
+          });
+          return {
+            ready: true as const,
+            participantUids: Array.isArray(data.participantUids)
+              ? data.participantUids.filter((value: unknown): value is string => typeof value === "string")
+              : [],
+            firstMessageAt: data.temporaryRetentionStartedAt,
+          };
+        });
+        if (!prepared.ready) continue;
+
+        const messageIds: string[] = [];
+        const mediaIds = new Set<string>();
+        let messageCursor: FirebaseFirestore.QueryDocumentSnapshot | undefined;
+        let heldContentFound = false;
+        while (true) {
+          let messageQuery = chatRef.collection("messages")
+            .orderBy(FieldPath.documentId())
+            .limit(RETENTION_BATCH_SIZE);
+          if (messageCursor) messageQuery = messageQuery.startAfter(messageCursor);
+          const messagePage = await messageQuery.get();
+          if (messagePage.empty) break;
+          messageCursor = messagePage.docs[messagePage.docs.length - 1];
+          for (const messageDoc of messagePage.docs) {
+            const data = messageDoc.data();
+            if (data.legalHoldStatus === "active") heldContentFound = true;
+            messageIds.push(messageDoc.id);
+            if (typeof data.mediaId === "string") mediaIds.add(data.mediaId);
+            if (Array.isArray(data.mediaIds)) {
+              for (const id of data.mediaIds) if (typeof id === "string") mediaIds.add(id);
+            }
+            if (Array.isArray(data.attachments)) {
+              for (const item of data.attachments) {
+                if (item && typeof item === "object" &&
+                    typeof (item as Record<string, unknown>).mediaId === "string") {
+                  mediaIds.add((item as Record<string, unknown>).mediaId as string);
+                }
+              }
+            }
+          }
+          if (messagePage.size < RETENTION_BATCH_SIZE) break;
+        }
+
+        const assetRefs = [...mediaIds].map((id) => db.collection("mediaAssets").doc(id));
+        const assetSnapshots = assetRefs.length ? await db.getAll(...assetRefs) : [];
+        if (assetSnapshots.some((asset) => asset.exists && asset.data()?.legalHoldStatus === "active")) {
+          heldContentFound = true;
+        }
+        if (heldContentFound) {
+          await chatRef.update({
+            retentionDeletionStatus: "legal_hold_blocked",
+            retentionDeletionCheckedAt: FieldValue.serverTimestamp(),
+            updatedAt: FieldValue.serverTimestamp(),
+          });
+          continue;
+        }
+
+        for (const assetSnapshot of assetSnapshots) {
+          if (!assetSnapshot.exists) continue;
+          const asset = assetSnapshot.data() ?? {};
+          if (!["chat", "room"].includes(String(asset.mediaPurpose))) continue;
+          await assetSnapshot.ref.update({
+            status: "manual_deletion_pending",
+            retentionExpiresAt: Timestamp.fromMillis(now),
+            manualDeletionRequestedAt: FieldValue.serverTimestamp(),
+            deletionReason: "temporary_chat_full_expiry",
+            updatedAt: FieldValue.serverTimestamp(),
+          });
+          mediaAssets += 1;
+        }
+
+        for (const participantUid of prepared.participantUids) {
+          const notificationRef = db.collection("users").doc(participantUid).collection("notifications");
+          let notificationCursor: FirebaseFirestore.QueryDocumentSnapshot | undefined;
+          while (true) {
+            let notificationQuery = notificationRef.where("chatId", "==", chatRef.id)
+              .orderBy(FieldPath.documentId()).limit(RETENTION_BATCH_SIZE);
+            if (notificationCursor) notificationQuery = notificationQuery.startAfter(notificationCursor);
+            const notificationPage = await notificationQuery.get();
+            if (notificationPage.empty) break;
+            notificationCursor = notificationPage.docs[notificationPage.docs.length - 1];
+            const batch = db.batch();
+            for (const notification of notificationPage.docs) batch.delete(notification.ref);
+            await batch.commit();
+            notifications += notificationPage.size;
+            if (notificationPage.size < RETENTION_BATCH_SIZE) break;
+          }
+          // Legacy direct-message notifications may not carry chatId.
+          for (let offset = 0; offset < messageIds.length; offset += 400) {
+            const batch = db.batch();
+            const ids = messageIds.slice(offset, offset + 400);
+            for (const messageId of ids) batch.delete(notificationRef.doc(messageId));
+            await batch.commit();
+          }
+        }
+
+        // recursiveDelete covers messages, read receipts and any future chat
+        // subcollections; the independent audit record contains no message/media content.
+        await db.recursiveDelete(chatRef);
+        const auditId = chatRef.id;
+        await db.collection("chatRetentionDeletionAudit").doc(auditId).set({
+          chatId: auditId,
+          retentionMode: "temporary",
+          firstMessageAt: prepared.firstMessageAt,
+          deletedAt: FieldValue.serverTimestamp(),
+          deletedMessageCount: messageIds.length,
+          queuedMediaCount: assetSnapshots.filter((asset) => asset.exists).length,
+          outcome: "conversation_data_deleted_media_queued",
+          createdAt: FieldValue.serverTimestamp(),
+        }, { merge: true });
+        chats += 1;
+        messages += messageIds.length;
+      } catch (error) {
+        failures += 1;
+        logger.error("Temporary chat deletion failed; pending conversation remains retryable.", {
+          chatId: chatRef.id,
+          errorName: error instanceof Error ? error.name : "unknown",
+        });
+      }
+    }
+    if (page.size < RETENTION_BATCH_SIZE) break;
+  }
+
+  if (mediaAssets > 0) {
+    const mediaResult = await runChatMediaRetentionSweep(["chat", "room"]);
+    failures += mediaResult.failures;
+  }
+  return { chats, messages, notifications, mediaAssets, failures };
+}
+
+export const enforceTemporaryChatRetention = onSchedule(
+  { schedule: "every 1 minutes", timeZone: "UTC", timeoutSeconds: 540, memory: "512MiB" },
+  async () => {
+    if (!jobsMayRun()) return;
+    const result = await runTemporaryChatRetentionSweep();
+    logger.info("Temporary full-conversation retention sweep completed.", result);
+  },
+);
+
 async function deleteExpiredMediaOperationalAudit(): Promise<number> {
   const db = getFirestore();
   const cutoff = Timestamp.fromMillis(Date.now() - 90 * 24 * 60 * 60 * 1000);
@@ -728,7 +927,7 @@ export const removeLateExpiredChatMediaDerivative = configuredBucket
 
 /** Deletes only user-shared direct-chat and room media; independent media purposes are excluded. */
 export const enforceChatMediaRetention = onSchedule(
-  { schedule: "every 1 hours", timeZone: "UTC", timeoutSeconds: 540, memory: "512MiB" },
+  { schedule: "every 5 minutes", timeZone: "UTC", timeoutSeconds: 540, memory: "512MiB" },
   async () => {
     if (!jobsMayRun()) return;
     const result = await runChatMediaRetentionSweep(["chat", "room"]);
