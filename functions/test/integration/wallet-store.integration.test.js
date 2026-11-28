@@ -544,9 +544,12 @@ test("manual coin package request issues no coins until owner verifies external 
     assert.ok(instructionResult.chatId);
     const chatMessages = await db.collection("directChats").doc(instructionResult.chatId)
       .collection("messages").get();
-    assert.equal(chatMessages.size, 1);
-    assert.equal(chatMessages.docs[0].data().isPlatformOwnerMessage, true);
-    assert.match(chatMessages.docs[0].data().text, /تعليمات الدفع/);
+    assert.equal(chatMessages.size, 2);
+    const persistedChatMessages = chatMessages.docs.map((doc) => doc.data());
+    assert.ok(persistedChatMessages.some((message) =>
+      message.senderUid === uid && message.text === "أرغب في معرفة تعليمات الدفع"));
+    assert.ok(persistedChatMessages.some((message) =>
+      message.isPlatformOwnerMessage === true && /تعليمات الدفع/.test(message.text)));
     assert.equal((await userRef.get()).data().coins, 40);
 
     const approvalInput = {
