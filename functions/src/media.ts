@@ -1221,10 +1221,15 @@ async function issueChatMediaDeliveryUrl(
   const maxBytes = artifact?.category === "video" ? 15 * 1024 * 1024 :
     artifact?.category === "audio" ? 5 * 1024 * 1024 :
       artifact?.category === "document" ? 20 * 1024 * 1024 : 3 * 1024 * 1024;
+  const mediaExpiryAt = asset.retentionExpiresAt instanceof Timestamp
+    ? asset.retentionExpiresAt
+    : asset.mediaSentAt instanceof Timestamp
+      ? Timestamp.fromMillis(asset.mediaSentAt.toMillis() + CHAT_MEDIA_RETENTION_MS)
+      : null;
   if (!artifact || asset.status !== "security_approved" ||
       asset.deliveryState !== "ready" || asset.linkedMessageId !== messageId ||
       asset.linkedScope !== scope || asset.linkedConversationId !== conversationId ||
-      !(asset.retentionExpiresAt instanceof Timestamp) || asset.retentionExpiresAt.toMillis() <= Date.now() ||
+      !(mediaExpiryAt instanceof Timestamp) || mediaExpiryAt.toMillis() <= Date.now() ||
       asset.legalHoldStatus === "released") {
     throw new HttpsError("failed-precondition", "انتهت صلاحية المرفق أو لم يجتز المعالجة الآمنة.");
   }
@@ -1242,7 +1247,7 @@ async function issueChatMediaDeliveryUrl(
       customMetadata?.processing !== String(asset.processingPipelineVersion)) {
     throw new HttpsError("failed-precondition", "تعذر التحقق من النسخة الآمنة للمرفق.");
   }
-  const expiresAt = Math.min(Date.now() + 2 * 60 * 1000, asset.retentionExpiresAt.toMillis());
+  const expiresAt = Math.min(Date.now() + 2 * 60 * 1000, mediaExpiryAt.toMillis());
   const disposition = artifact.category === "document"
     ? "attachment; filename=mawadda-document.pdf" : "inline";
   const [url] = await file.getSignedUrl({
