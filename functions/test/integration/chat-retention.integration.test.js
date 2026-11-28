@@ -618,7 +618,7 @@ test("media expiry tombstones delivery and hides the linked message before Stora
     bucket.file(objectPath).save(Buffer.from("expired media"), { resumable: false }),
     bucket.file(previewPath).save(Buffer.from("expired preview"), { resumable: false }),
     chatRef.set({ participantUids: [ownerUid, "media-expiry-peer-" + suffix] }),
-    messageRef.set({ messageId, senderUid: ownerUid, type: "attachment", mediaId, text: "", createdAt: Timestamp.now() }),
+    messageRef.set({ messageId, senderUid: ownerUid, type: "attachment", mediaId, text: "تعليق الوسيط محمي", createdAt: Timestamp.now() }),
     assetRef.set({
       mediaId, ownerUid, mediaPurpose: "chat", uploaderType: "member",
       objectPath, safePreviewPath: previewPath,
@@ -633,7 +633,9 @@ test("media expiry tombstones delivery and hides the linked message before Stora
     const result = await runChatMediaRetentionSweep(["chat"]);
     assert.equal(result.failures, 0);
     assert.equal((await assetRef.get()).data().status, "self_destructed");
-    assert.equal((await messageRef.get()).data().deletionPending, true);
+    assert.equal((await messageRef.get()).data().mediaDeletionPending, true);
+    assert.equal((await messageRef.get()).data().deletionPending, undefined);
+    assert.equal((await messageRef.get()).data().text, "تعليق الوسيط محمي");
     assert.equal((await messageRef.get()).data().attachmentStatus, "expired");
     assert.equal((await bucket.file(objectPath).exists())[0], false);
     assert.equal((await bucket.file(previewPath).exists())[0], false);
