@@ -3042,7 +3042,6 @@ export const getDirectMessages = onCall(async (request) => {
         deletionPending: data.deletionPending === true,
         deletedForRequester: Array.isArray(data.deletedForUids) && data.deletedForUids.includes(uid),
         mediaDeletedForRequester: mediaHiddenForRequester,
-        mediaDeletedForRequester: mediaHiddenForRequester,
         senderLabel: data.isPlatformOwnerMessage === true
           ? (typeof data.senderLabel === "string" ? data.senderLabel : "إدارة منصة مودة")
           : null,
@@ -5795,6 +5794,7 @@ export const getRoomMessages = onCall(async (request) => {
         isDeleted: data.isDeleted === true,
         createdAt: data.createdAt?.toMillis?.() ?? null,
         deletedForRequester: Array.isArray(data.deletedForUids) && data.deletedForUids.includes(uid),
+        mediaDeletedForRequester: mediaHiddenForRequester,
       };
     }).filter((message): message is NonNullable<typeof message> =>
       message !== null && !message.deletedForRequester && !message.deletionPending &&
