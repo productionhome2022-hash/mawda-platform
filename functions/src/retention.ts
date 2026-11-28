@@ -880,9 +880,11 @@ export async function runTemporaryChatRetentionSweep(): Promise<{
 
         // Persist a content-free audit intent before recursive deletion so a
         // crash cannot erase the evidence that cleanup was requested.
-        const auditRef = db.collection("chatRetentionDeletionAudit").doc(chatRef.id);
+        const auditId = `${chatRef.id}_${prepared.firstMessageAt.toMillis()}`;
+        const auditRef = db.collection("chatRetentionDeletionAudit").doc(auditId);
         await auditRef.set({
           chatId: chatRef.id,
+          auditId,
           retentionMode: "temporary",
           firstMessageAt: prepared.firstMessageAt,
           deletionStartedAt: FieldValue.serverTimestamp(),
