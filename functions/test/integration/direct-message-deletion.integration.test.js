@@ -824,3 +824,52 @@ test("direct-message incremental cursors handle timestamp ties and deletion reco
     ]);
   }
 });
+
+
+test("expired temporary chats are hidden and reject new messages before the scheduled purge", async () => {
+  assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
+  const suffix = Date.now().toString();
+  const alice = "expired-alice-" + suffix;
+  const bob = "expired-bob-" + suffix;
+  const chatId = id("expired-chat-" + suffix);
+  const firstMessageAt = Timestamp.fromMillis(Date.now() - 5 * 60 * 60 * 1000);
+  const chatRef = db.collection("directChats").doc(chatId);
+  const messageRef = chatRef.collection("messages").doc(id("expired-message-" + suffix));
+  const userRefs = [alice, bob].map((uid) => db.collection("users").doc(uid));
+  await Promise.all([
+    ...userRefs.map((ref, index) => ref.set({
+      uid: index === 0 ? alice : bob,
+      profileCompleted: true, accountStatus: "active", status: "active",
+      age: 30, displayName: "Expired chat fixture", blockedUids: [],
+    })),
+    chatRef.set({
+      participantUids: [alice, bob],
+      retentionMode: "temporary",
+      temporaryRetentionStartedAt: firstMessageAt,
+      temporaryRetentionExpiresAt: Timestamp.fromMillis(firstMessageAt.toMillis() + 4 * 60 * 60 * 1000),
+      lastMessageAt: Timestamp.now(),
+      lastMessageId: "old-message",
+    }),
+    messageRef.set({ messageId: messageRef.id, senderUid: alice, recipientUid: bob, text: "must be hidden", type: "text", createdAt: firstMessageAt }),
+  ]);
+  try {
+    await assert.rejects(
+      () => getDirectMessages.run(memberRequest(alice, { chatId })),
+      (error) => error && error.code === "not-found",
+    );
+    const inbox = await getMyDirectChats.run(memberRequest(alice));
+    assert.equal(inbox.chats.some((chat) => chat.chatId === chatId), false);
+    await assert.rejects(
+      () => sendDirectMessage.run(memberRequest(alice, {
+        recipientUid: bob, text: "late message", clientMessageId: "late-message-" + suffix,
+      })),
+      (error) => error && error.code === "failed-precondition",
+    );
+    assert.equal((await messageRef.get()).exists, true);
+  } finally {
+    await Promise.all([
+      db.recursiveDelete(chatRef).catch(() => undefined),
+      ...userRefs.map((ref) => ref.delete().catch(() => undefined)),
+    ]);
+  }
+});
