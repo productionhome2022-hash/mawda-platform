@@ -2802,6 +2802,57 @@ export const sendDirectMessage = onCall(async (request) => {
  * Reading does not itself change receipts; markDirectChatRead is a separate,
  * explicit member action and is never called by owner-review endpoints.
  */
+async function collectUnavailableConversationMediaIds(
+  messageDocs: FirebaseFirestore.QueryDocumentSnapshot[],
+  conversationId: string,
+  scope: "direct" | "room",
+): Promise<Set<string>> {
+  const expectedMessageByMediaId = new Map<string, string>();
+  for (const messageDoc of messageDocs) {
+    const data = messageDoc.data();
+    if (typeof data.mediaId === "string") expectedMessageByMediaId.set(data.mediaId, messageDoc.id);
+    if (Array.isArray(data.mediaIds)) {
+      for (const mediaId of data.mediaIds) {
+        if (typeof mediaId === "string") expectedMessageByMediaId.set(mediaId, messageDoc.id);
+      }
+    }
+    if (Array.isArray(data.attachments)) {
+      for (const attachment of data.attachments) {
+        if (attachment && typeof attachment === "object" &&
+            typeof (attachment as Record<string, unknown>).mediaId === "string") {
+          expectedMessageByMediaId.set(
+            (attachment as Record<string, unknown>).mediaId as string,
+            messageDoc.id,
+          );
+        }
+      }
+    }
+  }
+  const mediaIds = [...expectedMessageByMediaId.keys()];
+  const unavailable = new Set<string>();
+  for (let offset = 0; offset < mediaIds.length; offset += 100) {
+    const pageIds = mediaIds.slice(offset, offset + 100);
+    const snapshots = await db.getAll(...pageIds.map((mediaId) =>
+      db.collection("mediaAssets").doc(mediaId),
+    ));
+    for (const snapshot of snapshots) {
+      const mediaId = snapshot.id;
+      const asset = snapshot.data() ?? {};
+      const expiry = asset.retentionExpiresAt;
+      if (!snapshot.exists || asset.status !== "security_approved" ||
+          asset.deliveryState !== "ready" ||
+          asset.mediaPurpose !== (scope === "direct" ? "chat" : "room") ||
+          !(expiry instanceof Timestamp) || expiry.toMillis() <= Date.now() ||
+          asset.linkedMessageId !== expectedMessageByMediaId.get(mediaId) ||
+          asset.linkedConversationId !== conversationId ||
+          asset.linkedScope !== scope) {
+        unavailable.add(mediaId);
+      }
+    }
+  }
+  return unavailable;
+}
+
 export const getDirectMessages = onCall(async (request) => {
   const uid = requireAuthenticatedUid(request.auth?.uid);
   let pageRequest: ReturnType<typeof validateMemberMessagePageRequest>;
@@ -2887,6 +2938,9 @@ export const getDirectMessages = onCall(async (request) => {
   const latestMessageDoc = pageRequest.direction === "after"
     ? pageDocs[pageDocs.length - 1] ?? null
     : pageDocs[0] ?? null;
+  const unavailableMediaIds = await collectUnavailableConversationMediaIds(
+    orderedMessageDocs, chatId, "direct",
+  );
   const chatData = chat.data() ?? {};
   const fallbackLastMessageAt = chatData.lastMessageAt;
   const latestMessagePageToken = latestMessageDoc
@@ -2921,18 +2975,37 @@ export const getDirectMessages = onCall(async (request) => {
     messages: orderedMessageDocs.map((doc) => {
       const data = doc.data();
       const createdAt = data.createdAt?.toMillis?.() ?? null;
+      const allMediaIds = new Set<string>();
+      if (typeof data.mediaId === "string") allMediaIds.add(data.mediaId);
+      if (Array.isArray(data.mediaIds)) {
+        for (const mediaId of data.mediaIds) if (typeof mediaId === "string") allMediaIds.add(mediaId);
+      }
+      if (Array.isArray(data.attachments)) {
+        for (const attachment of data.attachments) {
+          if (attachment && typeof attachment === "object" &&
+              typeof (attachment as Record<string, unknown>).mediaId === "string") {
+            allMediaIds.add((attachment as Record<string, unknown>).mediaId as string);
+          }
+        }
+      }
+      const availableMediaIds = [...allMediaIds].filter((mediaId) => !unavailableMediaIds.has(mediaId));
+      const hasMedia = (data.type !== undefined && data.type !== "text" && data.type !== "live_stream") ||
+        allMediaIds.size > 0;
+      const mediaExpired = hasMedia && availableMediaIds.length === 0;
+      const text = typeof data.text === "string" ? data.text : "";
+      if (mediaExpired && text.trim().length === 0) return null;
       return {
         messageId: data.messageId ?? doc.id,
         senderUid: data.senderUid ?? "",
         recipientUid: data.recipientUid ?? "",
-        text: data.text ?? "",
-        type: data.type ?? "text",
-        mediaId: typeof data.mediaId === "string" ? data.mediaId : null,
-        mediaIds: Array.isArray(data.mediaIds) ? data.mediaIds.filter((value: unknown) => typeof value === "string") : [],
-        mediaCategory: typeof data.mediaCategory === "string" ? data.mediaCategory : null,
-        mediaContentType: typeof data.contentType === "string" ? data.contentType :
-          (typeof data.mediaContentType === "string" ? data.mediaContentType : null),
-        mediaName: typeof data.mediaName === "string" ? data.mediaName : null,
+        text,
+        type: mediaExpired ? "text" : (data.type ?? "text"),
+        mediaId: availableMediaIds.includes(String(data.mediaId)) ? data.mediaId : (availableMediaIds[0] ?? null),
+        mediaIds: availableMediaIds,
+        mediaCategory: mediaExpired ? null : (typeof data.mediaCategory === "string" ? data.mediaCategory : null),
+        mediaContentType: mediaExpired ? null : (typeof data.contentType === "string" ? data.contentType :
+          (typeof data.mediaContentType === "string" ? data.mediaContentType : null)),
+        mediaName: mediaExpired ? null : (typeof data.mediaName === "string" ? data.mediaName : null),
         deletionPending: data.deletionPending === true,
         deletedForRequester: Array.isArray(data.deletedForUids) && data.deletedForUids.includes(uid),
         senderLabel: data.isPlatformOwnerMessage === true
@@ -2946,7 +3019,9 @@ export const getDirectMessages = onCall(async (request) => {
         createdAt,
         isReadByPeer: isMessageReadByPeer(createdAt, peerLastReadAt),
       };
-    }).filter((message) => !message.deletedForRequester && !message.deletionPending),
+    }).filter((message): message is NonNullable<typeof message> =>
+      message !== null && !message.deletedForRequester && !message.deletionPending),
+
   };
 });
 
@@ -5598,36 +5673,60 @@ export const getRoomMessages = onCall(async (request) => {
   const orderedMessageDocs = pageRequest.direction === "after"
     ? pageDocs
     : [...pageDocs].reverse();
+  const unavailableMediaIds = await collectUnavailableConversationMediaIds(
+    orderedMessageDocs, roomId, "room",
+  );
   return {
     pageDirection: pageRequest.direction,
     hasMore,
     nextPageToken,
     messages: orderedMessageDocs.map((doc) => {
       const data = doc.data();
+      const allMediaIds = new Set<string>();
+      if (typeof data.mediaId === "string") allMediaIds.add(data.mediaId);
+      if (Array.isArray(data.mediaIds)) {
+        for (const mediaId of data.mediaIds) if (typeof mediaId === "string") allMediaIds.add(mediaId);
+      }
+      if (Array.isArray(data.attachments)) {
+        for (const attachment of data.attachments) {
+          if (attachment && typeof attachment === "object" &&
+              typeof (attachment as Record<string, unknown>).mediaId === "string") {
+            allMediaIds.add((attachment as Record<string, unknown>).mediaId as string);
+          }
+        }
+      }
+      const availableMediaIds = [...allMediaIds].filter((mediaId) => !unavailableMediaIds.has(mediaId));
+      const hasMedia = (data.type !== undefined && data.type !== "text" && data.type !== "live_stream") ||
+        allMediaIds.size > 0;
+      const mediaExpired = hasMedia && availableMediaIds.length === 0;
+      const content = data.isDeleted === true ? "تم حذف هذه الرسالة" : (data.content ?? "");
+      if (mediaExpired && String(content).trim().length === 0) return null;
       return {
         messageId: doc.id,
         senderUid: data.senderUid ?? "",
         senderDisplayName: data.senderDisplayName ?? null,
         senderAccountType: data.senderAccountType ?? "member",
-        content: data.isDeleted === true ? "تم حذف هذه الرسالة" : (data.content ?? ""),
-        type: data.type ?? "text",
+        content,
+        type: mediaExpired ? "text" : (data.type ?? "text"),
         liveStream: isGuest ? null : (data.liveStream ?? null),
         isPlatformOwnerMessage: !isGuest && data.isPlatformOwnerMessage === true,
         senderLabel: data.senderLabel ?? null,
-        mediaId: typeof data.mediaId === "string" ? data.mediaId : null,
-        mediaIds: Array.isArray(data.mediaIds) ? data.mediaIds.filter((value: unknown) => typeof value === "string") : [],
-        mediaCategory: typeof data.mediaCategory === "string" ? data.mediaCategory : null,
-        mediaContentType: typeof data.contentType === "string" ? data.contentType :
-          (typeof data.mediaContentType === "string" ? data.mediaContentType : null),
-        mediaName: typeof data.mediaName === "string" ? data.mediaName : null,
+        mediaId: availableMediaIds.includes(String(data.mediaId)) ? data.mediaId : (availableMediaIds[0] ?? null),
+        mediaIds: availableMediaIds,
+        mediaCategory: mediaExpired ? null : (typeof data.mediaCategory === "string" ? data.mediaCategory : null),
+        mediaContentType: mediaExpired ? null : (typeof data.contentType === "string" ? data.contentType :
+          (typeof data.mediaContentType === "string" ? data.mediaContentType : null)),
+        mediaName: mediaExpired ? null : (typeof data.mediaName === "string" ? data.mediaName : null),
         deletionPending: data.deletionPending === true,
         isDeleted: data.isDeleted === true,
         createdAt: data.createdAt?.toMillis?.() ?? null,
         deletedForRequester: Array.isArray(data.deletedForUids) && data.deletedForUids.includes(uid),
       };
-    }).filter((message) => !message.deletedForRequester && !message.deletionPending &&
+    }).filter((message): message is NonNullable<typeof message> =>
+      message !== null && !message.deletedForRequester && !message.deletionPending &&
       (!isGuest || message.type === "text" || message.type === "audio" ||
         (message.type === "attachment" && message.mediaCategory === "audio"))),
+
   };
 });
 
