@@ -95,6 +95,7 @@ test("seeded Mawdda member personas can transact with each other inside the isol
       data: {
         recipientUid,
         text: "اختبار محادثة مباشرة بين شخصيتي البريد والعضو المقابل",
+        retentionMode: "normal",
         clientMessageId: `persona_dm_${tag}`,
       },
       auth: { uid: senderUid, token: { firebase: { sign_in_provider: "password" } } },
