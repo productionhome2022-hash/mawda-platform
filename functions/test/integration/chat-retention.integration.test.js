@@ -483,6 +483,7 @@ test("temporary direct chat is fully deleted four hours after its first message 
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   const suffix = Date.now().toString();
   const chatId = "temporary-retention-" + suffix;
+  const legacyChatId = "legacy-temporary-retention-" + suffix;
   const alice = "temporary-alice-" + suffix;
   const bob = "temporary-bob-" + suffix;
   const firstMessageAt = Timestamp.fromMillis(Date.now() - 4 * 60 * 60 * 1000 - 1000);
@@ -493,6 +494,10 @@ test("temporary direct chat is fully deleted four hours after its first message 
   const aliceNotification = db.collection("users").doc(alice).collection("notifications").doc("first");
   const bobNotification = db.collection("users").doc(bob).collection("notifications").doc("later");
   const auditRef = db.collection("chatRetentionDeletionAudit").doc(chatId);
+  const legacyChatRef = db.collection("directChats").doc(legacyChatId);
+  const legacyMessageRef = legacyChatRef.collection("messages").doc("legacy-first");
+  const legacyFirstMessageAt = Timestamp.fromMillis(Date.now() - 5 * 60 * 60 * 1000);
+  const migrationControlRef = db.collection("chatRetentionControl").doc("temporary-first-message-clock-v1");
   await Promise.all([
     chatRef.set({
       participantUids: [alice, bob],
@@ -509,12 +514,14 @@ test("temporary direct chat is fully deleted four hours after its first message 
     receiptRef.set({ uid: alice, lastReadMessageId: "later" }),
     aliceNotification.set({ chatId, messageId: "first", body: "first notification" }),
     bobNotification.set({ chatId, messageId: "later", body: "later notification" }),
+    legacyChatRef.set({ participantUids: ["legacy-alice-" + suffix, "legacy-bob-" + suffix], retentionMode: "temporary", lastMessageId: "legacy-first" }),
+    legacyMessageRef.set({ messageId: "legacy-first", text: "legacy first-message timestamp", type: "text", createdAt: legacyFirstMessageAt }),
   ]);
   try {
     const result = await runTemporaryChatRetentionSweep();
     assert.equal(result.failures, 0);
-    assert.equal(result.chats, 1);
-    assert.equal(result.messages, 2);
+    assert.equal(result.chats, 2);
+    assert.equal(result.messages, 3);
     assert.equal(result.notifications, 2);
     assert.equal((await chatRef.get()).exists, false);
     assert.equal((await firstMessageRef.get()).exists, false);
@@ -522,6 +529,10 @@ test("temporary direct chat is fully deleted four hours after its first message 
     assert.equal((await receiptRef.get()).exists, false);
     assert.equal((await aliceNotification.get()).exists, false);
     assert.equal((await bobNotification.get()).exists, false);
+    assert.equal((await legacyChatRef.get()).exists, false);
+    assert.equal((await legacyMessageRef.get()).exists, false);
+    const legacyAudit = (await db.collection("chatRetentionDeletionAudit").doc(legacyChatId).get()).data();
+    assert.equal(legacyAudit.firstMessageAt.toMillis(), legacyFirstMessageAt.toMillis());
     const audit = (await auditRef.get()).data();
     assert.equal(audit.outcome, "conversation_data_deleted_media_queued");
     assert.equal(audit.deletedMessageCount, 2);
@@ -530,6 +541,9 @@ test("temporary direct chat is fully deleted four hours after its first message 
   } finally {
     await Promise.all([
       db.recursiveDelete(chatRef).catch(() => undefined),
+      db.recursiveDelete(legacyChatRef).catch(() => undefined),
+      migrationControlRef.delete().catch(() => undefined),
+      db.collection("chatRetentionDeletionAudit").doc(legacyChatId).delete().catch(() => undefined),
       aliceNotification.delete().catch(() => undefined),
       bobNotification.delete().catch(() => undefined),
       auditRef.delete().catch(() => undefined),
