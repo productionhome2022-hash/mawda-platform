@@ -1085,7 +1085,9 @@ test("expired chat media retention blocks issuing a fresh signed delivery URL", 
   );
   const senderAuth = { uid: senderUid, token: { firebase: { sign_in_provider: "password" } } };
   const visibleMessages = await getDirectMessages.run({ data: { chatId: sent.chatId }, auth: senderAuth });
-  assert.equal(visibleMessages.messages.some((message) => message.messageId === messageId), false);
+  assert.equal(visibleMessages.messages.some((message) => message.messageId === messageId), true);
+  assert.equal(visibleMessages.messages.find((message) => message.messageId === messageId).type, "text");
+  assert.equal(visibleMessages.messages.find((message) => message.messageId === messageId).text, "تعليق نصي محمي");
   await assert.rejects(
     () => deleteDirectMessageForEveryone.run({ data: { chatId: sent.chatId, messageId }, auth: senderAuth }),
     (error) => error && error.code === "failed-precondition",
