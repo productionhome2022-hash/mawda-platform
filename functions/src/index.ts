@@ -24,7 +24,7 @@ import { canViewMemberProfile, projectPublicMemberProfile, projectCoinVisibility
 import { validateMemberProfileUpdate } from "./member-profile-update";
 import { canChangeMemberSocialLinkVisibility, projectMemberSocialLinks, validateMemberSocialLinks } from "./member-social-links";
 import { validateDirectMessageInput } from "./direct-message";
-import { isChatRetentionMode, resolveChatRetentionMode } from "./chat-retention-policy";
+import { CHAT_MEDIA_RETENTION_MS, isChatRetentionMode, resolveChatRetentionMode } from "./chat-retention-policy";
 import { validateSafetyReportInput, validateSafetyAppealInput } from "./safety-cases";
 import { createDirectChatId } from "./direct-chat-id";
 import { encodeMemberMessagePageToken, validateMemberMessagePageRequest } from "./member-message-pagination";
@@ -2815,7 +2815,11 @@ async function assertMediaExpiryNotReachedForManualDelete(
       .includes(String(asset.status))) {
       throw new HttpsError("failed-precondition", "لم تعد نسخة الوسيط متاحة للحذف اليدوي.");
     }
-    const expiry = asset.retentionExpiresAt;
+    const expiry = asset.retentionExpiresAt instanceof Timestamp
+      ? asset.retentionExpiresAt
+      : asset.mediaSentAt instanceof Timestamp
+        ? Timestamp.fromMillis(asset.mediaSentAt.toMillis() + CHAT_MEDIA_RETENTION_MS)
+        : null;
     if (expiry instanceof Timestamp && expiry.toMillis() <= Date.now()) {
       throw new HttpsError("failed-precondition", "انتهت مدة الوسيط واختفى خيار الحذف اليدوي.");
     }
@@ -2858,7 +2862,11 @@ async function collectUnavailableConversationMediaIds(
     for (const snapshot of snapshots) {
       const mediaId = snapshot.id;
       const asset = snapshot.data() ?? {};
-      const expiry = asset.retentionExpiresAt;
+      const expiry = asset.retentionExpiresAt instanceof Timestamp
+        ? asset.retentionExpiresAt
+        : asset.mediaSentAt instanceof Timestamp
+          ? Timestamp.fromMillis(asset.mediaSentAt.toMillis() + CHAT_MEDIA_RETENTION_MS)
+          : null;
       if (!snapshot.exists || asset.status !== "security_approved" ||
           asset.deliveryState !== "ready" ||
           asset.mediaPurpose !== (scope === "direct" ? "chat" : "room") ||
