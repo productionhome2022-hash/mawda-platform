@@ -12,7 +12,7 @@ const app = initializeApp({
   storageBucket: `${projectId}.appspot.com`,
 });
 const db = getFirestore();
-const { runChatTextRetentionSweep, runChatMediaRetentionSweep, runIndependentMediaRetentionSweep, runStickerMediaRetentionSweep } = require("../../lib/retention");
+const { runChatTextRetentionSweep, runChatMediaRetentionSweep, runIndependentMediaRetentionSweep, runStickerMediaRetentionSweep, runTemporaryChatRetentionSweep } = require("../../lib/retention");
 
 test("mode-aware sweep deletes normal text at seven days, important text at thirty days, and preserves temporary messages pending full-chat expiry", async () => {
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
@@ -476,3 +476,87 @@ test("sticker media stays outside the five-minute sweep and is deleted by the is
   }
 });
 
+
+
+test("temporary direct chat is fully deleted four hours after its first message regardless of later messages", async () => {
+  assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
+  const suffix = Date.now().toString();
+  const chatId = "temporary-retention-" + suffix;
+  const alice = "temporary-alice-" + suffix;
+  const bob = "temporary-bob-" + suffix;
+  const firstMessageAt = Timestamp.fromMillis(Date.now() - 4 * 60 * 60 * 1000 - 1000);
+  const chatRef = db.collection("directChats").doc(chatId);
+  const firstMessageRef = chatRef.collection("messages").doc("first");
+  const laterMessageRef = chatRef.collection("messages").doc("later");
+  const receiptRef = chatRef.collection("readReceipts").doc(alice);
+  const aliceNotification = db.collection("users").doc(alice).collection("notifications").doc("first");
+  const bobNotification = db.collection("users").doc(bob).collection("notifications").doc("later");
+  const auditRef = db.collection("chatRetentionDeletionAudit").doc(chatId);
+  await Promise.all([
+    chatRef.set({
+      participantUids: [alice, bob],
+      retentionMode: "temporary",
+      firstMessageId: "first",
+      temporaryRetentionStartedAt: firstMessageAt,
+      temporaryRetentionExpiresAt: Timestamp.fromMillis(firstMessageAt.toMillis() + 4 * 60 * 60 * 1000),
+      lastMessageAt: Timestamp.now(),
+      lastMessageId: "later",
+      lastMessagePreview: "this later activity must not extend expiry",
+    }),
+    firstMessageRef.set({ messageId: "first", text: "first secret", type: "text", createdAt: firstMessageAt }),
+    laterMessageRef.set({ messageId: "later", text: "later secret", type: "text", createdAt: Timestamp.now() }),
+    receiptRef.set({ uid: alice, lastReadMessageId: "later" }),
+    aliceNotification.set({ chatId, messageId: "first", body: "first notification" }),
+    bobNotification.set({ chatId, messageId: "later", body: "later notification" }),
+  ]);
+  try {
+    const result = await runTemporaryChatRetentionSweep();
+    assert.equal(result.failures, 0);
+    assert.equal(result.chats, 1);
+    assert.equal(result.messages, 2);
+    assert.equal(result.notifications, 2);
+    assert.equal((await chatRef.get()).exists, false);
+    assert.equal((await firstMessageRef.get()).exists, false);
+    assert.equal((await laterMessageRef.get()).exists, false);
+    assert.equal((await receiptRef.get()).exists, false);
+    assert.equal((await aliceNotification.get()).exists, false);
+    assert.equal((await bobNotification.get()).exists, false);
+    const audit = (await auditRef.get()).data();
+    assert.equal(audit.outcome, "conversation_data_deleted_media_queued");
+    assert.equal(audit.deletedMessageCount, 2);
+    assert.equal(audit.firstMessageAt.toMillis(), firstMessageAt.toMillis());
+    assert.equal(audit.text, undefined);
+  } finally {
+    await Promise.all([
+      db.recursiveDelete(chatRef).catch(() => undefined),
+      aliceNotification.delete().catch(() => undefined),
+      bobNotification.delete().catch(() => undefined),
+      auditRef.delete().catch(() => undefined),
+      db.collection("users").doc(alice).delete().catch(() => undefined),
+      db.collection("users").doc(bob).delete().catch(() => undefined),
+    ]);
+  }
+});
+
+test("temporary chat legal hold prevents full conversation deletion", async () => {
+  assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
+  const chatId = "temporary-hold-" + Date.now();
+  const firstMessageAt = Timestamp.fromMillis(Date.now() - 5 * 60 * 60 * 1000);
+  const chatRef = db.collection("directChats").doc(chatId);
+  const messageRef = chatRef.collection("messages").doc("held");
+  await chatRef.set({
+    participantUids: ["hold-alice", "hold-bob"], retentionMode: "temporary",
+    temporaryRetentionStartedAt: firstMessageAt,
+    temporaryRetentionExpiresAt: Timestamp.fromMillis(firstMessageAt.toMillis() + 4 * 60 * 60 * 1000),
+  });
+  await messageRef.set({ text: "held content", legalHoldStatus: "active", createdAt: firstMessageAt });
+  try {
+    const result = await runTemporaryChatRetentionSweep();
+    assert.equal(result.failures, 0);
+    assert.equal((await chatRef.get()).exists, true);
+    assert.equal((await messageRef.get()).exists, true);
+    assert.equal((await chatRef.get()).data().retentionDeletionStatus, "legal_hold_blocked");
+  } finally {
+    await db.recursiveDelete(chatRef).catch(() => undefined);
+  }
+});
