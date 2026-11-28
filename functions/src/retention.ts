@@ -695,6 +695,7 @@ export async function runTemporaryChatRetentionSweep(): Promise<{
         const mediaIds = new Set<string>();
         let messageCursor: FirebaseFirestore.QueryDocumentSnapshot | undefined;
         let heldContentFound = false;
+        let queuedMediaCount = 0;
         while (true) {
           let messageQuery = chatRef.collection("messages")
             .orderBy(FieldPath.documentId())
@@ -754,6 +755,7 @@ export async function runTemporaryChatRetentionSweep(): Promise<{
             updatedAt: FieldValue.serverTimestamp(),
           });
           mediaAssets += 1;
+          queuedMediaCount += 1;
           }
         }
 
@@ -792,7 +794,7 @@ export async function runTemporaryChatRetentionSweep(): Promise<{
           firstMessageAt: prepared.firstMessageAt,
           deletedAt: FieldValue.serverTimestamp(),
           deletedMessageCount: messageIds.length,
-          queuedMediaCount: assetSnapshots.filter((asset) => asset.exists).length,
+          queuedMediaCount,
           outcome: "conversation_data_deleted_media_queued",
           createdAt: FieldValue.serverTimestamp(),
         }, { merge: true });
