@@ -633,7 +633,7 @@ test("owner live streams are scoped to owner direct chats or active rooms and ar
   const directMessageId = require("node:crypto").createHash("sha256")
     .update("owner-live-stream:" + ownerUid + ":direct:" + chatId + ":" + directRequestId).digest("hex");
   await Promise.all([
-    chatRef.set({ participantUids: [ownerUid, memberUid].sort(), createdAt: new Date() }),
+    chatRef.set({ participantUids: [ownerUid, memberUid].sort(), retentionMode: "normal", firstMessageId: "existing-first-message", lastMessageId: "existing-first-message", createdAt: new Date() }),
     memberRef.set({ profileCompleted: true, accountStatus: "active", coins: 0 }),
   ]);
   try {
