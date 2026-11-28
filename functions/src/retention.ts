@@ -805,6 +805,20 @@ export async function runTemporaryChatRetentionSweep(): Promise<{
           if (messagePage.size < RETENTION_BATCH_SIZE) break;
         }
 
+        // Include every asset linked to the conversation, even if a legacy
+        // message document lost its mediaId reference.
+        let linkedAssetCursor: FirebaseFirestore.QueryDocumentSnapshot | undefined;
+        while (true) {
+          let linkedAssetQuery = db.collection("mediaAssets")
+            .where("linkedConversationId", "==", chatRef.id)
+            .limit(RETENTION_BATCH_SIZE);
+          if (linkedAssetCursor) linkedAssetQuery = linkedAssetQuery.startAfter(linkedAssetCursor);
+          const linkedAssetPage = await linkedAssetQuery.get();
+          if (linkedAssetPage.empty) break;
+          linkedAssetCursor = linkedAssetPage.docs[linkedAssetPage.docs.length - 1];
+          for (const assetDoc of linkedAssetPage.docs) mediaIds.add(assetDoc.id);
+          if (linkedAssetPage.size < RETENTION_BATCH_SIZE) break;
+        }
         const assetRefs = [...mediaIds].map((id) => db.collection("mediaAssets").doc(id));
         for (let offset = 0; offset < assetRefs.length; offset += 100) {
           const snapshots = await db.getAll(...assetRefs.slice(offset, offset + 100));
