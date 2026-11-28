@@ -2523,7 +2523,16 @@ export const sendOwnerLiveStream = onCall(async (request) => {
       const messageRef = chatRef.collection("messages").doc(messageId);
       const chat = await transaction.get(chatRef);
       if (!chat.exists) throw new HttpsError("not-found", "المحادثة الثنائية غير موجودة.");
-      const participants = chat.data()?.participantUids;
+      const chatData = chat.data() ?? {};
+      if (["deletion_pending", "legal_hold_blocked"].includes(String(chatData.retentionDeletionStatus)) ||
+          (chatData.retentionMode === "temporary" && chatData.temporaryRetentionExpiresAt instanceof Timestamp &&
+           chatData.temporaryRetentionExpiresAt.toMillis() <= Date.now())) {
+        throw new HttpsError("failed-precondition", "انتهت مدة المحادثة المؤقتة ولا يمكن إضافة رسالة جديدة.");
+      }
+      if (!chatData.retentionMode && typeof chatData.lastMessageId !== "string") {
+        throw new HttpsError("failed-precondition", "يجب أن يختار مرسل أول رسالة وضع الاحتفاظ قبل إرسال رسائل المنصة.");
+      }
+      const participants = chatData.participantUids;
       if (!Array.isArray(participants) || participants.length !== 2 ||
           participants.some((uid) => typeof uid !== "string") ||
           !participants.includes(actorUid)) {
