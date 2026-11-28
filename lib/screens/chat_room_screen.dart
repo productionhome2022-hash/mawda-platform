@@ -359,8 +359,8 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
     final action = await showDialog<String>(
       context: context,
       builder: (dialogContext) => AlertDialog(
-        title: const Text('خيارات حذف الرسالة'),
-        content: const Text('اختر أين تريد حذف الرسالة.'),
+        title: const Text('خيارات حذف الوسيط'),
+        content: const Text('اختر أين تريد إزالة الوسيط.'),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(dialogContext),
@@ -659,7 +659,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
                                     child: TextButton.icon(
                                       onPressed: () => _deleteMessage(messageId),
                                       icon: const Icon(Icons.delete_outline, size: 16),
-                                      label: const Text('حذف للجميع'),
+                                      label: const Text('حذف الوسيط لدى الجميع'),
                                     ),
                                   ),
                               ],
