@@ -780,7 +780,7 @@ for (const item of [
     const auth = item.owner ? ownerRequest(senderUid).auth :
       { uid: senderUid, token: { firebase: { sign_in_provider: "password" } } };
     const sent = await sendChatMediaAttachment.run({
-      data: { scope: "direct", recipientUid, mediaId, clientMessageId },
+      data: { scope: "direct", recipientUid, mediaId, clientMessageId, retentionMode: "normal" },
       auth,
     });
     const messageId = createHash("sha256").update(senderUid + ":" + clientMessageId).digest("hex");
@@ -872,7 +872,7 @@ test("safe image can be linked to a direct message and delivered only to its par
   const mediaId = await createReadyChatImage({ uid: senderUid });
   const clientMessageId = `img_${randomUUID().replace(/-/g, "")}`;
   const sent = await sendChatImageAttachment.run({
-    data: { scope: "direct", recipientUid, mediaId, clientMessageId, caption: "صورة اختبار" },
+    data: { scope: "direct", recipientUid, mediaId, clientMessageId, retentionMode: "normal", caption: "صورة اختبار" },
     auth: { uid: senderUid, token: { firebase: { sign_in_provider: "password" } } },
   });
   assert.equal(sent.replayed, false);
@@ -1040,9 +1040,9 @@ test("an image attachment cannot be linked twice or use a forged owner role", as
   const mediaId = await createReadyChatImage({ uid });
   const clientMessageId = `forge_${randomUUID().replace(/-/g, "")}`;
   const auth = { uid, token: { firebase: { sign_in_provider: "password" } } };
-  await sendChatImageAttachment.run({ data: { scope: "direct", recipientUid: peer, mediaId, clientMessageId }, auth });
+  await sendChatImageAttachment.run({ data: { scope: "direct", recipientUid: peer, mediaId, clientMessageId, retentionMode: "normal" }, auth });
   await assert.rejects(
-    () => sendChatImageAttachment.run({ data: { scope: "direct", recipientUid: peer, mediaId, clientMessageId: `again_${randomUUID().replace(/-/g, "")}` }, auth }),
+    () => sendChatImageAttachment.run({ data: { scope: "direct", recipientUid: peer, mediaId, clientMessageId: `again_${randomUUID().replace(/-/g, "")}`, retentionMode: "normal" }, auth }),
     (error) => error && error.code === "failed-precondition",
   );
   const pdfId = randomUUID();
@@ -1055,7 +1055,7 @@ test("an image attachment cannot be linked twice or use a forged owner role", as
     processingPipelineVersion: "pdf-sanitize-v1",
   });
   await assert.rejects(
-    () => sendChatImageAttachment.run({ data: { scope: "direct", recipientUid: peer, mediaId: pdfId, clientMessageId: `pdf_${randomUUID().replace(/-/g, "")}` }, auth }),
+    () => sendChatImageAttachment.run({ data: { scope: "direct", recipientUid: peer, mediaId: pdfId, clientMessageId: `pdf_${randomUUID().replace(/-/g, "")}`, retentionMode: "normal" }, auth }),
     (error) => error && error.code === "failed-precondition",
   );
 });
