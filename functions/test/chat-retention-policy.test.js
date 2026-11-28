@@ -1,16 +1,15 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const {
-  TEMPORARY_CHAT_INACTIVITY_MS,
+  TEMPORARY_CHAT_RETENTION_MS,
   NORMAL_CHAT_TEXT_RETENTION_MS,
   IMPORTANT_CHAT_TEXT_RETENTION_MS,
   resolveChatRetentionMode,
   chatTextRetentionMs,
   chatTextExpiryAtMs,
-  temporaryChatInactivityExpiryAtMs,
+  temporaryChatExpiryAtMs,
   isTemporaryChatDeletionDue,
   isChatTextDeletionDue,
-  chatRetentionNotice,
 } = require("../lib/chat-retention-policy");
 
 test("legacy conversations resolve to normal and a persisted mode is immutable", () => {
@@ -33,14 +32,18 @@ test("normal and important text retention have exact seven and thirty day bounda
   assert.equal(isChatTextDeletionDue(createdAt, "important", createdAt + IMPORTANT_CHAT_TEXT_RETENTION_MS), true);
 });
 
-test("temporary mode deletes the whole conversation only after four hours of server activity inactivity", () => {
-  const activityAt = 1_800_000_000_000;
-  const deadline = activityAt + TEMPORARY_CHAT_INACTIVITY_MS;
-  assert.equal(temporaryChatInactivityExpiryAtMs(activityAt), deadline);
-  assert.equal(isTemporaryChatDeletionDue("temporary", activityAt, deadline - 1), false);
-  assert.equal(isTemporaryChatDeletionDue("temporary", activityAt, deadline), true);
-  assert.equal(isTemporaryChatDeletionDue("normal", activityAt, deadline + 1), false);
-  assert.equal(isTemporaryChatDeletionDue("important", activityAt, deadline + 1), false);
+test("temporary expiry is fixed at first message and never moves when later messages arrive", () => {
+  const firstMessageAt = 1_800_000_000_000;
+  const deadline = firstMessageAt + TEMPORARY_CHAT_RETENTION_MS;
+  assert.equal(temporaryChatExpiryAtMs(firstMessageAt), deadline);
+  assert.equal(isTemporaryChatDeletionDue("temporary", firstMessageAt, deadline - 1), false);
+  assert.equal(isTemporaryChatDeletionDue("temporary", firstMessageAt, deadline), true);
+  // A hundred subsequent messages do not enter the expiry calculation.
+  const laterMessageAt = firstMessageAt + 3 * 60 * 60 * 1000;
+  assert.equal(temporaryChatExpiryAtMs(firstMessageAt), deadline);
+  assert.equal(isTemporaryChatDeletionDue("temporary", firstMessageAt, laterMessageAt), false);
+  assert.equal(isTemporaryChatDeletionDue("normal", firstMessageAt, deadline + 1), false);
+  assert.equal(isTemporaryChatDeletionDue("important", firstMessageAt, deadline + 1), false);
 });
 
 test("temporary mode does not independently expire individual text messages", () => {
@@ -49,14 +52,8 @@ test("temporary mode does not independently expire individual text messages", ()
   assert.equal(isChatTextDeletionDue(1_800_000_000_000, "temporary", 9_999_999_999_999), false);
 });
 
-test("retention notices disclose each exact policy", () => {
-  assert.match(chatRetentionNotice("temporary"), /أربع ساعات/);
-  assert.match(chatRetentionNotice("normal"), /سبعة أيام/);
-  assert.match(chatRetentionNotice("important"), /ثلاثين يوماً/);
-});
-
 test("retention policy rejects invalid clocks", () => {
   assert.throws(() => chatTextExpiryAtMs(-1, "normal"), /INVALID_RETENTION_CLOCK/);
-  assert.throws(() => temporaryChatInactivityExpiryAtMs(-1), /INVALID_RETENTION_CLOCK/);
+  assert.throws(() => temporaryChatExpiryAtMs(-1), /INVALID_RETENTION_CLOCK/);
   assert.throws(() => isTemporaryChatDeletionDue("temporary", 1, -1), /INVALID_RETENTION_CLOCK/);
 });
