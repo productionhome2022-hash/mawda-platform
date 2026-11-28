@@ -360,6 +360,27 @@ export async function runChatMediaRetentionSweep(
           const manual = fresh.status === "manual_deletion_pending";
           if (!manual && fresh.retentionExpiresAt instanceof Timestamp &&
               fresh.retentionExpiresAt.toMillis() > Date.now()) return false;
+          const linkedScope = fresh.linkedScope;
+          const linkedConversationId = fresh.linkedConversationId;
+          const linkedMessageId = fresh.linkedMessageId;
+          let linkedMessageRef: FirebaseFirestore.DocumentReference | null = null;
+          if ((purpose === "chat" || purpose === "room") &&
+              (linkedScope === "direct" || linkedScope === "room") &&
+              typeof linkedConversationId === "string" &&
+              typeof linkedMessageId === "string") {
+            linkedMessageRef = linkedScope === "direct"
+              ? db.collection("directChats").doc(linkedConversationId).collection("messages").doc(linkedMessageId)
+              : db.collection("rooms").doc(linkedConversationId).collection("messages").doc(linkedMessageId);
+            const linkedMessage = await transaction.get(linkedMessageRef);
+            if (linkedMessage.exists) {
+              transaction.update(linkedMessageRef, {
+                deletionPending: true,
+                attachmentStatus: "expired",
+                mediaAccessRevokedAt: FieldValue.serverTimestamp(),
+                updatedAt: FieldValue.serverTimestamp(),
+              });
+            }
+          }
           transaction.update(assetDoc.ref, {
             status: manual ? "manual_deletion_pending" : "expired_cleanup_in_progress",
             accessRevokedAt: fresh.accessRevokedAt ?? FieldValue.serverTimestamp(),
