@@ -80,7 +80,13 @@ export async function deleteMediaAssetForMessage(
     if (data.legalHoldStatus === "active") {
       throw new HttpsError("failed-precondition", "الوسيط خاضع لحجز قانوني نشط.");
     }
-    if (data.status === "manually_deleted" || data.status === "self_destructed") return;
+    if (data.status === "manually_deleted" || data.status === "self_destructed") {
+      transaction.update(assetRef, {
+        retentionReconcileAt: Timestamp.now(),
+        updatedAt: FieldValue.serverTimestamp(),
+      });
+      return;
+    }
     transaction.update(assetRef, {
       status: "manual_deletion_pending",
       retentionExpiresAt: Timestamp.now(),
