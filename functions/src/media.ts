@@ -19,7 +19,7 @@ import { isGuestSessionActive } from "./guest-sessions";
 import { isMemberAccountInGoodStanding } from "./member-access";
 import { createDirectChatId } from "./direct-chat-id";
 import { resolveChatMediaDeliveryArtifact } from "./chat-media-policy";
-import { CHAT_MEDIA_RETENTION_MS } from "./chat-retention-policy";
+import { CHAT_MEDIA_RETENTION_MS, isChatRetentionMode, resolveChatRetentionMode } from "./chat-retention-policy";
 import { isStoreEntitlementActive } from "./store-purchase";
 import { reserveMediaQuota, releaseMediaQuota } from "./media-quota";
 import {
@@ -895,6 +895,7 @@ export const sendChatImageAttachment = onCall(async (request) => {
   const mediaId = typeof data.mediaId === "string" ? data.mediaId.trim() : "";
   const clientMessageId = typeof data.clientMessageId === "string" ? data.clientMessageId.trim() : "";
   const caption = typeof data.caption === "string" ? data.caption.trim() : "";
+  const requestedRetentionMode = data.retentionMode;
   if ((scope !== "direct" && scope !== "room") ||
       !/^[0-9a-f-]{36}$/i.test(mediaId) ||
       !/^[A-Za-z0-9_-]{8,80}$/.test(clientMessageId) || caption.length > 1000) {
@@ -965,32 +966,55 @@ export const sendChatImageAttachment = onCall(async (request) => {
         throw new HttpsError("failed-precondition", "المرفق سبق ربطه أو لم يعد معتمداً.");
       }
       if (message.exists) throw new HttpsError("already-exists", "معرف الرسالة مستخدم.");
+      const chatData = chat.data() ?? {};
+      const hasPriorMessage = typeof chatData.lastMessageId === "string";
+      let retentionMode;
+      try {
+        if (!chatData.retentionMode && !hasPriorMessage && !isChatRetentionMode(requestedRetentionMode)) {
+          throw new Error("FIRST_MESSAGE_RETENTION_MODE_REQUIRED");
+        }
+        retentionMode = resolveChatRetentionMode(chatData.retentionMode, requestedRetentionMode);
+      } catch {
+        throw new HttpsError("invalid-argument", "يجب على مرسل أول رسالة اختيار وضع الاحتفاظ للمحادثة.");
+      }
+      const firstMessageAt = chatData.temporaryRetentionStartedAt instanceof Timestamp
+        ? chatData.temporaryRetentionStartedAt
+        : Timestamp.now();
+      const sentAt = Timestamp.now();
       tx.set(chatRef, {
         participantUids: [senderUid, recipientUid].sort(),
-        createdAt: chat.exists ? chat.data()?.createdAt ?? now : now,
-        lastMessageAt: now, lastMessageSenderUid: senderUid,
+        createdAt: chat.exists ? chatData.createdAt ?? sentAt : sentAt,
+        retentionMode,
+        ...( !hasPriorMessage ? { firstMessageId: messageId } : {}),
+        ...(retentionMode === "temporary" && !hasPriorMessage ? {
+          temporaryRetentionStartedAt: firstMessageAt,
+          temporaryRetentionExpiresAt: Timestamp.fromMillis(firstMessageAt.toMillis() + 4 * 60 * 60 * 1000),
+        } : {}),
+        lastMessageAt: sentAt,
+        lastMessageId: messageId,
+        lastMessageSenderUid: senderUid,
         lastMessagePreview: caption || (artifact.category === "image" ? "صورة" : artifact.category === "gif" ? "صورة متحركة" : artifact.category === "audio" ? "رسالة صوتية" : artifact.category === "video" ? "فيديو" : "مستند من المالك"),
       }, { merge: true });
       tx.create(messageRef, {
         messageId, chatId, senderUid, recipientUid, text: caption,
         type: "attachment", mediaId, mediaCategory: artifact.category,
-        contentType: artifact.contentType, attachmentStatus: "ready", createdAt: now,
+        contentType: artifact.contentType, attachmentStatus: "ready", createdAt: sentAt,
       });
       tx.create(notificationRef, {
         notificationId: messageId, type: "direct_message", senderUid, chatId, messageId,
         title: artifact.category === "document" ? "مستند من إدارة مودة" : "مرفق جديد", body: "لديك مرفق جديد في محادثة مودة.",
-        isRead: false, createdAt: now,
+        isRead: false, createdAt: sentAt,
       });
       tx.update(assetRef, {
         linkedMessageId: messageId, linkedConversationId: chatId,
         linkedScope: "direct", linkedRecipientUid: recipientUid,
-        mediaSentAt: now, retentionExpiresAt: mediaSentExpiry,
+        mediaSentAt: sentAt, retentionExpiresAt: Timestamp.fromMillis(sentAt.toMillis() + CHAT_MEDIA_RETENTION_MS),
         retentionPolicyStatus: "four_hour_self_destruct",
         deliveryState: "ready", linkedAt: now, updatedAt: now,
       });
       tx.create(mediaDb().collection("mediaAccessAudit").doc(), {
         actorUid: senderUid, mediaId, action: "chat_media_message_linked",
-        outcome: "success", scope: "direct", messageId, createdAt: now,
+        outcome: "success", scope: "direct", messageId, createdAt: sentAt,
       });
       return { chatId, messageId, replayed: false };
     });
@@ -1088,7 +1112,13 @@ async function issueChatMediaDeliveryUrl(
     const [chat, msg] = await Promise.all([
       chatRef.get(), chatRef.collection("messages").doc(messageId).get(),
     ]);
-    const participants = chat.data()?.participantUids;
+    const chatData = chat.data() ?? {};
+    if (chatData.retentionDeletionStatus === "deletion_pending" ||
+        (chatData.retentionMode === "temporary" && chatData.temporaryRetentionExpiresAt instanceof Timestamp &&
+         chatData.temporaryRetentionExpiresAt.toMillis() <= Date.now())) {
+      throw new HttpsError("not-found", "انتهت مدة المحادثة المؤقتة.");
+    }
+    const participants = chatData.participantUids;
     if (!chat.exists || !Array.isArray(participants) || participants.length !== 2 ||
         !participants.includes(viewerUid) || participants.some((value) => typeof value !== "string") ||
         participants[0] === participants[1] || !msg.exists) {
