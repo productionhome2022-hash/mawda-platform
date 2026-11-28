@@ -349,6 +349,27 @@ export async function runChatMediaRetentionSweep(
           }
         }
 
+        // Revoke all delivery paths before touching Storage. The status gate
+        // is read by the signed-URL issuer and every attachment resolver.
+        const deletionPrepared = await db.runTransaction(async (transaction) => {
+          const freshSnapshot = await transaction.get(assetDoc.ref);
+          if (!freshSnapshot.exists) return false;
+          const fresh = freshSnapshot.data() ?? {};
+          if (shouldSuspendMediaDeletion(fresh)) return false;
+          if (!ACTIVE_MEDIA_STATES.includes(String(fresh.status))) return false;
+          const manual = fresh.status === "manual_deletion_pending";
+          if (!manual && fresh.retentionExpiresAt instanceof Timestamp &&
+              fresh.retentionExpiresAt.toMillis() > Date.now()) return false;
+          transaction.update(assetDoc.ref, {
+            status: manual ? "manual_deletion_pending" : "expired_cleanup_in_progress",
+            accessRevokedAt: fresh.accessRevokedAt ?? FieldValue.serverTimestamp(),
+            retentionDeletionStartedAt: FieldValue.serverTimestamp(),
+            updatedAt: FieldValue.serverTimestamp(),
+          });
+          return true;
+        });
+        if (!deletionPrepared) continue;
+
         const paths = new Set<string>();
         if (typeof asset.objectPath === "string") paths.add(asset.objectPath);
         if (!ownerUid || !/^[0-9a-f-]{36}$/i.test(mediaId)) {
