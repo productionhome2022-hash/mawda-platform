@@ -1069,7 +1069,7 @@ test("expired chat media retention blocks issuing a fresh signed delivery URL", 
   const mediaId = await createReadyChatImage({ uid: senderUid });
   const clientMessageId = `expired_${randomUUID().replace(/-/g, "")}`;
   const sent = await sendChatImageAttachment.run({
-    data: { scope: "direct", recipientUid, mediaId, clientMessageId },
+    data: { scope: "direct", recipientUid, mediaId, clientMessageId, retentionMode: "normal", caption: "تعليق نصي محمي" },
     auth: { uid: senderUid, token: { firebase: { sign_in_provider: "password" } } },
   });
   const messageId = createHash("sha256").update(senderUid + ":" + clientMessageId).digest("hex");
