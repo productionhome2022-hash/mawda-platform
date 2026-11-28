@@ -672,7 +672,6 @@ async function backfillLegacyTemporaryChatClocks(): Promise<number> {
         data.temporaryRetentionExpiresAt instanceof Timestamp) continue;
     const firstMessagePage = await chat.ref.collection("messages")
       .orderBy("createdAt", "asc")
-      .orderBy(FieldPath.documentId(), "asc")
       .limit(1)
       .get();
     const firstMessage = firstMessagePage.docs[0]?.data();
