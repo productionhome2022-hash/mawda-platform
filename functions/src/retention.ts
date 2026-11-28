@@ -179,6 +179,7 @@ export async function runChatMediaRetentionSweep(
 
     let dueCursor: FirebaseFirestore.QueryDocumentSnapshot | undefined;
     let legacyCursor: FirebaseFirestore.QueryDocumentSnapshot | undefined;
+    let manualCursor: FirebaseFirestore.QueryDocumentSnapshot | undefined;
     while (true) {
       const dueAt = Timestamp.fromMillis(Date.now());
       let dueQuery = db.collection("mediaAssets")
@@ -194,14 +195,18 @@ export async function runChatMediaRetentionSweep(
       // Sender "delete for everyone" is an immediate access tombstone and
       // must not wait for the original four-hour expiry. Query it separately
       // so the first worker cycle performs physical destruction.
+      let manualQuery = db.collection("mediaAssets")
+        .where("mediaPurpose", "==", purpose)
+        .where("status", "==", "manual_deletion_pending")
+        .orderBy(FieldPath.documentId())
+        .limit(RETENTION_BATCH_SIZE);
+      if (manualCursor) manualQuery = manualQuery.startAfter(manualCursor);
       const manualPending = purpose === "chat" || purpose === "room"
-        ? await db.collection("mediaAssets")
-          .where("mediaPurpose", "==", purpose)
-          .where("status", "==", "manual_deletion_pending")
-          .orderBy(FieldPath.documentId())
-          .limit(RETENTION_BATCH_SIZE)
-          .get()
+        ? await manualQuery.get()
         : null;
+      if (manualPending && !manualPending.empty) {
+        manualCursor = manualPending.docs[manualPending.docs.length - 1];
+      }
 
       let legacyQuery = db.collection("mediaAssets")
         .where("mediaPurpose", "==", purpose)
