@@ -2810,7 +2810,12 @@ async function assertMediaExpiryNotReachedForManualDelete(
   const snapshots = await Promise.all(refs.map((ref) => transaction.get(ref)));
   for (const snapshot of snapshots) {
     if (!snapshot.exists) continue; // The owning media service reports the missing record.
-    const expiry = snapshot.data()?.retentionExpiresAt;
+    const asset = snapshot.data() ?? {};
+    if (["manual_deletion_pending", "expired_cleanup_in_progress", "manually_deleted", "self_destructed"]
+      .includes(String(asset.status))) {
+      throw new HttpsError("failed-precondition", "لم تعد نسخة الوسيط متاحة للحذف اليدوي.");
+    }
+    const expiry = asset.retentionExpiresAt;
     if (expiry instanceof Timestamp && expiry.toMillis() <= Date.now()) {
       throw new HttpsError("failed-precondition", "انتهت مدة الوسيط واختفى خيار الحذف اليدوي.");
     }
