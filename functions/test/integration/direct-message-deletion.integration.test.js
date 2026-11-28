@@ -100,6 +100,14 @@ test("member inbox is recent, unread-aware, and hides conversations when either 
 
   let chatId;
   try {
+    await assert.rejects(
+      () => sendDirectMessage.run(memberRequest(alice, {
+        recipientUid: bob,
+        text: "يجب اختيار وضع الاحتفاظ قبل أول رسالة",
+        clientMessageId: messageId + "-no-mode",
+      })),
+      (error) => error && error.code === "invalid-argument",
+    );
     const sent = await sendDirectMessage.run(memberRequest(alice, {
       recipientUid: bob,
       text: "رسالة اختبار صندوق الوارد",
