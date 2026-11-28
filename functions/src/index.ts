@@ -24,6 +24,7 @@ import { canViewMemberProfile, projectPublicMemberProfile, projectCoinVisibility
 import { validateMemberProfileUpdate } from "./member-profile-update";
 import { canChangeMemberSocialLinkVisibility, projectMemberSocialLinks, validateMemberSocialLinks } from "./member-social-links";
 import { validateDirectMessageInput } from "./direct-message";
+import { isChatRetentionMode, resolveChatRetentionMode } from "./chat-retention-policy";
 import { validateSafetyReportInput, validateSafetyAppealInput } from "./safety-cases";
 import { createDirectChatId } from "./direct-chat-id";
 import { encodeMemberMessagePageToken, validateMemberMessagePageRequest } from "./member-message-pagination";
@@ -50,7 +51,7 @@ import { validateOwnerChatReviewRequest, validateOwnerConversationPageRequest, e
 import { PRIVACY_POLICY_HASH, PRIVACY_POLICY_VERSION, validatePrivacyAcknowledgement } from "./privacy-acknowledgement";
 import { isStoreItemPurchasable, projectStoreCatalogItem, validateStoreCatalogItemInput } from "./store-catalog";
 import { calculateStorePurchaseBalance, isStoreEntitlementActive, isStorePurchasePriceCurrent, isStorePurchaseReplayCompatible, projectStoreEntitlementFeatures } from "./store-purchase";
-import { enforceChatMediaRetention, enforceProfileAlbumRetention, enforceStoryMediaRetention, enforceAvatarCoverRetention, enforceStickerMediaRetention, enforceChatTextRetention, enforceMediaOperationalAuditRetention, removeLateExpiredChatMediaDerivative } from "./retention";
+import { enforceChatMediaRetention, enforceProfileAlbumRetention, enforceStoryMediaRetention, enforceAvatarCoverRetention, enforceStickerMediaRetention, enforceChatTextRetention, enforceTemporaryChatRetention, enforceMediaOperationalAuditRetention, removeLateExpiredChatMediaDerivative } from "./retention";
 import { deleteMediaAssetForMessage, mediaBucket } from "./media";
 import { DEFAULT_ROOM_RENTAL_PLANS, validateRoomRentalPlans, roomRentalExpiry, calculateRoomRentalBalance, type RoomRentalPlan } from "./room-rental";
 import { normalizeRoomEventInput, nextRoomEventStatus } from "./room-events";
@@ -2645,7 +2646,7 @@ export const sendDirectMessage = onCall(async (request) => {
   } catch {
     throw new HttpsError("invalid-argument", "بيانات الرسالة غير صالحة أو تجاوزت الحد المسموح.");
   }
-  const { recipientUid, text: messageText, clientMessageId } = message;
+  const { recipientUid, text: messageText, clientMessageId, retentionMode: requestedRetentionMode } = message;
   if (senderUid === recipientUid) {
     throw new HttpsError("failed-precondition", "لا يمكنك مراسلة حسابك الشخصي.");
   }
@@ -2711,12 +2712,34 @@ export const sendDirectMessage = onCall(async (request) => {
         return { chatId, messageId, replayed: true };
       }
 
-      const createdAt = FieldValue.serverTimestamp();
+      const existingChatData = existingChat.data() ?? {};
+      const hasPriorMessage = typeof existingChatData.lastMessageId === "string";
+      let retentionMode;
+      try {
+        if (!existingChatData.retentionMode && !hasPriorMessage && !isChatRetentionMode(requestedRetentionMode)) {
+          throw new Error("FIRST_MESSAGE_RETENTION_MODE_REQUIRED");
+        }
+        retentionMode = resolveChatRetentionMode(
+          existingChatData.retentionMode,
+          requestedRetentionMode,
+        );
+      } catch {
+        throw new HttpsError("invalid-argument", "يجب على مرسل أول رسالة اختيار وضع الاحتفاظ للمحادثة.");
+      }
+      const createdAt = Timestamp.now();
+      const isFirstMessage = !hasPriorMessage;
+      const firstMessageAt = existingChatData.temporaryRetentionStartedAt instanceof Timestamp
+        ? existingChatData.temporaryRetentionStartedAt
+        : createdAt;
       transaction.set(chatRef, {
         participantUids: [firstUid, secondUid],
-        createdAt: existingChat.exists
-          ? existingChat.data()?.createdAt ?? createdAt
-          : createdAt,
+        createdAt: existingChat.exists ? existingChatData.createdAt ?? createdAt : createdAt,
+        retentionMode,
+        ...(isFirstMessage ? { firstMessageId: messageId } : {}),
+        ...(retentionMode === "temporary" && isFirstMessage ? {
+          temporaryRetentionStartedAt: firstMessageAt,
+          temporaryRetentionExpiresAt: Timestamp.fromMillis(firstMessageAt.toMillis() + 4 * 60 * 60 * 1000),
+        } : {}),
         lastMessageAt: createdAt,
         lastMessageId: messageId,
         lastMessageSenderUid: senderUid,
@@ -2799,7 +2822,14 @@ export const getDirectMessages = onCall(async (request) => {
     }
     throw new HttpsError("not-found", "المحادثة غير موجودة.");
   }
-  const participants = chat.data()?.participantUids;
+  const chatDataForRetention = chat.data() ?? {};
+  if (chatDataForRetention.retentionDeletionStatus === "deletion_pending" ||
+      (chatDataForRetention.retentionMode === "temporary" &&
+       chatDataForRetention.temporaryRetentionExpiresAt instanceof Timestamp &&
+       chatDataForRetention.temporaryRetentionExpiresAt.toMillis() <= Date.now())) {
+    throw new HttpsError("not-found", "انتهت مدة المحادثة المؤقتة.");
+  }
+  const participants = chatDataForRetention.participantUids;
   if (!Array.isArray(participants) || participants.length !== 2 ||
       participants.some((value) => typeof value !== "string") ||
       participants[0] === participants[1] || !participants.includes(uid)) {
@@ -2921,6 +2951,9 @@ export const getMyDirectChats = onCall(async (request) => {
     .get();
   const validChats = chatsSnapshot.docs.map((document) => {
     const data = document.data();
+    if (data.retentionDeletionStatus === "deletion_pending" ||
+        (data.retentionMode === "temporary" && data.temporaryRetentionExpiresAt instanceof Timestamp &&
+         data.temporaryRetentionExpiresAt.toMillis() <= Date.now())) return null;
     const participants = data.participantUids;
     if (!Array.isArray(participants) || participants.length !== 2 ||
         participants.some((value: unknown) => typeof value !== "string") ||
@@ -3014,6 +3047,11 @@ export const deleteDirectMessageForMe = onCall(async (request) => {
       throw new HttpsError("permission-denied", "لا تملك صلاحية إخفاء هذه الرسالة.");
     }
     const messageData = message.data() ?? {};
+    const hasMedia = (messageData.type !== undefined && messageData.type !== "text" && messageData.type !== "live_stream") ||
+      messageData.mediaId !== undefined || messageData.mediaIds !== undefined || messageData.attachments !== undefined;
+    if (messageData.senderUid !== uid || !hasMedia) {
+      throw new HttpsError("failed-precondition", "خيارات الحذف متاحة لوسائط الرسالة التي أرسلها العضو فقط؛ النصوص محمية.");
+    }
     const alreadyHidden = Array.isArray(messageData.deletedForUids) &&
       messageData.deletedForUids.includes(uid);
     if (!alreadyHidden) {
@@ -3070,17 +3108,20 @@ export const deleteDirectMessageForEveryone = onCall(async (request) => {
     }
 
     const data = message.data() ?? {};
-    const ownerSession = hasPlatformOwnerSession(
-      (request.auth?.token ?? {}) as Record<string, unknown>, undefined, uid,
-    );
-    if (data.senderUid !== uid && !ownerSession) {
-      throw new HttpsError("permission-denied", "يمكنك حذف رسائلك فقط.");
+    if (data.senderUid !== uid) {
+      throw new HttpsError("permission-denied", "يمكنك حذف وسائط رسائلك أنت فقط.");
     }
 
     const legacyMediaKeys = ["storagePath", "mediaPath", "mediaUrl", "downloadUrl", "attachments", "fileUrl"];
     const hasMediaReference = (data.type !== undefined && data.type !== "text" && data.type !== "live_stream") ||
       legacyMediaKeys.some((key) => data[key] !== undefined && data[key] !== null) ||
       data.mediaId !== undefined || data.mediaIds !== undefined;
+    if (!hasMediaReference) {
+      throw new HttpsError("failed-precondition", "النصوص محمية ولا يملك أي طرف صلاحية حذفها.");
+    }
+    if (!hasMediaReference) {
+      throw new HttpsError("failed-precondition", "نصوص الغرف محمية ولا يمكن حذفها يدوياً.");
+    }
     if (hasMediaReference) {
       const ids = new Set<string>();
       if (typeof data.mediaId === "string") ids.add(data.mediaId);
@@ -3236,7 +3277,13 @@ export const markDirectChatRead = onCall(async (request) => {
   const chatRef = db.collection("directChats").doc(chatId);
   const chat = await chatRef.get();
   if (!chat.exists) throw new HttpsError("not-found", "المحادثة غير موجودة.");
-  const participants = chat.data()?.participantUids;
+  const readChatData = chat.data() ?? {};
+  if (readChatData.retentionDeletionStatus === "deletion_pending" ||
+      (readChatData.retentionMode === "temporary" && readChatData.temporaryRetentionExpiresAt instanceof Timestamp &&
+       readChatData.temporaryRetentionExpiresAt.toMillis() <= Date.now())) {
+    throw new HttpsError("not-found", "انتهت مدة المحادثة المؤقتة.");
+  }
+  const participants = readChatData.participantUids;
   if (!Array.isArray(participants) || participants.length !== 2 ||
       !participants.includes(uid) ||
       participants.some((value) => typeof value !== "string") ||
@@ -5591,7 +5638,13 @@ export const deleteRoomMessageForMe = onCall(async (request) => {
     if (!room.exists || !membership.exists || !message.exists) {
       throw new HttpsError("not-found", "الرسالة أو عضوية الغرفة غير موجودة.");
     }
-    if (message.data()?.isDeleted === true) return;
+    const roomMessageData = message.data() ?? {};
+    const roomHasMedia = (roomMessageData.type !== undefined && roomMessageData.type !== "text" && roomMessageData.type !== "live_stream") ||
+      roomMessageData.mediaId !== undefined || roomMessageData.mediaIds !== undefined || roomMessageData.attachments !== undefined;
+    if (roomMessageData.senderUid !== uid || !roomHasMedia) {
+      throw new HttpsError("failed-precondition", "خيارات الحذف تخص وسائط رسائلك فقط؛ النصوص محمية.");
+    }
+    if (roomMessageData.isDeleted === true) return;
     transaction.update(messageRef, {
       deletedForUids: FieldValue.arrayUnion(uid),
       updatedAt: FieldValue.serverTimestamp(),
@@ -5630,13 +5683,7 @@ export const deleteRoomMessage = onCall(async (request) => {
       transaction.get(auditRef),
     ]);
     if (!room.exists) throw new HttpsError("not-found", "الغرفة غير موجودة.");
-    const ownerSession = hasPlatformOwnerSession(
-      (request.auth?.token ?? {}) as Record<string, unknown>, undefined, uid,
-    );
-    const permissions = moderator.data()?.permissions ?? {};
-    const canModerate = room.data()?.ownerUid === uid ||
-      permissions.manageMessages === true || ownerSession;
-    if (!membership.exists && !ownerSession) {
+    if (!membership.exists) {
       throw new HttpsError("permission-denied", "لا تملك صلاحية إدارة رسائل هذه الغرفة.");
     }
     if (!message.exists) {
@@ -5644,8 +5691,8 @@ export const deleteRoomMessage = onCall(async (request) => {
       throw new HttpsError("not-found", "الرسالة غير موجودة.");
     }
     const data = message.data() ?? {};
-    if (data.senderUid !== uid && !canModerate) {
-      throw new HttpsError("permission-denied", "يمكنك حذف رسائلك فقط ما لم تكن تملك صلاحية الإشراف.");
+    if (data.senderUid !== uid) {
+      throw new HttpsError("permission-denied", "يمكنك حذف وسائط رسائلك أنت فقط.");
     }
 
     const hasMediaReference = (data.type !== undefined && data.type !== "text" && data.type !== "live_stream") ||
@@ -7236,7 +7283,7 @@ export {
   getTimedAdCreativeUrl,
 } from "./media";
 
-export { enforceChatMediaRetention, enforceProfileAlbumRetention, enforceStoryMediaRetention, enforceAvatarCoverRetention, enforceStickerMediaRetention, enforceChatTextRetention, enforceMediaOperationalAuditRetention, removeLateExpiredChatMediaDerivative };
+export { enforceChatMediaRetention, enforceProfileAlbumRetention, enforceStoryMediaRetention, enforceAvatarCoverRetention, enforceStickerMediaRetention, enforceChatTextRetention, enforceTemporaryChatRetention, enforceMediaOperationalAuditRetention, removeLateExpiredChatMediaDerivative };
 
 
 const CAPACITY_MEDIA_SETTINGS = db.doc("platformSettings/capacityMediaManagement");
