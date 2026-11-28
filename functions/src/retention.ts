@@ -191,6 +191,18 @@ export async function runChatMediaRetentionSweep(
       const due = await dueQuery.get();
       if (!due.empty) dueCursor = due.docs[due.docs.length - 1];
 
+      // Sender "delete for everyone" is an immediate access tombstone and
+      // must not wait for the original four-hour expiry. Query it separately
+      // so the first worker cycle performs physical destruction.
+      const manualPending = purpose === "chat" || purpose === "room"
+        ? await db.collection("mediaAssets")
+          .where("mediaPurpose", "==", purpose)
+          .where("status", "==", "manual_deletion_pending")
+          .orderBy(FieldPath.documentId())
+          .limit(RETENTION_BATCH_SIZE)
+          .get()
+        : null;
+
       let legacyQuery = db.collection("mediaAssets")
         .where("mediaPurpose", "==", purpose)
         .where("status", "in", ACTIVE_MEDIA_STATES)
@@ -203,7 +215,7 @@ export async function runChatMediaRetentionSweep(
       if (legacy && !legacy.empty) legacyCursor = legacy.docs[legacy.docs.length - 1];
       const legacyDocs = legacy?.docs ?? [];
       const candidates = new Map<string, (typeof due.docs)[number]>();
-      for (const doc of [...due.docs, ...legacyDocs]) candidates.set(doc.id, doc);
+      for (const doc of [...due.docs, ...legacyDocs, ...(manualPending?.docs ?? [])]) candidates.set(doc.id, doc);
       if (candidates.size === 0) break;
 
       for (const assetDoc of candidates.values()) {
