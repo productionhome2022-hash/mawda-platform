@@ -993,6 +993,7 @@ export const sendChatImageAttachment = onCall(async (request) => {
         ...( !hasPriorMessage ? { firstMessageId: messageId } : {}),
         ...(retentionMode === "temporary" && !hasPriorMessage ? {
           temporaryRetentionStartedAt: firstMessageAt,
+          temporaryRetentionClockVersion: 1,
           temporaryRetentionExpiresAt: Timestamp.fromMillis(firstMessageAt.toMillis() + 4 * 60 * 60 * 1000),
         } : {}),
         lastMessageAt: sentAt,
