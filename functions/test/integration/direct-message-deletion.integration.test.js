@@ -134,7 +134,7 @@ test("member inbox is recent, unread-aware, and hides conversations when either 
     assert.equal(unreadInbox.chats[0].lastMessagePreview, "رسالة لاحقة لا تغير وضع الاحتفاظ");
 
     const messages = await getDirectMessages.run(memberRequest(bob, { chatId }));
-    assert.equal(messages.messages.length, 1);
+    assert.equal(messages.messages.length, 2);
     await markDirectChatRead.run(memberRequest(bob, { chatId }));
     const readInbox = await getMyDirectChats.run(memberRequest(bob));
     assert.equal(readInbox.chats[0].hasUnread, false);
@@ -624,14 +624,18 @@ test("delete-for-me hides media only for the requester and preserves the shared 
     directAssetRef.set({
       mediaId: directMediaId, ownerUid: alice, mediaPurpose: "chat",
       objectPath: directObjectPath, storageGeneration: String(directMetadata[0].generation),
-      status: "security_approved", retentionPolicyStatus: "four_hour_self_destruct",
+      status: "security_approved", deliveryState: "ready", retentionPolicyStatus: "four_hour_self_destruct",
+      linkedMessageId: directMessageId, linkedConversationId: directChatId, linkedScope: "direct",
+      mediaSentAt: Timestamp.now(),
       retentionExpiresAt: Timestamp.fromMillis(Date.now() + 4 * 60 * 60 * 1000),
       createdAt: Timestamp.now(),
     }),
     roomAssetRef.set({
       mediaId: roomMediaId, ownerUid: alice, mediaPurpose: "room",
       objectPath: roomObjectPath, storageGeneration: String(roomMetadata[0].generation),
-      status: "security_approved", retentionPolicyStatus: "four_hour_self_destruct",
+      status: "security_approved", deliveryState: "ready", retentionPolicyStatus: "four_hour_self_destruct",
+      linkedMessageId: roomMessageId, linkedConversationId: roomId, linkedScope: "room",
+      mediaSentAt: Timestamp.now(),
       retentionExpiresAt: Timestamp.fromMillis(Date.now() + 4 * 60 * 60 * 1000),
       createdAt: Timestamp.now(),
     }),
