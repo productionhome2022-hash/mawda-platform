@@ -102,14 +102,13 @@
 هذه الوثيقة جزء من مرجعية Mawdda التنفيذية. كل تعديل أو توضيح لاحق لسياسة احتفاظ مشتركة يجب أن ينعكس في المستودع الأساسي `productionhome2022-hash/mawda-platform` ومستودع المختبر `productionhome2022-hash/mawdda-5000-simulation-lab` على فرع التطوير نفسه، مع تطابق المحتوى وتسجيل SHA لكل نسخة. وجودها في مستودع المختبر توثيق ومرجعية فقط ولا يعني تشغيل المحاكاة أو تغييرها.
 
  
-## 10. RET-006 — No bilateral participant consent gate
+## 10. RET-006 — لا موافقة ثنائية ولا إشعار مستقل بسياسة الاحتفاظ
 
-The owner's binding clarification recorded on 2026-11-28 in `docs/governance/MAWDDA_16H_PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md`, Section 3, closes the bilateral-consent question:
+المرجع الملزم الحالي هو `docs/policies/RETENTION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md`:
 
-- No approval, consent, veto, or second-participant confirmation is required to apply the platform's retention policy.
-- The policy is applied according to the server-authoritative conversation mode and item expiry rules.
-- Both participants must receive notice of the applicable retention mode and rule.
-- This decision does not assign a new actor for selecting a mode; do not invent one.
-- Historical RET-004 wording that described bilateral consent as unresolved is superseded for current execution and must not be reopened as an outstanding consent decision.
-- This policy clarification does not authorize production deletion, schedule activation, deployment, or Firebase mutation.
-
+- لا تُشترط موافقة أو موافقة ثانية أو حق نقض من الطرف الآخر لتطبيق سياسة الاحتفاظ.
+- في المحادثة الثنائية، يحدد مرسل أول رسالة ناجحة وضع الاحتفاظ: مؤقتة أو عادية أو مهمة. يُحفظ الاختيار خادمياً ولا يغيّره المستقبل أو أي رسالة لاحقة.
+- لا يُرسل إشعار مستقل للطرفين يشرح وضع الاحتفاظ أو موعد الحذف أو قربه.
+- المحادثة المؤقتة تحذف بعد أربع ساعات من أول رسالة، لا من آخر نشاط، ولا يعاد ضبطها بالرسائل اللاحقة.
+- هذه الوثيقة متخصصة بوسائط المحادثات والغرف؛ تفاصيل اختيار وضع المحادثة وحذف النصوص مرجعها الوثيقة الحاكمة الموحدة.
+- لا تمنح هذه السياسة إذناً بالنشر أو تفعيل عامل حذف إنتاجي أو تعديل Firebase/Storage الإنتاجي.
