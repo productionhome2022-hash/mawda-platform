@@ -646,17 +646,77 @@ export async function runChatTextRetentionSweep(): Promise<{ messages: number; f
  * after the first server-recorded message. Message activity never moves expiry.
  * Active legal holds fail closed and defer the whole conversation.
  */
+/**
+ * One-time, cursor-persisted migration for legacy temporary chats that predate
+ * immutable first-message timestamps. It derives the clock only from the
+ * earliest server-created message; it never substitutes chat creation/last activity.
+ */
+async function backfillLegacyTemporaryChatClocks(): Promise<number> {
+  const db = getFirestore();
+  const controlRef = db.collection("chatRetentionControl").doc("temporary-first-message-clock-v1");
+  const control = await controlRef.get();
+  if (control.data()?.completed === true) return 0;
+  const cursorId = typeof control.data()?.cursorChatId === "string"
+    ? control.data()!.cursorChatId as string
+    : null;
+  let query = db.collection("directChats")
+    .where("retentionMode", "==", "temporary")
+    .orderBy(FieldPath.documentId())
+    .limit(RETENTION_BATCH_SIZE);
+  if (cursorId) query = query.startAfter(cursorId);
+  const page = await query.get();
+  let failures = 0;
+  for (const chat of page.docs) {
+    const data = chat.data();
+    if (data.temporaryRetentionStartedAt instanceof Timestamp &&
+        data.temporaryRetentionExpiresAt instanceof Timestamp) continue;
+    const firstMessagePage = await chat.ref.collection("messages")
+      .orderBy("createdAt", "asc")
+      .orderBy(FieldPath.documentId(), "asc")
+      .limit(1)
+      .get();
+    const firstMessage = firstMessagePage.docs[0]?.data();
+    if (!(firstMessage?.createdAt instanceof Timestamp)) {
+      // No trustworthy first-message timestamp: fail closed and leave the
+      // conversation untouched for explicit data repair rather than guessing.
+      await chat.ref.set({
+        retentionMigrationStatus: "first_message_clock_unavailable",
+        retentionMigrationCheckedAt: FieldValue.serverTimestamp(),
+      }, { merge: true });
+      failures += 1;
+      continue;
+    }
+    const firstMessageAt = firstMessage.createdAt as Timestamp;
+    await chat.ref.set({
+      temporaryRetentionStartedAt: firstMessageAt,
+      temporaryRetentionExpiresAt: Timestamp.fromMillis(firstMessageAt.toMillis() + TEMPORARY_CHAT_RETENTION_MS),
+      temporaryRetentionClockVersion: 1,
+      retentionMigrationStatus: "first_message_clock_backfilled",
+      retentionMigrationCheckedAt: FieldValue.serverTimestamp(),
+      updatedAt: FieldValue.serverTimestamp(),
+    }, { merge: true });
+  }
+  await controlRef.set({
+    cursorChatId: page.empty ? FieldValue.delete() : page.docs[page.docs.length - 1].id,
+    completed: page.size < RETENTION_BATCH_SIZE,
+    processedAt: FieldValue.serverTimestamp(),
+    failures: FieldValue.increment(failures),
+    updatedAt: FieldValue.serverTimestamp(),
+  }, { merge: true });
+  return failures;
+}
+
 export async function runTemporaryChatRetentionSweep(): Promise<{
   chats: number; messages: number; notifications: number; mediaAssets: number; failures: number;
 }> {
   const db = getFirestore();
   const now = Date.now();
   const dueAt = Timestamp.fromMillis(now);
+  let failures = await backfillLegacyTemporaryChatClocks();
   let chats = 0;
   let messages = 0;
   let notifications = 0;
   let mediaAssets = 0;
-  let failures = 0;
   let cursor: FirebaseFirestore.QueryDocumentSnapshot | undefined;
 
   while (true) {
