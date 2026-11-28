@@ -23,11 +23,13 @@ class ChatAudioComposerButton extends StatefulWidget {
     required this.maxDurationSeconds,
     this.recipientUid,
     this.roomId,
+    this.onRequestRetentionMode,
   }) : assert(scope == 'direct' || scope == 'room');
 
   final String scope;
   final String? recipientUid;
   final String? roomId;
+  final Future<String?> Function()? onRequestRetentionMode;
   final Future<void> Function() onSent;
   final ValueChanged<bool> onBusyChanged;
   final ValueChanged<String> onError;
@@ -118,6 +120,10 @@ class _ChatAudioComposerButtonState extends State<ChatAudioComposerButton> {
       if (pcmBytes.lengthInBytes > _maxPcmBytes) {
         throw const FormatException('تجاوز التسجيل الحد الأقصى المسموح به.');
       }
+      final retentionMode = widget.scope == "direct"
+          ? await widget.onRequestRetentionMode?.call()
+          : null;
+      if (widget.scope == "direct" && retentionMode == null) return;
       _setBusy(true);
       final wav = encodePcm16MonoToWav(pcmBytes, sampleRate: 16000);
       final file = XFile.fromData(
@@ -133,6 +139,7 @@ class _ChatAudioComposerButtonState extends State<ChatAudioComposerButton> {
         clientMessageId: const Uuid().v4(),
         recipientUid: widget.recipientUid,
         roomId: widget.roomId,
+        retentionMode: retentionMode,
       );
       await widget.onSent();
     } catch (error) {
