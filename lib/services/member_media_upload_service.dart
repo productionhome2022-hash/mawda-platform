@@ -324,6 +324,7 @@ class MemberMediaUploadService {
     required String clientMessageId,
     String? recipientUid,
     String? roomId,
+    String? retentionMode,
     String caption = '',
   }) async {
     if (scope != 'direct' && scope != 'room') throw ArgumentError.value(scope, 'scope');
@@ -338,6 +339,7 @@ class MemberMediaUploadService {
       'mediaId': mediaId,
       'clientMessageId': clientMessageId,
       'caption': caption,
+      if (retentionMode != null) 'retentionMode': retentionMode,
       if (recipientUid != null) 'recipientUid': recipientUid,
       if (roomId != null) 'roomId': roomId,
     });
@@ -464,6 +466,7 @@ class MemberMediaUploadService {
     required String clientMessageId,
     String? recipientUid,
     String? roomId,
+    String? retentionMode,
     String caption = '',
   }) async {
     if (scope != 'direct' && scope != 'room') {
@@ -480,6 +483,7 @@ class MemberMediaUploadService {
       'mediaId': mediaId,
       'clientMessageId': clientMessageId,
       'caption': caption,
+      if (retentionMode != null) 'retentionMode': retentionMode,
       if (recipientUid != null) 'recipientUid': recipientUid,
       if (roomId != null) 'roomId': roomId,
     });
