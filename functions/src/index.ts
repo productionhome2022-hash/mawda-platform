@@ -3254,6 +3254,9 @@ export const deleteDirectMessageForEveryone = onCall(async (request) => {
     }
 
     const data = message.data() ?? {};
+    if (data.mediaDeletionStatus === "completed" && priorAudit.exists) {
+      return { kind: "replay" as const };
+    }
     if (data.senderUid !== uid) {
       throw new HttpsError("permission-denied", "يمكنك حذف وسائط رسائلك أنت فقط.");
     }
@@ -3282,8 +3285,8 @@ export const deleteDirectMessageForEveryone = onCall(async (request) => {
       if (ids.size === 0 || ids.size > 10) {
         throw new HttpsError("failed-precondition", "لا يحتوي سجل الوسائط على معرفات أصول موثوقة كافية للحذف الآمن.");
       }
-      await assertMediaExpiryNotReachedForManualDelete(transaction, [...ids]);
-      if (data.deletionPending !== true) {
+      if (data.mediaDeletionPending !== true) {
+        await assertMediaExpiryNotReachedForManualDelete(transaction, [...ids]);
         const notificationRefs = participants.map((participant) =>
           db.collection("users").doc(String(participant))
             .collection("notifications").doc(messageId),
@@ -3292,9 +3295,9 @@ export const deleteDirectMessageForEveryone = onCall(async (request) => {
           notificationRefs.map((ref) => transaction.get(ref)),
         );
         transaction.update(messageRef, {
-          deletionPending: true,
-          deletionRequestedByUid: uid,
-          deletionRequestedAt: FieldValue.serverTimestamp(),
+          mediaDeletionPending: true,
+          mediaDeletionRequestedByUid: uid,
+          mediaDeletionRequestedAt: FieldValue.serverTimestamp(),
           updatedAt: FieldValue.serverTimestamp(),
         });
         transaction.update(chatRef, {
@@ -3371,17 +3374,30 @@ export const deleteDirectMessageForEveryone = onCall(async (request) => {
     if (!message.exists) return;
     const chatData = chat.data() ?? {};
     const participants = Array.isArray(chatData.participantUids) ? chatData.participantUids : [];
-    if (!participants.includes(uid) || message.data()?.deletionPending !== true) {
+    const currentMessage = message.data() ?? {};
+    if (!participants.includes(uid) || currentMessage.mediaDeletionPending !== true) {
       throw new HttpsError("failed-precondition", "تغيرت حالة المحادثة أثناء حذف الوسائط.");
     }
-    const notificationRefs = participants.map((participant) =>
-      db.collection("users").doc(String(participant)).collection("notifications").doc(messageId),
-    );
-    const notifications = await Promise.all(notificationRefs.map((ref) => transaction.get(ref)));
-    transaction.delete(messageRef);
-    notifications.forEach((snapshot, index) => {
-      if (snapshot.exists) transaction.delete(notificationRefs[index]);
-    });
+    const caption = typeof currentMessage.text === "string" ? currentMessage.text : "";
+    if (caption.trim().length > 0) {
+      transaction.update(messageRef, {
+        type: "text",
+        mediaId: FieldValue.delete(),
+        mediaIds: FieldValue.delete(),
+        attachments: FieldValue.delete(),
+        mediaCategory: FieldValue.delete(),
+        contentType: FieldValue.delete(),
+        mediaContentType: FieldValue.delete(),
+        mediaName: FieldValue.delete(),
+        attachmentStatus: FieldValue.delete(),
+        mediaDeletionPending: false,
+        mediaDeletionStatus: "completed",
+        mediaDeletionCompletedAt: FieldValue.serverTimestamp(),
+        updatedAt: FieldValue.serverTimestamp(),
+      });
+    } else {
+      transaction.delete(messageRef);
+    }
     if (!priorAudit.exists) {
       transaction.create(auditRef, {
         chatId, messageId, actorUid: uid, senderUid: message.data()?.senderUid ?? null,
@@ -5909,12 +5925,12 @@ export const deleteRoomMessage = onCall(async (request) => {
       if (ids.size === 0 || ids.size > 10) {
         throw new HttpsError("failed-precondition", "لا يحتوي سجل الوسائط على معرفات أصول موثوقة كافية للحذف الآمن.");
       }
-      await assertMediaExpiryNotReachedForManualDelete(transaction, [...ids]);
-      if (data.deletionPending !== true) {
+      if (data.mediaDeletionPending !== true) {
+        await assertMediaExpiryNotReachedForManualDelete(transaction, [...ids]);
         transaction.update(messageRef, {
-          deletionPending: true,
-          deletionRequestedByUid: uid,
-          deletionRequestedAt: FieldValue.serverTimestamp(),
+          mediaDeletionPending: true,
+          mediaDeletionRequestedByUid: uid,
+          mediaDeletionRequestedAt: FieldValue.serverTimestamp(),
           updatedAt: FieldValue.serverTimestamp(),
         });
       }
@@ -5961,10 +5977,29 @@ export const deleteRoomMessage = onCall(async (request) => {
       transaction.get(roomRef), transaction.get(messageRef), transaction.get(auditRef),
     ]);
     if (!message.exists) return;
-    if (!room.exists || message.data()?.deletionPending !== true) {
+    const currentMessage = message.data() ?? {};
+    if (!room.exists || currentMessage.mediaDeletionPending !== true) {
       throw new HttpsError("failed-precondition", "تغيرت حالة الغرفة أثناء حذف الوسائط.");
     }
-    transaction.delete(messageRef);
+    const caption = typeof currentMessage.content === "string" ? currentMessage.content : "";
+    if (caption.trim().length > 0) {
+      transaction.update(messageRef, {
+        type: "text",
+        mediaId: FieldValue.delete(),
+        mediaIds: FieldValue.delete(),
+        attachments: FieldValue.delete(),
+        mediaCategory: FieldValue.delete(),
+        contentType: FieldValue.delete(),
+        mediaName: FieldValue.delete(),
+        attachmentStatus: FieldValue.delete(),
+        mediaDeletionPending: false,
+        mediaDeletionStatus: "completed",
+        mediaDeletionCompletedAt: FieldValue.serverTimestamp(),
+        updatedAt: FieldValue.serverTimestamp(),
+      });
+    } else {
+      transaction.delete(messageRef);
+    }
     if (!priorAudit.exists) {
       transaction.create(auditRef, {
         roomId, actorUid: uid, messageId,
