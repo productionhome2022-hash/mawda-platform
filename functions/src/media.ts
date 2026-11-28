@@ -982,10 +982,10 @@ export const sendChatImageAttachment = onCall(async (request) => {
       } catch {
         throw new HttpsError("invalid-argument", "يجب على مرسل أول رسالة اختيار وضع الاحتفاظ للمحادثة.");
       }
+      const sentAt = Timestamp.now();
       const firstMessageAt = chatData.temporaryRetentionStartedAt instanceof Timestamp
         ? chatData.temporaryRetentionStartedAt
-        : Timestamp.now();
-      const sentAt = Timestamp.now();
+        : sentAt;
       tx.set(chatRef, {
         participantUids: [senderUid, recipientUid].sort(),
         createdAt: chat.exists ? chatData.createdAt ?? sentAt : sentAt,
