@@ -2429,14 +2429,42 @@ export const sendStickerMessage = onCall(async (request) => {
         }
         throw new HttpsError("already-exists", "معرف الرسالة مستخدم.");
       }
+      const chatData = chat.data() ?? {};
+      if (["deletion_pending", "legal_hold_blocked"].includes(String(chatData.retentionDeletionStatus)) ||
+          (chatData.retentionMode === "temporary" &&
+           (!(chatData.temporaryRetentionExpiresAt instanceof Timestamp) ||
+            chatData.temporaryRetentionExpiresAt.toMillis() <= Date.now()))) {
+        throw new HttpsError("failed-precondition", "انتهت مدة المحادثة المؤقتة ولا يمكن إرسال ملصق جديد.");
+      }
+      const hasPriorMessage = typeof chatData.lastMessageId === "string";
+      let retentionMode;
+      try {
+        if (!chatData.retentionMode && !hasPriorMessage && !isChatRetentionMode(input.retentionMode)) {
+          throw new Error("FIRST_MESSAGE_RETENTION_MODE_REQUIRED");
+        }
+        retentionMode = resolveChatRetentionMode(chatData.retentionMode, input.retentionMode);
+      } catch {
+        throw new HttpsError("invalid-argument", "يجب على مرسل أول رسالة اختيار وضع الاحتفاظ للمحادثة.");
+      }
+      const sentAt = Timestamp.now();
+      const firstMessageAt = chatData.temporaryRetentionStartedAt instanceof Timestamp
+        ? chatData.temporaryRetentionStartedAt : sentAt;
       tx.set(chatRef, {
         participantUids: [senderUid, recipientUid].sort(),
-        createdAt: chat.exists ? chat.data()?.createdAt ?? now : now,
-        lastMessageAt: now, lastMessageSenderUid: senderUid, lastMessagePreview: "ملصق",
+        createdAt: chat.exists ? chatData.createdAt ?? sentAt : sentAt,
+        retentionMode,
+        ...(!hasPriorMessage ? { firstMessageId: messageId } : {}),
+        ...(retentionMode === "temporary" && !hasPriorMessage ? {
+          temporaryRetentionStartedAt: firstMessageAt,
+          temporaryRetentionClockVersion: 1,
+          temporaryRetentionExpiresAt: Timestamp.fromMillis(firstMessageAt.toMillis() + 4 * 60 * 60 * 1000),
+        } : {}),
+        lastMessageAt: sentAt, lastMessageId: messageId,
+        lastMessageSenderUid: senderUid, lastMessagePreview: "ملصق",
       }, { merge: true });
       tx.create(messageRef, { messageId, chatId, senderUid, recipientUid, type: "sticker",
         mediaId: sticker.assetId, stickerPackId: input.packId, stickerId: input.stickerId,
-        attachmentStatus: "ready", isDeleted: false, createdAt: now });
+        attachmentStatus: "ready", isDeleted: false, createdAt: sentAt });
       tx.create(notificationRef, {
         notificationId: messageId, type: "direct_message", senderUid, chatId, messageId,
         title: "ملصق جديد", body: "لديك ملصق جديد في محادثة مودة.",

@@ -65,8 +65,16 @@ test("published sticker lifecycle supports catalog, direct send, idempotent repl
 
     const sendInput = {
       scope: "direct", targetId: recipientUid, packId, stickerId,
-      clientMessageId: `sticker_msg_${tag}`,
+      clientMessageId: `sticker_msg_${tag}`, retentionMode: "temporary",
     };
+    const { retentionMode: _mode, ...missingModeInput } = sendInput;
+    await assert.rejects(
+      () => sendStickerMessage.run(memberRequest(senderUid, missingModeInput)),
+      (error) => error && error.code === "invalid-argument",
+    );
+    const chatsBeforeFirstSend = await db.collection("directChats")
+      .where("participantUids", "array-contains", senderUid).get();
+    assert.equal(chatsBeforeFirstSend.empty, true);
     const first = await sendStickerMessage.run(memberRequest(senderUid, sendInput));
     assert.equal(first.replayed, false);
     const replay = await sendStickerMessage.run(memberRequest(senderUid, sendInput));
@@ -76,6 +84,12 @@ test("published sticker lifecycle supports catalog, direct send, idempotent repl
       .collection("messages").doc(first.messageId).get();
     assert.equal(message.data().type, "sticker");
     assert.equal(message.data().mediaId, assetId);
+    const chatData = (await db.collection("directChats").doc(chatId).get()).data();
+    assert.equal(chatData.retentionMode, "temporary");
+    assert.equal(chatData.firstMessageId, first.messageId);
+    assert.ok(chatData.temporaryRetentionStartedAt instanceof Timestamp);
+    assert.equal(chatData.temporaryRetentionExpiresAt.toMillis() -
+      chatData.temporaryRetentionStartedAt.toMillis(), 4 * 60 * 60 * 1000);
 
     await assetRef.update({ retentionExpiresAt: Timestamp.fromMillis(Date.now() - 1) });
     const afterExpiry = await getStickerCatalog.run(memberRequest(senderUid));

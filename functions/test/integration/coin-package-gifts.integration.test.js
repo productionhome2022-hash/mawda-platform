@@ -1,7 +1,8 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const { getAuth } = require("firebase-admin/auth");
-const { getFirestore } = require("firebase-admin/firestore");
+const { getFirestore, Timestamp } = require("firebase-admin/firestore");
+const { createDirectChatId } = require("../../lib/direct-chat-id");
 const {
   createCoinPurchaseRequest,
   getMyCoinPurchaseRequests,
@@ -81,6 +82,23 @@ test("fixed coin-package gifting verifies recipient, freezes terms and atomicall
 
     const historyBeforeApproval = await getMyCoinPurchaseRequests.run(member);
     assert.equal(historyBeforeApproval.requests[0].giftRecipientUid, recipientUid);
+
+    chatId = createDirectChatId(ownerUid, senderUid);
+    const chatRef = db.collection("directChats").doc(chatId);
+    const firstMessageId = `member_first_${tag}`;
+    const firstMessageAt = Timestamp.now();
+    await chatRef.set({
+      participantUids: [ownerUid, senderUid].sort(),
+      retentionMode: "normal",
+      firstMessageId,
+      lastMessageId: firstMessageId,
+      lastMessageAt: firstMessageAt,
+      lastMessageSenderUid: senderUid,
+    });
+    await chatRef.collection("messages").doc(firstMessageId).set({
+      messageId: firstMessageId, senderUid, recipientUid: ownerUid,
+      text: "أرغب في إتمام طلب شراء الكوينز", type: "text", createdAt: firstMessageAt,
+    });
 
     await assert.rejects(
       () => setCoinPurchasePaymentInstructions.run(ownerRequest(ownerUid, {

@@ -138,6 +138,26 @@ export { getMyBiometricVerificationStatus, getBiometricVerificationPhrase, start
 initializeApp();
 
 const db = getFirestore();
+
+function assertDirectChatRetentionReadyForSystemMessage(chatData: Record<string, unknown>): void {
+  if (["deletion_pending", "legal_hold_blocked"].includes(String(chatData.retentionDeletionStatus))) {
+    throw new HttpsError("failed-precondition", "المحادثة محجوبة بسبب دورة الاحتفاظ أو الحجز القانوني.");
+  }
+  const mode = chatData.retentionMode;
+  if (mode !== undefined && mode !== null && !isChatRetentionMode(mode)) {
+    throw new HttpsError("failed-precondition", "وضع الاحتفاظ المسجل للمحادثة غير صالح.");
+  }
+  if (mode === "temporary") {
+    const expiry = chatData.temporaryRetentionExpiresAt;
+    if (!(expiry instanceof Timestamp) || expiry.toMillis() <= Date.now()) {
+      throw new HttpsError("failed-precondition", "انتهت مدة المحادثة المؤقتة.");
+    }
+  }
+  if (!isChatRetentionMode(mode) && typeof chatData.lastMessageId !== "string") {
+    throw new HttpsError("failed-precondition", "يجب أن يرسل أحد طرفي المحادثة رسالته الأولى ويحدد وضع الاحتفاظ قبل الرسائل الإدارية.");
+  }
+}
+
 const GROUP_CALL_PRICING_SETTINGS = db.doc("platformSettings/groupCallPricing");
 const CALL_USAGE_POLICY = db.doc("platformSettings/callUsagePolicy");
 const FEATURED_AD_REWARD_POLICY_SETTINGS = db.doc("platformSettings/featuredAdRewardPolicy");
@@ -2524,14 +2544,7 @@ export const sendOwnerLiveStream = onCall(async (request) => {
       const chat = await transaction.get(chatRef);
       if (!chat.exists) throw new HttpsError("not-found", "المحادثة الثنائية غير موجودة.");
       const chatData = chat.data() ?? {};
-      if (["deletion_pending", "legal_hold_blocked"].includes(String(chatData.retentionDeletionStatus)) ||
-          (chatData.retentionMode === "temporary" && chatData.temporaryRetentionExpiresAt instanceof Timestamp &&
-           chatData.temporaryRetentionExpiresAt.toMillis() <= Date.now())) {
-        throw new HttpsError("failed-precondition", "انتهت مدة المحادثة المؤقتة ولا يمكن إضافة رسالة جديدة.");
-      }
-      if (!chatData.retentionMode && typeof chatData.lastMessageId !== "string") {
-        throw new HttpsError("failed-precondition", "يجب أن يختار مرسل أول رسالة وضع الاحتفاظ قبل إرسال رسائل المنصة.");
-      }
+      assertDirectChatRetentionReadyForSystemMessage(chatData);
       const participants = chatData.participantUids;
       if (!Array.isArray(participants) || participants.length !== 2 ||
           participants.some((uid) => typeof uid !== "string") ||
@@ -3555,6 +3568,7 @@ export const sendOwnerDirectChatMessage = onCall(async (request) => {
         [...freshParticipants].sort().join("|") !== [...participantUids].sort().join("|")) {
       throw new HttpsError("failed-precondition", "تغيرت أطراف المحادثة؛ أعد تحميلها قبل المشاركة.");
     }
+    assertDirectChatRetentionReadyForSystemMessage(freshChat.data() ?? {});
     if (existingMessage.exists) {
       const prior = existingMessage.data() ?? {};
       if (prior.senderUid !== actorUid || prior.text !== input.text ||
@@ -3723,6 +3737,7 @@ export const announceOwnerDirectChatReview = onCall(async (request) => {
         [...freshParticipants].sort().join("|") !== [...participantUids].sort().join("|")) {
       throw new HttpsError("failed-precondition", "تغيرت أطراف المحادثة؛ أعد تحميلها قبل الإعلان.");
     }
+    assertDirectChatRetentionReadyForSystemMessage(freshChat.data() ?? {});
 
     if (existingMessage.exists) {
       const prior = existingMessage.data() ?? {};
@@ -8262,12 +8277,15 @@ export const setCoinPurchasePaymentInstructions = onCall(async (request) => {
     const [chatSnapshot, existingMessage] = await Promise.all([
       transaction.get(chatRef), transaction.get(messageRef),
     ]);
-    if (chatSnapshot.exists) {
-      const participants = chatSnapshot.data()?.participantUids;
-      if (!Array.isArray(participants) || !participants.includes(actorUid) || !participants.includes(requesterUid)) {
-        throw new HttpsError("permission-denied", "تعذر ربط تعليمات الدفع بالمحادثة الثنائية.");
-      }
+    if (!chatSnapshot.exists) {
+      throw new HttpsError("failed-precondition", "يجب أن تبدأ المحادثة برسالة من أحد طرفيها قبل إرسال تعليمات الدفع الإدارية.");
     }
+    const chatData = chatSnapshot.data() ?? {};
+    const participants = chatData.participantUids;
+    if (!Array.isArray(participants) || !participants.includes(actorUid) || !participants.includes(requesterUid)) {
+      throw new HttpsError("permission-denied", "تعذر ربط تعليمات الدفع بالمحادثة الثنائية.");
+    }
+    assertDirectChatRetentionReadyForSystemMessage(chatData);
     const now = FieldValue.serverTimestamp();
     transaction.set(chatRef, {
       participantUids: [actorUid, requesterUid].sort(),

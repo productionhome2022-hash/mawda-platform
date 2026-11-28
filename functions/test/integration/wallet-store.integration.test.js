@@ -455,6 +455,9 @@ test("manual coin package request issues no coins until owner verifies external 
   const approvalAuditRef = db.collection("adminAuditLogs")
     .doc(`coin_purchase_approval_${uid}_${requestId}`);
   const settingsRef = db.doc("platformSettings/economyPricing");
+  const ownerUid = "manual-owner";
+  const chatId = createDirectChatId(ownerUid, uid);
+  const chatRef = db.collection("directChats").doc(chatId);
   await Promise.all([
     userRef.set({ coins: 40, profileCompleted: true, accountStatus: "active" }),
     settingsRef.set({
@@ -477,7 +480,22 @@ test("manual coin package request issues no coins until owner verifies external 
     assert.equal((await userRef.get()).data().coins, 40);
     assert.equal((await requestDoc.get()).data().status, "pending_owner_contact");
 
-    const instructionResult = await setCoinPurchasePaymentInstructions.run(ownerRequest("manual-owner", {
+    const firstMessageId = `member_first_${requestId}`;
+    const firstMessageAt = Timestamp.now();
+    await chatRef.set({
+      participantUids: [ownerUid, uid].sort(),
+      retentionMode: "normal",
+      firstMessageId,
+      lastMessageId: firstMessageId,
+      lastMessageAt: firstMessageAt,
+      lastMessageSenderUid: uid,
+    });
+    await chatRef.collection("messages").doc(firstMessageId).set({
+      messageId: firstMessageId, senderUid: uid, recipientUid: ownerUid,
+      text: "أرغب في معرفة تعليمات الدفع", type: "text", createdAt: firstMessageAt,
+    });
+
+    const instructionResult = await setCoinPurchasePaymentInstructions.run(ownerRequest(ownerUid, {
       requesterUid: uid, requestId, instructions: "يرجى التواصل مع المالك لإتمام التحويل البنكي",
       agreedCoins: 900, agreedPriceMinor: 500, currency: "EUR",
       expectedInstructionsVersion: 0,
@@ -571,6 +589,7 @@ test("manual coin package request issues no coins until owner verifies external 
       ledgerRef.delete().catch(() => undefined),
       approvalAuditRef.delete().catch(() => undefined),
       requestDoc.delete().catch(() => undefined),
+      db.recursiveDelete(chatRef).catch(() => undefined),
       userRef.delete().catch(() => undefined),
       settingsRef.delete().catch(() => undefined),
     ]);

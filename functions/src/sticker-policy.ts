@@ -104,6 +104,7 @@ export type StickerSendRequest = {
   packId: string;
   stickerId: string;
   clientMessageId: string;
+  retentionMode?: "temporary" | "normal" | "important";
 };
 
 const STICKER_IDENTIFIER = /^[A-Za-z0-9_-]{1,80}$/;
@@ -162,7 +163,7 @@ export function validateStickerSendRequest(value: unknown): StickerSendRequest {
     throw new Error("INVALID_STICKER_SEND_REQUEST");
   }
   const input = value as Record<string, unknown>;
-  const allowed = new Set(["scope", "targetId", "packId", "stickerId", "clientMessageId"]);
+  const allowed = new Set(["scope", "targetId", "packId", "stickerId", "clientMessageId", "retentionMode"]);
   if (Object.keys(input).some((key) => !allowed.has(key))) {
     throw new Error("UNSUPPORTED_STICKER_SEND_FIELDS");
   }
@@ -173,12 +174,18 @@ export function validateStickerSendRequest(value: unknown): StickerSendRequest {
   const clientMessageId = typeof input.clientMessageId === "string"
     ? input.clientMessageId.trim()
     : "";
+  const retentionMode = input.retentionMode;
+  if (retentionMode !== undefined && retentionMode !== "temporary" &&
+      retentionMode !== "normal" && retentionMode !== "important") {
+    throw new Error("INVALID_STICKER_RETENTION_MODE");
+  }
   if (scope !== "direct" && scope !== "room") throw new Error("INVALID_STICKER_SCOPE");
   if (!targetId || targetId.length > 128) throw new Error("INVALID_STICKER_TARGET");
   if (!STICKER_IDENTIFIER.test(packId)) throw new Error("INVALID_STICKER_PACK_ID");
   if (!STICKER_IDENTIFIER.test(stickerId)) throw new Error("INVALID_STICKER_ID");
   if (!STICKER_MESSAGE_ID.test(clientMessageId)) throw new Error("INVALID_STICKER_MESSAGE_ID");
-  return { scope, targetId, packId, stickerId, clientMessageId };
+  return { scope, targetId, packId, stickerId, clientMessageId,
+    ...(retentionMode === undefined ? {} : { retentionMode }) };
 }
 
 

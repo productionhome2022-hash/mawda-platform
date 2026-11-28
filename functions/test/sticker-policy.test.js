@@ -66,6 +66,14 @@ test("sticker send request accepts bounded identifiers and rejects client URLs",
     scope: "room", targetId: "room-1", packId: "starter",
     stickerId: "hello", clientMessageId: "sticker_msg_123",
   }).scope, "room");
+  assert.equal(validateStickerSendRequest({
+    scope: "direct", targetId: "peer-1", packId: "starter",
+    stickerId: "hello", clientMessageId: "sticker_msg_124", retentionMode: "temporary",
+  }).retentionMode, "temporary");
+  assert.throws(() => validateStickerSendRequest({
+    scope: "direct", targetId: "peer-1", packId: "starter",
+    stickerId: "hello", clientMessageId: "sticker_msg_125", retentionMode: "unlimited",
+  }), /INVALID_STICKER_RETENTION_MODE/);
   assert.throws(() => validateStickerSendRequest({
     scope: "direct", targetId: "chat", packId: "starter",
     stickerId: "hello", clientMessageId: "message_123",

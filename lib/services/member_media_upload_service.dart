@@ -684,15 +684,18 @@ class MemberMediaUploadService {
     required String packId,
     required String stickerId,
     required String clientMessageId,
+    String? retentionMode,
   }) async {
     if (scope != 'direct' && scope != 'room') throw ArgumentError.value(scope, 'scope');
-    final response = await _functions.httpsCallable('sendStickerMessage').call({
+    final payload = <String, dynamic>{
       'scope': scope,
       'targetId': targetId,
       'packId': packId,
       'stickerId': stickerId,
       'clientMessageId': clientMessageId,
-    });
+      if (retentionMode != null) 'retentionMode': retentionMode,
+    };
+    final response = await _functions.httpsCallable('sendStickerMessage').call(payload);
     return Map<String, dynamic>.from(response.data as Map);
   }
 
