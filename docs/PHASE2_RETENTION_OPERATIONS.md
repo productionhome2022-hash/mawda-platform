@@ -1,5 +1,8 @@
 # Mawda chat retention — implementation and infrastructure gate
 
+> **مرجع حاكم مُحدّث — 2026-11-28:** هذه الوثيقة تشغيلية/تاريخية وليست مصدر قرار المنتج. المرجع الملزم الحالي هو `docs/policies/RETENTION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md`. عند أي تعارض، تسود السياسة الحاكمة. العبارات التاريخية الواردة أدناه (بما فيها إعادة ضبط المؤقت بآخر نشاط أو إشعار الطرفين أو عدم تحديد صاحب اختيار الوضع) لا تمثل السياسة الحالية ولا يجوز استخدامها كمتطلبات تنفيذ.
+
+
 Status: mode-aware code and emulator coverage exist on the development branch; **no production worker is deployed or enabled**. This document is subordinate to the binding constitution, especially sections 19.1–19.3.
 
 ## Approved product policy (do not flatten into one universal text lifetime)
