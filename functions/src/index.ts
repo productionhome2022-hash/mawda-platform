@@ -3169,6 +3169,23 @@ export const deleteDirectMessageForMe = onCall(async (request) => {
     const alreadyHidden = Array.isArray(messageData.deletedForUids) &&
       messageData.deletedForUids.includes(uid);
     if (!alreadyHidden) {
+      const mediaIds = new Set<string>();
+      if (typeof messageData.mediaId === "string") mediaIds.add(messageData.mediaId);
+      if (Array.isArray(messageData.mediaIds)) {
+        for (const mediaId of messageData.mediaIds) if (typeof mediaId === "string") mediaIds.add(mediaId);
+      }
+      if (Array.isArray(messageData.attachments)) {
+        for (const attachment of messageData.attachments) {
+          if (attachment && typeof attachment === "object" &&
+              typeof (attachment as Record<string, unknown>).mediaId === "string") {
+            mediaIds.add((attachment as Record<string, unknown>).mediaId as string);
+          }
+        }
+      }
+      if (mediaIds.size === 0 || mediaIds.size > 10) {
+        throw new HttpsError("failed-precondition", "لا توجد مراجع وسائط صالحة للحذف.");
+      }
+      await assertMediaExpiryNotReachedForManualDelete(transaction, [...mediaIds]);
       transaction.update(messageRef, {
         deletedForUids: FieldValue.arrayUnion(uid),
         updatedAt: FieldValue.serverTimestamp(),
@@ -5781,6 +5798,23 @@ export const deleteRoomMessageForMe = onCall(async (request) => {
       throw new HttpsError("failed-precondition", "خيارات الحذف تخص وسائط رسائلك فقط؛ النصوص محمية.");
     }
     if (roomMessageData.isDeleted === true) return;
+    const mediaIds = new Set<string>();
+    if (typeof roomMessageData.mediaId === "string") mediaIds.add(roomMessageData.mediaId);
+    if (Array.isArray(roomMessageData.mediaIds)) {
+      for (const mediaId of roomMessageData.mediaIds) if (typeof mediaId === "string") mediaIds.add(mediaId);
+    }
+    if (Array.isArray(roomMessageData.attachments)) {
+      for (const attachment of roomMessageData.attachments) {
+        if (attachment && typeof attachment === "object" &&
+            typeof (attachment as Record<string, unknown>).mediaId === "string") {
+          mediaIds.add((attachment as Record<string, unknown>).mediaId as string);
+        }
+      }
+    }
+    if (mediaIds.size === 0 || mediaIds.size > 10) {
+      throw new HttpsError("failed-precondition", "لا توجد مراجع وسائط صالحة للحذف.");
+    }
+    await assertMediaExpiryNotReachedForManualDelete(transaction, [...mediaIds]);
     transaction.update(messageRef, {
       deletedForUids: FieldValue.arrayUnion(uid),
       updatedAt: FieldValue.serverTimestamp(),
