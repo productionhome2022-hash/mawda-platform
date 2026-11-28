@@ -1236,7 +1236,7 @@ async function issueChatMediaDeliveryUrl(
       customMetadata?.processing !== String(asset.processingPipelineVersion)) {
     throw new HttpsError("failed-precondition", "تعذر التحقق من النسخة الآمنة للمرفق.");
   }
-  const expiresAt = Date.now() + 2 * 60 * 1000;
+  const expiresAt = Math.min(Date.now() + 2 * 60 * 1000, asset.retentionExpiresAt.toMillis());
   const disposition = artifact.category === "document"
     ? "attachment; filename=mawadda-document.pdf" : "inline";
   const [url] = await file.getSignedUrl({
