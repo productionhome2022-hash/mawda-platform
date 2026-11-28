@@ -967,6 +967,11 @@ export const sendChatImageAttachment = onCall(async (request) => {
       }
       if (message.exists) throw new HttpsError("already-exists", "معرف الرسالة مستخدم.");
       const chatData = chat.data() ?? {};
+      if (chatData.retentionDeletionStatus === "deletion_pending" ||
+          (chatData.retentionMode === "temporary" && chatData.temporaryRetentionExpiresAt instanceof Timestamp &&
+           chatData.temporaryRetentionExpiresAt.toMillis() <= Date.now())) {
+        throw new HttpsError("failed-precondition", "انتهت مدة المحادثة المؤقتة ولا يمكن إرسال مرفقات جديدة.");
+      }
       const hasPriorMessage = typeof chatData.lastMessageId === "string";
       let retentionMode;
       try {
