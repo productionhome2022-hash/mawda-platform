@@ -153,3 +153,33 @@ This gap must not be marked closed until trusted mode assignment is resolved und
 ### Current disposition
 
 The expired-media access-denial path has code and successful integration evidence on the identified primary SHA. The sticker-pack fixed-page defect has been corrected and mirrored. The temporary full-conversation lifecycle and live-cloud/backup erasure proof remain open. GitHub Actions run `46171485843` (primary) and `46171434212` (lab) were still in progress at the time of this record. This addendum is evidence reconciliation, not Phase 2 closure. No retention worker was enabled, no production Firebase/Storage action occurred, and no 5,000-persona simulation was run.
+
+
+---
+
+## Current governing-policy implementation addendum — 2026-11-28
+
+This addendum supersedes the historical inactivity/notice/selector statements above. The authoritative product decisions are in `docs/policies/RETENTION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md`.
+
+### Binding behavior
+- Temporary direct-chat expiry is anchored to the server timestamp of the **first successful message**. It is not an inactivity timer and never resets when more messages arrive. The four-hour deadline is stored in `temporaryRetentionStartedAt` and `temporaryRetentionExpiresAt`.
+- The first sender supplies one of `temporary`, `normal`, or `important`; the server persists it once and later requests cannot change it. Direct text and direct attachment send paths both enforce this.
+- No standalone retention-mode notice is sent to either participant.
+- Neither sender nor recipient may manually delete text in direct chats or rooms. The direct and room delete callables now reject text deletion.
+- Sender-only manual deletion controls apply to media messages only. `delete for me` hides the sender's media message locally; `delete for everyone` tombstones the media asset and removes the media message from the conversation.
+- Media expiry is measured independently from each successful server-side message link (`mediaSentAt`) and remains four hours. Manual delete and expiry first revoke new delivery by moving the asset out of `security_approved`; physical Storage generation deletion is delegated to the scheduled retention worker.
+- The temporary-chat worker is scheduled every minute. It checks the immutable first-message deadline, removes participant notification documents and recursively deletes the conversation and its subcollections. It retains a content-free technical audit record. A legal hold on the chat, a message, or a linked media asset defers deletion fail-closed.
+- The chat/room media reconciliation worker is scheduled every five minutes. It retries pending object deletion and reconciles late derivatives/tombstones.
+
+### Source changes made on the development branch
+- `functions/src/chat-retention-policy.ts`: fixed first-message expiry helpers; removed the participant-facing retention notice helper.
+- `functions/src/direct-message.ts` and `functions/src/index.ts`: accept and persist the first sender's mode, reject sends after temporary expiry, hide expired/pending temporary chats from read/inbox paths, and reject manual text deletion.
+- `functions/src/media.ts`: direct attachment creation persists the first sender's mode; manual delete now immediately tombstones access and queues physical deletion rather than deleting Storage objects inline.
+- `functions/src/retention.ts`: added retryable full temporary-chat deletion and marks media access revoked before physical deletion; media cleanup cadence changed to five minutes.
+- Flutter direct-chat UI asks for the mode before the first text/media message and shows media deletion controls only for the sender's own media. Room UI no longer offers text deletion.
+- Added/updated unit and emulator integration coverage for fixed first-message expiry, mode immutability, protected text, queued media deletion, full temporary-chat deletion, and legal-hold deferral.
+
+### Verification status and explicit limitations
+These source edits have been committed to the development branch, but they are **not considered closed until GitHub Actions on the final exact SHA completes successfully**. This record does not claim a successful build or emulator run.
+The scheduled functions remain guarded by the existing explicit enablement/project allowlist. No production worker was enabled, no deployment or Firebase mutation was performed, and no 5,000-persona simulation was run.
+Signed URLs already issued before a deletion tombstone may remain usable until their own expiry; the current signed-URL architecture must be assessed separately before claiming instantaneous revocation of already-issued bearer URLs. The tombstone blocks new URL issuance and all new server-mediated delivery. Physical deletion of Storage generations is worker-driven. Bucket soft-delete/versioning, backup/PITR, replication and CDN/cache behavior remain separate infrastructure evidence gates; no claim of universal physical erasure is made without that evidence.
