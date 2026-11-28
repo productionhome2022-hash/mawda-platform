@@ -3016,7 +3016,12 @@ export const getDirectMessages = onCall(async (request) => {
           }
         }
       }
-      const availableMediaIds = [...allMediaIds].filter((mediaId) => !unavailableMediaIds.has(mediaId));
+      const mediaHiddenForRequester =
+        (Array.isArray(data.mediaDeletedForUids) && data.mediaDeletedForUids.includes(uid)) ||
+        data.mediaDeletionPending === true;
+      const availableMediaIds = mediaHiddenForRequester
+        ? []
+        : [...allMediaIds].filter((mediaId) => !unavailableMediaIds.has(mediaId));
       const hasMedia = (data.type !== undefined && data.type !== "text" && data.type !== "live_stream") ||
         allMediaIds.size > 0;
       const mediaExpired = hasMedia && availableMediaIds.length === 0;
@@ -3036,6 +3041,8 @@ export const getDirectMessages = onCall(async (request) => {
         mediaName: mediaExpired ? null : (typeof data.mediaName === "string" ? data.mediaName : null),
         deletionPending: data.deletionPending === true,
         deletedForRequester: Array.isArray(data.deletedForUids) && data.deletedForUids.includes(uid),
+        mediaDeletedForRequester: mediaHiddenForRequester,
+        mediaDeletedForRequester: mediaHiddenForRequester,
         senderLabel: data.isPlatformOwnerMessage === true
           ? (typeof data.senderLabel === "string" ? data.senderLabel : "إدارة منصة مودة")
           : null,
@@ -3174,8 +3181,8 @@ export const deleteDirectMessageForMe = onCall(async (request) => {
     if (messageData.senderUid !== uid || !hasMedia) {
       throw new HttpsError("failed-precondition", "خيارات الحذف متاحة لوسائط الرسالة التي أرسلها العضو فقط؛ النصوص محمية.");
     }
-    const alreadyHidden = Array.isArray(messageData.deletedForUids) &&
-      messageData.deletedForUids.includes(uid);
+    const alreadyHidden = Array.isArray(messageData.mediaDeletedForUids) &&
+      messageData.mediaDeletedForUids.includes(uid);
     if (!alreadyHidden) {
       const mediaIds = new Set<string>();
       if (typeof messageData.mediaId === "string") mediaIds.add(messageData.mediaId);
@@ -3195,7 +3202,7 @@ export const deleteDirectMessageForMe = onCall(async (request) => {
       }
       await assertMediaExpiryNotReachedForManualDelete(transaction, [...mediaIds]);
       transaction.update(messageRef, {
-        deletedForUids: FieldValue.arrayUnion(uid),
+        mediaDeletedForUids: FieldValue.arrayUnion(uid),
         updatedAt: FieldValue.serverTimestamp(),
       });
       transaction.update(chatRef, {
@@ -5741,7 +5748,12 @@ export const getRoomMessages = onCall(async (request) => {
           }
         }
       }
-      const availableMediaIds = [...allMediaIds].filter((mediaId) => !unavailableMediaIds.has(mediaId));
+      const mediaHiddenForRequester =
+        (Array.isArray(data.mediaDeletedForUids) && data.mediaDeletedForUids.includes(uid)) ||
+        data.mediaDeletionPending === true;
+      const availableMediaIds = mediaHiddenForRequester
+        ? []
+        : [...allMediaIds].filter((mediaId) => !unavailableMediaIds.has(mediaId));
       const hasMedia = (data.type !== undefined && data.type !== "text" && data.type !== "live_stream") ||
         allMediaIds.size > 0;
       const mediaExpired = hasMedia && availableMediaIds.length === 0;
@@ -5824,7 +5836,7 @@ export const deleteRoomMessageForMe = onCall(async (request) => {
     }
     await assertMediaExpiryNotReachedForManualDelete(transaction, [...mediaIds]);
     transaction.update(messageRef, {
-      deletedForUids: FieldValue.arrayUnion(uid),
+      mediaDeletedForUids: FieldValue.arrayUnion(uid),
       updatedAt: FieldValue.serverTimestamp(),
     });
     if (!audit.exists) {
