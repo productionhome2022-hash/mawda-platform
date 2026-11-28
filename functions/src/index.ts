@@ -2802,6 +2802,21 @@ export const sendDirectMessage = onCall(async (request) => {
  * Reading does not itself change receipts; markDirectChatRead is a separate,
  * explicit member action and is never called by owner-review endpoints.
  */
+async function assertMediaExpiryNotReachedForManualDelete(
+  transaction: FirebaseFirestore.Transaction,
+  mediaIds: string[],
+): Promise<void> {
+  const refs = mediaIds.map((mediaId) => db.collection("mediaAssets").doc(mediaId));
+  const snapshots = await Promise.all(refs.map((ref) => transaction.get(ref)));
+  for (const snapshot of snapshots) {
+    if (!snapshot.exists) continue; // The owning media service reports the missing record.
+    const expiry = snapshot.data()?.retentionExpiresAt;
+    if (expiry instanceof Timestamp && expiry.toMillis() <= Date.now()) {
+      throw new HttpsError("failed-precondition", "انتهت مدة الوسيط واختفى خيار الحذف اليدوي.");
+    }
+  }
+}
+
 async function collectUnavailableConversationMediaIds(
   messageDocs: FirebaseFirestore.QueryDocumentSnapshot[],
   conversationId: string,
@@ -3230,6 +3245,7 @@ export const deleteDirectMessageForEveryone = onCall(async (request) => {
       if (ids.size === 0 || ids.size > 10) {
         throw new HttpsError("failed-precondition", "لا يحتوي سجل الوسائط على معرفات أصول موثوقة كافية للحذف الآمن.");
       }
+      await assertMediaExpiryNotReachedForManualDelete(transaction, [...ids]);
       if (data.deletionPending !== true) {
         const notificationRefs = participants.map((participant) =>
           db.collection("users").doc(String(participant))
@@ -5834,6 +5850,7 @@ export const deleteRoomMessage = onCall(async (request) => {
       if (ids.size === 0 || ids.size > 10) {
         throw new HttpsError("failed-precondition", "لا يحتوي سجل الوسائط على معرفات أصول موثوقة كافية للحذف الآمن.");
       }
+      await assertMediaExpiryNotReachedForManualDelete(transaction, [...ids]);
       if (data.deletionPending !== true) {
         transaction.update(messageRef, {
           deletionPending: true,
