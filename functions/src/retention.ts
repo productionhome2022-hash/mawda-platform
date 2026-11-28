@@ -724,9 +724,12 @@ export async function runTemporaryChatRetentionSweep(): Promise<{
         }
 
         const assetRefs = [...mediaIds].map((id) => db.collection("mediaAssets").doc(id));
-        const assetSnapshots = assetRefs.length ? await db.getAll(...assetRefs) : [];
-        if (assetSnapshots.some((asset) => asset.exists && asset.data()?.legalHoldStatus === "active")) {
-          heldContentFound = true;
+        for (let offset = 0; offset < assetRefs.length; offset += 100) {
+          const snapshots = await db.getAll(...assetRefs.slice(offset, offset + 100));
+          if (snapshots.some((asset) => asset.exists && asset.data()?.legalHoldStatus === "active")) {
+            heldContentFound = true;
+            break;
+          }
         }
         if (heldContentFound) {
           await chatRef.update({
@@ -737,7 +740,9 @@ export async function runTemporaryChatRetentionSweep(): Promise<{
           continue;
         }
 
-        for (const assetSnapshot of assetSnapshots) {
+        for (let offset = 0; offset < assetRefs.length; offset += 100) {
+          const assetSnapshots = await db.getAll(...assetRefs.slice(offset, offset + 100));
+          for (const assetSnapshot of assetSnapshots) {
           if (!assetSnapshot.exists) continue;
           const asset = assetSnapshot.data() ?? {};
           if (!["chat", "room"].includes(String(asset.mediaPurpose))) continue;
@@ -749,6 +754,7 @@ export async function runTemporaryChatRetentionSweep(): Promise<{
             updatedAt: FieldValue.serverTimestamp(),
           });
           mediaAssets += 1;
+          }
         }
 
         for (const participantUid of prepared.participantUids) {
@@ -756,7 +762,7 @@ export async function runTemporaryChatRetentionSweep(): Promise<{
           let notificationCursor: FirebaseFirestore.QueryDocumentSnapshot | undefined;
           while (true) {
             let notificationQuery = notificationRef.where("chatId", "==", chatRef.id)
-              .orderBy(FieldPath.documentId()).limit(RETENTION_BATCH_SIZE);
+              .limit(RETENTION_BATCH_SIZE);
             if (notificationCursor) notificationQuery = notificationQuery.startAfter(notificationCursor);
             const notificationPage = await notificationQuery.get();
             if (notificationPage.empty) break;
