@@ -42,7 +42,7 @@ const {
   createMediaScanVerdictHandler,
 } = require("../../lib/media");
 
-const { createMemberStory, listMemberStories, placeMediaLegalHold, getRoomMessages } = require("../../lib/index");
+const { createMemberStory, listMemberStories, placeMediaLegalHold, getRoomMessages, getDirectMessages, deleteDirectMessageForEveryone } = require("../../lib/index");
 const { initializeApp, getApps } = require("firebase-admin/app");
 const { getFirestore, Timestamp } = require("firebase-admin/firestore");
 const { getStorage } = require("firebase-admin/storage");
@@ -1081,6 +1081,13 @@ test("expired chat media retention blocks issuing a fresh signed delivery URL", 
       data: { scope: "direct", chatId: sent.chatId, messageId, mediaId },
       auth: { uid: recipientUid, token: { firebase: { sign_in_provider: "password" } } },
     }),
+    (error) => error && error.code === "failed-precondition",
+  );
+  const senderAuth = { uid: senderUid, token: { firebase: { sign_in_provider: "password" } } };
+  const visibleMessages = await getDirectMessages.run({ data: { chatId: sent.chatId }, auth: senderAuth });
+  assert.equal(visibleMessages.messages.some((message) => message.messageId === messageId), false);
+  await assert.rejects(
+    () => deleteDirectMessageForEveryone.run({ data: { chatId: sent.chatId, messageId }, auth: senderAuth }),
     (error) => error && error.code === "failed-precondition",
   );
 });
