@@ -391,7 +391,7 @@ export async function runChatMediaRetentionSweep(
             const linkedMessage = await transaction.get(linkedMessageRef);
             if (linkedMessage.exists) {
               transaction.update(linkedMessageRef, {
-                deletionPending: true,
+                mediaDeletionPending: true,
                 attachmentStatus: "expired",
                 mediaAccessRevokedAt: FieldValue.serverTimestamp(),
                 updatedAt: FieldValue.serverTimestamp(),
