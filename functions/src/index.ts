@@ -2676,7 +2676,7 @@ export const sendDirectMessage = onCall(async (request) => {
       const sender = senderSnapshot.data() ?? {};
       const recipient = recipientSnapshot.data() ?? {};
       const currentChatData = existingChat.data() ?? {};
-      if (currentChatData.retentionDeletionStatus === "deletion_pending" ||
+      if (["deletion_pending", "legal_hold_blocked"].includes(String(currentChatData.retentionDeletionStatus)) ||
           (currentChatData.retentionMode === "temporary" &&
            currentChatData.temporaryRetentionExpiresAt instanceof Timestamp &&
            currentChatData.temporaryRetentionExpiresAt.toMillis() <= Date.now())) {
@@ -2830,7 +2830,7 @@ export const getDirectMessages = onCall(async (request) => {
     throw new HttpsError("not-found", "المحادثة غير موجودة.");
   }
   const chatDataForRetention = chat.data() ?? {};
-  if (chatDataForRetention.retentionDeletionStatus === "deletion_pending" ||
+  if (["deletion_pending", "legal_hold_blocked"].includes(String(chatDataForRetention.retentionDeletionStatus)) ||
       (chatDataForRetention.retentionMode === "temporary" &&
        chatDataForRetention.temporaryRetentionExpiresAt instanceof Timestamp &&
        chatDataForRetention.temporaryRetentionExpiresAt.toMillis() <= Date.now())) {
@@ -2960,7 +2960,7 @@ export const getMyDirectChats = onCall(async (request) => {
     .get();
   const validChats = chatsSnapshot.docs.map((document) => {
     const data = document.data();
-    if (data.retentionDeletionStatus === "deletion_pending" ||
+    if (["deletion_pending", "legal_hold_blocked"].includes(String(data.retentionDeletionStatus)) ||
         (data.retentionMode === "temporary" && data.temporaryRetentionExpiresAt instanceof Timestamp &&
          data.temporaryRetentionExpiresAt.toMillis() <= Date.now())) return null;
     const participants = data.participantUids;
@@ -3287,7 +3287,7 @@ export const markDirectChatRead = onCall(async (request) => {
   const chat = await chatRef.get();
   if (!chat.exists) throw new HttpsError("not-found", "المحادثة غير موجودة.");
   const readChatData = chat.data() ?? {};
-  if (readChatData.retentionDeletionStatus === "deletion_pending" ||
+  if (["deletion_pending", "legal_hold_blocked"].includes(String(readChatData.retentionDeletionStatus)) ||
       (readChatData.retentionMode === "temporary" && readChatData.temporaryRetentionExpiresAt instanceof Timestamp &&
        readChatData.temporaryRetentionExpiresAt.toMillis() <= Date.now())) {
     throw new HttpsError("not-found", "انتهت مدة المحادثة المؤقتة.");
