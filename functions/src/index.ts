@@ -2894,6 +2894,8 @@ export const getDirectMessages = onCall(async (request) => {
     chatId,
     peerUid: peer,
     peerLastReadAt,
+    retentionMode: chatData.retentionMode ?? null,
+    temporaryRetentionExpiresAt: chatData.temporaryRetentionExpiresAt instanceof Timestamp ? chatData.temporaryRetentionExpiresAt.toMillis() : null,
     messageDeletionRevision,
     latestMessagePageToken,
     pageDirection: pageRequest.direction,
