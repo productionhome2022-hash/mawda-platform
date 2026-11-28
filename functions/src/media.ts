@@ -1175,8 +1175,11 @@ async function issueChatMediaDeliveryUrl(
     message = msg.data();
   }
   const deletedForUids = Array.isArray(message?.deletedForUids) ? message.deletedForUids : [];
-  if (deletedForUids.includes(viewerUid)) {
-    throw new HttpsError("permission-denied", "حذفت هذا المرفق من محادثتك ولم يعد متاحاً لحسابك.");
+  const mediaDeletedForUids = Array.isArray(message?.mediaDeletedForUids)
+    ? message.mediaDeletedForUids : [];
+  if (deletedForUids.includes(viewerUid) || mediaDeletedForUids.includes(viewerUid) ||
+      message?.mediaDeletionPending === true) {
+    throw new HttpsError("permission-denied", "هذا الوسيط محذوف أو محجوب عن حسابك.");
   }
   if (!message || message.mediaId !== mediaId || message.attachmentStatus !== "ready" ||
       message.isDeleted === true || message.deletionPending === true) {
