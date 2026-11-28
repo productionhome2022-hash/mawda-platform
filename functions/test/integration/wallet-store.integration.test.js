@@ -680,7 +680,7 @@ test("owner live streams are scoped to owner direct chats or active rooms and ar
       () => deleteRoomMessage.run(ownerRequest(ownerUid, {
         roomId: publicRoomId, messageId: publicMessages.docs[0].id,
       })),
-      (error) => error && error.code === "failed-precondition",
+      (error) => error && error.code === "permission-denied",
     );
     await publicMessages.docs[0].ref.delete();
     assert.equal((await publicRoomRef.collection("messages").doc(publicMessages.docs[0].id).get()).exists, false);
