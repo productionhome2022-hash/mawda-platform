@@ -54,6 +54,11 @@ const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { defa
  * Storage generation/known derivative. The tombstone is content-free and
  * retryable; active legal holds always block this path.
  */
+/**
+ * Immediately tombstones access to one message-linked media asset and queues
+ * physical generation deletion for the first scheduled retention-worker cycle.
+ * The worker is the only path that performs Storage destruction.
+ */
 export async function deleteMediaAssetForMessage(
   mediaId: string,
   expectedOwnerUid: string,
@@ -63,161 +68,36 @@ export async function deleteMediaAssetForMessage(
     throw new HttpsError("invalid-argument", "معرف الوسيط أو مالكه غير صالح.");
   }
   const assetRef = mediaDb().collection("mediaAssets").doc(mediaId);
-  let assetData: Record<string, unknown> = {};
-  const shouldDelete = await mediaDb().runTransaction(async (transaction) => {
+  await mediaDb().runTransaction(async (transaction) => {
     const snapshot = await transaction.get(assetRef);
-    if (!snapshot.exists) throw new HttpsError("failed-precondition", "سجل الوسيط غير موجود؛ لا يمكن إثبات اكتمال الحذف.");
+    if (!snapshot.exists) {
+      throw new HttpsError("failed-precondition", "سجل الوسيط غير موجود؛ لا يمكن إثبات اكتمال الحذف.");
+    }
     const data = snapshot.data() ?? {};
-    assetData = data;
     if (data.ownerUid !== expectedOwnerUid || data.mediaPurpose !== expectedPurpose) {
       throw new HttpsError("permission-denied", "لا يطابق مالك الوسيط أو غرضه الرسالة.");
     }
     if (data.legalHoldStatus === "active") {
       throw new HttpsError("failed-precondition", "الوسيط خاضع لحجز قانوني نشط.");
     }
-    // Even a retention tombstone may have a late derivative or a replayed
-    // signed upload. Reconstruct canonical exact object names and sweep them
-    // again rather than treating the tombstone as proof that Storage is empty.
-    const expectedObjectPath = `quarantine/${expectedOwnerUid}/${mediaId}`;
-    const expectedDerivativePaths: Record<string, string> = {
-      safePreviewPath: `processed/${expectedOwnerUid}/${mediaId}/preview.webp`,
-      safeAnimationPath: `processed/${expectedOwnerUid}/${mediaId}/animation.gif`,
-      safeAudioPath: `processed/${expectedOwnerUid}/${mediaId}/audio.mp3`,
-      safeVideoPath: `processed/${expectedOwnerUid}/${mediaId}/video.mp4`,
-      safeDocumentPath: `processed/${expectedOwnerUid}/${mediaId}/document.pdf`,
-    };
-    for (const [field, expectedPath] of Object.entries(expectedDerivativePaths)) {
-      if (typeof data[field] === "string" && data[field] !== expectedPath) {
-        throw new HttpsError("failed-precondition", "مسار نسخة مشتقة غير مطابق للمسار الآمن المتوقع.");
-      }
-    }
-    const expectedPreviewPath = expectedDerivativePaths.safePreviewPath;
-    if (!["manually_deleted", "self_destructed"].includes(String(data.status)) &&
-        data.objectPath !== expectedObjectPath) {
-      throw new HttpsError("failed-precondition", "مسار تخزين الوسيط غير مطابق لمعرفه ومالكه.");
-    }
-    if (!["manually_deleted", "self_destructed"].includes(String(data.status)) &&
-        typeof data.safePreviewPath === "string" &&
-        data.safePreviewPath !== expectedPreviewPath) {
-      throw new HttpsError("failed-precondition", "مسار معاينة الوسيط غير مطابق للمسار الآمن المتوقع.");
-    }
-    if (data.status === "manually_deleted") return true;
+    if (data.status === "manually_deleted" || data.status === "self_destructed") return;
     transaction.update(assetRef, {
       status: "manual_deletion_pending",
       retentionExpiresAt: Timestamp.now(),
       manualDeletionRequestedAt: FieldValue.serverTimestamp(),
+      deletionReason: "sender_delete_for_everyone",
       updatedAt: FieldValue.serverTimestamp(),
     });
-    return true;
   });
-  if (!shouldDelete) return;
-
-  const paths = new Set<string>();
-  if (typeof assetData.objectPath === "string") paths.add(assetData.objectPath);
-  for (const field of [
-    "safePreviewPath", "safeAnimationPath", "safeAudioPath",
-    "safeVideoPath", "safeDocumentPath",
-  ]) {
-    const candidate = assetData[field];
-    if (typeof candidate === "string") paths.add(candidate);
-  }
-  const deletedPaths = Array.isArray(assetData.deletedObjectPaths)
-    ? assetData.deletedObjectPaths
-    : [];
-  const expectedOriginalPath = `quarantine/${expectedOwnerUid}/${mediaId}`;
-  const expectedProcessedPrefix = `processed/${expectedOwnerUid}/${mediaId}/`;
-  for (const candidate of deletedPaths) {
-    if (typeof candidate !== "string" || candidate.startsWith("/") ||
-        candidate.split("/").includes("..") ||
-        (candidate !== expectedOriginalPath && !candidate.startsWith(expectedProcessedPrefix))) {
-      throw new HttpsError("failed-precondition", "توجد مسارات محذوفة خارج نطاق هذا الملف؛ أوقفنا الحذف.");
-    }
-    paths.add(candidate);
-  }
-  paths.add(`quarantine/${expectedOwnerUid}/${mediaId}`);
-  for (const filename of [
-    "preview.webp", "animation.gif", "audio.mp3", "video.mp4", "document.pdf",
-  ]) {
-    paths.add(`processed/${expectedOwnerUid}/${mediaId}/${filename}`);
-  }
-  const derivedPaths = Array.isArray(assetData.derivedObjectPaths)
-    ? assetData.derivedObjectPaths
-    : [];
-  for (const candidate of derivedPaths) {
-    if (typeof candidate !== "string" ||
-        !candidate.startsWith(`processed/${expectedOwnerUid}/${mediaId}/`) ||
-        candidate.startsWith("/") || candidate.split("/").includes("..")) {
-      throw new HttpsError("failed-precondition", "توجد نسخة مشتقة بمسار غير موثوق؛ أوقفنا الحذف.");
-    }
-    paths.add(candidate);
-  }
-
-  try {
-    for (const objectPath of paths) {
-      if (objectPath.startsWith("/") || objectPath.split("/").includes("..")) {
-        throw new Error("UNSAFE_MEDIA_OBJECT_PATH");
-      }
-      const [listed] = await mediaBucket().getFiles({
-        prefix: objectPath, versions: true, autoPaginate: true,
-      });
-      const exact = listed.filter((file) => file.name === objectPath);
-      for (const version of exact) {
-        const [metadata] = await version.getMetadata();
-        const generation = Number(metadata.generation);
-        if (!Number.isSafeInteger(generation) || generation <= 0) {
-          throw new Error("INVALID_STORAGE_GENERATION");
-        }
-        await version.delete({ ignoreNotFound: true, ifGenerationMatch: generation });
-      }
-    }
-
-    await mediaDb().runTransaction(async (transaction) => {
-      const latest = await transaction.get(assetRef);
-      if (!latest.exists) throw new Error("MEDIA_ASSET_DISAPPEARED_DURING_DELETE");
-      if (latest.data()?.legalHoldStatus === "active") {
-        throw new HttpsError("failed-precondition", "تم تسجيل حجز قانوني أثناء الحذف؛ يلزم تدخل المالك.");
-      }
-      const tombstone: Record<string, unknown> = {};
-      for (const key of Object.keys(latest.data() ?? {})) {
-        if (!["mediaId", "ownerUid", "uploaderType", "mediaPurpose", "createdAt", "retentionExpiresAt", "deletedObjectPaths"].includes(key)) {
-          tombstone[key] = FieldValue.delete();
-        }
-      }
-      // Retain only exact object-name tombstones so an unexpired signed PUT
-      // replay cannot recreate content after manual deletion.
-      tombstone.deletedObjectPaths = [...paths];
-      tombstone.status = "manually_deleted";
-      tombstone.retentionPolicyStatus = "manual_delete_for_everyone_completed";
-      tombstone.manualDeletedAt = FieldValue.serverTimestamp();
-      tombstone.retentionReconcileAt = Timestamp.fromMillis(Date.now() + 5 * 60 * 1000);
-      tombstone.updatedAt = FieldValue.serverTimestamp();
-      const auditRef = mediaDb().collection("mediaAccessAudit").doc();
-      transaction.set(assetRef, tombstone, { merge: true });
-      transaction.create(auditRef, {
-        actorUid: "system-message-deletion",
-        mediaId,
-        action: "chat_media_manual_delete_for_everyone",
-        purpose: expectedPurpose,
-        outcome: "success",
-        deletedObjectPathCount: paths.size,
-        createdAt: FieldValue.serverTimestamp(),
-        expiresAt: Timestamp.fromMillis(Date.now() + 90 * 24 * 60 * 60 * 1000),
-      });
-    });
-    await mediaDb().collection("mediaScanJobs").doc(mediaId).delete();
-  } catch (error) {
-    await mediaDb().collection("mediaAccessAudit").add({
-      actorUid: "system-message-deletion",
-      mediaId,
-      action: "chat_media_manual_delete_for_everyone",
-      purpose: expectedPurpose,
-      outcome: "retry_required",
-      failureCode: error instanceof Error ? error.name : "unknown",
-      createdAt: FieldValue.serverTimestamp(),
-      expiresAt: Timestamp.fromMillis(Date.now() + 90 * 24 * 60 * 60 * 1000),
-    }).catch(() => undefined);
-    throw error;
-  }
+  await mediaDb().collection("mediaAccessAudit").add({
+    actorUid: "system-message-deletion",
+    mediaId,
+    action: "chat_media_delete_for_everyone_queued",
+    purpose: expectedPurpose,
+    outcome: "access_tombstoned_physical_delete_queued",
+    createdAt: FieldValue.serverTimestamp(),
+    expiresAt: Timestamp.fromMillis(Date.now() + 90 * 24 * 60 * 60 * 1000),
+  });
 }
 
 
