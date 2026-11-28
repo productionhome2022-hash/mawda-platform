@@ -66,6 +66,7 @@ if (getApps().length === 0) {
   initializeApp({ projectId: "demo-mawda-media", storageBucket: "demo-mawda-media.appspot.com" });
 }
 const db = getFirestore();
+const { runChatMediaRetentionSweep } = require("../../lib/retention");
 
 function ownerRequest(uid, data = {}) {
   return {
@@ -810,7 +811,7 @@ test("Media Saver is receiver-usable, rechecks entitlement per save, and does no
   const mediaId = await createReadyChatImage({ uid: senderUid });
   const clientMessageId = `saver_${randomUUID().replace(/-/g, "")}`;
   const sent = await sendChatImageAttachment.run({
-    data: { scope: "direct", recipientUid, mediaId, clientMessageId },
+    data: { scope: "direct", recipientUid, mediaId, clientMessageId, retentionMode: "normal" },
     auth: { uid: senderUid, token: { firebase: { sign_in_provider: "password" } } },
   });
   const messageId = createHash("sha256").update(senderUid + ":" + clientMessageId).digest("hex");
@@ -1310,10 +1311,14 @@ test("media legal-hold placement and permanent deletion serialize safely under a
       assert.equal(activeHolds.size, 1);
     } else {
       assert.equal(deleteResult.status, "fulfilled");
-      assert.equal(latest.data().status, "manually_deleted");
+      assert.equal(latest.data().status, "manual_deletion_pending");
       assert.notEqual(latest.data().legalHoldStatus, "active");
+      const [existsBeforeWorker] = await objectFile.exists();
+      assert.equal(existsBeforeWorker, true, "physical deletion is deferred to the first worker cycle");
+      await runChatMediaRetentionSweep(["chat", "room"]);
+      assert.equal((await assetRef.get()).data().status, "manually_deleted");
       const [exists] = await objectFile.exists();
-      assert.equal(exists, false, "once deletion claims the asset, a later hold must fail closed");
+      assert.equal(exists, false, "the first worker cycle destroys the claimed object");
       const activeHolds = await db.collection("mediaLegalHolds")
         .where("mediaId", "==", mediaId).where("status", "==", "active").get();
       assert.equal(activeHolds.size, 0);
@@ -1352,6 +1357,7 @@ test("manual-deletion tombstone retry sweeps a late safe derivative by exact obj
 
   try {
     await deleteMediaAssetForMessage(mediaId, uid, "chat");
+    await runChatMediaRetentionSweep(["chat", "room"]);
     const [exists] = await derivativeFile.exists();
     assert.equal(exists, false,
       "a retry must sweep a late derivative even when the asset is already a content-free tombstone");
