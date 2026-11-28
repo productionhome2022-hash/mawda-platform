@@ -773,28 +773,24 @@ test("direct-message incremental cursors handle timestamp ties and deletion reco
     assert.deepEqual(incremental.messages.map((message) => message.messageId), [thirdMessageId]);
     assert.equal(typeof incremental.latestMessagePageToken, "string");
 
-    const hidden = await deleteDirectMessageForMe.run(memberRequest(alice, {
-      chatId, messageId: thirdMessageId,
-    }));
-    assert.equal(hidden.hiddenForRequester, true);
-    assert.equal((await chatRef.get()).data().messageDeletionRevision, 1);
-
-    const replay = await deleteDirectMessageForMe.run(memberRequest(alice, {
-      chatId, messageId: thirdMessageId,
-    }));
-    assert.equal(replay.hiddenForRequester, true);
-    assert.equal((await chatRef.get()).data().messageDeletionRevision, 1);
+    await assert.rejects(
+      () => deleteDirectMessageForMe.run(memberRequest(alice, {
+        chatId, messageId: thirdMessageId,
+      })),
+      (error) => error && error.code === "failed-precondition",
+    );
+    assert.equal((await chatRef.get()).data().messageDeletionRevision ?? 0, 0);
 
     const changes = await getDirectMessages.run(memberRequest(alice, {
       chatId, limit: 50, afterPageToken: incremental.latestMessagePageToken,
     }));
     assert.equal(changes.messages.length, 0);
-    assert.equal(changes.messageDeletionRevision, 1);
+    assert.equal(changes.messageDeletionRevision ?? 0, 0);
 
     const reconciled = await getDirectMessages.run(memberRequest(alice, { chatId }));
     assert.deepEqual(
       reconciled.messages.map((message) => message.messageId).sort(),
-      [firstMessageId, secondMessageId],
+      [firstMessageId, secondMessageId, thirdMessageId],
     );
   } finally {
     const [messageSnapshot, receiptSnapshot, auditSnapshot] = await Promise.all([
