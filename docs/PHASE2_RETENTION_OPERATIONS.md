@@ -75,13 +75,13 @@ No bilateral participant consent, second-participant approval or veto is require
 
 ## Current development implementation delta — pending CI acceptance
 
-- Main-branch source change: chat/room media cleanup is explicitly scheduled every hour UTC and calls only `chat` and `room`. Upload finalization leaves chat/room `retentionExpiresAt` unset; the server sets `mediaSentAt` and the four-hour expiry atomically when the attachment is linked to a sent message.
+- Development-branch source change: chat/room media cleanup is scheduled every five minutes UTC and calls only `chat` and `room`; the temporary full-conversation worker runs every minute. Upload finalization leaves chat/room `retentionExpiresAt` unset; the server sets `mediaSentAt` and the four-hour expiry atomically when the attachment is linked to a sent message.
 - Independent media cleanup is split by purpose: profile albums reconcile daily, stories hourly, and avatar/cover daily. Their server-authoritative expiry timestamps remain unchanged; access is denied at expiry regardless of cleanup cadence. Sticker cleanup remains on its separately approved one-hour schedule.
 - The media asset and tombstone sweeps now use cursors to continue beyond the former fixed 10-page ceiling; individual failures do not stop traversal of later candidates and remain eligible for the next retry cycle.
 - The late-object finalization guard now applies four-hour fallback only to `chat`/`room`, seven-day fallback only to `profile_album`, one-hour fallback to stickers, and the explicit story expiry to stories. It does not infer a four-hour deadline for avatar/cover assets.
 - Legacy chat/room assets with a missing expiry but a recorded `mediaSentAt` are not deleted before `mediaSentAt + 4 hours`, even if their original upload `createdAt` is older. Unsent upload intents remain outside this worker.
 - Integration tests were redirected to the independent-purpose sweep where they test profile/story lifecycle; chat-room tests use the chat-only sweep. A new regression asserts that chat/room processing leaves profile albums, stories, avatars/covers and stickers untouched.
-- The stale bilateral-consent condition was removed from the chat-text worker comment. RET-006 is a closed owner-policy question; temporary-chat full-conversation deletion remains a separate technical gap.
+- The historical inactivity-based temporary-chat wording and participant-notice requirement are superseded. First-sender mode persistence, fixed first-message clocks, legacy clock backfill, and the full-conversation worker are now in source; final acceptance remains subject to exact-head CI and the signed-URL revocation limitation.
 - **Validation:** no exact-head build, emulator test or GitHub Actions result has yet been recorded for these commits. Treat all code changes above as implemented but not yet test-verified.
 
 ## 2026-11-28 — purpose-specific scheduler and CI failure reconciliation
