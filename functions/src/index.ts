@@ -14191,3 +14191,11 @@ export const getRoomCallJoinRequestStatus = onCall(async (request) => {
  * one immutable five-minute clock only after the caller and at least one
  * accepted recipient have both reported connected.
  */
+
+export {
+  requireAuthenticatedUid,
+  requireOwnerOrAdmin,
+  requirePositiveFiniteAmount,
+  assertNonResettingTempDmExpired,
+  assertMediaItemExpired
+} from "./shared/p02SecurityGuards";
