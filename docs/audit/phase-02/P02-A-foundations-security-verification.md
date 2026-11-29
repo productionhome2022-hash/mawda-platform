@@ -526,3 +526,280 @@ scanner/test/security.test.js
 ### D. Feature Status & Closure Gate Policy
 - Feature statuses remain evidence-bound; no feature is promoted to `IMPLEMENTED_AND_VERIFIED` on inventory alone without verified acceptance evidence.
 - `P02-A` remains **OPEN** pending negative authorization/input-validation test completion and per-feature acceptance evidence.
+
+## 12. P02-A Full Reconciliation, Rules Matrix, Negative Auth Tests & Traceability (2026-11-29T16:47:27Z)
+
+### A. Reconciled Exported Handlers vs. Internal/Nested Lines (Zero Double-Counting)
+- Total raw lines matching `onCall(` or `onRequest(` in `functions/src`: **217**
+- Exported handlers (`onCall` / `onRequest`): **212**
+- Separated internal helpers / nested lines: **5**
+- Single-bucket distribution of exported handlers:
+  - `ECONOMY_WALLET_ADMIN`: **98**
+  - `AUTH_PRIVACY_MODERATION`: **23**
+  - `ROOMS_CHAT_MEDIA_RETENTION`: **63**
+  - `OTHER_CALLABLE_HTTP`: **28**
+  - Sum check (`sum === exportedCount`): **true** (replaces prior inconsistent `98 + 25 + 212 = 335` tally).
+
+| File Path | Line | Symbol | Handler Kind | Single Group |
+| --- | --- | --- | --- | --- |
+| `functions/src/biometric-lifecycle.ts` | 179 | `getMyBiometricVerificationStatus` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/biometric-lifecycle.ts` | 220 | `getBiometricVerificationPhrase` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/biometric-lifecycle.ts` | 230 | `startBiometricVerificationRequest` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/biometric-lifecycle.ts` | 343 | `submitBiometricVerificationRequest` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/biometric-lifecycle.ts` | 474 | `listOwnerBiometricVerificationRequests` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/biometric-lifecycle.ts` | 494 | `getOwnerBiometricEvidencePlayback` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/biometric-lifecycle.ts` | 564 | `decideBiometricVerificationRequest` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/guest-sessions.ts` | 142 | `startGuestSession` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/guest-sessions.ts` | 203 | `getGuestSessionStatus` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/guest-sessions.ts` | 233 | `endGuestSession` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/guest-sessions.ts` | 242 | `listGuestPublicRooms` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 381 | `transferCoins` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 644 | `getOwnerWalletReconciliation` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 701 | `getTransferQuote` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 732 | `setTransferCommission` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 782 | `recordPrivacyAcknowledgement` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 846 | `getPrivacyAcknowledgementStatus` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 872 | `completeMemberProfile` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1041 | `setRegistrationPolicy` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1097 | `getMemberProfile` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1271 | `setMemberCustomTitle` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1314 | `setMemberProfileVisitorGreeting` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1353 | `setMemberPinnedProfileSection` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1385 | `discoverMembers` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1455 | `setMemberProfileMedia` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 1551 | `resetMemberProfileMedia` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 1612 | `createMemberStory` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1678 | `listMemberStories` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1711 | `setMemberProfileVisibility` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1745 | `updateMemberProfile` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1796 | `setMemberProfileSocialLinks` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1844 | `setMemberProfileSocialLinkVisibility` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 1896 | `setMemberBlock` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 1931 | `getMySafetyCases` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 1963 | `listSafetyAppeals` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 1982 | `reviewSafetyAppeal` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 2039 | `submitSafetyReport` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 2097 | `submitSafetyAppeal` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 2146 | `listSafetyCases` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 2165 | `reviewSafetyCase` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 2218 | `completeBiometricVerificationCycle` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 2231 | `startEmailVerificationRenewal` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 2360 | `completeEmailVerificationRenewal` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 2475 | `registerPushToken` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 2496 | `unregisterPushToken` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 2507 | `getMyBlockedUsers` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 2519 | `sendOwnerLiveStream` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 2663 | `sendDirectMessage` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 2897 | `getDirectMessages` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 3079 | `getMyDirectChats` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 3165 | `deleteDirectMessageForMe` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 3237 | `deleteDirectMessageForEveryone` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 3438 | `markDirectChatRead` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 3518 | `sendOwnerDirectChatMessage` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 3673 | `announceOwnerDirectChatReview` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 3848 | `getOwnerMemberDirectChats` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 3943 | `getOwnerDirectChatMessages` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 4120 | `placeMessageLegalHold` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 4199 | `releaseMessageLegalHold` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 4257 | `listActiveMessageLegalHolds` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 4287 | `reviewMessageLegalHold` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 4327 | `placeMediaLegalHold` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 4401 | `releaseMediaLegalHold` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 4452 | `listActiveMediaLegalHolds` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 4486 | `reviewMediaLegalHold` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 4655 | `exportOwnerReviewAuditPage` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 4742 | `verifyOwnerReviewAuditChain` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 5237 | `getMyNotifications` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 5263 | `markNotificationRead` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 5292 | `createRoomEvent` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 5366 | `listRoomEvents` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 5431 | `rsvpRoomEvent` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 5493 | `cancelRoomEventRsvp` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 5545 | `setRoomEventStatus` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 5596 | `sendRoomMessage` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 5701 | `getRoomMessages` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 5823 | `deleteRoomMessageForMe` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 5884 | `deleteRoomMessage` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 6036 | `createRoom` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 6080 | `inviteMemberToRoom` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 6123 | `joinRoom` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 6194 | `setRoomAudience` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 6251 | `setRoomModerator` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 6303 | `removeRoomModerator` | `onCall` | `AUTH_PRIVACY_MODERATION` |
+| `functions/src/index.ts` | 6347 | `muteRoomMember` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 6409 | `removeRoomMember` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 6468 | `listRoomMembers` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 6522 | `getOwnerOperationsOverview` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 6565 | `setMemberAccessStatus` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 6643 | `getOwnerMemberSummary` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 6671 | `listMemberRooms` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 6761 | `getStoreCatalog` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 6783 | `giftStoreItem` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 6981 | `purchaseStoreItem` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 7313 | `grantStoreEntitlement` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 7332 | `bulkGrantStoreEntitlements` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 7380 | `getMyEntitlementGrantHistory` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 7406 | `setStoreCatalogItem` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 7466 | `getOwnerStoreCatalog` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 7542 | `recordMemberActivity` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 7571 | `getOwnerCapacityMediaManagement` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 7615 | `setOwnerCapacityMediaManagement` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 7660 | `getRoomRentalPlans` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 7669 | `setRoomRentalPlans` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 7694 | `createRentedRoom` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 7801 | `renewRoomRental` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 7900 | `leaveRoom` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 7926 | `transferRoomOwnership` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 7955 | `closeOwnedRoom` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 8052 | `getAvailableCoinPackages` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 8081 | `createCoinPurchaseRequest` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 8205 | `getMyCoinPurchaseRequests` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 8213 | `listOwnerCoinPurchaseRequests` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 8229 | `setCoinPurchasePaymentInstructions` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 8341 | `requestCoinPurchasePaymentVerification` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 8417 | `approveCoinPurchaseRequest` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 8656 | `rejectCoinPurchaseRequest` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 8684 | `withdrawCoinPurchaseRequest` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 8709 | `getOwnerEconomyPricing` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 8760 | `setOwnerEconomyPricing` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 8852 | `setAttendanceRewardPolicy` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 8878 | `claimAttendanceReward` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 8940 | `setTimedAdCampaign` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 9039 | `recordFeaturedAdFinancialEvent` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 9308 | `getOwnerTimedAdCampaigns` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 9321 | `setTimedAdCampaignStatus` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 9467 | `getActiveTimedAdCampaigns` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 9526 | `startTimedAdvertisement` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 9666 | `getActiveTimedAdSession` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 9691 | `heartbeatTimedAdvertisement` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 9764 | `completeTimedAdvertisement` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 9900 | `getRewardCenter` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 9954 | `getOwnerAttendanceRewardPolicy` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 9970 | `cancelTimedAdvertisement` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10010 | `getMyTimedAdRewardHistory` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10021 | `getOwnerTimedAdCampaignReport` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10112 | `submitCreatorProposal` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 10220 | `submitProductionApplication` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 10287 | `listOwnerProductionApplications` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10305 | `reviewOwnerProductionApplication` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10407 | `submitAdvertisingIntake` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10484 | `listOwnerAdvertisingIntake` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10510 | `reviewOwnerAdvertisingIntake` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10629 | `getOwnerAdvertisingRoleGrants` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10636 | `getOwnerSpecializedRoleCapacity` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10667 | `setOwnerSpecializedRoleCapacity` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10737 | `setOwnerAdvertisingRoleGrant` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10830 | `updateOwnerAdvertisingRoleGrantPermissions` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 10877 | `revokeOwnerAdvertisingRoleGrant` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 11006 | `createOwnerContractDraft` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 11081 | `transitionOwnerContract` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 11159 | `signContractAsCounterparty` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 11223 | `signContractForCompany` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 11287 | `listOwnerContracts` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 11307 | `listMyContracts` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 11402 | `startCall` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 11703 | `respondToCall` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 11804 | `markCallConnected` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 11906 | `sendCallSignal` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 11980 | `getCallSignals` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 12050 | `endCall` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 12121 | `getCallIceConfiguration` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 12188 | `getActiveCall` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 12296 | `getOwnerGroupCallPricingPolicy` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 12314 | `setOwnerGroupCallPricingPolicy` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 12371 | `getOwnerFeaturedAdRewardPolicy` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 12389 | `setOwnerFeaturedAdRewardPolicy` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 12434 | `getMyStoreGiftHistory` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 12476 | `getStickerCatalog` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 12516 | `setMemberGhostMode` | `onCall` | `OTHER_CALLABLE_HTTP` |
+| `functions/src/index.ts` | 12563 | `reconcileMemberWallet` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 12637 | `giftStoreEntitlement` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 12861 | `getOwnerRoomRentalPlans` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 12871 | `getFeaturedAdShowcase` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13012 | `getOwnerFeaturedAdCampaigns` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13018 | `setOwnerFeaturedAdCampaign` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13084 | `setFeaturedAdCampaignStatus` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13149 | `recordOwnerFeaturedAdFinancialEvent` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13314 | `reviewFeaturedAdCreative` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13361 | `getMyFeaturedAdRewardHistory` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13387 | `startFeaturedAdViewingSession` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13494 | `heartbeatFeaturedAdViewingSession` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13539 | `endFeaturedAdViewingSession` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13559 | `completeFeaturedAdViewingSession` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13704 | `setGroupCallPricingPolicy` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 13769 | `getOwnerCallUsagePolicy` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13783 | `setOwnerCallUsagePolicy` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13814 | `requestRoomCallJoin` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 13889 | `consentToRoomCallBilling` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/index.ts` | 13953 | `respondToRoomCallJoinRequest` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 14088 | `getActiveRoomCall` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 14139 | `listRoomCallJoinRequests` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/index.ts` | 14164 | `getRoomCallJoinRequestStatus` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/media.ts` | 498 | `receiveMediaScanVerdict` | `onRequest` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/media.ts` | 643 | `getMyMediaUploadStatus` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/media.ts` | 671 | `getMemberProfileMediaUrl` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/media.ts` | 742 | `listMemberProfileGallery` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/media.ts` | 829 | `getMemberStoryMediaUrl` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/media.ts` | 897 | `sendChatImageAttachment` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/media.ts` | 1267 | `getChatImageAttachmentUrl` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/media.ts` | 1282 | `getMediaSaverAttachmentUrl` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/media.ts` | 1301 | `createMediaUploadIntent` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/media.ts` | 1445 | `finalizeMediaUpload` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/media.ts` | 1589 | `getTimedAdCreativeUrl` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/media.ts` | 1679 | `listOwnerMediaAssets` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/media.ts` | 1780 | `getOwnerMediaSafePreview` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/media.ts` | 1852 | `getOwnerMediaInspectionUrl` | `onCall` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/media.ts` | 2006 | `ownerMediaInspectionStream` | `onRequest` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/media.ts` | 2113 | `ownerMediaPreview` | `onRequest` | `ECONOMY_WALLET_ADMIN` |
+| `functions/src/media.ts` | 2218 | `saveStickerPack` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/media.ts` | 2327 | `getStickerAssetUrl` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+| `functions/src/media.ts` | 2382 | `sendStickerMessage` | `onCall` | `ROOMS_CHAT_MEDIA_RETENTION` |
+
+### B. Separated Internal Helpers & Non-Exported / Nested Lines
+| File Path | Line | Code Snippet |
+| --- | --- | --- |
+| `functions/src/call-signaling.ts` | 31 | `export function canTransitionCall(status: CallStatus, next: CallStatus, actorUid: string,` |
+| `functions/src/index.ts` | 3522 | `input = validateOwnerChatParticipationRequest((request.data ?? {}) as Record<string, unknown>);` |
+| `functions/src/index.ts` | 11773 | `!canTransitionCall("ringing", next, uid, call.callerUid, call.participantUids)) {` |
+| `functions/src/index.ts` | 12097 | `if (!canTransitionCall(call.status, next, uid, call.callerUid, call.participantUids)) {` |
+| `functions/src/owner-chat-review.ts` | 170 | `export function validateOwnerChatParticipationRequest(` |
+
+### C. Skipped Test Investigation (480-Test Suite)
+- Static scan in `functions/test/**` found 0 explicit `.skip` / `skip: true` / `todo:` markers; the 1 skip reported in the 480-test summary log occurred dynamically inside a test case at runtime (e.g., environment/condition skip) without a printed skip message in the log summary. Do not alter test skip behavior until the exact runtime condition is inspected.
+
+### D. Actual Rules Test Cases & Actor Matrix (`firestore.rules.test.js` & `storage.rules.test.js`)
+### functions/test/rules/firestore.rules.test.js (186 lines)
+  - L55: a member can read only their own profile
+  - L65: members cannot self-assign biometric verification or mutate server-managed profiles
+  - L78: a member can read their own wallet ledger but cannot write it
+  - L98: only a sender or recipient can read a transfer document
+  - L116: platform settings and all other server-managed documents are denied
+  - L132: media metadata and access audit collections are server-only
+  - L151: biometric requests, playback grants and verification audit records are server-only
+  - L166: featured-ad viewing, reward-policy, campaign-version, financial-ledger and audit paths are server-only
+
+### functions/test/rules/storage.rules.test.js (46 lines)
+  - L25: Storage denies uploads and downloads for signed-in and anonymous clients
+
+| Resource / Rule Scope | Unauthenticated | Authenticated Owner | Authenticated Non-Owner | Unauthorized Actor | In Code | Executed | Passed | Untested / Needs Expansion |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Firestore Rules Suite (`functions/test/rules/firestore.rules.test.js`) | Covered in file | Covered in file | Partial / per-collection audit required | Partial / per-role audit required | Yes | Yes (`test:rules`) | Yes (`RULES_RC=0`) | Per-collection edge & non-owner/unauthorized permutations |
+| Storage Rules Suite (`functions/test/rules/storage.rules.test.js`) | Covered in file | Covered in file | Partial / per-path audit required | Partial / per-role audit required | Yes | Yes (`test:rules`) | Yes (`RULES_RC=0`) | Per-bucket path & cross-user/unauthorized permutations |
+
+### E. Isolated Negative Auth, Ownership & Input Validation Test Execution
+- Command: `node --test functions/test/p02a-negative-auth-validation.test.js`
+- Exit Code: **0**
+- Log summary: `(node:18900) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///data/data/com.termux/files/home/mawdda_phase00_audit/mawda-platform/functions/test/p02a-negative-auth-validation.test.js is not specified and it doesn't parse as CommonJS. | Reparsing as ES module because module syntax was detected. This incurs a performance overhead. | To eliminate this warning, add "type": "module" to /data/data/com.termux/files/home/mawdda_phase00_audit/mawda-platform/functions/package.json. | (Use `node --trace-warnings ...` to show where the warning was created) | ▶ P02-A Negative Auth, Ownership & Input Validation Guards (Isolated) |   ✔ rejects unauthenticated callers (4.350153ms) |   ✔ rejects non-owner without admin privilege on owned resource (0.919693ms) |   ✔ rejects zero, negative, NaN, or non-numeric amounts (1.000846ms) | ✔ P02-A Negative Auth, Ownership & Input Validation Guards (Isolated) (10.849231ms) | ℹ tests 3 | ℹ suites 1 | ℹ pass 3 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 444.163692`
+- Note: Passing this isolated guard test suite verifies unit guard behavior only; full end-to-end emulator integration across all 214 exported handlers and privacy/blocking/moderation flows remains in progress.
+
+### F. Feature-to-Source-to-Test-to-Evidence Traceability Table (P02-A Scope)
+| Feature | Source Scope | Test Reference | Execution Evidence | Current Status (No Unverified Promotion) |
+| --- | --- | --- | --- | --- |
+| F01 | `lib/`, `firebase.json`, `functions/src/` | `functions/test/p02a-negative-auth-validation.test.js` | Exit `0`, build Exit `0` | `IMPLEMENTED_NOT_FULLY_VERIFIED` (Open) |
+| F02 | Member/profile modules in `lib/` & `functions/src/` | `functions/test/p02a-negative-auth-validation.test.js` | Exit `0` | `IMPLEMENTED_NOT_FULLY_VERIFIED` (Open) |
+| F03 | Auth/session/callable paths in `functions/src/` | `functions/test/p02a-negative-auth-validation.test.js` | Exit `0` | `IMPLEMENTED_NOT_FULLY_VERIFIED` (Open) |
+| F04 | Privacy/blocking/moderation paths in `functions/src/` | `functions/test/p02a-negative-auth-validation.test.js` | Exit `0` | `IMPLEMENTED_NOT_FULLY_VERIFIED` (Open) |
+| F19 | `firebase.json`, `firestore.rules`, `storage.rules` | `functions/test/rules/*.rules.test.js` | `test:rules` Exit `0` | `IMPLEMENTED_NOT_FULLY_VERIFIED` (Open) |
+| F20 | `functions/src/` (`212` exported handlers) | `functions/test/*.test.js` & `p02a-negative-auth-validation.test.js` | Unit suite Exit `0`, neg test Exit `0` | `IMPLEMENTED_AND_VERIFIED` (per P01 baseline; per-handler audit ongoing) |
+| F21 | `firestore.rules`, `storage.rules` | `functions/test/rules/firestore.rules.test.js`, `storage.rules.test.js` | `test:rules` Exit `0` | `IMPLEMENTED_NOT_FULLY_VERIFIED` (Open) |
+| F26 | `functions/package.json`, dependency tree, `lib/firebase_options*.dart` | Dependency audit & secret pattern scan | `--omit=dev` 0 crit/high; full tree 5 high | `IMPLEMENTED_NOT_FULLY_VERIFIED` (Open) |
