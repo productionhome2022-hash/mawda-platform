@@ -458,3 +458,25 @@ scanner/test/security.test.js
 2. **Negative Auth & Authorization Coverage:** Audit all `onCall` (212) and `onRequest` (5) endpoints by risk tier and verify unauthenticated/unauthorized rejection paths.
 3. **Input Validation & Domain Enforcement:** Verify schema/type/bounds checks across callable/HTTP inputs and end-to-end profile ownership, privacy, blocking, and moderation flows across chats, rooms, and media.
 4. **Status Re-evaluation Rule:** Keep feature statuses strictly tied to verified evidence; do not promote F01–F04, F19, F21, or F26 to `IMPLEMENTED_AND_VERIFIED` until their acceptance checks pass with evidence.
+
+## 9. P02-A Rules Execution, Skipped Test Audit & 217-Handler Risk Grouping (2026-11-29T16:16:59Z)
+
+### A. Skipped Test Inspection (from 480-Test Suite)
+- Observed skip summary in prior run: `1` skipped out of `480` tests (`479` passed, `0` failed, Exit Code `0`).
+- Extracted skip detail: L486: ℹ skipped 1
+
+### B. Isolated Security Rules Suite Execution (`test:rules`)
+- Command: `GCLOUD_PROJECT=demo-mawda-rules FIREBASE_PROJECT=demo-mawda-rules timeout 120s npm --prefix functions run test:rules`
+- Exit Code (`RULES_RC`): `0`
+- Log path: `phase02_p02a_rules/test_rules.log`
+- Tail summary: ✔ Storage denies uploads and downloads for signed-in and anonymous clients (911.192923ms) ℹ tests 9 ℹ suites 0 ℹ pass 9 ℹ fail 0 ℹ cancelled 0 ℹ skipped 0 ℹ todo 0 ℹ duration_ms 8118.718078 ✔ Script exited successfully (code 0) i emulators: Shutting down emulators. i firestore: Stopping Firestore Emulator i storage: Stopping Storage Emulator i hub: Stopping emulator hub i logging: Stopping Logging Emulator 
+
+### C. Risk Grouping of Inventoried Callable/HTTP Handlers (217 Scope)
+- **HIGH_ECONOMY_WALLET_ADMIN** (100 entries): sample -> `functions/src/biometric-lifecycle.ts:474:export const listOwnerBiometricVerificationRequests = onCall(async request => {`, `functions/src/biometric-lifecycle.ts:494:export const getOwnerBiometricEvidencePlayback = onCall(async request => {`, `functions/src/index.ts:381:export const transferCoins = onCall(async (request) => {`, `functions/src/index.ts:644:export const getOwnerWalletReconciliation = onCall(async (request) => {`, `functions/src/index.ts:2519:export const sendOwnerLiveStream = onCall(async (request) => {`, `functions/src/index.ts:3438:export const markDirectChatRead = onCall(async (request) => {`
+- **HIGH_AUTH_PRIVACY_MODERATION** (17 entries): sample -> `functions/src/biometric-lifecycle.ts:179:export const getMyBiometricVerificationStatus = onCall(async request => {`, `functions/src/biometric-lifecycle.ts:220:export const getBiometricVerificationPhrase = onCall(async (request) => {`, `functions/src/biometric-lifecycle.ts:230:export const startBiometricVerificationRequest = onCall(async (request) => {`, `functions/src/biometric-lifecycle.ts:343:export const submitBiometricVerificationRequest = onCall(async (request) => {`, `functions/src/biometric-lifecycle.ts:564:export const decideBiometricVerificationRequest = onCall(async request => {`, `functions/src/guest-sessions.ts:142:export const startGuestSession = onCall(async (request) => {`
+- **MEDIUM_ROOMS_CHAT_MEDIA_RETENTION** (100 entries): sample -> `functions/src/call-signaling.ts:31:export function canTransitionCall(status: CallStatus, next: CallStatus, actorUid: string,`, `functions/src/index.ts:701:export const getTransferQuote = onCall(async (request) => {`, `functions/src/index.ts:732:export const setTransferCommission = onCall(async (request) => {`, `functions/src/index.ts:872:export const completeMemberProfile = onCall(async (request) => {`, `functions/src/index.ts:1041:export const setRegistrationPolicy = onCall(async (request) => {`, `functions/src/index.ts:1097:export const getMemberProfile = onCall(async (request) => {`
+- **STANDARD_OTHER_FUNCTIONS** (0 entries): sample -> none
+
+### D. Remaining Security Verification Work Before Full P02-A Sign-Off
+- Verify every allow/deny case inside `firestore.rules.test.js` and `storage.rules.test.js` (unauthenticated, owner, non-owner/unauthorized) with passing emulator execution.
+- Complete targeted negative auth/authorization & input-validation tests across high-risk economy/auth/moderation handlers and end-to-end ownership/privacy/moderation flows.
