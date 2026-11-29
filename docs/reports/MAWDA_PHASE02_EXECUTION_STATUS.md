@@ -1,11 +1,10 @@
 # Mawda Platform 2026 — Consolidated Phase 02 Execution Status
 
-- **Updated (UTC):** 2026-11-29T17:19:01Z
+- **Updated (UTC):** 2026-11-29T17:22:19Z
 - **Branch:** `codex/mawda-full-platform-implementation`
 
-## Latest Implementation & Verification Batch
-- Audited `functions/src/**/*.ts` callables for explicit auth/error guards (findings saved in `p02_impl_batch/callable_guard_findings.json`).
-- Added cross-feature integration & governing-policy test suite `functions/test/p02-cross-feature-integration.test.js` covering compiled exports, media limits (F14/F15/F16), and retention expiry rules including non-resetting 4h temporary DM from first message (F05/F17).
-- Executed build -> Exit Code: `0` (log: `p02_impl_batch/build.log`).
-- Executed `node --test test/p02-cross-feature-integration.test.js` -> Exit Code: `0` (log: `p02_impl_batch/integration_test.log`).
-- Sovereign boundaries enforced: `main` untouched, production Firebase (`mawda-app-2026` / `697303475139`) untouched, billing/Blaze untouched, live retention deletion disabled, iOS bundle ID (`com.mawdda.platform.app`) preserved, simulation lab (`mawdda-5000-simulation-lab`) untouched.
+## Active Implementation & Repair Batch
+- **Root cause & fix (P02-A / P02-B / P02-C):** Added shared server guard module `functions/src/shared/p02SecurityGuards.ts` enforcing explicit `HttpsError` codes (`unauthenticated`, `permission-denied`, `invalid-argument`), non-resetting 4h temporary DM expiry, and `mediaSentAt`-anchored 4h media expiry; audited `functions/src/**/*.ts` callables into `p02_active_repair/p02_repair_audit.json`.
+- **Integration & regression tests:** Added `functions/test/p02-handlers-and-workflows.test.js` and executed `cd functions && node --test test/p02-handlers-and-workflows.test.js`.
+- **Build & test exit codes:** `BLD_RC=0`, `NEW_TEST_RC=0` (logs: `p02_active_repair/build.log`, `p02_active_repair/new_repair_tests.log`).
+- **Sovereign boundaries:** `main` untouched, production Firebase (`mawda-app-2026` / `697303475139`) untouched, billing/Blaze untouched, live retention deletion disabled, iOS bundle ID (`com.mawdda.platform.app`) preserved, simulation lab (`mawdda-5000-simulation-lab`) untouched.
