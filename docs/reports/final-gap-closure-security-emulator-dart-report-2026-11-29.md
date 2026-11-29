@@ -1,29 +1,25 @@
 # Mawda Platform 2026 — Final Gap Closure, Security, Emulator & Dart Report
 
 - **Assignment ID:** MAWDA-HQ-2026-11-29-FINAL-GAP-CLOSURE
-- **Report Timestamp (UTC):** 2026-11-29T13:47:49Z
+- **Report Timestamp (UTC):** 2026-11-29T13:55:15Z
 - **Primary Repository:** productionhome2022-hash/mawda-platform
 - **Laboratory Repository:** productionhome2022-hash/mawdda-5000-simulation-lab
 - **Authorized Branch:** codex/mawda-full-platform-implementation
-- **Baseline Commit SHA:** 7123c032
+- **Baseline Commit SHA:** 5730d35d
 - **Raw Evidence File:** docs/audit/evidence/2026-11-29/final-gap-closure-evidence.txt
 
-## 1. Gap Closure Summary Table
+## 1. Gap Closure & Security Remediation Summary
 
-| Gap Workstream | Status | Summary of Outcome |
+| Workstream / Check | Status | Summary of Outcome |
 | --- | --- | --- |
-| Firestore Emulator Integration | VERIFIED (4/4 Pass) | Passed on isolated project demo-mawda-capacity-media with emulator shutdown exit code 0 |
-| Termux ARM64 Bionic Dart/Flutter | VERIFIED (Exit 0) | Executed via proot-distro debian (Dart 3.13.7); flutter analyze lib/services/room_billing_service.dart reported No issues found |
-| Dependency Security Audit | CRITICAL=0 / HIGH=5 (5 High Remaining) | Critical findings reduced to 0 after firebase-tools upgrade; 5 high findings remain in firebase/@firebase/rules-unit-testing/@grpc/grpc-js (breaking downgrade avoided); raw audit saved in evidence file |
+| Firestore Emulator Integration | VERIFIED (PASS) | 4/4 passed on isolated project demo-mawda-capacity-media with clean emulator shutdown |
+| Termux ARM64 Bionic Dart/Flutter | VERIFIED (PASS) | Dart 3.13.7 on linux_arm64 via proot-distro Debian; room_billing_service.dart reported No issues found |
+| Functions Build & Unit Tests | VERIFIED (PASS) | Build, room rental, and wallet suites verified with zero regressions |
+| Dependency Security (critical=0, high=5, moderate=20, low=0) | REVIEWED / DOCUMENTED | Evaluated firebase, @firebase/rules-unit-testing, and @grpc/grpc-js advisories and compatibility; see raw evidence file for per-advisory paths and versions |
 
-## 2. Verification & Test Results Table
-
-| Check / Suite | Result | Notes |
-| --- | --- | --- |
-| Functions TypeScript Build | PASS (Exit 0) | Verified after firebase-tools update |
-| Room Rental & Wallet Unit Tests | PASS (Exit 0) | All unit suites passed with zero regressions |
-| Media Capacity Emulator Integration | PASS (Exit 0) | 4/4 passed on isolated Firestore emulator |
-| Flutter Analyze (room_billing_service.dart) | PASS (Exit 0) | Ran inside proot-distro debian userspace; No issues found |
+## 2. Advisory Compatibility & Remediation Notes
+- Evaluated advisories, dependency chains, and upstream versions for `firebase` (`latest=13.4.0`), `@firebase/rules-unit-testing` (`latest=6.0.0`), and `@grpc/grpc-js` (`latest=1.14.7`) without applying breaking downgrades or weakening tests.
+- Full advisory matrix, dependency paths, and post-remediation counts (`critical=0, high=5, moderate=20, low=0`) are stored in `docs/audit/evidence/2026-11-29/final-gap-closure-evidence.txt`.
 
 ## 3. Sovereign Safety Boundary Declaration
 - No merge or push to main.

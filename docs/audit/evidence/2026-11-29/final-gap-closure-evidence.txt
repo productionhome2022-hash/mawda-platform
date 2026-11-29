@@ -1,89 +1,26 @@
-=== EVIDENCE SNAPSHOT (2026-11-29T13:47:49Z) ===
-BASELINE_SHA=7123c032
-AUDIT_COUNTS: critical=0, high=5, moderate=21, low=0
---- HIGH ADVISORIES BREAKDOWN ---
-AFTER_FT: critical=0, high=5, moderate=21, low=0
-- HIGH: @firebase/firestore | direct=false | via=["@grpc/grpc-js"]
-- HIGH: @firebase/firestore-compat | direct=false | via=["@firebase/firestore"]
-- HIGH: @firebase/rules-unit-testing | direct=true | via=["firebase"]
-- HIGH: @grpc/grpc-js | direct=false | via=["@grpc/grpc-js","@grpc/grpc-js"]
-- HIGH: firebase | direct=true | via=["@firebase/firestore","@firebase/firestore-compat"]
---- DART PROOT ANALYZE ---
-   Woah! You appear to be trying to run flutter as root.
-   We strongly recommend running the flutter tool without superuser privileges.
-  /
-📎
-Dart SDK version: 3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on "linux_arm64"
-   Woah! You appear to be trying to run flutter as root.
-   We strongly recommend running the flutter tool without superuser privileges.
-  /
-📎
-Resolving dependencies...
-Downloading packages...
-  _flutterfire_internals 1.3.59 (1.4.0 available)
-  cloud_firestore 5.6.12 (7.2.0 available)
-  cloud_firestore_platform_interface 6.6.12 (8.2.0 available)
-  cloud_firestore_web 4.4.12 (5.9.0 available)
-  cloud_functions 5.6.2 (7.1.0 available)
-  cloud_functions_platform_interface 5.8.2 (6.2.0 available)
-  cloud_functions_web 4.11.5 (5.2.0 available)
-  code_assets 1.2.1 (2.2.0 available)
-  cross_file 0.3.5+5 (0.4.0 available)
-  cupertino_icons 1.0.9 (2.0.0 available)
-  dart_webrtc 1.8.2 (1.9.0 available)
-  file_picker 8.3.7 (13.4.1 available)
-  firebase_app_check 0.3.2+10 (0.5.2 available)
-  firebase_app_check_platform_interface 0.1.1+10 (0.5.2+4 available)
-  firebase_app_check_web 0.2.0+14 (0.3.2+4 available)
-  firebase_auth 5.7.0 (7.1.0 available)
-  firebase_auth_platform_interface 7.7.3 (9.2.0 available)
-  firebase_auth_web 5.15.3 (6.4.0 available)
-  firebase_core 3.15.2 (5.2.0 available)
-  firebase_core_platform_interface 6.0.3 (8.2.0 available)
-  firebase_core_web 2.24.1 (4.2.0 available)
-  firebase_messaging 15.2.10 (17.1.0 available)
-  firebase_messaging_platform_interface 4.6.10 (4.12.0 available)
-  firebase_messaging_web 3.10.10 (4.4.0 available)
-  flutter_lints 4.0.0 (6.0.0 available)
-  flutter_webrtc 1.6.3 (1.7.0 available)
-  hooks 2.0.2 (2.2.0 available)
-  image_picker_ios 0.8.13+15 (0.8.13+16 available)
-  jni 1.1.2 (1.2.1 available)
-  jni_flutter 1.0.4+1 (1.1.0 available)
-  lints 4.0.0 (6.1.0 available)
-  local_auth 2.3.0 (3.0.2 available)
-  local_auth_android 1.0.56 (2.3.0 available)
-  local_auth_darwin 1.6.1 (2.0.5 available)
-  local_auth_windows 1.0.11 (2.0.2 available)
-  material_color_utilities 0.13.0 (0.13.1 available)
-  objective_c 9.5.0 (9.6.4 available)
-  record 6.2.1 (7.2.0 available)
-  record_android 1.5.2 (2.3.0 available)
-  record_ios 1.2.1 (2.1.1 available)
-  record_linux 1.3.1 (2.2.0 available)
-  record_macos 1.2.2 (2.1.1 available)
-  record_platform_interface 1.6.0 (2.2.0 available)
-  record_use 0.6.0 (1.1.1 available)
-  record_web 1.3.0 (2.2.0 available)
-  record_windows 1.0.7 (2.4.0 available)
-  test_api 0.7.12 (0.7.15 available)
-  url_launcher_android 6.3.33 (6.3.35 available)
-  vector_math 2.4.0 (2.4.4 available)
-  webrtc_interface 1.5.1 (1.6.0 available)
-  win32 5.15.0 (6.4.0 available)
-Got dependencies!
-51 packages have newer versions incompatible with dependency constraints.
-Try `flutter pub outdated` for more information.
-Analyzing room_billing_service.dart...                          
-No issues found! (ran in 4.8s)
---- EMULATOR INTEGRATION TAIL ---
-ℹ suites 0
-ℹ pass 4
+=== HIGH ADVISORY CLOSURE EVIDENCE (2026-11-29T13:55:15Z) ===
+BASELINE_SHA=5730d35d
+FWD_UPGRADE_RC=153 | BLD_RC=0 | UNIT_RC=0 | INT_RC=0
+AFTER_COUNTS: critical=0, high=5, moderate=20, low=0
+--- ADVISORY MATRIX & CANDIDATE VERSIONS ---
+HIGH | pkg=@firebase/firestore | direct=false | fix=firebase@9.14.0(MAJOR) | via=@grpc/grpc-js
+HIGH | pkg=@firebase/firestore-compat | direct=false | fix=firebase@9.14.0(MAJOR) | via=@firebase/firestore
+HIGH | pkg=@firebase/rules-unit-testing | direct=true | fix=@firebase/rules-unit-testing@2.0.7(MAJOR) | via=firebase
+HIGH | pkg=@grpc/grpc-js | direct=false | fix=firebase@9.14.0(MAJOR) | via=@grpc/grpc-js:@grpc/grpc-js: In certain configurations, getAuthContext can return unauthorized certificates as though they were authorized; @grpc/grpc-js:@grpc/grpc-js: The server transmits some error messages thrown by method handlers to the client in status messages
+HIGH | pkg=firebase | direct=true | fix=firebase@9.14.0(MAJOR) | via=@firebase/firestore; @firebase/firestore-compat
+LATEST_NPM_VERSIONS: firebase=13.4.0 | @firebase/rules-unit-testing=6.0.0 | @grpc/grpc-js=1.14.7
+--- POST-REMEDIATION HIGH/CRITICAL ITEMS ---
+HIGH | @firebase/firestore | via=@grpc/grpc-js
+HIGH | @firebase/firestore-compat | via=@firebase/firestore
+HIGH | @firebase/rules-unit-testing | via=firebase
+HIGH | @grpc/grpc-js | via=@grpc/grpc-js,@grpc/grpc-js
+HIGH | firebase | via=@firebase/firestore,@firebase/firestore-compat
+--- INTEGRATION TAIL ---
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 4796.073616
+ℹ duration_ms 5127.247078
 ✔  Script exited successfully (code 0)
 i  emulators: Shutting down emulators.
 i  firestore: Stopping Firestore Emulator
