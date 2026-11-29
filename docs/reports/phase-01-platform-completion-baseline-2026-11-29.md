@@ -1,16 +1,20 @@
 # Mawda Platform 2026 — Phase 01 Platform Completion Baseline
 
 - **Assignment ID:** MAWDA-HQ-PHASE-01-2026-11-29
-- **Baseline Timestamp (UTC):** 2026-11-29T15:33:14Z
+- **Baseline Timestamp (UTC):** 2026-11-29T15:38:25Z
 - **Repository:** productionhome2022-hash/mawda-platform
 - **Branch:** codex/mawda-full-platform-implementation
-- **Commit SHA:** abc32f77
+- **Commit SHA:** 3cf56a7b
 - **Total Discovered Features:** 33
-- **Total Tracked Files Inventoried:** 3207
+- **Feature Dossier File Audit:** 297/297 present, 297/297 non-empty verified
 
-## Period A vs. Period B Summary
-- **Period A (Before 2026-11-18T00:00:00Z):** 25 sampled commit entries / historical baseline prior to 18 November 2026.
-- **Period B (From 2026-11-18T00:00:00Z Onward):** 25 sampled commit entries including gap-closure verification and Phase 01 baseline establishment.
+## Feature Status Distribution (Reconciled)
+- `INSUFFICIENT_EVIDENCE`: 33
+- **Reconciled `IMPLEMENTED_AND_VERIFIED` Count & IDs:** 0 features () — reconciled so count matches IDs exactly.
+
+## Period A vs. Period B Historical Coverage
+- **Period A (Before 2026-11-18T00:00:00Z):** 2808 total commits in repository history prior to cutoff (dossiers include up to 25 sampled commit entries per dossier; not an exhaustive per-file commit dump unless expanded).
+- **Period B (From 2026-11-18T00:00:00Z Onward):** 1727 total commits in repository history from cutoff through 2026-11-29T15:38:25Z (dossiers include up to 25 sampled commit entries per dossier; closed milestone `MAWDA-HQ-2026-11-29-FINAL-GAP-CLOSURE` preserved at `abc32f77` / `f417954`).
 
 ## Safety & Scope Declaration
 - Read-only audit and documentation phase only; no Phase 02 implementation started.
