@@ -1,15 +1,8 @@
-=== HIGH ADVISORY CLOSURE EVIDENCE (2026-11-29T13:55:15Z) ===
-BASELINE_SHA=5730d35d
-FWD_UPGRADE_RC=153 | BLD_RC=0 | UNIT_RC=0 | INT_RC=0
-AFTER_COUNTS: critical=0, high=5, moderate=20, low=0
---- ADVISORY MATRIX & CANDIDATE VERSIONS ---
-HIGH | pkg=@firebase/firestore | direct=false | fix=firebase@9.14.0(MAJOR) | via=@grpc/grpc-js
-HIGH | pkg=@firebase/firestore-compat | direct=false | fix=firebase@9.14.0(MAJOR) | via=@firebase/firestore
-HIGH | pkg=@firebase/rules-unit-testing | direct=true | fix=@firebase/rules-unit-testing@2.0.7(MAJOR) | via=firebase
-HIGH | pkg=@grpc/grpc-js | direct=false | fix=firebase@9.14.0(MAJOR) | via=@grpc/grpc-js:@grpc/grpc-js: In certain configurations, getAuthContext can return unauthorized certificates as though they were authorized; @grpc/grpc-js:@grpc/grpc-js: The server transmits some error messages thrown by method handlers to the client in status messages
-HIGH | pkg=firebase | direct=true | fix=firebase@9.14.0(MAJOR) | via=@firebase/firestore; @firebase/firestore-compat
-LATEST_NPM_VERSIONS: firebase=13.4.0 | @firebase/rules-unit-testing=6.0.0 | @grpc/grpc-js=1.14.7
---- POST-REMEDIATION HIGH/CRITICAL ITEMS ---
+=== STEP 6 SAFE REMEDIATION EVIDENCE (2026-11-29T14:09:29Z) ===
+BASELINE_SHA=34ab2967
+UPD_RC=0 | BLD_RC=0 | UNIT_RC=0 | INT_RC=2
+COUNTS_AFTER_STEP6: critical=0, high=5, moderate=21, low=0
+--- REMAINING HIGH / CRITICAL ---
 HIGH | @firebase/firestore | via=@grpc/grpc-js
 HIGH | @firebase/firestore-compat | via=@firebase/firestore
 HIGH | @firebase/rules-unit-testing | via=firebase
@@ -20,7 +13,7 @@ HIGH | firebase | via=@firebase/firestore,@firebase/firestore-compat
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 5127.247078
+ℹ duration_ms 4749.180692
 ✔  Script exited successfully (code 0)
 i  emulators: Shutting down emulators.
 i  firestore: Stopping Firestore Emulator
