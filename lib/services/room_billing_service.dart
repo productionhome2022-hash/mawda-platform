@@ -1,15 +1,11 @@
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 
 class RoomBillingService {
-  final FirebaseFirestore _firestore;
   final FirebaseFunctions _functions;
 
   RoomBillingService({
-    FirebaseFirestore? firestore,
     FirebaseFunctions? functions,
-  })  : _firestore = firestore ?? FirebaseFirestore.instance,
-        _functions = functions ?? FirebaseFunctions.instance;
+  }) : _functions = functions ?? FirebaseFunctions.instance;
 
   /// Room rental policy mutations are server-authoritative; direct client writes are disabled.
   Future<void> setRoomRentalPolicy({
