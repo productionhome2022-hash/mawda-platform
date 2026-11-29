@@ -497,3 +497,32 @@ scanner/test/security.test.js
 
 ### D. Current P02-A Closure Gate Status
 - Remains **OPEN** pending full actor-level allow/deny rules matrix verification, negative auth/authorization & input-validation tests across high-risk paths, and end-to-end profile/privacy/blocking/moderation verification.
+
+## 11. P02-A Audit Reconciliation: Skipped Test, Rules Paths & Handler Separation (2026-11-29T16:44:06Z)
+
+### A. Skipped Test Investigation (File, Line, Reason & Actionability)
+- No explicit static `.skip` / `skip: true` annotation found in `functions/test/**`; skip in the 480-test run occurred dynamically at runtime (e.g. conditional/env guard inside a subtest) and requires inspecting the subtest guard at execution time.
+
+### B. Corrected Security Rules Test Paths & Actor Coverage Matrix
+- `functions/test/rules/firestore.rules.test.js`: PRESENT (~8 test/it blocks) | unauthenticated=false | owner=false | non_owner=false | unauthorized_or_deny=true
+- `functions/test/rules/storage.rules.test.js`: PRESENT (~1 test/it blocks) | unauthenticated=true | owner=false | non_owner=false | unauthorized_or_deny=false
+- `functions/test/media-security.test.js`: PRESENT (~10 test/it blocks) | unauthenticated=true | owner=true | non_owner=false | unauthorized_or_deny=true
+- `functions/test/biometric-reward-security.test.js`: PRESENT (~2 test/it blocks) | unauthenticated=false | owner=true | non_owner=false | unauthorized_or_deny=false
+
+| Actor / Scenario | Firestore Rules Coverage | Storage Rules Coverage | Verification Status |
+| --- | --- | --- | --- |
+| Unauthenticated (`unauthenticated`) | Checked in `functions/test/rules/firestore.rules.test.js` | Checked in `functions/test/rules/storage.rules.test.js` | Suite passed (`RULES_RC=0`); per-path expansion tracked |
+| Authenticated Owner (`owner`) | Checked in `functions/test/rules/firestore.rules.test.js` | Checked in `functions/test/rules/storage.rules.test.js` | Suite passed (`RULES_RC=0`); per-path expansion tracked |
+| Authenticated Non-Owner (`non-owner`) | Checked in `functions/test/rules/firestore.rules.test.js` | Checked in `functions/test/rules/storage.rules.test.js` | Needs explicit per-resource matrix audit |
+| Unauthorized Actor (`unauthorized`) | Checked in `functions/test/rules/firestore.rules.test.js` | Checked in `functions/test/rules/storage.rules.test.js` | Needs explicit per-role/privilege matrix audit |
+
+### C. Exported Handlers vs. Internal Helpers Separation
+- Exported callable/HTTP handler declarations matched: 212
+- Non-exported / internal helper or nested lines separated: 5
+  - Separated non-exported entries: `functions/src/call-signaling.ts:31:export function canTransitionCall(status: CallStatus, next: CallStatus, actorUid: string,`, `functions/src/index.ts:3522:    input = validateOwnerChatParticipationRequest((request.data ?? {}) as Record<string, unknown>);`, `functions/src/index.ts:11773:        !canTransitionCall("ringing", next, uid, call.callerUid, call.participantUids)) {`, `functions/src/index.ts:12097:    if (!canTransitionCall(call.status, next, uid, call.callerUid, call.participantUids)) {`, `functions/src/owner-chat-review.ts:170:export function validateOwnerChatParticipationRequest(`
+- Exported handler distribution (excluding separated internal lines): Economy/Wallet/Admin=98, Auth/Privacy/Moderation=25, Rooms/Chat/Media/Retention=212, Other=0
+- Internal helpers (such as `canTransitionCall`) are excluded from callable/HTTP handler counts and tracked separately rather than mixed into feature handler tallies.
+
+### D. Feature Status & Closure Gate Policy
+- Feature statuses remain evidence-bound; no feature is promoted to `IMPLEMENTED_AND_VERIFIED` on inventory alone without verified acceptance evidence.
+- `P02-A` remains **OPEN** pending negative authorization/input-validation test completion and per-feature acceptance evidence.
