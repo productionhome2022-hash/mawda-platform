@@ -192,3 +192,25 @@
   2. Negative authentication and authorization enforcement tests across callable/HTTP endpoints.
   3. Per-feature input validation test suite and manual review of the 6 pattern-scan locations.
   4. End-to-end ownership, profile, privacy, blocking, and moderation verification across private chats, rooms, and media flows.
+
+## 7. P02-A Gap Closure & Evidence Audit (2026-11-29T16:06:33Z)
+
+### A. Contextual Classification of the 6 Pattern-Scan Locations (No Secret Values Printed)
+- `lib/firebase_options.dart:47` (field/context: `apiKey` — Firebase client option field; value intentionally masked/omitted)
+- `lib/firebase_options.dart:62` (field/context: `apiKey` — Firebase client option field; value intentionally masked/omitted)
+- `lib/firebase_options.dart:70` (field/context: `apiKey` — Firebase client option field; value intentionally masked/omitted)
+- `lib/firebase_options.dart:78` (field/context: `apiKey` — Firebase client option field; value intentionally masked/omitted)
+- `lib/firebase_options_nonprod.dart:59` (field/context: `apiKey` — Firebase client option field; value intentionally masked/omitted)
+- `lib/firebase_options_nonprod.dart:66` (field/context: `apiKey` — Firebase client option field; value intentionally masked/omitted)
+- Assessment: These entries occur inside Flutter Firebase client option definitions (`firebase_options.dart` and `firebase_options_nonprod.dart`). Client Firebase config fields identify the app/project configuration rather than server private signing keys; no raw secret or token values were printed or stored in reports.
+
+### B. Callable/HTTP Surface & Security Rules Test Availability
+- Detected `onCall` handlers in `functions/src`: 212
+- Detected `onRequest` handlers in `functions/src`: 5
+- Explicit rules/security test script detected in `functions/package.json`: YES
+- All `functions/test/*.test.js` execution via `node --test`: Exit Code `0` (pass markers: 0, fail markers: 0; log: `phase02_p02a_closure/all_fn_unit_tests.log`).
+
+### C. Honest Remaining Gaps Before Marking All P02-A Features Fully Verified
+- Automated Firestore & Storage Security Rules allow/deny test matrix (unauthenticated, authenticated owner, non-owner/unauthorized actor) was not executed as a standalone emulator rules suite in this step and remains open.
+- Dedicated negative authentication/authorization & input-validation tests across every callable/HTTP endpoint and end-to-end privacy/blocking/moderation/profile ownership integration tests remain open.
+- Accordingly, status labels for F01–F04, F19, F21, and F26 remain strictly evidence-bound without premature promotion to `IMPLEMENTED_AND_VERIFIED`.
