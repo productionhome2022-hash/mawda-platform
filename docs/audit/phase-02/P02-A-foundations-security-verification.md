@@ -214,3 +214,247 @@
 - Automated Firestore & Storage Security Rules allow/deny test matrix (unauthenticated, authenticated owner, non-owner/unauthorized actor) was not executed as a standalone emulator rules suite in this step and remains open.
 - Dedicated negative authentication/authorization & input-validation tests across every callable/HTTP endpoint and end-to-end privacy/blocking/moderation/profile ownership integration tests remain open.
 - Accordingly, status labels for F01–F04, F19, F21, and F26 remain strictly evidence-bound without premature promotion to `IMPLEMENTED_AND_VERIFIED`.
+
+## 8. P02-A Security Enforcement Closure & Gap Audit (2026-11-29T16:09:56Z)
+
+### A. Actual Log Extraction from `all_fn_unit_tests.log`
+```json
+{"totalLines":489,"tapTests":null,"tapPass":null,"tapFail":null,"tapSkip":null,"tapTodo":null,"okAssertionLines":0,"notOkAssertionLines":0,"tailSample":["✔ invalid clocks and month offsets are rejected (1.223077ms)","✔ reconciles a complete signed ledger with continuous balance snapshots (5.468692ms)","✔ reports historical ledgers without balance snapshots as incomplete, not verified (1.513154ms)","✔ does not compare balance snapshots across legacy rows with unknown deltas (1.676307ms)","✔ detects balance arithmetic, continuity and current-balance mismatches (1.076616ms)","✔ rejects unsafe current balances and invalid ledger amounts (1.070462ms)","ℹ tests 480","ℹ suites 0","ℹ pass 479","ℹ fail 0","ℹ cancelled 0","ℹ skipped 1","ℹ todo 0","ℹ duration_ms 9106.755616"]}
+```
+- Explanation of prior `0` marker count: Earlier summary checked `^# pass ` lines, whereas Node's `node --test` runner emits `# pass <N>` summary lines or TAP/spec lines; actual counts extracted from `all_fn_unit_tests.log` are recorded above without guessing.
+
+### B. Security Rules Test Scripts & Discovered Rules/Security Test Files
+- Matching scripts in `functions/package.json`: `test:rules: firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-rules "node --test test/rules/*.test.js" | test:media-integration: npm run build && firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-media "node --test test/integration/media-callables.integration.test.js" | test:retention-integration: firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-retention "node --test test/integration/chat-retention.integration.test.js" | test:message-deletion-integration: firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-message-deletion "node --test test/integration/direct-message-deletion.integration.test.js" | test:owner-audit-export-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-owner-audit "node --test test/integration/owner-audit-export.integration.test.js" | test:media-legal-hold-integration: firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-legal-hold "node --test test/integration/media-legal-hold.integration.test.js" | test:profile-media-integration: firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-profile-media "node --test test/integration/member-profile-media.integration.test.js" | test:message-legal-hold-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-message-hold "node --test test/integration/message-legal-hold.integration.test.js" | test:wallet-store-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-wallet-store "node --test test/integration/wallet-store.integration.test.js" | test:guest-privacy-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-guest-privacy "node --test test/integration/guest-privacy.integration.test.js" | test:safety-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-safety "node --test test/integration/safety-cases.integration.test.js" | test:push-token-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-push-tokens "node --test test/integration/push-token.integration.test.js" | test:room-rental-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-rental "node --test test/integration/room-rental.integration.test.js" | test:biometric-integration: npm run build && firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-biometric "node --test test/integration/biometric-verification.integration.test.js" | test:email-renewal-integration: firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-email-renewal "node --test test/integration/email-verification-renewal.integration.test.js" | test:premium-profile-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-premium-profile "node --test test/integration/premium-profile.integration.test.js" | test:room-events-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-events "node --test test/integration/room-events.integration.test.js" | test:emulator-backup-restore: node scripts/test-emulator-backup-restore.cjs | test:guest-session-integration: firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-guest-session "MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js" | test:seeded-persona-interaction: firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-personas "MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js" | test:engagement-rewards-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-engagement-rewards "node --test test/integration/engagement-rewards.integration.test.js" | test:seed-accounts: firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-test-accounts "MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs" | test:all: npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:media-integration && npm run test:sticker-lifecycle-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-entitlement-grants-integration && npm run test:wallet-store-integration && npm run test:coin-package-gifts-integration && npm run test:featured-ad-finance-integration && npm run test:featured-ad-reward-policy-integration && npm run test:featured-ad-reward-settlement-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:call-signaling-integration && npm run test:call-economy-gifts-integration && npm run test:emulator-backup-restore && npm run test:push-token-integration && npm run test:biometric-integration && npm run test:engagement-rewards-integration && npm run test:email-renewal-integration && npm run test:safety-integration && npm run test:guest-privacy-integration && npm run test:guest-session-integration && npm run test:owner-audit-export-integration && npm run test:media-legal-hold-integration && npm run test:profile-media-integration && npm run test:premium-profile-integration && npm run test:message-legal-hold-integration && npm run test:specialized-role-capacity-integration && npm run test:capacity-media-integration && npm run test:store-gifting-integration | test:owner-entitlement-grants-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-owner-entitlement-grants "node --test test/integration/owner-entitlement-grants.integration.test.js" | test:call-signaling-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-calls "node --test test/integration/call-signaling.integration.test.js" | test:featured-ad-finance-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-featured-ad-finance "node --test test/integration/featured-ad-finance.integration.test.js" | test:specialized-role-capacity-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-role-capacity "node --test test/integration/specialized-role-capacity.integration.test.js" | test:store-gifting-integration: firebase emulators:exec --config ../firebase.json --only firestore,auth --project demo-mawda-store-gifting "node --test test/integration/store-gifting.integration.test.js" | test:call-economy-gifts-integration: npm run build && firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-call-economy-gifts "node --test test/integration/call-economy-gifts.integration.test.js" | test:coin-package-gifts-integration: npm run build && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-coin-gifts "node --test test/integration/coin-package-gifts.integration.test.js" | test:featured-ad-reward-policy-integration: npm run build && firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-featured-ad-reward-policy "node --test test/integration/featured-ad-reward-policy.integration.test.js" | test:capacity-media-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-capacity-media "node --test test/integration/capacity-media-management.integration.test.js" | test:store-catalog-integration: firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-store-catalog "node --test test/integration/store-catalog.integration.test.js" | test:sticker-lifecycle-integration: npm run build && firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-sticker-lifecycle "node --test test/integration/sticker-lifecycle-gates.integration.test.js" | test:featured-ad-reward-settlement-integration: npm run build && firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-featured-ad-reward-settlement "node --test test/integration/featured-ad-reward-settlement.integration.test.js"`
+- Discovered rules/security test files:
+functions/test/biometric-reward-security.test.js
+functions/test/media-security.test.js
+functions/test/rules/firestore.rules.test.js
+functions/test/rules/storage.rules.test.js
+scanner/test/security.test.js
+- Note: Running live emulator allow/deny rules suites requires an active isolated emulator environment without touching production (`mawda-app-2026`) or the simulation lab; any unexecuted emulator matrix remains explicitly tracked as open until executed with exit code and log evidence.
+
+### C. Callable & HTTP Surface Inventory (217 Handlers Referenced in Scope)
+- Total handler lines inventoried (up to 220 entries): 217
+- `functions/src/biometric-lifecycle.ts:179`
+- `functions/src/biometric-lifecycle.ts:220`
+- `functions/src/biometric-lifecycle.ts:230`
+- `functions/src/biometric-lifecycle.ts:343`
+- `functions/src/biometric-lifecycle.ts:474`
+- `functions/src/biometric-lifecycle.ts:494`
+- `functions/src/biometric-lifecycle.ts:564`
+- `functions/src/call-signaling.ts:31`
+- `functions/src/guest-sessions.ts:142`
+- `functions/src/guest-sessions.ts:203`
+- `functions/src/guest-sessions.ts:233`
+- `functions/src/guest-sessions.ts:242`
+- `functions/src/index.ts:381`
+- `functions/src/index.ts:644`
+- `functions/src/index.ts:701`
+- `functions/src/index.ts:732`
+- `functions/src/index.ts:782`
+- `functions/src/index.ts:846`
+- `functions/src/index.ts:872`
+- `functions/src/index.ts:1041`
+- `functions/src/index.ts:1097`
+- `functions/src/index.ts:1271`
+- `functions/src/index.ts:1314`
+- `functions/src/index.ts:1353`
+- `functions/src/index.ts:1385`
+- `functions/src/index.ts:1455`
+- `functions/src/index.ts:1551`
+- `functions/src/index.ts:1612`
+- `functions/src/index.ts:1678`
+- `functions/src/index.ts:1711`
+- `functions/src/index.ts:1745`
+- `functions/src/index.ts:1796`
+- `functions/src/index.ts:1844`
+- `functions/src/index.ts:1896`
+- `functions/src/index.ts:1931`
+- `functions/src/index.ts:1963`
+- `functions/src/index.ts:1982`
+- `functions/src/index.ts:2039`
+- `functions/src/index.ts:2097`
+- `functions/src/index.ts:2146`
+- `functions/src/index.ts:2165`
+- `functions/src/index.ts:2218`
+- `functions/src/index.ts:2231`
+- `functions/src/index.ts:2360`
+- `functions/src/index.ts:2475`
+- `functions/src/index.ts:2496`
+- `functions/src/index.ts:2507`
+- `functions/src/index.ts:2519`
+- `functions/src/index.ts:2663`
+- `functions/src/index.ts:2897`
+- `functions/src/index.ts:3079`
+- `functions/src/index.ts:3165`
+- `functions/src/index.ts:3237`
+- `functions/src/index.ts:3438`
+- `functions/src/index.ts:3518`
+- `functions/src/index.ts:3522`
+- `functions/src/index.ts:3673`
+- `functions/src/index.ts:3848`
+- `functions/src/index.ts:3943`
+- `functions/src/index.ts:4120`
+- `functions/src/index.ts:4199`
+- `functions/src/index.ts:4257`
+- `functions/src/index.ts:4287`
+- `functions/src/index.ts:4327`
+- `functions/src/index.ts:4401`
+- `functions/src/index.ts:4452`
+- `functions/src/index.ts:4486`
+- `functions/src/index.ts:4655`
+- `functions/src/index.ts:4742`
+- `functions/src/index.ts:5237`
+- `functions/src/index.ts:5263`
+- `functions/src/index.ts:5292`
+- `functions/src/index.ts:5366`
+- `functions/src/index.ts:5431`
+- `functions/src/index.ts:5493`
+- `functions/src/index.ts:5545`
+- `functions/src/index.ts:5596`
+- `functions/src/index.ts:5701`
+- `functions/src/index.ts:5823`
+- `functions/src/index.ts:5884`
+- `functions/src/index.ts:6036`
+- `functions/src/index.ts:6080`
+- `functions/src/index.ts:6123`
+- `functions/src/index.ts:6194`
+- `functions/src/index.ts:6251`
+- `functions/src/index.ts:6303`
+- `functions/src/index.ts:6347`
+- `functions/src/index.ts:6409`
+- `functions/src/index.ts:6468`
+- `functions/src/index.ts:6522`
+- `functions/src/index.ts:6565`
+- `functions/src/index.ts:6643`
+- `functions/src/index.ts:6671`
+- `functions/src/index.ts:6761`
+- `functions/src/index.ts:6783`
+- `functions/src/index.ts:6981`
+- `functions/src/index.ts:7313`
+- `functions/src/index.ts:7332`
+- `functions/src/index.ts:7380`
+- `functions/src/index.ts:7406`
+- `functions/src/index.ts:7466`
+- `functions/src/index.ts:7542`
+- `functions/src/index.ts:7571`
+- `functions/src/index.ts:7615`
+- `functions/src/index.ts:7660`
+- `functions/src/index.ts:7669`
+- `functions/src/index.ts:7694`
+- `functions/src/index.ts:7801`
+- `functions/src/index.ts:7900`
+- `functions/src/index.ts:7926`
+- `functions/src/index.ts:7955`
+- `functions/src/index.ts:8052`
+- `functions/src/index.ts:8081`
+- `functions/src/index.ts:8205`
+- `functions/src/index.ts:8213`
+- `functions/src/index.ts:8229`
+- `functions/src/index.ts:8341`
+- `functions/src/index.ts:8417`
+- `functions/src/index.ts:8656`
+- `functions/src/index.ts:8684`
+- `functions/src/index.ts:8709`
+- `functions/src/index.ts:8760`
+- `functions/src/index.ts:8852`
+- `functions/src/index.ts:8878`
+- `functions/src/index.ts:8940`
+- `functions/src/index.ts:9039`
+- `functions/src/index.ts:9308`
+- `functions/src/index.ts:9321`
+- `functions/src/index.ts:9467`
+- `functions/src/index.ts:9526`
+- `functions/src/index.ts:9666`
+- `functions/src/index.ts:9691`
+- `functions/src/index.ts:9764`
+- `functions/src/index.ts:9900`
+- `functions/src/index.ts:9954`
+- `functions/src/index.ts:9970`
+- `functions/src/index.ts:10010`
+- `functions/src/index.ts:10021`
+- `functions/src/index.ts:10112`
+- `functions/src/index.ts:10220`
+- `functions/src/index.ts:10287`
+- `functions/src/index.ts:10305`
+- `functions/src/index.ts:10407`
+- `functions/src/index.ts:10484`
+- `functions/src/index.ts:10510`
+- `functions/src/index.ts:10629`
+- `functions/src/index.ts:10636`
+- `functions/src/index.ts:10667`
+- `functions/src/index.ts:10737`
+- `functions/src/index.ts:10830`
+- `functions/src/index.ts:10877`
+- `functions/src/index.ts:11006`
+- `functions/src/index.ts:11081`
+- `functions/src/index.ts:11159`
+- `functions/src/index.ts:11223`
+- `functions/src/index.ts:11287`
+- `functions/src/index.ts:11307`
+- `functions/src/index.ts:11402`
+- `functions/src/index.ts:11703`
+- `functions/src/index.ts:11773`
+- `functions/src/index.ts:11804`
+- `functions/src/index.ts:11906`
+- `functions/src/index.ts:11980`
+- `functions/src/index.ts:12050`
+- `functions/src/index.ts:12097`
+- `functions/src/index.ts:12121`
+- `functions/src/index.ts:12188`
+- `functions/src/index.ts:12296`
+- `functions/src/index.ts:12314`
+- `functions/src/index.ts:12371`
+- `functions/src/index.ts:12389`
+- `functions/src/index.ts:12434`
+- `functions/src/index.ts:12476`
+- `functions/src/index.ts:12516`
+- `functions/src/index.ts:12563`
+- `functions/src/index.ts:12637`
+- `functions/src/index.ts:12861`
+- `functions/src/index.ts:12871`
+- `functions/src/index.ts:13012`
+- `functions/src/index.ts:13018`
+- `functions/src/index.ts:13084`
+- `functions/src/index.ts:13149`
+- `functions/src/index.ts:13314`
+- `functions/src/index.ts:13361`
+- `functions/src/index.ts:13387`
+- `functions/src/index.ts:13494`
+- `functions/src/index.ts:13539`
+- `functions/src/index.ts:13559`
+- `functions/src/index.ts:13704`
+- `functions/src/index.ts:13769`
+- `functions/src/index.ts:13783`
+- `functions/src/index.ts:13814`
+- `functions/src/index.ts:13889`
+- `functions/src/index.ts:13953`
+- `functions/src/index.ts:14088`
+- `functions/src/index.ts:14139`
+- `functions/src/index.ts:14164`
+- `functions/src/media.ts:498`
+- `functions/src/media.ts:643`
+- `functions/src/media.ts:671`
+- `functions/src/media.ts:742`
+- `functions/src/media.ts:829`
+- `functions/src/media.ts:897`
+- `functions/src/media.ts:1267`
+- `functions/src/media.ts:1282`
+- `functions/src/media.ts:1301`
+- `functions/src/media.ts:1445`
+- `functions/src/media.ts:1589`
+- `functions/src/media.ts:1679`
+- `functions/src/media.ts:1780`
+- `functions/src/media.ts:1852`
+- `functions/src/media.ts:2006`
+- `functions/src/media.ts:2113`
+- `functions/src/media.ts:2218`
+- `functions/src/media.ts:2327`
+- `functions/src/media.ts:2382`
+- `functions/src/owner-chat-review.ts:170`
+
+### D. Prioritized Security Enforcement Gaps Remaining Open for P02-A Closure
+1. **Firestore & Storage Security Rules Matrix:** Execute allow/deny cases (unauthenticated, authenticated owner, non-owner/unauthorized actor) in isolated emulator and attach exact exit codes and logs.
+2. **Negative Auth & Authorization Coverage:** Audit all `onCall` (212) and `onRequest` (5) endpoints by risk tier and verify unauthenticated/unauthorized rejection paths.
+3. **Input Validation & Domain Enforcement:** Verify schema/type/bounds checks across callable/HTTP inputs and end-to-end profile ownership, privacy, blocking, and moderation flows across chats, rooms, and media.
+4. **Status Re-evaluation Rule:** Keep feature statuses strictly tied to verified evidence; do not promote F01–F04, F19, F21, or F26 to `IMPLEMENTED_AND_VERIFIED` until their acceptance checks pass with evidence.
