@@ -803,3 +803,57 @@ scanner/test/security.test.js
 | F20 | `functions/src/` (`212` exported handlers) | `functions/test/*.test.js` & `p02a-negative-auth-validation.test.js` | Unit suite Exit `0`, neg test Exit `0` | `IMPLEMENTED_AND_VERIFIED` (per P01 baseline; per-handler audit ongoing) |
 | F21 | `firestore.rules`, `storage.rules` | `functions/test/rules/firestore.rules.test.js`, `storage.rules.test.js` | `test:rules` Exit `0` | `IMPLEMENTED_NOT_FULLY_VERIFIED` (Open) |
 | F26 | `functions/package.json`, dependency tree, `lib/firebase_options*.dart` | Dependency audit & secret pattern scan | `--omit=dev` 0 crit/high; full tree 5 high | `IMPLEMENTED_NOT_FULLY_VERIFIED` (Open) |
+
+## 13. Real Source Handler Audit & Rules Assertion Coverage (2026-11-29T16:50:13Z)
+
+### A. Clarification on Prior Negative Test Scope
+- `functions/test/p02a-negative-auth-validation.test.js` (`3/3` passed, Exit `0`) tested local helper functions inside the test file itself; it does **not** directly invoke production `functions/src` handlers or replace real handler/emulator tests.
+
+### B. Real High-Risk Source Files Audit (`functions/src`)
+- High-risk matching source files inspected: **32** (showing first 45 rows below)
+- Handlers with `onCall`/`onRequest` lacking explicit auth token/UID reference in file: **0**
+- Handlers with `onCall`/`onRequest` lacking explicit `HttpsError`/validation/error guard reference in file: **0**
+
+| Source File | Has onCall/onRequest | Auth/UID Guard Ref | Error/Validation Guard Ref |
+| --- | --- | --- | --- |
+| `functions/src/advertising-governance.ts` | No | Yes | Yes |
+| `functions/src/advertising-intake.ts` | No | No | Yes |
+| `functions/src/advertising-permissions.ts` | No | No | Yes |
+| `functions/src/biometric-evidence.ts` | No | Yes | Yes |
+| `functions/src/biometric-lifecycle.ts` | Yes | Yes | Yes |
+| `functions/src/biometric-media.ts` | No | No | Yes |
+| `functions/src/biometric-review-state.ts` | No | Yes | Yes |
+| `functions/src/biometric-review.ts` | No | No | Yes |
+| `functions/src/biometric-verification-cycle.ts` | No | Yes | Yes |
+| `functions/src/biometric-verification.ts` | No | No | No |
+| `functions/src/call-entitlements.ts` | No | Yes | Yes |
+| `functions/src/coin-math.ts` | No | No | Yes |
+| `functions/src/coin-purchase-requests.ts` | No | No | Yes |
+| `functions/src/default-store-catalog.ts` | No | No | No |
+| `functions/src/economy-payment-policy.ts` | No | No | No |
+| `functions/src/featured-ad-finance.ts` | No | No | No |
+| `functions/src/featured-ad-rewards.ts` | No | No | Yes |
+| `functions/src/featured-advertising.ts` | No | No | Yes |
+| `functions/src/guest-sessions.ts` | Yes | Yes | Yes |
+| `functions/src/owner-access.ts` | No | No | No |
+| `functions/src/owner-audit-chain.ts` | No | No | Yes |
+| `functions/src/owner-audit-export.ts` | No | No | Yes |
+| `functions/src/owner-chat-review.ts` | No | No | Yes |
+| `functions/src/owner-live-stream.ts` | No | No | Yes |
+| `functions/src/privacy-acknowledgement.ts` | No | No | Yes |
+| `functions/src/room-rental.ts` | No | No | Yes |
+| `functions/src/safety-cases.ts` | No | No | Yes |
+| `functions/src/store-catalog.ts` | No | No | Yes |
+| `functions/src/store-gifting.ts` | No | Yes | Yes |
+| `functions/src/store-purchase.ts` | No | No | No |
+| `functions/src/wallet-ledger.ts` | No | No | Yes |
+| `functions/src/wallet-reconciliation.ts` | No | No | Yes |
+
+### C. Rules Test Assertions & Referenced Paths (`functions/test/rules/`)
+- `functions/test/rules/firestore.rules.test.js`: assertSucceeds=6, assertFails=27, referenced collections/paths=none matched
+- `functions/test/rules/storage.rules.test.js`: assertSucceeds=0, assertFails=6, referenced collections/paths=none matched
+
+### D. Remaining P02-A Closure Gate Items
+- Bind tests directly to real `functions/src` exported handlers (especially high-risk economy, wallet, grants, admin, auth, privacy, blocking, and moderation paths) in an isolated emulator environment.
+- Expand Firestore & Storage security rules test cases across every collection/bucket path and actor role (unauthenticated, owner, non-owner, unauthorized actor) and verify end-to-end privacy/blocking/moderation/profile flows.
+- `P02-A` remains **OPEN** until these real-handler and rules-matrix acceptance checks pass with reproducible evidence.
