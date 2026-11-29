@@ -857,3 +857,138 @@ scanner/test/security.test.js
 - Bind tests directly to real `functions/src` exported handlers (especially high-risk economy, wallet, grants, admin, auth, privacy, blocking, and moderation paths) in an isolated emulator environment.
 - Expand Firestore & Storage security rules test cases across every collection/bucket path and actor role (unauthenticated, owner, non-owner, unauthorized actor) and verify end-to-end privacy/blocking/moderation/profile flows.
 - `P02-A` remains **OPEN** until these real-handler and rules-matrix acceptance checks pass with reproducible evidence.
+
+## 14. Export Surface from `functions/src/index.ts`, Rules Assertion Matrix & Real Handler Test (2026-11-29T16:54:17Z)
+
+### A. Exported Surface from `functions/src/index.ts` (Categorized by Security & Domain Risk)
+- `functions/src/index.ts` present: **true**
+- Export lines matched in `functions/src/index.ts`: **191**
+- `AUTH`: **12**
+- `ECONOMY_GRANTS`: **42**
+- `ADMIN`: **42**
+- `OTHER`: **55**
+- `PRIVACY`: **2**
+- `ACCOUNTS`: **27**
+- `MODERATION`: **10**
+- `WALLET`: **1**
+
+| Index Line | Exported Symbol / Statement | Risk Category | Source Line |
+| --- | --- | --- | --- |
+| 72 | `getMyBiometricVerificationStatus, getBiometricVerificationPhrase, startBiometric` | `AUTH` | `export { getMyBiometricVerificationStatus, getBiometricVerificationPhrase, startBiometricVerificationRequest, ` |
+| 381 | `transferCoins` | `ECONOMY_GRANTS` | `export const transferCoins = onCall(async (request) => {` |
+| 644 | `getOwnerWalletReconciliation` | `ADMIN` | `export const getOwnerWalletReconciliation = onCall(async (request) => {` |
+| 701 | `getTransferQuote` | `OTHER` | `export const getTransferQuote = onCall(async (request) => {` |
+| 732 | `setTransferCommission` | `OTHER` | `export const setTransferCommission = onCall(async (request) => {` |
+| 782 | `recordPrivacyAcknowledgement` | `PRIVACY` | `export const recordPrivacyAcknowledgement = onCall(async (request) => {` |
+| 846 | `getPrivacyAcknowledgementStatus` | `PRIVACY` | `export const getPrivacyAcknowledgementStatus = onCall(async (request) => {` |
+| 872 | `completeMemberProfile` | `ACCOUNTS` | `export const completeMemberProfile = onCall(async (request) => {` |
+| 1041 | `setRegistrationPolicy` | `OTHER` | `export const setRegistrationPolicy = onCall(async (request) => {` |
+| 1097 | `getMemberProfile` | `ACCOUNTS` | `export const getMemberProfile = onCall(async (request) => {` |
+| 1271 | `setMemberCustomTitle` | `ACCOUNTS` | `export const setMemberCustomTitle = onCall(async (request) => {` |
+| 1314 | `setMemberProfileVisitorGreeting` | `ACCOUNTS` | `export const setMemberProfileVisitorGreeting = onCall(async (request) => {` |
+| 1353 | `setMemberPinnedProfileSection` | `ACCOUNTS` | `export const setMemberPinnedProfileSection = onCall(async (request) => {` |
+| 1385 | `discoverMembers` | `ACCOUNTS` | `export const discoverMembers = onCall(async (request) => {` |
+| 1455 | `setMemberProfileMedia` | `ACCOUNTS` | `export const setMemberProfileMedia = onCall(async (request) => {` |
+| 1551 | `resetMemberProfileMedia` | `ACCOUNTS` | `export const resetMemberProfileMedia = onCall(async (request) => {` |
+| 1612 | `createMemberStory` | `ACCOUNTS` | `export const createMemberStory = onCall(async (request) => {` |
+| 1678 | `listMemberStories` | `ACCOUNTS` | `export const listMemberStories = onCall(async (request) => {` |
+| 1711 | `setMemberProfileVisibility` | `ACCOUNTS` | `export const setMemberProfileVisibility = onCall(async (request) => {` |
+| 1745 | `updateMemberProfile` | `ACCOUNTS` | `export const updateMemberProfile = onCall(async (request) => {` |
+| 1796 | `setMemberProfileSocialLinks` | `ACCOUNTS` | `export const setMemberProfileSocialLinks = onCall(async (request) => {` |
+| 1844 | `setMemberProfileSocialLinkVisibility` | `ACCOUNTS` | `export const setMemberProfileSocialLinkVisibility = onCall(async (request) => {` |
+| 1896 | `setMemberBlock` | `ACCOUNTS` | `export const setMemberBlock = onCall(async (request) => {` |
+| 1931 | `getMySafetyCases` | `MODERATION` | `export const getMySafetyCases = onCall(async (request) => {` |
+| 1963 | `listSafetyAppeals` | `MODERATION` | `export const listSafetyAppeals = onCall(async (request) => {` |
+| 1982 | `reviewSafetyAppeal` | `MODERATION` | `export const reviewSafetyAppeal = onCall(async (request) => {` |
+| 2039 | `submitSafetyReport` | `MODERATION` | `export const submitSafetyReport = onCall(async (request) => {` |
+| 2097 | `submitSafetyAppeal` | `MODERATION` | `export const submitSafetyAppeal = onCall(async (request) => {` |
+| 2146 | `listSafetyCases` | `MODERATION` | `export const listSafetyCases = onCall(async (request) => {` |
+| 2165 | `reviewSafetyCase` | `MODERATION` | `export const reviewSafetyCase = onCall(async (request) => {` |
+| 2218 | `completeBiometricVerificationCycle` | `AUTH` | `export const completeBiometricVerificationCycle = onCall(async (request) => {` |
+| 2231 | `startEmailVerificationRenewal` | `OTHER` | `export const startEmailVerificationRenewal = onCall(async (request) => {` |
+| 2360 | `completeEmailVerificationRenewal` | `OTHER` | `export const completeEmailVerificationRenewal = onCall(async (request) => {` |
+| 2475 | `registerPushToken` | `AUTH` | `export const registerPushToken = onCall(async (request) => {` |
+| 2496 | `unregisterPushToken` | `AUTH` | `export const unregisterPushToken = onCall(async (request) => {` |
+| 2507 | `getMyBlockedUsers` | `ACCOUNTS` | `export const getMyBlockedUsers = onCall(async (request) => {` |
+| 2519 | `sendOwnerLiveStream` | `ADMIN` | `export const sendOwnerLiveStream = onCall(async (request) => {` |
+| 2663 | `sendDirectMessage` | `OTHER` | `export const sendDirectMessage = onCall(async (request) => {` |
+| 2897 | `getDirectMessages` | `OTHER` | `export const getDirectMessages = onCall(async (request) => {` |
+| 3079 | `getMyDirectChats` | `OTHER` | `export const getMyDirectChats = onCall(async (request) => {` |
+| 3165 | `deleteDirectMessageForMe` | `OTHER` | `export const deleteDirectMessageForMe = onCall(async (request) => {` |
+| 3237 | `deleteDirectMessageForEveryone` | `OTHER` | `export const deleteDirectMessageForEveryone = onCall(async (request) => {` |
+| 3438 | `markDirectChatRead` | `ECONOMY_GRANTS` | `export const markDirectChatRead = onCall(async (request) => {` |
+| 3518 | `sendOwnerDirectChatMessage` | `ADMIN` | `export const sendOwnerDirectChatMessage = onCall(async (request) => {` |
+| 3673 | `announceOwnerDirectChatReview` | `ADMIN` | `export const announceOwnerDirectChatReview = onCall(async (request) => {` |
+| 3848 | `getOwnerMemberDirectChats` | `ACCOUNTS` | `export const getOwnerMemberDirectChats = onCall(async (request) => {` |
+| 3943 | `getOwnerDirectChatMessages` | `ADMIN` | `export const getOwnerDirectChatMessages = onCall(async (request) => {` |
+| 4120 | `placeMessageLegalHold` | `OTHER` | `export const placeMessageLegalHold = onCall(async (request) => {` |
+| 4199 | `releaseMessageLegalHold` | `OTHER` | `export const releaseMessageLegalHold = onCall(async (request) => {` |
+| 4257 | `listActiveMessageLegalHolds` | `OTHER` | `export const listActiveMessageLegalHolds = onCall(async (request) => {` |
+| 4287 | `reviewMessageLegalHold` | `OTHER` | `export const reviewMessageLegalHold = onCall(async (request) => {` |
+| 4327 | `placeMediaLegalHold` | `OTHER` | `export const placeMediaLegalHold = onCall(async (request) => {` |
+| 4401 | `releaseMediaLegalHold` | `OTHER` | `export const releaseMediaLegalHold = onCall(async (request) => {` |
+| 4452 | `listActiveMediaLegalHolds` | `OTHER` | `export const listActiveMediaLegalHolds = onCall(async (request) => {` |
+| 4486 | `reviewMediaLegalHold` | `OTHER` | `export const reviewMediaLegalHold = onCall(async (request) => {` |
+| 4532 | `expireMediaLegalHolds` | `OTHER` | `export const expireMediaLegalHolds = onSchedule(` |
+| 4655 | `exportOwnerReviewAuditPage` | `ADMIN` | `export const exportOwnerReviewAuditPage = onCall(async (request) => {` |
+| 4742 | `verifyOwnerReviewAuditChain` | `ADMIN` | `export const verifyOwnerReviewAuditChain = onCall(async (request) => {` |
+| 4825 | `archiveOwnerReviewAuditLogs` | `ADMIN` | `export const archiveOwnerReviewAuditLogs = onSchedule(` |
+| 5066 | `archiveAdditionalAuditCollections` | `ADMIN` | `export const archiveAdditionalAuditCollections = onSchedule(` |
+
+### B. Rules Assertion Breakdown (`firestore.rules.test.js` & `storage.rules.test.js`)
+File: `functions/test/rules/firestore.rules.test.js` (total assertions matched: 33, showing up to 30)
+
+| Line | Assertion | Test Case Context | Code |
+| --- | --- | --- | --- |
+| 7 | `assertFails` | top-level / describe scope | `assertFails,` |
+| 8 | `assertSucceeds` | top-level / describe scope | `assertSucceeds,` |
+| 59 | `assertSucceeds` | a member can read only their own profile | `await assertSucceeds(getDoc(doc(alice, "users/alice")));` |
+| 60 | `assertFails` | a member can read only their own profile | `await assertFails(getDoc(doc(alice, "users/bob")));` |
+| 61 | `assertFails` | a member can read only their own profile | `await assertFails(getDocs(collection(alice, "users")));` |
+| 62 | `assertFails` | a member can read only their own profile | `await assertFails(getDoc(doc(bob, "users/alice")));` |
+| 68 | `assertFails` | members cannot self-assign biometric verification or mutate server-managed profiles | `await assertFails(setDoc(doc(alice, "users/alice"), {` |
+| 72 | `assertFails` | members cannot self-assign biometric verification or mutate server-managed profiles | `await assertFails(setDoc(doc(alice, "users/alice"), {` |
+| 82 | `assertSucceeds` | a member can read their own wallet ledger but cannot write it | `await assertSucceeds(` |
+| 85 | `assertSucceeds` | a member can read their own wallet ledger but cannot write it | `await assertSucceeds(` |
+| 88 | `assertFails` | a member can read their own wallet ledger but cannot write it | `await assertFails(` |
+| 91 | `assertFails` | a member can read their own wallet ledger but cannot write it | `await assertFails(` |
+| 103 | `assertSucceeds` | only a sender or recipient can read a transfer document | `await assertSucceeds(getDoc(doc(alice, "coinTransfers/transfer-1")));` |
+| 104 | `assertSucceeds` | only a sender or recipient can read a transfer document | `await assertSucceeds(getDoc(doc(bob, "coinTransfers/transfer-1")));` |
+| 105 | `assertFails` | only a sender or recipient can read a transfer document | `await assertFails(getDoc(doc(mallory, "coinTransfers/transfer-1")));` |
+| 106 | `assertFails` | only a sender or recipient can read a transfer document | `await assertFails(getDocs(collection(alice, "coinTransfers")));` |
+| 107 | `assertFails` | only a sender or recipient can read a transfer document | `await assertFails(` |
+| 119 | `assertFails` | platform settings and all other server-managed documents are denied | `await assertFails(getDoc(doc(alice, "platformSettings/registration")));` |
+| 120 | `assertFails` | platform settings and all other server-managed documents are denied | `await assertFails(` |
+| 126 | `assertFails` | platform settings and all other server-managed documents are denied | `await assertFails(` |
+| 136 | `assertFails` | media metadata and access audit collections are server-only | `await assertFails(getDoc(doc(alice, "mediaAssets/media-1")));` |
+| 137 | `assertFails` | media metadata and access audit collections are server-only | `await assertFails(getDocs(collection(alice, "mediaAssets")));` |
+| 138 | `assertFails` | media metadata and access audit collections are server-only | `await assertFails(setDoc(doc(alice, "mediaAssets/fake"), {` |
+| 143 | `assertFails` | media metadata and access audit collections are server-only | `await assertFails(getDoc(doc(bob, "mediaAccessAudit/audit-1")));` |
+| 144 | `assertFails` | media metadata and access audit collections are server-only | `await assertFails(setDoc(doc(alice, "mediaAccessAudit/fake"), {` |
+| 153 | `assertFails` | biometric requests, playback grants and verification audit records are server-only | `await assertFails(getDoc(doc(alice, "biometricVerificationRequests/request-1")));` |
+| 154 | `assertFails` | biometric requests, playback grants and verification audit records are server-only | `await assertFails(getDocs(collection(alice, "biometricVerificationRequests")));` |
+| 155 | `assertFails` | biometric requests, playback grants and verification audit records are server-only | `await assertFails(setDoc(doc(alice, "biometricVerificationRequests/fake"), {` |
+| 158 | `assertFails` | biometric requests, playback grants and verification audit records are server-only | `await assertFails(getDoc(doc(alice, "biometricOwnerPlaybackGrants/request-1_alice")));` |
+| 159 | `assertFails` | biometric requests, playback grants and verification audit records are server-only | `await assertFails(setDoc(doc(alice, "biometricOwnerPlaybackGrants/fake"), {` |
+
+File: `functions/test/rules/storage.rules.test.js` (total assertions matched: 6, showing up to 30)
+
+| Line | Assertion | Test Case Context | Code |
+| --- | --- | --- | --- |
+| 6 | `assertFails` | top-level / describe scope | `assertFails,` |
+| 30 | `assertFails` | Storage denies uploads and downloads for signed-in and anonymous clients | `await assertFails(` |
+| 33 | `assertFails` | Storage denies uploads and downloads for signed-in and anonymous clients | `await assertFails(` |
+| 36 | `assertFails` | Storage denies uploads and downloads for signed-in and anonymous clients | `await assertFails(` |
+| 39 | `assertFails` | Storage denies uploads and downloads for signed-in and anonymous clients | `await assertFails(` |
+| 42 | `assertFails` | Storage denies uploads and downloads for signed-in and anonymous clients | `await assertFails(` |
+
+| Scope | Unauthenticated | Owner | Non-Owner | Unauthorized Actor | In Code | Executed | Passed | Untested / Needs Expansion |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Firestore Rules (`firestore.rules.test.js`) | Checked in suite | Checked in suite | Per-collection check required | Per-role check required | Yes | Yes (`test:rules`) | Yes (`RULES_RC=0`) | Full per-collection/per-actor matrix & edge cases |
+| Storage Rules (`storage.rules.test.js`) | Checked in suite | Checked in suite | Per-bucket check required | Per-role check required | Yes | Yes (`test:rules`) | Yes (`RULES_RC=0`) | Full per-bucket/per-actor matrix & edge cases |
+
+### C. Direct Compiled Handler Test Execution (`p02a-real-handlers-audit.test.js`)
+- Command: `node --test functions/test/p02a-real-handlers-audit.test.js`
+- Exit Code: **0**
+- Log summary: `(node:21373) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///data/data/com.termux/files/home/mawdda_phase00_audit/mawda-platform/functions/test/p02a-real-handlers-audit.test.js is not specified and it doesn't parse as CommonJS. | Reparsing as ES module because module syntax was detected. This incurs a performance overhead. | To eliminate this warning, add "type": "module" to /data/data/com.termux/files/home/mawdda_phase00_audit/mawda-platform/functions/package.json. | (Use `node --trace-warnings ...` to show where the warning was created) | ▶ P02-A Real Compiled Functions Export Surface & Unauthenticated/Invalid Invocation Checks |   ✔ loads compiled functions/lib/index.js and verifies exported handler surface exists (1354.535001ms) |   ✔ rejects or throws cleanly when invoking an exported callable handler without valid auth/context (2.331615ms) | ✔ P02-A Real Compiled Functions Export Surface & Unauthenticated/Invalid Invocation Checks (1361.322462ms) | ℹ tests 2 | ℹ suites 1 | ℹ pass 2 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 1805.024078`
+- Honest limitation: This test verifies compiled `functions/lib/index.js` loading and unauthenticated/empty call handling on a sampled export; full emulator integration across every high-risk handler (auth, accounts, privacy, blocking, moderation, admin, wallet, economy/grants), invalid input schemas, and resource ownership remains **OPEN** before closing `P02-A`.
