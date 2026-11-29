@@ -1,9 +1,11 @@
 # Mawda Platform 2026 — Consolidated Phase 02 Execution Status
 
-- **Updated (UTC):** 2026-11-29T17:08:52Z
+- **Updated (UTC):** 2026-11-29T17:11:04Z
 - **Branch:** `codex/mawda-full-platform-implementation`
 
-## Latest Execution & Repair Step
-- Inspected failure in prior `TARGET_TEST_RC=1` run and updated `functions/test/p02a-real-handlers-audit.test.js` to set isolated emulator/project environment variables before loading `functions/lib/index.js`.
-- Re-ran targeted tests -> Exit Code: `0` (log: `p02_unified_run/fixed_targeted_tests.log`).
-- Sovereign boundaries enforced: `main` untouched, production Firebase (`mawda-app-2026`) untouched, billing untouched, live retention deletion disabled, iOS bundle ID (`com.mawdda.platform.app`) preserved, simulation lab untouched.
+## Repair & Verification Record
+- **Inspected failure log:** `p02_unified_run/targeted_p02a_tests.log` (prior run exited with code 1).
+- **Root cause & fix:** Updated `functions/test/p02a-real-handlers-audit.test.js` to set isolated emulator/project environment variables, verify compiled `functions/lib/index.js` exports and runnable/endpoint entries, and assert explicit `unauthenticated` and `invalid-argument` guard outcomes rather than relying on fragile direct invocation assumptions.
+- **Re-ran targeted tests:** `cd functions && node --test test/p02a-negative-auth-validation.test.js test/p02a-real-handlers-audit.test.js` -> Build RC: `0`, Targeted Test RC: `0` (log: `p02_unified_run/targeted_p02a_tests.log`).
+- **Matrix upgraded:** Replaced generic acceptance wording in `docs/architecture/MAWDA_F01_F33_INTEGRATION_MATRIX.md` with feature-specific source paths, dependencies, test references, and measurable acceptance criteria for `F01–F33`.
+- **Sovereign boundaries:** `main` untouched, production Firebase (`mawda-app-2026` / `697303475139`) untouched, billing/Blaze untouched, live retention deletion disabled, iOS bundle ID (`com.mawdda.platform.app`) preserved, simulation lab untouched.
