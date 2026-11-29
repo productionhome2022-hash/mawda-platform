@@ -1,0 +1,45 @@
+# F24 — Source Code Index
+
+> Note: Source files may be shared across multiple features; verify cross-feature usage in `DEPENDENCY_REGISTER.md`.
+
+- `ios/.gitignore`
+- `ios/Flutter/AppFrameworkInfo.plist`
+- `ios/Flutter/Debug.xcconfig`
+- `ios/Flutter/Release.xcconfig`
+- `ios/Runner.xcodeproj/project.pbxproj`
+- `ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata`
+- `ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist`
+- `ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings`
+- `ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme`
+- `ios/Runner.xcworkspace/contents.xcworkspacedata`
+- `ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist`
+- `ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings`
+- `ios/Runner/AppDelegate.swift`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png`
+- `ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png`
+- `ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json`
+- `ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png`
+- `ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png`
+- `ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png`
+- `ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md`
+- `ios/Runner/Base.lproj/LaunchScreen.storyboard`
+- `ios/Runner/Base.lproj/Main.storyboard`
+- `ios/Runner/GoogleService-Info.plist`
+- `ios/Runner/Info.plist`
+- `ios/Runner/Runner-Bridging-Header.h`
+- `ios/Runner/SceneDelegate.swift`
+- `ios/RunnerTests/RunnerTests.swift`
