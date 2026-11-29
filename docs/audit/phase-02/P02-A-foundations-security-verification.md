@@ -480,3 +480,20 @@ scanner/test/security.test.js
 ### D. Remaining Security Verification Work Before Full P02-A Sign-Off
 - Verify every allow/deny case inside `firestore.rules.test.js` and `storage.rules.test.js` (unauthenticated, owner, non-owner/unauthorized) with passing emulator execution.
 - Complete targeted negative auth/authorization & input-validation tests across high-risk economy/auth/moderation handlers and end-to-end ownership/privacy/moderation flows.
+
+## 10. P02-A Skipped Test Audit, Rules Coverage Check & Handler Classification Refinement (2026-11-29T16:38:05Z)
+
+### A. Skipped Test Identification & Reason Check
+- Context extracted from `all_fn_unit_tests.log`: L484: ℹ fail 0 // L485: ℹ cancelled 0 // L486: ℹ skipped 1 // L487: ℹ todo 0 // L488: ℹ duration_ms 9106.755616
+
+### B. Security Rules Test Files Coverage Audit (Static Inspection — No Re-run of Passing Rules Suite)
+- `functions/test/firestore.rules.test.js`: NOT_FOUND
+- `functions/test/storage.rules.test.js`: NOT_FOUND
+- `functions/test/media-security.test.js`: ~10 test/it blocks | unauth=true | owner=true | deny=true
+- `functions/test/biometric-reward-security.test.js`: ~2 test/it blocks | unauth=false | owner=true | deny=false
+
+### C. Refined Callable / HTTP Surface vs. Internal Helpers Audit
+- Total matched lines: 217 | Exported handler declarations: 214 | Non-exported/helper/call lines: 3
+
+### D. Current P02-A Closure Gate Status
+- Remains **OPEN** pending full actor-level allow/deny rules matrix verification, negative auth/authorization & input-validation tests across high-risk paths, and end-to-end profile/privacy/blocking/moderation verification.
