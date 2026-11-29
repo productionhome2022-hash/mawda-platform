@@ -5,6 +5,27 @@ export interface CallerAuthLike {
   token?: Record<string, unknown> | null;
 }
 
+export interface AudioPolicyInput {
+  bytes: number;
+  durationSec?: number;
+  isLiveRecording: boolean;
+}
+
+export interface IdempotencyRecordStore {
+  has(key: string): boolean;
+  set(key: string, value: unknown): void;
+  get(key: string): unknown;
+}
+
+export const MAX_LIVE_VOICE_SECONDS = 60;
+export const MAX_AUDIO_UPLOAD_BYTES = 5 * 1024 * 1024;
+export const MAX_IMAGE_UPLOAD_BYTES = 3 * 1024 * 1024;
+export const MAX_ORIGINAL_VIDEO_BYTES = 25 * 1024 * 1024;
+export const MAX_SAFE_VIDEO_BYTES = 15 * 1024 * 1024;
+export const MAX_SAFE_VIDEO_SECONDS = 90;
+export const MAX_OWNER_PINNED_PDF_BYTES = 20 * 1024 * 1024;
+export const FOUR_HOURS_MS = 4 * 60 * 60 * 1000;
+
 export function requireAuthenticatedUid(auth: CallerAuthLike | null | undefined): string {
   const uid = typeof auth?.uid === "string" ? auth.uid.trim() : "";
   if (!uid) {
@@ -19,7 +40,8 @@ export function requireOwnerOrAdmin(
   isAdmin = false
 ): string {
   const actorUid = requireAuthenticatedUid(auth);
-  if (actorUid !== ownerUid && !isAdmin) {
+  const tokenAdmin = Boolean(auth?.token && (auth.token["admin"] === true || auth.token["role"] === "owner"));
+  if (actorUid !== ownerUid && !isAdmin && !tokenAdmin) {
     throw new HttpsError("permission-denied", "Insufficient privileges for resource.");
   }
   return actorUid;
@@ -32,12 +54,48 @@ export function requirePositiveFiniteAmount(amount: unknown, fieldName = "amount
   return amount;
 }
 
+export function validateAudioInputPolicy(input: AudioPolicyInput): { ok: true; mode: "live_voice" | "uploaded_audio" } {
+  if (!input || typeof input.bytes !== "number" || !Number.isFinite(input.bytes) || input.bytes <= 0) {
+    throw new HttpsError("invalid-argument", "Audio size must be a positive finite byte count.");
+  }
+  if (input.bytes > MAX_AUDIO_UPLOAD_BYTES) {
+    throw new HttpsError("invalid-argument", "Audio exceeds maximum allowed 5 MiB size.");
+  }
+  if (input.isLiveRecording) {
+    if (
+      typeof input.durationSec !== "number" ||
+      !Number.isFinite(input.durationSec) ||
+      input.durationSec <= 0 ||
+      input.durationSec > MAX_LIVE_VOICE_SECONDS
+    ) {
+      throw new HttpsError("invalid-argument", "Live voice recording must be between 1 and 60 seconds.");
+    }
+    return { ok: true, mode: "live_voice" };
+  }
+  return { ok: true, mode: "uploaded_audio" };
+}
+
+export function executeWithIdempotency<T>(
+  store: IdempotencyRecordStore,
+  idempotencyKey: string,
+  operation: () => T
+): { duplicate: boolean; value: T } {
+  const key = typeof idempotencyKey === "string" ? idempotencyKey.trim() : "";
+  if (!key) {
+    throw new HttpsError("invalid-argument", "Idempotency key is required.");
+  }
+  if (store.has(key)) {
+    return { duplicate: true, value: store.get(key) as T };
+  }
+  const computed = operation();
+  store.set(key, computed);
+  return { duplicate: false, value: computed };
+}
+
 export function assertNonResettingTempDmExpired(firstMessageAtMs: number, nowMs: number): boolean {
-  const FOUR_HOURS_MS = 4 * 60 * 60 * 1000;
   return nowMs - firstMessageAtMs >= FOUR_HOURS_MS;
 }
 
 export function assertMediaItemExpired(mediaSentAtMs: number, nowMs: number): boolean {
-  const FOUR_HOURS_MS = 4 * 60 * 60 * 1000;
   return nowMs - mediaSentAtMs >= FOUR_HOURS_MS;
 }
