@@ -261,3 +261,60 @@ Therefore:
 Green CI on `9e5803cb3cf62c74107f0d89fddb2016aa5710c7` is a verified engineering milestone, not approval for a user pilot. The current platform gap register and release checklist still contain non-CI gates, including independent Firebase Console configuration review, owner identity/MFA/bootstrap verification, real non-production account and device journey acceptance, complete UI/UX owner review, and other explicitly listed feature and operational acceptance items. These must be closed with evidence before a pilot decision.
 
 No merge to `main`, production deployment, production Firebase mutation, billing activation, production data deletion, iOS identity change, or 5,000-persona simulation/lab operation was performed as part of this update.
+
+
+## 12. Current-head verification update — 2026-11-30 13:06 UTC
+
+### Exact branch head
+
+- Branch: `codex/mawda-full-platform-implementation`
+- Exact SHA: `8a635e8ded012362a24aee6322938651b92f3072`
+- Parent: `44998165d99d6d3d83c3dab92faa56c48a4953d0`
+
+### Current-head workflow evidence
+
+The following runs were fetched directly from GitHub Actions and all reference the exact SHA above:
+
+| Workflow | Run ID | Result |
+|---|---:|---|
+| Validate Mawda | 46424310283 | success |
+| Economic phase verification | 46424310361 | success |
+| Push / CodeQL | 46424311110 | success |
+| Dependency Security Audit | 46424310296 | failure |
+
+The Validate Mawda run contains six successful jobs, including Functions compile/unit tests, Flutter analysis/tests/web build, server authorization/retention/economy integration, comprehensive backend emulator integration, and isolated scanner gateway tests/image build. The Economic phase verification Functions build/unit and call-signaling emulator job also succeeded.
+
+These results close the previously documented post-recovery CI uncertainty for this exact SHA. They do not establish live Firebase Console configuration, production acceptance, physical-device acceptance, or release approval.
+
+### Fresh dependency audit — current lockfile
+
+Unlike the older audit evidence in sections 8–11, run `46424310296` audited the committed dependency tree at exact SHA `8a635e8ded012362a24aee6322938651b92f3072`. Its artifact `15379274412` was downloaded and the machine-readable `npm-audit.json` inspected.
+
+| Severity | Findings |
+|---|---:|
+| Critical | 0 |
+| High | 5 |
+| Moderate | 21 |
+| Low | 0 |
+| Total | 26 |
+
+The audit enforcement step failed, as intended, because five high-severity findings remain. The report identifies vulnerable `@grpc/grpc-js` (affected range through 1.13.5; advisories GHSA-m9gg-hp2v-232j and GHSA-f596-whhp-79r4) and transitive Firebase Firestore/compatibility paths. It also reports moderate findings in Firebase Admin/Functions/CLI dependency trees and related packages including OpenTelemetry, glob, minimatch, re2, uuid, and Google Cloud libraries.
+
+The automated fix suggestions for core Firebase packages include major-version changes and/or downgrade recommendations. No blind `npm audit fix --force`, downgrade, advisory suppression, or audit-threshold weakening is authorized. The current dependency-security gate is therefore **OPEN**.
+
+### Remediation constraint and next required proof
+
+The available execution path in this session can inspect GitHub source, Actions logs and artifacts and commit reviewed text changes, but it does not provide a repository checkout or an npm environment in which to regenerate and validate `functions/package-lock.json`. A hand-edited lockfile would not be a safe dependency remediation. Do not modify the manifest/lockfile until a controlled npm resolution can be run and the resulting exact lockfile is tested.
+
+Required next steps:
+1. Resolve the vulnerable gRPC transitive dependency using a compatible, supported Firebase dependency matrix; inspect every proposed direct and transitive version change.
+2. Regenerate the lockfile with npm 10 / Node 22 from the committed manifest; do not hand-edit lock metadata.
+3. Run `npm ci`, `npm audit`, Functions build/unit tests, Firestore/Storage/Auth emulator suites, Flutter analysis/tests/build, and the full validation matrix on one exact SHA.
+4. Require zero Critical and High findings before closing the security gate; record any remaining Moderate findings with explicit disposition rather than suppressing them.
+5. Keep live Firebase, billing, deployment, `main`, iOS identity, and the 5,000-persona simulation lab outside this remediation.
+
+### Current disposition
+
+- Callable entrypoint recovery and the CI/emulator regression matrix: verified green on SHA `8a635e8`.
+- Current dependency security audit: **failed; 5 High / 21 Moderate**.
+- Production Firebase and owner/MFA/real-device/UI acceptance gates: not established by CI and remain subject to their separate evidence and authorization requirements.
