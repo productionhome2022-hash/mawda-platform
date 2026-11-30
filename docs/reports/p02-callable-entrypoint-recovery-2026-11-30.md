@@ -218,3 +218,46 @@ The latest available evidence does **not** establish that all recent operations 
 5. A single-SHA green result for the required CI gates.
 
 No historical failed run was retried as a substitute for testing the corrected source. No test was disabled, no audit threshold was weakened, and no production/Firebase/billing/main-branch/5,000-persona action was performed.
+
+
+## 11. Post-recovery CI verification update — 2026-11-30
+
+### Exact canonical revision
+
+The branch head reviewed for this update is `9e5803cb3cf62c74107f0d89fddb2016aa5710c7` on `codex/mawda-full-platform-implementation`.
+
+### Completed workflow evidence on the same SHA
+
+All three relevant workflow runs completed successfully on this exact SHA:
+
+| Workflow | Run ID | Conclusion |
+|---|---:|---|
+| Validate Mawda | 46417030008 | success |
+| Economic phase verification | 46417030012 | success |
+| Push on canonical development branch | 46417030924 | success |
+
+The Validate Mawda run contains five completed successful jobs:
+
+- Cloud Functions compile and unit tests — success.
+- Flutter analysis, tests and web build — success.
+- Server evidence, authorization and biometric reward integration — success.
+- Comprehensive backend emulator integration — success.
+- Isolated ClamAV scanner gateway tests and image build — success.
+
+This closes the specific post-`c3897ae` CI verification gap recorded above for this SHA, including the comprehensive emulator and scanner jobs. It is CI evidence only; it does not establish production deployment, live Firebase acceptance, physical-device acceptance, or launch authorization.
+
+### Dependency audit remains open
+
+The repository contains `.github/workflows/dependency-security-audit.yml`, configured to run on changes to the Functions package manifest/lockfile and by manual dispatch. The available audit evidence recorded in this report remains from the older SHA `5730d35d704376b763c87116bc42b26050cea9a3` and reported 5 high and 21 moderate findings. No current-lockfile audit result was verified during this update.
+
+Therefore:
+- Do not describe the current dependency tree as clean.
+- Do not close the dependency-security gate.
+- Do not use `npm audit fix --force`, suppress advisories, or weaken the workflow threshold.
+- Obtain a fresh audit against the current lockfile, then remediate with compatible dependency updates and rerun the relevant Firebase/Functions test matrix.
+
+### Release-readiness boundary
+
+Green CI on `9e5803cb3cf62c74107f0d89fddb2016aa5710c7` is a verified engineering milestone, not approval for a user pilot. The current platform gap register and release checklist still contain non-CI gates, including independent Firebase Console configuration review, owner identity/MFA/bootstrap verification, real non-production account and device journey acceptance, complete UI/UX owner review, and other explicitly listed feature and operational acceptance items. These must be closed with evidence before a pilot decision.
+
+No merge to `main`, production deployment, production Firebase mutation, billing activation, production data deletion, iOS identity change, or 5,000-persona simulation/lab operation was performed as part of this update.
