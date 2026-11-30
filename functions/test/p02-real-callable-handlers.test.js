@@ -77,7 +77,12 @@ describe("P02-A Non-Public Exported Callables Discovery, Auth/Input Guards & Sid
     });
 
     const nonPublic = discoverNonPublicCallables(mod);
-    const runnable = nonPublic.filter(([, v]) => v && typeof v.run === "function").slice(0, 15);
+    const runnable = nonPublic.filter(([, v]) =>
+      v && typeof v.run === "function" &&
+      // Scheduled v2 triggers also expose a .run helper, but are not callable
+      // endpoints and must not be probed with callable auth/payload requests.
+      !(v.__endpoint && v.__endpoint.scheduleTrigger)
+    ).slice(0, 15);
     for (const [name, fn] of runnable) {
       let code = "";
       try {
