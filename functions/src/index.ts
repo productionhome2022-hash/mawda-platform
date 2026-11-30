@@ -1,5 +1,5 @@
 import "./app-check-global";
-import { requireAuthenticatedUid, requireOwnerOrAdmin, requirePositiveFiniteAmount } from "./shared/p02SecurityGuards";
+import { requireAuthenticatedUid as requireAuthenticatedAuth } from "./shared/p02SecurityGuards";
 import { isStoreGiftReplayCompatible, isEligibleStoreGiftMemberRecord, isEligibleStoreGiftAuthUser, calculateStoreGiftExpiryMs } from "./store-gifting";
 import { validateGroupCallEntitlementPolicy, isGroupCallBillingCollectionEnabled, projectStoreGiftHistoryEntry, projectGroupCallTestPricingSnapshot, evaluateCallParticipantEntitlements } from "./call-entitlements";
 import { assertPlatformRoleCapacity, platformRoleCapacity, PLATFORM_ROLE_CAPACITY, type NumberedPlatformRole } from "./platform-role-identities";
@@ -138,6 +138,10 @@ import { validateGroupCallPricingPolicy, calculateGroupCallFinalSettlement } fro
 initializeApp();
 
 const db = getFirestore();
+
+function requireAuthenticatedUid(uid?: string | null): string {
+  return requireAuthenticatedAuth(typeof uid === "string" ? { uid, token: {} } : null);
+}
 
 function assertDirectChatRetentionReadyForSystemMessage(chatData: Record<string, unknown>): void {
   if (["deletion_pending", "legal_hold_blocked"].includes(String(chatData.retentionDeletionStatus))) {
