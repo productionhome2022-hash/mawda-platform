@@ -17,6 +17,41 @@ export interface IdempotencyRecordStore {
   get(key: string): unknown;
 }
 
+export type RoomBookingState = "available" | "booked" | "cancelled" | "expired" | "refunded";
+
+export function transitionRoomBookingState(
+  currentState: RoomBookingState,
+  action: "book" | "cancel" | "refund" | "expire",
+  amount?: unknown
+): RoomBookingState {
+  if (action === "book") {
+    requirePositiveFiniteAmount(amount, "bookingAmount");
+    if (currentState === "booked") {
+      throw new HttpsError("failed-precondition", "Room is already booked; duplicate booking prevented.");
+    }
+    return "booked";
+  }
+  if (action === "cancel") {
+    if (currentState !== "booked") {
+      throw new HttpsError("failed-precondition", "Only an active booking can be cancelled.");
+    }
+    return "cancelled";
+  }
+  if (action === "refund") {
+    if (currentState !== "cancelled" && currentState !== "expired") {
+      throw new HttpsError("failed-precondition", "Refund requires a cancelled or expired booking.");
+    }
+    return "refunded";
+  }
+  if (action === "expire") {
+    if (currentState !== "booked") {
+      throw new HttpsError("failed-precondition", "Only an active booking can expire.");
+    }
+    return "expired";
+  }
+  throw new HttpsError("invalid-argument", "Unsupported room booking action.");
+}
+
 export const MAX_LIVE_VOICE_SECONDS = 60;
 export const MAX_AUDIO_UPLOAD_BYTES = 5 * 1024 * 1024;
 export const MAX_IMAGE_UPLOAD_BYTES = 3 * 1024 * 1024;

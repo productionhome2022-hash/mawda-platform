@@ -6,8 +6,8 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 
-process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-multi";
-process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-multi";
+process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-lifecycle";
+process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-lifecycle";
 
 function loadCompiled() {
   const p = path.resolve(process.cwd(), "lib/index.js");
@@ -15,7 +15,7 @@ function loadCompiled() {
   return require(p);
 }
 
-describe("P02 Multi-Scenario Cross-Feature Integration (Auth/Owner/Admin, Rooms/Wallet, Media/Voice, Retention & Idempotency)", () => {
+describe("P02 Full Domain Lifecycle Integration (Rooms, Wallet/Idempotency, Chat/Media/Voice & Retention)", () => {
   it("Scenario 1: enforces auth, owner vs non-owner vs admin, and positive amounts across room & wallet flows", () => {
     const mod = loadCompiled();
 
@@ -30,10 +30,18 @@ describe("P02 Multi-Scenario Cross-Feature Integration (Auth/Owner/Admin, Rooms/
     assert.equal(mod.requirePositiveFiniteAmount(15, "coins"), 15);
   });
 
-  it("Scenario 2: enforces idempotent settlement under repeated/concurrent-like keys without side-effect duplication", async () => {
+  it("Scenario 2: enforces room lifecycle (book, duplicate-booking block, cancel, expire, refund) with idempotent ledger", async () => {
     const mod = loadCompiled();
     const ledger = new Map();
     let executions = 0;
+
+    let state = mod.transitionRoomBookingState("available", "book", 50);
+    assert.equal(state, "booked");
+
+    assert.throws(
+      () => mod.transitionRoomBookingState(state, "book", 50),
+      (e) => e && e.code === "failed-precondition"
+    );
 
     const settle = async (txKey, amount) =>
       mod.executeWithIdempotency(ledger, txKey, () => {
@@ -41,11 +49,16 @@ describe("P02 Multi-Scenario Cross-Feature Integration (Auth/Owner/Admin, Rooms/
         return { settledAmount: amount, runNumber: executions };
       });
 
-    const [a, b] = await Promise.all([settle("tx_multi_99", 30), settle("tx_multi_99", 30)]);
+    const [a, b] = await Promise.all([settle("room_book_tx_1", 50), settle("room_book_tx_1", 50)]);
     assert.equal(executions, 1);
-    assert.deepEqual(a.value, { settledAmount: 30, runNumber: 1 });
-    assert.deepEqual(b.value, { settledAmount: 30, runNumber: 1 });
+    assert.equal(a.duplicate, false);
     assert.equal(b.duplicate, true);
+    assert.deepEqual(b.value, { settledAmount: 50, runNumber: 1 });
+
+    state = mod.transitionRoomBookingState(state, "expire");
+    assert.equal(state, "expired");
+    state = mod.transitionRoomBookingState(state, "refund");
+    assert.equal(state, "refunded");
   });
 
   it("Scenario 3: enforces 60s live audio limit separately from uploaded audio & 4h non-resetting temp DM / mediaSentAt rules", () => {

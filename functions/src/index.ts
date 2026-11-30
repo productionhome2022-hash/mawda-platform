@@ -83,6 +83,7 @@ export {
   requireOwnerOrAdmin,
   requirePositiveFiniteAmount,
   enforceCallableGuard,
+  transitionRoomBookingState,
   validateAudioInputPolicy,
   executeWithIdempotency,
   assertNonResettingTempDmExpired,
