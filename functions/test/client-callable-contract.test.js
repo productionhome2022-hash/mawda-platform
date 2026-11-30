@@ -81,8 +81,12 @@ test("owner featured-ad reward policy form sends the complete server policy sche
   const repositoryRoot = path.resolve(__dirname, "../..");
   const screenPath = path.join(repositoryRoot, "lib", "screens", "owner_featured_ads_screen.dart");
   const source = stripComments(fs.readFileSync(screenPath, "utf8"));
-  const call = source.match(/httpsCallable\\(['"]setOwnerFeaturedAdRewardPolicy['"]\\)\\.call\\(\\{[\\s\\S]*?'policy'\\s*:\\s*\\{([\\s\\S]*?)\\n\\s*\\},\\s*\\}\\);/);
-  assert.ok(call, "owner reward-policy callable payload must be present");
+  const callStart = source.indexOf("httpsCallable('setOwnerFeaturedAdRewardPolicy')");
+  assert.notEqual(callStart, -1, "owner reward-policy callable must be present");
+  const policyStart = source.indexOf("'policy': {", callStart);
+  const policyEnd = source.indexOf("\n        },", policyStart);
+  assert.ok(policyStart > callStart && policyEnd > policyStart, "owner reward-policy map must be present");
+  const policyPayload = source.slice(policyStart, policyEnd);
   for (const field of [
     "enabled",
     "rewardCoinsPerView",
@@ -93,6 +97,6 @@ test("owner featured-ad reward policy form sends the complete server policy sche
     "imageContinuousVisibleMs",
     "videoCompletionPercent",
   ]) {
-    assert.match(call[1], new RegExp(`['"]${field}['"]\\s*:`), `missing policy field: ${field}`);
+    assert.ok(policyPayload.includes(`'${field}':`), `missing policy field: ${field}`);
   }
 });
