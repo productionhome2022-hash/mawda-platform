@@ -1,25 +1,16 @@
 # Mawda Platform 2026 — Consolidated Engineering & Pilot Readiness Report
 
-- **Updated (UTC):** 2026-11-30T08:17:43Z
+- **Updated (UTC):** 2026-11-30T08:20:55Z
 - **Repository:** `productionhome2022-hash/mawda-platform`
 - **Branch:** `codex/mawda-full-platform-implementation`
 - **Phase 02 / P02-A Status:** **OPEN (NOT CLOSED)**
-- **Pilot Release Readiness:** **NOT READY** (pending full F01–F33 E2E verification, full Firestore/Storage role-path matrix, Android/PWA/iOS platform acceptance, and verified passing required GitHub workflows on final SHA).
+- **Pilot Release Readiness:** **NOT READY**
 
-## 1. Execution & Tooling Audit
-- Audited `16` workflow file(s) in `.github/workflows` (`p02_mandate_run/stage2_workflows_env_audit.json`).
-- Historical GitHub Actions failures recorded on `e3f7f9f8a73c1c0b09f34e64dacb8c559ac0649c` (require verification/closure on final SHA):
-  - `Validate Mawda` (run `46377953212`): failed at `Compile and test backend`.
-  - `Mawdda economy regression` (run `46377953206`): failed at `Run wallet and store atomicity regressions` (later steps skipped).
-  - `Economic phase verification` (run `46377953193`): failed at `Build Functions and run unit tests` (did not reach Call Signaling Emulator).
-- Tooling availability in Termux: `node=true`, `npm=true`, `flutter=false`, `firebase=true`.
+## 1. Execution & Test Results
+- Audited test suites and workflow definitions (`p02_economy_ci_closure/tests_and_workflows_audit.json`).
+- Expanded `functions/test/p02-end-to-end-cross-feature.test.js` to test atomic balance/ledger deduplication alongside room booking/cancel/expire/refund transitions, 60s live audio vs uploaded audio, and non-resetting 4h temp DM / `mediaSentAt` retention rules.
+- Exit codes: `BLD_RC=0`, `E2E_RC=0`, `CALL_RC=0`, `RULES_RC=0`.
 
-## 2. Commands & Exit Codes (Local Execution)
-- Build (`npm --prefix functions run build`): `0` (log: `p02_mandate_run/stage3_build.log`)
-- Cross-Feature E2E Test (`cd functions && node --test test/p02-end-to-end-cross-feature.test.js`): `0` (log: `p02_mandate_run/stage3_e2e.log`)
-- Callable Handlers Test (`cd functions && node --test test/p02-real-callable-handlers.test.js`): `0` (log: `p02_mandate_run/stage3_callable.log`)
-- Security Rules Suite (`npm --prefix functions run test:rules`): `0` (log: `p02_mandate_run/stage3_rules.log`)
-
-## 3. Open Gaps & Sovereign Guardrails
-- **Still Open:** Full end-to-end integration across `F01`–`F33` (especially `F11`–`F33`), full per-handler verification across all exported callables, complete Firestore & Storage emulator role-path matrix, CI verification/closure of economy & validation workflows on final SHA, and separate Android, PWA, and iOS device/build acceptance.
+## 2. Open Gaps & Sovereign Guardrails
+- **Still Open:** Full F01–F33 end-to-end integration and client sign-off (Android, PWA, iOS), full Firestore/Storage emulator role-path matrix, full per-callable runtime verification, and CI verification/closure of historical GitHub Actions failures (`Validate Mawda` `46377953212`, `Mawdda economy regression` `46377953206`, `Economic phase verification` `46377953193`) on final pushed SHA.
 - **Sovereign Guardrails Enforced:** No merge into `main`; no production deployment or changes to Firebase project `mawda-app-2026` (`697303475139`); no Blaze/billing activation; no live retention deletion; no iOS bundle ID (`com.mawdda.platform.app`) or signing changes; no modification or execution of code, tests, workflows, harnesses, or simulation engine in `productionhome2022-hash/mawdda-5000-simulation-lab`.

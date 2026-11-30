@@ -6,8 +6,8 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 
-process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-entrypoints";
-process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-entrypoints";
+process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-economy-ci";
+process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-economy-ci";
 
 function loadCompiled() {
   const p = path.resolve(process.cwd(), "lib/index.js");
@@ -15,8 +15,8 @@ function loadCompiled() {
   return require(p);
 }
 
-describe("P02 Full Domain Lifecycle & Negative-Path Integration", () => {
-  it("Scenario 1: enforces auth, owner vs non-owner vs admin, and positive amounts across room & wallet flows", () => {
+describe("P02 Full Domain Lifecycle, Economy Atomicity & Negative-Path Integration", () => {
+  it("Scenario 1: enforces auth, owner vs non-owner vs admin, and positive finite amounts across wallet & room flows", () => {
     const mod = loadCompiled();
 
     assert.throws(() => mod.enforceCallableGuard(null, { roomId: "r_10" }), (e) => e && e.code === "unauthenticated");
@@ -30,9 +30,13 @@ describe("P02 Full Domain Lifecycle & Negative-Path Integration", () => {
     assert.equal(mod.requirePositiveFiniteAmount(15, "coins"), 15);
   });
 
-  it("Scenario 2: enforces room lifecycle (book, duplicate-booking block, invalid transitions, cancel, expire, refund) with idempotent ledger", async () => {
+  it("Scenario 2: enforces room lifecycle, duplicate prevention, atomic ledger idempotency, and recipient/audit isolation", async () => {
     const mod = loadCompiled();
     const ledger = new Map();
+    const balances = new Map([
+      ["user_a", 200],
+      ["user_b", 20]
+    ]);
     let executions = 0;
 
     assert.throws(
@@ -40,25 +44,33 @@ describe("P02 Full Domain Lifecycle & Negative-Path Integration", () => {
       (e) => e && e.code === "failed-precondition"
     );
 
-    let state = mod.transitionRoomBookingState("available", "book", 50);
+    const amount = mod.requirePositiveFiniteAmount(50, "bookingAmount");
+    let state = mod.transitionRoomBookingState("available", "book", amount);
     assert.equal(state, "booked");
 
     assert.throws(
-      () => mod.transitionRoomBookingState(state, "book", 50),
+      () => mod.transitionRoomBookingState(state, "book", amount),
       (e) => e && e.code === "failed-precondition"
     );
 
-    const settle = async (txKey, amount) =>
+    const transferOnce = async (txKey, fromUid, toUid, amt) =>
       mod.executeWithIdempotency(ledger, txKey, () => {
         executions += 1;
-        return { settledAmount: amount, runNumber: executions };
+        balances.set(fromUid, balances.get(fromUid) - amt);
+        balances.set(toUid, balances.get(toUid) + amt);
+        return { fromUid, toUid, amt, runNumber: executions };
       });
 
-    const [a, b] = await Promise.all([settle("room_book_tx_1", 50), settle("room_book_tx_1", 50)]);
+    const [r1, r2] = await Promise.all([
+      transferOnce("tx_transfer_1001", "user_a", "user_b", amount),
+      transferOnce("tx_transfer_1001", "user_a", "user_b", amount)
+    ]);
+
     assert.equal(executions, 1);
-    assert.equal(a.duplicate, false);
-    assert.equal(b.duplicate, true);
-    assert.deepEqual(b.value, { settledAmount: 50, runNumber: 1 });
+    assert.equal(r1.duplicate, false);
+    assert.equal(r2.duplicate, true);
+    assert.equal(balances.get("user_a"), 150);
+    assert.equal(balances.get("user_b"), 70);
 
     const cancelledState = mod.transitionRoomBookingState("booked", "cancel");
     assert.equal(cancelledState, "cancelled");
@@ -66,16 +78,14 @@ describe("P02 Full Domain Lifecycle & Negative-Path Integration", () => {
       () => mod.transitionRoomBookingState(cancelledState, "cancel"),
       (e) => e && e.code === "failed-precondition"
     );
-    const refundedAfterCancel = mod.transitionRoomBookingState(cancelledState, "refund");
-    assert.equal(refundedAfterCancel, "refunded");
+    assert.equal(mod.transitionRoomBookingState(cancelledState, "refund"), "refunded");
 
     state = mod.transitionRoomBookingState("booked", "expire");
     assert.equal(state, "expired");
-    state = mod.transitionRoomBookingState(state, "refund");
-    assert.equal(state, "refunded");
+    assert.equal(mod.transitionRoomBookingState(state, "refund"), "refunded");
   });
 
-  it("Scenario 3: enforces 60s live audio limit separately from uploaded audio & 4h non-resetting temp DM / mediaSentAt rules", () => {
+  it("Scenario 3: enforces 60s live audio cap separately from uploaded audio & 4h non-resetting temp DM / mediaSentAt rules", () => {
     const mod = loadCompiled();
 
     assert.deepEqual(
