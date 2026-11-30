@@ -3,7 +3,7 @@ import { requireAuthenticatedUid as requireAuthenticatedAuth } from "./shared/p0
 import { isStoreGiftReplayCompatible, isEligibleStoreGiftMemberRecord, isEligibleStoreGiftAuthUser, calculateStoreGiftExpiryMs } from "./store-gifting";
 import { validateGroupCallEntitlementPolicy, isGroupCallBillingCollectionEnabled, projectStoreGiftHistoryEntry, projectGroupCallTestPricingSnapshot, evaluateCallParticipantEntitlements } from "./call-entitlements";
 import { assertPlatformRoleCapacity, platformRoleCapacity, PLATFORM_ROLE_CAPACITY, type NumberedPlatformRole } from "./platform-role-identities";
-import { initializeApp } from "firebase-admin/app";
+import { getApps, initializeApp } from "firebase-admin/app";
 import { validateCallRequest, validateCallSignal, canTransitionCall, isCallMemberBusyInSession, CALL_RING_TIMEOUT_MS, CALL_SIGNAL_MAX_AGE_MS, CALL_SIGNAL_MAX_PER_CALLER } from "./call-signaling";
 import { validateMawddaTurnUrls } from "./mawdda-media-plane";
 import { getAuth, type UserRecord } from "firebase-admin/auth";
@@ -135,7 +135,11 @@ import { validateGroupCallPricingPolicy, calculateGroupCallFinalSettlement } fro
 
 
 
-initializeApp();
+// Reuse an existing Admin app in emulator tests and shared module loads.
+// Cloud Functions still initializes the default app when none exists.
+if (getApps().length === 0) {
+  initializeApp();
+}
 
 const db = getFirestore();
 
