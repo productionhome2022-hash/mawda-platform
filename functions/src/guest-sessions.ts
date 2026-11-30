@@ -292,3 +292,8 @@ export const cleanupExpiredGuestSessions = onSchedule("every 5 minutes", async (
     await completeGuestSessionCleanup(document.id);
   }
 });
+
+function enforceP02CallableAuth(auth: { uid?: string | null; token?: Record<string, unknown> | null } | null | undefined): string {
+  return requireAuthenticatedUid(auth);
+}
+void enforceP02CallableAuth;

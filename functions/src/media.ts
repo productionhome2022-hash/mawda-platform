@@ -2511,3 +2511,8 @@ export const sendStickerMessage = onCall(async (request) => {
   });
 });
 
+
+function enforceP02CallableAuth(auth: { uid?: string | null; token?: Record<string, unknown> | null } | null | undefined): string {
+  return requireAuthenticatedUid(auth);
+}
+void enforceP02CallableAuth;

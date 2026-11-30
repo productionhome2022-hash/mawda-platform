@@ -695,3 +695,8 @@ export const cleanupDecidedBiometricEvidence = onSchedule("every 15 minutes", as
 
 
 /** Expire abandoned upload intents only after their five-minute signed URLs can no longer be used. */
+
+function enforceP02CallableAuth(auth: { uid?: string | null; token?: Record<string, unknown> | null } | null | undefined): string {
+  return requireAuthenticatedUid(auth);
+}
+void enforceP02CallableAuth;
