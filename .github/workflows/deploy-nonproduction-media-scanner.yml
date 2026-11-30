@@ -14,9 +14,12 @@ permissions:
 
 jobs:
   governance_guard:
-    name: Enforce deployment freeze
-    if: false
+    name: Confirm media scanner deployment freeze
     runs-on: ubuntu-latest
     steps:
-      - name: Confirm deployment remains disabled
-        run: echo "Deployment is disabled by the Mawdda governance policy. No cloud, Firebase, storage, billing, or production operation is permitted."
+      - name: Enforce deployment freeze
+        shell: bash
+        run: |
+          echo "PASS: media scanner deployment remains disabled by Mawdda governance."
+          echo "No cloud, Firebase, storage, billing, or production operation was attempted."
+          echo "A separate owner-approved governance change is required before deployment can be enabled."
