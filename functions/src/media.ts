@@ -1677,7 +1677,7 @@ export const getTimedAdCreativeUrl = onCall(async (request) => {
 });
 
 /** Lists bounded metadata only; file bytes and download URLs are never returned here. */
-export const listOwnerMediaAssets = onCall(async (request) => {
+export const listOwnerMediaAssets = onCall(async (request) => { enforceCallableGuard(request?.auth, request?.data);
   const actorUid = await requireSoleOwnerForMediaReview(request, "owner_media_asset_list_attempt");
   const requestedLimit = request.data?.limit;
   const limit = Number.isSafeInteger(requestedLimit)
@@ -1778,7 +1778,7 @@ export const listOwnerMediaAssets = onCall(async (request) => {
  * every request; no storage bearer URL is returned or placed in browser history.
  */
 /** Returns only a verified, re-encoded WebP derivative to the sole owner; never returns a Storage URL. */
-export const getOwnerMediaSafePreview = onCall(async (request) => {
+export const getOwnerMediaSafePreview = onCall(async (request) => { enforceCallableGuard(request?.auth, request?.data);
   const actorUid = await requireSoleOwnerForMediaReview(request, "owner_media_safe_preview_attempt");
   const mediaId = typeof request.data?.mediaId === "string" ? request.data.mediaId : "";
   if (!/^[0-9a-f-]{36}$/i.test(mediaId)) {
@@ -2216,7 +2216,7 @@ export const ownerMediaPreview = onRequest(
 export const sendChatMediaAttachment = sendChatImageAttachment;
 export const getChatMediaAttachmentUrl = getChatImageAttachmentUrl;
 
-export const saveStickerPack = onCall(async (request) => {
+export const saveStickerPack = onCall(async (request) => { enforceCallableGuard(request?.auth, request?.data);
   const actorUid = await requireSoleOwnerForMediaReview(request, "owner_sticker_pack_save_attempt");
   const data = request.data ?? {};
   const allowedRoot = new Set(["packId", "title", "description", "sortOrder", "status", "stickers"]);
