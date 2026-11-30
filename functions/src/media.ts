@@ -2421,7 +2421,8 @@ export const sendStickerMessage = onCall(async (request) => {
         throw new HttpsError("permission-denied", "لا تسمح حالة العضوية أو الخصوصية بإرسال الملصق.");
       }
       if (!currentSticker || currentSticker.assetId !== sticker.assetId || !freshAsset.exists ||
-          asset.status !== "security_approved" || !(asset.retentionExpiresAt instanceof Timestamp) ||
+          asset.status !== "security_approved" || asset.mediaPurpose !== "sticker" ||
+          asset.scannerVerdict !== "clean" || !(asset.retentionExpiresAt instanceof Timestamp) ||
           asset.retentionExpiresAt.toMillis() <= Date.now()) {
         throw new HttpsError("failed-precondition", "انتهت صلاحية الملصق أو لم يعد منشوراً.");
       }
@@ -2494,7 +2495,8 @@ export const sendStickerMessage = onCall(async (request) => {
       throw new HttpsError("permission-denied", "يجب أن تكون عضواً نشطاً وغير مكتوم في الغرفة لإرسال الملصق.");
     }
     if (!currentSticker || currentSticker.assetId !== sticker.assetId || !freshAsset.exists ||
-        asset.status !== "security_approved" || !(asset.retentionExpiresAt instanceof Timestamp) ||
+        asset.status !== "security_approved" || asset.mediaPurpose !== "sticker" ||
+        asset.scannerVerdict !== "clean" || !(asset.retentionExpiresAt instanceof Timestamp) ||
         asset.retentionExpiresAt.toMillis() <= Date.now()) {
       throw new HttpsError("failed-precondition", "انتهت صلاحية الملصق أو لم يعد منشوراً.");
     }

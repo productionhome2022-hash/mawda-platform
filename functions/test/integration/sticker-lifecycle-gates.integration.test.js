@@ -91,6 +91,15 @@ test("published sticker lifecycle supports catalog, direct send, idempotent repl
     assert.equal(chatData.temporaryRetentionExpiresAt.toMillis() -
       chatData.temporaryRetentionStartedAt.toMillis(), 4 * 60 * 60 * 1000);
 
+    await assetRef.update({ scannerVerdict: "malicious" });
+    await assert.rejects(
+      () => sendStickerMessage.run(memberRequest(senderUid, {
+        ...sendInput, clientMessageId: `sticker_msg_untrusted_${tag}`,
+      })),
+      (error) => error && error.code === "failed-precondition",
+    );
+    await assetRef.update({ scannerVerdict: "clean", mediaPurpose: "sticker" });
+
     await assetRef.update({ retentionExpiresAt: Timestamp.fromMillis(Date.now() - 1) });
     const afterExpiry = await getStickerCatalog.run(memberRequest(senderUid));
     assert.equal(afterExpiry.packs.some((item) => item.packId === packId), false);
