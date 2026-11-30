@@ -65,3 +65,39 @@ The historical failures above remain historical evidence until the same tests ar
 4. Update the feature matrix and acceptance evidence only from verified results.
 5. Keep the phase open until the required end-to-end feature links and acceptance gates are evidenced.
 
+## 6. Workflow failure review and CI dependency correction — 2026-11-30
+
+### Historical job evidence reviewed
+
+The three failed jobs were read from their GitHub Actions logs, not inferred from notification titles:
+
+- Run `46401943741`, media integration job `141790671816`: 39 tests, 34 passed, 5 failed. All five failures were `Cannot read properties of undefined (reading 'run')` on callable handlers used by story publication, retention, legal-hold race, and room-message authorization tests. The parent Functions build/unit job succeeded; later focused integration steps and dependent jobs were skipped after this first failing step.
+- Run `46398087321`, wallet/store emulator job `141777141387`: 14 tests, 0 passed, 14 failed. Each failed at the same missing-callable surface with the same undefined `.run` access. Its parent Functions build/unit job succeeded.
+- Run `46401943743`, call-signaling job `141790483227`: the test process failed during module initialization because Firestore was requested before a default Firebase Admin app existed. The current test file now initializes Admin before importing/using Firestore; that change is present in commit `29a931cfd89868ee4adfd3ee829d99bee98db31c`.
+
+These run IDs are historical and predate the entrypoint recovery commits. They are not proof that the recovered source still fails.
+
+### Current source-level reconciliation
+
+On the current canonical branch, static source inspection confirms the entrypoint is again approximately 14,237 lines and exposes the previously missing callable names, including story, direct/room message, legal-hold, wallet, store, owner reconciliation, and owner live-stream handlers. The current call-signaling test initializes Firebase Admin before Firestore access. All `npm run` script names referenced by the current `validate.yml` were found in `functions/package.json`.
+
+These are source and workflow inspections only; no build, emulator test, or successful post-fix CI run is claimed.
+
+### Workflow dependency defect and correction
+
+In `.github/workflows/validate.yml`, the Flutter job previously depended on `server-focused-integration`. That made an unrelated media integration failure skip Flutter analysis/tests/web build, while the emulator job then skipped because it depended on Flutter. This hid independent validation evidence and amplified one failure into several skipped jobs.
+
+Commit `f566eb1d5d8210260684f8a969e43eaea12a7eb7` makes the minimum CI graph correction on the canonical branch:
+
+1. Flutter now depends on the Functions build/unit job, not on the independent server-focused integration job.
+2. The eight server-focused integration test steps now continue after an earlier test failure, provided dependency installation succeeded, so one failing suite does not suppress the remaining diagnostic suites.
+3. The comprehensive emulator job still depends on successful Functions and Flutter prerequisites; scanner validation remains gated behind the emulator matrix.
+
+### Verification and remaining state
+
+- Confirmed only one repository branch remains: `codex/mawda-full-platform-implementation`.
+- Confirmed the edited workflow has the expected dependency declarations and all eight server test steps have the continue-after-failure guard.
+- The available GitHub connector exposes historical run jobs/logs and PR-triggered runs, but not a list of current push-triggered runs or a workflow-dispatch action. Therefore a fresh run on `f566eb1d5d8210260684f8a969e43eaea12a7eb7` could not be inspected from this session.
+- YAML/Actions execution, the recovery build, the media/wallet/call emulators, Flutter, and scanner jobs remain **NOT VERIFIED** on the new SHA.
+- No old failed run was rerun against its historical commit; doing so would not validate the recovered code.
+- No production, Firebase production, billing, iOS identity, or 5,000-persona lab operation was performed.
