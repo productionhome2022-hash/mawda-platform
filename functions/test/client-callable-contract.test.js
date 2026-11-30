@@ -77,26 +77,50 @@ test("every literal Flutter callable resolves to a Cloud Functions entrypoint", 
 });
 
 
-test("owner featured-ad reward policy form sends the complete server policy schema", () => {
+test("featured ads use the unified owner advertising and reward engine", () => {
   const repositoryRoot = path.resolve(__dirname, "../..");
-  const screenPath = path.join(repositoryRoot, "lib", "screens", "owner_featured_ads_screen.dart");
+  const screenPath = path.join(repositoryRoot, "lib", "screens", "owner_advertising_rewards_screen.dart");
   const source = stripComments(fs.readFileSync(screenPath, "utf8"));
-  const callStart = source.indexOf("httpsCallable('setOwnerFeaturedAdRewardPolicy')");
-  assert.notEqual(callStart, -1, "owner reward-policy callable must be present");
-  const policyStart = source.indexOf("'policy': {", callStart);
-  const policyEnd = source.indexOf("\n        },", policyStart);
-  assert.ok(policyStart > callStart && policyEnd > policyStart, "owner reward-policy map must be present");
-  const policyPayload = source.slice(policyStart, policyEnd);
-  for (const field of [
-    "enabled",
-    "rewardCoinsPerView",
-    "maxRewardedViewsPerUtcDay",
-    "maxRewardCoinsPerUtcDay",
-    "maxRewardsPerCampaignRolling24h",
-    "sameCampaignWindowMs",
-    "imageContinuousVisibleMs",
-    "videoCompletionPercent",
+
+  for (const callable of [
+    "getOwnerTimedAdCampaigns",
+    "setTimedAdCampaign",
+    "setTimedAdCampaignStatus",
+    "recordFeaturedAdFinancialEvent",
   ]) {
-    assert.ok(policyPayload.includes(`'${field}':`), `missing policy field: ${field}`);
+    assert.ok(
+      source.includes(`httpsCallable('${callable}')`),
+      `canonical owner advertising screen must use ${callable}`,
+    );
+  }
+
+  for (const obsolete of [
+    "getOwnerFeaturedAdCampaigns",
+    "setOwnerFeaturedAdCampaign",
+    "saveFeaturedAdCampaign",
+    "getOwnerFeaturedAdFinancialEvents",
+    "recordOwnerFeaturedAdFinancialEvent",
+    "getOwnerFeaturedAdRewardPolicy",
+    "setOwnerFeaturedAdRewardPolicy",
+  ]) {
+    assert.equal(
+      source.includes(`httpsCallable('${obsolete}')`),
+      false,
+      `canonical owner advertising screen must not call obsolete endpoint ${obsolete}`,
+    );
+  }
+});
+
+test("legacy featured-ad owner routes delegate to the canonical owner console", () => {
+  const repositoryRoot = path.resolve(__dirname, "../..");
+  for (const [file, widget] of [
+    ["owner_featured_ads_screen.dart", "OwnerFeaturedAdsScreen"],
+    ["owner_featured_ads_dashboard_screen.dart", "OwnerFeaturedAdsDashboardScreen"],
+  ]) {
+    const screenPath = path.join(repositoryRoot, "lib", "screens", file);
+    const source = stripComments(fs.readFileSync(screenPath, "utf8"));
+    assert.ok(source.includes(`class ${widget} extends StatelessWidget`));
+    assert.ok(source.includes("OwnerAdvertisingRewardsScreen()"));
+    assert.equal(source.includes("httpsCallable("), false, `${file} must not maintain a parallel API client`);
   }
 });
