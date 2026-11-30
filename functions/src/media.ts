@@ -642,7 +642,6 @@ export const dispatchMediaSecurityScan = onDocumentCreated(
 
 /** Allows an uploader to observe only the state of their own media intake. */
 export const getMyMediaUploadStatus = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const uid = requireUid(request.auth?.uid);
   const mediaId = typeof request.data?.mediaId === "string" ? request.data.mediaId.trim() : "";
   if (!/^[0-9a-f-]{36}$/i.test(mediaId)) {
@@ -671,7 +670,6 @@ export const getMyMediaUploadStatus = onCall(async (request) => {
 });
 
 export const getMemberProfileMediaUrl = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const viewerUid = requireUid(request.auth?.uid);
   const targetUid = typeof request.data?.userId === "string" ? request.data.userId.trim() : "";
   const slot = request.data?.slot;
@@ -743,7 +741,6 @@ export const getMemberProfileMediaUrl = onCall(async (request) => {
  * exposed to profile viewers.
  */
 export const listMemberProfileGallery = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const viewerUid = requireUid(request.auth?.uid);
   const targetUid = typeof request.data?.userId === "string" ? request.data.userId.trim() : "";
   if (!targetUid || targetUid.length > 128) {
@@ -831,7 +828,6 @@ export const listMemberProfileGallery = onCall(async (request) => {
 
 /** Short-lived, safe-WebP-only read capability for a live, visible story. */
 export const getMemberStoryMediaUrl = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const viewerUid = requireUid(request.auth?.uid);
   const storyId = typeof request.data?.storyId === "string" ? request.data.storyId.trim() : "";
   if (!storyId || storyId.length > 128) {
@@ -900,7 +896,6 @@ export const getMemberStoryMediaUrl = onCall(async (request) => {
  * their independent processors are deployed and verified.
  */
 export const sendChatImageAttachment = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const senderUid = requireUid(request.auth?.uid);
   const data = request.data ?? {};
   const scope = data.scope;
@@ -1271,7 +1266,6 @@ async function issueChatMediaDeliveryUrl(
   return { url, expiresAt, contentType: artifact.contentType, category: artifact.category };
 }
 export const getChatImageAttachmentUrl = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const viewerUid = requireUid(request.auth?.uid);
   return issueChatMediaDeliveryUrl(
     (request.data ?? {}) as Record<string, unknown>,
@@ -1287,7 +1281,6 @@ export const getChatImageAttachmentUrl = onCall(async (request) => {
  * remains unchanged and the same conversation/message authorization applies.
  */
 export const getMediaSaverAttachmentUrl = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const viewerUid = requireUid(request.auth?.uid);
   const data = (request.data ?? {}) as Record<string, unknown>;
   const result = await issueChatMediaDeliveryUrl(
@@ -1307,7 +1300,6 @@ export const getMediaSaverAttachmentUrl = onCall(async (request) => {
 });
 
 export const createMediaUploadIntent = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const uid = requireUid(request.auth?.uid);
   let input;
   try {
@@ -1452,7 +1444,6 @@ export const createMediaUploadIntent = onCall(async (request) => {
  * with pending_security_scan and cannot be served to members.
  */
 export const finalizeMediaUpload = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const uid = requireUid(request.auth?.uid);
   const mediaId = typeof request.data?.mediaId === "string" ? request.data.mediaId : "";
   if (!/^[0-9a-f-]{36}$/i.test(mediaId)) {
@@ -1597,7 +1588,6 @@ export const finalizeMediaUpload = onCall(async (request) => {
 
 /** Member delivery for a campaign's scanned derivative, bound to an active server session. */
 export const getTimedAdCreativeUrl = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const uid = requireUid(request.auth?.uid);
   const campaignId = typeof request.data?.campaignId === "string" ? request.data.campaignId : "";
   const sessionId = typeof request.data?.sessionId === "string" ? request.data.sessionId : "";
@@ -1688,7 +1678,6 @@ export const getTimedAdCreativeUrl = onCall(async (request) => {
 
 /** Lists bounded metadata only; file bytes and download URLs are never returned here. */
 export const listOwnerMediaAssets = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const actorUid = await requireSoleOwnerForMediaReview(request, "owner_media_asset_list_attempt");
   const requestedLimit = request.data?.limit;
   const limit = Number.isSafeInteger(requestedLimit)
@@ -1790,7 +1779,6 @@ export const listOwnerMediaAssets = onCall(async (request) => {
  */
 /** Returns only a verified, re-encoded WebP derivative to the sole owner; never returns a Storage URL. */
 export const getOwnerMediaSafePreview = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const actorUid = await requireSoleOwnerForMediaReview(request, "owner_media_safe_preview_attempt");
   const mediaId = typeof request.data?.mediaId === "string" ? request.data.mediaId : "";
   if (!/^[0-9a-f-]{36}$/i.test(mediaId)) {
@@ -2229,7 +2217,6 @@ export const sendChatMediaAttachment = sendChatImageAttachment;
 export const getChatMediaAttachmentUrl = getChatImageAttachmentUrl;
 
 export const saveStickerPack = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const actorUid = await requireSoleOwnerForMediaReview(request, "owner_sticker_pack_save_attempt");
   const data = request.data ?? {};
   const allowedRoot = new Set(["packId", "title", "description", "sortOrder", "status", "stickers"]);
@@ -2339,7 +2326,6 @@ export const saveStickerPack = onCall(async (request) => {
 
 /** Issues a short-lived generation-pinned URL only for a published, unexpired sticker. */
 export const getStickerAssetUrl = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const viewerUid = requireUid(request.auth?.uid);
   const packId = typeof request.data?.packId === "string" ? request.data.packId.trim() : "";
   const stickerId = typeof request.data?.stickerId === "string" ? request.data.stickerId.trim() : "";
@@ -2395,7 +2381,6 @@ export const getStickerAssetUrl = onCall(async (request) => {
 
 /** Sends a shared sticker reference with server-side membership, expiry and replay checks. */
 export const sendStickerMessage = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const senderUid = requireUid(request.auth?.uid);
   let input;
   try { input = validateStickerSendRequest(request.data ?? {}); }

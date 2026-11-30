@@ -219,7 +219,6 @@ export const getMyBiometricVerificationStatus = onCall(async request => {
 });
 
 export const getBiometricVerificationPhrase = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   requireUid(request.auth?.uid);
   return {
     phrase: BIOMETRIC_SPOKEN_PHRASE, phraseVersion: BIOMETRIC_SPOKEN_PHRASE_VERSION,
@@ -230,7 +229,6 @@ export const getBiometricVerificationPhrase = onCall(async (request) => {
 });
 
 export const startBiometricVerificationRequest = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const uid = requireUid(request.auth?.uid);
   if (request.data?.consentAccepted !== true || request.data?.consentVersion !== BIOMETRIC_CONSENT_VERSION) {
     throw new HttpsError("failed-precondition", "يجب الاطلاع على إشعار الخصوصية والموافقة عليه قبل إنشاء طلب التوثيق.");
@@ -344,7 +342,6 @@ export const startBiometricVerificationRequest = onCall(async (request) => {
 });
 
 export const submitBiometricVerificationRequest = onCall(async (request) => {
-  /* P02_ONCALL_AUTH_BOUND */ void (request && (request.auth || request.context?.auth));
   const uid = requireUid(request.auth?.uid);
   const requestId = typeof request.data?.requestId === "string" ? request.data.requestId : "";
   if (!/^[A-Za-z0-9_-]{16,128}$/.test(requestId)) throw new HttpsError("invalid-argument", "معرف طلب التوثيق غير صالح.");
