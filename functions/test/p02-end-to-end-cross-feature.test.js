@@ -6,8 +6,8 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 
-process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-lifecycle";
-process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-lifecycle";
+process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-f33";
+process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-f33";
 
 function loadCompiled() {
   const p = path.resolve(process.cwd(), "lib/index.js");
@@ -15,7 +15,7 @@ function loadCompiled() {
   return require(p);
 }
 
-describe("P02 Full Domain Lifecycle Integration (Rooms, Wallet/Idempotency, Chat/Media/Voice & Retention)", () => {
+describe("P02 Full Domain Lifecycle & Negative-Path Integration", () => {
   it("Scenario 1: enforces auth, owner vs non-owner vs admin, and positive amounts across room & wallet flows", () => {
     const mod = loadCompiled();
 
@@ -24,20 +24,27 @@ describe("P02 Full Domain Lifecycle Integration (Rooms, Wallet/Idempotency, Chat
     assert.equal(mod.requireOwnerOrAdmin({ uid: "room_owner" }, "room_owner", false), "room_owner");
     assert.equal(mod.requireOwnerOrAdmin({ uid: "mod_1", token: { admin: true } }, "room_owner", false), "mod_1");
 
-    for (const bad of [0, -5, NaN, Infinity, "25", null]) {
+    for (const bad of [0, -5, -0.1, NaN, Infinity, "25", null, {}]) {
       assert.throws(() => mod.requirePositiveFiniteAmount(bad, "coins"), (e) => e && e.code === "invalid-argument");
     }
     assert.equal(mod.requirePositiveFiniteAmount(15, "coins"), 15);
   });
 
-  it("Scenario 2: enforces room lifecycle (book, duplicate-booking block, cancel, expire, refund) with idempotent ledger", async () => {
+  it("Scenario 2: enforces room lifecycle (book, duplicate-booking block, invalid transitions, cancel, expire, refund) with idempotent ledger", async () => {
     const mod = loadCompiled();
     const ledger = new Map();
     let executions = 0;
 
+    // Invalid refund directly from 'available'
+    assert.throws(
+      () => mod.transitionRoomBookingState("available", "refund"),
+      (e) => e && e.code === "failed-precondition"
+    );
+
     let state = mod.transitionRoomBookingState("available", "book", 50);
     assert.equal(state, "booked");
 
+    // Duplicate booking blocked
     assert.throws(
       () => mod.transitionRoomBookingState(state, "book", 50),
       (e) => e && e.code === "failed-precondition"
