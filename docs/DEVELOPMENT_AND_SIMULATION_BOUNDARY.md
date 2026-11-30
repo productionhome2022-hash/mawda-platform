@@ -96,3 +96,17 @@ Static inspection at platform HEAD `81a0ade1086fddbcb11490d5348b6eadb428587d` fo
 ## Owner authorization amendment — 2026-11-27
 
 The owner has now explicitly authorized GitHub-hosted internal validation and large-scale simulation in the separate `productionhome2022-hash/mawdda-5000-simulation-lab`. This supersedes the earlier requirement for another separate commission to run the lab. The primary repository remains the sole source of product code and ordinary CI; it must not invoke the 5,000-persona harness. The lab must track and test the exact Full Platform branch commit SHA, preserve its own scenarios/fixtures/reports, use synthetic identities and emulator-only services, and never deploy to or mutate Firebase, Google Cloud, Cloudflare, production data or paid resources. Every run records both repository SHAs, scenario, cohort, duration, result and artifact. A simulation run does not establish production capacity or release readiness.
+
+
+## Current owner restriction — 2026-11-30 (latest; supersedes 2026-11-27)
+
+The latest explicit owner instruction for operational monitoring supersedes the 2026-11-27 authorization above. Until a separate, later, explicit owner authorization is issued:
+
+- Do not run, dispatch, schedule, or invoke any 5,000-persona simulation, persona-load scenario, or other load/expensive test in the simulation lab.
+- Do not dispatch `.github/workflows/run-persona-simulation.yml` or `.github/workflows/mawda-5000-emulator-integration.yml`.
+- Do not invoke `scripts/run-load-test.sh`, `npm run test:persona-load`, the persona-load integration test, or any 5,000-persona fixture-generation command.
+- Limit lab work to static code, documentation and CI review, plus safe non-load checks that do not enter the simulation engine.
+- Do not alter simulation settings or live resources. Keep lab results separate from primary-platform results.
+- The presence of manual workflows, scripts, historical runs or prior authorization text is not permission to execute the simulation.
+
+This restriction does not change the primary repository's ordinary deterministic unit, integration, security-rules or build checks, provided those checks do not invoke the 5,000-persona engine.
