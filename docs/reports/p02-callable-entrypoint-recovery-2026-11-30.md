@@ -162,3 +162,59 @@ The audit gate remains **OPEN / BLOCKED pending a controlled dependency remediat
 - Firebase Admin duplicate initialization: corrected in source, awaiting post-fix CI evidence.
 - Dependency security audit: still blocked by 5 high and 21 moderate findings in the available audit evidence.
 - No production Firebase, billing, deployment, main-branch merge, iOS identity, or 5,000-persona lab action was performed.
+
+## 10. Consolidated latest-operations review — 2026-11-30 15:14 +03:00
+
+### Current branch and revision
+
+- The only branch returned by GitHub is `codex/mawda-full-platform-implementation`.
+- Current branch head at review time: `0aa3aebe9ab28620951e87d167cbed3953fca564` (documentation-only commit after source fix `c3897aec8cd53cfdec205e6029072cd08ad1177a`).
+- Combined commit status query for the current head returned no status entries. This is not a successful CI result.
+- The GitHub connector's workflow-run listing is limited to PR-triggered runs; it does not expose the latest push-triggered run list or workflow-dispatch. Gmail notifications were searched after 11:38 UTC; no newer workflow notification was returned. Thus no post-`c3897ae` CI run could be verified in this review.
+
+### Latest completed Validate Mawda evidence available
+
+Run `46409769363` (head `ecfb8bb`, completed 2026-11-30 11:38:31 UTC):
+
+- Cloud Functions compile/unit: success.
+- Server evidence/authorization/biometric integration: success.
+- Flutter analysis/tests/web build: success.
+- Comprehensive backend emulator integration: failure.
+- ClamAV scanner job: skipped due to emulator prerequisite failure.
+
+The emulator log confirms two failing steps:
+- `test:wallet-store-integration`
+- `test:call-signaling-integration`
+
+Both failed during module load with `FirebaseAppError: A Firebase app named "[DEFAULT]" already exists with a different configuration`, at compiled `functions/lib/index.js:78`. The run predates source commit `c3897aec8cd53cfdec205e6029072cd08ad1177a`; it therefore does not test the idempotent `getApps()` guard now present on the branch. The fix is source-committed but remains unverified by a post-fix workflow.
+
+### Older failed Functions unit run
+
+Run `46396076621` (notification short SHA `8615169`, completed 2026-11-30 10:02:08 UTC):
+
+- 501 tests: 499 passed, 1 failed, 1 skipped.
+- The failure was in `p02-real-callable-handlers.test.js`: `cleanupDecidedBiometricEvidence` returned `app/no-app` instead of the expected explicit authentication/permission/validation error.
+- This is historical evidence from an earlier source revision, before the later shared-auth guard and entrypoint recovery commits. It must not be represented as a current failure or as a post-fix pass. The current source still requires a fresh unit run to prove the regression is closed.
+
+### Economic phase verification
+
+Run `46409769405` (head `ecfb8bb`, completed 2026-11-30 11:30:04 UTC) passed `npm ci` and `npm test`, then failed the call-signaling emulator test with the same duplicate default-app configuration error. It also predates `c3897ae` and is not post-fix evidence.
+
+### Dependency Security Audit
+
+The only audit artifact available in this review is from run `46269352561` on SHA `5730d35` (2026-11-29 13:48 UTC). It reported 0 critical, 5 high, 21 moderate, 0 low. The enforcing step failed because high advisories remained. This evidence is stale relative to the current branch's lockfile; no audit run on the current lockfile was visible. Do not claim the current dependency tree is clean, and do not close this security gate.
+
+### CI graph and scanner
+
+The current `.github/workflows/validate.yml` separates Flutter from server-focused integration and makes the server-focused suites continue after earlier suite failures when dependency installation succeeds. However, the comprehensive emulator job still failed on the last observed run, so the scanner was skipped. The CI graph correction has not yet been validated by a successful complete run.
+
+### Closure decision
+
+The latest available evidence does **not** establish that all recent operations pass. The following remain open:
+1. Post-`c3897ae` Functions build/unit and wallet/store + call-signaling emulator regression verification.
+2. Full comprehensive backend emulator matrix.
+3. ClamAV scanner job after its emulator prerequisite passes.
+4. Current-lockfile dependency audit with zero critical/high findings.
+5. A single-SHA green result for the required CI gates.
+
+No historical failed run was retried as a substitute for testing the corrected source. No test was disabled, no audit threshold was weakened, and no production/Firebase/billing/main-branch/5,000-persona action was performed.
