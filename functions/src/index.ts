@@ -82,6 +82,7 @@ export {
   requireAuthenticatedUid,
   requireOwnerOrAdmin,
   requirePositiveFiniteAmount,
+  enforceCallableGuard,
   validateAudioInputPolicy,
   executeWithIdempotency,
   assertNonResettingTempDmExpired,

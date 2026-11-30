@@ -16,7 +16,7 @@ function loadCompiledIndex() {
 }
 
 describe("P02 Compiled Guards, Live Audio Cap, Idempotency & Retention (Real Compiled Module)", () => {
-  it("enforces auth, owner/admin privilege, and positive amount via compiled index exports", () => {
+  it("enforces auth, owner/admin privilege, positive amount, and callable payload guard via compiled index", () => {
     const mod = loadCompiledIndex();
 
     assert.throws(
@@ -36,6 +36,16 @@ describe("P02 Compiled Guards, Live Audio Cap, Idempotency & Retention (Real Com
       (err) => err && err.code === "invalid-argument"
     );
     assert.equal(mod.requirePositiveFiniteAmount(100, "coins"), 100);
+
+    assert.throws(
+      () => mod.enforceCallableGuard(null, { a: 1 }),
+      (err) => err && err.code === "unauthenticated"
+    );
+    assert.throws(
+      () => mod.enforceCallableGuard({ uid: "user_a" }, "invalid-string-payload"),
+      (err) => err && err.code === "invalid-argument"
+    );
+    assert.deepEqual(mod.enforceCallableGuard({ uid: "user_a" }, { ok: true }), { uid: "user_a", validated: true });
   });
 
   it("enforces 60s live voice limit vs uploaded audio via compiled validateAudioInputPolicy", () => {

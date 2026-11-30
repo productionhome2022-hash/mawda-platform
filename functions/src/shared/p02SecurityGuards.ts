@@ -54,6 +54,17 @@ export function requirePositiveFiniteAmount(amount: unknown, fieldName = "amount
   return amount;
 }
 
+export function enforceCallableGuard(
+  auth: CallerAuthLike | null | undefined,
+  payload?: unknown
+): { uid: string; validated: true } {
+  const uid = requireAuthenticatedUid(auth);
+  if (payload !== undefined && payload !== null && typeof payload !== "object") {
+    throw new HttpsError("invalid-argument", "Request payload must be a valid object.");
+  }
+  return { uid, validated: true };
+}
+
 export function validateAudioInputPolicy(input: AudioPolicyInput): { ok: true; mode: "live_voice" | "uploaded_audio" } {
   if (!input || typeof input.bytes !== "number" || !Number.isFinite(input.bytes) || input.bytes <= 0) {
     throw new HttpsError("invalid-argument", "Audio size must be a positive finite byte count.");
