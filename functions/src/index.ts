@@ -292,14 +292,6 @@ function requireWebPortalAccess(request: { app?: { appId?: string } | null }): v
     );
   }
 }
-
-function requireAuthenticatedUid(uid: string | undefined): string {
-  if (!uid) {
-    throw new HttpsError("unauthenticated", "يجب تسجيل الدخول أولاً.");
-  }
-  return uid;
-}
-
 function requireOwner(request: { auth?: { uid: string; token: Record<string, unknown> } | null }): string {
   const uid = requireAuthenticatedUid(request.auth?.uid);
   const token = request.auth?.token;

@@ -1,0 +1,512 @@
+commit b6eb67f8cf9b31beb352df68b479eb0aa0928762
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-29T01:25:16+03:00
+
+    ci(security): add evidence-producing Functions dependency audit
+
+ .github/workflows/dependency-security-audit.yml | 92 +++++++++++++++++++++++++
+ 1 file changed, 92 insertions(+)
+
+commit 9e44891b93ff6e05e85d50963ee673631437c0eb
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:45:50+03:00
+
+    docs(retention): sync current governing implementation status
+
+ .../CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md    | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 23a72fd16567c408db8888e2ac024152e4209d76
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:45:46+03:00
+
+    docs(retention): sync current governing implementation status
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 43 +++++++++++++++----------------------
+ 1 file changed, 17 insertions(+), 26 deletions(-)
+
+commit ad11871e6ca43d4d98bafafc002b372bd22b2a53
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:34:04+03:00
+
+    docs(retention): sync governing-policy implementation addendum
+
+ ...OOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md | 17 ++++++++---------
+ 1 file changed, 8 insertions(+), 9 deletions(-)
+
+commit 604e98d8021208b2d2da736357cccba3f7259f86
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:34:00+03:00
+
+    docs(retention): sync governing-policy implementation addendum
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 30 ++++++++++++++++++++++++++++++
+ 1 file changed, 30 insertions(+)
+
+commit 9dd6446669fba53a4b2f4e45fd0f54b9790264f5
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:16:50+03:00
+
+    docs(policy): add governing retention and deletion policy
+
+ ...ION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md | 135 +++++++++++++++++++++
+ 1 file changed, 135 insertions(+)
+
+commit 880f10cfcc878abe28c246203d039de9c8ec87db
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:16:35+03:00
+
+    docs(retention): defer legacy wording to governing retention policy
+
+ .../CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md         | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit 756b9d52e7eec21d1e233826ee7a59f138982301
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:16:32+03:00
+
+    docs(retention): defer legacy wording to governing retention policy
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit 7ae32eeb5ce5f0ecd9acb5d71d672efc7a50a5b7
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T20:43:01+03:00
+
+    docs(retention): record current verification and blockers
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 34 ++++++++++++++++++++++++++++++++++
+ 1 file changed, 34 insertions(+)
+
+commit c21476c8727b3c08b2964384bf4601a029af6f2a
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T20:37:38+03:00
+
+    docs(retention): record unbounded sticker pack reconciliation
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+
+commit 9fe9a0f11bfde99b410f4c581405a934c8ec789b
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T20:36:59+03:00
+
+    fix(retention): exhaust sticker pack reference pagination
+
+ functions/src/retention.ts | 47 +++++++++++++++++++++++++++-------------------
+ 1 file changed, 28 insertions(+), 19 deletions(-)
+
+commit 47dea161d6fc120da7e43ef2825e4a39f631e857
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T19:20:03+03:00
+
+    docs(retention): reconcile purpose schedules and CI findings
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 25 +++++++++++++++++++++++++
+ 1 file changed, 25 insertions(+)
+
+commit 27c945485f913cb0742dad24372af5f80030dec9
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T19:19:08+03:00
+
+    fix(retention): exhaust cleanup pagination per policy worker
+
+ functions/src/retention.ts | 53 ++--------------------------------------------
+ 1 file changed, 2 insertions(+), 51 deletions(-)
+
+commit 4ce306321e99b9be07462b6cfe562833cd0790be
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T19:17:52+03:00
+
+    test(retention): model sent chat media in legal hold integration
+
+ functions/test/integration/media-legal-hold.integration.test.js | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 4a6adce7c6978f7feb6b9e507e972e76fc1069b1
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T19:11:45+03:00
+
+    Keep comprehensive Test Center opt-in to avoid superseded push runs
+
+ .github/workflows/mawdda-test-center.yml | 6 ------
+ 1 file changed, 6 deletions(-)
+
+commit fd8d91a092e962b6b0a0594016ecf8e66449c7da
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T19:11:42+03:00
+
+    Align legal-hold emulator test with configured media bucket
+
+ functions/test/integration/media-legal-hold.integration.test.js | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 75ff61eb7a8344f8633382d98dae86add12f5e24
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T19:11:40+03:00
+
+    Use the shared configured media bucket for retention deletion
+
+ functions/src/retention.ts | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 64c8ab51e7051d3c518d713582da63cb28993fc9
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:54:34+03:00
+
+    test(retention): use server send time beyond four-hour expiry
+
+ functions/test/integration/chat-retention.integration.test.js | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 3c5309efd4fd89a8f9d86ecd8b9c77ef22a46c70
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:52:46+03:00
+
+    fix(retention): align tombstone retry cadence by purpose
+
+ functions/src/retention.ts | 11 ++++++++---
+ 1 file changed, 8 insertions(+), 3 deletions(-)
+
+commit 90375d8a2292b2a6b0f72602b80f4034a652b54f
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:50:19+03:00
+
+    docs(retention): remove obsolete scheduler description
+
+ docs/SECURE_MEDIA_INTAKE.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 53548441deb8a13fb677bcb3bab9f5fe73d90cab
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:49:29+03:00
+
+    test(retention): seed sent-message linkage in chat media scope
+
+ functions/test/integration/chat-retention.integration.test.js | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit e7afdaff94aab306d7fa756cd36978a36f617844
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:48:38+03:00
+
+    fix(security): restore global App Check bootstrap in simulation lab
+
+ functions/src/app-check-global.ts | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+commit 0b9d153a73f4a1cdaf73fde4de68fe7fb94476b4
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:46:58+03:00
+
+    test(retention): clean paginated story fixtures
+
+ functions/test/integration/chat-retention.integration.test.js | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 84a8ab39e05c238cdb8f52507ea6a67ac6d374a9
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:46:42+03:00
+
+    test(retention): cover story cleanup pagination beyond one batch
+
+ functions/test/integration/chat-retention.integration.test.js | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit d7fdc6246c09a555fd4b19b6ee383dfedbefdb6a
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:46:22+03:00
+
+    fix(retention): exhaust expired story document pages
+
+ functions/src/retention.ts | 20 ++++++++++++++------
+ 1 file changed, 14 insertions(+), 6 deletions(-)
+
+commit 48db93827841a7c69760270bab1d9aca27726067
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:45:28+03:00
+
+    test(retention): assert isolated media purpose groups
+
+ functions/test/retention.test.js | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+
+commit 0aa0bacc2be1e7811d4318e6e541a8e1c726d1b2
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:44:33+03:00
+
+    docs(retention): record purpose-specific cleanup cadence
+
+ .../MAWDDA_16H_PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md          | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 7f7d65fe6dc05b61a9d9f807d6fc9e531ae02544
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:44:30+03:00
+
+    docs(retention): record purpose-specific cleanup cadence
+
+ docs/SECURE_MEDIA_INTAKE.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 8dc2195d45a928467953043d50f3e3e8dc467d5a
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:44:25+03:00
+
+    docs(retention): record purpose-specific cleanup cadence
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 765f44e2d5527dd586f512257f77ed8ab93b00e2
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:43:53+03:00
+
+    fix(retention): align derivative reconciliation to hourly cadence
+
+ functions/src/retention.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 817b497780c7235f00030d4176c5864bd2605789
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:43:37+03:00
+
+    refactor(retention): export purpose-specific schedulers
+
+ functions/src/index.ts | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit d8535479ce10e90f8a1d0256113dfaa8b4a2c10a
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:43:23+03:00
+
+    refactor(retention): schedule independent media by purpose
+
+ functions/src/retention.ts | 42 +++++++++++++++++++++++++++++++++++++-----
+ 1 file changed, 37 insertions(+), 5 deletions(-)
+
+commit 936eb07554bcb81c62333b24fe9bff3046637715
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:42:05+03:00
+
+    fix(retention): close tombstone reconciliation loop
+
+ functions/src/retention.ts | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 4ea3fc5ed86d661891b3c1c482deef93063f6427
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:17:39+03:00
+
+    sync(retention): mirror legacy send-time expiry safeguard
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 2ccc7e966f74758595f9fbadf3128a8b64e6f09d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:17:20+03:00
+
+    sync(retention): mirror latest send-time retention safeguards
+
+ .../integration/chat-retention.integration.test.js  | 21 +++++++++++++++++++++
+ 1 file changed, 21 insertions(+)
+
+commit 6ac0aa7ec6bffee5e6ffa271f8e5d68f5d75e0fb
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:17:16+03:00
+
+    sync(retention): mirror latest send-time retention safeguards
+
+ functions/src/retention.ts | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+commit 1aafcd53294dc57a72c0d36ba5822c032d97f7df
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:16:34+03:00
+
+    sync(retention): document current PDF and Word upload limitations
+
+ .../policies/CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 74265635e4681a197e3f388a1821ded75c2d01c4
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:16:01+03:00
+
+    sync(retention): preserve existing attachment authorization boundaries
+
+ .../policies/CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 8372050238e180cdfc9a68898ab7d0072fc42783
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:14:42+03:00
+
+    sync(governance): mirror retention implementation delta
+
+ ...PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md | 27 ++++++++++++++++++++++
+ 1 file changed, 27 insertions(+)
+
+commit 01540eca1ad0c0812e540a04b73d2651f97f9d9f
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:14:19+03:00
+
+    sync(retention): mirror current retention policy and operations record
+
+ .../policies/CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit cf8bd850e99ffd96162985ed6492ab1ac8954e4c
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:14:14+03:00
+
+    sync(retention): mirror current retention policy and operations record
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 878529815fcc48283d3ad2741110def71d8cb291
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:14:02+03:00
+
+    sync(retention): mirror latest platform retention changes
+
+ functions/test/integration/media-callables.integration.test.js | 10 +++++++++-
+ 1 file changed, 9 insertions(+), 1 deletion(-)
+
+commit e1a303a31411b5fe41b019bce734acb2b5ef5b88
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:13:53+03:00
+
+    sync(retention): mirror latest platform retention changes
+
+ functions/src/media.ts | 19 +++++++++++++++----
+ 1 file changed, 15 insertions(+), 4 deletions(-)
+
+commit 4ff5ba1aaca0f8be032a1839508cd3d49fd3619d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:13:49+03:00
+
+    sync(retention): mirror latest platform retention changes
+
+ functions/src/retention.ts | 20 +++++++++++++++-----
+ 1 file changed, 15 insertions(+), 5 deletions(-)
+
+commit 56ee032232547f3331ec4bf425da4469b3295984
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:13:44+03:00
+
+    sync(retention): mirror latest platform retention changes
+
+ functions/src/chat-retention-policy.ts | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 50cb5d61d62550cd38c57d5bfd6074cc7f5c3c84
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:09:27+03:00
+
+    sync(retention): mirror platform retention implementation and policy
+
+ ...AT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+
+commit 7851aa81bfb3ebae273a1161729f84a42d6e64d8
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:09:23+03:00
+
+    sync(retention): mirror platform retention implementation and policy
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 27 ++++++++++++++++++++++-----
+ 1 file changed, 22 insertions(+), 5 deletions(-)
+
+commit c11bf0671274715f28a4a0aeb8428c47d44ecaf7
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:09:19+03:00
+
+    sync(retention): mirror platform retention implementation and policy
+
+ .../test/integration/member-profile-media.integration.test.js     | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit a151f0ae70551cd8336180c98173022bf79cfbc4
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:09:13+03:00
+
+    sync(retention): mirror platform retention implementation and policy
+
+ .../integration/chat-retention.integration.test.js | 45 ++++++++++++++++++++--
+ 1 file changed, 41 insertions(+), 4 deletions(-)
+
+commit 8967bea9aa1b7d29a1776166311fe10aa1d0de3b
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:09:09+03:00
+
+    sync(retention): mirror platform retention implementation and policy
+
+ functions/src/index.ts | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+commit 31cb1e9c9ad35bca003ca16cf6c86f87dd33f830
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:09:03+03:00
+
+    sync(retention): mirror platform retention implementation and policy
+
+ functions/src/retention.ts | 110 +++++++++++++++++++++++++++++----------------
+ 1 file changed, 72 insertions(+), 38 deletions(-)
+
+commit 92be85d77b50f94b1e8c792641f092d2d5161b4f
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T17:58:10+03:00
+
+    docs(retention): clarify hourly worker scope and exclusions
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+commit ab6e719ad4ff2d63d6b660fca9e3ec920f9850d4
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T17:58:06+03:00
+
+    docs(retention): record owner-approved chat and room media scope
+
+ ...SER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md | 99 ++++++++++++++++++++++
+ 1 file changed, 99 insertions(+)
+
+commit 765ae5d4395db6450bfd68140bbc5d8794eb5f80
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T17:10:21+03:00
+
+    docs: add Phase 3 Firestore and Storage rules audit report (2026-11-28)
+
+ .../firestore-storage-rules-audit-2026-11-28.md       | 19 +++++++++++++++++++
+ 1 file changed, 19 insertions(+)
+
+commit 8e0d70d4a3972c7276ccb49a753d66e68db4dfd6
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T16:59:01+03:00
+
+    docs: add Phase 2 dependency security audit report (2026-11-28)
+
+ .../dependency-security-audit-2026-11-28.md        | 22 ++++++++++++++++++++++
+ 1 file changed, 22 insertions(+)
+
+commit f8a16875c0d764db8b884e82d3d34496ddf1cad3
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T16:35:22+03:00
+
+    docs: align App Check report status with actual verification evidence
+
+ docs/reports/appcheck-closure-report-2026-11-28.md | 11 ++++++-----
+ 1 file changed, 6 insertions(+), 5 deletions(-)
+
+commit 65772c584e2ff2a35b6ccf24332330ac22eb1101
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T16:30:57+03:00
+
+    docs: add App Check verification and closure report (2026-11-28)
+
+ docs/reports/appcheck-closure-report-2026-11-28.md | 20 ++++++++++++++++++++
+ 1 file changed, 20 insertions(+)

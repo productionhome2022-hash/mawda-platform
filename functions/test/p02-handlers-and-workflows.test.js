@@ -9,13 +9,13 @@ const require = createRequire(import.meta.url);
 process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-repair";
 process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-repair";
 
-describe("P02 Compiled Guards, Live Audio Cap, Idempotency & Retention (Real Compiled Module)", () => {
-  const loadCompiledIndex = () => {
-    const libIndexPath = path.resolve(process.cwd(), "lib/index.js");
-    assert.equal(fs.existsSync(libIndexPath), true, "Compiled functions/lib/index.js must exist");
-    return require(libIndexPath);
-  };
+function loadCompiledIndex() {
+  const libIndexPath = path.resolve(process.cwd(), "lib/index.js");
+  assert.equal(fs.existsSync(libIndexPath), true, "Compiled functions/lib/index.js must exist");
+  return require(libIndexPath);
+}
 
+describe("P02 Compiled Guards, Live Audio Cap, Idempotency & Retention (Real Compiled Module)", () => {
   it("enforces auth, owner/admin privilege, and positive amount via compiled index exports", () => {
     const mod = loadCompiledIndex();
 

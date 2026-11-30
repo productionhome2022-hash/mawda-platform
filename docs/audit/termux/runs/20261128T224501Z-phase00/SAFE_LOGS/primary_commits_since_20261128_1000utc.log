@@ -1,0 +1,1395 @@
+commit 7e16f9b05eac2f90551ac488cbe852961bbfa81d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-29T01:25:14+03:00
+
+    ci(security): add evidence-producing Functions dependency audit
+
+ .github/workflows/dependency-security-audit.yml | 92 +++++++++++++++++++++++++
+ 1 file changed, 92 insertions(+)
+
+commit 09e4fc58ea61e8ce712ebaa1b475a31f95a3c066
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:28:35+03:00
+
+    test(chat): assert member and owner payment messages coexist
+
+ functions/test/integration/wallet-store.integration.test.js | 9 ++++++---
+ 1 file changed, 6 insertions(+), 3 deletions(-)
+
+commit c1ca75dfd4b1d38024e6b806a78db221b22a709b
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:26:55+03:00
+
+    fix(chat-retention): close sticker and administrative message mode bypasses
+
+ functions/src/index.ts                             | 44 +++++++++++++++-------
+ functions/src/media.ts                             | 34 +++++++++++++++--
+ functions/src/sticker-policy.ts                    | 11 +++++-
+ .../coin-package-gifts.integration.test.js         | 20 +++++++++-
+ .../sticker-lifecycle-gates.integration.test.js    | 16 +++++++-
+ .../integration/wallet-store.integration.test.js   | 21 ++++++++++-
+ functions/test/sticker-policy.test.js              |  8 ++++
+ lib/services/member_media_upload_service.dart      |  7 +++-
+ 8 files changed, 138 insertions(+), 23 deletions(-)
+
+commit 1b8e5eaf71d563a28c818f3c3c06b23d980e3521
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:10:33+03:00
+
+    test(chat): assert media-only pending tombstone under legal hold
+
+ functions/test/integration/direct-message-deletion.integration.test.js | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 05d65827e6509e1a3fd273ce9a6fcc5e273f4a88
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:10:10+03:00
+
+    test(retention): preserve protected captions after media expiry
+
+ functions/test/integration/chat-retention.integration.test.js | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+
+commit 5f04fd98bdf548f70594bcb237c5d1215585da6d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:09:20+03:00
+
+    test(chat): add protected text caption to global media deletion fixture
+
+ functions/test/integration/direct-message-deletion.integration.test.js | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 90168e29d90854915185441575f10b8b338558f2
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:08:59+03:00
+
+    test(chat): preserve captions when deleting media locally or globally
+
+ .../direct-message-deletion.integration.test.js    | 36 ++++++++++++++++------
+ 1 file changed, 27 insertions(+), 9 deletions(-)
+
+commit 1cdc4b59311865dd6d139d618042b132d1f49301
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:08:37+03:00
+
+    fix(chat): expose per-viewer media deletion state consistently
+
+ functions/src/index.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 2211edcefee156fc5521998c9a7d9601d1c49a64
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:07:47+03:00
+
+    fix(rooms): make completed media deletion idempotent
+
+ functions/src/index.ts | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit 77cd84fab610caeb7f76375757910db34a4c847c
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:07:43+03:00
+
+    fix(media): deny delivery after requester hide or global media tombstone
+
+ functions/src/media.ts | 7 +++++--
+ 1 file changed, 5 insertions(+), 2 deletions(-)
+
+commit 5cdda161aadf0daed4a021c3ff8f314df083e5fe
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:07:31+03:00
+
+    fix(chat): delete media only and retain protected captions
+
+ functions/src/index.ts | 77 ++++++++++++++++++++++++++++++++++++--------------
+ 1 file changed, 56 insertions(+), 21 deletions(-)
+
+commit 1247c999260136273ae8cf4cb1aeddf0fa72448b
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:06:54+03:00
+
+    fix(media): hide expired attachments while preserving message text
+
+ functions/src/retention.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit c1f339a699c444c71eb96aec675b222376ab5ff0
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:06:51+03:00
+
+    fix(chat): scope local media deletion without deleting protected text
+
+ functions/src/index.ts | 24 ++++++++++++++++++------
+ 1 file changed, 18 insertions(+), 6 deletions(-)
+
+commit dd1735667e7a292c79d271cda263a3bc931fa6bb
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:04:40+03:00
+
+    test(chat): align message count and media fixtures with linked asset contract
+
+ .../integration/direct-message-deletion.integration.test.js    | 10 +++++++---
+ 1 file changed, 7 insertions(+), 3 deletions(-)
+
+commit e73c69e5e89ddca588bf26f1267fea588144f44e
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:01:06+03:00
+
+    test(retention): align direct-chat fixtures with immutable mode and media-only deletion
+
+ .../integration/direct-message-deletion.integration.test.js  | 12 +++++++-----
+ 1 file changed, 7 insertions(+), 5 deletions(-)
+
+commit 491d9253ce37001fa5cff09defc93ddb57dc54dc
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T23:00:03+03:00
+
+    fix(media): paginate pending sender-deletion work without retry loops
+
+ functions/src/retention.ts | 17 +++++++++++------
+ 1 file changed, 11 insertions(+), 6 deletions(-)
+
+commit 052422b1da91eda6a9716d77e4075329693b5214
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:59:51+03:00
+
+    test(media): seed due tombstone reconciliation clock
+
+ functions/test/integration/media-callables.integration.test.js | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 71504aff5d69f5672c0c46384a081414f678e13d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:59:48+03:00
+
+    fix(media): process sender deletion in the first retention sweep
+
+ functions/src/retention.ts | 14 +++++++++++++-
+ 1 file changed, 13 insertions(+), 1 deletion(-)
+
+commit 9f7d83ecd7740dfc8462cacce0d1d383bcd8617e
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:58:06+03:00
+
+    test(media): choose direct retention mode in expired-media scenario
+
+ functions/test/integration/media-callables.integration.test.js | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 741deae4a2216beca0f20b8dfb6e8bb7f99f63df
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:57:23+03:00
+
+    ci(retention): run retention and message-deletion emulator regressions
+
+ .github/workflows/validate.yml | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+commit f2e96f99b961b2b1d8b1faecb2a8025bf5b6d17e
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:55:35+03:00
+
+    fix(media): enforce legacy four-hour sent-time expiry for signed URLs
+
+ functions/src/media.ts | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+commit 15ddcbcfa070fc37c58edf84db0fbce99c50cdf9
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:54:45+03:00
+
+    fix(media): calculate legacy media expiry from server sent timestamp
+
+ functions/src/index.ts | 14 +++++++++++---
+ 1 file changed, 11 insertions(+), 3 deletions(-)
+
+commit 848b511c92f609383d71d6e7c701930362cfd4cb
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:53:55+03:00
+
+    fix(chat): enforce media expiry for sender delete-for-me actions
+
+ functions/src/index.ts | 34 ++++++++++++++++++++++++++++++++++
+ 1 file changed, 34 insertions(+)
+
+commit 4d5dc0c6b0dc56d2e5d22164cc3c615f4a5db126
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:53:09+03:00
+
+    test(chat): bind media fixtures to their exact conversation messages
+
+ .../integration/direct-message-deletion.integration.test.js    | 10 ++++++----
+ 1 file changed, 6 insertions(+), 4 deletions(-)
+
+commit e085db5dc3bf81045f14f82c3b449f060aeb4c98
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:52:43+03:00
+
+    test(chat): bind media fixtures to their exact conversation messages
+
+commit 389b3b5c20dae45091d7dda38dbafe987473b882
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:52:25+03:00
+
+    fix(chat): disable manual media deletion after server tombstoning
+
+ functions/src/index.ts | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+
+commit 55736106834381767d8f9f5315210b50f9636b50
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:52:07+03:00
+
+    test(chat): preserve caption text after attachment expiry
+
+ functions/test/integration/media-callables.integration.test.js | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+commit af510bfbdd4e074b256b0933f2615989112af602
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:51:53+03:00
+
+    test(media): hide expired attachments and disable delete option at expiry
+
+ functions/test/integration/media-callables.integration.test.js | 9 ++++++++-
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+
+commit 82a57c598d2c6c641c94319346528d88033058ec
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:51:37+03:00
+
+    fix(chat): reject manual delete-for-everyone after media expiry
+
+ functions/src/index.ts | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+commit 6923418620656de658b30758c5820a62e38ff967
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:50:40+03:00
+
+    fix(chat): hide expired media in direct and room message reads
+
+ functions/src/index.ts | 135 ++++++++++++++++++++++++++++++++++++++++++-------
+ 1 file changed, 117 insertions(+), 18 deletions(-)
+
+commit 5972a4e1eb8c3ef75ddb9252fe6506e558ff0808
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:49:10+03:00
+
+    test(retention): assert unique audit records per conversation instance
+
+ functions/test/integration/chat-retention.integration.test.js | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 39e2b69fd1b4caed757877f2255887361d4329c0
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:49:08+03:00
+
+    fix(retention): preserve separate audit records when direct chat ids are reused
+
+ functions/src/retention.ts | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+commit aebcdb932b5bf7952800607b865cd625ef0a6fb0
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:47:58+03:00
+
+    fix(chat-ui): apply sender retention selection to voice recordings
+
+ lib/screens/direct_chat_screen.dart | 8 ++++++--
+ 1 file changed, 6 insertions(+), 2 deletions(-)
+
+commit b4c0b69e255331a78128fbc4f3db75d9ecddf145
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:47:55+03:00
+
+    fix(audio): require first-sender retention choice for direct voice messages
+
+ lib/widgets/chat_audio_controls.dart | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+commit d686fc356d0a986a30afacda5ab9d50ce8c5dcad
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:47:07+03:00
+
+    test(media): assert first-worker physical deletion and tombstone retry
+
+ .../test/integration/media-callables.integration.test.js     | 12 +++++++++---
+ 1 file changed, 9 insertions(+), 3 deletions(-)
+
+commit b73f66a1ff4d8b6458871ed2b0d4eafe9d26bce3
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:47:04+03:00
+
+    fix(media): queue tombstone reconciliation without inline object deletion
+
+ functions/src/media.ts | 8 +++++++-
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+
+commit d391c07f27f3957754614b5580ba2a12579cf98d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:45:03+03:00
+
+    fix(media): align temporary clock with first attachment timestamp
+
+ functions/src/media.ts | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit f1353acac6c598b77e55d21d1bacecc25c78474f
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:44:26+03:00
+
+    fix(retention): keep legacy first-message backfill index-compatible
+
+ functions/src/retention.ts | 1 -
+ 1 file changed, 1 deletion(-)
+
+commit baafd56ef6e9b7a602b8292f624d5d36d9aa3102
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:43:25+03:00
+
+    test(media): supply first sender retention mode for direct attachments
+
+ functions/test/integration/media-callables.integration.test.js | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+
+commit 8b59e21a377f5142771c7913db0f536a5be09562
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:43:04+03:00
+
+    test(chat): verify expired temporary chats are hidden before purge
+
+ .../direct-message-deletion.integration.test.js    | 49 ++++++++++++++++++++++
+ 1 file changed, 49 insertions(+)
+
+commit e7f9a6328d765f97fdbe87b9009b69e48bfb9c3e
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:42:25+03:00
+
+    docs(retention): correct current development worker cadence and status
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit d51e501bd2f47ada246579b54f2f59638b584be8
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:42:06+03:00
+
+    docs(policy): align media cleanup cadence with five-minute worker
+
+ .../CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md    | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 8b83875291ca8c9e126dec009eaa8bce5bf2a768
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:42:03+03:00
+
+    docs(retention): supersede historical inactivity and hourly-worker wording
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 39 ++++++++++++++-----------------------
+ 1 file changed, 15 insertions(+), 24 deletions(-)
+
+commit c3c9207b681ce6a6abe8cd038ee57521f9a92e68
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:40:35+03:00
+
+    test(retention): purge all chat-linked media even before its own expiry
+
+ .../integration/chat-retention.integration.test.js | 25 +++++++++++++++++++++-
+ 1 file changed, 24 insertions(+), 1 deletion(-)
+
+commit 4ef9b6d2971247dc932ff4e2bb7fc137ca646a27
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:40:17+03:00
+
+    fix(retention): include all conversation-linked media assets in full purge
+
+ functions/src/retention.ts | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+
+commit 9c50978a51541bed01628d38b7e9ee28e130bf27
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:39:53+03:00
+
+    fix(chat): close room text deletion path and remove duplicate guard
+
+ functions/src/index.ts | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 640eb0c9bcc8d8762624dbf6bd1385814ff04959
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:39:23+03:00
+
+    chore(room-ui): label media deletion accurately
+
+ lib/screens/chat_room_screen.dart | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 0cea794c56644414f2833e97a0e7f6b7b3320da2
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:39:20+03:00
+
+    chore(chat-ui): label media deletion accurately
+
+ lib/screens/direct_chat_screen.dart | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 9b0dae8af91499237633bb9bd537f302bf7500c1
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:39:06+03:00
+
+    fix(media): cap signed delivery URL at retention deadline
+
+ functions/src/media.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 9c753f914362915bbd8eb5cdc7b6e059c6f89494
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:38:49+03:00
+
+    fix(media): deny URLs for legal-hold-blocked expired chats
+
+ functions/src/media.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit b318a0f2f3f1741194e3dd29e2c4921be2ab4387
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:38:19+03:00
+
+    test(retention): verify legacy temporary chats migrate from earliest message
+
+ .../integration/chat-retention.integration.test.js     | 18 ++++++++++++++++--
+ 1 file changed, 16 insertions(+), 2 deletions(-)
+
+commit 397455412b445f7b3a107ecf769e5cb1fb53d362
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:38:02+03:00
+
+    test(retention): keep temporary fixture inside first-message deadline
+
+ functions/test/integration/chat-retention.integration.test.js | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+commit 6d5045b148a2c49ff983de9626f5dc425c0daf28
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:37:34+03:00
+
+    fix(media): version immutable first-message retention clocks
+
+ functions/src/media.ts | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit b10d959fd544b95c4f2a735022cc3ab0f0d551e8
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:37:30+03:00
+
+    fix(chat): version immutable first-message retention clocks
+
+ functions/src/index.ts | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 904bb41249f3231e34bb9b5141f5ec90e0122866
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:37:26+03:00
+
+    feat(retention): backfill legacy temporary chat clocks from first message
+
+ functions/src/retention.ts | 62 +++++++++++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 61 insertions(+), 1 deletion(-)
+
+commit 418a342646abe57a9e8985384abad02b5da90b38
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:36:44+03:00
+
+    test(chat): seed existing retention mode for owner broadcast fixture
+
+ functions/test/integration/wallet-store.integration.test.js | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 43eaae79f5a4679ce2fe6244946c8514adc739da
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:36:36+03:00
+
+    fix(chat): prevent owner broadcast from bypassing first-sender retention
+
+ functions/src/index.ts | 11 ++++++++++-
+ 1 file changed, 10 insertions(+), 1 deletion(-)
+
+commit 5d47b335a403aad2ebfc14dd6d9bee4a8b6f5e8e
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:35:58+03:00
+
+    test(media): verify expiry blocks linked message before object purge
+
+ .../integration/chat-retention.integration.test.js | 50 +++++++++++++++++++++-
+ 1 file changed, 49 insertions(+), 1 deletion(-)
+
+commit 512f7cefa2e33ee0c9376e879bebe37aa13fa80b
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:35:34+03:00
+
+    fix(media): hide expired attachment messages before storage purge
+
+ functions/src/retention.ts | 21 +++++++++++++++++++++
+ 1 file changed, 21 insertions(+)
+
+commit a133619ec3f4a8d4b2b659ee5db70a388435a684
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:35:18+03:00
+
+    fix(retention): persist deletion audit intent before recursive purge
+
+ functions/src/retention.ts | 22 ++++++++++++++--------
+ 1 file changed, 14 insertions(+), 8 deletions(-)
+
+commit 586b93732ebde934974c498a038c9383ab4cc691
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:34:29+03:00
+
+    test(policy): assert room membership before text-delete rejection
+
+ functions/test/integration/wallet-store.integration.test.js | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit ac41f43a465462e4ca9462d5ecfc1b436798ee75
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:33:10+03:00
+
+    fix(retention): track queued media count across batches
+
+ functions/src/retention.ts | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+commit 800e896b2d1f312307192863befc1cef861d7f62
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:33:02+03:00
+
+    fix(retention): page large chat media sets and avoid notification composite index
+
+ functions/src/retention.ts | 16 +++++++++++-----
+ 1 file changed, 11 insertions(+), 5 deletions(-)
+
+commit 62195fe6e18912eab7ba25fe44d0121ccfbde326
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:32:59+03:00
+
+    fix(media): block delivery for legally held expired chats
+
+ functions/src/media.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit c39a44a5538c773e6d4111f9719618de361ab0a2
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:32:55+03:00
+
+    fix(chat): keep legally held expired chats inaccessible
+
+ functions/src/index.ts | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 42898977d535fdb3896869d1f3a6b7cf559d5870
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:32:14+03:00
+
+    test(policy): preserve owner live-stream messages from manual deletion
+
+ .../test/integration/wallet-store.integration.test.js  | 18 +++++++++++++-----
+ 1 file changed, 13 insertions(+), 5 deletions(-)
+
+commit dc07ba50b9385e6a7aa4db35f01f0c3be398f8ab
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:31:23+03:00
+
+    test(chat): require sender retention selection on first message
+
+ .../test/integration/direct-message-deletion.integration.test.js  | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit 2bf4ee05f0742e69d324483468e49292c428655a
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:31:14+03:00
+
+    docs(retention): correct temporary expiry worker comment
+
+commit 996bcbe47e3a4d8e3f3e197e02631764db6b860f
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:30:58+03:00
+
+    test(chat): supply first sender retention mode in persona integration
+
+ functions/test/integration/test-persona-interaction.integration.test.js | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 60f14122a958d558b3b222b2e8f8f88269d82963
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:30:22+03:00
+
+    docs(policy): remove obsolete retention notice and selector wording
+
+ ...OOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md | 17 ++++++++---------
+ 1 file changed, 8 insertions(+), 9 deletions(-)
+
+commit 4b5eaee3e7e3cba3403b47cfbc5177471ae73e8c
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:30:19+03:00
+
+    docs(retention): record current first-message and deletion implementation
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 30 ++++++++++++++++++++++++++++++
+ 1 file changed, 30 insertions(+)
+
+commit b24577b5e269a42dc6141467b6400578222fcf7a
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:29:41+03:00
+
+    test(chat): verify first sender retention mode is immutable
+
+ .../test/integration/direct-message-deletion.integration.test.js  | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit 58f5fdd6ad0945608c65a1ee2e3ee71cf829096a
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:29:38+03:00
+
+    test(chat): validate sender retention mode input
+
+ functions/test/direct-message.test.js | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+
+commit f28aaad8547e11e3952dbea51a9b8bd6e56c3919
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:29:24+03:00
+
+    fix(media): reject attachments after temporary chat expiry
+
+ functions/src/media.ts | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+commit c876211fc2d0eee3be106ad7c9f9d2b272d1a69d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:29:21+03:00
+
+    fix(chat): reject messages after temporary expiry
+
+ functions/src/index.ts | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+commit 6273ccd180bdc2292284e9dca35a388ae36f6166
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:29:06+03:00
+
+    fix(media): revoke delivery before physical retention deletion
+
+ functions/src/retention.ts | 21 +++++++++++++++++++++
+ 1 file changed, 21 insertions(+)
+
+commit 105d5ddde0c68d6fcb2eb343dd457f73e311ca15
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:28:18+03:00
+
+    chore(chat-ui): remove obsolete moderator text deletion control
+
+ lib/screens/chat_room_screen.dart | 3 ---
+ 1 file changed, 3 deletions(-)
+
+commit 27ce2cd0cfaba751d72cef8fa413ce17b8faf22d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:27:32+03:00
+
+    chore(firestore): index temporary chat retention expiry
+
+ firestore.indexes.json | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+
+commit 4b0325b3487fc2a66c07a12a12451cde7a7d71ce
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:27:29+03:00
+
+    test(retention): cover fixed first-message expiry and full chat purge
+
+ .../integration/chat-retention.integration.test.js | 86 +++++++++++++++++++++-
+ 1 file changed, 85 insertions(+), 1 deletion(-)
+
+commit 1188f336dcad7f9c056e854f0773ada885bca475
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:27:05+03:00
+
+    test(chat): assert direct text remains undeletable
+
+ .../direct-message-deletion.integration.test.js    | 22 +++++++++-------------
+ 1 file changed, 9 insertions(+), 13 deletions(-)
+
+commit 490255390aa2e03386c8ff92c6d17ea65adb4389
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:26:40+03:00
+
+    test(retention): enforce protected text and queued media destruction
+
+ .../direct-message-deletion.integration.test.js    | 147 ++++++++-------------
+ 1 file changed, 57 insertions(+), 90 deletions(-)
+
+commit 4be0d94643165c4f75df70ce27f283fa2cc2347a
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:25:00+03:00
+
+    fix(chat): expose immutable retention mode to direct chat client
+
+ functions/src/index.ts | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 4d20a82138830c7ffff9eda4ea2f53e79e29e520
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:24:56+03:00
+
+    fix(room-ui): limit deletion controls to sender-owned media
+
+ lib/screens/chat_room_screen.dart | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+commit 11611f920e8396b240431dc855cfd318a044f825
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:24:52+03:00
+
+    fix(chat-ui): choose first-message retention and expose deletion only for own media
+
+ lib/screens/direct_chat_screen.dart | 60 +++++++++++++++++++++++++++++++++++--
+ 1 file changed, 58 insertions(+), 2 deletions(-)
+
+commit af8a3f6fc0e9b47d8c4ca242641ab749b88a99cc
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:24:48+03:00
+
+    feat(chat): pass sender-selected retention mode with first direct attachment
+
+ lib/services/member_media_upload_service.dart | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+commit 11146520c1f899045348a39cfbfcfc7c279e2ef0
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:24:23+03:00
+
+    fix(media): apply first-sender retention mode to direct attachments
+
+ functions/src/media.ts | 46 ++++++++++++++++++++++++++++++++++++++--------
+ 1 file changed, 38 insertions(+), 8 deletions(-)
+
+commit ef23d3295793d538c860c46f2629f2837b2bdbb0
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:23:34+03:00
+
+    fix(media): tombstone immediately and defer object destruction to retention worker
+
+ functions/src/media.ts | 160 +++++++------------------------------------------
+ 1 file changed, 20 insertions(+), 140 deletions(-)
+
+commit 0d56815f115a74d52438f476345c29018cc81ace
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:23:18+03:00
+
+    fix(chat): enforce immutable sender retention and protect text from manual deletion
+
+ functions/src/index.ts | 95 +++++++++++++++++++++++++++++++++++++-------------
+ 1 file changed, 71 insertions(+), 24 deletions(-)
+
+commit 066ade39877c5735392ee57151cf34f965422a4c
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:22:43+03:00
+
+    feat(retention): add first-message temporary chat deletion worker
+
+ functions/src/retention.ts | 203 ++++++++++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 201 insertions(+), 2 deletions(-)
+
+commit 049b084391485745a9f31e8e234f9b80f9244970
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:22:18+03:00
+
+    fix(retention): anchor temporary expiry to first message
+
+ functions/src/direct-message.ts | 10 ++++++++--
+ 1 file changed, 8 insertions(+), 2 deletions(-)
+
+commit eae925799c1a1245992c4c08a847a073a900b2c1
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:22:15+03:00
+
+    fix(retention): anchor temporary expiry to first message
+
+ functions/test/chat-retention-policy.test.js | 33 +++++++++++++---------------
+ 1 file changed, 15 insertions(+), 18 deletions(-)
+
+commit 4d5e14f2d91e8e4a3e7beba26804e6efb6d3d103
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:22:12+03:00
+
+    fix(retention): anchor temporary expiry to first message
+
+ functions/src/chat-retention-policy.ts | 36 +++++++++-------------------------
+ 1 file changed, 9 insertions(+), 27 deletions(-)
+
+commit e0d362d82bcb39182e11af47dd8261d6b0c5e315
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:16:44+03:00
+
+    docs(policy): add governing retention and deletion policy
+
+ ...ION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md | 135 +++++++++++++++++++++
+ 1 file changed, 135 insertions(+)
+
+commit f3d9b9304e9305e4fc47cce56398f291cee8bcbc
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:16:29+03:00
+
+    docs(retention): defer legacy wording to governing retention policy
+
+ .../CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md         | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit f5f5780bc56d4674c64b6c90caa9a1dea018469b
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T22:16:26+03:00
+
+    docs(retention): defer legacy wording to governing retention policy
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit 661763fa4b4feddc094ef44162b6740a63c5bff4
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T20:42:58+03:00
+
+    docs(retention): record current verification and blockers
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 34 ++++++++++++++++++++++++++++++++++
+ 1 file changed, 34 insertions(+)
+
+commit 9fc7a972c9a3b1969ad5bba2c8ea29dcbb04e879
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T20:37:35+03:00
+
+    docs(retention): record unbounded sticker pack reconciliation
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+
+commit f3244d2eecd0fa6c4465c84a18768411495e2625
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T20:36:56+03:00
+
+    fix(retention): exhaust sticker pack reference pagination
+
+ functions/src/retention.ts | 47 +++++++++++++++++++++++++++-------------------
+ 1 file changed, 28 insertions(+), 19 deletions(-)
+
+commit 50ff4c389416ed3ba17ec1b1eb8663173ac329e7
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T19:19:59+03:00
+
+    docs(retention): reconcile purpose schedules and CI findings
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 25 +++++++++++++++++++++++++
+ 1 file changed, 25 insertions(+)
+
+commit ea30d2fff3abddc6822415f5163b57e21dc5435d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T19:19:04+03:00
+
+    fix(retention): exhaust cleanup pagination per policy worker
+
+ functions/src/retention.ts | 53 ++--------------------------------------------
+ 1 file changed, 2 insertions(+), 51 deletions(-)
+
+commit 32eb007d6849f33b6bb3d0d0528c9b38ae5c7321
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T19:17:48+03:00
+
+    test(retention): model sent chat media in legal hold integration
+
+ functions/test/integration/media-legal-hold.integration.test.js | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit f39d1bdda2c67f5b2ed6832d0d9e5295e2e71e52
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T19:11:35+03:00
+
+    Keep comprehensive Test Center opt-in to avoid superseded push runs
+
+ .github/workflows/mawdda-test-center.yml | 6 ------
+ 1 file changed, 6 deletions(-)
+
+commit 5bfcbb6b388ecd30543b1a877558bd133c716869
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T19:11:33+03:00
+
+    Align legal-hold emulator test with configured media bucket
+
+ functions/test/integration/media-legal-hold.integration.test.js | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 5869e84313b80f8ba227ad53b7ff8c761cb1abc0
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T19:11:29+03:00
+
+    Use the shared configured media bucket for retention deletion
+
+ functions/src/retention.ts | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit b47d8d9ae80c4b24cc7b892f1486723d89a31ae8
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:54:31+03:00
+
+    test(retention): use server send time beyond four-hour expiry
+
+ functions/test/integration/chat-retention.integration.test.js | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 7edd23e885cb88643c0f10e6d479bfa6bc36031d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:52:41+03:00
+
+    fix(retention): align tombstone retry cadence by purpose
+
+ functions/src/retention.ts | 11 ++++++++---
+ 1 file changed, 8 insertions(+), 3 deletions(-)
+
+commit ae3bc493b69045113526834642f4ce2b937257d7
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:50:14+03:00
+
+    docs(retention): remove obsolete scheduler description
+
+ docs/SECURE_MEDIA_INTAKE.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit e4841f477204a8fcb35e8e5c9487ed0c436d1615
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:49:25+03:00
+
+    test(retention): seed sent-message linkage in chat media scope
+
+ functions/test/integration/chat-retention.integration.test.js | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit 761dff8b40c23a5ad4e82258175c33f2032a2816
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:46:54+03:00
+
+    test(retention): clean paginated story fixtures
+
+ functions/test/integration/chat-retention.integration.test.js | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit c04ae9d0022a13df90a42be35eac2ff1ddea98c2
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:46:38+03:00
+
+    test(retention): cover story cleanup pagination beyond one batch
+
+ functions/test/integration/chat-retention.integration.test.js | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+commit 47cfd1ef491397bc8a3d84d67418cfbdc50be4e8
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:46:18+03:00
+
+    fix(retention): exhaust expired story document pages
+
+ functions/src/retention.ts | 20 ++++++++++++++------
+ 1 file changed, 14 insertions(+), 6 deletions(-)
+
+commit 9c34bba4dfcb7eba0d78147d10646110523787a9
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:45:25+03:00
+
+    test(retention): assert isolated media purpose groups
+
+ functions/test/retention.test.js | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+
+commit d4ec0460f8146bec9ca9a26f000c8f5b2f2aa655
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:44:21+03:00
+
+    docs(retention): record purpose-specific cleanup cadence
+
+ .../MAWDDA_16H_PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md          | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 48ce2602bc520dc7d2f56aed129884e175b42f85
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:44:17+03:00
+
+    docs(retention): record purpose-specific cleanup cadence
+
+ docs/SECURE_MEDIA_INTAKE.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 09eb2c8208544c8185c93d65b500abaa8ef16be4
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:44:14+03:00
+
+    docs(retention): record purpose-specific cleanup cadence
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit d59893691cfad86253f9981dd0015d14d2f7af42
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:43:49+03:00
+
+    fix(retention): align derivative reconciliation to hourly cadence
+
+ functions/src/retention.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 195359d6e7426315bb3c33dfbb2714d1cdddd9a2
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:43:32+03:00
+
+    refactor(retention): export purpose-specific schedulers
+
+ functions/src/index.ts | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 9ce2325560046ac10d699541364bfd554c3b070d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:43:20+03:00
+
+    refactor(retention): schedule independent media by purpose
+
+ functions/src/retention.ts | 42 +++++++++++++++++++++++++++++++++++++-----
+ 1 file changed, 37 insertions(+), 5 deletions(-)
+
+commit 0038d7d929b48617796b64557a7a248ebca44625
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:42:01+03:00
+
+    fix(retention): close tombstone reconciliation loop
+
+ functions/src/retention.ts | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit de1ed5a2c1bcb53ab73b3427d637ad716281d734
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:17:31+03:00
+
+    docs(retention): record legacy send-time expiry safeguard
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 25ea5040d1c922bf1dc3e27f0e09301862025a5f
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:17:06+03:00
+
+    test(retention): verify legacy expiry is measured from server send time
+
+ .../integration/chat-retention.integration.test.js  | 21 +++++++++++++++++++++
+ 1 file changed, 21 insertions(+)
+
+commit 93a094d27e9f5733ccf0921df2fdee4771ddff83
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:16:50+03:00
+
+    fix(retention): preserve legacy media send-time expiry
+
+ functions/src/retention.ts | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+commit 1865a7c3683a99c36d75c7713e92a32f734967fc
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:16:25+03:00
+
+    docs(retention): document current PDF and Word upload limitations
+
+ .../policies/CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 26e64945a5cfd2d98a54e2a7c3d4d8c8cff400a6
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:15:52+03:00
+
+    docs(retention): preserve existing attachment authorization boundaries
+
+ .../policies/CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 9d0dd0fbb71aae92d82e853a4e2b34cca983ce25
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:14:33+03:00
+
+    docs(governance): record retention implementation delta and open validation gates
+
+ ...PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md | 27 ++++++++++++++++++++++
+ 1 file changed, 27 insertions(+)
+
+commit 85a92d98d4dcf2780d8153f40c46138202cf75c8
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:13:07+03:00
+
+    docs(retention): align four-hour deadline to server message send
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 1dd4ff9cbb4f439b3c15abd4069989723081f1ec
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:13:03+03:00
+
+    docs(retention): align four-hour deadline to server message send
+
+ .../policies/CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit b6d6f473b496c9f7fab60eff5b3ed5f276257923
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:12:38+03:00
+
+    test(media): assert upload finalization does not start chat retention
+
+ functions/test/integration/media-callables.integration.test.js | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit ca8cee0bd0e1b4a48f53a457df96c8aed9926180
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:11:56+03:00
+
+    test(media): assert retention clock starts at message send
+
+ functions/test/integration/media-callables.integration.test.js | 8 +++++++-
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+
+commit 3e0f12c0df7bc2c4ce27d24b6e0ff925b391048d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:11:33+03:00
+
+    fix(retention): exclude unsent uploads from sent-media expiry
+
+ functions/src/retention.ts | 16 +++++++++++++---
+ 1 file changed, 13 insertions(+), 3 deletions(-)
+
+commit e8ab6d9b259e387db99536ffcbaf59c341b22395
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:11:20+03:00
+
+    fix(media): start four-hour retention when attachment is sent
+
+ functions/src/media.ts | 19 +++++++++++++++----
+ 1 file changed, 15 insertions(+), 4 deletions(-)
+
+commit 0353dc14150df224b2e925a4c741c8742bf99ce4
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:10:59+03:00
+
+    refactor(retention): use canonical four-hour media lifetime
+
+ functions/src/retention.ts | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 3bfad0aa81e7214f6f8ad8bb4cedca62d54dc8de
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:10:55+03:00
+
+    refactor(retention): centralize four-hour media lifetime
+
+ functions/src/chat-retention-policy.ts | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit a98e94a3a255b919357456c8c2c2dc04671dca83
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:08:53+03:00
+
+    docs(retention): record separated schedules and exhaustive media sweep
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 18 +++++++++++++++---
+ 1 file changed, 15 insertions(+), 3 deletions(-)
+
+commit 4dc3094da2d9a74adb312899dfc09672f353e28b
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:08:29+03:00
+
+    docs(code): remove stale bilateral consent gate from retention worker
+
+ functions/src/retention.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 6f97fea8814f565a9cfe580192e2539edfd37e04
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:07:50+03:00
+
+    fix(retention): export isolated independent media schedule
+
+ functions/src/index.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 33a0b3b57f3e78a35b41233d7aa264f62e4d6577
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:06:49+03:00
+
+    fix(retention): preserve independent purpose expiry in late-object guard
+
+ functions/src/retention.ts | 17 +++++++++++++----
+ 1 file changed, 13 insertions(+), 4 deletions(-)
+
+commit ea23c27f7548b1e2dab35df49835672ee7256126
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:06:21+03:00
+
+    test(retention): use independent sweep for avatar and cover lifecycle
+
+ .../test/integration/member-profile-media.integration.test.js     | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 6c1d262e5662010cb573e71c37b57f28dd692d58
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:06:14+03:00
+
+    test(retention): route profile and story fixtures to independent sweep
+
+ functions/test/integration/chat-retention.integration.test.js | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 6ceb42bcdd46bc43e56882743c0c08822bcd4802
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:05:48+03:00
+
+    refactor(retention): make chat sweep purpose allowlist explicit
+
+ functions/src/retention.ts | 13 ++++++++++---
+ 1 file changed, 10 insertions(+), 3 deletions(-)
+
+commit 9877723ab43d3433dc807fee0e47aef11fe548f0
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:05:26+03:00
+
+    fix(retention): exhaust media and tombstone reconciliation pages
+
+ functions/src/retention.ts | 62 ++++++++++++++++++++++++++--------------------
+ 1 file changed, 35 insertions(+), 27 deletions(-)
+
+commit 8162fe1d660cdffe843ed80931d03dfcbeca18d3
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:04:38+03:00
+
+    docs(retention): propagate RET-006 and consent clarification
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+commit 667d71145bbfef45858d0a8652bbde4052f54fda
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:04:34+03:00
+
+    docs(retention): propagate RET-006 and consent clarification
+
+ ...AT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+
+commit 142a3f8b88a34486f55062746002810364e3f1f3
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:04:31+03:00
+
+    docs(retention): propagate RET-006 and consent clarification
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 7dcf0bdd25c3c6010509e6e7645fb0942ff1cbc5
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:04:15+03:00
+
+    test(retention): assert chat worker excludes independent media
+
+ .../integration/chat-retention.integration.test.js | 37 ++++++++++++++++++++++
+ 1 file changed, 37 insertions(+)
+
+commit 22ed4d0003b62ce1ed8123de18d9eb333d359989
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:03:10+03:00
+
+    fix(retention): export independent media cleanup schedule
+
+ functions/src/index.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 118a49a8a979fd1d6fe04d5c519ff6a62924085e
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T18:03:06+03:00
+
+    fix(retention): isolate hourly chat and room media cleanup
+
+ functions/src/retention.ts | 16 +++++++++++++---
+ 1 file changed, 13 insertions(+), 3 deletions(-)
+
+commit 2d1f09b73b0e1f58c58892440c50d3cf86041f25
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T17:58:03+03:00
+
+    docs(retention): clarify hourly worker scope and exclusions
+
+ docs/PHASE2_RETENTION_OPERATIONS.md | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+commit 9d5b95cf5c41173ac96e353f95944dea8e0a2837
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T17:58:00+03:00
+
+    docs(retention): record owner-approved chat and room media scope
+
+ ...SER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md | 99 ++++++++++++++++++++++
+ 1 file changed, 99 insertions(+)
+
+commit 1040a20070aef6cf5c7a6ec9911eeb65ee2beb31
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T17:10:18+03:00
+
+    docs: add Phase 3 Firestore and Storage rules audit report (2026-11-28)
+
+ .../firestore-storage-rules-audit-2026-11-28.md       | 19 +++++++++++++++++++
+ 1 file changed, 19 insertions(+)
+
+commit d16424249042e99fba6da7d8a5675a9955a66597
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T16:58:58+03:00
+
+    docs: add Phase 2 dependency security audit report (2026-11-28)
+
+ .../dependency-security-audit-2026-11-28.md        | 22 ++++++++++++++++++++++
+ 1 file changed, 22 insertions(+)
+
+commit 7da39f24b22c6b7c00b419662614df730acf9f6d
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T16:35:18+03:00
+
+    docs: align App Check report status with actual verification evidence
+
+ docs/reports/appcheck-closure-report-2026-11-28.md | 11 ++++++-----
+ 1 file changed, 6 insertions(+), 5 deletions(-)
+
+commit c00887aa976e3cdd667381cbc7289cb4c79ef2c8
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T16:30:53+03:00
+
+    docs: add App Check verification and closure report (2026-11-28)
+
+ docs/reports/appcheck-closure-report-2026-11-28.md | 20 ++++++++++++++++++++
+ 1 file changed, 20 insertions(+)
+
+commit 14d9503ff542c973eb2ac41bfdbd4148321e791e
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T15:03:07+03:00
+
+    Assert reCAPTCHA Enterprise App Check provider
+
+ functions/test/app-check-contract.test.js | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 40d6ce736379e22ad9f9db86869e88b60b771767
+Author: production home <productionhome2022@gmail.com>
+Date:   2026-11-28T15:03:04+03:00
+
+    Use reCAPTCHA Enterprise provider for Web App Check
+
+ lib/main.dart | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)

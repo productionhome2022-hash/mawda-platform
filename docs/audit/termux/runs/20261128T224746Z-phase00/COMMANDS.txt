@@ -1,0 +1,5 @@
+git fetch / checkout / reset or clean clone on primary and lab repos (read-only audit)
+git log --since=2026-11-28T10:00:00Z --stat --date=iso-strict
+find candidate report/audit/termux/policy paths
+sha256sum on governing policy, governance, audit, and reporting documents
+gh run list (read-only status check on primary and lab repos)
