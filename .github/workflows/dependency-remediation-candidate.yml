@@ -62,7 +62,12 @@ jobs:
           AUDIT_EXIT="$audit_exit" node <<'NODE'
           const fs = require("node:fs");
           const report = JSON.parse(fs.readFileSync("npm-audit-candidate.json", "utf8"));
-          const counts = report.metadata?.vulnerabilities ?? {};
+          if (!report.metadata?.vulnerabilities || !report.vulnerabilities) {
+            throw new Error("npm audit did not return a complete machine-readable report");
+          }
+          if (report.error) throw new Error(JSON.stringify(report.error));
+          const counts = report.metadata.vulnerabilities;
+          const lock = JSON.parse(fs.readFileSync("package-lock.json", "utf8"));
           const summary = {
             critical: counts.critical ?? 0,
             high: counts.high ?? 0,
@@ -70,7 +75,7 @@ jobs:
             low: counts.low ?? 0,
             total: counts.total ?? 0,
             npmAuditExit: Number(process.env.AUDIT_EXIT ?? 0),
-            grpcJsRootVersion: report.dependencies?.["@grpc/grpc-js"]?.version ?? null,
+            grpcJsRootVersion: lock.packages?.["node_modules/@grpc/grpc-js"]?.version ?? null,
           };
           fs.writeFileSync("npm-audit-candidate-summary.json", JSON.stringify(summary, null, 2) + "\n");
           fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
@@ -108,7 +113,7 @@ jobs:
       - name: Enforce no critical or high candidate advisories
         if: ${{ always() && steps.audit_candidate.outcome == 'success' }}
         run: |
-          node -e 'const r=require("./npm-audit-candidate-summary.json"); console.log(JSON.stringify(r)); if(r.critical>0 || r.high>0) process.exit(1);'
+          node -e 'const r=require("./npm-audit-candidate-summary.json"); console.log(JSON.stringify(r)); if(r.critical>0 || r.high>0 || r.grpcJsRootVersion!=="1.14.7") process.exit(1);'
 
       - name: Upload candidate manifest, lockfile, audit and summary
         if: always()
