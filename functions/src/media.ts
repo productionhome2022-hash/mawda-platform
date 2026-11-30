@@ -1,3 +1,4 @@
+import { enforceCallableGuard } from "./shared/p02SecurityGuards";
 import { requireAuthenticatedUid, requireOwnerOrAdmin, requirePositiveFiniteAmount, validateAudioInputPolicy, executeWithIdempotency } from "./shared/p02SecurityGuards";
 import { randomUUID, createHash } from "node:crypto";
 import { pipeline } from "node:stream/promises";
