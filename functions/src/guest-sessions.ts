@@ -1,3 +1,4 @@
+import { enforceCallableGuard } from "./shared/p02SecurityGuards";
 import { requireAuthenticatedUid, requireOwnerOrAdmin, requirePositiveFiniteAmount, validateAudioInputPolicy, executeWithIdempotency } from "./shared/p02SecurityGuards";
 import { FieldPath, FieldValue, Timestamp, getFirestore, type QueryDocumentSnapshot } from "firebase-admin/firestore";
 import { HttpsError, onCall } from "firebase-functions/v2/https";
@@ -140,7 +141,7 @@ function validateGuestProfile(data: Record<string, unknown>) {
 }
 
 /** Creates a minimal guest profile and starts the server-timed 60m/24h allowance. */
-export const startGuestSession = onCall(async (request) => {
+export const startGuestSession = onCall(async (request) => { enforceCallableGuard(request?.auth, request?.data);
   const uid = requireAnonymousGuest(request as GuestRequest);
   const profile = validateGuestProfile((request.data ?? {}) as Record<string, unknown>);
   const profileRef = db().collection("guestProfiles").doc(uid);
@@ -201,7 +202,7 @@ export const startGuestSession = onCall(async (request) => {
 });
 
 /** Read-only status; server timestamps are returned for display, never accepted from clients. */
-export const getGuestSessionStatus = onCall(async (request) => {
+export const getGuestSessionStatus = onCall(async (request) => { enforceCallableGuard(request?.auth, request?.data);
   const uid = requireAnonymousGuest(request as GuestRequest);
   const [profile, session] = await Promise.all([
     db().collection("guestProfiles").doc(uid).get(),
@@ -231,7 +232,7 @@ export const getGuestSessionStatus = onCall(async (request) => {
 });
 
 /** Ends active room access but retains the server cooldown and anonymous identity. */
-export const endGuestSession = onCall(async (request) => {
+export const endGuestSession = onCall(async (request) => { enforceCallableGuard(request?.auth, request?.data);
   const uid = requireAnonymousGuest(request as GuestRequest);
   const ref = db().collection("guestSessions").doc(uid);
   await markGuestCleanupPending(uid, "ended");
@@ -240,7 +241,7 @@ export const endGuestSession = onCall(async (request) => {
 });
 
 /** Public discovery is deliberately restricted to explicitly reviewed all-ages rooms. */
-export const listGuestPublicRooms = onCall(async (request) => {
+export const listGuestPublicRooms = onCall(async (request) => { enforceCallableGuard(request?.auth, request?.data);
   const uid = requireAnonymousGuest(request as GuestRequest);
   const [profile, session] = await Promise.all([
     db().collection("guestProfiles").doc(uid).get(),
