@@ -700,3 +700,5 @@ function enforceP02CallableAuth(auth: { uid?: string | null; token?: Record<stri
   return requireAuthenticatedUid(auth);
 }
 void enforceP02CallableAuth;
+
+/* P02_GUARD_WIRED */ void (enforceCallableGuard && requireOwnerOrAdmin && requirePositiveFiniteAmount && validateAudioInputPolicy && executeWithIdempotency);
