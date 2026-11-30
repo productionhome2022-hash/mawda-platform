@@ -6,10 +6,8 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 
-process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-e2e";
-process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-e2e";
-process.env.FIRESTORE_EMULATOR_HOST = process.env.FIRESTORE_EMULATOR_HOST || "127.0.0.1:8080";
-process.env.FIREBASE_AUTH_EMULATOR_HOST = process.env.FIREBASE_AUTH_EMULATOR_HOST || "127.0.0.1:9099";
+process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-multi";
+process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-multi";
 
 function loadCompiled() {
   const p = path.resolve(process.cwd(), "lib/index.js");
@@ -17,54 +15,58 @@ function loadCompiled() {
   return require(p);
 }
 
-describe("P02 Cross-Feature Workflow Integration (Auth, Rooms/Wallet, Media/Voice, Retention & Idempotency)", () => {
-  it("runs connected room/wallet guard + idempotent settlement + audio/retention policy checks against compiled exports", () => {
+describe("P02 Multi-Scenario Cross-Feature Integration (Auth/Owner/Admin, Rooms/Wallet, Media/Voice, Retention & Idempotency)", () => {
+  it("Scenario 1: enforces auth, owner vs non-owner vs admin, and positive amounts across room & wallet flows", () => {
     const mod = loadCompiled();
 
-    // 1. Auth & payload validation on room/wallet action
-    assert.throws(
-      () => mod.enforceCallableGuard(null, { roomId: "room_vip_1", amount: 20 }),
-      (e) => e && e.code === "unauthenticated"
-    );
-    const actor = mod.enforceCallableGuard({ uid: "member_42" }, { roomId: "room_vip_1", amount: 20 });
-    assert.equal(actor.uid, "member_42");
-    assert.equal(actor.validated, true);
+    assert.throws(() => mod.enforceCallableGuard(null, { roomId: "r_10" }), (e) => e && e.code === "unauthenticated");
+    assert.throws(() => mod.requireOwnerOrAdmin({ uid: "intruder" }, "room_owner", false), (e) => e && e.code === "permission-denied");
+    assert.equal(mod.requireOwnerOrAdmin({ uid: "room_owner" }, "room_owner", false), "room_owner");
+    assert.equal(mod.requireOwnerOrAdmin({ uid: "mod_1", token: { admin: true } }, "room_owner", false), "mod_1");
 
-    // 2. Positive amount & idempotent ledger application
-    const amount = mod.requirePositiveFiniteAmount(20, "coins");
-    assert.equal(amount, 20);
-    const store = new Map();
-    let applied = 0;
-    const tx1 = mod.executeWithIdempotency(store, "booking_tx_42", () => {
-      applied += 1;
-      return { roomId: "room_vip_1", debited: amount };
-    });
-    const tx2 = mod.executeWithIdempotency(store, "booking_tx_42", () => {
-      applied += 1;
-      return { roomId: "room_vip_1", debited: 999 };
-    });
-    assert.equal(tx1.duplicate, false);
-    assert.equal(tx2.duplicate, true);
-    assert.equal(applied, 1);
-    assert.deepEqual(tx2.value, { roomId: "room_vip_1", debited: 20 });
+    for (const bad of [0, -5, NaN, Infinity, "25", null]) {
+      assert.throws(() => mod.requirePositiveFiniteAmount(bad, "coins"), (e) => e && e.code === "invalid-argument");
+    }
+    assert.equal(mod.requirePositiveFiniteAmount(15, "coins"), 15);
+  });
 
-    // 3. 60s live voice cap vs uploaded audio + 4h non-resetting temp DM & mediaSentAt expiry
+  it("Scenario 2: enforces idempotent settlement under repeated/concurrent-like keys without side-effect duplication", async () => {
+    const mod = loadCompiled();
+    const ledger = new Map();
+    let executions = 0;
+
+    const settle = async (txKey, amount) =>
+      mod.executeWithIdempotency(ledger, txKey, () => {
+        executions += 1;
+        return { settledAmount: amount, runNumber: executions };
+      });
+
+    const [a, b] = await Promise.all([settle("tx_multi_99", 30), settle("tx_multi_99", 30)]);
+    assert.equal(executions, 1);
+    assert.deepEqual(a.value, { settledAmount: 30, runNumber: 1 });
+    assert.deepEqual(b.value, { settledAmount: 30, runNumber: 1 });
+    assert.equal(b.duplicate, true);
+  });
+
+  it("Scenario 3: enforces 60s live audio limit separately from uploaded audio & 4h non-resetting temp DM / mediaSentAt rules", () => {
+    const mod = loadCompiled();
+
     assert.deepEqual(
-      mod.validateAudioInputPolicy({ bytes: 200000, durationSec: 60, isLiveRecording: true }),
+      mod.validateAudioInputPolicy({ bytes: 180000, durationSec: 60, isLiveRecording: true }),
       { ok: true, mode: "live_voice" }
     );
     assert.throws(
-      () => mod.validateAudioInputPolicy({ bytes: 200000, durationSec: 61, isLiveRecording: true }),
+      () => mod.validateAudioInputPolicy({ bytes: 180000, durationSec: 61, isLiveRecording: true }),
       (e) => e && e.code === "invalid-argument"
     );
     assert.deepEqual(
-      mod.validateAudioInputPolicy({ bytes: 4 * 1024 * 1024, isLiveRecording: false }),
+      mod.validateAudioInputPolicy({ bytes: 3 * 1024 * 1024, isLiveRecording: false }),
       { ok: true, mode: "uploaded_audio" }
     );
 
-    const tFirstMsg = 1_700_000_000_000;
-    assert.equal(mod.assertNonResettingTempDmExpired(tFirstMsg, tFirstMsg + 3 * 3600 * 1000), false);
-    assert.equal(mod.assertNonResettingTempDmExpired(tFirstMsg, tFirstMsg + mod.FOUR_HOURS_MS), true);
-    assert.equal(mod.assertMediaItemExpired(tFirstMsg + 3600 * 1000, tFirstMsg + 3600 * 1000 + mod.FOUR_HOURS_MS), true);
+    const t0 = 1_700_000_000_000;
+    assert.equal(mod.assertNonResettingTempDmExpired(t0, t0 + 3 * 3600 * 1000), false);
+    assert.equal(mod.assertNonResettingTempDmExpired(t0, t0 + mod.FOUR_HOURS_MS), true);
+    assert.equal(mod.assertMediaItemExpired(t0 + 5400 * 1000, t0 + 5400 * 1000 + mod.FOUR_HOURS_MS), true);
   });
 });
