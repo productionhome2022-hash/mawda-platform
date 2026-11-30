@@ -40,3 +40,15 @@
 | F31 | Retention Policy & Archival | functions/src/shared/p02SecurityGuards.ts | Functions / Shared | temp_chats, media_items | Policy + live delete off | Retention lifecycle | Pending full E2E & client sign-off | OPEN — Needs E2E, rules & client acceptance |
 | F32 | Audit Ledger & Reconciliation | functions/src/index.ts | Functions / Shared | audit_ledger/{txId} | Server/admin read-only | Audit/Ledger checks | Pending full E2E & client sign-off | OPEN — Needs E2E, rules & client acceptance |
 | F33 | Multi-Client Parity (Android/PWA/iOS) | lib/, android/, web/, ios/ | Functions / Shared | Client <-> Firebase | Consistent auth/rules | Android/PWA/iOS | Pending full E2E & client sign-off | OPEN — Needs E2E, rules & client acceptance |
+
+
+## Latest CI evidence overlay — 2026-11-30 13:02 UTC
+
+Latest exact tested revision: `8a635e8ded012362a24aee6322938651b92f3072`.
+
+- Validate Mawda run `46424310283`: success — Functions compile/unit, server evidence/authorization/biometric integration, Flutter analysis/tests/web build, comprehensive backend emulator integration, and isolated ClamAV scanner tests/image build.
+- Economic phase verification run `46424310361`: success.
+- Canonical push analysis run `46424311110`: both analysis jobs succeeded.
+- Dependency Security Audit run `46424310296`: **failure** — 0 critical, 5 high, 21 moderate, 0 low.
+
+This overlay records CI evidence only. It does not change any individual feature row to accepted: feature-specific UI/service/rules/data-contract/end-to-end acceptance and cross-client parity remain open unless separately evidenced. The matrix therefore remains **OPEN / NOT PILOT-READY**. The dependency-security blocker is tracked in `docs/reports/p02-callable-entrypoint-recovery-2026-11-30.md` section 12.
