@@ -40,3 +40,11 @@ The Cloud Run runtime service account needs object-create permission for the `pr
 7. Keep non-image delivery fail-closed unless the exact derivative pipeline version, object generation, SHA-256 and callback approval all match. Run the scanner processor integration suite in the approved non-production runtime before any environment rollout.
 
 The service has not been deployed or connected in any Firebase environment merely by adding these source files. A green scanner image build/EICAR CI job is not proof of a live Cloud Run service or a configured bucket. Firestore PITR and scheduled backups/exports must also be disabled or proven to expire chat text within the seven-day limit. A successful CI build is not evidence that the malware signatures are current or that a live scanner is running.
+
+## Active scanner implementation boundary
+
+The supported container runtime is `start.sh` launching `server.js`; the Dockerfile packages this path and the CI tests the CommonJS scanner, its security helpers, and media processors. The active gateway uses the server-side JSON request contract, downloads the source object itself, verifies its hash, rejects stale signature databases at the 36-hour policy boundary, runs `clamscan`, creates safe derivatives, and sends the authenticated verdict callback. It does not use a clamd socket.
+
+The separate `server.mjs`, `entrypoint.sh`, `clamd.conf`, `freshclam.conf`, and `test/server.test.mjs` files belonged to the older clamd-based gateway rejected in the historical PR #25 integration review. That alternative used a looser signature-age default and was not wired into the current Dockerfile, package scripts, or validation workflow. Those unused files have been removed so there is one scanner implementation rather than two divergent paths.
+
+The CI image currently installs ClamAV 1.4.6, while FreshClam reports 1.4.7 as the recommended version. The scanner image build and EICAR detection test passed on Validate run 46462811423, but the engine patch upgrade remains open until a compatible pinned image/package is built and tested. This note does not authorize or imply a production deployment.
