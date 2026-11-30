@@ -318,3 +318,57 @@ Required next steps:
 - Callable entrypoint recovery and the CI/emulator regression matrix: verified green on SHA `8a635e8`.
 - Current dependency security audit: **failed; 5 High / 21 Moderate**.
 - Production Firebase and owner/MFA/real-device/UI acceptance gates: not established by CI and remain subject to their separate evidence and authorization requirements.
+
+
+## 12. Latest canonical-branch verification and dependency-security blocker — 2026-11-30 13:02 UTC
+
+### Exact source revision
+
+- Branch: `codex/mawda-full-platform-implementation`
+- SHA: `8a635e8ded012362a24aee6322938651b92f3072`
+- Latest commit: `ci: expose npm audit exit code in security evidence summary`
+- The audit and validation artifacts below both identify this exact SHA.
+
+### Current CI evidence
+
+- Validate Mawda run `46424310283`: **success**.
+  - Cloud Functions compile and unit tests: success.
+  - Server evidence, authorization and biometric reward integration: success.
+  - Flutter analysis, tests and web build: success.
+  - Comprehensive backend emulator integration: success.
+  - Isolated ClamAV scanner gateway tests and image build: success.
+- Economic phase verification run `46424310361`: **success**.
+- Push/canonical-branch checks run `46424311110`: both analysis jobs succeeded.
+- These results verify the listed CI jobs only. They do not close the F01–F33 product acceptance matrix, live provider configuration, physical-device acceptance, owner setup, or release gates.
+
+### Fresh dependency audit on the current lockfile
+
+Dependency Security Audit run `46424310296` checked SHA `8a635e8ded012362a24aee6322938651b92f3072` and completed with **failure** at the unchanged policy gate.
+
+The uploaded artifact `functions-npm-audit-8a635e8ded012362a24aee6322938651b92f3072` reports:
+- Critical: 0
+- High: 5
+- Moderate: 21
+- Low: 0
+- Total: 26
+
+The five high-severity entries are the `@grpc/grpc-js` advisory chain and its affected Firebase SDK dependency paths, including `@firebase/firestore`, `@firebase/firestore-compat`, `@firebase/rules-unit-testing`, and `firebase`. The gRPC package is at or below the vulnerable `1.13.5` range; the two recorded advisories are GHSA-m9gg-hp2v-232j and GHSA-f596-whhp-79r4.
+
+The moderate findings include affected transitive paths involving Google Cloud Firestore/Storage/PubSub, OpenTelemetry, archiver/zip-stream, glob/minimatch, RE2, gaxios/google-gax, retry-request, rimraf, teeny-request, and uuid. The audit's suggested direct-package fixes include major-version changes or downgrade suggestions (including Firebase SDK/tooling), so those suggestions are not safe to apply mechanically.
+
+### Required remediation and verification
+
+1. Inspect the full dependency paths and supported version constraints for the current Node 22 / Firebase Admin / Functions / client SDK / Emulator test matrix.
+2. Select compatible patched versions or narrowly scoped overrides only where the parent package's declared ranges and runtime compatibility support them.
+3. Regenerate `functions/package-lock.json` with npm against the reviewed manifest; never hand-edit lockfile resolution data.
+4. Run `npm ci`, the Functions TypeScript build and unit suite, all affected Firestore/Storage/Auth emulator suites, and the full Validate Mawda workflow on one exact resulting SHA.
+5. Require a fresh dependency audit with zero critical and zero high findings. Do not suppress advisories, lower the workflow threshold, or use `npm audit fix --force`.
+
+**Current decision:** dependency-security gate remains **OPEN**. No dependency manifest or lockfile change is claimed in this update because this session has no local npm execution/regeneration path and the available GitHub integration cannot dispatch a controlled dependency-regeneration workflow. A speculative lockfile edit would be unsafe.
+
+### Cross-phase status and protected boundaries
+
+- The F01–F33 integration matrix remains **OPEN / NOT PILOT-READY**; its feature rows still require feature-specific UI/service/rules/end-to-end acceptance evidence. The green CI above is not a substitute for that matrix.
+- Firebase Console/provider configuration, Storage bucket/IAM reconciliation, owner identity/MFA/bootstrap, and real non-production account/device journeys remain owner/operator acceptance gates.
+- No production Firebase or Google Cloud resource was read or changed in this run; no production data, billing, signing identity, or retention worker was touched.
+- No merge to `main`, deployment, or 5,000-persona simulation/lab operation was performed.
