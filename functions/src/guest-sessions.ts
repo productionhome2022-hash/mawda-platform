@@ -1,3 +1,4 @@
+import { requireAuthenticatedUid, requireOwnerOrAdmin, requirePositiveFiniteAmount, validateAudioInputPolicy, executeWithIdempotency } from "./shared/p02SecurityGuards";
 import { FieldPath, FieldValue, Timestamp, getFirestore, type QueryDocumentSnapshot } from "firebase-admin/firestore";
 import { HttpsError, onCall } from "firebase-functions/v2/https";
 import { onSchedule } from "firebase-functions/v2/scheduler";

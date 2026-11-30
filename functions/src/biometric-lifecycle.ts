@@ -1,3 +1,4 @@
+import { requireAuthenticatedUid, requireOwnerOrAdmin, requirePositiveFiniteAmount, validateAudioInputPolicy, executeWithIdempotency } from "./shared/p02SecurityGuards";
 import { createHash, randomUUID } from "node:crypto";
 import { creditMemberWalletInTransaction } from "./wallet-ledger";
 import { FieldValue, Timestamp, getFirestore, type DocumentSnapshot, type Transaction } from "firebase-admin/firestore";
