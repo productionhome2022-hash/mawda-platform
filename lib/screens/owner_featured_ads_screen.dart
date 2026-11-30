@@ -33,6 +33,8 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
   final _rewardCoins = TextEditingController(text: '0');
   final _dailyViews = TextEditingController(text: '0');
   final _dailyCoins = TextEditingController(text: '0');
+  final _campaignRollingViews = TextEditingController(text: '0');
+  final _campaignWindowHours = TextEditingController(text: '24');
   final _imageMs = TextEditingController(text: '10000');
   final _videoPercent = TextEditingController(text: '90');
   bool _rewardEnabled = false;
@@ -66,6 +68,8 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
     _rewardCoins.dispose();
     _dailyViews.dispose();
     _dailyCoins.dispose();
+    _campaignRollingViews.dispose();
+    _campaignWindowHours.dispose();
     _imageMs.dispose();
     _videoPercent.dispose();
     super.dispose();
@@ -102,6 +106,9 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
         _rewardCoins.text = (rewardPolicy['rewardCoinsPerView'] ?? 0).toString();
         _dailyViews.text = (rewardPolicy['maxRewardedViewsPerUtcDay'] ?? 0).toString();
         _dailyCoins.text = (rewardPolicy['maxRewardCoinsPerUtcDay'] ?? 0).toString();
+        _campaignRollingViews.text = (rewardPolicy['maxRewardsPerCampaignRolling24h'] ?? 0).toString();
+        final sameCampaignWindowMs = (rewardPolicy['sameCampaignWindowMs'] as num?)?.toInt() ?? 86400000;
+        _campaignWindowHours.text = (sameCampaignWindowMs / 3600000).toString();
         _imageMs.text = (rewardPolicy['imageContinuousVisibleMs'] ?? 10000).toString();
         _videoPercent.text = (rewardPolicy['videoCompletionPercent'] ?? 90).toString();
         if (_mediaId != null && !assets.any((item) => item['mediaId'] == _mediaId)) {
@@ -132,13 +139,22 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
     final coins = int.tryParse(_rewardCoins.text.trim());
     final views = int.tryParse(_dailyViews.text.trim());
     final dailyCoins = int.tryParse(_dailyCoins.text.trim());
+    final campaignRollingViews = int.tryParse(_campaignRollingViews.text.trim());
+    final campaignWindowHours = double.tryParse(_campaignWindowHours.text.trim());
+    final campaignWindowMs = campaignWindowHours != null && campaignWindowHours.isFinite
+        ? (campaignWindowHours * 3600000).round()
+        : null;
     final imageMs = int.tryParse(_imageMs.text.trim());
     final videoPercent = int.tryParse(_videoPercent.text.trim());
-    if (coins == null || views == null || dailyCoins == null || imageMs == null ||
-        videoPercent == null || coins < 0 || views < 0 || dailyCoins < 0 ||
-        imageMs < 1000 || videoPercent < 1 || videoPercent > 100 ||
-        (_rewardEnabled && (coins < 1 || views < 1 || dailyCoins < coins))) {
-      setState(() => _error = 'قيم سياسة المكافآت غير صالحة؛ عند التفعيل يجب أن تغطي الميزانية اليومية مكافأة واحدة على الأقل.');
+    if (coins == null || views == null || dailyCoins == null ||
+        campaignRollingViews == null || campaignWindowMs == null || imageMs == null ||
+        videoPercent == null || coins < 0 || coins > 100000 ||
+        views < 0 || views > 10000 || dailyCoins < 0 || dailyCoins > 1000000 ||
+        campaignRollingViews < 0 || campaignRollingViews > 1000 ||
+        campaignWindowMs < 1 || campaignWindowMs > 31 * 24 * 60 * 60 * 1000 ||
+        imageMs < 1000 || imageMs > 3600000 || videoPercent < 1 || videoPercent > 100 ||
+        (_rewardEnabled && (coins < 1 || views < 1 || dailyCoins < coins || campaignRollingViews < 1))) {
+      setState(() => _error = 'قيم سياسة المكافآت غير صالحة؛ تحقق من حدود اليوم والنافذة المتحركة، وعند التفعيل يجب أن تغطي الميزانية اليومية مكافأة واحدة وأن يكون حد الحملة أكبر من صفر.');
       return;
     }
     setState(() { _saving = true; _error = null; });
@@ -150,6 +166,8 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
           'rewardCoinsPerView': coins,
           'maxRewardedViewsPerUtcDay': views,
           'maxRewardCoinsPerUtcDay': dailyCoins,
+          'maxRewardsPerCampaignRolling24h': campaignRollingViews,
+          'sameCampaignWindowMs': campaignWindowMs,
           'imageContinuousVisibleMs': imageMs,
           'videoCompletionPercent': videoPercent,
         },
@@ -403,6 +421,13 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
                   decoration: const InputDecoration(labelText: 'الحد اليومي للمشاهدات لكل عضو')),
               TextField(controller: _dailyCoins, enabled: !_saving, keyboardType: TextInputType.number,
                   decoration: const InputDecoration(labelText: 'الحد اليومي للكوينز لكل عضو')),
+              TextField(controller: _campaignRollingViews, enabled: !_saving, keyboardType: TextInputType.number,
+                  decoration: const InputDecoration(
+                    labelText: 'الحد الأعلى لمكافآت الحملة ضمن النافذة المتحركة',
+                    helperText: 'يبقى الحد الثابت 10 مكافآت لكل عضو لكل حملة في يوم UTC واحد قائماً.',
+                  )),
+              TextField(controller: _campaignWindowHours, enabled: !_saving, keyboardType: const TextInputType.numberWithOptions(decimal: true),
+                  decoration: const InputDecoration(labelText: 'مدة نافذة تكرار الحملة بالساعات (حتى 744)')),
               TextField(controller: _imageMs, enabled: !_saving, keyboardType: TextInputType.number,
                   decoration: const InputDecoration(labelText: 'مدة ظهور الصورة بالميلي ثانية')),
               TextField(controller: _videoPercent, enabled: !_saving, keyboardType: TextInputType.number,

@@ -75,3 +75,24 @@ test("every literal Flutter callable resolves to a Cloud Functions entrypoint", 
     "every literal httpsCallable name used by Flutter must be exported by functions/src/index.ts",
   );
 });
+
+
+test("owner featured-ad reward policy form sends the complete server policy schema", () => {
+  const repositoryRoot = path.resolve(__dirname, "../..");
+  const screenPath = path.join(repositoryRoot, "lib", "screens", "owner_featured_ads_screen.dart");
+  const source = stripComments(fs.readFileSync(screenPath, "utf8"));
+  const call = source.match(/httpsCallable\\(['"]setOwnerFeaturedAdRewardPolicy['"]\\)\\.call\\(\\{[\\s\\S]*?'policy'\\s*:\\s*\\{([\\s\\S]*?)\\n\\s*\\},\\s*\\}\\);/);
+  assert.ok(call, "owner reward-policy callable payload must be present");
+  for (const field of [
+    "enabled",
+    "rewardCoinsPerView",
+    "maxRewardedViewsPerUtcDay",
+    "maxRewardCoinsPerUtcDay",
+    "maxRewardsPerCampaignRolling24h",
+    "sameCampaignWindowMs",
+    "imageContinuousVisibleMs",
+    "videoCompletionPercent",
+  ]) {
+    assert.match(call[1], new RegExp(`['"]${field}['"]\\s*:`), `missing policy field: ${field}`);
+  }
+});
