@@ -1,15 +1,14 @@
-# Dependency Security Remediation Candidate — 2026-11-30
+# Functions Dependency Security Remediation — 2026-11-30
+
 - Repository: `productionhome2022-hash/mawda-platform`
 - Authorized branch: `codex/mawda-full-platform-implementation`
-- Candidate workflow commit: `28580e7efd325b3b5aefa9d30caff2b13a97eae6`
-- Candidate workflow run: [46455387970](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46455387970)
-- Candidate artifact: `mawda-dependency-override-candidate-28580e7efd325b3b5aefa9d30caff2b13a97eae6` (artifact ID `15396431355`)
-- Current development head at review: `4eccb2a8212abf4897b3e550b5badf40efbcb826`
-- Status: `CANDIDATE_VERIFIED_NOT_YET_APPLIED`
+- Previous committed audit SHA: `8a635e8ded012362a24aee6322938651b92f3072`
+- Applied development SHA: `7723984ec31b199011a29a5f5125fb1c08d01f72`
+- Status: `HIGH_AND_CRITICAL_ADVISORIES_CLOSED_ON_DEVELOPMENT_SHA; MODERATE_ADVISORIES_REMAIN`
 
-## 1. Committed-tree audit evidence
+## 1. Original failure
 
-The latest committed-tree Dependency Security Audit evidence remains run `46424310296` on SHA `8a635e8ded012362a24aee6322938651b92f3072`:
+Dependency Security Audit run [46424310296](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46424310296), on SHA `8a635e8ded012362a24aee6322938651b92f3072`, failed its security gate:
 
 | Severity | Count |
 |---|---:|
@@ -19,53 +18,55 @@ The latest committed-tree Dependency Security Audit evidence remains run `464243
 | Low | 0 |
 | Total | 26 |
 
-The high findings were rooted in the committed `@grpc/grpc-js` 1.9.16 resolution and propagated through Firebase SDK dependency paths. Relevant advisories include `GHSA-m9gg-hp2v-232j` and `GHSA-f596-whhp-79r4`.
+The high-severity findings included the vulnerable root resolution `@grpc/grpc-js@1.9.16`, affected by `GHSA-m9gg-hp2v-232j` and `GHSA-f596-whhp-79r4`.
 
-The current committed development-branch files are still unchanged by the candidate:
-- `functions/package.json` blob `9f9675e075063d1c6102fa7fe3ed44ffe33fd623` — no npm override is committed.
-- `functions/package-lock.json` blob `95062d9e81ce31a61cba0d1f5623633522db3040` — root `node_modules/@grpc/grpc-js` remains `1.9.16`; other nested paths already resolve `1.14.7`.
+## 2. Isolated candidate verification
 
-Therefore the five High findings are **not yet closed in the committed dependency tree**.
+Candidate workflow run [46477499676](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46477499676) tested the resolver-generated `@grpc/grpc-js@1.14.7` override against baseline SHA `dd03551e79a36f6960b8e6d2f9b50ae03d47973b`.
 
-## 2. Candidate workflow and artifact verification
+- Candidate artifact ID: `15405767269`.
+- Candidate root gRPC resolution: `1.14.7`.
+- Only the intended top-level manifest key, `overrides`, changed.
+- Five lockfile package entries changed; package entries decreased from 756 to 754.
+- Candidate `npm ci`, Functions build and full unit suite, wallet/store, call-signaling, retention, featured-ad finance/reward-policy, and store-gifting emulator regressions all passed.
+- Candidate audit: 0 Critical, 0 High, 21 Moderate, 0 Low.
 
-The isolated workflow generated a workspace-only npm override for `@grpc/grpc-js@1.14.7`, regenerated the lockfile with npm, installed it with `npm ci`, and ran the candidate checks without changing the repository ref.
+The candidate was inspected before being applied. No force upgrade, advisory suppression, or downgrade was used.
 
-Run `46455387970` completed successfully. Every listed step passed:
-- Candidate manifest and lockfile generation.
-- Candidate `npm ci`.
-- Candidate `npm audit` report generation.
-- Functions build and full unit suite.
-- Wallet/store, call-signaling, retention, featured-ad finance/reward-policy, and store-gifting emulator regressions.
-- Enforcement of zero critical/high findings and root gRPC version 1.14.7.
-- Candidate evidence artifact upload.
+## 3. Applied fix
 
-The downloaded artifact was inspected. Its machine-readable summary is:
+Commit [`7723984ec31b199011a29a5f5125fb1c08d01f72`](https://github.com/productionhome2022-hash/mawda-platform/commit/7723984ec31b199011a29a5f5125fb1c08d01f72) applied the verified override to the authorized development branch.
 
-| Severity | Candidate count |
-|---|---:|
-| Critical | 0 |
-| High | 0 |
-| Moderate | 21 |
-| Low | 0 |
-| Total | 21 |
+Changed files:
+- `functions/package.json` — pins the npm override `@grpc/grpc-js: 1.14.7`.
+- `functions/package-lock.json` — resolver-generated lockfile removes the vulnerable root 1.9.16 resolution and consolidates the dependency paths.
 
-The candidate lockfile resolves root `@grpc/grpc-js` to `1.14.7`. `npm audit` still exits non-zero because 21 Moderate advisories remain; the candidate workflow correctly gates on Critical/High and verifies the exact gRPC version. No advisory threshold was lowered or suppressed.
+## 4. Committed-tree security evidence
 
-## 3. Current-head CI is separate evidence
+Dependency Security Audit run [46478160944](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46478160944), on the exact applied SHA `7723984ec31b199011a29a5f5125fb1c08d01f72`, completed successfully.
 
-On current development head `4eccb2a8212abf4897b3e550b5badf40efbcb826`:
-- [Validate Mawda run 46455703327](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46455703327) — success.
-- [Economic phase verification run 46455703567](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46455703567) — success.
+- Audit artifact ID: `15406661636`.
+- Current committed-tree audit: 0 Critical, 0 High, 20 Moderate, 0 Low.
+- The workflow's no-Critical/no-High gate passed.
+- The audit artifact and step summary retain the Moderate findings; this is **not** a zero-vulnerability result.
 
-Those runs used the still-committed package manifest and lockfile, not the candidate artifact. They verify the current platform baseline, not the candidate dependency override.
+The non-breaking remediation preview artifact `15406451855` reports that its preview still contains 20 Moderate findings, does not change `package.json`, and does not use force. Several remaining findings require major Firebase SDK changes; the CLI advisory's suggested `firebase-tools@13.11.2` would be a downgrade from the committed `15.37.0` line. No such downgrade or blind major migration was applied.
 
-## 4. Acceptance still required before closing the security issue
+## 5. Exact-SHA validation
 
-Do not mark the committed dependency issue resolved until:
-1. The complete candidate-versus-committed lockfile diff is reviewed for unintended package changes and duplicate dependency paths.
-2. The candidate `package.json` and resolver-generated `package-lock.json` are committed together on the authorized development branch.
-3. A fresh Dependency Security Audit runs on that exact resulting SHA and reports zero Critical and zero High findings.
-4. The exact resulting SHA passes the relevant Functions, economic, Flutter, and emulator validation workflows.
+All listed runs below target the applied SHA `7723984ec31b199011a29a5f5125fb1c08d01f72`:
 
-Until those steps pass, retain the original committed-tree result of 5 High / 21 Moderate as the unresolved baseline. Do not use `npm audit fix --force`, downgrade packages, suppress advisories, or treat the ephemeral candidate as an applied fix.
+- [Validate Mawda — 46478160885](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46478160885): success. Cloud Functions, Flutter analysis/tests/web build, server authorization/biometric integration, comprehensive backend emulator integration, and isolated scanner tests all passed.
+- [Economic phase verification — 46478161106](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46478161106): success.
+- [Mawdda economy regression — 46478160925](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46478160925): success.
+- [Push/code-scanning run — 46478161797](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46478161797): success.
+
+The Validate run uploaded the Functions build, Web build, production-configured Web candidate, and Flutter lockfile artifacts. The production-configured Web candidate was built only; no deployment occurred.
+
+## 6. Remaining security work and boundaries
+
+The committed development dependency tree still has 20 Moderate advisories. The next dependency workstream is a controlled compatibility migration for the affected Firebase Admin/Functions packages and a separate resolution for the Firebase CLI dependency tree. Each proposed major change must be resolver-generated and tested on the development branch before application.
+
+Do not use `npm audit fix --force`, downgrade dependencies to satisfy an advisory mechanically, suppress findings, or report the dependency tree as clean while Moderate advisories remain.
+
+No merge to `main`, deployment, production Firebase/Google Cloud mutation, billing activation, live data change, or 5,000-persona simulation was performed.
