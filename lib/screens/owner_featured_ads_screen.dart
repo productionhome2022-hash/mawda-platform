@@ -28,7 +28,6 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
   final _title = TextEditingController();
   final _sponsor = TextEditingController();
   final _body = TextEditingController();
-  final _maxViews = TextEditingController(text: '10');
   final _budget = TextEditingController(text: '100');
   final _priority = TextEditingController(text: '0');
   final _rewardCoins = TextEditingController(text: '0');
@@ -62,7 +61,6 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
     _title.dispose();
     _sponsor.dispose();
     _body.dispose();
-    _maxViews.dispose();
     _budget.dispose();
     _priority.dispose();
     _rewardCoins.dispose();
@@ -167,14 +165,13 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
   }
 
   Future<void> _save() async {
-    final maxViews = int.tryParse(_maxViews.text.trim());
     final budget = int.tryParse(_budget.text.trim());
     final priority = int.tryParse(_priority.text.trim());
     if (_title.text.trim().length < 3 || _sponsor.text.trim().length < 2 ||
-        _body.text.trim().length < 10 || maxViews == null || maxViews < 1 ||
-        budget == null || budget < 1 || priority == null || priority < 0 ||
+        _body.text.trim().length < 10 || budget == null || budget < 1 ||
+        priority == null || priority < 0 ||
         _mediaId == null || !_ends.isAfter(_starts)) {
-      setState(() => _error = 'أكمل العنوان والراعي والوصف والمادة الآمنة والميزانية والحدود والتواريخ.');
+      setState(() => _error = 'أكمل العنوان والراعي والوصف والمادة الآمنة والميزانية والأولوية والتواريخ.');
       return;
     }
     setState(() { _saving = true; _error = null; });
@@ -211,7 +208,6 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
     _editingVersion = null;
     _mediaId = null;
     _placement = 'rotation';
-    _maxViews.text = '10';
     _budget.text = '100';
     _priority.text = '0';
   }
@@ -224,7 +220,6 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
       _title.text = item['title']?.toString() ?? '';
       _sponsor.text = item['sponsorLabel']?.toString() ?? '';
       _body.text = item['body']?.toString() ?? '';
-      _maxViews.text = (item['maxRewardedViewsPerMember'] ?? 1).toString();
       _budget.text = (item['rewardBudgetCoins'] ?? 1).toString();
       _priority.text = (item['priorityOrder'] ?? 0).toString();
       _placement = item['featuredPlacement'] == 'priority' ? 'priority' : 'rotation';
@@ -460,8 +455,6 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
               ),
               TextField(controller: _priority, enabled: !_saving, keyboardType: TextInputType.number,
                   decoration: const InputDecoration(labelText: 'ترتيب الأولوية (الأقل أولاً)')),
-              TextField(controller: _maxViews, enabled: !_saving, keyboardType: TextInputType.number,
-                  decoration: const InputDecoration(labelText: 'الحد لكل عضو في الحملة')),
               TextField(controller: _budget, enabled: !_saving, keyboardType: TextInputType.number,
                   decoration: const InputDecoration(labelText: 'ميزانية مكافآت الكوينز للحملة')),
               const SizedBox(height: 8),
