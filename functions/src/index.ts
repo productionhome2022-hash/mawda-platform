@@ -100,6 +100,7 @@ export {
   listOwnerBiometricVerificationRequests,
   getOwnerBiometricEvidencePlayback,
   decideBiometricVerificationRequest,
+  completeBiometricVerificationCycle,
   cleanupDecidedBiometricEvidence,
 } from "./biometric-lifecycle";
 
