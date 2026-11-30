@@ -1,5 +1,9 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const { initializeApp, getApps } = require("firebase-admin/app");
+if (getApps().length === 0) {
+  initializeApp({ projectId: process.env.GCLOUD_PROJECT || "demo-mawda-calls" });
+}
 const { getFirestore, Timestamp } = require("firebase-admin/firestore");
 const {
   startCall, respondToCall, markCallConnected, sendCallSignal, getCallSignals, endCall, getActiveCall, getCallIceConfiguration,
