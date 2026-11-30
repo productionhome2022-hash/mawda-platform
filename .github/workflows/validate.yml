@@ -215,6 +215,17 @@ jobs:
         working-directory: functions
     steps:
       - uses: actions/checkout@v5
+      - name: Reject tracked generated build and Firebase CLI cache output
+        shell: bash
+        run: |
+          set -euo pipefail
+          tracked_generated="$(git ls-files -- .firebase build)"
+          if [[ -n "$tracked_generated" ]]; then
+            echo "Generated build and Firebase cache files must not be committed:" >&2
+            printf '%s\\n' "$tracked_generated" >&2
+            exit 1
+          fi
+          echo "No generated build or Firebase cache files are tracked."
       - uses: actions/setup-node@v5
         with:
           node-version: "22.23.4"
