@@ -686,6 +686,18 @@ export const decideBiometricVerificationRequest = onCall(async request => {
   return result;
 });
 
+/**
+ * Keeps the legacy reward-cycle endpoint explicitly fail-closed.
+ * Biometric rewards are granted only by the audited Super Owner review transaction.
+ */
+export const completeBiometricVerificationCycle = onCall(async request => {
+  requireUid(request.auth?.uid);
+  throw new HttpsError(
+    "failed-precondition",
+    "مكافأة وامتيازات التوثيق البيومتري معلّقة حتى اكتمال المراجعة اليدوية الخادمية بواسطة Super Owner وضوابطها الذرية. لا تمنح نافذة النظام المحلية أي توثيق أو BetaCoins.",
+  );
+});
+
 export const cleanupDecidedBiometricEvidence = onSchedule("every 15 minutes", async () => {
   const due = await requests().where("evidenceDeletionStatus", "in", ["pending", "retry_required"]).limit(100).get();
   for (const doc of due.docs) {
