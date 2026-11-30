@@ -153,3 +153,19 @@ The previous statement that retention-mode selection and bilateral participant c
 - **Risk:** callable endpoints lack App Check attestation, weakening abuse resistance and app/device attestation even where Firebase Auth and server-side authorization are enforced.
 - **Acceptance:** add FlutterFire App Check to Android/iOS/Web bootstrap; register and verify non-production apps; test valid/missing/invalid/expired tokens; keep debug providers test-only; stage `enforceAppCheck` only after client readiness and integration tests. No blanket enforcement before compatibility proof.
 - **Boundary:** no production app registration, allowlist change, enforcement activation or deployment is authorized here.
+
+
+## Owner-approved single development branch and unified integration mandate — 2026-11-30
+
+**Status: binding owner instruction.** The sole authorized branch for all Mawdda product development, repair, integration, security hardening, testing, and release-readiness work is `codex/mawda-full-platform-implementation` in `productionhome2022-hash/mawda-platform`.
+
+1. All product work must be implemented directly and coherently in the canonical platform tree on this branch. Do not create, use, or move product implementation to additional feature/development branches, parallel repositories, detached modules, or standalone product services.
+2. Integrate every product domain end-to-end across existing Flutter clients, shared models/state, trusted Cloud Functions, Firestore/Storage data paths, security rules, authorization, economic ledger, media/call/ad/sticker services, owner controls, observability, tests, and user experience. Reuse canonical contracts and services; do not duplicate business logic.
+3. Work across all connected product tracks as one dependency-aware program. A screen, callable, model, or isolated test does not by itself establish feature integration. Trace user journeys from UI through authorization and trusted service to persistence, accounting, events, and failure/recovery behavior.
+4. Keep the 5,000-persona simulation lab as a separate validation harness only, not a product development branch or second implementation of platform logic.
+5. Every change must use current branch HEAD and inspected source/dependencies; include root-cause analysis, minimal safe integrated implementation, targeted regression tests, exact-SHA CI evidence, and active-document updates after verified closure.
+6. The release objective is a controlled experimental-user pilot only after code, security, data lifecycle, economic safeguards, platform builds, operational readiness, and acceptance evidence meet release gates. Green CI alone is not pilot readiness.
+7. This instruction does not authorize merging to `main`, deployment, production Firebase/Google Cloud/Cloudflare mutation, production deletion, Blaze/billing/paid-resource activation, signing-identity changes, or destructive repository/lab cleanup. Those remain separately gated by explicit owner approval.
+8. Do not create additional branches for product implementation. `main` remains protected and is not a development target.
+
+This directive supplements older branch/workflow references; historical records remain intact.
