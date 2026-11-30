@@ -1,0 +1,124 @@
+name: Functions Dependency Override Candidate
+
+on:
+  push:
+    branches:
+      - codex/mawda-full-platform-implementation
+    paths:
+      - ".github/workflows/dependency-remediation-candidate.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mawda-dependency-candidate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  candidate:
+    name: Generate and verify isolated gRPC override candidate
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: functions
+    steps:
+      - name: Checkout exact development-branch revision
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v5
+        with:
+          node-version: "22.23.4"
+          cache: npm
+          cache-dependency-path: functions/package-lock.json
+
+      - name: Add a workspace-only patched gRPC override
+        id: generate
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require("node:fs");
+          const file = "package.json";
+          const pkg = JSON.parse(fs.readFileSync(file, "utf8"));
+          pkg.overrides = { ...(pkg.overrides ?? {}), "@grpc/grpc-js": "1.14.7" };
+          fs.writeFileSync(file, JSON.stringify(pkg, null, 2) + "\n");
+          NODE
+          npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+          node -e 'const p=require("./package-lock.json"); const v=p.packages?.["node_modules/@grpc/grpc-js"]?.version; console.log("candidate root @grpc/grpc-js:",v); if(v!=="1.14.7") process.exit(1);'
+
+      - name: Install candidate lockfile
+        id: install_candidate
+        run: npm ci --no-audit --no-fund
+
+      - name: Audit candidate dependency tree
+        id: audit_candidate
+        shell: bash
+        run: |
+          set +e
+          npm audit --json > npm-audit-candidate.json
+          audit_exit=$?
+          echo "audit_exit=$audit_exit" >> "$GITHUB_OUTPUT"
+          AUDIT_EXIT="$audit_exit" node <<'NODE'
+          const fs = require("node:fs");
+          const report = JSON.parse(fs.readFileSync("npm-audit-candidate.json", "utf8"));
+          const counts = report.metadata?.vulnerabilities ?? {};
+          const summary = {
+            critical: counts.critical ?? 0,
+            high: counts.high ?? 0,
+            moderate: counts.moderate ?? 0,
+            low: counts.low ?? 0,
+            total: counts.total ?? 0,
+            npmAuditExit: Number(process.env.AUDIT_EXIT ?? 0),
+            grpcJsRootVersion: report.dependencies?.["@grpc/grpc-js"]?.version ?? null,
+          };
+          fs.writeFileSync("npm-audit-candidate-summary.json", JSON.stringify(summary, null, 2) + "\n");
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
+            "## Candidate dependency audit\n\n" +
+            "| Critical | High | Moderate | Low | Total |\n|---:|---:|---:|---:|---:|\n" +
+            `|${summary.critical}|${summary.high}|${summary.moderate}|${summary.low}|${summary.total}|\n` +
+            `\nCandidate root @grpc/grpc-js: ${summary.grpcJsRootVersion ?? "not resolved"}\n`);
+          NODE
+          exit 0
+
+      - name: Run Functions build and full unit suite
+        if: ${{ always() && steps.install_candidate.outcome == 'success' }}
+        run: npm test
+
+      - name: Run wallet/store emulator regression
+        if: ${{ always() && steps.install_candidate.outcome == 'success' }}
+        run: npm run test:wallet-store-integration
+
+      - name: Run call-signaling emulator regression
+        if: ${{ always() && steps.install_candidate.outcome == 'success' }}
+        run: npm run test:call-signaling-integration
+
+      - name: Run retention emulator regression
+        if: ${{ always() && steps.install_candidate.outcome == 'success' }}
+        run: npm run test:retention-integration
+
+      - name: Run featured-ad finance and reward-policy emulator regressions
+        if: ${{ always() && steps.install_candidate.outcome == 'success' }}
+        run: npm run test:featured-ad-finance-integration && npm run test:featured-ad-reward-policy-integration
+
+      - name: Run store-gifting emulator regression
+        if: ${{ always() && steps.install_candidate.outcome == 'success' }}
+        run: npm run test:store-gifting-integration
+
+      - name: Enforce no critical or high candidate advisories
+        if: ${{ always() && steps.audit_candidate.outcome == 'success' }}
+        run: |
+          node -e 'const r=require("./npm-audit-candidate-summary.json"); console.log(JSON.stringify(r)); if(r.critical>0 || r.high>0) process.exit(1);'
+
+      - name: Upload candidate manifest, lockfile, audit and summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mawda-dependency-override-candidate-${{ github.sha }}
+          path: |
+            functions/package.json
+            functions/package-lock.json
+            functions/npm-audit-candidate.json
+            functions/npm-audit-candidate-summary.json
+          if-no-files-found: warn
+          retention-days: 14
