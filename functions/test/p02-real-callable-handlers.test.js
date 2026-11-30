@@ -20,17 +20,16 @@ function loadIndex() {
 function discoverNonPublicCallables(mod) {
   return Object.entries(mod).filter(([name, val]) => {
     if (/^(guest|public|health|ping|catalog|config|getPublic|listPublic)/i.test(name)) return false;
-    if (!val) return false;
-    if (typeof val === "function") return true;
-    if (typeof val === "object") {
-      return (
-        typeof val.run === "function" ||
-        typeof val.handler === "function" ||
-        "endpoint" in val ||
-        "__endpoint" in val
-      );
-    }
-    return false;
+    if (!val || (typeof val !== "function" && typeof val !== "object")) return false;
+
+    // Firebase Functions v2 exports expose their deployed trigger type in
+    // __endpoint. Only callableTrigger endpoints belong in this auth probe:
+    // document, storage, task-queue, HTTP and scheduled triggers also expose
+    // a .run helper but do not accept callable request envelopes.
+    return Boolean(
+      val.__endpoint?.callableTrigger ||
+      val.endpoint?.callableTrigger
+    );
   });
 }
 
