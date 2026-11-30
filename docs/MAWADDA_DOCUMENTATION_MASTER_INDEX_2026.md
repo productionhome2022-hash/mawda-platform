@@ -178,3 +178,13 @@
 The binding operational reference is [FULL_PLATFORM_FINAL_CONSTITUTION_LOCK.md](governance/FULL_PLATFORM_FINAL_CONSTITUTION_LOCK.md), effective 2026-11-27 11:09:33 UTC and amended with its implementation/security/verification addendum. Super Owner is the sole canonical owner identity with complete operational authority across every platform domain. All owner powers must be implemented server-side, represented in the unified console, protected by step-up authentication where sensitive, and recorded in durable audit evidence. This authority does not permit plaintext credential disclosure or unaudited access to private content.
 
 The older historical scope statements in this index (including restrictions on owner authority or simulation execution) are superseded only to the extent they conflict with the latest explicit owner approval. The 5,000-persona lab is now explicitly commissioned for simulation and testing in its own repository only; the primary repository must not invoke the large-scale harness. All CI must remain GitHub-hosted and isolated from production/cloud mutations. The exact platform SHA and lab SHA must be recorded for every simulation run.
+
+ 
+## توجيه حاكم لتوحيد المنصة ومصالحة ما بعد 18 نوفمبر — 2026-11-30
+
+- [MAWDDA — الوثيقة الحاكمة لتوحيد المنصة ومصالحة ما بعد 18 نوفمبر وبوابات الإطلاق التجريبي](governance/MAWDDA_UNIFIED_PLATFORM_INTEGRATION_AND_PILOT_GOVERNING_DIRECTIVE_2026-11-30.md).
+- معرّف الوثيقة: `MAWDDA-GOV-UNIFIED-PLATFORM-PILOT-2026-11-30`، الإصدار 1.0.
+- تضبط الوثيقة ترتيب المرجعيات الزمنية، وتوحيد F01–F33، ومسارات P02-A إلى P02-D، وسجل الفجوات، وأدلة الاختبار وبوابات الإطلاق التجريبي.
+- المستودع الرئيسي هو مصدر حقيقة كود المنتج؛ نسخة المختبر مرآة توثيقية لهذه الوثيقة ولا تنقل ملكية تنفيذ المنتج إلى المختبر.
+- لا تمثل الوثيقة إعلان جاهزية أو تفويضاً بالنشر أو تعديل الإنتاج؛ تظل حالة الجاهزية رهناً بأدلة exact SHA وموافقة المالك.
+
