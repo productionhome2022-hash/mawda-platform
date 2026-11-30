@@ -6,8 +6,8 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 
-process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-domain-real";
-process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-domain-real";
+process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-entrypoints";
+process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-entrypoints";
 
 function loadCompiled() {
   const p = path.resolve(process.cwd(), "lib/index.js");
@@ -62,6 +62,10 @@ describe("P02 Full Domain Lifecycle & Negative-Path Integration", () => {
 
     const cancelledState = mod.transitionRoomBookingState("booked", "cancel");
     assert.equal(cancelledState, "cancelled");
+    assert.throws(
+      () => mod.transitionRoomBookingState(cancelledState, "cancel"),
+      (e) => e && e.code === "failed-precondition"
+    );
     const refundedAfterCancel = mod.transitionRoomBookingState(cancelledState, "refund");
     assert.equal(refundedAfterCancel, "refunded");
 

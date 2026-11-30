@@ -1,12 +1,12 @@
 # Mawda Platform 2026 — Consolidated Engineering & Integration Report
 
-- **Updated (UTC):** 2026-11-30T07:53:40Z
+- **Updated (UTC):** 2026-11-30T07:55:59Z
 - **Repository:** `productionhome2022-hash/mawda-platform`
 - **Branch:** `codex/mawda-full-platform-implementation`
 - **Phase 02 / P02-A Status:** **OPEN (NOT CLOSED)** — Full F01–F33 end-to-end verification, complete Firestore/Storage emulator role-path matrix, and Android/PWA/iOS acceptance remain open.
 
-## 1. Domain Module Inventory, Lifecycle Tests & Build Evidence
-- Inventoried `functions/src` modules (`p02_domain_wiring_real/src_modules_inventory.json`) and expanded `functions/test/p02-end-to-end-cross-feature.test.js` to cover both `cancel -> refund` and `expire -> refund` room transitions alongside idempotency, 60s live voice vs uploaded audio, and non-resetting 4h temp DM / `mediaSentAt` expiry.
+## 1. Entrypoint Scan, Lifecycle Tests & Build Evidence
+- Scanned domain entrypoints under `functions/src` (`p02_actual_entrypoints/domain_entrypoints_scan.json`) and expanded `functions/test/p02-end-to-end-cross-feature.test.js` with duplicate-cancel rejection and both `cancel -> refund` and `expire -> refund` lifecycle verification.
 - Build (`npm --prefix functions run build`): `0` | Lifecycle Integration Test (`cd functions && node --test test/p02-end-to-end-cross-feature.test.js`): `0`.
 
 ## 2. Open Gaps & Sovereign Guardrails
