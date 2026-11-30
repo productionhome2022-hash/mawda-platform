@@ -89,3 +89,63 @@ export {
   assertNonResettingTempDmExpired,
   assertMediaItemExpired
 } from "./shared/p02SecurityGuards";
+
+// Canonical deployed Cloud Functions entrypoints. Keep handler implementations in
+// their owning domain modules; this barrel exposes only actual trigger exports.
+export {
+  getMyBiometricVerificationStatus,
+  getBiometricVerificationPhrase,
+  startBiometricVerificationRequest,
+  submitBiometricVerificationRequest,
+  listOwnerBiometricVerificationRequests,
+  getOwnerBiometricEvidencePlayback,
+  decideBiometricVerificationRequest,
+  cleanupDecidedBiometricEvidence,
+} from "./biometric-lifecycle";
+
+export {
+  receiveMediaScanVerdict,
+  enqueueMediaSecurityScan,
+  dispatchMediaSecurityScan,
+  getMyMediaUploadStatus,
+  getMemberProfileMediaUrl,
+  listMemberProfileGallery,
+  getMemberStoryMediaUrl,
+  sendChatImageAttachment,
+  getChatImageAttachmentUrl,
+  getMediaSaverAttachmentUrl,
+  createMediaUploadIntent,
+  finalizeMediaUpload,
+  getTimedAdCreativeUrl,
+  listOwnerMediaAssets,
+  getOwnerMediaSafePreview,
+  getOwnerMediaInspectionUrl,
+  cleanupExpiredMediaUploadIntents,
+  ownerMediaInspectionStream,
+  ownerMediaPreview,
+  saveStickerPack,
+  getStickerAssetUrl,
+  sendStickerMessage,
+  sendChatMediaAttachment,
+  getChatMediaAttachmentUrl,
+} from "./media";
+
+export {
+  startGuestSession,
+  getGuestSessionStatus,
+  endGuestSession,
+  listGuestPublicRooms,
+  cleanupExpiredGuestSessions,
+} from "./guest-sessions";
+
+export {
+  enforceTemporaryChatRetention,
+  enforceChatMediaRetention,
+  enforceProfileAlbumRetention,
+  enforceStoryMediaRetention,
+  enforceAvatarCoverRetention,
+  enforceStickerMediaRetention,
+  enforceChatTextRetention,
+  enforceMediaOperationalAuditRetention,
+} from "./retention";
+
