@@ -12981,6 +12981,40 @@ export const getOwnerFeaturedAdCampaigns = onCall(async (request) => {
   return { campaigns: snapshot.docs.map((doc) => ({ campaignId: doc.id, ...doc.data() })) };
 });
 
+/** Owner-only read path for the immutable featured-ad financial event ledger. */
+export const getOwnerFeaturedAdFinancialEvents = onCall(async (request) => {
+  await requireOwnerForReview(request, "featured_ad_financial_list_attempt");
+  const campaignId = typeof request.data?.campaignId === "string" ? request.data.campaignId.trim() : "";
+  if (!/^[A-Za-z0-9_-]{8,80}$/.test(campaignId)) {
+    throw new HttpsError("invalid-argument", "معرف الحملة غير صالح.");
+  }
+  const campaignRef = featuredAdCampaignRef(campaignId);
+  const campaign = await campaignRef.get();
+  if (!campaign.exists) throw new HttpsError("not-found", "الحملة الإعلانية غير موجودة.");
+  const snapshot = await campaignRef.collection("financialEvents")
+    .orderBy("createdAt", "desc").limit(100).get();
+  const events = await Promise.all(snapshot.docs.map(async (doc) => {
+    const event = doc.data();
+    const auditRef = db.collection("adminAuditLogs").doc("featured_ad_finance_" + doc.id);
+    const audit = await auditRef.get();
+    const auditData = audit.data() ?? {};
+    if (!audit.exists || auditData.eventId !== doc.id ||
+        auditData.campaignId !== campaignId || auditData.actorUid !== event.actorUid ||
+        auditData.externalReference !== event.externalReference ||
+        auditData.amountMinor !== event.amountMinor || auditData.currency !== event.currency) {
+      throw new HttpsError("data-loss", "تعذر مطابقة سجل الحركة المالية مع سجل التدقيق؛ أوقفنا عرض السجل.");
+    }
+    return {
+      eventId: doc.id, action: event.action, amountMinor: event.amountMinor ?? null,
+      currency: event.currency ?? null, externalReference: event.externalReference ?? null,
+      evidenceReference: event.evidenceReference ?? null, note: event.note ?? null,
+      reviewOutcome: event.reviewOutcome ?? null, actorUid: event.actorUid ?? null,
+      resultingVersion: event.resultingVersion ?? null, createdAt: event.createdAt ?? null,
+    };
+  }));
+  return { campaignId, events };
+});
+
 export const setOwnerFeaturedAdCampaign = onCall(async (request) => {
   const actorUid = await requireOwnerForReview(request, "featured_ad_campaign_save_attempt");
   const data = (request.data ?? {}) as Record<string, unknown>;

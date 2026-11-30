@@ -179,7 +179,7 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
     }
     setState(() { _saving = true; _error = null; });
     try {
-      await _functions.httpsCallable('saveFeaturedAdCampaign').call({
+      await _functions.httpsCallable('setOwnerFeaturedAdCampaign').call({
         if (_editingId != null) 'campaignId': _editingId,
         if (_editingId != null) 'expectedVersion': _editingVersion,
         'title': _title.text.trim(),
@@ -187,7 +187,7 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
         'body': _body.text.trim(),
         'startsAtMs': _starts.millisecondsSinceEpoch,
         'endsAtMs': _ends.millisecondsSinceEpoch,
-        'maxRewardedViewsPerMember': maxViews,
+        'rewardCoinsPerView': int.tryParse(_rewardCoins.text.trim()) ?? 0,
         'rewardBudgetCoins': budget,
         'featuredPlacement': _placement,
         'priorityOrder': priority,
@@ -316,8 +316,9 @@ class _OwnerFeaturedAdsScreenState extends State<OwnerFeaturedAdsScreen> {
     }
     setState(() { _saving = true; _error = null; });
     try {
-      await _functions.httpsCallable('recordFeaturedAdFinancialEvent').call({
+      await _functions.httpsCallable('recordOwnerFeaturedAdFinancialEvent').call({
         'campaignId': campaign['campaignId'],
+        'expectedVersion': (campaign['version'] as num?)?.toInt(),
         'action': action,
         'idempotencyKey': _idempotencyKey(),
         'amountMinor': isReview ? null : int.tryParse(amount.text.trim()),
