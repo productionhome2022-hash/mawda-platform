@@ -298,4 +298,3 @@ function enforceP02CallableAuth(auth: { uid?: string | null; token?: Record<stri
 }
 void enforceP02CallableAuth;
 
-/* P02_GUARD_WIRED */ void (enforceCallableGuard && requireOwnerOrAdmin && requirePositiveFiniteAmount && validateAudioInputPolicy && executeWithIdempotency);
