@@ -101,3 +101,64 @@ Commit `f566eb1d5d8210260684f8a969e43eaea12a7eb7` makes the minimum CI graph cor
 - YAML/Actions execution, the recovery build, the media/wallet/call emulators, Flutter, and scanner jobs remain **NOT VERIFIED** on the new SHA.
 - No old failed run was rerun against its historical commit; doing so would not validate the recovered code.
 - No production, Firebase production, billing, iOS identity, or 5,000-persona lab operation was performed.
+
+## 7. Latest CI failures — 2026-11-30 11:38 UTC — root cause and correction
+
+### Validate Mawda run `46409769363`
+
+The run completed with:
+- Cloud Functions compile/unit: **success**.
+- Server-focused integration: **success**.
+- Flutter analysis/tests/web build: **success**.
+- Comprehensive backend emulator integration: **failure**.
+- Scanner: skipped because its emulator prerequisite failed.
+
+The two failed steps were:
+1. `test:wallet-store-integration` — Node failed while importing `functions/lib/index.js`.
+2. `test:call-signaling-integration` — the same failure while importing `functions/lib/index.js`.
+
+Both logs show:
+`FirebaseAppError: A Firebase app named "[DEFAULT]" already exists with a different configuration.`
+
+Root cause: the integration tests initialize the Firebase Admin default app with the emulator's `GCLOUD_PROJECT` before importing the Functions entrypoint. The entrypoint then unconditionally called `initializeApp()` again, which attempted to create a second default app with different options. This is a shared process/module lifecycle defect affecting wallet/store and call-signaling tests, not two independent domain defects.
+
+### Economic phase verification run `46409769405`
+
+The single job passed `npm ci` and `npm test`, then failed only at the call-signaling emulator step with the same duplicate-default-app error. This confirms the same shared root cause across both workflows.
+
+### Source correction committed
+
+Commit `c3897aec8cd53cfdec205e6029072cd08ad1177a` changes `functions/src/index.ts` to import `getApps` and call `initializeApp()` only when no Admin app exists:
+
+```ts
+if (getApps().length === 0) {
+  initializeApp();
+}
+```
+
+This preserves normal Cloud Functions initialization when no app exists and reuses the emulator/test app when one has already been initialized. The existing wallet/store and call-signaling integration tests are the direct regression coverage for this contract.
+
+**Post-fix build and emulator result:** NOT VERIFIED yet. The commit is on the canonical branch, but no completed workflow result for this exact SHA was visible through the available GitHub run/status interface at report time. Do not treat the fix as accepted until both failing integration steps pass on the same new SHA.
+
+## 8. Dependency Security Audit — outstanding security gate
+
+The latest available Dependency Security Audit evidence is run `46269352561` on commit `5730d35d704376b763c87116bc42b26050cea9a3`. Its uploaded `npm-audit.json` reports:
+
+- Critical: 0
+- High: 5
+- Moderate: 21
+- Low: 0
+
+The high findings share the vulnerable `@grpc/grpc-js` 1.9.16 dependency (the report lists the related `@firebase/firestore`, `@firebase/firestore-compat`, `firebase`, and `@firebase/rules-unit-testing` dependency paths). The two directly named gRPC advisories are GHSA-m9gg-hp2v-232j and GHSA-f596-whhp-79r4; the first is high severity and the second low severity. The audit report's automatic fix suggestions for the Firebase packages include semver-major or downgrade recommendations, so blindly applying `npm audit fix --force` or copying those suggestions would risk breaking the current Firebase SDK/test matrix.
+
+Current committed dependency versions were inspected: `firebase-admin 13.10.0`, `firebase-functions 6.6.0`, `firebase 11.10.0`, `@firebase/rules-unit-testing 4.0.1`, `firebase-tools 15.37.0`, and `@grpc/grpc-js 1.9.16`.
+
+The audit gate remains **OPEN / BLOCKED pending a controlled dependency remediation**. It must be resolved by a verified lockfile update and the full Functions, emulator, rules, and platform test matrix—not by weakening the audit threshold, suppressing findings, or marking the workflow successful artificially.
+
+## 9. Current exact state
+
+- Latest source fix: `c3897aec8cd53cfdec205e6029072cd08ad1177a`.
+- Canonical branch only: `codex/mawda-full-platform-implementation`.
+- Firebase Admin duplicate initialization: corrected in source, awaiting post-fix CI evidence.
+- Dependency security audit: still blocked by 5 high and 21 moderate findings in the available audit evidence.
+- No production Firebase, billing, deployment, main-branch merge, iOS identity, or 5,000-persona lab action was performed.
