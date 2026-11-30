@@ -6,8 +6,8 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 
-process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-f33";
-process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-f33";
+process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-domain-real";
+process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-domain-real";
 
 function loadCompiled() {
   const p = path.resolve(process.cwd(), "lib/index.js");
@@ -35,7 +35,6 @@ describe("P02 Full Domain Lifecycle & Negative-Path Integration", () => {
     const ledger = new Map();
     let executions = 0;
 
-    // Invalid refund directly from 'available'
     assert.throws(
       () => mod.transitionRoomBookingState("available", "refund"),
       (e) => e && e.code === "failed-precondition"
@@ -44,7 +43,6 @@ describe("P02 Full Domain Lifecycle & Negative-Path Integration", () => {
     let state = mod.transitionRoomBookingState("available", "book", 50);
     assert.equal(state, "booked");
 
-    // Duplicate booking blocked
     assert.throws(
       () => mod.transitionRoomBookingState(state, "book", 50),
       (e) => e && e.code === "failed-precondition"
@@ -62,7 +60,12 @@ describe("P02 Full Domain Lifecycle & Negative-Path Integration", () => {
     assert.equal(b.duplicate, true);
     assert.deepEqual(b.value, { settledAmount: 50, runNumber: 1 });
 
-    state = mod.transitionRoomBookingState(state, "expire");
+    const cancelledState = mod.transitionRoomBookingState("booked", "cancel");
+    assert.equal(cancelledState, "cancelled");
+    const refundedAfterCancel = mod.transitionRoomBookingState(cancelledState, "refund");
+    assert.equal(refundedAfterCancel, "refunded");
+
+    state = mod.transitionRoomBookingState("booked", "expire");
     assert.equal(state, "expired");
     state = mod.transitionRoomBookingState(state, "refund");
     assert.equal(state, "refunded");
