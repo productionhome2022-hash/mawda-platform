@@ -49,7 +49,7 @@ jobs:
           npm audit --json > npm-audit.json
           audit_exit=$?
           echo "npm_audit_exit=$audit_exit" >> "$GITHUB_OUTPUT"
-          node <<'NODE'
+          AUDIT_EXIT="$audit_exit" node <<'NODE'
           const fs = require("node:fs");
           const report = JSON.parse(fs.readFileSync("npm-audit.json", "utf8"));
           const meta = report.metadata?.vulnerabilities ?? {};
