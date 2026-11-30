@@ -372,3 +372,47 @@ The moderate findings include affected transitive paths involving Google Cloud F
 - Firebase Console/provider configuration, Storage bucket/IAM reconciliation, owner identity/MFA/bootstrap, and real non-production account/device journeys remain owner/operator acceptance gates.
 - No production Firebase or Google Cloud resource was read or changed in this run; no production data, billing, signing identity, or retention worker was touched.
 - No merge to `main`, deployment, or 5,000-persona simulation/lab operation was performed.
+
+
+## 13. Experimental-launch blocker register — 2026-11-30 (follow-up review)
+
+This section is a current release-gate register, not a declaration that the blockers have been fixed.
+
+### P0 — Dependency security gate
+
+- Current committed Functions manifest: Node 22; runtime `firebase-admin ^13.0.0`, `firebase-functions ^6.0.0`; tooling includes `firebase ^11.0.0`, `@firebase/rules-unit-testing ^4.0.1`, and `firebase-tools ^15.37.0`.
+- The inspected lockfile/audit evidence identifies `@grpc/grpc-js 1.9.16` in the vulnerable Firebase Firestore dependency chain. The direct package ranges do not themselves pin a safe compatible transitive version.
+- Current audit gate remains 5 High / 21 Moderate. The findings are in development/test/tooling/transitive dependency paths according to the committed audit reports, but they remain real dependency vulnerabilities and must not be described as zero-risk merely because production-only dependencies were previously clean.
+- Required: controlled npm 10 / Node 22 resolution, reviewed Firebase/Emulator compatibility, regenerated lockfile, full relevant emulator matrix, and exact-SHA clean High/Critical audit. No speculative lockfile or package override was committed.
+
+### P0 — Retention and deletion acceptance
+
+The controlling source is `docs/policies/RETENTION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md` (Policy ID `MAWDDA-RETENTION-DELETION-GOVERNING-POLICY-2026-11-28`, approved 2026-11-28), not older conflicting summaries.
+
+- Temporary direct chat: first successful server-recorded message fixes the deadline at +4 hours; later messages never reset it. First sender chooses immutable mode; bilateral consent and separate policy notice are not required.
+- Normal text: 7 days; important text: 30 days; chat/room media: 4 hours from server-recorded `mediaSentAt`.
+- The current development branch contains temporary-chat worker/backfill and media lifecycle changes, but the operations document still requires exact-head CI/emulator proof, non-production bucket behavior, backup/PITR and soft-delete verification, legal-hold/retry/reconciliation tests, and monitoring/backlog recovery evidence.
+- Keep all destructive production workers disabled. Do not change the approved policy or activate deletion in production under this task.
+
+### P1 — Feature integration and user journeys
+
+- F01–F33 remains OPEN. The current matrix marks F11–F33 as requiring feature-specific UI/service/rules/E2E/client acceptance; F01–F10 also have remaining full E2E, parity or full role/path matrix work.
+- A green aggregate workflow does not demonstrate every feature's UI-to-callable-to-rules-to-data contract, nor prove that every visible control works.
+- Required: map each feature to its concrete screens, callable/service, Firestore/Storage paths, authorization rule, failure states and automated E2E test; close each row only with exact-SHA evidence.
+
+### P1 — Firebase, identity and operational setup
+
+The release checklist still requires independent verification of production project/app identities, Auth providers/domains, Firestore/Storage/Functions configuration, bucket reconciliation and IAM, Hosting target, owner identity/MFA/recovery, App Check and abuse resistance. The connected GitHub interface does not expose Firebase Console or live cloud state. These cannot be certified from repository files alone; any production mutation remains prohibited without separate approval.
+
+### P1 — Platform and product acceptance
+
+- Physical Android device acceptance, signed release APK/AAB continuity and owner-keystore verification remain open. Debug build evidence is not release signing evidence.
+- Web/PWA privacy, service-worker cache isolation, browser install/update/deep-link behavior, accessibility, responsive UI and full control inventory remain open.
+- Registration policy, moderation/safety, age assurance, privacy/legal review, observability, backup and recovery drills remain open.
+- Native iOS and full 5,000-persona load simulation are explicitly deferred by the current scope and are not to be silently reintroduced as pre-launch gates. Do not claim either has passed.
+
+### Execution boundary and next safe action
+
+This session can inspect and commit reviewed source/document changes on the authorized development branch. It does not provide a checked-out runtime with npm/Flutter/Firebase Emulator execution, nor live Firebase Console/GCS/IAM access. Therefore it cannot safely regenerate `functions/package-lock.json`, prove a dependency upgrade, execute exact-head emulator suites, certify live cloud configuration, or perform physical-device/signing acceptance. A guessed source or lockfile edit would risk damaging the integrated platform and would violate the required verify-before-change process.
+
+No application code, dependency manifest, lockfile, Firebase resource, production setting, signing identity, or simulation-lab resource was changed in this follow-up. The documentation commits in this session record evidence and blockers only. The release candidate remains **NOT PILOT-READY** until the above applicable gates are evidenced and the owner separately authorizes any sovereign action.
