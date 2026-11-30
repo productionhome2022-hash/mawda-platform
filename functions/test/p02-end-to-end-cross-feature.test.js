@@ -6,8 +6,8 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 
-process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-economy-ci";
-process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-economy-ci";
+process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-mawda-p02-callables";
+process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-mawda-p02-callables";
 
 function loadCompiled() {
   const p = path.resolve(process.cwd(), "lib/index.js");
@@ -62,8 +62,8 @@ describe("P02 Full Domain Lifecycle, Economy Atomicity & Negative-Path Integrati
       });
 
     const [r1, r2] = await Promise.all([
-      transferOnce("tx_transfer_1001", "user_a", "user_b", amount),
-      transferOnce("tx_transfer_1001", "user_a", "user_b", amount)
+      transferOnce("tx_transfer_2001", "user_a", "user_b", amount),
+      transferOnce("tx_transfer_2001", "user_a", "user_b", amount)
     ]);
 
     assert.equal(executions, 1);
