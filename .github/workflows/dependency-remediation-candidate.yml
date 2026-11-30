@@ -26,6 +26,11 @@ jobs:
       - name: Checkout exact development-branch revision
         uses: actions/checkout@v5
 
+      - name: Snapshot committed dependency manifests
+        run: |
+          cp package.json package-committed.json
+          cp package-lock.json package-lock-committed.json
+
       - name: Set up Node.js 22
         uses: actions/setup-node@v5
         with:
@@ -46,6 +51,83 @@ jobs:
           NODE
           npm install --package-lock-only --ignore-scripts --no-audit --no-fund
           node -e 'const p=require("./package-lock.json"); const v=p.packages?.["node_modules/@grpc/grpc-js"]?.version; console.log("candidate root @grpc/grpc-js:",v); if(v!=="1.14.7") process.exit(1);'
+
+      - name: Review generated candidate against committed dependency tree
+        id: candidate_diff
+        shell: bash
+        run: |
+          set +e
+          git diff --no-index -- package-committed.json package.json > dependency-candidate-manifest.patch
+          manifest_diff_exit=$?
+          git diff --no-index -- package-lock-committed.json package-lock.json > dependency-candidate-lock.patch
+          lock_diff_exit=$?
+          set -e
+          if [ "$manifest_diff_exit" -gt 1 ] || [ "$lock_diff_exit" -gt 1 ]; then
+            echo "Unable to produce complete candidate diffs." >&2
+            exit 1
+          fi
+          node <<'NODE'
+          const fs = require("node:fs");
+          const beforeManifest = JSON.parse(fs.readFileSync("package-committed.json", "utf8"));
+          const afterManifest = JSON.parse(fs.readFileSync("package.json", "utf8"));
+          const beforeLock = JSON.parse(fs.readFileSync("package-lock-committed.json", "utf8"));
+          const afterLock = JSON.parse(fs.readFileSync("package-lock.json", "utf8"));
+          const changedManifestKeys = [...new Set([
+            ...Object.keys(beforeManifest),
+            ...Object.keys(afterManifest),
+          ])].filter((key) =>
+            JSON.stringify(beforeManifest[key]) !== JSON.stringify(afterManifest[key])
+          ).sort();
+          if (changedManifestKeys.some((key) => key !== "overrides")) {
+            throw new Error("Candidate manifest changed fields beyond the intended overrides entry: " + changedManifestKeys.join(", "));
+          }
+          if (afterManifest.overrides?.["@grpc/grpc-js"] !== "1.14.7") {
+            throw new Error("Candidate manifest does not pin @grpc/grpc-js to 1.14.7.");
+          }
+          const beforePackages = beforeLock.packages ?? {};
+          const afterPackages = afterLock.packages ?? {};
+          const packagePaths = [...new Set([
+            ...Object.keys(beforePackages),
+            ...Object.keys(afterPackages),
+          ])].sort();
+          const changedPackages = packagePaths.flatMap((packagePath) => {
+            const before = beforePackages[packagePath];
+            const after = afterPackages[packagePath];
+            if (JSON.stringify(before) === JSON.stringify(after)) return [];
+            const fields = [...new Set([
+              ...Object.keys(before ?? {}),
+              ...Object.keys(after ?? {}),
+            ])].filter((field) =>
+              JSON.stringify(before?.[field]) !== JSON.stringify(after?.[field])
+            ).sort();
+            return [{
+              path: packagePath,
+              beforeVersion: before?.version ?? null,
+              afterVersion: after?.version ?? null,
+              changedFields: fields,
+            }];
+          });
+          const report = {
+            baselineSha: process.env.GITHUB_SHA,
+            manifestChangedTopLevelKeys: changedManifestKeys,
+            grpcOverride: afterManifest.overrides["@grpc/grpc-js"],
+            lockfileVersionBefore: beforeLock.lockfileVersion,
+            lockfileVersionAfter: afterLock.lockfileVersion,
+            packageCountBefore: Object.keys(beforePackages).length,
+            packageCountAfter: Object.keys(afterPackages).length,
+            changedPackageCount: changedPackages.length,
+            changedPackages,
+            rootGrpcBefore: beforePackages["node_modules/@grpc/grpc-js"]?.version ?? null,
+            rootGrpcAfter: afterPackages["node_modules/@grpc/grpc-js"]?.version ?? null,
+          };
+          fs.writeFileSync("dependency-candidate-diff.json", JSON.stringify(report, null, 2) + "\n");
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
+            "## Candidate lockfile diff review\n\n" +
+            "- Manifest changed keys: " + changedManifestKeys.join(", ") + "\n" +
+            "- Changed lockfile package entries: " + changedPackages.length + "\n" +
+            "- Root @grpc/grpc-js: " + report.rootGrpcBefore + " -> " + report.rootGrpcAfter + "\n\n" +
+            changedPackages.map((item) => "- " + item.path + ": " + item.beforeVersion + " -> " + item.afterVersion + " (" + item.changedFields.join(", ") + ")").join("\n") + "\n");
+          NODE
 
       - name: Install candidate lockfile
         id: install_candidate
@@ -121,8 +203,13 @@ jobs:
         with:
           name: mawda-dependency-override-candidate-${{ github.sha }}
           path: |
+            functions/package-committed.json
+            functions/package-lock-committed.json
             functions/package.json
             functions/package-lock.json
+            functions/dependency-candidate-diff.json
+            functions/dependency-candidate-manifest.patch
+            functions/dependency-candidate-lock.patch
             functions/npm-audit-candidate.json
             functions/npm-audit-candidate-summary.json
           if-no-files-found: warn
