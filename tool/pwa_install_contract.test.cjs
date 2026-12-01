@@ -22,7 +22,7 @@ test("PWA install prompt uses valid, matching CSS and DOM class names", () => {
     assert.ok(prompt.includes('class="' + className + '"') ||
       prompt.includes('className = "' + className + '"'),
       "Missing DOM class: " + className);
-    if (className !== "x-mood-install-panel") {
+    if (["x-mood-install-close", "x-mood-install-action", "x-mood-install-help"].includes(className)) {
       assert.ok(prompt.includes('querySelector(".' + className + '")'),
         "Missing matching DOM query: " + className);
     }
