@@ -68,7 +68,8 @@ Historical reports had accumulated under `audits/`, `audit-reports/`, and root `
 - All 29 source paths existed in each repository, each source blob SHA matched the recorded inventory, and none of the destination filenames collided.
 - The migration is constructed as one Git tree/commit per repository, preserving each existing blob SHA at the new approved path while deleting only its old path.
 - The two repositories' source report indexes and owner authorization documents were byte-identical before the change.
-- After commit publication, both trees, destination paths, removed source paths, report blob SHAs, authorization blobs, and report indexes must be read back and compared before this report is treated as fully verified.
+- **Post-commit read-back completed:** both current-main recursive Git trees were re-read without truncation. All 29 destination paths exist with their original recorded blob SHAs; all 29 legacy source paths are absent; the superseded conflict record is absent; and no Markdown/text report-like files remain under the legacy top-level `audits/`, `audit-reports/`, or `reports/` paths. The raw JSON/TSV evidence and other non-report artifacts remain outside those report paths.
+- **Mirrored parity verified:** the resolution report blob SHA is `5c5f693eb9e3a4b92ba691d62a121f65ef921401` in both repositories; the report-index blob SHA is `5c7d400b112fd9b7a3897a1a65b67dd460726a5b` in both; and the updated owner-authorization blob SHA is `9267933facc208068b129e586ec25003d96b3fd9` in both. Each was read back from `main`.
 - No application source code, production resource, live data, billing setting, iOS identity, signing material, or simulation execution was changed or used by this documentation migration.
 
 ## 6. Remaining work outside this documentation conflict
