@@ -2,6 +2,8 @@
 
 This is the mirrored register of all reports in `docs/reports/`. Every report path listed here must exist in both repositories with identical UTF-8 content. Historical statuses below are the status stated by the original report, not a claim of current acceptance.
 
+| 2026-12-01 | [Platform](https://github.com/productionhome2022-hash/x-mood-platform/blob/main/docs/reports/2026-12-01_main-only-governance-supersession.md) · [Lab](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/blob/main/docs/reports/2026-12-01_main-only-governance-supersession.md) | main-only execution authority supersession | Historical development-branch and no-direct-main-commit wording marked superseded; current Owner-approved main-only policy clarified in both repositories |
+
 | 2026-12-01 20:16:24Z | [Platform](https://github.com/productionhome2022-hash/x-mood-platform/blob/main/docs/reports/2026-12-01T201624Z_platform_pwa-install-repair.md) · [Lab](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/blob/main/docs/reports/2026-12-01T201624Z_platform_pwa-install-repair.md) | platform PWA install prompt and icon contract repair | CSS/DOM identifiers, manifest/service-worker icon paths and regression guard repaired; Flutter Analyze, Flutter tests, Web release build and CodeQL passed on 2df5b1a; central traceability register reconciled and mirrored |
 
 | UTC timestamp | Report | Scope | Recorded status |
