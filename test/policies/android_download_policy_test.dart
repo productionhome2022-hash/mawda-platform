@@ -88,7 +88,6 @@ void main() {
       expect(isApprovedAndroidDownloadUrl(url, allowed), isFalse, reason: url);
     }
   });
-}
 
 
   test('allows a signed APK URL when only the query contains slashes', () {
@@ -100,3 +99,5 @@ void main() {
       isTrue,
     );
   });
+
+}
