@@ -23,6 +23,14 @@ The latest Super Owner Lock and both current READMEs identify \`main\` as the so
 
 ## 2. Platform workflow failures and verified disposition
 
+### 2.0 Earlier platform failures on 2026-11-30
+
+- [Validate Mawda — run 46441011565](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46441011565), SHA `d2a3d42c680ca0065f4ef71eb1f3769f46983fa6`, failed in job `141925712486`.
+- [Mawdda economy regression — run 46441011406](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46441011406), the same SHA, failed in job `141925712423`.
+- The exact failing contract was `every literal Flutter callable resolves to a Cloud Functions entrypoint`. The log identified two legacy references: `getOwnerFeaturedAdFinancialEvents` at `lib/screens/owner_featured_ads_screen.dart:344` and `saveFeaturedAdCampaign` at `lib/screens/owner_featured_ads_screen.dart:182`. The backend no longer exported those obsolete endpoints while the legacy screen still called them. The later owner-advertising consolidation removed the parallel legacy callable client, routed legacy screens to `OwnerAdvertisingRewardsScreen`, and updated the contract test to assert the canonical timed-ad/reward engine. The current `main` test blob matches the later successful test blob `44629c5d131a0cd26617e9131797780aba6676f6`.
+- [Validate Mawda — run 46396076621](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46396076621), SHA `861516946540412e6694d31f79f85b00ee5d4729`, failed the P02 callable-auth probe at `functions/test/p02-real-callable-handlers.test.js:44-88`. The exact error was `Runnable callable cleanupDecidedBiometricEvidence did not return explicit auth/permission/validation error code: app/no-app`. Root cause: the test discovery treated every exported trigger with a `.run` helper as a callable, including the scheduled `cleanupDecidedBiometricEvidence` job. The later test fix restricts the probe to `__endpoint.callableTrigger` and excludes scheduled triggers. The corrected test is present on current `main`; [Validate Mawda — run 46424310283](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46424310283) passed on SHA `8a635e8ded012362a24aee6322938651b92f3072`.
+- [Dependency Security Audit — run 46424310296](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46424310296) on SHA `8a635e8ded012362a24aee6322938651b92f3072` and [run 46441011675](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46441011675) on SHA `d2a3d42c680ca0065f4ef71eb1f3769f46983fa6` both failed the explicit no-critical/no-high gate. The logs reported 26 vulnerabilities: 0 critical, 5 high, 21 moderate. The root package-lock resolution was `@grpc/grpc-js@1.9.16`, including advisories `GHSA-m9gg-hp2v-232j` and `GHSA-f596-whhp-79r4`. A later non-breaking override to `@grpc/grpc-js@1.14.7` is now present in the current platform `functions/package.json` and `functions/package-lock.json`. The later [audit run 46540104191](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46540104191) passed with 0 critical, 0 high, 21 moderate. The remediation preview still returned exit code 1 because moderate advisories remain; no forced or major-version upgrade was applied.
+
 ### 2.1 Historical failure on 2026-11-30
 
 Three platform workflows failed on the same source SHA \`a33ba2489a3c0dade22b99b83b8bc3fd1655e08d\`:
@@ -68,6 +76,13 @@ No repeat repair was applied because the failing test contract has already been 
 
 No simulation engine, 5,000-persona lifecycle, load test, or simulation workflow was executed or dispatched. No Lab test or workflow was modified.
 
+### 3.1 Historical store-catalog version failure
+
+- [Lab Mawdda economy regression — run 46015915287](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46015915287), SHA `341e0ef48db56dbc6f2be7478d7397c89be878e3`, failed job `140562859663` in four wallet/store tests. The exact application error was `إصدار عنصر المتجر المتوقع غير صالح.` (invalid expected store-item version). The fixture published a catalog item without the server-required `expectedVersion: 1`; the purchase request already carried `expectedCatalogVersion: 2`.
+- The later fixture adds `expectedVersion: 1` to the catalog publication request. [Lab Mawdda economy regression — run 46483084175](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46483084175), SHA `973c2583ad7e4b1eddaefbaca4d51b50aa576741`, passed both jobs, including all 16 wallet/store/entitlement/emulator regression steps. The same corrected fixture is present on current Lab `main`.
+- [Lab Mawdda Test Center — run 46015915189](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46015915189) failed the same store-version tests on the old SHA. No later successful Test Center run was found; the workflow is now `.locked-super-owner-only` on current `main`, so it was not restored or dispatched.
+- This was an isolated catalog-version contract test failure. No 5,000-persona simulation was involved or executed.
+
 ## 4. Current-main CI coverage gap
 
 The platform currently has only \`main\`, but the active workflow definitions are not aligned with that branch:
@@ -96,7 +111,8 @@ The Lab has no current-main run for the removed harness-validation workflow. The
 - Compared failed and later successful workflow evidence and checked the corrected test blob on current platform \`main\`.
 - Created this mirrored blocker report and updated the two report indexes only.
 - No application source, dependency manifest, workflow, Firebase configuration, production resource, or simulation code was changed.
-- No tests or workflows were run in this cycle; no merge, deployment, billing change, production mutation, or simulation was performed.
+- No platform functional test, Flutter build, emulator workflow, or Lab simulation was manually dispatched in this cycle. The report/index commits automatically triggered the platform dynamic CodeQL scans [run 46582978437](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46582978437) and [run 46583002148](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46583002148). Both JavaScript/TypeScript and GitHub Actions analysis jobs completed successfully. These were read-only security scans; no deployment step ran. No new Lab Actions run was triggered.
+- No merge, deployment, billing change, production mutation, or simulation was performed.
 
 ## 7. Remaining work and owner decisions required
 
