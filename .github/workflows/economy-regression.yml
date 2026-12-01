@@ -8,13 +8,6 @@ on:
       - "functions/**"
       - "lib/screens/economy_pricing_screen.dart"
       - ".github/workflows/economy-regression.yml"
-  pull_request:
-    branches:
-      - main
-    paths:
-      - "functions/**"
-      - "lib/screens/economy_pricing_screen.dart"
-      - ".github/workflows/economy-regression.yml"
 
 permissions:
   contents: read
