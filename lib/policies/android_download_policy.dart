@@ -16,15 +16,35 @@ bool isApprovedAndroidDownloadUrl(String value, String allowedHostsConfig) {
     return false;
   }
 
-  final segments = uri.pathSegments;
-  if (segments.isEmpty ||
-      segments.any((segment) =>
-          segment.isEmpty ||
-          segment == '.' ||
-          segment == '..' ||
-          segment.contains('/') ||
-          segment.contains('\\')) ||
-      !segments.last.toLowerCase().endsWith('.apk')) {
+  // Inspect the raw path before Uri normalization: parsing can erase dot segments.
+  final authorityStart = value.indexOf('://') + 3;
+  final pathStart = value.indexOf('/', authorityStart);
+  if (pathStart < 0) return false;
+  final queryStart = value.indexOf('?', pathStart);
+  final fragmentStart = value.indexOf('#', pathStart);
+  var pathEnd = value.length;
+  if (queryStart >= 0 && queryStart < pathEnd) pathEnd = queryStart;
+  if (fragmentStart >= 0 && fragmentStart < pathEnd) pathEnd = fragmentStart;
+  final rawSegments = value.substring(pathStart + 1, pathEnd).split('/');
+  if (rawSegments.isEmpty || rawSegments.any((raw) => raw.isEmpty)) return false;
+
+  final decodedSegments = <String>[];
+  try {
+    for (final raw in rawSegments) {
+      final decoded = Uri.decodeComponent(raw);
+      if (decoded == '.' ||
+          decoded == '..' ||
+          decoded.contains('/') ||
+          decoded.contains(r'\\')) {
+        return false;
+      }
+      decodedSegments.add(decoded);
+    }
+  } on FormatException {
+    return false;
+  }
+  if (decodedSegments.isEmpty ||
+      !decodedSegments.last.toLowerCase().endsWith('.apk')) {
     return false;
   }
 

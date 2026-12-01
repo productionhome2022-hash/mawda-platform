@@ -36,3 +36,19 @@ test("media module remains safe to import before Firebase Admin initialization",
     "media module must be imported before initializeApp is imported or called",
   );
 });
+
+
+test("scanner callback uses one valid HTTP header token across gateway, backend and emulator fixture", () => {
+  const backend = fs.readFileSync(path.join(root, "functions/src/media.ts"), "utf8");
+  const gateway = fs.readFileSync(path.join(root, "scanner/server.js"), "utf8");
+  const liveProbe = fs.readFileSync(
+    path.join(root, "functions/scripts/test-live-media-scanner-e2e.cjs"),
+    "utf8",
+  );
+  const header = "x-x-mood-platform-scanner-signature";
+  assert.match(header, /^[!#$%&'*+.^_`|~0-9a-z-]+$/);
+  for (const source of [backend, gateway, liveProbe, integration]) {
+    assert.ok(source.includes(header), "missing canonical scanner signature header");
+    assert.doesNotMatch(source, /x-X-MOOD PLATFORM-scanner-signature/);
+  }
+});

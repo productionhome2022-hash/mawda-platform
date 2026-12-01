@@ -200,7 +200,7 @@ export function createMediaScanVerdictHandler(
   const secret = getSecret();
   const provider = getProvider();
   if (!rawBody || rawBody.length > 16 * 1024 || !secret || !provider ||
-      !verifyScannerWebhook(rawBody, request.get("x-X-MOOD PLATFORM-scanner-signature"), secret)) {
+      !verifyScannerWebhook(rawBody, request.get("x-x-mood-platform-scanner-signature"), secret)) {
     response.status(401).send("Unauthorized scanner callback");
     return;
   }

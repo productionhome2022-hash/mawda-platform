@@ -220,7 +220,7 @@ async function sendVerdict(payload, callbackUrl) {
     method: "POST",
     headers: {
       "content-type": "application/json",
-      "x-X-MOOD PLATFORM-scanner-signature": signature,
+      "x-x-mood-platform-scanner-signature": signature,
       "idempotency-key": `${payload.mediaId}:${payload.objectGeneration}`,
     },
     body,

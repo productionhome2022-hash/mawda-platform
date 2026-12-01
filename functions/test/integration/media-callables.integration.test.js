@@ -1169,7 +1169,7 @@ test("malicious scanner callback rejects the asset, audits the verdict and delet
     const request = {
       method: "POST",
       rawBody,
-      get: (name) => name.toLowerCase() === "x-X-MOOD PLATFORM-scanner-signature" ? signature : undefined,
+      get: (name) => name.toLowerCase() === "x-x-mood-platform-scanner-signature" ? signature : undefined,
     };
     const response = new EventEmitter();
     Object.assign(response, {
@@ -1254,7 +1254,7 @@ test("scanner error callback returns retryable 503 without changing quarantined 
     const request = {
       method: "POST",
       rawBody,
-      get: (name) => name.toLowerCase() === "x-X-MOOD PLATFORM-scanner-signature" ? signature : undefined,
+      get: (name) => name.toLowerCase() === "x-x-mood-platform-scanner-signature" ? signature : undefined,
     };
     const response = new EventEmitter();
     Object.assign(response, {
