@@ -49,6 +49,7 @@ jobs:
           const file = "package.json";
           const pkg = JSON.parse(fs.readFileSync(file, "utf8"));
           pkg.dependencies = { ...(pkg.dependencies ?? {}), "firebase-admin": "^14.5.1", "firebase-functions": "^7.4.0" };
+          pkg.devDependencies = { ...(pkg.devDependencies ?? {}), "firebase-tools": "13.11.2" };
           pkg.overrides = { ...(pkg.overrides ?? {}), "@grpc/grpc-js": "1.14.7" };
           fs.writeFileSync(file, JSON.stringify(pkg, null, 2) + "\n");
           NODE
@@ -86,12 +87,15 @@ jobs:
           ])].filter((key) =>
             JSON.stringify(beforeManifest[key]) !== JSON.stringify(afterManifest[key])
           ).sort();
-          if (changedManifestKeys.some((key) => !["dependencies", "overrides"].includes(key))) {
-            throw new Error("Candidate manifest changed fields beyond the intended SDK dependencies and overrides: " + changedManifestKeys.join(", "));
+          if (changedManifestKeys.some((key) => !["dependencies", "devDependencies", "overrides"].includes(key))) {
+            throw new Error("Candidate manifest changed fields beyond the intended SDK/CLI dependencies and overrides: " + changedManifestKeys.join(", "));
           }
           if (afterManifest.dependencies?.["firebase-admin"] !== "^14.5.1" ||
               afterManifest.dependencies?.["firebase-functions"] !== "^7.4.0") {
             throw new Error("Candidate manifest does not use the reviewed Firebase Admin 14.5.1 and Functions 7.4.0 baselines.");
+          }
+          if (afterManifest.devDependencies?.["firebase-tools"] !== "13.11.2") {
+            throw new Error("Candidate manifest does not pin the audit-recommended Firebase CLI 13.11.2 candidate.");
           }
           if (afterManifest.overrides?.["@grpc/grpc-js"] !== "1.14.7") {
             throw new Error("Candidate manifest does not pin @grpc/grpc-js to 1.14.7.");
@@ -124,6 +128,7 @@ jobs:
             manifestChangedTopLevelKeys: changedManifestKeys,
             firebaseAdmin: afterManifest.dependencies["firebase-admin"],
             firebaseFunctions: afterManifest.dependencies["firebase-functions"],
+            firebaseTools: afterManifest.devDependencies["firebase-tools"],
             grpcOverride: afterManifest.overrides["@grpc/grpc-js"],
             lockfileVersionBefore: beforeLock.lockfileVersion,
             lockfileVersionAfter: afterLock.lockfileVersion,
@@ -141,6 +146,7 @@ jobs:
             "- Changed lockfile package entries: " + changedPackages.length + "\n" +
             "- Firebase Admin: " + beforeManifest.dependencies["firebase-admin"] + " -> " + afterManifest.dependencies["firebase-admin"] + "\n" +
             "- Firebase Functions: " + beforeManifest.dependencies["firebase-functions"] + " -> " + afterManifest.dependencies["firebase-functions"] + "\n" +
+            "- Firebase CLI: " + beforeManifest.devDependencies["firebase-tools"] + " -> " + afterManifest.devDependencies["firebase-tools"] + "\n" +
             "- Root @grpc/grpc-js: " + report.rootGrpcBefore + " -> " + report.rootGrpcAfter + "\n\n" +
             changedPackages.map((item) => "- " + item.path + ": " + item.beforeVersion + " -> " + item.afterVersion + " (" + item.changedFields.join(", ") + ")").join("\n") + "\n");
           NODE
