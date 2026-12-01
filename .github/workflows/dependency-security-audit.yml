@@ -74,10 +74,10 @@ jobs:
           NODE
           exit 0
 
-      - name: Enforce no critical or high advisories
+      - name: Enforce zero dependency advisories
         if: steps.audit.outcome == 'success'
         run: |
-          node -e 'const r=require("./npm-audit.json"); const v=r.metadata?.vulnerabilities ?? {}; const c=v.critical ?? 0; const h=v.high ?? 0; console.log(JSON.stringify({critical:c,high:h,moderate:v.moderate??0,low:v.low??0})); if(c>0 || h>0) process.exit(1);'
+          node -e 'const r=require("./npm-audit.json"); const v=r.metadata?.vulnerabilities ?? {}; console.log(JSON.stringify({critical:v.critical??0,high:v.high??0,moderate:v.moderate??0,low:v.low??0,total:v.total??0})); if((v.total??0)>0) process.exit(1);'
 
       # Non-breaking preview only: never changes the repository ref or lowers the original audit gate.
       - name: Generate non-breaking dependency remediation preview
@@ -117,7 +117,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v5
         with:
-          name: functions-npm-audit-${{ github.sha }}
+          name: x-mood-npm-audit-${{ github.sha }}
           path: functions/npm-audit.json
           if-no-files-found: warn
           retention-days: 14
@@ -126,7 +126,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v5
         with:
-          name: functions-dependency-remediation-preview-${{ github.sha }}
+          name: x-mood-dependency-remediation-preview-${{ github.sha }}
           path: |
             functions/package-lock.json
             functions/npm-audit-fix-preview.log
