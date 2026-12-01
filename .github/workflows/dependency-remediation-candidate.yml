@@ -266,7 +266,7 @@ jobs:
 
       - name: Upload candidate manifest, lockfile, audit and summary
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: x-mood-dependency-sdk-candidate-${{ github.sha }}
           path: |

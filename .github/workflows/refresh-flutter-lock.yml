@@ -35,7 +35,7 @@ jobs:
       - name: Verify committed dependency lockfile without changing it
         run: flutter pub get --enforce-lockfile
       - name: Upload validated lockfile
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: x-mood-pubspec-lock-${{ github.sha }}
           path: pubspec.lock
