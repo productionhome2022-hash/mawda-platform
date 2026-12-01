@@ -145,6 +145,7 @@ function listSourceFiles(directory) {
 }
 
 test("all Functions test and script demo project IDs are lowercase, valid isolated identifiers", () => {
+  const demoProjectPattern = new RegExp("^demo-" + "x-mood-platform-" + "[a-z0-9]+(?:-[a-z0-9]+)*$");
   for (const directory of ["functions/test", "functions/scripts"]) {
     for (const file of listSourceFiles(path.join(root, directory))) {
       const source = fs.readFileSync(file, "utf8");
