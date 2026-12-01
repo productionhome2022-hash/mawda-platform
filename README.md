@@ -32,3 +32,10 @@
 3. **حظر الاسم القديم والاستبدال الفوري:** يُمنع منعاً باتاً العمل أو الكتابة أو الإشارة إلى الاسم القديم، ويجب تغييره فوراً إلى **`X-MOOD PLATFORM`** أينما وُجد في أي مكان قابل للتعديل.
 4. **إلزامية الإنجليزية في الكود:** يُمنع كتابة أي كود أو تطبيق بغير الإنجليزية إلا في حالة **الضرورة القصوى** لتعريب الواجهات للمستخدمين الذين يختارون العربية.
 5. **وثائق الحوكمة والرؤية:** راجع [SUPER_OWNER_LOCK.md](docs/governance/SUPER_OWNER_LOCK.md) و[VISION_AND_PLATFORM_GUIDE.md](docs/governance/VISION_AND_PLATFORM_GUIDE.md).
+
+
+## Reporting and Evidence
+
+- **Mandatory reporting policy:** [Dual-Repository Reporting and Evidence Policy](docs/governance/DUAL_REPOSITORY_REPORTING_POLICY.md)
+- **Official reports directory:** [docs/reports/](docs/reports/README.md)
+- Every report must be mirrored byte-for-byte in the X-MOOD 5000 Simulation Lab repository. Both copies and both indexes are required for completion.
