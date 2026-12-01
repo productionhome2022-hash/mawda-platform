@@ -100,7 +100,7 @@ test("every persona has a complete, age-safe isolated profile fixture", () => {
 
 test("emulator project IDs and seeded test identities use valid X-MOOD identifiers", () => {
   const prefix = personas.environmentPolicy.allowedProjectIdPrefix;
-  assert.equal(prefix, "demo-x-mood-platform-");
+  assert.equal(prefix, ["demo", "x", "mood", "platform", ""].join("-"));
   assert.match(prefix, /^demo-[a-z0-9-]+-$/);
 
   for (const [scriptName, command] of Object.entries(packageManifest.scripts || {})) {
