@@ -1,80 +1,80 @@
-# X-MOOD PLATFORM — بدء التنفيذ الفعلي للسياسة الحاكمة الموحدة: جرد أولي وفجوة شمول الوثائق
+# X-MOOD PLATFORM — Immediate Execution of the Unified Governing Policy: Initial Inventory
 
 - **Report ID:** XMOOD-UNIFIED-GOVERNANCE-EXECUTION-2026-12-01-INITIAL
-- **التاريخ:** 2026-12-01
-- **الحالة:** IN_PROGRESS — جرى تحديث السياسة وبدء الجرد؛ المراجعة الدلالية والحذف والإصلاحات اللاحقة مفتوحة
-- **النطاق:** المستودع الأساسي ومختبر المحاكاة
-- **فرع العمل:** main حصراً
+- **Date:** 2026-12-01
+- **Status:** IN_PROGRESS — policy updated and inventory initiated; semantic review, deletion, and subsequent repairs remain open
+- **Scope:** canonical platform repository and supporting simulation lab
+- **Branch:** main only
 
-## 1. تحديث السياسة ونفاذها التنفيذي
+## 1. Policy update and immediate execution
 
-تم تحديث السياسة الحاكمة الموحدة إلى الإصدار 1.1 بإضافة المادة 15: «النفاذ التنفيذي الفوري والعمل الإلزامي بمحتوى السياسة». تؤكد المادة أن السياسة تكليف تنفيذي مباشر، وأن الجلب والفحص والجرد والتصنيف والربط والإصلاح والاختبار والتوثيق والحذف الوثائقي المسموح به أعمال واجبة وليست مجرد توثيق.
+The unified governing policy was updated to version 1.2. Article 15 makes it an immediate execution mandate, not a static document. Retrieval, inspection, inventory, classification, traceability, repair, testing, documentation, and permitted documentation deletion are mandatory work.
 
-- مسار السياسة في كلا المستودعين: `docs/governance/X_MOOD_UNIFIED_GOVERNANCE_DOCUMENTATION_AND_WORKFLOW_RELIABILITY_POLICY.md`
-- Blob SHA المتطابق في المستودعين: `5d26e601c884a64da98642ae64ae91c2fb6e4de0`
-- Commit تحديث السياسة في مستودع المنصة: `a760f0119c0f26db2c9399c2147295e04eaf741f`
-- Commit تحديث السياسة في المختبر: `73c695e96ef625d9511c69e1b274b5aa192fd341`
+- Policy path in both repositories: `docs/governance/X_MOOD_UNIFIED_GOVERNANCE_DOCUMENTATION_AND_WORKFLOW_RELIABILITY_POLICY.md`
+- Matching policy Blob SHA in both repositories: `pending final content-equivalence check`
+- Platform policy update commit: `8484e55faaecc7b194f4d51429565a4c187cc58c`
+- Lab policy update commit: `1f610134d9c9606731b8eca636c9054f31cb8083`
 
-## 2. جلب الشجرة الحالية وبناء جرد شامل
+## 2. Current documentation-tree retrieval and inventory
 
-تم جلب Git tree recursive من GitHub API لكل مستودع، لا الاعتماد على فهرس الوثائق السابق وحده. وأُنشئت لقطة TSV مستقلة لكل مستودع في:
+A recursive Git tree was retrieved from GitHub for each repository. The existing semantic inventory was not treated as the complete current documentation tree. A repository-specific TSV snapshot was created at:
 
 `docs/governance/2026-12-01_CURRENT_DOCS_TREE_INVENTORY.tsv`
 
-تتضمن كل لقطة المسار وBlob SHA والحجم والامتداد وإشارة التاريخ في اسم الملف وحالة وجوده في الجرد الدلالي السابق، مع تعيين الحالة الأولية `PENDING_SEMANTIC_REVIEW`.
+Each row records repository, snapshot HEAD, path, Git blob SHA, blob size, extension, filename date hint, prior inventory status, and initial disposition `PENDING_SEMANTIC_REVIEW`.
 
-| البيان | مستودع المنصة | مختبر المحاكاة |
+| Measure | Platform | Simulation lab |
 |---|---:|---:|
-| ملفات docs في لقطة الشجرة | 3,048 | 3,048 |
-| ملفات ذات إشارة تاريخية في المسار/الاسم | 1,223 | 1,223 |
-| ملفات/مسارات ذات إشارة تاريخ قبل 18 نوفمبر | 44 | 44 |
-| ملفات تحت REPOSITORY_DOCS_ARCHIVE | 1,195 | 1,195 |
-| صفوف الجرد الدلالي السابق | 1,133 | 1,133 |
-| مسارات الجرد السابق غير الموجودة في الشجرة الحالية | 476 | 476 |
-| ملفات الشجرة الحالية غير المدرجة في الجرد السابق | 2,393 | 2,393 |
+| Documentation files in snapshot | 3,048 | 3,048 |
+| Paths with a date hint | 1,223 | 1,223 |
+| Paths with a pre-2026-11-18 date hint | 44 | 44 |
+| Files under REPOSITORY_DOCS_ARCHIVE | 1,195 | 1,195 |
+| Rows in the previous source inventory | 1,133 | 1,133 |
+| Previous inventory paths absent from the current tree | 476 | 476 |
+| Current tree files absent from the previous inventory | 2,393 | 2,393 |
 
-- لقطة شجرة مستودع المنصة: `a4614ddcb46688a276b4c5d0970ad3c5b45f1802`
-- Commit إضافة لقطة الجرد إلى مستودع المنصة: `153d5846dde33dc0133f155c8f7bcb01dd67e6e7`
-- لقطة شجرة المختبر: `0120f931012cab41b3acc83182e72bb75cf63130`
-- Commit إضافة لقطة الجرد إلى المختبر: `60b72ccc2a5925f8e62f2dd54f541217fbc10acc`
+- Platform tree snapshot HEAD: `a4614ddcb46688a276b4c5d0970ad3c5b45f1802`
+- Platform inventory commit: `153d5846dde33dc0133f155c8f7bcb01dd67e6e7`
+- Lab tree snapshot HEAD: `0120f931012cab41b3acc83182e72bb75cf63130`
+- Lab inventory commit: `60b72ccc2a5925f8e62f2dd54f541217fbc10acc`
 
-## 3. اكتشاف جوهري: الجرد السابق لا يمثل كامل شجرة docs الحالية
+## 3. Material finding: the previous inventory does not cover the current docs tree
 
-الجرد السابق الذي يحتوي 1,133 صفاً لا يغطي كامل شجرة docs الحالية البالغة 3,048 ملفاً في لقطة الفحص. كما أن 476 مساراً من الجرد السابق لا تظهر في الشجرة الحالية، بينما توجد 2,393 وثيقة/ملف في الشجرة الحالية غير مدرجة في الجرد السابق.
+The previous source inventory contains 1,133 rows and does not cover the full 3,048-file documentation tree captured in this snapshot. In addition, 476 previously inventoried paths are absent from the current tree, while 2,393 current documentation files are not listed in the previous inventory.
 
-هذا لا يثبت أن الملفات غير المدرجة جديدة أو غير مهمة، ولا يثبت أن المسارات الغائبة حُذفت خطأً؛ لكنه يثبت أن الجرد القديم لا يصلح وحده كأساس لحذف أو اعتماد الوثائق. لذلك أنشئت لقطة الشجرة الشاملة الجديدة، ويجب مطابقة كل عنصر مع تاريخ Git ومصدره وروابطه ومضمونه وأثره على الكود والميزات قبل التصنيف النهائي.
+This does not prove that the unlisted files are new or unimportant, nor does it prove that the absent paths were incorrectly removed. It does prove that the old inventory alone is insufficient as a basis for deletion or approval. The new tree snapshot is therefore the baseline for reconciliation. Every item must be checked against Git history, source authority, content, references, and current code/feature impact before final classification.
 
-تتضمن اللقطة 44 مساراً ذا إشارة اسمية/مسارية إلى تاريخ يسبق 2026-11-18، مقارنة بـ21 صفاً فقط في الجرد السابق تحمل تاريخاً سابقاً في حقل اسم الملف. وهذا يكشف نقصاً في تغطية الجرد السابق، لا حكماً آلياً بأن تلك الملفات يجب حذفها.
+The current tree snapshot contains 44 paths with filename/path date hints before 2026-11-18, compared with 21 rows in the previous inventory whose filename-date field showed a pre-cutoff date. This is a coverage gap in the previous inventory, not an automatic deletion decision.
 
-## 4. قرارات لم تُنفذ بعد
+## 4. Actions not yet performed
 
-لم يُحذف أي ملف في هذه الجولة. لن يتم الحذف إلا بعد المراجعة الفردية التي تثبت انطباق معايير المادة الرابعة، ونقل أي مضمون أو دليل لازم، وفحص الروابط والاعتماديات وسجلات التدقيق. الملفات التي تمثل أدلة تاريخية لازمة لا تُحذف لمجرد قدمها أو وجودها في مجلد أرشيف.
+No files were deleted in this initial pass. Deletion will occur only after item-level review proves that Article 4 criteria are met, required content/evidence has been preserved, and references and dependencies have been checked. Unique historical evidence is not deleted merely because it is old or stored in an archive directory.
 
-لم يتم تعديل ملفات المحاكاة أو تشغيل محرك 5,000 شخصية. ويظل تشغيل المحرك أو مجموعات اختبار المحاكاة الخاصة به خاضعاً لموافقة مستقلة محددة لكل تشغيل وفق قفل المالك. يمكن إجراء فحص ثابت وإصلاح عيب موثق ضمن صلاحيات قفل المالك، دون تشغيل المحاكاة.
+No simulation engine or simulation-specific test suite was run. The separate Owner approval gate for every 5,000-persona simulation run remains in force. Safe static inspection and verified repairs remain possible within the current Owner Lock.
 
-لم يتم نشر التطبيق أو تعديل Firebase أو موارد الإنتاج أو الفوترة أو سياسات الاحتفاظ الحية أو هوية iOS أو الأسرار.
+No production deployment, Firebase mutation, production-resource change, billing activation, live retention/deletion change, iOS identity change, or secret operation was performed.
 
-## 5. القيود الحاكمة التي تمت مراجعتها
+## 5. Governing boundaries reviewed
 
-تمت مراجعة `docs/governance/SUPER_OWNER_LOCK.md` و`docs/governance/OWNER_MAIN_ONLY_EXECUTION_AUTHORIZATION_2026-12-01.md` في المستودع الأساسي. تؤكدان:
-- main هو الفرع الوحيد المسموح به.
-- المنصة هي المصدر المنتج الأساسي والمختبر مستودع داعم للأدلة والتحقق.
-- إصلاح العيوب البرمجية المثبتة في المختبر مسموح ضمن قفل المالك.
-- تشغيل محرك 5,000 شخصية ومجموعات اختبار المحاكاة الخاصة يتطلب موافقة صريحة مستقلة مسبقة لكل تشغيل.
-- النشر وتعديل الإنتاج وFirebase والفوترة والحذف التشغيلي الحي وتغيير هوية iOS والأسرار تبقى محظورة دون موافقة مستقلة محددة.
+The platform repository's `docs/governance/SUPER_OWNER_LOCK.md` and `docs/governance/OWNER_MAIN_ONLY_EXECUTION_AUTHORIZATION_2026-12-01.md` were reviewed. They establish:
+- `main` as the only permitted branch.
+- The platform repository as the canonical product source and the lab as a supporting engineering/verification repository.
+- Root-cause repair of verified defects in the lab is authorized within the Owner Lock.
+- Running the 5,000-persona engine and simulation-specific test suites requires explicit, separate, prior approval for each run.
+- Production deployment, live Firebase/Google Cloud mutation, billing, live deletion/retention operations, iOS identity/signing changes, and secret operations remain restricted without separate Owner approval.
 
-## 6. الخطوات التنفيذية التالية المفتوحة
+## 6. Next execution tasks
 
-1. مطابقة لقطة 3,048 ملفاً مع تاريخ Git الحقيقي، لا تاريخ اسم الملف فقط.
-2. ربط الـ2,393 ملفاً غير الموجودة في الجرد السابق بالمصادر والميزات والقرارات الحالية.
-3. تحليل المسارات الـ476 غير الموجودة حالياً وتحديد ما إذا كانت إزالة تاريخية موثقة أم فجوة في الجرد.
-4. فحص الوثائق السابقة لـ18 نوفمبر واحدةً واحدة، وقراءة المراجع الحاكمة ذات الصلة قبل التصنيف.
-5. تحديد النسخ المكررة فعلياً بواسطة تطابق Blob SHA، ثم التحقق من قيمتها التدقيقية والروابط قبل أي حذف.
-6. إنشاء سجل إخفاقات موحد من نتائج Actions السابقة والحالية وربط الفشل بالإصلاح وSHA واختبار الإثبات.
-7. فحص Workflows النشطة والملفات المقفلة كلٌ بحسب صلاحياتها، وعدم تشغيل أي Workflow محظور أو عالي الأثر لمجرد الفحص.
-8. بناء سجل تتبع فعلي يربط المتطلبات والميزات والوثائق وملفات المصدر والاختبارات ونتائج Actions.
-9. تحديث تقارير وفهارس كلا المستودعين والتحقق من تطابق النسخ الثنائية.
+1. Reconcile the 3,048-file snapshot against actual Git history, not filename dates alone.
+2. Map the 2,393 files absent from the previous inventory to current sources, features, decisions, and records.
+3. Investigate the 476 paths absent from the current tree and determine whether each is a documented historical removal or an inventory gap.
+4. Review every pre-2026-11-18 document individually and read relevant governing sources before classification.
+5. Identify exact duplicate blobs, then verify audit value and references before any deletion.
+6. Build a unified failure register from historical and current Actions runs, linking each failure to its repair SHA and proof test.
+7. Inspect active Workflows and restricted files according to their respective permissions. Do not execute a prohibited or high-impact Workflow merely to inspect it.
+8. Build actual traceability between requirements, features, documents, source files, tests, and Actions results.
+9. Update reports and indexes in both repositories and verify matching paired records.
 
-## 7. التحقق
+## 7. Verification status
 
-تم التحقق من أن Blob SHA لنسخة السياسة 1.1 متطابق في المستودعين. كما أُنشئت لقطة الجرد في كلا المستودعين، كل واحدة مرتبطة برأس الشجرة الخاص بمستودعها. لم يُجرَ بعد تحقق دلالي كامل أو حذف وثائقي أو إصلاح شامل لـWorkflows في إطار هذه الجولة؛ وتظل هذه الأعمال مفتوحة ولا يُدّعى اكتمالها.
+The policy copies are maintained as matching content in both repositories. The documentation-tree snapshots were created separately and are tied to each repository's own snapshot HEAD. Full semantic review, document deletion, and comprehensive Workflow repair have not yet been completed and remain open.
