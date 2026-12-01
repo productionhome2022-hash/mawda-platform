@@ -44,6 +44,12 @@ jobs:
         run: npm run test:retention-integration
       - name: Run media upload/import emulator integration
         run: npm run test:media-integration
+      - name: Run direct-message deletion emulator integration
+        run: npm run test:message-deletion-integration
+      - name: Run media legal-hold emulator integration
+        run: npm run test:media-legal-hold-integration
+      - name: Run member-profile media emulator integration
+        run: npm run test:profile-media-integration
       - name: Run privacy acknowledgement Firestore integration
         run: npm run test:guest-privacy-integration
       - name: Run room event seat reservation and cancellation integration tests
