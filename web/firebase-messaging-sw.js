@@ -11,7 +11,7 @@ if (firebase.apps.length > 0 && firebase.messaging) {
       const title = payload.notification?.title || 'إشعار جديد من X-MOOD PLATFORM';
       const options = {
         body: payload.notification?.body || 'لديك تحديث جديد. افتح X-MOOD PLATFORM لمتابعته.',
-        icon: '/icons/X-MOOD PLATFORM-192.svg',
+        icon: '/icons/x-mood-192.svg',
         data: payload.data || {},
         tag: payload.data?.messageId || payload.data?.roomId || 'X-MOOD PLATFORM-notification',
         renotify: false,

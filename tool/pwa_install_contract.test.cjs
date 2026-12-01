@@ -47,3 +47,11 @@ test("manifest and HTML reference existing X-MOOD icon assets", () => {
   }
   assert.match(html, /<link rel="icon" href="\/icons\/x-mood-192\.svg"/);
 });
+
+test("background notifications use the current PWA icon asset", () => {
+  const serviceWorker = fs.readFileSync(
+    path.join(root, "web/firebase-messaging-sw.js"),
+    "utf8",
+  );
+  assert.match(serviceWorker, /icon: '\/icons\/x-mood-192\.svg'/);
+});
