@@ -43,3 +43,26 @@ test("dependency audit suppresses npm ci's implicit audit and retains one explic
   );
   assert.match(workflow, /npm audit --json > npm-audit\.json/);
 });
+
+test("dependency remediation preview audits the installed candidate lockfile", () => {
+  const workflowPath = path.join(
+    __dirname,
+    "../../.github/workflows/dependency-security-audit.yml",
+  );
+  const workflow = fs.readFileSync(workflowPath, "utf8");
+  const fix = workflow.indexOf("npm audit fix --package-lock-only --ignore-scripts");
+  const install = workflow.indexOf(
+    "npm ci --ignore-scripts --no-audit --no-fund --no-progress",
+    fix,
+  );
+  const audit = workflow.indexOf(
+    "npm audit --json > npm-audit-remediation-preview.json",
+    install,
+  );
+
+  assert.ok(
+    fix >= 0 && install > fix && audit > install,
+    "The remediation preview must install the candidate lockfile before auditing it",
+  );
+  assert.match(workflow, /npm-audit-preview-install\\.log/);
+});
