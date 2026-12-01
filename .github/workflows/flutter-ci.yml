@@ -9,6 +9,7 @@ on:
       - "test/**"
       - "assets/**"
       - "web/**"
+      - "tool/pwa_install_contract.test.cjs"
       - "pubspec.yaml"
       - "pubspec.lock"
       - ".github/workflows/flutter-ci.yml"
