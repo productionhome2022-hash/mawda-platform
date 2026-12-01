@@ -4,13 +4,17 @@ const path = require("node:path");
 const test = require("node:test");
 
 const root = path.resolve(__dirname, "..");
-const webRoot = path.join(root, "web");
+const ignoredDirectories = new Set([
+  ".git", ".dart_tool", ".firebase", "build", "coverage", "dist",
+  "docs", "node_modules", "Pods", "vendor",
+]);
 
 function walk(directory) {
   return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    if (entry.isDirectory() && ignoredDirectories.has(entry.name)) return [];
     const file = path.join(directory, entry.name);
     if (entry.isDirectory()) return walk(file);
-    return /\.(?:html|css|js)$/i.test(entry.name) ? [file] : [];
+    return /\.(?:html|css|js|cjs|mjs|ts|tsx)$/i.test(entry.name) ? [file] : [];
   });
 }
 
@@ -20,8 +24,8 @@ function collectMatches(source, expression, project) {
   return values;
 }
 
-test("all web DOM class names are valid CSS tokens and match declared selectors", () => {
-  const files = walk(webRoot);
+test("all application DOM class names are valid CSS tokens and match declared selectors", () => {
+  const files = walk(root);
   const css = files.map((file) => {
     const source = fs.readFileSync(file, "utf8");
     if (/\.css$/i.test(file)) return source;
@@ -37,22 +41,22 @@ test("all web DOM class names are valid CSS tokens and match declared selectors"
   const classTokenPattern = /^[A-Za-z_-][A-Za-z0-9_-]*$/;
   const references = [];
 
-  for (const file of files.filter((file) => /\.(?:html|js)$/i.test(file))) {
+  for (const file of files.filter((file) => /\.(?:html|js|cjs|mjs|ts|tsx)$/i.test(file))) {
     const source = fs.readFileSync(file, "utf8");
     references.push(...collectMatches(
-      source, /\bclass\s*=\s*["'`]([^"'`]*)["'`]/g,
+      source, /\bclass\s*=\s*["'\x60]([^"'\x60]*)["'\x60]/g,
       (match) => match[1].split(/\s+/).filter(Boolean).map((value) => ({ value, file, kind: "class attribute" })),
     ));
     references.push(...collectMatches(
-      source, /\bclassName\s*=\s*["'`]([^"'`]*)["'`]/g,
+      source, /\bclassName\s*=\s*["'\x60]([^"'\x60]*)["'\x60]/g,
       (match) => match[1].split(/\s+/).filter(Boolean).map((value) => ({ value, file, kind: "className assignment" })),
     ));
     references.push(...collectMatches(
-      source, /classList\.(?:add|remove|toggle|contains)\(\s*["'`]([^"'`]*)["'`]/g,
+      source, /classList\.(?:add|remove|toggle|contains)\(\s*["'\x60]([^"'\x60]*)["'\x60]/g,
       (match) => [{ value: match[1], file, kind: "classList token" }],
     ));
     references.push(...collectMatches(
-      source, /querySelector(?:All)?\(\s*["'`]([^"'`]*)["'`]/g,
+      source, /querySelector(?:All)?\(\s*["'\x60]([^"'\x60]*)["'\x60]/g,
       (match) => [...match[1].matchAll(/\.([A-Za-z_-][A-Za-z0-9_-]*)/g)]
         .map((item) => ({ value: item[1], file, kind: "DOM selector" })),
     ));
@@ -64,8 +68,8 @@ test("all web DOM class names are valid CSS tokens and match declared selectors"
 
   for (const reference of references) {
     assert.match(reference.value, classTokenPattern,
-      `Invalid class token "${reference.value}" in ${reference.file} (${reference.kind})`);
+      "Invalid class token \"" + reference.value + "\" in " + reference.file + " (" + reference.kind + ")");
     assert.ok(cssClasses.has(reference.value),
-      `DOM class "${reference.value}" has no matching CSS selector in ${reference.file}`);
+      "DOM class \"" + reference.value + "\" has no matching CSS selector in " + reference.file);
   }
 });
