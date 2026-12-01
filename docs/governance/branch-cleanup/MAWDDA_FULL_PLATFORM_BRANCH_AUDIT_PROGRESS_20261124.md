@@ -1,7 +1,7 @@
 # سجل التنفيذ الأولي — مطابقة الفروع مع Full Platform
 - التاريخ: 2026-11-24
-- المستودع: `productionhome2022-hash/mawda-platform`
-- الهدف: `codex/mawda-full-platform-implementation`
+- المستودع: `productionhome2022-hash/x-mood-platform`
+- الهدف: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - مرجع السياسة: [MAWDDA_FULL_PLATFORM_BRANCH_CONSOLIDATION_POLICY_20261124.md](MAWDDA_FULL_PLATFORM_BRANCH_CONSOLIDATION_POLICY_20261124.md)
 - هذا سجل جرد ومقارنة أولي، وليس إقراراً باكتمال المطابقة أو النقل.
 
@@ -25,22 +25,22 @@
 | codex/featured-ads-secure-lifecycle-20261118 | 199 | 912 | 58 |
 | codex/featured-ads-serving-foundation | 139 | 911 | 31 |
 | codex/governance-biometric-integration-2026-11-19 | 89 | 908 | 39 |
-| codex/mawda-recovery-integration-2026-11-21 | 288 | 11 | 300* |
-| codex/mawda-unified-constitution-vision-2026-11-19 | 142 | 819 | 64 |
-| codex/mawdda-biometric-proof-gate-2026-11-20 | 12 | 603 | 9 |
-| codex/mawdda-deep-governance-audit-2026-11-19 | 10 | 819 | 1 |
-| codex/mawdda-economy-selective-port-2026-11-19 | 10 | 735 | 9 |
-| codex/mawdda-group-call-capacity-2026-11-20-r2 | 5 | 601 | 4 |
-| codex/mawdda-group-call-capacity-2026-11-20 | 6 | 603 | 4 |
-| codex/mawdda-independent-verification-cycles-2026-11-20 | 12 | 601 | 9 |
-| codex/mawdda-independent-verification-cycles-dev-2026-11-20 | 11 | 679 | 9 |
-| codex/mawdda-retention-approval-ci-repair-2026-11-19 | 17 | 819 | 10 |
-| codex/mawdda-role-capacity-after-retention-2026-11-19 | 22 | 819 | 12 |
-| codex/mawdda-role-capacity-consolidation-2026-11-19 | 6 | 819 | 6 |
-| codex/mawdda-role-capacity-final-2026-11-19 | 40 | 819 | 16 |
-| codex/mawdda-step1-role-reconcile-2026-11-19 | 32 | 819 | 18 |
-| codex/mawdda-super-owner-biometric-state-machine-2026-11-20 | 6 | 600 | 4 |
-| codex/mawdda-unified-test-2026-11-18 | 311 | 911 | 77 |
+| codex/X-MOOD PLATFORM-recovery-integration-2026-11-21 | 288 | 11 | 300* |
+| codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19 | 142 | 819 | 64 |
+| codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20 | 12 | 603 | 9 |
+| codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19 | 10 | 819 | 1 |
+| codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19 | 10 | 735 | 9 |
+| codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2 | 5 | 601 | 4 |
+| codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20 | 6 | 603 | 4 |
+| codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20 | 12 | 601 | 9 |
+| codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20 | 11 | 679 | 9 |
+| codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19 | 17 | 819 | 10 |
+| codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19 | 22 | 819 | 12 |
+| codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19 | 6 | 819 | 6 |
+| codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19 | 40 | 819 | 16 |
+| codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19 | 32 | 819 | 18 |
+| codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20 | 6 | 600 | 4 |
+| codex/X-MOOD PLATFORM-unified-test-2026-11-18 | 311 | 911 | 77 |
 | codex/phase1-ci-coverage-role-store-2026-11-20 | 1 | 644 | 1 |
 | codex/phase1-direct-call-transaction-revalidation-2026-11-20 | 5 | 628 | 3 |
 | codex/phase1-featured-ad-geography-all-arab-2026-11-20 | 2 | 621 | 2 |
@@ -57,10 +57,10 @@
 ## 3. نتائج فحص الملفات الأولي — مرشحات متابعة
 
 ### أ. فرع الاسترداد
-`codex/mawda-recovery-integration-2026-11-21` يتضمن مجموعة كبيرة من إضافات الوثائق والسجلات والأرشيف، إضافة إلى تعديلات على:
+`codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` يتضمن مجموعة كبيرة من إضافات الوثائق والسجلات والأرشيف، إضافة إلى تعديلات على:
 - `.github/workflows/economic-phase-verification.yml`
 - `.github/workflows/economy-regression.yml`
-- `.github/workflows/mawdda-test-center.yml`
+- `.github/workflows/X-MOOD PLATFORM-test-center.yml`
 - `.github/workflows/validate.yml`
 - سياسة عرض الإعلان والاقتصاد وملف القرارات المعتمدة.
 - أرشيف واسع لوثائق الحوكمة والعقود والتنفيذ والتدقيق، وملفات أدلة/patches وتقارير سابقة.
@@ -68,7 +68,7 @@
 **التصنيف الحالي:** أولوية فحص مرتفعة؛ لا نقل جماعي ولا حذف. يجب فرز الوثائق بحسب كونها مرجعية حالية أو تاريخية/مكررة أو سجلات إثبات، ومقارنة كل ملف بنظيره في Full Platform. لا يُنقل أرشيف الأدلة الضخم تلقائياً دون التأكد من سياسة الاحتفاظ والتنظيم داخل شجرة المنصة.
 
 ### ب. فرع الاقتصاد الانتقائي
-`codex/mawdda-economy-selective-port-2026-11-19` يغيّر `functions/src/index.ts` و`functions/package.json` و`lib/screens/shop_screen.dart`، ويضيف:
+`codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` يغيّر `functions/src/index.ts` و`functions/package.json` و`lib/screens/shop_screen.dart`، ويضيف:
 - `functions/src/store-gifting.ts`
 - `functions/test/store-gifting.test.js`
 - `functions/test/integration/store-gifting.integration.test.js`
@@ -77,7 +77,7 @@
 **التصنيف الحالي:** مرشح تقني عالي الأهمية للمراجعة الدقيقة؛ لا يُفترض أنه غير موجود أو صالح للنقل قبل مقارنة التنفيذ الحالي والاختبارات على فرع الهدف.
 
 ### ج. فرع تدقيق الحوكمة
-`codex/mawdda-deep-governance-audit-2026-11-19` يضيف ملف تدقيق واحداً: `docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md`.
+`codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` يضيف ملف تدقيق واحداً: `docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md`.
 
 **التصنيف الحالي:** وثيقة فريدة ظاهرياً؛ يلزم فحص محتواها ومقارنة ادعاءاتها بالكود والقرارات الأحدث قبل حفظها في مسار الحوكمة داخل Full Platform.
 
@@ -109,7 +109,7 @@
 
 ## 6. مراجعة محتوى أولية — الاقتصاد/هدايا المتجر
 
-تمت مقارنة الملفات الأربعة المتأثرة في `codex/mawdda-economy-selective-port-2026-11-19` مباشرة مع نظائرها في Full Platform:
+تمت مقارنة الملفات الأربعة المتأثرة في `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` مباشرة مع نظائرها في Full Platform:
 
 | الملف | نتيجة المطابقة |
 |---|---|

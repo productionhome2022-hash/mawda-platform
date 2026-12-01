@@ -1,4 +1,4 @@
-Branch: codex/mawdda-room-events
+Branch: codex/X-MOOD PLATFORM-room-events
 Commit: b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615
 
 .firebaserc

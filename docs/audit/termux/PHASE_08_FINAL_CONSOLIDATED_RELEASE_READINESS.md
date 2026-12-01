@@ -1,10 +1,10 @@
 # PHASE_08_FINAL_CONSOLIDATED_RELEASE_READINESS
 
-- Assignment ID: MAWDDA-EXEC-GEMINI-TERMUX-2026-11-29
+- Assignment ID: X-MOOD PLATFORM-EXEC-GEMINI-TERMUX-2026-11-29
 - Phase: 08 (Final Consolidated Audit & Readiness Summary Across Phases 00-07)
 - Generated UTC: 2026-11-28T23:18:38Z
-- Primary Repo: productionhome2022-hash/mawda-platform (branch: codex/mawda-full-platform-implementation, HEAD: f63dfd0fab4f59cacb3927f8580015364bc69418)
-- Lab Repo: productionhome2022-hash/mawdda-5000-simulation-lab (branch: codex/mawda-full-platform-implementation, HEAD: 0896e5fa74fd0dd11111de584dc9b1f3e07b4bf8)
+- Primary Repo: productionhome2022-hash/x-mood-platform (branch: codex/X-MOOD PLATFORM-full-platform-implementation, HEAD: f63dfd0fab4f59cacb3927f8580015364bc69418)
+- Lab Repo: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab (branch: codex/X-MOOD PLATFORM-full-platform-implementation, HEAD: 0896e5fa74fd0dd11111de584dc9b1f3e07b4bf8)
 - Production Touch: NONE
 - Main Branch Merge: NONE
 - Lab Execution: NONE (mirroring reports only; no lab workflows or 5000-persona engine run)
@@ -24,5 +24,5 @@
 
 ## 2. Release Readiness Gate
 
-- Branch remains `codex/mawda-full-platform-implementation` (not merged to `main`), with zero production access and zero lab simulation execution.
+- Branch remains `codex/X-MOOD PLATFORM-full-platform-implementation` (not merged to `main`), with zero production access and zero lab simulation execution.
 - Remaining confirmed items (`OPEN_CONFIRMED` / `FIXED_PENDING_VERIFICATION`) require server/callable billing consolidation, emulator test execution, and dependency/CI remediation before release sign-off.

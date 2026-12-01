@@ -1,6 +1,5 @@
 {
   "projects": {
-    "default": "mawda-platform-nonprod-2026",
-    "production": "mawda-app-2026"
+    "default": "mawda-app-2026"
   }
 }

@@ -8,7 +8,7 @@ MERGE BASE: c759083e04ffd98616691c2e736207095aaf2dbc
 490	199
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 A	docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md
 A	docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md
 M	docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
@@ -68,7 +68,7 @@ M	scanner/test/security.test.js
 M	test/featured_ads_screen_test.dart
 
 === CHANGE SUMMARY ===
- .github/workflows/mawdda-domain-regression.yml     |  19 +-
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |  19 +-
  docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md     |  35 +
  ..._ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md | 130 +++
  docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md        |  12 +

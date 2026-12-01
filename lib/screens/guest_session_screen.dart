@@ -173,7 +173,7 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
   Widget _upgradeCard() => Card(child: Padding(
     padding: const EdgeInsets.all(16),
     child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      Text('الانضمام إلى عضوية مودة', style: Theme.of(context).textTheme.titleLarge),
+      Text('الانضمام إلى عضوية X-MOOD PLATFORM', style: Theme.of(context).textTheme.titleLarge),
       const SizedBox(height: 8),
       const Text('عند اختيار العضوية تبدأ خطوات التسجيل المعتادة، بما فيها بيانات العضو والعمر والتحقق والملف الشخصي. لا نضيف عمراً إلى سجل الزائر.'),
       const SizedBox(height: 12),
@@ -192,7 +192,7 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
     final active = _status['active'] == true;
     final hasProfile = _status['hasProfile'] == true;
     return Scaffold(
-      appBar: AppBar(title: const Text('بوابة زائر مودة'),
+      appBar: AppBar(title: const Text('بوابة زائر X-MOOD PLATFORM'),
         actions: [IconButton(onPressed: _loading ? null : _loadStatus, icon: const Icon(Icons.refresh))]),
       body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
         padding: const EdgeInsets.all(16),
@@ -209,7 +209,7 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
           if (hasProfile && active) ...[
             Card(child: ListTile(
               leading: const Icon(Icons.timer_outlined), title: Text(_expiryText()),
-              subtitle: Text('مرحباً ${(_status['profile'] as Map?)?['username'] ?? 'بزائر مودة'}'),
+              subtitle: Text('مرحباً ${(_status['profile'] as Map?)?['username'] ?? 'بزائر X-MOOD PLATFORM'}'),
               trailing: IconButton(onPressed: _busy ? null : _endSession, icon: const Icon(Icons.logout)),
             )),
             Text('الغرف العامة المتاحة للزوار', style: Theme.of(context).textTheme.titleLarge),

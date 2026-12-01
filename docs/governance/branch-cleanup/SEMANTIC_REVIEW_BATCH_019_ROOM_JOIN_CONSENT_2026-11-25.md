@@ -1,7 +1,7 @@
 # Semantic review batch 019 — room-call join requests and separate billing consent, candidates 229–240
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Full Platform source snapshot inspected: 323fd8463f24cce6d4de551c7fc6655cacb28c4a
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates at zero-based indexes 228–239 (candidate numbers 229–240).

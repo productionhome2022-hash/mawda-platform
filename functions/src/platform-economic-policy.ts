@@ -1,5 +1,5 @@
 /**
- * Mawdda's initial economic planning envelope.
+ * X-MOOD PLATFORM's initial economic planning envelope.
  *
  * These are approved planning thresholds for a 1,000-MAU baseline.
  * They are NOT a live billing meter, a Google Cloud spend cap, or a hard

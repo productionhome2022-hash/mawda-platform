@@ -1,8 +1,8 @@
-# Mawdda — Owner Execution Authorization
-- Record ID: `MAWDDA-OWNER-EXECUTION-AUTHORIZATION-2026-11-30`
+# X-MOOD PLATFORM — Owner Execution Authorization
+- Record ID: `X-MOOD PLATFORM-OWNER-EXECUTION-AUTHORIZATION-2026-11-30`
 - Date: 2026-11-30
-- Repository: `productionhome2022-hash/mawda-platform`
-- Authorized branch: `codex/mawda-full-platform-implementation`
+- Repository: `productionhome2022-hash/x-mood-platform`
+- Authorized branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Status: OWNER-CONFIRMED
 
 ## 1. Owner-confirmed decisions
@@ -10,7 +10,7 @@
 The owner explicitly confirmed on 2026-11-30:
 
 1. Retention policy: no approval or consent from the sender, recipient, or both participants is required to apply the approved retention mode.
-2. Execution scope: close all eligible software and technical workstreams across the integrated Mawdda platform, rather than limiting work to one feature or subsystem.
+2. Execution scope: close all eligible software and technical workstreams across the integrated X-MOOD PLATFORM, rather than limiting work to one feature or subsystem.
 3. Execution location: development branch only.
 
 ## 2. Governing retention interpretation
@@ -39,14 +39,14 @@ This authorization does NOT permit:
 - enabling Blaze, billing, paid services, or paid resources;
 - enabling or running any live destructive retention/deletion worker;
 - changing live retention, backup, bucket, or cloud infrastructure settings;
-- changing Firebase iOS registration, App ID, Bundle ID `com.mawdda.platform.app`, signing identity, or secrets;
+- changing Firebase iOS registration, App ID, Bundle ID `com.X-MOOD PLATFORM.platform.app`, signing identity, or secrets;
 - running or modifying the 5,000-persona simulation engine or its tests/workflows.
 
 The Firebase production project remains `mawda-app-2026` (`697303475139`). No secret, credential, signing key, or access token may be exposed or committed.
 
 ## 5. Execution and acceptance rules
 
-- All source and documentation commits remain on `codex/mawda-full-platform-implementation`.
+- All source and documentation commits remain on `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - Use internal GitHub/CI and emulator checks only where their execution is known to be isolated from production and the simulation lab.
 - Retention workers must remain disabled; policy implementation may be tested using isolated emulators and safe test fixtures only.
 - Do not claim final closure while any required compile, unit, integration, rules, dependency, security, cross-feature, or operational acceptance gate remains unverified.

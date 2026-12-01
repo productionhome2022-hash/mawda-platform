@@ -1,5 +1,5 @@
 variable "project_id" {
-  description = "GCP project hosting the Mawdda audit archive."
+  description = "GCP project hosting the X-MOOD PLATFORM audit archive."
   type        = string
 }
 

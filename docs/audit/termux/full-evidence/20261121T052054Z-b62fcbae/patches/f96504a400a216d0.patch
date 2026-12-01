@@ -7,7 +7,7 @@ index 1fcad778..36fb7d83 100644
  
  **Status:** approved requirements; implementation and acceptance remain open  
  **Applies to:** Phase 1 communication/economy and Phase 2 secure message delivery  
- **Authority:** owner-approved Mawda product decisions
+ **Authority:** owner-approved X-MOOD PLATFORM product decisions
  
  ## 1. Owner-originated live-stream links
  
@@ -61,7 +61,7 @@ index 1fcad778..36fb7d83 100644
  
  The owner can configure channel availability and package availability independently. If automated checkout is unavailable or disabled, the UI must not show a dead payment button; it offers the manual owner-contact route instead. A member's custom quantity request is always manually negotiated unless the owner approves a separate future product amendment.
  
- Before enabling any automated provider, require owner-supplied provider/contract details, secure secret provisioning, webhook signature and replay tests, refund/chargeback handling, reconciliation, fraud/risk controls, tax and legal review, and explicit owner activation. Never store card or bank login credentials in Mawda. Never issue coins from an unverified client event.
+ Before enabling any automated provider, require owner-supplied provider/contract details, secure secret provisioning, webhook signature and replay tests, refund/chargeback handling, reconciliation, fraud/risk controls, tax and legal review, and explicit owner activation. Never store card or bank login credentials in X-MOOD PLATFORM. Never issue coins from an unverified client event.
  
  
  
@@ -103,7 +103,7 @@ index 1fcad778..36fb7d83 100644
 +
 +## 8. Official development branch follow-up — 2026-11-18
 +
-+The separate port branch `codex/economy-official-port-2026-11-18` is based on `codex/mawda-full-platform-implementation`, not the unified test branch. The following source changes have been ported independently against that branch's current code:
++The separate port branch `codex/economy-official-port-2026-11-18` is based on `codex/X-MOOD PLATFORM-full-platform-implementation`, not the unified test branch. The following source changes have been ported independently against that branch's current code:
 +
 +- Coin purchase requests snapshot the manual channel and policy version; the manual path is not disabled solely because a future automated path may be enabled independently.
 +- Owner instruction issuance is version-checked and terms are immutable after first issuance.
@@ -562,7 +562,7 @@ index f996aee7..338fa438 100644
        const data = room.data();
        return {
          roomId: room.id,
-         name: data.name ?? "غرفة مودة",
+         name: data.name ?? "غرفة X-MOOD PLATFORM",
          kind: "public",
          audience: data.audience ?? "unknown",
          memberCount: data.memberCount ?? 0,
@@ -783,7 +783,7 @@ index f996aee7..338fa438 100644
    requestId: string,
    reason: string,
  ): Promise<Record<string, unknown>> {
-   const grantId = createHash("sha256").update(`mawdda-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
+   const grantId = createHash("sha256").update(`X-MOOD PLATFORM-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
    const memberRef = db.collection("users").doc(targetUid);
    const itemRef = db.collection("storeCatalog").doc(itemId);
    const entitlementRef = memberRef.collection("entitlements").doc(itemId);
@@ -1471,13 +1471,13 @@ index f996aee7..338fa438 100644
            "\nالسعر: " + (input.agreedPriceMinor / 100).toFixed(2) + " EUR" +
            "\nالتعليمات: " + input.instructions,
          type: "text", isPlatformOwnerMessage: true,
-         senderLabel: "إدارة منصة مودة", adminMessageType: "coin_purchase_payment_instructions",
+         senderLabel: "إدارة منصة X-MOOD PLATFORM", adminMessageType: "coin_purchase_payment_instructions",
          createdAt: now,
        });
      }
      transaction.set(notificationRef, {
        notificationId, type: "coin_purchase_payment_instructions", senderUid: actorUid,
-       chatId, messageId, title: "تعليمات دفع من مالك مودة",
+       chatId, messageId, title: "تعليمات دفع من مالك X-MOOD PLATFORM",
        body: "أرسل مالك المنصة تعليمات الدفع لطلب الكوينز. افتح المحادثة للاطلاع عليها.",
        isRead: false, createdAt: now,
      });
@@ -1499,7 +1499,7 @@ index f996aee7..338fa438 100644
        chatId, messageId, instructionsVersion: nextVersion, createdAt: now,
      });
    });
-   await sendPushToMember(requesterUid, "تعليمات دفع من مالك مودة",
+   await sendPushToMember(requesterUid, "تعليمات دفع من مالك X-MOOD PLATFORM",
      "أرسل مالك المنصة تعليمات الدفع لطلب الكوينز. افتح المحادثة للاطلاع عليها.",
      { type: "coin_purchase_payment_instructions", chatId, messageId });
    return { requestId: input.requestId, status: "payment_instructions_sent", chatId, messageId };
@@ -1894,7 +1894,7 @@ index 82ecc3e2..93bb6f43 100644
    } },
  });
  const makeGrantId = (requestId, uid) =>
-   createHash("sha256").update(`mawdda-owner-grant-v1:${requestId}:${uid}`).digest("hex");
+   createHash("sha256").update(`X-MOOD PLATFORM-owner-grant-v1:${requestId}:${uid}`).digest("hex");
  
  test("owner free grant is MFA-gated, audited, coin-neutral, idempotent and repeatable", async () => {
    assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
@@ -2959,7 +2959,7 @@ index 321b28ab..56f103c4 100644
      body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
        padding: const EdgeInsets.all(16), children: [
          const Card(child: Padding(padding: EdgeInsets.all(14), child: Text(
-           'تُنفذ الطلبات بالتواصل المباشر مع مالك مودة. لا يتم إصدار أي كوينز عند تقديم الطلب أو إرسال التعليمات؛ يضيفها الخادم فقط بعد تحقق المالك من وصول الدفعة الخارجية.',
+           'تُنفذ الطلبات بالتواصل المباشر مع مالك X-MOOD PLATFORM. لا يتم إصدار أي كوينز عند تقديم الطلب أو إرسال التعليمات؛ يضيفها الخادم فقط بعد تحقق المالك من وصول الدفعة الخارجية.',
          ))),
          if (_error != null) Text(_error!, style: TextStyle(color: Theme.of(context).colorScheme.error)),
          Text('الباقات المتاحة', style: Theme.of(context).textTheme.titleLarge),
@@ -3013,7 +3013,7 @@ index 321b28ab..56f103c4 100644
                      builder: (_) => DirectChatScreen(
                        chatId: item['chatId'] as String,
                        currentUserId: FirebaseAuth.instance.currentUser!.uid,
-                       peerName: 'إدارة منصة مودة',
+                       peerName: 'إدارة منصة X-MOOD PLATFORM',
                      ),
                    )),
                    icon: const Icon(Icons.chat_outlined),
@@ -3183,7 +3183,7 @@ index 5de33c59..2b271c05 100644
      body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
        padding: const EdgeInsets.all(16), children: [
          const Card(child: Padding(padding: EdgeInsets.all(12), child: Text(
-           'المسار يدوي فقط. لا تستخدم الاعتماد إلا بعد فحص وصول الدفعة خارج مودة. كل اعتماد يضيف الكوينز وسجل المحفظة وسجل التدقيق في معاملة خادمية واحدة.',
+           'المسار يدوي فقط. لا تستخدم الاعتماد إلا بعد فحص وصول الدفعة خارج X-MOOD PLATFORM. كل اعتماد يضيف الكوينز وسجل المحفظة وسجل التدقيق في معاملة خادمية واحدة.',
          ))),
          if (_error != null) Text(_error!, style: TextStyle(color: Theme.of(context).colorScheme.error)),
          if (_requests.isEmpty) const Text('لا توجد طلبات شراء حالياً.'),

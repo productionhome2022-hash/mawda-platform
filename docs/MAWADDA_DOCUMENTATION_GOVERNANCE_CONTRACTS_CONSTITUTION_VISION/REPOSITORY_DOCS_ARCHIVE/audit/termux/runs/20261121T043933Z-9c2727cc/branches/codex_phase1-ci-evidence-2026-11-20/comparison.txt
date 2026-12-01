@@ -1,6 +1,6 @@
 Branch: codex/phase1-ci-evidence-2026-11-20
 Branch SHA: 6ad595cf10964ab54a39f3b0629efd5f8ef6e043
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---

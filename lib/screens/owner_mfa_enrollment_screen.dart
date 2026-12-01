@@ -48,7 +48,7 @@ class _OwnerMfaEnrollmentScreenState extends State<OwnerMfaEnrollmentScreen> {
       final secret = await TotpMultiFactorGenerator.generateSecret(session);
       final qrUrl = await secret.generateQrCodeUrl(
         accountName: email,
-        issuer: 'Mawdda Platform 2026',
+        issuer: 'X-MOOD PLATFORM 2026',
       );
       if (!mounted) return;
       setState(() {
@@ -86,7 +86,7 @@ class _OwnerMfaEnrollmentScreenState extends State<OwnerMfaEnrollmentScreen> {
       );
       await user.multiFactor.enroll(
         assertion,
-        displayName: 'Mawdda Owner Authenticator',
+        displayName: 'X-MOOD PLATFORM Owner Authenticator',
       );
       if (!mounted) return;
       await showDialog<void>(
@@ -140,7 +140,7 @@ class _OwnerMfaEnrollmentScreenState extends State<OwnerMfaEnrollmentScreen> {
               const Icon(Icons.admin_panel_settings_outlined, size: 64),
               const SizedBox(height: 16),
               const Text(
-                'يجب حماية حساب المالك بعامل ثانٍ قبل فتح أدوات Super Admin. نستخدم TOTP عبر تطبيق مصادقة؛ لا نرسل سر المصادقة إلى قاعدة بيانات مودة.',
+                'يجب حماية حساب المالك بعامل ثانٍ قبل فتح أدوات Super Admin. نستخدم TOTP عبر تطبيق مصادقة؛ لا نرسل سر المصادقة إلى قاعدة بيانات X-MOOD PLATFORM.',
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 20),

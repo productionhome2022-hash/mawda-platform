@@ -1,6 +1,6 @@
-Branch: codex/mawdda-room-audio-duration-enforcement
+Branch: codex/X-MOOD PLATFORM-room-audio-duration-enforcement
 Branch SHA: dc1c1a43f6c8b4cfb198544ad21975612f89ca83
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -42,7 +42,7 @@ M	scanner/test/security.test.js
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-dc1c1a43 (origin/codex/mawdda-room-audio-duration-enforcement) test(scanner): lock direct and room audio duration limits
+dc1c1a43 (origin/codex/X-MOOD PLATFORM-room-audio-duration-enforcement) test(scanner): lock direct and room audio duration limits
 22998d7c fix(scanner): enforce 120-second direct audio ceiling
 3b3f6523 test(scanner): provide trusted media purpose to processor fixtures
 184473dc test: include trusted media purpose in scanner verdict fixtures

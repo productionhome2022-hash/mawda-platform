@@ -2,8 +2,8 @@
 
 - **Date:** 2026-11-28
 - **Audit Status:** `AUDITED_GAPS_IDENTIFIED_NO_RULE_WEAKENING`
-- **Platform Repository:** `productionhome2022-hash/mawda-platform`
-- **Target Branch:** `codex/mawda-full-platform-implementation`
+- **Platform Repository:** `productionhome2022-hash/x-mood-platform`
+- **Target Branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 ## 1. Rules Posture & Existing Rule Tests
 - **`storage.rules`:** Default-deny (`allow read, write: if false`) across `/b/{bucket}/o/{allPaths=**}`; verified by `functions/test/rules/storage.rules.test.js` for signed-in and anonymous clients.

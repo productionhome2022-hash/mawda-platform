@@ -1,7 +1,7 @@
 # Semantic review batch 011 — profile-scoped gifting and recipient validation, candidates 133–144
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Full Platform HEAD inspected: ee0f9b6fb02bdb2677f48b71236f8506c6961167
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates at zero-based indexes 132–143 (candidate numbers 133–144).

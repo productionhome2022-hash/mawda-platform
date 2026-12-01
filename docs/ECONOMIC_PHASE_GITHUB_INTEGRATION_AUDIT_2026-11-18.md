@@ -1,9 +1,9 @@
 # Economic phase — GitHub integration audit
 Date: 2026-11-18
-Repository: `productionhome2022-hash/mawda-platform`
+Repository: `productionhome2022-hash/x-mood-platform`
 Working branch: `codex/economic-phase-completion-2026-11-18`
 Working PR: #31 (Draft)
-Baseline development branch: `codex/mawda-full-platform-implementation`
+Baseline development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 Baseline SHA at branch creation: `7fd1c6cd9b3810047bb0d87f1b6dd5d0dc8b4dd1`
 
 ## Scope and safety
@@ -13,9 +13,9 @@ This audit is based on GitHub repository contents, refs, PR metadata, commit com
 
 | PR | Head branch | Base branch | Comparison against official development | Decision |
 |---|---|---|---:|---|
-| #22 | `codex/economic-phase1-closeout-2026-11-18` | `codex/mawdda-unified-test-2026-11-18` | 124 commits ahead of official development; 34 changed files | Do not merge wholesale. Select compatible, independently reviewed files/hunks only. |
-| #28 | `codex/economy-recovery-2026-11-18` | `codex/mawdda-unified-test-2026-11-18` | 618 commits ahead of official development; 53 changed files | Do not merge wholesale. It contains broad overlapping changes to Functions, Flutter, scanner, dependencies and workflow files; requires selective port and conflict review. |
-| #30 | `codex/economy-official-port-2026-11-18` | `codex/mawda-full-platform-implementation` | 20 commits ahead of official development; 9 changed files | Correctly targets the official development line. Keep as a separate reviewed draft until its wallet/payment changes are integrated in a controlled sequence. |
+| #22 | `codex/economic-phase1-closeout-2026-11-18` | `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | 124 commits ahead of official development; 34 changed files | Do not merge wholesale. Select compatible, independently reviewed files/hunks only. |
+| #28 | `codex/economy-recovery-2026-11-18` | `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | 618 commits ahead of official development; 53 changed files | Do not merge wholesale. It contains broad overlapping changes to Functions, Flutter, scanner, dependencies and workflow files; requires selective port and conflict review. |
+| #30 | `codex/economy-official-port-2026-11-18` | `codex/X-MOOD PLATFORM-full-platform-implementation` | 20 commits ahead of official development; 9 changed files | Correctly targets the official development line. Keep as a separate reviewed draft until its wallet/payment changes are integrated in a controlled sequence. |
 
 The three PRs share the official development baseline SHA shown above, but PR #22 and #28 target a different integration branch. Their PR mergeability flags are not proof that they are safe to merge into the official development branch. In particular, #28's 618-commit ancestry makes a wholesale merge inappropriate for this closeout.
 

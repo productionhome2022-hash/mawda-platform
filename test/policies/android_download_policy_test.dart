@@ -2,12 +2,12 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mawda_app/policies/android_download_policy.dart';
 
 void main() {
-  const allowed = 'mawdda.example,downloads.mawdda.example';
+  const allowed = 'X-MOOD PLATFORM.example,downloads.X-MOOD PLATFORM.example';
 
   test('accepts the official website host', () {
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://mawdda.example/downloads/mawdda.apk',
+        'https://X-MOOD PLATFORM.example/downloads/X-MOOD PLATFORM.apk',
         allowed,
       ),
       isTrue,
@@ -17,7 +17,7 @@ void main() {
   test('accepts an explicitly approved alternative distribution host', () {
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://downloads.mawdda.example/releases/mawdda.apk',
+        'https://downloads.X-MOOD PLATFORM.example/releases/X-MOOD PLATFORM.apk',
         allowed,
       ),
       isTrue,
@@ -27,7 +27,7 @@ void main() {
   test('rejects hosts that are not explicitly allow-listed', () {
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://unapproved.example/mawdda.apk',
+        'https://unapproved.example/X-MOOD PLATFORM.apk',
         allowed,
       ),
       isFalse,
@@ -36,12 +36,12 @@ void main() {
 
   test('rejects non-HTTPS and credential-bearing URLs', () {
     expect(
-      isApprovedAndroidDownloadUrl('http://mawdda.example/app.apk', allowed),
+      isApprovedAndroidDownloadUrl('http://X-MOOD PLATFORM.example/app.apk', allowed),
       isFalse,
     );
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://user:password@mawdda.example/app.apk',
+        'https://user:password@X-MOOD PLATFORM.example/app.apk',
         allowed,
       ),
       isFalse,
@@ -51,15 +51,15 @@ void main() {
   test('rejects non-standard ports and wildcard host entries', () {
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://mawdda.example:8443/app.apk',
+        'https://X-MOOD PLATFORM.example:8443/app.apk',
         allowed,
       ),
       isFalse,
     );
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://cdn.mawdda.example/app.apk',
-        '*.mawdda.example',
+        'https://cdn.X-MOOD PLATFORM.example/app.apk',
+        '*.X-MOOD PLATFORM.example',
       ),
       isFalse,
     );

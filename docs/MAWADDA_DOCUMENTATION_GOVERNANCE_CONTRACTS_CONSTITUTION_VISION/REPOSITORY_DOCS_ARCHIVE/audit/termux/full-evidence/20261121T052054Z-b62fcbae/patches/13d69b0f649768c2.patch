@@ -1,22 +1,22 @@
-diff --git a/.github/workflows/mawdda-domain-regression.yml b/.github/workflows/mawdda-domain-regression.yml
+diff --git a/.github/workflows/X-MOOD PLATFORM-domain-regression.yml b/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 index 643b25f5..7fcd2047 100644
---- a/.github/workflows/mawdda-domain-regression.yml
-+++ b/.github/workflows/mawdda-domain-regression.yml
+--- a/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
++++ b/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 @@ -1,66 +1,69 @@
- name: Mawdda domain regression
+ name: X-MOOD PLATFORM domain regression
  
  on:
    push:
      branches:
-       - codex/mawda-full-platform-implementation
+       - codex/X-MOOD PLATFORM-full-platform-implementation
        - codex/governance-biometric-integration-2026-11-19
-+      - codex/mawda-unified-constitution-vision-2026-11-19
++      - codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
  
  permissions:
    contents: read
  
  concurrency:
-   group: mawdda-domain-regression-${{ github.ref_name }}
+   group: X-MOOD PLATFORM-domain-regression-${{ github.ref_name }}
    cancel-in-progress: true
  
  jobs:
@@ -77,7 +77,7 @@ index 5b1ebc0a..456715e9 100644
 --- a/.github/workflows/validate.yml
 +++ b/.github/workflows/validate.yml
 @@ -1,90 +1,92 @@
- name: Validate Mawda
+ name: Validate X-MOOD PLATFORM
  
  on:
    # This workflow is new on the development branch and is not yet present on
@@ -85,15 +85,15 @@ index 5b1ebc0a..456715e9 100644
    # every development-branch push directly; keep manual dispatch available.
    push:
      branches:
-       - codex/mawda-full-platform-implementation
+       - codex/X-MOOD PLATFORM-full-platform-implementation
        - codex/governance-biometric-integration-2026-11-19
-+      - codex/mawda-unified-constitution-vision-2026-11-19
-+      - codex/mawda-unified-constitution-vision-2026-11-19
++      - codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
++      - codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
    workflow_dispatch:
  
  concurrency:
    # Keep only the newest validation for the development branch.
-   group: mawda-validation-${{ github.ref_name }}
+   group: X-MOOD PLATFORM-validation-${{ github.ref_name }}
    cancel-in-progress: true
  
  permissions:
@@ -117,7 +117,7 @@ index 5b1ebc0a..456715e9 100644
        - name: Upload resolved dependency lockfile for review
          uses: actions/upload-artifact@v7.0.2
          with:
-           name: mawda-pubspec-lock-${{ github.sha }}
+           name: X-MOOD PLATFORM-pubspec-lock-${{ github.sha }}
            path: pubspec.lock
            if-no-files-found: error
            retention-days: 7
@@ -136,13 +136,13 @@ index 5b1ebc0a..456715e9 100644
            node <<'NODE'
            const fs = require('node:fs');
            const manifest = JSON.parse(fs.readFileSync('web/manifest.json', 'utf8'));
-           if (manifest.name !== 'Mawdda Platform 2026' || manifest.display !== 'standalone' || !manifest.icons?.length) {
+           if (manifest.name !== 'X-MOOD PLATFORM 2026' || manifest.display !== 'standalone' || !manifest.icons?.length) {
              throw new Error('PWA manifest identity, standalone display, or icons are invalid');
            }
            for (const file of [
-             'web/mawdda-app-icon.svg',
-             'web/icons/mawdda-192.svg',
-             'web/icons/mawdda-512.svg',
+             'web/X-MOOD PLATFORM-app-icon.svg',
+             'web/icons/X-MOOD PLATFORM-192.svg',
+             'web/icons/X-MOOD PLATFORM-512.svg',
              'web/install-prompt.js',
              'web/firebase-messaging-sw.js',
            ]) {
@@ -165,7 +165,7 @@ index 5b1ebc0a..456715e9 100644
          if: ${{ always() && steps.build_web.outcome == 'success' }}
          uses: actions/upload-artifact@v7.0.2
          with:
-           name: mawda-web-build-${{ github.sha }}
+           name: X-MOOD PLATFORM-web-build-${{ github.sha }}
            path: build/web/
            if-no-files-found: error
            retention-days: 7
@@ -173,7 +173,7 @@ index 5b1ebc0a..456715e9 100644
          if: ${{ always() && steps.build_production_web.outcome == 'success' }}
          uses: actions/upload-artifact@v7.0.2
          with:
-           name: mawda-web-production-candidate-${{ github.sha }}
+           name: X-MOOD PLATFORM-web-production-candidate-${{ github.sha }}
            path: build/web/
            if-no-files-found: error
            retention-days: 7
@@ -205,7 +205,7 @@ index 5b1ebc0a..456715e9 100644
        - name: Upload compiled Cloud Functions artifact
          uses: actions/upload-artifact@v7.0.2
          with:
-           name: mawda-cloud-functions-${{ github.sha }}
+           name: X-MOOD PLATFORM-cloud-functions-${{ github.sha }}
            path: functions/lib/
            if-no-files-found: error
            retention-days: 7
@@ -309,12 +309,12 @@ index 5b1ebc0a..456715e9 100644
            sh -n scanner/start.sh
            node --test scanner/test/security.test.js scanner/test/processors.test.js
        - name: Build isolated ClamAV scanner container
-         run: docker build --tag mawda-clamav-scanner:ci scanner
+         run: docker build --tag X-MOOD PLATFORM-clamav-scanner:ci scanner
        - name: Run real GIF, audio, video and PDF sanitization tests inside the scanner image
-         run: docker run --rm --entrypoint npm mawda-clamav-scanner:ci test
+         run: docker run --rm --entrypoint npm X-MOOD PLATFORM-clamav-scanner:ci test
        - name: Verify ClamAV detects the harmless EICAR test signature
          run: |
-           docker run --rm --entrypoint sh mawda-clamav-scanner:ci -c '
+           docker run --rm --entrypoint sh X-MOOD PLATFORM-clamav-scanner:ci -c '
              set -eu
              freshclam --stdout --log=/tmp/freshclam.log
              printf '%s' 'WDVPIVAlQEFQWzRcUFpYNTQoUF4pN0NDKTd9JEVJQ0FSLVNUQU5EQVJELUFOVElWSVJVUy1URVNULUZJTEUhJEgrSCo=' | base64 -d > /tmp/eicar.com
@@ -332,10 +332,10 @@ index 00000000..eb773483
 @@ -0,0 +1,58 @@
 +# Economic phase — GitHub integration audit
 +Date: 2026-11-18
-+Repository: `productionhome2022-hash/mawda-platform`
++Repository: `productionhome2022-hash/x-mood-platform`
 +Working branch: `codex/economic-phase-completion-2026-11-18`
 +Working PR: #31 (Draft)
-+Baseline development branch: `codex/mawda-full-platform-implementation`
++Baseline development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 +Baseline SHA at branch creation: `7fd1c6cd9b3810047bb0d87f1b6dd5d0dc8b4dd1`
 +
 +## Scope and safety
@@ -345,9 +345,9 @@ index 00000000..eb773483
 +
 +| PR | Head branch | Base branch | Comparison against official development | Decision |
 +|---|---|---|---:|---|
-+| #22 | `codex/economic-phase1-closeout-2026-11-18` | `codex/mawdda-unified-test-2026-11-18` | 124 commits ahead of official development; 34 changed files | Do not merge wholesale. Select compatible, independently reviewed files/hunks only. |
-+| #28 | `codex/economy-recovery-2026-11-18` | `codex/mawdda-unified-test-2026-11-18` | 618 commits ahead of official development; 53 changed files | Do not merge wholesale. It contains broad overlapping changes to Functions, Flutter, scanner, dependencies and workflow files; requires selective port and conflict review. |
-+| #30 | `codex/economy-official-port-2026-11-18` | `codex/mawda-full-platform-implementation` | 20 commits ahead of official development; 9 changed files | Correctly targets the official development line. Keep as a separate reviewed draft until its wallet/payment changes are integrated in a controlled sequence. |
++| #22 | `codex/economic-phase1-closeout-2026-11-18` | `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | 124 commits ahead of official development; 34 changed files | Do not merge wholesale. Select compatible, independently reviewed files/hunks only. |
++| #28 | `codex/economy-recovery-2026-11-18` | `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | 618 commits ahead of official development; 53 changed files | Do not merge wholesale. It contains broad overlapping changes to Functions, Flutter, scanner, dependencies and workflow files; requires selective port and conflict review. |
++| #30 | `codex/economy-official-port-2026-11-18` | `codex/X-MOOD PLATFORM-full-platform-implementation` | 20 commits ahead of official development; 9 changed files | Correctly targets the official development line. Keep as a separate reviewed draft until its wallet/payment changes are integrated in a controlled sequence. |
 +
 +The three PRs share the official development baseline SHA shown above, but PR #22 and #28 target a different integration branch. Their PR mergeability flags are not proof that they are safe to merge into the official development branch. In particular, #28's 618-commit ancestry makes a wholesale merge inappropriate for this closeout.
 +
@@ -470,7 +470,7 @@ index 79ce868d..d04ece35 100644
  
  ## CREATOR-001 — Fifth Media Workspace route: Creator Content & Influencer Proposals (16 November 2026)
  
- **Authority:** Explicit owner approval in the Mawdda HQ conversation on 16 November 2026. This is a binding product-scope decision, not evidence of implementation or legal clearance.
+ **Authority:** Explicit owner approval in the X-MOOD PLATFORM HQ conversation on 16 November 2026. This is a binding product-scope decision, not evidence of implementation or legal clearance.
  
  - Add a fifth peer-level Media Workspace destination named **Creator Content & Influencer Proposals** for influencers, YouTubers, public-page owners, video creators, photographers and advertising-content producers.
  - Creators may submit a public channel/account/post/portfolio URL, supported media uploaded through the secure media pipeline, or a written proposal with optional attachments. The platform/source name and a substantive proposal description are required.
@@ -515,12 +515,12 @@ index 79ce868d..d04ece35 100644
  | المعرّف | القرار المعتمد من المالك | حالة التنفيذ / بوابة القبول |
  |---|---|---|
  | LAUNCH-PAY-001 | المرحلة الأولى بلا بوابة دفع أو checkout أو تحصيل آلي؛ الاتفاق والدفع بالتواصل المباشر مع Super Owner فقط، والاعتماد اليدوي بعد تحقق خارجي موثق | مسار طلبات الشراء اليدوي موجود جزئياً؛ يلزم إثبات سجل التدقيق الكامل، حماية MFA، واختبارات عدم إصدار الكوينز قبل اعتماد المالك |
- | LAUNCH-APK-001 | موقع Mawdda قناة APK الأساسية والموصى بها، وليست حصرية؛ يجوز التوزيع عبر قنوات موثوقة إضافية بموافقة المالك | أضيفت سياسة exact-host لروابط HTTPS وقائمة مضيفين معتمدة؛ يلزم ضبط النطاق الأساسي والمرايا، بناء Release موقّع، اختبار الأجهزة والنشر العام |
- | LAUNCH-SIGN-001 | كل القنوات توزع التطبيق الرسمي نفسه وبهوية توقيع Mawdda المتوافقة؛ لا APK غير موقع أو Debug | workflow توقيع يدوي موجود لكنه لم يثبت تشغيله؛ النسخ الاحتياطية المشفرة والأسرار والبناء والتحقق الفعلي ما زالت بوابات مفتوحة |
+ | LAUNCH-APK-001 | موقع X-MOOD PLATFORM قناة APK الأساسية والموصى بها، وليست حصرية؛ يجوز التوزيع عبر قنوات موثوقة إضافية بموافقة المالك | أضيفت سياسة exact-host لروابط HTTPS وقائمة مضيفين معتمدة؛ يلزم ضبط النطاق الأساسي والمرايا، بناء Release موقّع، اختبار الأجهزة والنشر العام |
+ | LAUNCH-SIGN-001 | كل القنوات توزع التطبيق الرسمي نفسه وبهوية توقيع X-MOOD PLATFORM المتوافقة؛ لا APK غير موقع أو Debug | workflow توقيع يدوي موجود لكنه لم يثبت تشغيله؛ النسخ الاحتياطية المشفرة والأسرار والبناء والتحقق الفعلي ما زالت بوابات مفتوحة |
  | LAUNCH-PWA-001 | تثبيت نسخة الويب كتطبيق PWA في المرحلة الأولى على Android وSafari iOS ومتصفحات سطح المكتب المدعومة | manifest وإرشادات التثبيت موجودة؛ يلزم اختبار installability فعلي لكل متصفح/جهاز وتوثيق القيود |
  | LAUNCH-IOS-001 | تأجيل التطبيق الأصلي ومتجر Apple ورسوم العضوية؛ لا يُخلط Safari PWA مع تطبيق iOS أصلي | قرار موثق؛ التسجيل الأصلي والتوقيع والاختبارات والنشر مؤجلة |
  | LAUNCH-PLAY-001 | تأجيل Google Play ورسوم Play Console إلى ما بعد نجاح التجربة وموافقة المالك | قرار موثق؛ عند الانتقال يجب إعداد حزمة المتجر المناسبة (AAB عادة للتطبيقات الجديدة) واختبار توافق التوقيع والتحديث |
- | ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع Mawdda؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
+ | ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع X-MOOD PLATFORM؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
  | LAUNCH-CLOUD-001 | عدم تفعيل Blaze أو خدمات/اشتراكات مدفوعة أو إجراء نشر/تغيير إنتاجي دون موافقة منفصلة وتقدير تكلفة وأهلية | قرار موثق؛ لم يتم تفعيل فوترة أو نشر إنتاجي ضمن هذا التغيير |
  
  **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
@@ -573,7 +573,7 @@ index f32487e5..b5e3a917 100644
 --- a/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
 +++ b/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
 @@ -1,35 +1,35 @@
- # Mawdda Platform 2026 — Canonical Administrative Terminology
+ # X-MOOD PLATFORM 2026 — Canonical Administrative Terminology
  
  **Status:** Approved naming standard. This document governs display terminology; it does not itself grant permissions or authorize a role migration.
  
@@ -614,14 +614,14 @@ index 5ff9c427..40e0d121 100644
 --- a/docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
 +++ b/docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
 @@ -1,93 +1,108 @@
- # سجل العقود والحوكمة الموحد — MAWADDA 2026
+ # سجل العقود والحوكمة الموحد — X-MOOD PLATFORM 2026
  
 +**ملف المصالحة المرجعي:** [حصر المرجعيات ومصالحة الفروع 19 نوفمبر 2026](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) — يوضح مصادر الوثائق والعقود، وما نُقل من فرع الحوكمة، وما بقي في فروع مستقلة، ولا يغيّر حالة اعتماد أو تنفيذ أي بند.
 +
 +
  **التاريخ:** 19 نوفمبر 2026  
  **الحالة:** سجل تجميعي للمراجعة؛ لا يُنشئ عقداً موقعاً ولا تفويضاً جديداً ولا يعتمد الصياغة القانونية نهائياً.  
- **المرجع الأعلى:** [دستور مودة الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md).
+ **المرجع الأعلى:** [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md).
  
  ## 1. القاعدة الحاكمة
  
@@ -631,7 +631,7 @@ index 5ff9c427..40e0d121 100644
  
  | رقم | الوثيقة/النموذج | الاستخدام | حالة الاعتماد وحدودها |
  |---|---|---|---|
- | C-01 | اتفاقية عضوية صناع مودة | إطار عضوية/تعاون عام لصناع المحتوى | نموذج مستقل؛ لا يدمج وصف إنتاج عمل محدد في هذه الاتفاقية |
+ | C-01 | اتفاقية عضوية صناع X-MOOD PLATFORM | إطار عضوية/تعاون عام لصناع المحتوى | نموذج مستقل؛ لا يدمج وصف إنتاج عمل محدد في هذه الاتفاقية |
  | C-02 | اتفاقية تكليف مشرف إنتاج الفريق (قائد غرفة العمل) | تكليف تشغيلي لفريق/غرفة محددة | صلاحيات محدودة؛ فريق الإنتاج خمسة بمن فيهم المشرف |
  | C-03 | اتفاقية تكليف مشرف الإنتاج العام | الإشراف العام على الإنتاج | مستقلة عن Admin Media |
 -| C-04 | اتفاقية تكليف المشرف العام لقسم الإعلانات وصناعة المحتوى | إدارة المجال الإعلاني/Media Workspace | لا تمنح صلاحيات Super Owner |
@@ -649,7 +649,7 @@ index 5ff9c427..40e0d121 100644
  ## 3. القواعد المشتركة
  
  1. الطرف الأول هو الكيان القانوني للشركة كما يظهر في سجل بيانات الشركة المعتمد؛ لا تخترع رقم تسجيل أو عنواناً قانونياً أو بريداً أو هاتفاً.
- 2. يجب عرض شعار Production Home Company الصحيح، لا شعار منصة Mawdda. لا تصدر نسخة تحمل شعاراً غير موثق.
+ 2. يجب عرض شعار Production Home Company الصحيح، لا شعار منصة X-MOOD PLATFORM. لا تصدر نسخة تحمل شعاراً غير موثق.
  3. القناة الرقمية الحصرية لإنشاء وإرسال وتوقيع الاتفاقيات هي مركز العقود عبر الويب.
  4. يعرض النظام النص واللغة والإصدار وبصمة المحتوى قبل التوقيع؛ يسجل الطرف الموقع UID، النسخة/hash، اللغة، الوقت الخادمي، وسيلة التحقق، ومعرف حدث التوقيع.
  5. التوقيع المتبادل واعتماد الشركة شرطا تفعيل؛ توقيع المتعاون وحده لا ينشط العقد.
@@ -685,7 +685,7 @@ index 5ff9c427..40e0d121 100644
  
  ## 6. الأصول والعلامة
  
- شعار الشركة هو الأصل المطلوب لرأس العقود وخلفيات Media Workspace وWatch Ads. يظل شعار Mawdda مستقلاً. لا توجد موافقة على اختراع أو إعادة رسم أو استبدال الأصل. يجب حفظ الملف الأصلي في مستودع الأصول وتسجيل اسم الملف وبصمته وصيغته وحقوق استخدامه قبل إخراج عقود نهائية مصممة.
+ شعار الشركة هو الأصل المطلوب لرأس العقود وخلفيات Media Workspace وWatch Ads. يظل شعار X-MOOD PLATFORM مستقلاً. لا توجد موافقة على اختراع أو إعادة رسم أو استبدال الأصل. يجب حفظ الملف الأصلي في مستودع الأصول وتسجيل اسم الملف وبصمته وصيغته وحقوق استخدامه قبل إخراج عقود نهائية مصممة.
  
  ## 7. الجاهزية القانونية والتقنية
  
@@ -733,7 +733,7 @@ index 00000000..cf872bee
 +# مصفوفة مطابقة القرارات والعقود والحوكمة — 19 نوفمبر 2026
 +
 +**الحالة:** مراجعة ومصالحة مرجعية على فرع التجميع؛ لا تمثل اعتماداً قانونياً أو عقداً موقعاً أو إثبات تنفيذ.
-+**المرجع الأعلى:** دستور Mawdda الموحد + سجل القرارات المعتمدة + موافقة المالك الصريحة.
++**المرجع الأعلى:** دستور X-MOOD PLATFORM الموحد + سجل القرارات المعتمدة + موافقة المالك الصريحة.
 +**قاعدة أساسية:** العقد الموقع يحكم العلاقة المحددة وأطرافه ضمن القانون، ولا يغير دستور المنصة أو يمنح صلاحيات إدارية خارج نطاقه.
 +
 +## 1. ترتيب السلطة ومنع التعارض
@@ -752,7 +752,7 @@ index 00000000..cf872bee
 +
 +| المعرف | النموذج المرجعي | القرار/المواصفة الحاكمة | حدود الصلاحية والقبول |
 +|---|---|---|---|
-+| C-01 | اتفاقية عضوية صناع مودة | CREATOR-001 + سياسة صناع مودة | عضوية لا تضمن عملاً أو دخلاً ولا تمنح إنشاء غرفة أو صلاحية إشراف تلقائياً |
++| C-01 | اتفاقية عضوية صناع X-MOOD PLATFORM | CREATOR-001 + سياسة صناع X-MOOD PLATFORM | عضوية لا تضمن عملاً أو دخلاً ولا تمنح إنشاء غرفة أو صلاحية إشراف تلقائياً |
 +| C-02 | تكليف مشرف إنتاج الفريق/قائد غرفة العمل | قرار مشرف إنتاج الفريق + مواصفة غرف الإنتاج | صلاحية الفريق/الغرفة المكلف بها فقط. سعة فريق الغرفة خمسة أشخاص بمن فيهم المشرف وفق نموذج الغرفة؛ هذا لا يحد عدد الأشخاص الذين يمكن تعيينهم عالمياً في فئة Team Production Supervisor |
 +| C-03 | تكليف مشرف إنتاج عام | قرار الفئات الإدارية + قاموس المسميات | خمسة مقاعد مستقلة للإنتاج العام؛ لا يرث صلاحيات Admin Media أو الإدارة العامة |
 +| C-04 | تكليف المشرف العام لقسم الإعلانات وصناعة المحتوى | قرار Admin Media 1–5 + ADVERTISING_MEDIA_WORKSPACE_SPEC | الاسم التشغيلي المعياري هو Admin Media 1–5، خمسة مقاعد مستقلة؛ أي تسمية قديمة في عنوان القالب تعامل كعنوان تاريخي وتصحح قبل إصدار نسخة جديدة |
@@ -768,7 +768,7 @@ index 00000000..cf872bee
 +## 3. أحكام مشتركة يجب ألا تتكرر بصيغ متعارضة
 +
 +- الشركة الطرف الأول هو الاسم القانوني كما يثبته سجل الشركة، لا الاسم التسويقي فقط. لا تخترع رقم تسجيل أو عنواناً قانونياً أو بريدًا أو هاتفاً.
-+- شعار Production Home Company يختلف عن شعار Mawdda. لا تستخدم شعاراً غير مستلم/موثق ولا تنشئ شعاراً تخمينياً.
++- شعار Production Home Company يختلف عن شعار X-MOOD PLATFORM. لا تستخدم شعاراً غير مستلم/موثق ولا تنشئ شعاراً تخمينياً.
 +- بوابة الويب هي القناة الرقمية الحصرية لتقديم ومراجعة وتوقيع عقود الإنتاج والإعلانات بحسب قرار القناة الحصرية؛ تطبيق الهاتف يرسل تنبيهاً عاماً فقط ولا يعرض محتوى العقد أو يتيح توقيعه.
 +- لا ينفذ التوقيع أو التفعيل إلا بعد تحقق هوية الطرف والبريد/الوسيلة المعتمدة وحداثة المصادقة وتوقيع الطرفين/اعتماد الشركة وفق النموذج.
 +- أي تعديل بعد إرسال العقد ينتج إصداراً/ملحقاً جديداً وبصمة جديدة وقبولاً/توقيعاً جديداً حيث يلزم.
@@ -796,7 +796,7 @@ index 00000000..cf872bee
 +
 +هناك مساران مختلفان يجب عدم الخلط بينهما:
 +
-+1. **مصادقة الجهاز المحلية** عبر Android BiometricPrompt / Apple LocalAuthentication: تتحقق محلياً من أن المستخدم اجتاز وسيلة فتح الجهاز. لا ترسل Mawdda بصمات أو قوالب بيومترية، ولا تثبت الهوية المدنية، ولا تكفي وحدها لإثبات توثيق خادمي أو منح مكافأة.
++1. **مصادقة الجهاز المحلية** عبر Android BiometricPrompt / Apple LocalAuthentication: تتحقق محلياً من أن المستخدم اجتاز وسيلة فتح الجهاز. لا ترسل X-MOOD PLATFORM بصمات أو قوالب بيومترية، ولا تثبت الهوية المدنية، ولا تكفي وحدها لإثبات توثيق خادمي أو منح مكافأة.
 +2. **طلب التوثيق الخادمي بمراجعة المالك (اقتراح غير معتمد)**: PR #32/#33 يقدمان تصوراً لرفع صوت/فيديو ومراجعة بشرية. هذا التصور لا يحل محل قرار REWARD-002 الحالي، ولا يسمح حالياً بجمع أدلة حساسة أو فتح طلبات أو منح شارة/امتياز أو مكافأة. يبقى محجوباً حتى تعديل صريح من المالك يحدد نوع الإثبات والخصوصية والاحتفاظ والاعتراضات.
 +
 +- دورة البريد منفصلة: 90 يوماً وفق القرار المسجل.
@@ -878,7 +878,7 @@ index 00000000..cf872bee
 +
 +## 11. سجل نقل التغييرات والتحقق على فرع التجميع
 +
-+الفرع: `codex/mawda-unified-constitution-vision-2026-11-19`.
++الفرع: `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`.
 +
 +- أُنشئت الوثائق المركزية على أساس فرع التطوير الرسمي، ثم نُقلت وحدات محددة من PR #32/#33 وPR #31 مع الحفاظ على PRs المصدرية دون دمجها ككتلة واحدة.
 +- وحدات الحوكمة المنقولة تشمل أدوات قراءة مدة MP4، منطق قرار مراجعة البيومتري التجريبي، تعريفات سعة الأدوار واختباراتها، ومسارات server review وواجهات المراجعة في `functions/src/index.ts` وواجهات Flutter وقواعد Firestore/Storage.
@@ -904,7 +904,7 @@ index 00000000..cf872bee
 +## 13. مصدر المكتبة التاريخي ومطابقة الوثائق الأصلية — 19 نوفمبر 2026
 +
 +تم العثور في مكتبة الملفات على الوثيقة الأصلية:
-+- `دستور_منصة_مودة_النسخة_الموحدة_2026-11-12.docx`
++- `دستور_منصة_X-MOOD PLATFORM_النسخة_الموحدة_2026-11-12.docx`
 +- الإصدار 1، تاريخ الإنشاء 12 نوفمبر 2026، الحجم 52,604 بايت.
 +- هي نسخة تاريخية للمتطلبات حتى 12 نوفمبر، وليست النسخة المرجعية الأحدث. جرى مطابقتها مفاهيمياً مع `MAWADDA_PRODUCT_CONSTITUTION.md` وما أضيف لاحقاً في سجل القرارات والرؤية الموحدة.
 +
@@ -914,7 +914,7 @@ index 00000000..cf872bee
 +- دورة البريد 90 يوماً ومكافأتها التاريخية 500 كوين تبقى مرتبطة بتأكيد مزود المصادقة ودفتر الأستاذ، ولا تقبل علامة عميل.
 +- متطلبات الهوية والخصوصية والرسائل والغرف والمتجر والذكاء الاصطناعي والحوكمة من الوثيقة التاريخية تبقى مرجعاً تاريخياً؛ تعديلات 14–19 نوفمبر الأحدث تسجل كتعديلات مؤرخة ولا تمحو الأصل.
 +
-+**فحص المكتبة:** لم تظهر عقود فردية موقعة أو اتفاقيات تجارية منفصلة في قائمة الملفات المتاحة. ظهرت الوثيقة الدستورية التاريخية، وصور/شعارات Mawdda، وملفات بناء Android Debug وiOS unsigned. لذلك تظل نماذج العقود الموجودة في GitHub قوالب عمل، ولا يثبت وجود عقد نافذ أو موقع. كما أن شعارات Mawdda ليست دليلاً على توفر شعار Production Home Company؛ لا تخلط بين هويتي الشركة والمنصة.
++**فحص المكتبة:** لم تظهر عقود فردية موقعة أو اتفاقيات تجارية منفصلة في قائمة الملفات المتاحة. ظهرت الوثيقة الدستورية التاريخية، وصور/شعارات X-MOOD PLATFORM، وملفات بناء Android Debug وiOS unsigned. لذلك تظل نماذج العقود الموجودة في GitHub قوالب عمل، ولا يثبت وجود عقد نافذ أو موقع. كما أن شعارات X-MOOD PLATFORM ليست دليلاً على توفر شعار Production Home Company؛ لا تخلط بين هويتي الشركة والمنصة.
 +
 +لا تعد هذه المراجعة رأياً قانونياً أو تصديقاً على التوقيعات؛ يلزم توفير النسخ الأصلية الموقعة إن وجدت ومراجعتها وفق القانون المختص.
 diff --git a/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md b/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
@@ -922,15 +922,15 @@ index 00619459..fa1001db 100644
 --- a/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
 +++ b/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
 @@ -1,67 +1,92 @@
- # فهرس الوثائق ومصالحة المصادر — Mawdda 2026
+ # فهرس الوثائق ومصالحة المصادر — X-MOOD PLATFORM 2026
  
  **تاريخ الحصر:** 19 نوفمبر 2026  
  **الفترة المطلوبة:** 16–19 نوفمبر 2026 (UTC)  
- **الفرع الذي أُنشئت عليه هذه النسخة:** `codex/mawda-full-platform-implementation`
+ **الفرع الذي أُنشئت عليه هذه النسخة:** `codex/X-MOOD PLATFORM-full-platform-implementation`
  
  ## الملفات المركزية الجديدة
  - [سجل العقود والحوكمة الموحد](MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
- - [دستور مودة الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md)
+ - [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md)
  - [الرؤية الشاملة الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md)
  - [سجل القرارات والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
  
@@ -973,7 +973,7 @@ index 00619459..fa1001db 100644
  4. تبقى سياسة اختيار الاحتفاظ وموافقة الطرفين معلقة.
  5. المكافأة البيومترية 1500 كوين معطلة حتى الإثبات الخادمي التشفيري.
  6. فوترة المكالمات المفتوحة ودفع العمولة والدفع الآلي تبقى معطلة حتى استكمال الشروط والاختبارات والموافقة.
- 7. شعار الشركة الرسمي أصل مستقل؛ لا يُستبدل بشعار Mawdda، ولا تُنشأ نسخة مصطنعة. يلزم ربط ملف الأصل المصدق من المالك في سجل الأصول.
+ 7. شعار الشركة الرسمي أصل مستقل؛ لا يُستبدل بشعار X-MOOD PLATFORM، ولا تُنشأ نسخة مصطنعة. يلزم ربط ملف الأصل المصدق من المالك في سجل الأصول.
  8. لا دمج إلى main أو نشر أو إنتاج أو فوترة أو موارد مدفوعة دون موافقة مستقلة.
  
  ## بوابة مراجعة المالك
@@ -999,7 +999,7 @@ index 00619459..fa1001db 100644
 +- [المواصفة الهيكلية للحوكمة والتوثيق البيومتري](STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md) — من فرع الحوكمة PR #33، منقول كمرجع وثائقي فقط؛ لا يعني دمج الكود أو قبول الاختبارات.
 +- [قاموس المسميات الإدارية المعتمد](MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md) — من فرع الحوكمة PR #33، مرجع تسميات لا يمنح صلاحيات ولا يثبت اكتمال إسقاطها في كل الواجهات.
 +
-+فرع التجميع الحالي: `codex/mawda-unified-constitution-vision-2026-11-19`. أُنشئ من رأس فرع التطوير الرسمي `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`. لا دمج برمجي شامل لفروع PR #30 أو #31 أو #33؛ تفاصيل التباعد والاختيار الآمن موثقة في ملف المصالحة.
++فرع التجميع الحالي: `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`. أُنشئ من رأس فرع التطوير الرسمي `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`. لا دمج برمجي شامل لفروع PR #30 أو #31 أو #33؛ تفاصيل التباعد والاختيار الآمن موثقة في ملف المصالحة.
 +
 +## سجل المطابقة الشامل — 19 نوفمبر 2026
 +
@@ -1030,21 +1030,21 @@ index 00000000..0b7aef02
 +
 +تُسجل كل إضافة أو نتيجة أو SHA في المصفوفة أعلاه فقط، منعاً لتكرار السجلات وتعارضها.
 +
-+**فرع التجميع:** `codex/mawda-unified-constitution-vision-2026-11-19`  
++**فرع التجميع:** `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`  
 +**الحالة:** إحالة تحريرية؛ لا تنشئ اعتماداً أو قبولاً أو تفويضاً.
 diff --git a/docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md b/docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
 index 4e7265b2..504a3e78 100644
 --- a/docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
 +++ b/docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
 @@ -1,487 +1,492 @@
- # الميثاق الموحد للتطوير والبرمجة — Mawdda Platform 2026
+ # الميثاق الموحد للتطوير والبرمجة — X-MOOD PLATFORM 2026
  
  > **مرجع توحيد الوثائق — 19 نوفمبر 2026:** [الدستور الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md) و[الرؤية الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md) و[فهرس المصادر](MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md). يبقى هذا الميثاق المرجع الهندسي التفصيلي، ولا تحل وثائق التوحيد محل سجلات الاختبارات أو العقود الأصلية.
  
  
  **الحالة:** ميثاق عمل هندسي موحد مشتق من الرؤية الشاملة ودستور المنتج والقرارات المعتمدة، مع دمج التعديلات التي اعتمدها المالك حتى 15 نوفمبر 2026.  
- **الفرع المستهدف:** `codex/mawda-full-platform-implementation`  
- **المنتج:** مودة | MAWADDA — Mawdda Platform 2026  
+ **الفرع المستهدف:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
+ **المنتج:** X-MOOD PLATFORM | X-MOOD PLATFORM — X-MOOD PLATFORM 2026  
 -**المالك:** هوية واحدة canonical UID، والاسمان Owner وSuper Admin يشيران إلى الشخص نفسه.
 +**المالك:** هوية واحدة canonical UID، والاسمان Owner وSuper Owner يشيران إلى الشخص نفسه.
  
@@ -1056,7 +1056,7 @@ index 4e7265b2..504a3e78 100644
  
  يجب قراءة الوثائق التالية كوحدة واحدة:
  
- 1. [دستور مودة](MAWADDA_PRODUCT_CONSTITUTION.md) — أعلى مرجع للسياسات والضوابط الملزمة.
+ 1. [دستور X-MOOD PLATFORM](MAWADDA_PRODUCT_CONSTITUTION.md) — أعلى مرجع للسياسات والضوابط الملزمة.
  2. [الرؤية الشاملة للمنتج](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md) — النطاق الكامل وتجربة المستخدم والأنظمة.
  3. [سجل القرارات المعتمدة والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) — معرفات القرارات وحالتها وبوابات قبولها.
  4. [مواصفات العلامة وتجربة المنتج](MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md) — الهوية المرئية وتجربة الاستخدام.
@@ -1071,7 +1071,7 @@ index 4e7265b2..504a3e78 100644
  
  ## 2. نطاق المنتج الكامل
  
- مودة منصة اجتماعية عربية متعددة اللغات والثقافات للصداقة والتواصل الإنساني والتعارف الهادف والعلاقات الجادة ضمن القانون والسلامة. النطاق يشمل:
+ X-MOOD PLATFORM منصة اجتماعية عربية متعددة اللغات والثقافات للصداقة والتواصل الإنساني والتعارف الهادف والعلاقات الجادة ضمن القانون والسلامة. النطاق يشمل:
  
  - الهوية والعلامة واللغات والمنصات وتجربة الترحيب.
  - التسجيل وتسجيل الدخول والتحقق من البريد واستعادة الحساب وإقرار الخصوصية.
@@ -1086,7 +1086,7 @@ index 4e7265b2..504a3e78 100644
  - المتاجر والمنتجات والعضويات وVIP والألقاب والأوسمة والشارات والميزات المميزة.
  - الحضور والمكافآت والإعلانات والهدايا والمنح الفردية والجماعية.
  - لوحة المالك ومركز العمليات السحابي والأمن والتدقيق والتكلفة والنسخ والاستعادة.
- - MAWADDA AI بوحدتي المساعدة التقنية والشخصيات الاصطناعية المعلنة بوضوح.
+ - X-MOOD PLATFORM AI بوحدتي المساعدة التقنية والشخصيات الاصطناعية المعلنة بوضوح.
  - اختبارات الشخصيات الاصطناعية واسعة النطاق عبر مختبر منفصل.
  - Android وiOS والويب، وأي منصة أخرى فقط بعد بناء واختبار فعليين.
  
@@ -1103,12 +1103,12 @@ index 4e7265b2..504a3e78 100644
  
  ## 4. الهوية البصرية واللغات والمنصات
  
- - الاسم العربي مودة، والإنجليزي MAWADDA بحرفي D، واسم الإصدار Mawdda Platform 2026.
+ - الاسم العربي X-MOOD PLATFORM، والإنجليزي X-MOOD PLATFORM بحرفي D، واسم الإصدار X-MOOD PLATFORM 2026.
  - الشعار العربي: «حين تلتقي القلوب… تبدأ الحكايات.» والإنجليزي: “Where Hearts Find Their Story.”
  - الألوان الأساسية خمري عميق وذهبي شامبانيا، مع الوردي الرومانسي والسماوي الكريستالي والأزرق الملكي كألوان مساندة.
  - الأسلوب أنيق وسينمائي ومتوازن، مع زجاجية مقروءة وحركة قابلة للإيقاف ودعم تقليل الحركة.
  - اللغات الأساسية: العربية والإنجليزية والفرنسية والإسبانية، مع RTL/LTR والنص المختلط والتواريخ والأرقام وإمكانية الوصول.
- - معرف التطبيق المعتمد Android/iOS: `com.mawdda.platform.app`.
+ - معرف التطبيق المعتمد Android/iOS: `com.X-MOOD PLATFORM.platform.app`.
  - خلفية الإطلاق المعتمدة تُحزم محلياً وتبقى fallback ثابتة عند فشل الخلفية البعيدة. الخلفيات العامة لا تستبدل خلفيات المحادثات الفردية أو الغرف المؤجرة.
  
  ## 5. الحسابات والعضويات والضيوف والملفات
@@ -1187,9 +1187,9 @@ index 4e7265b2..504a3e78 100644
  - مسار الرفع والتنزيل خادمي ومقيّد؛ لا كتابة Storage مباشرة من العميل.
  - لا تُفعل إتاحة الوسائط للأعضاء قبل اكتمال الماسح الموثوق والمعالجة والاختبارات الحية غير الإنتاجية.
  
- ## 8. Mawdda Media Saver — منتج مدفوع
+ ## 8. X-MOOD PLATFORM Media Saver — منتج مدفوع
  
- ميزة موحدة من متجر مودة تتيح للمستفيد صاحب entitlement فعال حفظ الوسائط المستلمة على جهازه قبل موعد حذفها، وتعمل في:
+ ميزة موحدة من متجر X-MOOD PLATFORM تتيح للمستفيد صاحب entitlement فعال حفظ الوسائط المستلمة على جهازه قبل موعد حذفها، وتعمل في:
  - المحادثات الثنائية.
  - الغرف العامة.
  - الغرف الخاصة المؤجرة.
@@ -1198,7 +1198,7 @@ index 4e7265b2..504a3e78 100644
  
  الضوابط:
  - زر «حفظ على الجهاز» لا يظهر إلا عند وجود استحقاق فعال، لكن إخفاء الزر ليس حماية كافية؛ الخادم يتحقق من entitlement عند كل طلب.
- - الحفظ المحلي لا يوقف مؤقت الحذف ولا يمدد الاحتفاظ على خوادم مودة.
+ - الحفظ المحلي لا يوقف مؤقت الحذف ولا يمدد الاحتفاظ على خوادم X-MOOD PLATFORM.
  - النسخة المحلية تصبح خارج سيطرة المنصة.
  - المنتج واحد لكل أنواع المحادثات والغرف، وليس منتجات منفصلة.
  - يدعم خيارات المدة 24 ساعة وأسبوع وشهر، ولكل مدة سعر مستقل يحدده المالك.
@@ -1363,13 +1363,13 @@ index 4e7265b2..504a3e78 100644
  - الألقاب والأوسمة والشارات والعضويات والميزات.
  - الوسائط والفحص والحذف والاحتفاظ وlegal hold.
  - الهوية والخلفيات والشعارات واللغات والمحتوى.
- - MAWADDA AI وميزانياته وصلاحياته ومفاتيح إيقافه.
+ - X-MOOD PLATFORM AI وميزانياته وصلاحياته ومفاتيح إيقافه.
  - صحة الخدمات والتكلفة والتنظيف والنسخ والاستعادة والصيانة ومفاتيح الطوارئ.
  - سجل تدقيق وتصدير ومصالحة وسجل الحوادث.
  
  كل إجراء حساس يحتاج تفويضاً خادمياً وMFA حديثاً وسبباً ومعاينة أثر وتأكيداً مستقلاً. العمليات التدميرية وظائف خلفية محدودة قابلة للتدقيق، لا زر حذف شامل.
  
- ## 16. MAWADDA AI
+ ## 16. X-MOOD PLATFORM AI
  
  وحدتان منفصلتان:
  1. مساعد دعم تقني يساعد في الشرح والتشخيص وإعداد الحالات، بصلاحيات محدودة وموافقة صريحة قبل أي فعل مؤثر.
@@ -1392,8 +1392,8 @@ index 4e7265b2..504a3e78 100644
  
  ## 18. البنية التقنية ومصدر الحقيقة الواحد
  
- - المستودع الأساسي `productionhome2022-hash/mawda-platform` هو المصدر الوحيد لكود Flutter والخدمات الخلفية والقواعد والكتالوج والدستور والاختبارات العادية.
- - مختبر `mawdda-5000-simulation-lab` منفصل؛ يحتوي مولد الشخصيات واختبارات الحمل واسعة النطاق فقط، ويختبر commit محدداً من المستودع الأساسي. لا تنقل إليه اختبارات الوحدة أو التكامل أو القواعد أو scanner من المستودع الأساسي.
+ - المستودع الأساسي `productionhome2022-hash/x-mood-platform` هو المصدر الوحيد لكود Flutter والخدمات الخلفية والقواعد والكتالوج والدستور والاختبارات العادية.
+ - مختبر `X-MOOD PLATFORM-5000-simulation-lab` منفصل؛ يحتوي مولد الشخصيات واختبارات الحمل واسعة النطاق فقط، ويختبر commit محدداً من المستودع الأساسي. لا تنقل إليه اختبارات الوحدة أو التكامل أو القواعد أو scanner من المستودع الأساسي.
  - لا تكرر منطق المنتج أو الكتالوج في المختبر.
  - بيئة التطوير Emulator-first وعلى Firebase Spark/no-cost الحالية.
  - مشروع التطوير non-production هو `mawda-platform-nonprod-2026`؛ مشروع الإنتاج `mawda-app-2026` لا يكون هدفاً افتراضياً للاختبارات أو البناء.
@@ -1453,7 +1453,7 @@ index 4e7265b2..504a3e78 100644
  - الاختبار الفعلي يجب أن يستهدف SHA ثابتاً من المنصة ويغطي دورة حياة الحسابات والمحادثات والغرف والمحافظ والمتاجر والمكافآت والصلاحيات والحذف والأخطاء.
  - لا يُعلن نجاح محاكاة 5000 شخصية حتى ينفذ workflow فعلياً ويصدر تقريراً مرتبطاً بالـ SHA.
  - لا تستخدم حسابات أو بيانات إنتاج حقيقية في الاختبارات التدميرية.
- - Mawdda Test Center workflow مخصص لمحاكيات Firebase فقط، ويستخدم شخصيات اصطناعية مع capabilities وdeniedCapabilities صريحة؛ يمنع استهداف الإنتاج ويختبر منع ترقية حساب عضو/ضيف إلى صلاحيات المالك.
+ - X-MOOD PLATFORM Test Center workflow مخصص لمحاكيات Firebase فقط، ويستخدم شخصيات اصطناعية مع capabilities وdeniedCapabilities صريحة؛ يمنع استهداف الإنتاج ويختبر منع ترقية حساب عضو/ضيف إلى صلاحيات المالك.
  - مصفوفة feature-coverage-matrix تربط كل رحلة بأمر اختبار وحالات قبول؛ يجب تحديثها عند إضافة رحلة inbox أو إيصال شراء أو حد وسائط جديد.
  - مختبر 5000 شخصية يبقى مستودعاً منفصلاً؛ لا تدمج منه مولد الشخصيات أو سيناريوهات التحميل في كود المنصة.
  
@@ -1484,7 +1484,7 @@ index 4e7265b2..504a3e78 100644
  ## ملحق A — التعديلات التي أُدخلت في هذا التوحيد بتاريخ 15 نوفمبر 2026
  
  1. تعميم محرك المدد والأسعار 24 ساعة/أسبوع/شهر على كل المتاجر والميزات والألقاب والأوسمة والمنتجات الحالية والمستقبلية، بسعر مستقل لكل مدة يحدده المالك.
- 2. إضافة Mawdda Media Saver كمنتج مدفوع موحد للمحادثات الثنائية والغرف العامة والخاصة المؤجرة، مع عدم تمديد الحذف عند الحفظ المحلي.
+ 2. إضافة X-MOOD PLATFORM Media Saver كمنتج مدفوع موحد للمحادثات الثنائية والغرف العامة والخاصة المؤجرة، مع عدم تمديد الحذف عند الحفظ المحلي.
  3. توحيد أوضاع المحادثة: مؤقتة (كل المحتوى بعد 4 ساعات من عدم النشاط)، عادية (وسائط 4 ساعات ونصوص 7 أيام)، مهمة (وسائط 4 ساعات ونصوص 30 يوماً).
  4. إضافة الحضور اليومي والساعي والأسبوعي إلى نظام المكافآت القابل للتحكم من المالك.
  5. تثبيت مكافآت الإعلانات على أساس مدة يحددها المالك وإكمال مشاهدة موثوق خادمياً، لا مؤقت العميل.
@@ -1492,7 +1492,7 @@ index 4e7265b2..504a3e78 100644
  7. تعميم سلطة المالك على أسعار المنتجات ومددها وكمياتها وحدودها وتجديدها وتفعيلها وإيقافها.
  8. إضافة سجل منح مستقل وسجلات مستفيدين وعمليات مالية ذرية وidempotency ومراجعة أثر قبل التنفيذ.
  
- **القيم التجريبية غير التجارية:** Mawdda Media Saver: أسبوع/200 كوينز للاختبار فقط. لا يُنشر هذا السعر كقرار تجاري نهائي.
+ **القيم التجريبية غير التجارية:** X-MOOD PLATFORM Media Saver: أسبوع/200 كوينز للاختبار فقط. لا يُنشر هذا السعر كقرار تجاري نهائي.
  
  ## ملحق B — الحالة التنفيذية
  
@@ -1529,7 +1529,7 @@ index 4e7265b2..504a3e78 100644
  
  ## 2.1 الإعلان وصناعة المحتوى — ملحق تنفيذي 16 نوفمبر 2026
  
- تُقرأ الوثيقتان [النظام التنفيذي والسياسة الإعلانية وصُنّاع مودة](MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md) و[نماذج العقود والاتفاقيات](MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md) بوصفهما ملاحق إلزامية لهذا الميثاق. تفصلان أدوار إدارة المنصة العامة عن الأدوار المتخصصة للإعلانات والإنتاج والقانون، وتحددان الاستهداف الجغرافي وغرف الإنتاج ومركز العقود وحق الإنهاء التعاقدي وضوابط النشر والمكافآت. وجود المواصفات لا يعني اكتمال التنفيذ.
+ تُقرأ الوثيقتان [النظام التنفيذي والسياسة الإعلانية وصُنّاع X-MOOD PLATFORM](MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md) و[نماذج العقود والاتفاقيات](MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md) بوصفهما ملاحق إلزامية لهذا الميثاق. تفصلان أدوار إدارة المنصة العامة عن الأدوار المتخصصة للإعلانات والإنتاج والقانون، وتحددان الاستهداف الجغرافي وغرف الإنتاج ومركز العقود وحق الإنهاء التعاقدي وضوابط النشر والمكافآت. وجود المواصفات لا يعني اكتمال التنفيذ.
 +
 +
 +## مرجع المصالحة الموحد — 19 نوفمبر 2026
@@ -1541,12 +1541,12 @@ index 00000000..69906664
 --- /dev/null
 +++ b/docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md
 @@ -0,0 +1,179 @@
-+# ملف توحيد المرجعيات ومصالحة الفروع — Mawdda Platform 2026
++# ملف توحيد المرجعيات ومصالحة الفروع — X-MOOD PLATFORM 2026
 +
 +**تاريخ اللقطة:** 19 نوفمبر 2026  
 +**الفترة المطلوب حصرها:** 16–19 نوفمبر 2026  
-+**فرع التجميع:** `codex/mawda-unified-constitution-vision-2026-11-19`  
-+**الفرع الأم الذي بُنيت عليه اللقطة:** `codex/mawda-full-platform-implementation`  
++**فرع التجميع:** `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`  
++**الفرع الأم الذي بُنيت عليه اللقطة:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 +**SHA الأساس عند إنشاء فرع التجميع:** `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`  
 +**الحالة:** سجل مصالحة مرجعي قيد مراجعة المالك؛ لا يمثل اعتماداً قانونياً جديداً أو إغلاقاً تقنياً أو إذناً بالدمج/النشر.
 +
@@ -1557,7 +1557,7 @@ index 00000000..69906664
 +## 2. ترتيب المرجعية
 +
 +1. موافقة المالك الصريحة المحددة النطاق، والعقد الموقع الصحيح عند تعلق الأمر بعلاقة تعاقدية.
-+2. دستور مودة الموحد بعد مراجعته واعتماده من المالك.
++2. دستور X-MOOD PLATFORM الموحد بعد مراجعته واعتماده من المالك.
 +3. سجل القرارات المعتمدة والتتبع، مع حالة كل بند ودليل تنفيذه.
 +4. الرؤية الشاملة الموحدة ومواصفات المجالات والعقود المنفصلة.
 +5. الميثاق الهندسي وسجلات التنفيذ ونتائج الاختبارات على SHA محدد.
@@ -1614,14 +1614,14 @@ index 00000000..69906664
 +## 5. مصالحة الفروع وطلبات الدمج — لقطة GitHub الحالية
 +
 +### الفرع الأساسي
-+- `codex/mawda-full-platform-implementation`
++- `codex/X-MOOD PLATFORM-full-platform-implementation`
 +- SHA عند إنشاء فرع التجميع: `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`.
 +- فرع التجميع أنشئ مباشرة من هذا الرأس؛ لذلك يحتوي تاريخ الفرع الأساسي حتى ذلك الرأس. لا حاجة إلى دمج رجعي منفصل للفرع الأم في فرع التجميع ما دام هذا الأصل محفوظاً.
 +
 +### الحوكمة والبيومتري — PR #33
 +- المصدر: `codex/governance-biometric-integration-2026-11-19`
 +- SHA المصدر: `619eab643e2d5849b3b2c055461d53ba2be01753`
-+- PR: https://github.com/productionhome2022-hash/mawda-platform/pull/33
++- PR: https://github.com/productionhome2022-hash/x-mood-platform/pull/33
 +- المقارنة الحالية مع فرع التطوير الأساسي: 89 commit فريداً في فرع PR و89 في فرع التطوير؛ الفرعان متباعدان، وليس من الآمن دمجهما ككتلة واحدة.
 +- الوثائق المرجعية وقاموس المصطلحات موجودة على فرع التجميع. كما أن عدداً من وحدات البيومتري والأدوار والقواعد والواجهات المختارة متطابق حرفياً مع فرع PR #33 في فحص الملفات، لكن الملفات المتداخلة مثل `index.ts` و`main_user_screen.dart` و`functions/package.json` تختلف. تفاصيل ما نُقل فعلياً وما بقي مفتوحاً في سجل المطابقة الرئيسي؛ لا يعني تطابق الملفات نجاح الاختبارات أو اكتمال التجربة.
 +- النواقص المعلنة في PR: دورة تعيين/سحب Admin N والترقيم الدائم والتفويض؛ دورة مقاعد Admin Media ومشرف الإنتاج العام ومشرف إنتاج الفريق؛ تغطية الشارات والمسميات في كل الواجهات والرسائل واللغات؛ اختبارات CI على الرأس المحدد؛ قبول أجهزة Android/iOS غير الإنتاجية.
@@ -1629,19 +1629,19 @@ index 00000000..69906664
 +### الاقتصاد والدفع اليدوي — PR #30
 +- المصدر: `codex/economy-official-port-2026-11-18`
 +- SHA المصدر: `d5db16e3700abafa95ea5f114bfbe3c0be8c3b7c`
-+- PR: https://github.com/productionhome2022-hash/mawda-platform/pull/30
++- PR: https://github.com/productionhome2022-hash/x-mood-platform/pull/30
 +- المقارنة الحالية: 20 commit فريداً في فرع PR #30 و92 في فرع التطوير الأساسي؛ تباعد يتطلب انتقاء التغييرات ومراجعة التعارضات.
 +- يصف PR تحسينات تعليمات الدفع اليدوي ذات الإصدار الثابت، وإبلاغ العضو عن الدفع كادعاء لا يمنح رصيداً، واعتماد المالك، وفحوص replay/ledger للشراء والمتجر وتأجير الغرف. لا يدعي تشغيل الاختبارات على الرأس الحالي.
 +
 +### الاقتصاد والمكالمات — PR #31
 +- المصدر: `codex/economic-phase-completion-2026-11-18`
-+- PR: https://github.com/productionhome2022-hash/mawda-platform/pull/31
++- PR: https://github.com/productionhome2022-hash/x-mood-platform/pull/31
 +- يتضمن سياسة أسعار مكالمات بإصدارات، لكن تدقيقه يسجل نواقص جوهرية في طلبات الانضمام والموافقة والقياس الموثوق والتسوية الذرية وربط دفتر القيود واختبارات التكامل.
 +- تظل فوترة المكالمات الجماعية معطلة/مغلقة حتى اكتمال هذه الدورة وإثباتها.
 +
 +### مراجع اقتصادية إضافية
-+- PR #28: https://github.com/productionhome2022-hash/mawda-platform/pull/28 — يتضمن أدلة CI على SHAs سابقة، لكنها لا تثبت نجاح الفرع الرسمي الحالي أو PRs الأخرى.
-+- PR #22: https://github.com/productionhome2022-hash/mawda-platform/pull/22 — تاريخ إغلاق اقتصادي جزئي مع فجوات معلنة؛ لا يستبدل التدقيق الأحدث.
++- PR #28: https://github.com/productionhome2022-hash/x-mood-platform/pull/28 — يتضمن أدلة CI على SHAs سابقة، لكنها لا تثبت نجاح الفرع الرسمي الحالي أو PRs الأخرى.
++- PR #22: https://github.com/productionhome2022-hash/x-mood-platform/pull/22 — تاريخ إغلاق اقتصادي جزئي مع فجوات معلنة؛ لا يستبدل التدقيق الأحدث.
 +- تقرير `ECONOMIC_PHASE_CONTROLLED_INTEGRATION_AUDIT_2026-11-19.md` هو سجل فجوات، ويؤكد أن المرحلة الاقتصادية مفتوحة.
 +
 +**قاعدة الدمج:** لا دمج شامل للفروع المتباعدة. يتم نقل كل وحدة تغيير بعد مراجعة diff والاعتماديات والاختبارات، مع إعادة تشغيل الاختبارات على SHA فرع التجميع. لا دمج إلى `main` ولا نشر.
@@ -1719,13 +1719,13 @@ index 00000000..69906664
 +
 +- محاولات CI السابقة على SHAs متتابعة أُلغيت قبل إكمال جميع الوظائف بسبب تقدم الرأس/إلغاء التشغيل؛ لا يوجد نجاح كامل موثق على الرأس النهائي حتى هذه اللقطة.
 +- ظهرت إخفاقات محددة في اختبارات البيومتري والروابط الاجتماعية وكتالوج المتجر؛ عولجت مصادرها واختباراتها، ثم أضيفت اختبارات UID-bound store gifting وتحديثات إصدارات الكتالوج إلى workflow.
-+- يجب إعادة تشغيل Validate Mawda وMawdda domain regression على SHA ثابت بعد توقف التغييرات، ثم توثيق كل job ونتيجته. لا يُعلن نجاح التحليل أو الاختبارات أو البناء قبل ظهور النتيجة الخضراء على نفس SHA.
++- يجب إعادة تشغيل Validate X-MOOD PLATFORM وMawdda domain regression على SHA ثابت بعد توقف التغييرات، ثم توثيق كل job ونتيجته. لا يُعلن نجاح التحليل أو الاختبارات أو البناء قبل ظهور النتيجة الخضراء على نفس SHA.
 diff --git a/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md b/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
 index 879604b0..bdf4105c 100644
 --- a/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
 +++ b/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
 @@ -1,217 +1,222 @@
- # دستور مودة الموحد — MAWADDA Unified Constitution 2026
+ # دستور X-MOOD PLATFORM الموحد — X-MOOD PLATFORM Unified Constitution 2026
  
 +**ملف المصالحة المرجعي:** [حصر المرجعيات ومصالحة الفروع 19 نوفمبر 2026](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) — يوضح مصادر الوثائق والعقود، وما نُقل من فرع الحوكمة، وما بقي في فروع مستقلة، ولا يغيّر حالة اعتماد أو تنفيذ أي بند.
 +
@@ -1738,7 +1738,7 @@ index 879604b0..bdf4105c 100644
  
  ## 1. هوية المنصة والغاية
  
- - الاسم العربي: **مودة**؛ الاسم اللاتيني: **MAWADDA**.
+ - الاسم العربي: **X-MOOD PLATFORM**؛ الاسم اللاتيني: **X-MOOD PLATFORM**.
  - منصة اجتماعية متعددة اللغات والأنظمة للتواصل المجتمعي والتعارف الهادف والعلاقات الجادة، بما فيها أهداف الزواج حيث يسمح القانون وبما يلائم العمر.
  - اللغات المستهدفة: العربية والإنجليزية والفرنسية والإسبانية، مع RTL/LTR صحيح ودعم النص المختلط.
  - الأولويات بالترتيب: سلامة الأعضاء وخصوصيتهم وكرامتهم وموافقتهم؛ صحة الهوية والصلاحيات والسجلات المالية ودورة البيانات؛ الاعتمادية والأداء وإمكانية الوصول؛ جودة التجربة؛ ثم النمو التجاري الشفاف.
@@ -1792,7 +1792,7 @@ index 879604b0..bdf4105c 100644
  
  - محادثات خاصة، عامة، غرف عامة وخاصة ومستأجرة، رسائل، إيصالات، إشعارات، حظر وإبلاغ واستئناف، وصندوق رسائل موحد.
  - الصلاحيات والقراءة والكتابة والوصول للوسائط تفرض خادمياً، لا بإخفاء عناصر الواجهة.
- - مراجعة المالك للمحادثات والملفات قدرة حساسة يجب الإفصاح عنها بوضوح في سياسة الخصوصية، وتقييدها وتسجيلها. في نمط المراجعة الصامت لا تغيّر إيصالات القراءة أو مؤشرات الكتابة ولا ترسل إشعاراً لحظياً للطرفين؛ خيارات العرض للعضو: «إدارة منصة مودة» أو «Super Owner» أو «مجهول». خيار «مجهول» يخفي العرض فقط ولا يخفي هوية المالك في التدقيق.
+ - مراجعة المالك للمحادثات والملفات قدرة حساسة يجب الإفصاح عنها بوضوح في سياسة الخصوصية، وتقييدها وتسجيلها. في نمط المراجعة الصامت لا تغيّر إيصالات القراءة أو مؤشرات الكتابة ولا ترسل إشعاراً لحظياً للطرفين؛ خيارات العرض للعضو: «إدارة منصة X-MOOD PLATFORM» أو «Super Owner» أو «مجهول». خيار «مجهول» يخفي العرض فقط ولا يخفي هوية المالك في التدقيق.
  - أوضاع الاحتفاظ: مؤقتة للمحادثة الخاصة (حذف كامل بعد 4 ساعات من آخر نشاط مسجل خادمياً)، عادية (الوسائط 4 ساعات والنصوص 7 أيام)، مهمة (الوسائط 4 ساعات والنصوص 30 يوماً).
  - **لم يُحسم** من يختار وضع الاحتفاظ وهل يلزم قبول الطرفين. لا تفعّل حذفاً حياً يعتمد على هذا القرار قبل حسمه واعتماده. لا تغيّر قواعد الحذف أو الاستبقاء القانونية بقرار تنفيذي.
  - الغرف: دورة التوفر والحجز والاستئجار والدفع والإلغاء والاسترداد وانتهاء المدة ومنع الحجز المكرر؛ الأحداث وسعة المقاعد وRSVP ذري وقابل لإعادة المحاولة بأمان.
@@ -1817,7 +1817,7 @@ index 879604b0..bdf4105c 100644
  - PDF حتى 20 MiB للمالك المثبت فقط.
  
  هذه حدود قصوى وليست حصصاً مجانية أو سعراً. يفرض الخادم والماسح النوع الفعلي والتوقيع والحجم والمدة والأبعاد، ويطبق الحجر والفحص الأمني والتحويل الآمن وروابط الوصول المقيّدة.
- Mawdda Media Saver منتج موحد لحفظ الوسائط محلياً في الخاص والعام والغرف المستأجرة؛ تحقق خادمي من الاستحقاق عند كل حفظ. الحفظ المحلي لا يمدد الاحتفاظ على الخادم. لا تعتبر حدود الملفات حصة استخدام أو سعراً.
+ X-MOOD PLATFORM Media Saver منتج موحد لحفظ الوسائط محلياً في الخاص والعام والغرف المستأجرة؛ تحقق خادمي من الاستحقاق عند كل حفظ. الحفظ المحلي لا يمدد الاحتفاظ على الخادم. لا تعتبر حدود الملفات حصة استخدام أو سعراً.
  
  ## 9. الاقتصاد والكوينز والمحفظة والمتجر
  
@@ -1852,7 +1852,7 @@ index 879604b0..bdf4105c 100644
  ## 12. العقود والاتفاقيات ومركز العقود
  
  - قناة إعداد وإرسال وتوقيع العقود والاتفاقيات المعتمدة هي الويب حصراً عبر مركز العقود؛ لا تُعتبر رسائل واتساب أو دردشة غير مخصصة توقيعاً تعاقدياً.
- - النماذج الحالية تشمل: اتفاقية عضوية صناع مودة؛ تكليف مشرف إنتاج الفريق؛ تكليف مشرف الإنتاج العام؛ تكليف مشرف عام قسم الإعلانات وصناعة المحتوى؛ تعاون تجاري بالعمولة لمندوب الإعلانات؛ عقد تعاون إعلاني مع صناع المحتوى والمؤثرين؛ عقد إعلان مباشر؛ تكليف الإشراف القانوني/الإداري وإدارة العقود؛ تفويض مستقل بالتوقيع؛ إشعار إنهاء/فسخ/تعليق.
+ - النماذج الحالية تشمل: اتفاقية عضوية صناع X-MOOD PLATFORM؛ تكليف مشرف إنتاج الفريق؛ تكليف مشرف الإنتاج العام؛ تكليف مشرف عام قسم الإعلانات وصناعة المحتوى؛ تعاون تجاري بالعمولة لمندوب الإعلانات؛ عقد تعاون إعلاني مع صناع المحتوى والمؤثرين؛ عقد إعلان مباشر؛ تكليف الإشراف القانوني/الإداري وإدارة العقود؛ تفويض مستقل بالتوقيع؛ إشعار إنهاء/فسخ/تعليق.
  - اتفاقية صانع المحتوى العامة منفصلة عن عقد/تكليف كل عمل إنتاجي فردي. لا تدمج وصف «عضوية وتعاون إنتاج يصنع مواد الإنتاج المرئي والإعلاني» في نموذج عقد لا يخص هذا الغرض؛ يُستخدم النموذج المطابق لطبيعة العلاقة فقط.
  - مركز العقود يتضمن أربعة مقاعد قانونية/إدارية، صلاحيات محددة، سجل نسخ وبصمات، مراجعة وتنقيح، إرسال، تحقق هوية وبريد/عامل معتمد، توقيع متبادل، اعتماد الشركة من المالك أو مفوض مستقل صالح، أرشفة، إشعارات وسجل تدقيق.
  - التفويض بالتوقيع منفصل عن صفة المشرف؛ لا توقيع دون تفويض ساري ومحدد.
@@ -1862,7 +1862,7 @@ index 879604b0..bdf4105c 100644
  
  ## 13. الشركة والهوية البصرية والمكاتب
  
- - الشركة: **Production Home Company**؛ المنصة Mawdda منتج تابع وليست شعار الشركة.
+ - الشركة: **Production Home Company**؛ المنصة X-MOOD PLATFORM منتج تابع وليست شعار الشركة.
  - شعار الشركة الرسمي (وليس شعار المنصة) هو أصل الهوية المطلوب في رأس العقود، وخلفية/هوية بصرية لقسم Media Workspace وقسم Watch Ads مع تصميم الأزرار والأيقونات. لا يستبدل بشعار المنصة ولا يُخترع ملف شعار. يلزم ربط ملف الأصل المعتمد من المالك في سجل الأصول قبل إصدار العقود المصممة أو تفعيل الخلفيات.
  - المقر الرئيسي: دمشق، سوريا.
  - المكاتب التابعة: حلب، سوريا؛ غازي عنتاب، كهرمان مرعاش، أنطاكيا، إسطنبول، تركيا؛ الجزائر العاصمة ووهران، الجزائر؛ القاهرة، مصر.
@@ -1887,7 +1887,7 @@ index 879604b0..bdf4105c 100644
 -
 -**ب. مصادقة الجهاز المحلية:**
 -- LocalAuthentication/BiometricPrompt تتحقق محلياً من حضور المستخدم على جهازه فقط؛ لا تثبت وحدها الهوية المدنية أو liveness أو قرار التوثيق اليدوي أو إثباتاً تشفيرياً للخادم.
--- لا ترفع Mawdda عينات/قوالب/صور البصمة أو الوجه في مسار المصادقة المحلية. نجاح النافذة المحلية أو تصريح العميل لا يمنح 1,500 BetaCoins ولا شارة التوثيق اليدوي.
+-- لا ترفع X-MOOD PLATFORM عينات/قوالب/صور البصمة أو الوجه في مسار المصادقة المحلية. نجاح النافذة المحلية أو تصريح العميل لا يمنح 1,500 BetaCoins ولا شارة التوثيق اليدوي.
 -- أي مزود تحقق تشفيري/خارجي آخر يحتاج موافقة ومراجعة مستقلة ولا يستبدل المسار اليدوي المعتمد تلقائياً.
 +- المرجع الملزم للمكافأة والامتيازات هو القرار الحالي `REWARD-002`: لا تمنح مكافأة 1,500 BetaCoins ولا شارة/امتيازاً بيومترياً إلا بعد إثبات خادمي تشفيري challenge-bound مقاوم للتزوير، مع nonce وتوقيع وربط UID وحماية replay/revocation. المصادقة المحلية `local_auth` أو تصريح العميل وحده غير كافٍ.
 +- تجديد البريد مستقل وفق `REWARD-001`: دورة 90 يوماً ومكافأة 500 BetaCoins بعد تحقق خادمي exactly-once.
@@ -1908,7 +1908,7 @@ index 879604b0..bdf4105c 100644
  
  - Flutter/Dart، Firebase Authentication، Firestore، Storage، Cloud Functions، PWA، Android، iOS وفق مصفوفة القدرات.
  - Firebase المعتمد: `mawda-app-2026`، Project Number `697303475139`.
- - تسجيل iOS الحالي `com.mawdda.platform.app` محمي: لا تغيير أو حذف أو إعادة إنشاء أو استبدال إعداداته الصحيحة دون موافقة مستقلة.
+ - تسجيل iOS الحالي `com.X-MOOD PLATFORM.platform.app` محمي: لا تغيير أو حذف أو إعادة إنشاء أو استبدال إعداداته الصحيحة دون موافقة مستقلة.
  - Android يحافظ على هوية مفتاح التوقيع المعتمدة؛ لا مفتاح جديد ولا نشر Debug كإصدار عام. لا ترفع مفاتيح أو أسرار.
  - PWA لا يخزن الرسائل أو المحفظة أو بيانات الاعتماد في Cache غير آمن.
  - بيئة التطوير والمحاكيات منفصلة عن الإنتاج؛ لا تشغيل اختبارات أو seed على بيانات حقيقية.
@@ -1925,7 +1925,7 @@ index 879604b0..bdf4105c 100644
  
  - كل بند في الرؤية والدستور له معرف تتبع، ملف/مسار، اختبار، SHA، دليل ومالك قرار.
  - بحسب الحاجة: Flutter Analyze/Tests، Unit/Widget، Functions، Firestore/Storage Emulator، قواعد الأمان، تكامل، اقتصاد، احتفاظ، حجوزات، مكالمات، إعلانات، CodeQL وفحص البرمجيات الضارة.
- - مختبر 5000 شخصية مستودع مستقل: `productionhome2022-hash/mawdda-5000-simulation-lab`. لا يعلن نجاح 5000 إلا بتقرير يثبت SHA المنصة والمختبر والسيناريو والحجم والمدة والنتائج.
+ - مختبر 5000 شخصية مستودع مستقل: `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab`. لا يعلن نجاح 5000 إلا بتقرير يثبت SHA المنصة والمختبر والسيناريو والحجم والمدة والنتائج.
  - التمييز إلزامي بين كتابة الكود، نجاح التحليل، نجاح الاختبار، نجاح البناء، التوقيع، قبول الجهاز الحقيقي، النشر.
  - أي إخفاق يمنع إغلاق المسار المعني؛ لا تتجاوز الفجوات ولا تخفِها.
  
@@ -1971,25 +1971,25 @@ index 5945a07e..1c8c0a58 100644
 --- a/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
 +++ b/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
 @@ -1,98 +1,114 @@
- # الرؤية الشاملة الموحدة لمنصة مودة — MAWADDA Unified Platform Vision 2026
+ # الرؤية الشاملة الموحدة لمنصة X-MOOD PLATFORM — X-MOOD PLATFORM Unified Platform Vision 2026
  
 +**ملف المصالحة المرجعي:** [حصر المرجعيات ومصالحة الفروع 19 نوفمبر 2026](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) — يوضح مصادر الوثائق والعقود، وما نُقل من فرع الحوكمة، وما بقي في فروع مستقلة، ولا يغيّر حالة اعتماد أو تنفيذ أي بند.
 +
 +
  **الإصدار:** 1.0 — 19 نوفمبر 2026  
  **الحالة:** تجميع مرجعي موحد للمراجعة؛ ليس قبولاً نهائياً للتنفيذ أو تفويضاً بالنشر.  
- **الدستور الحاكم:** [دستور مودة الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md).
+ **الدستور الحاكم:** [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md).
  
  ## 1. التجربة والمنتج
  
- مودة منصة اجتماعية موحدة عبر Android وiOS والويب وPWA والحواسيب والأجهزة اللوحية، بهوية وعضوية ومحفظة واستحقاقات وصلاحيات مشتركة. تشمل العضو المسجل والضيف والملف الشخصي والاكتشاف والمحتوى الاجتماعي والتواصل والغرف والأحداث والمكالمات والإعلانات والمتجر والاقتصاد ومساعد Mawdda AI ولوحات الإدارة.
+ X-MOOD PLATFORM منصة اجتماعية موحدة عبر Android وiOS والويب وPWA والحواسيب والأجهزة اللوحية، بهوية وعضوية ومحفظة واستحقاقات وصلاحيات مشتركة. تشمل العضو المسجل والضيف والملف الشخصي والاكتشاف والمحتوى الاجتماعي والتواصل والغرف والأحداث والمكالمات والإعلانات والمتجر والاقتصاد ومساعد X-MOOD PLATFORM AI ولوحات الإدارة.
  
  الغاية تجربة عربية أصيلة متعددة اللغات، آمنة، راقية، قابلة للوصول والتوسع، لا تختزل في تطبيق دردشة أو متجر أو لوحة إعلانات منفصلة.
  
  ## 2. الهوية وتجربة الاستخدام
  
- - الاسم: مودة | MAWADDA. الشعار البصري للمنصة لا يزال قراراً مستقلاً عن شعار Production Home Company.
- - ألوان وهوية Mawdda المعتمدة في مواصفات المنتج: خمري عميق وذهبي شامبانيا، مع الوردي والسماوي الكريستالي والأزرق الملكي؛ زجاجية راقية متوازنة مع وضوح الأداء.
+ - الاسم: X-MOOD PLATFORM | X-MOOD PLATFORM. الشعار البصري للمنصة لا يزال قراراً مستقلاً عن شعار Production Home Company.
+ - ألوان وهوية X-MOOD PLATFORM المعتمدة في مواصفات المنتج: خمري عميق وذهبي شامبانيا، مع الوردي والسماوي الكريستالي والأزرق الملكي؛ زجاجية راقية متوازنة مع وضوح الأداء.
  - خلفيات مشتركة معتمدة تتضمن Moonlight & Silk وRose & Heart-light وRoyal Terrace at Sunset وCrystal Cyan/Blue Moonlight. خلفيات المحادثات الخاصة والغرف المستأجرة مستقلة ولا تستبدل بالخلفية العامة.
  - شعار الشركة يستخدم كهوية/خلفية في Media Workspace وWatch Ads وفي العقود وفق موافقة المالك والأصل الصحيح؛ لا يستخدم شعار المنصة مكانه.
  - دعم RTL/LTR، قارئات الشاشة، التباين، reduced motion، الهاتف واللوحي والويب وسطح المكتب، وحالات التحميل والفراغ والخطأ والانقطاع وانتهاء الاستحقاق.
@@ -2011,7 +2011,7 @@ index 5945a07e..1c8c0a58 100644
  
  ## 5. الوسائط والذاكرة المحلية
  
- صور/GIF/صوت/فيديو بحدود تقنية صارمة، ماسح آمن، حجر، مشتقات، صلاحيات وصول واحتفاظ. PDF للمالك المثبت فقط. Mawdda Media Saver منتج موحد للحفظ المحلي مع تحقق استحقاق خادمي لكل عملية، دون تمديد الاحتفاظ السحابي. أوضاع الاحتفاظ محددة، لكن سلطة اختيار الوضع وموافقة الطرفين ما زالت مسألة معلقة، لذا لا حذف حي مبني على افتراض.
+ صور/GIF/صوت/فيديو بحدود تقنية صارمة، ماسح آمن، حجر، مشتقات، صلاحيات وصول واحتفاظ. PDF للمالك المثبت فقط. X-MOOD PLATFORM Media Saver منتج موحد للحفظ المحلي مع تحقق استحقاق خادمي لكل عملية، دون تمديد الاحتفاظ السحابي. أوضاع الاحتفاظ محددة، لكن سلطة اختيار الوضع وموافقة الطرفين ما زالت مسألة معلقة، لذا لا حذف حي مبني على افتراض.
  
  ## 6. الاقتصاد الموحد
  
@@ -2033,7 +2033,7 @@ index 5945a07e..1c8c0a58 100644
  
  مركز العقود عبر الويب حصراً. نماذج منفصلة للعضوية والتكليفات والإعلانات والمندوبين والمؤثرين والإشراف القانوني والتفويض والتعليق/الإنهاء. الاتفاقية العامة للمؤثر منفصلة عن عقد كل عمل. العمولة تحدد لكل إعلان بقرار المالك ويقبلها المندوب صراحة؛ لا معدل عام. التوقيع متبادل والتحقق والتدقيق والأرشفة إلزامية. لا صرف عمولة قبل تعريف التسوية والضرائب والرسوم والاسترداد والنزاعات والمراجعة القانونية.
  
- ## 10. Mawdda AI
+ ## 10. X-MOOD PLATFORM AI
  
  مساعد تقني وشخصيات اجتماعية AI مستقبلية بوسم واضح، فصل بيانات، موافقة، اعتدال وسلامة، 18+ للمحتوى الرومانسي، ميزانيات وحدود إيقاف. هذه رؤية معتمدة وليست خدمة مكتملة أو إذناً بإطلاقها.
  
@@ -2091,24 +2091,24 @@ index b8575f3c..de1b5d7b 100644
 --- a/docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
 +++ b/docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
 @@ -1,159 +1,161 @@
- # نماذج العقود والاتفاقيات — Mawdda Advertising & Production 2026
+ # نماذج العقود والاتفاقيات — X-MOOD PLATFORM Advertising & Production 2026
  
  **الحالة:** مسودات تشغيلية موحدة للإدراج في مركز العقود؛ تتطلب مراجعة محامٍ مرخص في بلد الشركة وبلد الطرف قبل استخدامها أو توقيعها. لا تنشئ هذه المسودات بذاتها عقداً نافذاً.
  
  
  ## قيد القناة الإلزامي — الويب حصراً
  
- تُبرم وتُدار هذه الاتفاقية وجميع مراسلاتها ومرفقاتها ومراجعاتها وتعديلات نسخها وتوقيعاتها من خلال بوابة Mawdda على الويب حصراً. لا يتيح تطبيق الهاتف تسجيل العضوية المهنية أو مراجعة العقد أو قبوله أو توقيعه أو تبادل المراسلات القانونية بشأنه. يقتصر دور التطبيق على تنبيه عام بأن هناك إجراءً ينتظر الطرف في موقع الويب، دون عرض محتوى العقد أو فتح إجراء توقيع.
+ تُبرم وتُدار هذه الاتفاقية وجميع مراسلاتها ومرفقاتها ومراجعاتها وتعديلات نسخها وتوقيعاتها من خلال بوابة X-MOOD PLATFORM على الويب حصراً. لا يتيح تطبيق الهاتف تسجيل العضوية المهنية أو مراجعة العقد أو قبوله أو توقيعه أو تبادل المراسلات القانونية بشأنه. يقتصر دور التطبيق على تنبيه عام بأن هناك إجراءً ينتظر الطرف في موقع الويب، دون عرض محتوى العقد أو فتح إجراء توقيع.
  
  يجب التحقق خادمياً من App Check App ID الخاص بتطبيق الويب المعتمد، إلى جانب التحقق من هوية الطرف وصلاحياته والبريد الموثق والتحقق الإضافي المطلوب. لا يعد إخفاء زر في تطبيق الهاتف حماية كافية. لا تصبح الاتفاقية نافذة إلا بعد استكمال التوقيعات والاعتمادات المحددة فيها والتحقق من الصفة القانونية للممثل.
  
  ## أحكام مشتركة لكل النماذج
  
  ### أ. هوية الطرف الأول
- Production Home Company، مالكة/مشغلة منصة وتطبيق Mawdda، ويمثلها المالك أو ممثل الشركة المفوض قانوناً. يثبت الاسم القانوني الكامل للشركة ورقم التسجيل والعنوان وبيانات الممثل من مستندات الشركة الموثقة قبل اعتماد النموذج. لا تُخترع بيانات أو عناوين.
+ Production Home Company، مالكة/مشغلة منصة وتطبيق X-MOOD PLATFORM، ويمثلها المالك أو ممثل الشركة المفوض قانوناً. يثبت الاسم القانوني الكامل للشركة ورقم التسجيل والعنوان وبيانات الممثل من مستندات الشركة الموثقة قبل اعتماد النموذج. لا تُخترع بيانات أو عناوين.
  
  ### ب. الإخطار الإلكتروني
- تكون إشعارات Mawdda إلى الحساب الموثق والبريد الموثق المرتبط به وسيلة إخطار تعاقدية بالقدر الذي يسمح به القانون، مع حفظ نسخة الإشعار والطابع الزمني وسجل الإرسال والتسليم/الفشل. إذا اشترط القانون تبليغاً رسمياً إضافياً، يُستخدم إلى جانبه.
+ تكون إشعارات X-MOOD PLATFORM إلى الحساب الموثق والبريد الموثق المرتبط به وسيلة إخطار تعاقدية بالقدر الذي يسمح به القانون، مع حفظ نسخة الإشعار والطابع الزمني وسجل الإرسال والتسليم/الفشل. إذا اشترط القانون تبليغاً رسمياً إضافياً، يُستخدم إلى جانبه.
  
  ### ج. حق الشركة في الإنهاء
  تحتفظ الشركة/المنصة/الإدارة والمالك أو من يفوضه تفويضاً صحيحاً بحق تعليق أو إنهاء أو فسخ أو عدم تجديد العلاقة كلياً أو جزئياً، سواء بدأ التنفيذ أم لم يبدأ، ودون اشتراط إثبات إخلال متى أجاز العقد والقانون الإنهاء دون سبب. يسري الإنهاء من التاريخ المحدد في الإشعار أو من التاريخ الذي يوجبه القانون. لا يستحق الطرف الآخر أرباحاً مستقبلية أو تعويضاً عن أعمال لم تنفذ أو مدد لم تستحق، في الحدود المسموح بها قانوناً. تُسوّى الأعمال المنفذة والمستحقات والحقوق المكتسبة قبل تاريخ السريان، ما لم توقع مخالصة صحيحة. لا يسقط الإنهاء حقوقاً لا يجوز إسقاطها أو مسؤوليات نشأت قبل الإنهاء، ولا يمثل هذا النص إعفاءً مطلقاً من كل التزام سابق.
@@ -2121,7 +2121,7 @@ index b8575f3c..de1b5d7b 100644
  
  ---
  
- ## 1. اتفاقية عضوية صُنّاع مودة
+ ## 1. اتفاقية عضوية صُنّاع X-MOOD PLATFORM
  
  **الأطراف:** الشركة/المنصة والعضو المتقدم.
  
@@ -2197,7 +2197,7 @@ index b8575f3c..de1b5d7b 100644
  
  ## 6. عقد التعاون الإعلاني مع صُنّاع المحتوى والمؤثرين
  
- **الموضوع:** حملة محددة، مستقلة عن عضوية صُنّاع مودة.
+ **الموضوع:** حملة محددة، مستقلة عن عضوية صُنّاع X-MOOD PLATFORM.
  
  **بيانات الملحق:** حساب/قناة، روابط المواد، المنتج/الخدمة، نوع وعدد المنشورات/الفيديوهات، مواصفات المادة، الجمهور، المنطقة الجغرافية، جدول النشر، مدة بقاء المادة، المقابل والعملة والضرائب عند انطباقها، مراحل الدفع، المراجعات، الإفصاح الإعلاني.
  
@@ -2225,7 +2225,7 @@ index b8575f3c..de1b5d7b 100644
  
  **المهام:** إعداد المسودات، مراجعتها ضمن مؤهلاته، تجهيزها للإرسال، متابعة التوقيع، حفظ المرفقات في المستودع المركزي، متابعة المواعيد، وإعداد تقارير للمالك. لا يصف نفسه بمحامٍ أو موثق أو ممثل قانوني ما لم تثبت مؤهلاته وترخيصه.
  
- **السرية والحفظ:** جميع الملفات تحفظ مركزياً داخل Mawdda. يمنع الاحتفاظ بنسخ شخصية أو إرسالها إلى بريد شخصي أو تنزيلها محلياً إلا بتفويض صريح. تستخدم معاينة آمنة وعلامة مائية وسجل وصول. لا يمكن ضمان منع تصوير الشاشة خارج التطبيق.
+ **السرية والحفظ:** جميع الملفات تحفظ مركزياً داخل X-MOOD PLATFORM. يمنع الاحتفاظ بنسخ شخصية أو إرسالها إلى بريد شخصي أو تنزيلها محلياً إلا بتفويض صريح. تستخدم معاينة آمنة وعلامة مائية وسجل وصول. لا يمكن ضمان منع تصوير الشاشة خارج التطبيق.
  
  **التوقيع والتفويض:** اتفاقية التكليف لا تمنح سلطة توقيع. التفويض وثيقة مستقلة تحدد أنواع العقود والجهة التي يمثلها والحدود المالية والمدة والتوقيع المشترك، ويجب أن يكون صحيحاً وفق قانون الشركة. لا يفوض المشرف غيره.
  
@@ -2260,7 +2260,7 @@ index 00000000..0f6c9a9b
 --- /dev/null
 +++ b/docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md
 @@ -0,0 +1,149 @@
-+# Mawdda Platform 2026 — Structural Governance & Biometric Verification Decisions
++# X-MOOD PLATFORM 2026 — Structural Governance & Biometric Verification Decisions
 +
 +**Decision date:** 2026-11-19  
 +**Status:** Owner-approved requirements; implementation is in progress on an isolated development branch. This document is not evidence that the workflows are already implemented or production-ready.
@@ -2286,7 +2286,7 @@ index 00000000..0f6c9a9b
 +### 2.1 Member submission
 +
 +- Biometric verification is voluntary and initiated from the member's account.
-+- The member records an audio sample reading a short phrase generated/displayed by Mawdda from the platform's approved phrase options.
++- The member records an audio sample reading a short phrase generated/displayed by X-MOOD PLATFORM from the platform's approved phrase options.
 +- The member then records a live video clip of movement using the in-app camera. Required duration: **3–5 seconds**.
 +- The request is submitted with the account's registered full name, username, immutable UID, and registered gender value, plus submission timestamp and attempt number.
 +- A member may have only one active/pending request at a time. Repeated submissions, modified clients, and concurrent calls must not create parallel requests or extra attempts.
@@ -2415,7 +2415,7 @@ index 00000000..ebc8af38
 --- /dev/null
 +++ b/docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
 @@ -0,0 +1,59 @@
-+# Mawdda Platform — Test Account System
++# X-MOOD PLATFORM — Test Account System
 +
 +Status: **Phase 0/1 foundation**. This specification and its validated persona catalogue are committed; it does not claim that Firebase test users, profile screens, owner console impersonation, payment rails, or every end-to-end scenario have already been provisioned.
 +
@@ -2481,11 +2481,11 @@ index 00000000..9f22c84e
 --- /dev/null
 +++ b/docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
 @@ -0,0 +1,84 @@
-+# Mawdda Test Center — operator runbook
++# X-MOOD PLATFORM Test Center — operator runbook
 +
 +## Purpose and release gates
 +
-+This is the repeatable engineering test environment for Mawdda Platform 2026. It is not a production account manager. All seeded identities and fixtures belong to Firebase Emulator Suite projects whose IDs start with `demo-mawda-` or `demo-mawdda-`. Never point this workflow at a live Firebase project.
++This is the repeatable engineering test environment for X-MOOD PLATFORM 2026. It is not a production account manager. All seeded identities and fixtures belong to Firebase Emulator Suite projects whose IDs start with `demo-X-MOOD PLATFORM-` or `demo-X-MOOD PLATFORM-`. Never point this workflow at a live Firebase project.
 +
 +A release candidate is not considered ready because one unit-test command passes. The release checklist is:
 +1. backend TypeScript build and Node unit tests;
@@ -2519,7 +2519,7 @@ index 00000000..9f22c84e
 +npm run test:seed-accounts
 +```
 +
-+This starts only Auth and Firestore emulators with a demo project ID. The script additionally requires explicit `MAWDDA_ALLOW_TEST_SEED=1`, emulator host variables, and the allowlisted project prefix. It writes newly generated credentials to `.mawdda-test-credentials.local.json` in the functions directory with owner-only file permissions. This file must never be committed or shared. Re-running rotates the emulator passwords.
++This starts only Auth and Firestore emulators with a demo project ID. The script additionally requires explicit `MAWDDA_ALLOW_TEST_SEED=1`, emulator host variables, and the allowlisted project prefix. It writes newly generated credentials to `.X-MOOD PLATFORM-test-credentials.local.json` in the functions directory with owner-only file permissions. This file must never be committed or shared. Re-running rotates the emulator passwords.
 +
 +The guest must be created using Firebase anonymous sign-in in the client test flow; the provisioner creates only its non-authenticated profile fixture.
 +
@@ -2615,7 +2615,7 @@ index 2ec84bf9..9a21b7e9 100644
 +++ b/functions/package.json
 @@ -1,55 +1,57 @@
  {
-   "name": "mawda-platform-functions",
+   "name": "x-mood-platform-functions",
    "private": true,
    "main": "lib/index.js",
    "engines": {
@@ -2626,42 +2626,42 @@ index 2ec84bf9..9a21b7e9 100644
      "build:watch": "tsc --watch",
      "test": "npm run build && node --check scripts/bootstrap-owner.cjs && node --check scripts/test-signed-urls-http.cjs && node --check scripts/test-retention-storage.cjs && node --test test/*.test.js",
      "bootstrap:owner": "node scripts/bootstrap-owner.cjs",
-     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-rules \"node --test test/rules/*.test.js\"",
-     "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-media \"node --test test/integration/media-callables.integration.test.js\"",
+     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-rules \"node --test test/rules/*.test.js\"",
+     "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-media \"node --test test/integration/media-callables.integration.test.js\"",
      "test:media-signed-urls-http": "npm run build && node scripts/test-signed-urls-http.cjs",
      "test:signed-urls-http": "node scripts/test-signed-urls-http.cjs",
-     "test:retention-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-retention \"node --test test/integration/chat-retention.integration.test.js\"",
-     "test:message-deletion-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-message-deletion \"node --test test/integration/direct-message-deletion.integration.test.js\"",
+     "test:retention-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-retention \"node --test test/integration/chat-retention.integration.test.js\"",
+     "test:message-deletion-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-message-deletion \"node --test test/integration/direct-message-deletion.integration.test.js\"",
      "test:retention-gcs": "npm run build && node scripts/test-retention-storage.cjs",
-     "test:owner-audit-export-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-owner-audit \"node --test test/integration/owner-audit-export.integration.test.js\"",
-     "test:media-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-legal-hold \"node --test test/integration/media-legal-hold.integration.test.js\"",
+     "test:owner-audit-export-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-audit \"node --test test/integration/owner-audit-export.integration.test.js\"",
+     "test:media-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-legal-hold \"node --test test/integration/media-legal-hold.integration.test.js\"",
      "test:media-scanner-live-e2e": "npm run build && node scripts/test-live-media-scanner-e2e.cjs",
-     "test:profile-media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-profile-media \"node --test test/integration/member-profile-media.integration.test.js\"",
-     "test:message-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-message-hold \"node --test test/integration/message-legal-hold.integration.test.js\"",
-     "test:wallet-store-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-wallet-store \"node --test test/integration/wallet-store.integration.test.js\"",
-     "test:guest-privacy-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-guest-privacy \"node --test test/integration/guest-privacy.integration.test.js\"",
-     "test:safety-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-safety \"node --test test/integration/safety-cases.integration.test.js\"",
-     "test:push-token-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-push-tokens \"node --test test/integration/push-token.integration.test.js\"",
-     "test:room-rental-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-rental \"node --test test/integration/room-rental.integration.test.js\"",
--    "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
-+    "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
-     "test:email-renewal-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-email-renewal \"node --test test/integration/email-verification-renewal.integration.test.js\"",
-     "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
-     "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-events \"node --test test/integration/room-events.integration.test.js\"",
+     "test:profile-media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-profile-media \"node --test test/integration/member-profile-media.integration.test.js\"",
+     "test:message-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-message-hold \"node --test test/integration/message-legal-hold.integration.test.js\"",
+     "test:wallet-store-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-wallet-store \"node --test test/integration/wallet-store.integration.test.js\"",
+     "test:guest-privacy-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-guest-privacy \"node --test test/integration/guest-privacy.integration.test.js\"",
+     "test:safety-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-safety \"node --test test/integration/safety-cases.integration.test.js\"",
+     "test:push-token-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-push-tokens \"node --test test/integration/push-token.integration.test.js\"",
+     "test:room-rental-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-rental \"node --test test/integration/room-rental.integration.test.js\"",
+-    "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
++    "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
+     "test:email-renewal-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-email-renewal \"node --test test/integration/email-verification-renewal.integration.test.js\"",
+     "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
+     "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-events \"node --test test/integration/room-events.integration.test.js\"",
      "test:emulator-backup-restore": "node scripts/test-emulator-backup-restore.cjs",
-     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-guest-session \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
-     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-personas \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
-     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=mawdda-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-persona-load 'MAWDDA_LOAD_FIXTURE=mawdda-load-artifacts/personas.json MAWDDA_LOAD_REPORT=mawdda-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
-     "test:engagement-rewards-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-engagement-rewards \"node --test test/integration/engagement-rewards.integration.test.js\"",
-     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
+     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-guest-session \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
+     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-personas \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
+     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=X-MOOD PLATFORM-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-load 'MAWDDA_LOAD_FIXTURE=X-MOOD PLATFORM-load-artifacts/personas.json MAWDDA_LOAD_REPORT=X-MOOD PLATFORM-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
+     "test:engagement-rewards-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-engagement-rewards \"node --test test/integration/engagement-rewards.integration.test.js\"",
+     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
 -    "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:media-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-entitlement-grants-integration && npm run test:wallet-store-integration && npm run test:featured-ad-finance-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:call-signaling-integration && npm run test:emulator-backup-restore && npm run test:push-token-integration && npm run test:biometric-integration && npm run test:engagement-rewards-integration && npm run test:email-renewal-integration && npm run test:safety-integration && npm run test:guest-privacy-integration && npm run test:guest-session-integration && npm run test:owner-audit-export-integration && npm run test:media-legal-hold-integration && npm run test:profile-media-integration && npm run test:premium-profile-integration && npm run test:message-legal-hold-integration",
 +    "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:media-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-entitlement-grants-integration && npm run test:role-capacity-integration && npm run test:wallet-store-integration && npm run test:store-gifting-integration && npm run test:featured-ad-finance-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:call-signaling-integration && npm run test:emulator-backup-restore && npm run test:push-token-integration && npm run test:biometric-integration && npm run test:engagement-rewards-integration && npm run test:email-renewal-integration && npm run test:safety-integration && npm run test:guest-privacy-integration && npm run test:guest-session-integration && npm run test:owner-audit-export-integration && npm run test:media-legal-hold-integration && npm run test:profile-media-integration && npm run test:premium-profile-integration && npm run test:message-legal-hold-integration",
-     "test:owner-entitlement-grants-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-owner-entitlement-grants \"node --test test/integration/owner-entitlement-grants.integration.test.js\"",
-     "test:call-signaling-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-calls \"node --test test/integration/call-signaling.integration.test.js\"",
--    "test:featured-ad-finance-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-featured-ad-finance \"node --test test/integration/featured-ad-finance.integration.test.js\""
-+    "test:featured-ad-finance-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-featured-ad-finance \"node --test test/integration/featured-ad-finance.integration.test.js\"",
-+    "test:role-capacity-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-role-capacity \"node --test test/integration/specialized-role-capacity.integration.test.js\"",
-+    "test:store-gifting-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-store-gifting \"node --test test/integration/store-gifting.integration.test.js\""
+     "test:owner-entitlement-grants-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-entitlement-grants \"node --test test/integration/owner-entitlement-grants.integration.test.js\"",
+     "test:call-signaling-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-calls \"node --test test/integration/call-signaling.integration.test.js\"",
+-    "test:featured-ad-finance-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-featured-ad-finance \"node --test test/integration/featured-ad-finance.integration.test.js\""
++    "test:featured-ad-finance-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-featured-ad-finance \"node --test test/integration/featured-ad-finance.integration.test.js\"",
++    "test:role-capacity-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-role-capacity \"node --test test/integration/specialized-role-capacity.integration.test.js\"",
++    "test:store-gifting-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-store-gifting \"node --test test/integration/store-gifting.integration.test.js\""
    },
    "dependencies": {
      "firebase-admin": "^13.0.0",
@@ -3723,14 +3723,14 @@ index 13b1c3e6..6d18f97c 100644
      });
      if (staleTokens > 0) await batch.commit();
    } catch (error) {
-     logger.warn("Mawda push notification delivery failed", { recipientUid: uid, error });
+     logger.warn("X-MOOD PLATFORM push notification delivery failed", { recipientUid: uid, error });
    }
  }
  function requireWebPortalAccess(request: { app?: { appId?: string } | null }): void {
    if (!isAllowedLegalPortalAppId(request.app?.appId, mawddaLegalPortalAppIds.value())) {
      throw new HttpsError(
        "failed-precondition",
-       "هذه الخدمة متاحة حصراً عبر بوابة Mawdda على الويب.",
+       "هذه الخدمة متاحة حصراً عبر بوابة X-MOOD PLATFORM على الويب.",
      );
    }
  }
@@ -3930,7 +3930,7 @@ index 13b1c3e6..6d18f97c 100644
    throw new HttpsError(
      "failed-precondition",
 -    "مكافأة التوثيق البيومتري معلّقة مؤقتاً حتى اكتمال التحقق التشفيري المرتبط بالجهاز. نجاح نافذة النظام وحده لا يكفي لمنح الكوينز.",
-+    "المصادقة المحلية للهاتف ليست توثيقاً بيومترياً في مودة. استخدم طلب التوثيق ومراجعة Super Owner.",
++    "المصادقة المحلية للهاتف ليست توثيقاً بيومترياً في X-MOOD PLATFORM. استخدم طلب التوثيق ومراجعة Super Owner.",
 +  );
 +});
 +
@@ -4838,7 +4838,7 @@ index 13b1c3e6..6d18f97c 100644
        (room.data()?.ownerUid === uid && room.data()?.status === "frozen")))
      .map((room) => ({
        roomId: room.id,
-       name: room.data()?.name ?? "غرفة مودة",
+       name: room.data()?.name ?? "غرفة X-MOOD PLATFORM",
        kind: room.data()?.kind ?? "public",
        audience: room.data()?.audience ?? "unknown",
        memberCount: room.data()?.memberCount ?? 0,
@@ -4873,7 +4873,7 @@ index 13b1c3e6..6d18f97c 100644
        const data = room.data();
        return {
          roomId: room.id,
-         name: data.name ?? "غرفة مودة",
+         name: data.name ?? "غرفة X-MOOD PLATFORM",
          kind: "public",
          audience: data.audience ?? "unknown",
          memberCount: data.memberCount ?? 0,
@@ -5117,7 +5117,7 @@ index 13b1c3e6..6d18f97c 100644
    requestId: string,
    reason: string,
  ): Promise<Record<string, unknown>> {
-   const grantId = createHash("sha256").update(`mawdda-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
+   const grantId = createHash("sha256").update(`X-MOOD PLATFORM-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
    const memberRef = db.collection("users").doc(targetUid);
    const itemRef = db.collection("storeCatalog").doc(itemId);
    const entitlementRef = memberRef.collection("entitlements").doc(itemId);
@@ -5284,7 +5284,7 @@ index 13b1c3e6..6d18f97c 100644
 +  const catalogVersionRef = db.collection("storeCatalogVersions").doc(itemId)
 +    .collection("versions").doc(String(expectedCatalogVersion));
 +  const giftId = createHash("sha256")
-+    .update(`mawdda-store-gift-v1:${senderUid}:${requestId}`).digest("hex");
++    .update(`X-MOOD PLATFORM-store-gift-v1:${senderUid}:${requestId}`).digest("hex");
 +  const giftRef = db.collection("storeGifts").doc(giftId);
 +  const ledgerRef = senderRef.collection("walletLedger").doc(`store_gift_${giftId}`);
 +  const entitlementRef = recipientRef.collection("entitlements").doc(itemId);
@@ -8093,7 +8093,7 @@ index f5e5655f..7e2d1514 100644
 +    enabled: false, version: 0, maxAudioBytes: 1024 * 1024,
 +    maxVideoBytes: 2 * 1024 * 1024, uploadWindowMinutes: 15,
 +    mediaAccessTtlSeconds: 300,
-+    phrases: [{ id: "phrase_ar_1", text: "هذه جملة تحقق خاصة بمنصة مودة." }],
++    phrases: [{ id: "phrase_ar_1", text: "هذه جملة تحقق خاصة بمنصة X-MOOD PLATFORM." }],
 +  });
 +  try {
 +    await assert.rejects(
@@ -8107,7 +8107,7 @@ index f5e5655f..7e2d1514 100644
 +        expectedVersion: 0, enabled: true,
 +        maxAudioBytes: 1024 * 1024, maxVideoBytes: 2 * 1024 * 1024,
 +        uploadWindowMinutes: 15, mediaAccessTtlSeconds: 300,
-+        phrases: [{ id: "phrase_ar_1", text: "هذه جملة تحقق خاصة بمنصة مودة." }],
++        phrases: [{ id: "phrase_ar_1", text: "هذه جملة تحقق خاصة بمنصة X-MOOD PLATFORM." }],
 +      })),
 +      (error) => error && error.code === "failed-precondition",
 +    );
@@ -8983,7 +8983,7 @@ index 93bb6f43..2dd96694 100644
    } },
  });
  const makeGrantId = (requestId, uid) =>
-   createHash("sha256").update(`mawdda-owner-grant-v1:${requestId}:${uid}`).digest("hex");
+   createHash("sha256").update(`X-MOOD PLATFORM-owner-grant-v1:${requestId}:${uid}`).digest("hex");
  
  test("owner free grant is MFA-gated, audited, coin-neutral, idempotent and repeatable", async () => {
    assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
@@ -9187,9 +9187,9 @@ index 307bed02..8a9f921f 100644
 @@ -107,197 +107,207 @@ test("premium profile features enforce entitlements, count unique views, and ran
      );
      // Ordinary Latin letters, digits and spaces are valid title characters.
-     await setMemberCustomTitle.run(call(targetUid, { title: "Mawdda 2026" }));
+     await setMemberCustomTitle.run(call(targetUid, { title: "X-MOOD PLATFORM 2026" }));
      const asciiTitleView = await getMemberProfile.run(call(targetUid, { userId: targetUid }));
-     assert.equal(asciiTitleView.activeTitle, "Mawdda 2026");
+     assert.equal(asciiTitleView.activeTitle, "X-MOOD PLATFORM 2026");
      // Actual control characters are rejected; the validator must not reject
      // ordinary letters such as "u" or digits as if they were escape syntax.
      await assert.rejects(
@@ -9210,10 +9210,10 @@ index 307bed02..8a9f921f 100644
        new Set(profileEntitlements.map(([itemId]) => itemId)),
      );
  
-     await setMemberProfileVisitorGreeting.run(call(targetUid, { greeting: "أهلاً بك في مودة!" }));
+     await setMemberProfileVisitorGreeting.run(call(targetUid, { greeting: "أهلاً بك في X-MOOD PLATFORM!" }));
      await setMemberPinnedProfileSection.run(call(targetUid, { section: "gallery" }));
      const updatedTarget = (await targetRef.get()).data();
-     assert.equal(updatedTarget.profileVisitorGreeting, "أهلاً بك في مودة!");
+     assert.equal(updatedTarget.profileVisitorGreeting, "أهلاً بك في X-MOOD PLATFORM!");
      assert.equal(updatedTarget.pinnedProfileSection, "gallery");
  
      const discovery = await discoverMembers.run(call(viewerUid));
@@ -9332,9 +9332,9 @@ index 307bed02..8a9f921f 100644
      );
      assert.equal(profileView.discoveryBoostActive, true);
  
-     await setMemberCustomTitle.run(call(memberUid, { title: "سفير مودة" }));
+     await setMemberCustomTitle.run(call(memberUid, { title: "سفير X-MOOD PLATFORM" }));
      const customized = await getMemberProfile.run(call(memberUid, { userId: memberUid }));
-     assert.equal(customized.activeTitle, "سفير مودة");
+     assert.equal(customized.activeTitle, "سفير X-MOOD PLATFORM");
  
      await entitlementRefs[0].update({ expiresAt: Timestamp.fromMillis(Date.now() - 1000) });
      await entitlementRefs[2].update({ expiresAt: Timestamp.fromMillis(Date.now() - 1000) });
@@ -9573,7 +9573,7 @@ index 00000000..a9c34bd7
 +  const recipientRef = db.collection("users").doc(recipientUid);
 +  const entitlementRef = recipientRef.collection("entitlements").doc(itemId);
 +  const giftId = createHash("sha256").update(
-+    `mawdda-store-gift-v1:${senderUid}:${requestId}`,
++    `X-MOOD PLATFORM-store-gift-v1:${senderUid}:${requestId}`,
 +  ).digest("hex");
 +  const giftRef = db.collection("storeGifts").doc(giftId);
 +  const ledgerRef = senderRef.collection("walletLedger").doc(`store_gift_${giftId}`);
@@ -10895,7 +10895,7 @@ index 00000000..c195cb36
 +        setState(() => _message = 'يجب السماح باستخدام الميكروفون لإكمال التسجيل.');
 +        return;
 +      }
-+      final path = '${Directory.systemTemp.path}/mawdda-biometric-${DateTime.now().microsecondsSinceEpoch}.m4a';
++      final path = '${Directory.systemTemp.path}/X-MOOD PLATFORM-biometric-${DateTime.now().microsecondsSinceEpoch}.m4a';
 +      await _recorder.start(
 +        const RecordConfig(encoder: AudioEncoder.aacLc, sampleRate: 44100, bitRate: 128000),
 +        path: path,
@@ -11393,7 +11393,7 @@ index c23d79b0..fadfc6a5 100644
    bool _sending = false;
  
    static const _labels = <String, String>{
-     'platform_admin': 'إدارة منصة مودة',
+     'platform_admin': 'إدارة منصة X-MOOD PLATFORM',
 -    'super_admin': 'السوبر أدمن',
 +    'super_admin': 'Super Owner — مالك المنصة',
      'anonymous': 'مجهول',
@@ -11520,7 +11520,7 @@ index 0838c057..b5c55855 100644
  
    Future<void> _purchase(Map<String, dynamic> item) async {
      final itemId = item['itemId'] as String?;
-     final name = item['name'] as String? ?? 'عنصر مودة';
+     final name = item['name'] as String? ?? 'عنصر X-MOOD PLATFORM';
      final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
 -    if (itemId == null || itemId.isEmpty || price <= 0 || _purchasingItemId != null) return;
 +    final catalogVersion = (item['version'] as num?)?.toInt();
@@ -11642,7 +11642,7 @@ index 0838c057..b5c55855 100644
    Widget build(BuildContext context) {
      return Scaffold(
        appBar: AppBar(
-         title: const Text('متجر مودة'),
+         title: const Text('متجر X-MOOD PLATFORM'),
          actions: [
            IconButton(
              tooltip: 'سجل الاستحقاقات المجانية',
@@ -11725,7 +11725,7 @@ index 0838c057..b5c55855 100644
                    ),
                  ),
                ...visibleItems.map((item) {
-                 final name = item['name'] as String? ?? 'عنصر من مودة';
+                 final name = item['name'] as String? ?? 'عنصر من X-MOOD PLATFORM';
                  final description = item['description'] as String? ?? '';
                  final category = item['category'] as String? ?? 'feature';
                  final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
@@ -12030,7 +12030,7 @@ index 9c24a165..33c95ba0 100644
        context: context,
        builder: (dialogContext) => StatefulBuilder(
          builder: (dialogContext, setDialogState) => AlertDialog(
-           title: const Text('إنشاء غرفة مودة'),
+           title: const Text('إنشاء غرفة X-MOOD PLATFORM'),
            content: SizedBox(
              width: 420,
              child: Column(
@@ -12163,7 +12163,7 @@ index 9c24a165..33c95ba0 100644
    @override
    Widget build(BuildContext context) => Scaffold(
      appBar: AppBar(
--      title: const Text('غرفة عمليات مالك مودة'),
+-      title: const Text('غرفة عمليات مالك X-MOOD PLATFORM'),
 +      title: const Text('Super Owner | غرفة عمليات المالك'),
        actions: [
          IconButton(

@@ -148,9 +148,9 @@ Reviewed against development-branch source at `b0f7c4af1ad739295e3778925c68134a0
 
 ### Validation evidence
 - Accumulated source/test head: `b0f7c4af1ad739295e3778925c68134a0c7977bb`.
-- GitHub Actions `Mawdda economy regression` run `45961078669`: **success**, including featured-ad reward policy regressions.
-- GitHub Actions `Validate Mawda` run `45961078701`: Functions compile/unit and server evidence/authorization/biometric integration jobs completed successfully; the separate Flutter job was still running at documentation time.
-- GitHub Actions `Mawdda Test Center` run `45961078680`: Flutter analysis/tests/web release build completed successfully; complete backend emulator journeys were still running at documentation time.
+- GitHub Actions `X-MOOD PLATFORM economy regression` run `45961078669`: **success**, including featured-ad reward policy regressions.
+- GitHub Actions `Validate X-MOOD PLATFORM` run `45961078701`: Functions compile/unit and server evidence/authorization/biometric integration jobs completed successfully; the separate Flutter job was still running at documentation time.
+- GitHub Actions `X-MOOD PLATFORM Test Center` run `45961078680`: Flutter analysis/tests/web release build completed successfully; complete backend emulator journeys were still running at documentation time.
 
 ### Remaining integration work
 - Connect a trusted playback/visibility evidence source with replay protection and immutable session evidence; do not promote client heartbeat to trusted evidence.

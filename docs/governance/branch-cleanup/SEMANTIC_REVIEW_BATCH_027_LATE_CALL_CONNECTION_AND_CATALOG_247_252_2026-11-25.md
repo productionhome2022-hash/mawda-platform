@@ -1,6 +1,6 @@
 # Semantic review batch 027 — late room-call connections and catalog contracts
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 247–252 (6 commits).
 

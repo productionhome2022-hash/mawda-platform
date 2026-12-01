@@ -1,6 +1,6 @@
-Branch: codex/mawda-unified-constitution-vision-2026-11-19
+Branch: codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
 Branch SHA: 53bf236076d617f625b1b4225eb014e5c90e17fb
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -10,7 +10,7 @@ Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 8a1c8d0b93ed43570c523ab2d8c2598648ddac0e
 
 --- Changed files relative to common ancestor ---
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 A	docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md
@@ -76,7 +76,7 @@ M	lib/services/super_admin_security_service.dart
 M	storage.rules
 
 --- Diff statistics ---
- .github/workflows/mawdda-domain-regression.yml     |    3 +
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |    3 +
  .github/workflows/validate.yml                     |    5 +
  ...IC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md |   58 +
  docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md |   54 +
@@ -144,15 +144,15 @@ M	storage.rules
 
 --- Whitespace / patch validation ---
 docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md:9: trailing whitespace.
-+**فرع التجميع:** `codex/mawda-unified-constitution-vision-2026-11-19`  
++**فرع التجميع:** `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`  
 docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:3: trailing whitespace.
 +**تاريخ اللقطة:** 19 نوفمبر 2026  
 docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:4: trailing whitespace.
 +**الفترة المطلوب حصرها:** 16–19 نوفمبر 2026  
 docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:5: trailing whitespace.
-+**فرع التجميع:** `codex/mawda-unified-constitution-vision-2026-11-19`  
++**فرع التجميع:** `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`  
 docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:6: trailing whitespace.
-+**الفرع الأم الذي بُنيت عليه اللقطة:** `codex/mawda-full-platform-implementation`  
++**الفرع الأم الذي بُنيت عليه اللقطة:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:7: trailing whitespace.
 +**SHA الأساس عند إنشاء فرع التجميع:** `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`  
 docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md:3: trailing whitespace.
@@ -160,7 +160,7 @@ docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md:3: trailing 
 DIFF_CHECK: WARN
 
 --- Source-only commits ---
-53bf2360 (origin/codex/mawda-unified-constitution-vision-2026-11-19) test: assert featured-ad event stores immutable financial snapshot
+53bf2360 (origin/codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19) test: assert featured-ad event stores immutable financial snapshot
 5e6ac39f fix: verify featured-ad replay against immutable financial snapshot
 be0c8db4 fix: reject anonymous sessions before financial store and coin operations
 88a229f0 test: provide catalog version for guest purchase denial

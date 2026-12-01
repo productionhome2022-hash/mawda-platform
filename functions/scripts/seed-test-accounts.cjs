@@ -11,7 +11,7 @@ const { getFirestore, FieldValue } = require("firebase-admin/firestore");
 const catalogue = require("../test/fixtures/test-account-personas.json");
 
 function fail(message) {
-  console.error(`[mawdda-test-seed] REFUSED: ${message}`);
+  console.error(`[X-MOOD PLATFORM-test-seed] REFUSED: ${message}`);
   process.exit(1);
 }
 
@@ -46,8 +46,8 @@ if (process.env.FUNCTIONS_EMULATOR !== "true" && process.env.MAWDDA_ALLOW_TEST_S
 const app = getApps()[0] || initializeApp({ projectId });
 const auth = getAuth(app);
 const db = getFirestore(app);
-const testEmailDomain = "test.mawdda.invalid";
-const outputPath = path.resolve(process.cwd(), ".mawdda-test-credentials.local.json");
+const testEmailDomain = "test.X-MOOD PLATFORM.invalid";
+const outputPath = path.resolve(process.cwd(), ".X-MOOD PLATFORM-test-credentials.local.json");
 
 function randomPassword() {
   return `Mw!${crypto.randomBytes(24).toString("base64url")}9a`;
@@ -189,6 +189,6 @@ async function main() {
 }
 
 main().catch((error) => {
-  console.error("[mawdda-test-seed] failed:", error);
+  console.error("[X-MOOD PLATFORM-test-seed] failed:", error);
   process.exitCode = 1;
 });

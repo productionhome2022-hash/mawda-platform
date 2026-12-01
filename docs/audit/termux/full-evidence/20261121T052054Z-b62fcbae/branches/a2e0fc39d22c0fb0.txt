@@ -1,4 +1,4 @@
-BRANCH: codex/mawdda-deep-governance-audit-2026-11-19
+BRANCH: codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19
 SHA: ae21101e7e76001b64b43b6bf515c85ea028f34e
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 
@@ -41,7 +41,7 @@ A	docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md
 docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md:2: trailing whitespace.
 +**Audit date:** 2026-11-19  
 docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md:3: trailing whitespace.
-+**Audit branch:** `codex/mawdda-deep-governance-audit-2026-11-19`  
++**Audit branch:** `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`  
 docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md:4: trailing whitespace.
-+**Audited development line:** `codex/mawda-full-platform-implementation`  
++**Audited development line:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 DIFF_CHECK=WARNING

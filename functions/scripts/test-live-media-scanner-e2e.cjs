@@ -281,7 +281,7 @@ async function verifyCallbackRejectsUnauthenticatedRequests() {
     method: "POST",
     headers: {
       "content-type": "application/json",
-      "x-mawadda-scanner-signature": "0".repeat(64),
+      "x-X-MOOD PLATFORM-scanner-signature": "0".repeat(64),
     },
     body,
   });

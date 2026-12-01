@@ -12,13 +12,13 @@ RELEASE_METADATA = (ROOT / "tool/verify_android_release_metadata.py").read_text(
 
 class AndroidReleaseContractTests(unittest.TestCase):
     def test_application_id_and_release_signing_identity_are_fixed(self):
-        self.assertIn('applicationId = "com.mawdda.platform.app"', GRADLE)
+        self.assertIn('applicationId = "com.X-MOOD PLATFORM.platform.app"', GRADLE)
         self.assertIn('signingConfig = signingConfigs.getByName("release")', GRADLE)
         self.assertIn("MISSING_RELEASE_KEYSTORE_CONFIG", GRADLE)
 
     def test_release_checkout_is_pinned_to_dispatch_commit(self):
         self.assertIn("ref: ${{ github.sha }}", WORKFLOW)
-        self.assertNotIn("ref: codex/mawda-full-platform-implementation", WORKFLOW)
+        self.assertNotIn("ref: codex/X-MOOD PLATFORM-full-platform-implementation", WORKFLOW)
 
     def test_release_workflow_builds_apk_and_aab(self):
         self.assertIn("flutter build apk --release", WORKFLOW)
@@ -26,8 +26,8 @@ class AndroidReleaseContractTests(unittest.TestCase):
         self.assertIn("flutter build appbundle --release --dart-define=MAWDDA_FIREBASE_ENV=production", WORKFLOW)
         self.assertIn("MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64", WORKFLOW)
         self.assertEqual(WORKFLOW.count("--dart-define=MAWDDA_FIREBASE_ENV=production"), 3)
-        self.assertIn("mawdda-google-play-release.aab", WORKFLOW)
-        self.assertIn("mawdda-universal-release.apk", WORKFLOW)
+        self.assertIn("X-MOOD PLATFORM-google-play-release.aab", WORKFLOW)
+        self.assertIn("X-MOOD PLATFORM-universal-release.apk", WORKFLOW)
 
     def test_release_workflow_validates_aab_and_apk_package_versions(self):
         self.assertIn("tool/verify_android_release_metadata.py", WORKFLOW)
@@ -50,7 +50,7 @@ class AndroidReleaseContractTests(unittest.TestCase):
     def test_nonproduction_debug_aab_packaging_is_exercised_in_ci(self):
         self.assertIn("flutter build appbundle --debug", BOOTSTRAP_WORKFLOW)
         self.assertIn("app-debug.aab", BOOTSTRAP_WORKFLOW)
-        self.assertIn("mawdda-android-debug-aab-nonprod", BOOTSTRAP_WORKFLOW)
+        self.assertIn("X-MOOD PLATFORM-android-debug-aab-nonprod", BOOTSTRAP_WORKFLOW)
 
     def test_both_artifact_types_are_verified_against_the_owner_certificate(self):
         self.assertIn('"$APKSIGNER" verify --verbose', WORKFLOW)
@@ -73,7 +73,7 @@ class AndroidReleaseContractTests(unittest.TestCase):
 
     def test_workflow_is_manual_and_does_not_publish_to_google_play(self):
         self.assertIn("workflow_dispatch:", WORKFLOW)
-        self.assertIn("if: github.ref == 'refs/heads/codex/mawda-full-platform-implementation'", WORKFLOW)
+        self.assertIn("if: github.ref == 'refs/heads/codex/X-MOOD PLATFORM-full-platform-implementation'", WORKFLOW)
         self.assertNotIn("gradle-play-publisher", WORKFLOW)
         self.assertNotIn("publishBundle", WORKFLOW)
         self.assertNotIn("play.google.com", WORKFLOW)

@@ -1,12 +1,12 @@
-# Mawdda Super Owner Sovereign Authority and Delegation Constitution
+# X-MOOD PLATFORM Super Owner Sovereign Authority and Delegation Constitution
 
 **Status:** Owner-approved governance requirement — 19 November 2026  
-**Applies to:** All Mawdda Platform domains, applications, services, workspaces, operational roles and future modules  
+**Applies to:** All X-MOOD PLATFORM domains, applications, services, workspaces, operational roles and future modules  
 **Authority:** Super Owner / Platform Owner
 
 ## 1. Sovereign owner authority
 
-The Platform Owner (Super Owner) is the single highest authority for Mawdda Platform. The owner retains exclusive final authority and control across every platform domain, including (without limitation):
+The Platform Owner (Super Owner) is the single highest authority for X-MOOD PLATFORM. The owner retains exclusive final authority and control across every platform domain, including (without limitation):
 
 - Platform administration, configuration, governance and operational settings.
 - Members, accounts, identity lifecycle, moderation and platform access.
@@ -23,7 +23,7 @@ The owner may make any platform decision reserved to the owner, subject to appli
 
 ## 1.1 Direct intervention and decision powers
 
-The Super Owner may directly intervene in, decide, approve, reject, amend, correct, create, enable, disable, suspend, freeze, cancel, terminate, reverse, restore, recover, refund, reconcile, grant, revoke grants, appoint, remove, delegate, amend delegation, suspend delegation, and revoke delegation across every current and future Mawdda domain, application, screen, control, button, API, service, record and operational workflow. This includes member/account lifecycle, role and access control, moderation, appeals, advertising and ad viewing, messaging, rooms and bookings, media and production, contracts, the economic engine, **BetaCoins**, wallets, products, subscriptions, pricing and quotas, data governance, retention, infrastructure, source code, integrations, releases, incident response, costs, audits and recovery.
+The Super Owner may directly intervene in, decide, approve, reject, amend, correct, create, enable, disable, suspend, freeze, cancel, terminate, reverse, restore, recover, refund, reconcile, grant, revoke grants, appoint, remove, delegate, amend delegation, suspend delegation, and revoke delegation across every current and future X-MOOD PLATFORM domain, application, screen, control, button, API, service, record and operational workflow. This includes member/account lifecycle, role and access control, moderation, appeals, advertising and ad viewing, messaging, rooms and bookings, media and production, contracts, the economic engine, **BetaCoins**, wallets, products, subscriptions, pricing and quotas, data governance, retention, infrastructure, source code, integrations, releases, incident response, costs, audits and recovery.
 
 This list is illustrative and non-exhaustive. The Super Owner may request reports, records, investigations and audits, issue corrective, preventive or emergency directions, and personally perform an owner-authorized operation or direct an authorized delegate to execute it. These powers do not create a payment/refund capability unsupported by the relevant system or override applicable law, member/third-party rights, binding contracts, provider conditions, or the requirement to preserve truthful audit and financial evidence. High-impact operations remain server-authorized, strongly authenticated and auditable; these safeguards protect the owner's decision rather than transfer decision authority away from the owner.
 

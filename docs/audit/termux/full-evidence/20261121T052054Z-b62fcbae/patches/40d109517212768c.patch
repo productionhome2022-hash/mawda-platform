@@ -3,22 +3,22 @@ index 21256aed..e89d63ea 100644
 --- a/.github/workflows/validate.yml
 +++ b/.github/workflows/validate.yml
 @@ -1,81 +1,98 @@
- name: Validate Mawda
+ name: Validate X-MOOD PLATFORM
  
  on:
    push:
      branches:
        - main
-       - codex/mawda-full-platform-implementation
-+      - codex/mawda-phase2-hardening
+       - codex/X-MOOD PLATFORM-full-platform-implementation
++      - codex/X-MOOD PLATFORM-phase2-hardening
    pull_request:
      branches:
        - main
-+      - codex/mawda-full-platform-implementation
++      - codex/X-MOOD PLATFORM-full-platform-implementation
    workflow_dispatch:
  
  concurrency:
-   group: mawda-validation-${{ github.event.pull_request.number || github.ref }}
+   group: X-MOOD PLATFORM-validation-${{ github.event.pull_request.number || github.ref }}
    cancel-in-progress: true
  
  permissions:
@@ -47,7 +47,7 @@ index 21256aed..e89d63ea 100644
        - name: Upload validated web build artifact
          uses: actions/upload-artifact@v4
          with:
-           name: mawda-web-build-${{ github.sha }}
+           name: X-MOOD PLATFORM-web-build-${{ github.sha }}
            path: build/web/
            if-no-files-found: error
            retention-days: 7
@@ -73,7 +73,7 @@ index 21256aed..e89d63ea 100644
        - name: Upload compiled Cloud Functions artifact
          uses: actions/upload-artifact@v4
          with:
-           name: mawda-cloud-functions-${{ github.sha }}
+           name: X-MOOD PLATFORM-cloud-functions-${{ github.sha }}
            path: functions/lib/
            if-no-files-found: error
            retention-days: 7
@@ -100,7 +100,7 @@ index 21256aed..e89d63ea 100644
 +        working-directory: scanner
 +        run: node --check server.mjs && npm test
 +      - name: Build isolated ClamAV container
-+        run: docker build -f scanner/Dockerfile -t mawadda-media-scanner:ci .
++        run: docker build -f scanner/Dockerfile -t X-MOOD PLATFORM-media-scanner:ci .
 diff --git a/docs/SECURE_MEDIA_INTAKE.md b/docs/SECURE_MEDIA_INTAKE.md
 index de2613e1..0041d357 100644
 --- a/docs/SECURE_MEDIA_INTAKE.md
@@ -161,7 +161,7 @@ index de2613e1..0041d357 100644
 +
 +## Scanner gateway contract
 +
-+The callback endpoint accepts POST JSON authenticated with `X-Mawadda-Scanner-Signature`, an HMAC-SHA256 over the exact raw request body. The payload binds:
++The callback endpoint accepts POST JSON authenticated with `X-X-MOOD PLATFORM-Scanner-Signature`, an HMAC-SHA256 over the exact raw request body. The payload binds:
 +- `mediaId`
 +- configured `provider`
 +- verdict: `clean`, `malicious` or `error`
@@ -275,7 +275,7 @@ index 7764baf7..8bd23c9e 100644
 +++ b/functions/package.json
 @@ -1,28 +1,28 @@
  {
-   "name": "mawda-platform-functions",
+   "name": "x-mood-platform-functions",
    "private": true,
    "main": "lib/index.js",
    "engines": {
@@ -287,8 +287,8 @@ index 7764baf7..8bd23c9e 100644
 -    "test": "npm run build && node --check scripts/bootstrap-owner.cjs && node --test test/*.test.js",
 +    "test": "npm run build && node --check scripts/bootstrap-owner.cjs && node --check scripts/test-signed-urls-http.cjs && node --test test/*.test.js",
      "bootstrap:owner": "node scripts/bootstrap-owner.cjs",
-     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-rules \"node --test test/rules/*.test.js\"",
-     "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-media \"node --test test/integration/media-callables.integration.test.js\"",
+     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-rules \"node --test test/rules/*.test.js\"",
+     "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-media \"node --test test/integration/media-callables.integration.test.js\"",
      "test:media-signed-urls-http": "npm run build && node scripts/test-signed-urls-http.cjs",
      "test:signed-urls-http": "node scripts/test-signed-urls-http.cjs"
    },
@@ -327,7 +327,7 @@ index cf165d25..c3413dc6 100644
  const bucket = getStorage().bucket(bucketName);
  const path = `quarantine-http-tests/${randomUUID()}.txt`;
  const file = bucket.file(path);
- const bytes = Buffer.from("Mawadda signed URL HTTP integration test");
+ const bytes = Buffer.from("X-MOOD PLATFORM signed URL HTTP integration test");
  const contentType = "text/plain";
  
  async function main() {
@@ -743,7 +743,7 @@ index 4a84b32a..1ff282f0 100644
 +const mediaScannerUrl = defineString("MAWDA_MEDIA_SCANNER_URL");
 +const mediaScannerCallbackUrl = defineString("MAWDA_MEDIA_SCANNER_CALLBACK_URL");
 +const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", {
-+  default: "mawadda-malware-gateway",
++  default: "X-MOOD PLATFORM-malware-gateway",
 +});
  
  function requireUid(uid: string | undefined): string {
@@ -837,7 +837,7 @@ index 4a84b32a..1ff282f0 100644
 +  const secret = mediaScannerHmacSecret.value();
 +  const provider = mediaScannerProvider.value();
    if (!rawBody || rawBody.length > 16 * 1024 || !secret || !provider ||
-       !verifyScannerWebhook(rawBody, request.get("x-mawadda-scanner-signature"), secret)) {
+       !verifyScannerWebhook(rawBody, request.get("x-X-MOOD PLATFORM-scanner-signature"), secret)) {
      response.status(401).send("Unauthorized scanner callback");
      return;
    }
@@ -1053,12 +1053,12 @@ index 4a84b32a..1ff282f0 100644
 +      method: "POST",
 +      headers: {
 +        Authorization: `Bearer ${identityToken}`,
-+        "X-Mawadda-Scanner-Token": bearerToken,
-+        "X-Mawadda-Media-Id": mediaId,
-+        "X-Mawadda-Object-Generation": generation,
-+        "X-Mawadda-Expected-SHA256": sha256,
-+        "X-Mawadda-Provider": mediaScannerProvider.value(),
-+        "X-Mawadda-Callback-URL": callbackUrl.toString(),
++        "X-X-MOOD PLATFORM-Scanner-Token": bearerToken,
++        "X-X-MOOD PLATFORM-Media-Id": mediaId,
++        "X-X-MOOD PLATFORM-Object-Generation": generation,
++        "X-X-MOOD PLATFORM-Expected-SHA256": sha256,
++        "X-X-MOOD PLATFORM-Provider": mediaScannerProvider.value(),
++        "X-X-MOOD PLATFORM-Callback-URL": callbackUrl.toString(),
 +        "Content-Type": "application/octet-stream",
 +      },
 +      // Node fetch accepts Buffer at runtime; the type declaration omits Node's Uint8Array subclass.
@@ -1575,7 +1575,7 @@ index 3bb2f921..ddc979e0 100644
 +const { randomUUID, createHmac, createHash } = require("node:crypto");
  
  if (getApps().length === 0) {
-   initializeApp({ projectId: "demo-mawda-media", storageBucket: "demo-mawda-media.appspot.com" });
+   initializeApp({ projectId: "demo-X-MOOD PLATFORM-media", storageBucket: "demo-X-MOOD PLATFORM-media.appspot.com" });
  }
  const db = getFirestore();
 +const StorageFile = getStorage().bucket().file("test-prototype").constructor;
@@ -2103,7 +2103,7 @@ index cc54dea0..3f66093a 100644
  });
  
  test("only a fresh, generation-bound scanner verdict is accepted", () => {
-   const expected = { provider: "mawadda-clamav-gateway", objectGeneration: "17", sha256: "a".repeat(64), nowMs: 1_800_000_000_000 };
+   const expected = { provider: "X-MOOD PLATFORM-clamav-gateway", objectGeneration: "17", sha256: "a".repeat(64), nowMs: 1_800_000_000_000 };
    const verdict = { ...expected, verdict: "clean", scannedAtMs: expected.nowMs };
    assert.equal(assertTrustedScannerVerdict(verdict, expected), true);
    assert.equal(assertTrustedScannerVerdict({ ...verdict, objectGeneration: "16" }, expected), false);
@@ -2201,7 +2201,7 @@ index 21dd7713..ae26c1f4 100644
    const now = 1_800_000_000_000;
    const payload = {
      mediaId: "123e4567-e89b-12d3-a456-426614174000",
-     provider: "mawadda-malware-gateway",
+     provider: "X-MOOD PLATFORM-malware-gateway",
 +    engine: "ClamAV",
 +    engineVersion: "1.4.2",
 +    signatureVersion: "20261113-090000",
@@ -2210,11 +2210,11 @@ index 21dd7713..ae26c1f4 100644
      sha256: "a".repeat(64),
      scannedAtMs: now,
    };
-   assert.equal(validateScannerVerdict(payload, "mawadda-malware-gateway", now).verdict, "clean");
-   assert.equal(validateScannerVerdict({ ...payload, provider: "untrusted" }, "mawadda-malware-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, objectGeneration: "latest" }, "mawadda-malware-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, scannedAtMs: now - 700000 }, "mawadda-malware-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, verdict: "approved" }, "mawadda-malware-gateway", now), null);
+   assert.equal(validateScannerVerdict(payload, "X-MOOD PLATFORM-malware-gateway", now).verdict, "clean");
+   assert.equal(validateScannerVerdict({ ...payload, provider: "untrusted" }, "X-MOOD PLATFORM-malware-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, objectGeneration: "latest" }, "X-MOOD PLATFORM-malware-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, scannedAtMs: now - 700000 }, "X-MOOD PLATFORM-malware-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, verdict: "approved" }, "X-MOOD PLATFORM-malware-gateway", now), null);
  });
 diff --git a/scanner/Dockerfile b/scanner/Dockerfile
 new file mode 100644
@@ -2248,14 +2248,14 @@ index 00000000..d2875c4f
 --- /dev/null
 +++ b/scanner/README.md
 @@ -0,0 +1,64 @@
-+# Mawadda isolated malware scanner gateway
++# X-MOOD PLATFORM isolated malware scanner gateway
 +
 +This Cloud Run container runs ClamAV behind Cloud Run IAM. It does not read or write Cloud Storage. The trusted Functions dispatcher reads one exact quarantined object generation and streams its bytes to this service. The gateway scans the complete payload with ClamAV INSTREAM, computes SHA-256, and posts a signed verdict to the Functions callback.
 +
 +## Security properties
 +
 +- Cloud Run must be deployed with `--no-allow-unauthenticated`; only the Functions service account receives `roles/run.invoker`.
-+- Requests additionally require a 32+ character `MAWDA_MEDIA_SCANNER_BEARER_TOKEN` in `X-Mawadda-Scanner-Token`.
++- Requests additionally require a 32+ character `MAWDA_MEDIA_SCANNER_BEARER_TOKEN` in `X-X-MOOD PLATFORM-Scanner-Token`.
 +- Callback requests are HMAC-SHA256 signed over the exact JSON bytes using `MAWDA_MEDIA_SCANNER_HMAC_SECRET`.
 +- The callback URL is pinned in the Cloud Run environment and must use HTTPS. The caller-supplied URL must exactly match it.
 +- The service enforces a 100 MiB maximum request size by default and ClamAV independently enforces stream/file/scan/recursion/time limits.
@@ -2277,7 +2277,7 @@ index 00000000..d2875c4f
 +Set Functions parameters (for the intended non-production project first):
 +- `MAWDA_MEDIA_SCANNER_URL` — Cloud Run HTTPS URL ending in `/scan`.
 +- `MAWDA_MEDIA_SCANNER_CALLBACK_URL` — HTTPS URL of the deployed `receiveMediaScanVerdict` function.
-+- `MAWDA_MEDIA_SCANNER_PROVIDER` — defaults to `mawadda-malware-gateway`.
++- `MAWDA_MEDIA_SCANNER_PROVIDER` — defaults to `X-MOOD PLATFORM-malware-gateway`.
 +
 +Cloud Run environment:
 +- `MAWDA_MEDIA_SCANNER_CALLBACK_URL` — exactly the same callback URL.
@@ -2290,17 +2290,17 @@ index 00000000..d2875c4f
 +Run only after a dedicated non-production Firebase/GCP project and bucket are confirmed:
 +
 +```sh
-+gcloud builds submit --tag REGION-docker.pkg.dev/PROJECT_ID/mawadda/media-scanner:phase2 --file scanner/Dockerfile .
-+gcloud run deploy mawadda-media-scanner \
-+  --image REGION-docker.pkg.dev/PROJECT_ID/mawadda/media-scanner:phase2 \
++gcloud builds submit --tag REGION-docker.pkg.dev/PROJECT_ID/X-MOOD PLATFORM/media-scanner:phase2 --file scanner/Dockerfile .
++gcloud run deploy X-MOOD PLATFORM-media-scanner \
++  --image REGION-docker.pkg.dev/PROJECT_ID/X-MOOD PLATFORM/media-scanner:phase2 \
 +  --region REGION \
 +  --no-allow-unauthenticated \
 +  --memory 2Gi --cpu 2 --timeout 600 --concurrency 1 --max-instances 2 \
-+  --set-env-vars MAWDA_MEDIA_SCANNER_CALLBACK_URL=HTTPS_CALLBACK_URL,MAWDA_MEDIA_SCANNER_PROVIDER=mawadda-malware-gateway,MAWDA_MEDIA_SCANNER_MAX_BYTES=104857600 \
++  --set-env-vars MAWDA_MEDIA_SCANNER_CALLBACK_URL=HTTPS_CALLBACK_URL,MAWDA_MEDIA_SCANNER_PROVIDER=X-MOOD PLATFORM-malware-gateway,MAWDA_MEDIA_SCANNER_MAX_BYTES=104857600 \
 +  --set-secrets MAWDA_MEDIA_SCANNER_BEARER_TOKEN=MAWDA_MEDIA_SCANNER_BEARER_TOKEN:latest,MAWDA_MEDIA_SCANNER_HMAC_SECRET=MAWDA_MEDIA_SCANNER_HMAC_SECRET:latest
 +```
 +
-+Grant `roles/run.invoker` on this Cloud Run service to the exact service account used by `dispatchMediaSecurityScan`, for example with `gcloud run services add-iam-policy-binding mawadda-media-scanner --region REGION --member=serviceAccount:FUNCTIONS_SERVICE_ACCOUNT --role=roles/run.invoker`. Configure the two Firebase Functions secrets and the three Functions parameters above. Confirm the deployed callback URL and Cloud Run URL before enabling uploads in that environment.
++Grant `roles/run.invoker` on this Cloud Run service to the exact service account used by `dispatchMediaSecurityScan`, for example with `gcloud run services add-iam-policy-binding X-MOOD PLATFORM-media-scanner --region REGION --member=serviceAccount:FUNCTIONS_SERVICE_ACCOUNT --role=roles/run.invoker`. Configure the two Firebase Functions secrets and the three Functions parameters above. Confirm the deployed callback URL and Cloud Run URL before enabling uploads in that environment.
 +
 +## Verification still required
 +
@@ -2390,7 +2390,7 @@ index 00000000..446edbf1
 +++ b/scanner/package.json
 @@ -0,0 +1,10 @@
 +{
-+  "name": "mawadda-clamav-gateway",
++  "name": "X-MOOD PLATFORM-clamav-gateway",
 +  "private": true,
 +  "type": "module",
 +  "engines": { "node": "20" },
@@ -2558,18 +2558,18 @@ index 00000000..8a9692df
 +      response.end("payload too large");
 +      return;
 +    }
-+    if (!secureEqual(request.headers["x-mawadda-scanner-token"], config.bearerToken)) {
++    if (!secureEqual(request.headers["x-X-MOOD PLATFORM-scanner-token"], config.bearerToken)) {
 +      response.writeHead(401, { "cache-control": "no-store" });
 +      response.end("unauthorized");
 +      return;
 +    }
 +
 +    try {
-+      const mediaId = String(request.headers["x-mawadda-media-id"] ?? "");
-+      const objectGeneration = String(request.headers["x-mawadda-object-generation"] ?? "");
-+      const expectedSha256 = String(request.headers["x-mawadda-expected-sha256"] ?? "");
-+      const provider = String(request.headers["x-mawadda-provider"] ?? "");
-+      const callbackUrl = String(request.headers["x-mawadda-callback-url"] ?? "");
++      const mediaId = String(request.headers["x-X-MOOD PLATFORM-media-id"] ?? "");
++      const objectGeneration = String(request.headers["x-X-MOOD PLATFORM-object-generation"] ?? "");
++      const expectedSha256 = String(request.headers["x-X-MOOD PLATFORM-expected-sha256"] ?? "");
++      const provider = String(request.headers["x-X-MOOD PLATFORM-provider"] ?? "");
++      const callbackUrl = String(request.headers["x-X-MOOD PLATFORM-callback-url"] ?? "");
 +      if (!UUID.test(mediaId) || !/^\d+$/.test(objectGeneration) ||
 +          !SHA256.test(expectedSha256) || provider !== config.provider ||
 +          callbackUrl !== config.callbackUrl) {
@@ -2607,7 +2607,7 @@ index 00000000..8a9692df
 +        method: "POST",
 +        headers: {
 +          "content-type": "application/json",
-+          "x-mawadda-scanner-signature": signature,
++          "x-X-MOOD PLATFORM-scanner-signature": signature,
 +        },
 +        body: rawBody,
 +        signal: AbortSignal.timeout(config.callbackTimeoutMs),
@@ -2628,7 +2628,7 @@ index 00000000..8a9692df
 +  if (callbackUrl.protocol !== "https:") throw new Error("SCANNER_CALLBACK_MUST_USE_HTTPS");
 +  const bearerToken = env.MAWDA_MEDIA_SCANNER_BEARER_TOKEN ?? "";
 +  const hmacSecret = env.MAWDA_MEDIA_SCANNER_HMAC_SECRET ?? "";
-+  const provider = env.MAWDA_MEDIA_SCANNER_PROVIDER ?? "mawadda-malware-gateway";
++  const provider = env.MAWDA_MEDIA_SCANNER_PROVIDER ?? "X-MOOD PLATFORM-malware-gateway";
 +  if (bearerToken.length < 32 || hmacSecret.length < 32 || provider.length < 3) {
 +    throw new Error("SCANNER_SECRETS_OR_PROVIDER_NOT_CONFIGURED");
 +  }
@@ -2714,7 +2714,7 @@ index 00000000..03a3df9a
 +  return {
 +    bearerToken: "scanner-bearer-secret-".padEnd(48, "x"),
 +    hmacSecret: "scanner-hmac-secret-".padEnd(48, "y"),
-+    provider: "mawadda-malware-gateway",
++    provider: "X-MOOD PLATFORM-malware-gateway",
 +    callbackUrl,
 +    maxBytes: 1024,
 +    clamdHost: "127.0.0.1",
@@ -2728,12 +2728,12 @@ index 00000000..03a3df9a
 +function requestHeaders(config, bytes, overrides = {}) {
 +  return {
 +    "content-type": "application/octet-stream",
-+    "x-mawadda-scanner-token": config.bearerToken,
-+    "x-mawadda-media-id": "123e4567-e89b-12d3-a456-426614174000",
-+    "x-mawadda-object-generation": "17",
-+    "x-mawadda-expected-sha256": createHash("sha256").update(bytes).digest("hex"),
-+    "x-mawadda-provider": config.provider,
-+    "x-mawadda-callback-url": config.callbackUrl,
++    "x-X-MOOD PLATFORM-scanner-token": config.bearerToken,
++    "x-X-MOOD PLATFORM-media-id": "123e4567-e89b-12d3-a456-426614174000",
++    "x-X-MOOD PLATFORM-object-generation": "17",
++    "x-X-MOOD PLATFORM-expected-sha256": createHash("sha256").update(bytes).digest("hex"),
++    "x-X-MOOD PLATFORM-provider": config.provider,
++    "x-X-MOOD PLATFORM-callback-url": config.callbackUrl,
 +    ...overrides,
 +  };
 +}
@@ -2776,7 +2776,7 @@ index 00000000..03a3df9a
 +    for await (const chunk of req) chunks.push(chunk);
 +    const rawBody = Buffer.concat(chunks);
 +    const expected = createHmac("sha256", config.hmacSecret).update(rawBody).digest("hex");
-+    assert.equal(req.headers["x-mawadda-scanner-signature"], expected);
++    assert.equal(req.headers["x-X-MOOD PLATFORM-scanner-signature"], expected);
 +    callbackPayload = JSON.parse(rawBody.toString("utf8"));
 +    res.writeHead(200);
 +    res.end("accepted");
@@ -2822,11 +2822,11 @@ index 00000000..03a3df9a
 +  try {
 +    const bytes = Buffer.from("EICAR fixture bytes");
 +    const unauthorized = await fetch(`${scannerUrl}/scan`, {
-+      method: "POST", headers: requestHeaders(config, bytes, { "x-mawadda-scanner-token": "wrong" }), body: bytes,
++      method: "POST", headers: requestHeaders(config, bytes, { "x-X-MOOD PLATFORM-scanner-token": "wrong" }), body: bytes,
 +    });
 +    assert.equal(unauthorized.status, 401);
 +    const mismatch = await fetch(`${scannerUrl}/scan`, {
-+      method: "POST", headers: requestHeaders(config, bytes, { "x-mawadda-expected-sha256": "0".repeat(64) }), body: bytes,
++      method: "POST", headers: requestHeaders(config, bytes, { "x-X-MOOD PLATFORM-expected-sha256": "0".repeat(64) }), body: bytes,
 +    });
 +    assert.equal(mismatch.status, 409);
 +    const malicious = await fetch(`${scannerUrl}/scan`, {

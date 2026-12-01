@@ -1,4 +1,4 @@
-# Mawadda Release Readiness Checklist
+# X-MOOD PLATFORM Release Readiness Checklist
 
 > **Current HQ work-scope override (owner-confirmed 2026-11-22):** This workstream is limited to internal GitHub Actions tests. Do not perform or report as completed any 5,000-persona simulation, external testing, physical Android/iOS device testing, actual APK/AAB signing, keystore/certificate operations, production Firebase Console setup or mutation, production deployment, billing, or paid-resource activation. These items remain outside this workstream; they are neither passed nor required for its internal-only result. Track internal CI evidence and remaining internal test gaps in [INTERNAL_GITHUB_ACCEPTANCE_SCOPE_2026-11-22.md](audit/recovery/INTERNAL_GITHUB_ACCEPTANCE_SCOPE_2026-11-22.md). The broader release gates below remain historical/product release requirements unless separately changed by the owner; do not execute their excluded operations under this workstream.
 
@@ -21,11 +21,11 @@ This checklist is a release gate, not a statement that the listed work is comple
 - [ ] Re-run all checks against the final release candidate commit.
 
 ## 2. Firebase project configuration
-- [ ] Verify the production Android `google-services.json` from Firebase Console against production project `mawda-app-2026`, project number `697303475139`, Android App ID and package `com.mawdda.platform.app`; provision it as `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64` for signed Release builds.
+- [ ] Verify the production Android `google-services.json` from Firebase Console against production project `mawda-app-2026`, project number `697303475139`, Android App ID and package `com.X-MOOD PLATFORM.platform.app`; provision it as `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64` for signed Release builds.
 - [ ] Confirm every signed APK/AAB build explicitly uses `MAWDDA_FIREBASE_ENV=production`; retain `nonprod` only for debug/emulator builds.
 
 - [ ] Independently confirm the production Firebase project is `mawda-app-2026`.
-- [x] FlutterFire CLI found/registered Android (`com.mawdda.platform.app`), iOS (`com.mawdda.platform.app`), and Web apps in `mawda-app-2026` during native bootstrap run `43603789539`; independent Firebase Console review remains a production gate.
+- [x] FlutterFire CLI found/registered Android (`com.X-MOOD PLATFORM.platform.app`), iOS (`com.X-MOOD PLATFORM.platform.app`), and Web apps in `mawda-app-2026` during native bootstrap run `43603789539`; independent Firebase Console review remains a production gate.
 - [x] Generate Android/iOS/Web FlutterFire options from the registered apps in `mawda-app-2026`; the native bootstrap workflow rejected placeholders and verified the expected package/bundle IDs and project IDs. Desktop platforms are not supported release targets and remain placeholders.
 - [x] CI verified the Android/iOS/Web Firebase options against `mawda-app-2026` and generated app IDs; independent Firebase Console review remains open.
 - [ ] Verify Firebase Authentication providers, authorized domains, Firestore, Storage, and Cloud Functions are configured.
@@ -75,7 +75,7 @@ This checklist is a release gate, not a statement that the listed work is comple
 
 - [x] CI generated and built an Android debug APK on run `43603789539`.
 - [ ] Android release: build a universal APK plus ABI-specific APKs and a signed AAB from the same immutable SHA using the owner's existing keystore; verify every APK with apksigner and aapt, verify the AAB signature and Gradle package/version metadata plus required bundle structure, and confirm the matching owner certificate SHA-256; record hashes, file sizes, version and package identity; scan the candidate artifacts; install/update on physical Android phones and tablets; test sign-in, core workflows, microphone, push, portrait and landscape. The Debug APK is not a public release.
-- [ ] Google Play App Signing continuity: before Play rollout, explicitly select the existing Mawdda key as the app-signing key if direct-installed APK users must update through Play; verify the Play Console app-signing certificate. Do not treat the upload key as interchangeable with the app-signing key.
+- [ ] Google Play App Signing continuity: before Play rollout, explicitly select the existing X-MOOD PLATFORM key as the app-signing key if direct-installed APK users must update through Play; verify the Play Console app-signing certificate. Do not treat the upload key as interchangeable with the app-signing key.
 - [ ] Increase the base Android versionCode for each release; before first Play rollout, use a base versionCode greater than the highest APK versionCode already distributed outside Play. The Universal APK and AAB share that base versionCode; Flutter ABI-split APKs use the documented +1000/+2000/+4000 offsets and must have unique versionCodes.
 - [ ] Android APK download link remains disabled until the signed Release artifact is verified and explicitly approved for experimental distribution.
 - [ ] Publish no AAB as a sideload download; retain AAB for the separately approved Google Play submission path only.
@@ -127,7 +127,7 @@ By the owner's current delivery instruction, the 5,000-persona load simulation a
 - [ ] Owner separately approves production deployment.
 - [ ] Verify post-deployment health, authentication, Firestore access, Cloud Functions, and rollback readiness.
 
-**Current known blockers (15 November 2026):** Exact-head platform CI [run 43728964878](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43728964878) passed on code SHA `6e79f360f13c20ebec1f3214f78f822f554a290c`: Flutter analysis (no issues), 15 Flutter tests, Web release build, Cloud Functions compile/unit/integration suites, Firestore/Storage emulator rules, scanner tests, Node.js 22 container build, sanitization and EICAR detection. Node.js 22.23.4 and upload-artifact v7.0.2 are in use. Native workflow [run 43728956968](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43728956968) completed successfully for both Android debug APK and unsigned iOS build on ancestor SHA `82fedea62e09d5fc2a3c7472d3dd35f4cb40c917`; these are not signed releases or physical-device acceptance. The corrected 5,000-persona lab harness validation passed [run 43728976974](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43728976974), but the full 5,000-persona simulation has not been rerun on the exact current platform SHA. Current `functions/src/retention.ts` still applies a single seven-day text sweep: the approved temporary (4h inactivity/full conversation), normal (7d text), and important (30d text) modes are not implemented end-to-end. Current scanner code enforces MEDIA-005's 60-second audio cap for both chat and room purposes; stale PR #17 contains an older direct-chat 120-second patch and must not be merged without correction/reconciliation. Live non-production Storage/Cloud Run scanner validation, bucket reconciliation, physical-device acceptance, owner MFA verification/recovery, App Check and anonymous-account abuse resistance, independent security/privacy/legal review, observability and recovery drills remain open. Biometric rewards remain fail-closed pending cryptographic device-bound proof. No production merge/deployment, live Firebase mutation, billing upgrade, paid-resource activation, or irreversible retention/legal-hold change has been performed. CI success does not clear these release blockers.
+**Current known blockers (15 November 2026):** Exact-head platform CI [run 43728964878](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43728964878) passed on code SHA `6e79f360f13c20ebec1f3214f78f822f554a290c`: Flutter analysis (no issues), 15 Flutter tests, Web release build, Cloud Functions compile/unit/integration suites, Firestore/Storage emulator rules, scanner tests, Node.js 22 container build, sanitization and EICAR detection. Node.js 22.23.4 and upload-artifact v7.0.2 are in use. Native workflow [run 43728956968](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43728956968) completed successfully for both Android debug APK and unsigned iOS build on ancestor SHA `82fedea62e09d5fc2a3c7472d3dd35f4cb40c917`; these are not signed releases or physical-device acceptance. The corrected 5,000-persona lab harness validation passed [run 43728976974](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43728976974), but the full 5,000-persona simulation has not been rerun on the exact current platform SHA. Current `functions/src/retention.ts` still applies a single seven-day text sweep: the approved temporary (4h inactivity/full conversation), normal (7d text), and important (30d text) modes are not implemented end-to-end. Current scanner code enforces MEDIA-005's 60-second audio cap for both chat and room purposes; stale PR #17 contains an older direct-chat 120-second patch and must not be merged without correction/reconciliation. Live non-production Storage/Cloud Run scanner validation, bucket reconciliation, physical-device acceptance, owner MFA verification/recovery, App Check and anonymous-account abuse resistance, independent security/privacy/legal review, observability and recovery drills remain open. Biometric rewards remain fail-closed pending cryptographic device-bound proof. No production merge/deployment, live Firebase mutation, billing upgrade, paid-resource activation, or irreversible retention/legal-hold change has been performed. CI success does not clear these release blockers.
 ## Direct messaging implementation status
 
 - [x] Flutter one-to-one conversation screen includes message history, composer, refresh, and safe empty-conversation state; it calls trusted `getDirectMessages` and `sendDirectMessage` functions.
@@ -135,7 +135,7 @@ By the owner's current delivery instruction, the 5,000-persona load simulation a
 - [ ] Complete callable/emulator integration coverage for cross-account reads, blocked/banned members, age policy, message replay, and notification privacy; complete device and accessibility tests.
 - [x] Shared in-app audio recording and playback controls are integrated into member direct chats and member public-room chats; Flutter analysis/tests and Web build passed in run `43606233324`. Physical-device microphone permission, upload, playback and interruption tests remain open.
 
-## MAWADDA AI release gates (not yet implemented)
+## X-MOOD PLATFORM AI release gates (not yet implemented)
 
 - [ ] Technical support assistant is isolated behind a trusted backend gateway with case-scoped data access and an explicit tool/permission allowlist.
 - [ ] High-impact operations require separate owner confirmation, recent authentication/MFA where appropriate, and immutable audit records.
@@ -154,7 +154,7 @@ By the owner's current delivery instruction, the 5,000-persona load simulation a
 
 
 
-### Additional MAWADDA AI identity and link-policy release gates
+### Additional X-MOOD PLATFORM AI identity and link-policy release gates
 
 - [ ] Every AI character displays a persistent, accessible AI badge on avatar/cover and profile header; activating it explains the AI identity; it is not styled as human verification.
 - [ ] AI activity, followers, reactions, and popularity are separately labeled and never counted as human-member activity.
@@ -248,7 +248,7 @@ By the owner's current delivery instruction, the 5,000-persona load simulation a
 
 - [ ] Registration form shows a prominent localized notice before submission: email ownership renewal every 90 days; optional biometric renewal every 30 days to retain biometric-gated permissions; expiry consequences; biometric data/provider/retention/rights; and 500 coins are awarded after each successful 90-day email verification cycle and 1,500 coins after each successful 30-day biometric verification cycle; each cycle is rewarded exactly once.
 - [ ] Notice acknowledgement is recorded with notice/policy version and timestamp. Biometric consent is separate, explicit, and obtained at capture where legally required; optional biometric verification is not forced for basic registration.
-- [ ] Email verification lease expires exactly 90 days after server-confirmed success; fresh single-use email action link renews it. Email changes require verification of the new address. Historical provider emailVerified state cannot bypass the Mawadda lease.
+- [ ] Email verification lease expires exactly 90 days after server-confirmed success; fresh single-use email action link renews it. Email changes require verification of the new address. Historical provider emailVerified state cannot bypass the X-MOOD PLATFORM lease.
 - [ ] Biometric verification lease expires exactly 30 days after final server-confirmed approval; all biometric-gated permissions, badge, and dependent link entitlements are disabled immediately at expiry/revocation until successful renewal.
 - [ ] Server time controls expiry and every backend authorization/public-read path enforces it; client clock, UI state, and stale caches cannot preserve access.
 - [ ] Just-in-time notice appears before initial verification and each renewal; successful verification shows exact expiry date/time.
@@ -285,7 +285,7 @@ By the owner's current delivery instruction, the 5,000-persona load simulation a
 - [ ] Owner can open any available direct conversation (active or ended) and member/guest file without a report/case as a product-level precondition; deleted/expired/held/unavailable data is represented accurately.
 - [ ] Silent review causes no push/in-app participant notification, read receipt/read-state change, presence/typing signal, membership change, or content mutation. Announced review displays the chosen administrative notice.
 - [ ] Every successful and failed review/file access is recorded in append-only, tamper-evident audit with true actor UID, target, data category, mode, timestamp, authentication assurance, outcome, and policy version. Reason/case is optional context, not an access prerequisite.
-- [ ] Owner participation modes display exactly the selected “إدارة منصة مودة”, “السوبر أدمن”, or “مجهول” label. Anonymous messages remain internally attributed to the owner's UID and cannot impersonate a real member.
+- [ ] Owner participation modes display exactly the selected “إدارة منصة X-MOOD PLATFORM”, “السوبر أدمن”, or “مجهول” label. Anonymous messages remain internally attributed to the owner's UID and cannot impersonate a real member.
 - [ ] File previews/downloads/exports use scoped short-lived authorization, do not leak public storage URLs, and are separately audited; bulk export receives additional controls.
 - [ ] Test all non-owner denials, MFA freshness, session revocation, guest bypasses, policy version changes, cross-account isolation, silent-mode side effects, audit tamper resistance, and legal-hold/retention behavior.
 - [ ] The capability remains disabled for production until privacy/legal approval, full backend and UI implementation, and all release evidence are complete.
@@ -320,16 +320,16 @@ Implementation review on the development branch confirms the following code is p
 - [ ] Verify guest session limits against anonymous-account recreation, App Check/device attestation and abuse controls; same-UID cooldown alone does not prevent a new anonymous UID on another device or after identity loss.
 - [ ] Complete real Android/iOS microphone permission and media-delivery smoke tests. Native Firebase app configuration, generated runners, Android debug APK and unsigned iOS CI build have passed; physical-device installation, permission prompts, recording, upload, playback, interruption and CORS checks remain required.
 
-Latest exact-head automated validation: [run 43607804675](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43607804675) passed on `570bfe410d33a8aa698dd1d2bcd2d8b76788743c`; it includes the guest-session and seeded persona interactions, member/guest privacy, wallet/store, media, retention, legal-hold and rules suites. Native CI builds are green in [run 43606228297](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43606228297). Physical-device and live-cloud acceptance remain open. No production deployment or merge is authorized by these implementation notes.
+Latest exact-head automated validation: [run 43607804675](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43607804675) passed on `570bfe410d33a8aa698dd1d2bcd2d8b76788743c`; it includes the guest-session and seeded persona interactions, member/guest privacy, wallet/store, media, retention, legal-hold and rules suites. Native CI builds are green in [run 43606228297](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43606228297). Physical-device and live-cloud acceptance remain open. No production deployment or merge is authorized by these implementation notes.
 
 
 ## Latest development-head reconciliation — 14 November 2026
 
 - Current development head at this documentation update: `dec6f66e6f49858c436b0b5709a59b84f91de31c` (documentation-only reconciliation after the validated code head).
 - Exact application-code head immediately before this documentation update: `f4e69e166f6ad7651f63fdf5391f1844ee124c9e`.
-- Validation run [43611868764](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43611868764) passed all three jobs on that exact application-code head: Flutter analysis/tests/Web release build; Cloud Functions compile, unit/integration and Firestore/Storage emulator rules suites; isolated ClamAV scanner image and sanitization/security tests.
+- Validation run [43611868764](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43611868764) passed all three jobs on that exact application-code head: Flutter analysis/tests/Web release build; Cloud Functions compile, unit/integration and Firestore/Storage emulator rules suites; isolated ClamAV scanner image and sanitization/security tests.
 - Documentation-only commits do not change the application code covered by that run. Any subsequent application-code change must receive fresh exact-head validation before being marked verified.
-- Earlier native bootstrap run [43606228297](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43606228297) produced an Android debug APK and unsigned iOS build on an earlier code head. These are not signed release artifacts and do not replace final-candidate native builds or physical-device acceptance.
+- Earlier native bootstrap run [43606228297](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43606228297) produced an Android debug APK and unsigned iOS build on an earlier code head. These are not signed release artifacts and do not replace final-candidate native builds or physical-device acceptance.
 - PR #2 remains Draft/open/unmerged. Production Firebase deployment, live data mutation, irreversible retention locking, destructive cleanup and payment activation remain unauthorized.
 
 ### Firebase owner-side evidence request — read-only
@@ -342,7 +342,7 @@ Before enabling live media, independently confirm the actual Storage bucket name
 The public portal is a required product surface, not a marketing extra. It must be available before authentication and expose three truthful choices:
 
 1. **Android:** APK download remains disabled until the existing owner keystore is securely provisioned to the release workflow, the Release APK signature is verified against the recorded certificate fingerprint, and physical-device install/update acceptance passes.
-2. **Desktop:** install Mawdda as a standalone PWA when the browser supports it. Capture `beforeinstallprompt` where available, invoke the native prompt only after an explicit user click, and retain a browser-menu fallback. Do not describe a bookmark/ordinary shortcut as a standalone PWA.
+2. **Desktop:** install X-MOOD PLATFORM as a standalone PWA when the browser supports it. Capture `beforeinstallprompt` where available, invoke the native prompt only after an explicit user click, and retain a browser-menu fallback. Do not describe a bookmark/ordinary shortcut as a standalone PWA.
 3. **iOS:** no native iOS app distribution during the current experimental launch. The iOS portal option opens a localized coming-soon notice and directs the user to the web version; Safari users receive Add to Home Screen guidance.
 
 Current implementation changes on the development branch:
@@ -351,7 +351,7 @@ Current implementation changes on the development branch:
 - Updated `web/install-prompt.js` to capture the browser's install event, request installation only from a user action, detect standalone mode, and tailor fallback instructions for desktop, Android and iOS.
 - Updated the web manifest with explicit 192/512 SVG icon declarations and standalone display preferences; updated browser metadata for PWA and iOS home-screen behavior.
 - Added `.github/workflows/android-signed-release.yml`. It is manual-only, branch-scoped, expects the four previously agreed owner-provisioned GitHub Actions secrets (`MAWDDA_IDENTITY_KEY_B64`, `MAWDDA_STORE_PASSWORD`, `MAWDDA_KEY_PASSWORD`, `MAWDDA_KEY_ALIAS`), builds ABI-split Release APKs, verifies every APK with apksigner against the existing owner certificate fingerprint, and uploads a short-lived private workflow artifact. It does not publish or deploy.
-- The workflow has **not** been run: the actual JKS was created locally in Termux at `~/mawdda-signing/mawdda-identity-key.jks`, but prior conversation evidence shows only terminal verification output was shared; the binary file was not attached or transferred to GitHub, and the four Actions secrets were not created. The owner previously required encrypted backups before any GitHub Secrets provisioning. Preserve that sequence; do not request the JKS/password in chat or commit them. Do not claim a signed APK exists.
+- The workflow has **not** been run: the actual JKS was created locally in Termux at `~/X-MOOD PLATFORM-signing/X-MOOD PLATFORM-identity-key.jks`, but prior conversation evidence shows only terminal verification output was shared; the binary file was not attached or transferred to GitHub, and the four Actions secrets were not created. The owner previously required encrypted backups before any GitHub Secrets provisioning. Preserve that sequence; do not request the JKS/password in chat or commit them. Do not claim a signed APK exists.
 - The SVG icon assets and manifest changes still require actual browser installability checks. Verify generated Flutter service-worker output and privacy-safe cache behavior in the built Web artifact; no offline/private-data acceptance is implied by source changes alone.
 - The iOS native build/signing job is not a current experimental-launch deliverable. Keep the existing non-production unsigned build evidence historical only; do not advertise an iOS app download.
 
@@ -361,7 +361,7 @@ No merge to `main`, public APK release, production deployment, Firebase mutation
 ## Firebase iOS registration preservation — mandatory non-destructive rule
 
 - [x] Owner decision recorded: the existing Firebase iOS app registration is retained even though native iOS build/signing/distribution is deferred.
-- [x] Record the identity to preserve: project `mawda-app-2026`, Firebase iOS App ID `1:697303475139:ios:7be58cfe1ac9c4c23ed376`, Bundle ID `com.mawdda.platform.app`.
+- [x] Record the identity to preserve: project `mawda-app-2026`, Firebase iOS App ID `1:697303475139:ios:7be58cfe1ac9c4c23ed376`, Bundle ID `com.X-MOOD PLATFORM.platform.app`.
 - [x] Current `lib/firebase_options.dart` contains matching iOS App ID, project ID and Bundle ID; do not replace with placeholders or another project's settings.
 - [ ] Owner to confirm the downloaded `GoogleService-Info.plist` remains present in the protected Termux workspace and that an encrypted owner-controlled backup exists before any future credential migration.
 - [ ] Before native iOS release work, compare the plist and FlutterFire options against Firebase Console without deleting/recreating the app registration.
@@ -375,12 +375,12 @@ No merge to `main`, public APK release, production deployment, Firebase mutation
 Detailed requirements: [MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md).
 
 - [x] Owner decision: no integrated payment gateway/automated collection in Phase 1; direct owner contact and individually agreed external payment method only.
-- [x] Owner decision: official Mawdda website is the primary APK download channel, but approved alternative distribution channels are allowed.
-- [x] Owner decision: all official APK channels must distribute the same application identity and compatible Mawdda signing identity/key lineage.
+- [x] Owner decision: official X-MOOD PLATFORM website is the primary APK download channel, but approved alternative distribution channels are allowed.
+- [x] Owner decision: all official APK channels must distribute the same application identity and compatible X-MOOD PLATFORM signing identity/key lineage.
 - [x] Owner decision: Phase 1 includes browser-supported PWA installation on Android, iOS Safari and desktop; this is not a native iOS release or a promise of native installers for every desktop OS.
 - [x] Owner decision: Google Play and Apple App Store enrollment/release and their fees are deferred until the owner approves a later phase.
 - [x] Source guard: APK download URLs must use HTTPS and an exact hostname explicitly included in `MAWDDA_ANDROID_DOWNLOAD_ALLOWED_HOSTS`; wildcard hosts and unapproved hosts are rejected.
-- [ ] Set `MAWDDA_ANDROID_DOWNLOAD_URL` to the official Mawdda website download endpoint and explicitly list the official host in the allow-list.
+- [ ] Set `MAWDDA_ANDROID_DOWNLOAD_URL` to the official X-MOOD PLATFORM website download endpoint and explicitly list the official host in the allow-list.
 - [ ] Add any alternate distribution host only after owner approval, security review and exact-host allow-listing.
 - [ ] Restore/verify the owner-controlled signing keystore from an encrypted backup; provision GitHub secrets only after the owner confirms backup safety.
 - [ ] Run the manual signed-release workflow on a pinned development commit; verify certificate fingerprint, SHA-256 and ABI outputs.

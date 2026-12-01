@@ -1,6 +1,6 @@
 Branch: codex/economy-recovery-2026-11-18
 Branch SHA: 67adbaeccc02128f5e5a86ea01b0c4f63c09106f
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -538,7 +538,7 @@ a05519f0 fix(economy): reject stale attendance policy updates
 b008a545 fix(economy): reconstruct owner pricing editor safely
 d84bce67 fix(ads): restore featured ad reward contracts
 49cdb410 fix(economy): restore owner advertising rewards contracts
-b62fcbae (HEAD -> codex/mawdda-unified-test-2026-11-18, origin/codex/mawdda-unified-test-2026-11-18) test: seed server-attested featured ad evidence
+b62fcbae (HEAD -> codex/X-MOOD PLATFORM-unified-test-2026-11-18, origin/codex/X-MOOD PLATFORM-unified-test-2026-11-18) test: seed server-attested featured ad evidence
 af746792 test: use UUIDs for featured ad viewing sessions
 46fffb60 test: seed direct chat for call connection ceiling
 94973f23 test: use UUID for featured ad viewing session fixture

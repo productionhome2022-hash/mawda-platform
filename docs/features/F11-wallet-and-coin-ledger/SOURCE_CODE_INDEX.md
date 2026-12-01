@@ -21,8 +21,8 @@
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/source-only-commits.txt`
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-store-wallet-entitlement-closure.txt`
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-store-wallet-entitlement-closure.log`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-wallet-entitlement-closure.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-wallet-entitlement-closure.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-wallet-entitlement-closure.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-wallet-entitlement-closure.txt`
 - `docs/OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md`
 - `docs/audit/recovery/E522_SOURCE_BRANCH_TRANSFER_LEDGER_2026-11-22.md`
 - `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/changed-files.txt`
@@ -40,8 +40,8 @@
 - `docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_010_COIN_GIFT_INTEGRITY_2026-11-25.md`
 - `docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_014_HIDECOINS_TIMEDAD_CAPS_163_174_2026-11-25.md`
 - `docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_016_COIN_PRIVACY_CALL_PRICING_2026-11-25.md`
-- `docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-wallet-entitlement-closure.txt`
-- `docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-wallet-entitlement-closure.txt`
+- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-wallet-entitlement-closure.txt`
+- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-wallet-entitlement-closure.txt`
 - `functions/src/coin-math.ts`
 - `functions/src/coin-purchase-requests.ts`
 - `functions/src/wallet-ledger.ts`

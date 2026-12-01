@@ -15,7 +15,7 @@ const { equalSecret, validateScanRequest, isSafeDerivativeMetadata, sanitizeScan
 
 const execFileAsync = promisify(execFile);
 const PORT = Number(process.env.PORT || 8080);
-const PROVIDER = process.env.SCANNER_PROVIDER || "clamav-mawadda-gateway";
+const PROVIDER = process.env.SCANNER_PROVIDER || "clamav-X-MOOD PLATFORM-gateway";
 const API_TOKEN = process.env.SCANNER_API_TOKEN || "";
 const HMAC_SECRET = process.env.SCANNER_HMAC_SECRET || "";
 const CALLBACK_URL = process.env.SCANNER_CALLBACK_URL || "";
@@ -220,7 +220,7 @@ async function sendVerdict(payload, callbackUrl) {
     method: "POST",
     headers: {
       "content-type": "application/json",
-      "x-mawadda-scanner-signature": signature,
+      "x-X-MOOD PLATFORM-scanner-signature": signature,
       "idempotency-key": `${payload.mediaId}:${payload.objectGeneration}`,
     },
     body,
@@ -235,7 +235,7 @@ async function handleScan(request, response) {
   let tempDir;
   let scanRequest;
   try {
-    if (!equalSecret(request.headers["x-mawadda-scanner-token"], API_TOKEN)) {
+    if (!equalSecret(request.headers["x-X-MOOD PLATFORM-scanner-token"], API_TOKEN)) {
       json(response, 401, { error: "unauthorized" });
       return;
     }
@@ -255,7 +255,7 @@ async function handleScan(request, response) {
       return;
     }
 
-    tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "mawadda-scan-"));
+    tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-scan-"));
     const sourcePath = path.join(tempDir, "source.bin");
     await downloadToFile(scanRequest.downloadUrl, sourcePath);
     const sourceSha256 = await sha256File(sourcePath);

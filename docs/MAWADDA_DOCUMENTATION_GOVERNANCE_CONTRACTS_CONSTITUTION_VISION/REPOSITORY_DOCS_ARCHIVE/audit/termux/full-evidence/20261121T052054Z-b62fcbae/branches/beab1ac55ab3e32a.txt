@@ -1,4 +1,4 @@
-BRANCH: codex/mawdda-member-inbox-rebased
+BRANCH: codex/X-MOOD PLATFORM-member-inbox-rebased
 SHA: 4933e76a38501ac533c37fbac2fc9c7078f5c597
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 

@@ -3,7 +3,7 @@
 **الإصدار:** 1.0  
 **التاريخ:** 19 نوفمبر 2026  
 **فرع التكامل المخصص:** `codex/economic-phase-controlled-integration-2026-11-19`  
-**الفرع المرجعي الذي أُنشئ منه:** `codex/mawda-full-platform-implementation`  
+**الفرع المرجعي الذي أُنشئ منه:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 **SHA الأساس عند إنشاء الفرع:** `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`  
 **الحالة:** OPEN — خطة تنفيذ وضبط تكامل، وليست شهادة اكتمال أو إذناً للنشر.
 
@@ -39,12 +39,12 @@
 | PR #22 | `codex/economic-phase1-closeout-2026-11-18` | +124 / -92، 34 ملفاً | مراجعة تقارير الإغلاق والقرارات واختبارات المكالمات والمكافآت؛ تحقق من تكرار/تعارض PR #31 |
 | PR #28 | `codex/economy-recovery-2026-11-18` | +618 / -92، 105 ملفات | فرع تجميعي شديد الاتساع؛ لا دمج شامل. استخراج فقط التغييرات الفريدة الموثقة بعد تحليل الاعتماديات |
 | PR #24 | `codex/featured-ads-secure-lifecycle-20261118` | +199 / -93، 58 ملفاً | مراجعة دورة الإعلانات المميزة/الوسائط/الملصقات والاختبارات، ومقارنتها مع PR #31 |
-| PR #25 | `codex/mawda-phase2-hardening` | +78 / -2120، 23 ملفاً | خط أساس قديم جداً؛ مراجعة تغييرات أمان الوسائط فقط مقابل الكود الحالي، لا إعادة دمج البنية القديمة |
-| PR #26 | `codex/mawdda-test-account-system` | +37 / -1124، 11 ملفاً | استخراج مصفوفة التغطية وأدوات الحسابات التجريبية الآمنة فقط؛ عدم خلطها بمختبر 5,000 |
-| PR #27 | `codex/mawdda-unified-final` | +17 / -1249، 5 ملفات | مراجعة تجديد البريد والملف الشخصي فقط؛ انتقاء أي delta غير موجود بالأساس الحالي |
-| PR #35 | `codex/mawdda-retention-approval-ci-repair-2026-11-19` | +12 / 0، 8 ملفات | فرع قريب من التطوير الحالي؛ إصلاح version لكتالوج المتجر وقرار الاحتفاظ واختبارات المحفظة. لا يُدمج قبل CI كامل أخضر |
-| PR #38 | `codex/mawdda-role-capacity-final-2026-11-19` | +24 / 0، 12 ملفاً | فرع مكدّس فوق PR #35؛ مراجعة سعة الأدوار واختباراته، ولا يخلط بمتطلبات اقتصاد المستخدم إلا حيث تؤثر صلاحيات المالك |
-| PR #34 | `codex/mawdda-deep-governance-audit-2026-11-19` | وثائق تدقيق | مصدر تدقيق حوكمي؛ ترحيل النتائج إلى هذا المسار مع حفظ التقرير الأصلي |
+| PR #25 | `codex/X-MOOD PLATFORM-phase2-hardening` | +78 / -2120، 23 ملفاً | خط أساس قديم جداً؛ مراجعة تغييرات أمان الوسائط فقط مقابل الكود الحالي، لا إعادة دمج البنية القديمة |
+| PR #26 | `codex/X-MOOD PLATFORM-test-account-system` | +37 / -1124، 11 ملفاً | استخراج مصفوفة التغطية وأدوات الحسابات التجريبية الآمنة فقط؛ عدم خلطها بمختبر 5,000 |
+| PR #27 | `codex/X-MOOD PLATFORM-unified-final` | +17 / -1249، 5 ملفات | مراجعة تجديد البريد والملف الشخصي فقط؛ انتقاء أي delta غير موجود بالأساس الحالي |
+| PR #35 | `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` | +12 / 0، 8 ملفات | فرع قريب من التطوير الحالي؛ إصلاح version لكتالوج المتجر وقرار الاحتفاظ واختبارات المحفظة. لا يُدمج قبل CI كامل أخضر |
+| PR #38 | `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | +24 / 0، 12 ملفاً | فرع مكدّس فوق PR #35؛ مراجعة سعة الأدوار واختباراته، ولا يخلط بمتطلبات اقتصاد المستخدم إلا حيث تؤثر صلاحيات المالك |
+| PR #34 | `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | وثائق تدقيق | مصدر تدقيق حوكمي؛ ترحيل النتائج إلى هذا المسار مع حفظ التقرير الأصلي |
 | PR #32/#33 | فروع الحوكمة/البيومتري | متشعبة ومتداخلة | مصالحة مستقلة؛ لا دمج الاثنين. نقل ما يلزم من صلاحيات المالك والتدقيق فقط بعد حسم سياسة البيومتري |
 | PR #2 | فرع المنصة الكامل مقابل main | واسع النطاق | خارج نطاق دمج هذه المرحلة إلى main؛ main غير صالح كهدف دمج مباشر حتى استبدال قواعده وبنيته القديمة بمراجعة شاملة |
 
@@ -265,12 +265,12 @@
 
 ### 11.1 نجاح مثبت في مختبر 5,000 شخصية
 
-- Workflow run: `44476167496` — [تشغيل المحاكاة](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/44476167496).
+- Workflow run: `44476167496` — [تشغيل المحاكاة](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/44476167496).
 - Lab branch SHA: `fdc25b2893b832ec34de6ab2eb10cab73e3d764e`.
 - Exact platform source SHA checked out by the lab: `63916ade25d9c6d5db640204637053042415fa06` (commit subject: return server catalog version from transactional publish).
 - Result: 8/8 test cases passed; `completedRows=5000`; all 13 reported lifecycle counters reached 5000.
 - Covered stages: premium entitlement provisioning, store purchase, receipt/ledger verification, greeting and pinned section, peer profile view, profile analytics, discovery, boosted discovery, block/unblock, push-token lifecycle, room join, event listing, event RSVP.
-- A machine-readable report artifact was uploaded: `mawdda-5000-simulation-44476167496`, artifact ID `14507784453`, SHA-256 `dc8292bd38b0c273c5eca28c6200d97058ab98ba6f667e52621c8a33b3cecf8c`.
+- A machine-readable report artifact was uploaded: `X-MOOD PLATFORM-5000-simulation-44476167496`, artifact ID `14507784453`, SHA-256 `dc8292bd38b0c273c5eca28c6200d97058ab98ba6f667e52621c8a33b3cecf8c`.
 - **Scope limitation:** this run does not establish 5,000-persona call billing, group-call media, Media Saver/local downloads, full media scanner throughput, manual payment, featured-ad financial settlement, or every economic lifecycle. It is a successful 5,000-persona member/store/profile/discovery/room/event scenario only. It does not close the economic phase.
 
 ### 11.2 Exact-head CI findings on PR #35

@@ -1,5 +1,5 @@
-BRANCH: codex/mawdda-test-account-system
-REF: refs/remotes/origin/codex/mawdda-test-account-system
+BRANCH: codex/X-MOOD PLATFORM-test-account-system
+REF: refs/remotes/origin/codex/X-MOOD PLATFORM-test-account-system
 SHA: d89d30a623369e5b687525297b97257192a27462
 
 MERGE BASE: df4d2ff0f66297a27573b99c20034253f0aa0b54
@@ -8,7 +8,7 @@ MERGE BASE: df4d2ff0f66297a27573b99c20034253f0aa0b54
 1521	37
 
 === FILE STATUS ===
-A	.github/workflows/mawdda-test-center.yml
+A	.github/workflows/X-MOOD PLATFORM-test-center.yml
 M	.gitignore
 A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
 A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
@@ -21,7 +21,7 @@ A	functions/test/integration/test-persona-interaction.integration.test.js
 A	functions/test/test-account-personas.test.js
 
 === CHANGE SUMMARY ===
- .github/workflows/mawdda-test-center.yml           |  69 ++++
+ .github/workflows/X-MOOD PLATFORM-test-center.yml           |  69 ++++
  .gitignore                                         |   5 +
  docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md         |  59 +++
  docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md         |  84 +++++
@@ -53,22 +53,22 @@ e8b33e47 Keep seeded profile wallet fixtures consistent with emulator balances
 001d49c5 Document cross-persona seeded interaction test
 3541dd84 Add cross-persona live emulator interaction journey
 23774c8b Add seeded account interaction test to complete test-center run
-47a61407 Test real seeded Mawdda member-to-member wallet interaction
+47a61407 Test real seeded X-MOOD PLATFORM member-to-member wallet interaction
 111ee1b1 Provision test personas as usable emulator member records
 04a09d01 Fix coverage matrix test command and capability comparison checks
 946a78de Align counterparty persona with full member feature permissions
 8038080e Validate complete feature coverage and persona interaction matrix
-e6920ea0 Define complete Mawdda persona interaction and release coverage matrix
-2fbc0443 Ignore local Mawdda emulator credentials and test data
+e6920ea0 Define complete X-MOOD PLATFORM persona interaction and release coverage matrix
+2fbc0443 Ignore local X-MOOD PLATFORM emulator credentials and test data
 b201a009 Validate complete persona profile fixture coverage
 a2c38672 Seed complete isolated persona profile fixtures
-8e91401b Add complete isolated sample profiles for Mawdda test personas
-e5536e46 Add pull request validation workflow for Mawdda Test Center
+8e91401b Add complete isolated sample profiles for X-MOOD PLATFORM test personas
+e5536e46 Add pull request validation workflow for X-MOOD PLATFORM Test Center
 c90ddf28 Include emulator account provisioning in full test-center run
-3c8a9e22 Add unified Mawdda emulator test suite command and fix seed project guard
-ce6790d4 Document Mawdda Test Center operations and release gates
+3c8a9e22 Add unified X-MOOD PLATFORM emulator test suite command and fix seed project guard
+ce6790d4 Document X-MOOD PLATFORM Test Center operations and release gates
 cc227b5b Wire emulator-only test account seeding into backend scripts
-39a9a2dc Add emulator-only Mawdda test account provisioner
-3c38f663 Add Mawdda test-account system foundation
-d6b62228 Add Mawdda test-account system foundation
-0e449f67 Add Mawdda test-account system foundation
+39a9a2dc Add emulator-only X-MOOD PLATFORM test account provisioner
+3c38f663 Add X-MOOD PLATFORM test-account system foundation
+d6b62228 Add X-MOOD PLATFORM test-account system foundation
+0e449f67 Add X-MOOD PLATFORM test-account system foundation

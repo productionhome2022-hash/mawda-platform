@@ -1,9 +1,9 @@
-# Mawdda Platform 2026 — Phase 1/2 Closure Matrix
+# X-MOOD PLATFORM 2026 — Phase 1/2 Closure Matrix
 
 This document separates implementation work, emulator/CI verification, and launch-only acceptance. A green compile or emulator run is not evidence of production deployment or real-device acceptance.
 
 ## Baseline
-- Work branch: `codex/mawdda-phase1-phase2-hardening`
+- Work branch: `codex/X-MOOD PLATFORM-phase1-phase2-hardening`
 - Parent development head: `874e31f1e6b30a0256f017332b23073b64973842`
 - PR #2 remains the integration candidate; do not merge to `main` until the gates below are reviewed.
 - PR #3 was closed without merging its divergent history.

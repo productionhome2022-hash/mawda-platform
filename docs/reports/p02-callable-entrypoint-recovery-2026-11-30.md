@@ -1,8 +1,8 @@
-# Mawdda Platform 2026 — P02 Callable Entrypoint Recovery Report
+# X-MOOD PLATFORM 2026 — P02 Callable Entrypoint Recovery Report
 
 - **Date:** 2026-11-30
-- **Primary repository:** `productionhome2022-hash/mawda-platform`
-- **Authorized branch:** `codex/mawda-full-platform-implementation`
+- **Primary repository:** `productionhome2022-hash/x-mood-platform`
+- **Authorized branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 - **Baseline head before recovery:** `29a931cfd89868ee4adfd3ee829d99bee98db31c`
 - **Recovery commits:** `902251673581ff42596472087d68a2984fa4f7a2`, `a7f2b38b484bf24e8d6740228a354bfca357e8b1`
 - **Status:** Source recovery committed; full validation remains **NOT VERIFIED**.
@@ -13,8 +13,8 @@ The current Functions entrypoint had been reduced from a 14,212-line implementat
 
 The resulting missing callable surface matched the observed emulator failures:
 
-- `Validate Mawda`, run `46401943741`: media integration failures included unavailable `createMemberStory`, `listMemberStories`, `getDirectMessages`, `placeMediaLegalHold`, and `getRoomMessages`.
-- `Mawdda economy regression`, run `46398087321`: the Functions build and unit suite succeeded, while the wallet/store emulator job failed because callable exports such as `transferCoins` and store/wallet operations were undefined.
+- `Validate X-MOOD PLATFORM`, run `46401943741`: media integration failures included unavailable `createMemberStory`, `listMemberStories`, `getDirectMessages`, `placeMediaLegalHold`, and `getRoomMessages`.
+- `X-MOOD PLATFORM economy regression`, run `46398087321`: the Functions build and unit suite succeeded, while the wallet/store emulator job failed because callable exports such as `transferCoins` and store/wallet operations were undefined.
 - `Economic phase verification`, run `46401943743`: Functions build and unit tests succeeded; the call-signaling emulator failed because Firebase Admin's default app was not initialized before the test imported the handler. A test initialization change exists in commit `29a931cfd89868ee4adfd3ee829d99bee98db31c`.
 
 These are distinct integration failures; they must not be collapsed into a generic CI configuration problem.
@@ -95,7 +95,7 @@ Commit `f566eb1d5d8210260684f8a969e43eaea12a7eb7` makes the minimum CI graph cor
 
 ### Verification and remaining state
 
-- Confirmed only one repository branch remains: `codex/mawda-full-platform-implementation`.
+- Confirmed only one repository branch remains: `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - Confirmed the edited workflow has the expected dependency declarations and all eight server test steps have the continue-after-failure guard.
 - The available GitHub connector exposes historical run jobs/logs and PR-triggered runs, but not a list of current push-triggered runs or a workflow-dispatch action. Therefore a fresh run on `f566eb1d5d8210260684f8a969e43eaea12a7eb7` could not be inspected from this session.
 - YAML/Actions execution, the recovery build, the media/wallet/call emulators, Flutter, and scanner jobs remain **NOT VERIFIED** on the new SHA.
@@ -104,7 +104,7 @@ Commit `f566eb1d5d8210260684f8a969e43eaea12a7eb7` makes the minimum CI graph cor
 
 ## 7. Latest CI failures — 2026-11-30 11:38 UTC — root cause and correction
 
-### Validate Mawda run `46409769363`
+### Validate X-MOOD PLATFORM run `46409769363`
 
 The run completed with:
 - Cloud Functions compile/unit: **success**.
@@ -158,7 +158,7 @@ The audit gate remains **OPEN / BLOCKED pending a controlled dependency remediat
 ## 9. Current exact state
 
 - Latest source fix: `c3897aec8cd53cfdec205e6029072cd08ad1177a`.
-- Canonical branch only: `codex/mawda-full-platform-implementation`.
+- Canonical branch only: `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - Firebase Admin duplicate initialization: corrected in source, awaiting post-fix CI evidence.
 - Dependency security audit: still blocked by 5 high and 21 moderate findings in the available audit evidence.
 - No production Firebase, billing, deployment, main-branch merge, iOS identity, or 5,000-persona lab action was performed.
@@ -167,12 +167,12 @@ The audit gate remains **OPEN / BLOCKED pending a controlled dependency remediat
 
 ### Current branch and revision
 
-- The only branch returned by GitHub is `codex/mawda-full-platform-implementation`.
+- The only branch returned by GitHub is `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - Current branch head at review time: `0aa3aebe9ab28620951e87d167cbed3953fca564` (documentation-only commit after source fix `c3897aec8cd53cfdec205e6029072cd08ad1177a`).
 - Combined commit status query for the current head returned no status entries. This is not a successful CI result.
 - The GitHub connector's workflow-run listing is limited to PR-triggered runs; it does not expose the latest push-triggered run list or workflow-dispatch. Gmail notifications were searched after 11:38 UTC; no newer workflow notification was returned. Thus no post-`c3897ae` CI run could be verified in this review.
 
-### Latest completed Validate Mawda evidence available
+### Latest completed Validate X-MOOD PLATFORM evidence available
 
 Run `46409769363` (head `ecfb8bb`, completed 2026-11-30 11:38:31 UTC):
 
@@ -224,7 +224,7 @@ No historical failed run was retried as a substitute for testing the corrected s
 
 ### Exact canonical revision
 
-The branch head reviewed for this update is `9e5803cb3cf62c74107f0d89fddb2016aa5710c7` on `codex/mawda-full-platform-implementation`.
+The branch head reviewed for this update is `9e5803cb3cf62c74107f0d89fddb2016aa5710c7` on `codex/X-MOOD PLATFORM-full-platform-implementation`.
 
 ### Completed workflow evidence on the same SHA
 
@@ -232,11 +232,11 @@ All three relevant workflow runs completed successfully on this exact SHA:
 
 | Workflow | Run ID | Conclusion |
 |---|---:|---|
-| Validate Mawda | 46417030008 | success |
+| Validate X-MOOD PLATFORM | 46417030008 | success |
 | Economic phase verification | 46417030012 | success |
 | Push on canonical development branch | 46417030924 | success |
 
-The Validate Mawda run contains five completed successful jobs:
+The Validate X-MOOD PLATFORM run contains five completed successful jobs:
 
 - Cloud Functions compile and unit tests — success.
 - Flutter analysis, tests and web build — success.
@@ -267,7 +267,7 @@ No merge to `main`, production deployment, production Firebase mutation, billing
 
 ### Exact branch head
 
-- Branch: `codex/mawda-full-platform-implementation`
+- Branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Exact SHA: `8a635e8ded012362a24aee6322938651b92f3072`
 - Parent: `44998165d99d6d3d83c3dab92faa56c48a4953d0`
 
@@ -277,12 +277,12 @@ The following runs were fetched directly from GitHub Actions and all reference t
 
 | Workflow | Run ID | Result |
 |---|---:|---|
-| Validate Mawda | 46424310283 | success |
+| Validate X-MOOD PLATFORM | 46424310283 | success |
 | Economic phase verification | 46424310361 | success |
 | Push / CodeQL | 46424311110 | success |
 | Dependency Security Audit | 46424310296 | failure |
 
-The Validate Mawda run contains six successful jobs, including Functions compile/unit tests, Flutter analysis/tests/web build, server authorization/retention/economy integration, comprehensive backend emulator integration, and isolated scanner gateway tests/image build. The Economic phase verification Functions build/unit and call-signaling emulator job also succeeded.
+The Validate X-MOOD PLATFORM run contains six successful jobs, including Functions compile/unit tests, Flutter analysis/tests/web build, server authorization/retention/economy integration, comprehensive backend emulator integration, and isolated scanner gateway tests/image build. The Economic phase verification Functions build/unit and call-signaling emulator job also succeeded.
 
 These results close the previously documented post-recovery CI uncertainty for this exact SHA. They do not establish live Firebase Console configuration, production acceptance, physical-device acceptance, or release approval.
 
@@ -324,14 +324,14 @@ Required next steps:
 
 ### Exact source revision
 
-- Branch: `codex/mawda-full-platform-implementation`
+- Branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - SHA: `8a635e8ded012362a24aee6322938651b92f3072`
 - Latest commit: `ci: expose npm audit exit code in security evidence summary`
 - The audit and validation artifacts below both identify this exact SHA.
 
 ### Current CI evidence
 
-- Validate Mawda run `46424310283`: **success**.
+- Validate X-MOOD PLATFORM run `46424310283`: **success**.
   - Cloud Functions compile and unit tests: success.
   - Server evidence, authorization and biometric reward integration: success.
   - Flutter analysis, tests and web build: success.
@@ -361,7 +361,7 @@ The moderate findings include affected transitive paths involving Google Cloud F
 1. Inspect the full dependency paths and supported version constraints for the current Node 22 / Firebase Admin / Functions / client SDK / Emulator test matrix.
 2. Select compatible patched versions or narrowly scoped overrides only where the parent package's declared ranges and runtime compatibility support them.
 3. Regenerate `functions/package-lock.json` with npm against the reviewed manifest; never hand-edit lockfile resolution data.
-4. Run `npm ci`, the Functions TypeScript build and unit suite, all affected Firestore/Storage/Auth emulator suites, and the full Validate Mawda workflow on one exact resulting SHA.
+4. Run `npm ci`, the Functions TypeScript build and unit suite, all affected Firestore/Storage/Auth emulator suites, and the full Validate X-MOOD PLATFORM workflow on one exact resulting SHA.
 5. Require a fresh dependency audit with zero critical and zero high findings. Do not suppress advisories, lower the workflow threshold, or use `npm audit fix --force`.
 
 **Current decision:** dependency-security gate remains **OPEN**. No dependency manifest or lockfile change is claimed in this update because this session has no local npm execution/regeneration path and the available GitHub integration cannot dispatch a controlled dependency-regeneration workflow. A speculative lockfile edit would be unsafe.
@@ -387,7 +387,7 @@ This section is a current release-gate register, not a declaration that the bloc
 
 ### P0 — Retention and deletion acceptance
 
-The controlling source is `docs/policies/RETENTION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md` (Policy ID `MAWDDA-RETENTION-DELETION-GOVERNING-POLICY-2026-11-28`, approved 2026-11-28), not older conflicting summaries.
+The controlling source is `docs/policies/RETENTION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md` (Policy ID `X-MOOD PLATFORM-RETENTION-DELETION-GOVERNING-POLICY-2026-11-28`, approved 2026-11-28), not older conflicting summaries.
 
 - Temporary direct chat: first successful server-recorded message fixes the deadline at +4 hours; later messages never reset it. First sender chooses immutable mode; bilateral consent and separate policy notice are not required.
 - Normal text: 7 days; important text: 30 days; chat/room media: 4 hours from server-recorded `mediaSentAt`.

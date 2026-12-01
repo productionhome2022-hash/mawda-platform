@@ -63,7 +63,7 @@ test("rejects invalid or excessive page sizes", () => {
 test("owner participation accepts only the three approved display labels", () => {
   const base = {
     chatId,
-    text: "مرحباً، هذه رسالة إدارية من فريق مودة.",
+    text: "مرحباً، هذه رسالة إدارية من فريق X-MOOD PLATFORM.",
     clientMessageId: "owner-message-123",
   };
   for (const mode of ["platform_admin", "super_admin", "anonymous"]) {
@@ -166,12 +166,12 @@ test("announced owner review accepts an explicit bounded notice and idempotency 
   assert.deepEqual(
     validateOwnerReviewAnnouncementRequest({
       chatId,
-      noticeText: "تُجري إدارة منصة مودة مراجعة إدارية لهذه المحادثة.",
+      noticeText: "تُجري إدارة منصة X-MOOD PLATFORM مراجعة إدارية لهذه المحادثة.",
       requestId: "owner-review-123",
     }),
     {
       chatId,
-      noticeText: "تُجري إدارة منصة مودة مراجعة إدارية لهذه المحادثة.",
+      noticeText: "تُجري إدارة منصة X-MOOD PLATFORM مراجعة إدارية لهذه المحادثة.",
       requestId: "owner-review-123",
     },
   );

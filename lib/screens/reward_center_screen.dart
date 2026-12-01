@@ -345,7 +345,7 @@ class _RewardCenterScreenState extends State<RewardCenterScreen> with WidgetsBin
             children: [
               const Icon(Icons.campaign_outlined, size: 56),
               const SizedBox(height: 16),
-              Text(session['title'] as String? ?? 'إعلان مودة',
+              Text(session['title'] as String? ?? 'إعلان X-MOOD PLATFORM',
                 textAlign: TextAlign.center,
                 style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
               Text(session['sponsorLabel'] as String? ?? '', textAlign: TextAlign.center),

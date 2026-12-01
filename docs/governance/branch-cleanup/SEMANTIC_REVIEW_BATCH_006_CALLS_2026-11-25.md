@@ -1,7 +1,7 @@
 # Semantic review batch 006 — call economy documentation and fixture candidates 73–84
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Target HEAD before this report: 65f6de5cf79686e44861910149de73259b46af5a
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 73–84, continuing sequentially.

@@ -1,6 +1,6 @@
 # Semantic review batch 010 — coin-package gifting lifecycle candidates 121–132
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Pinned target HEAD before report: 1728da328f99d8d0000decda134425efb3b91ef4
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Source branch: codex/economic-phase1-closeout-2026-11-18

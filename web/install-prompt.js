@@ -1,5 +1,5 @@
 (() => {
-  const key = "mawdda-install-prompt-dismissed-until";
+  const key = "X-MOOD PLATFORM-install-prompt-dismissed-until";
   let deferredPrompt = null;
   let panel = null;
 
@@ -36,45 +36,45 @@
       return "على iPhone أو iPad: افتح قائمة المشاركة في Safari ثم اختر «إضافة إلى الشاشة الرئيسية».";
     }
     if (isMacSafari()) {
-      return "في Safari على Mac: اختر File ثم Add to Dock لإضافة مودة كتطبيق من Dock.";
+      return "في Safari على Mac: اختر File ثم Add to Dock لإضافة X-MOOD PLATFORM كتطبيق من Dock.";
     }
     if (/Android/.test(navigator.userAgent)) {
       return "اضغط تثبيت إذا ظهرت نافذة المتصفح. أو افتح قائمة المتصفح (⋮) واختر Install app أو Add to Home screen.";
     }
-    return "على الكمبيوتر: استخدم أيقونة التثبيت في شريط العنوان، أو افتح قائمة المتصفح (⋮ أو …) واختر Install app أو تثبيت مودة.";
+    return "على الكمبيوتر: استخدم أيقونة التثبيت في شريط العنوان، أو افتح قائمة المتصفح (⋮ أو …) واختر Install app أو تثبيت X-MOOD PLATFORM.";
   }
 
   function showPanel() {
     if (panel || isStandalone() || Date.now() < getDismissedUntil()) return;
     panel = document.createElement("section");
-    panel.className = "mawdda-install-panel";
+    panel.className = "X-MOOD PLATFORM-install-panel";
     // This is a non-modal install hint; do not announce it as a blocking dialog.
     panel.setAttribute("role", "region");
     panel.setAttribute("aria-live", "polite");
-    panel.setAttribute("aria-label", "تثبيت تطبيق مودة");
+    panel.setAttribute("aria-label", "تثبيت تطبيق X-MOOD PLATFORM");
     panel.innerHTML = `
-      <button class="mawdda-install-close" type="button" aria-label="إغلاق">×</button>
-      <div class="mawdda-install-copy">
-        <strong>${isIos() ? "أضف مودة إلى جهازك" : "ثبّت مودة كتطبيق مستقل"}</strong>
+      <button class="X-MOOD PLATFORM-install-close" type="button" aria-label="إغلاق">×</button>
+      <div class="X-MOOD PLATFORM-install-copy">
+        <strong>${isIos() ? "أضف X-MOOD PLATFORM إلى جهازك" : "ثبّت X-MOOD PLATFORM كتطبيق مستقل"}</strong>
         <span>${isIos()
-          ? "استخدم مودة الآن من Safari وأضفها إلى الشاشة الرئيسية للوصول السريع."
-          : "افتح مودة كتطبيق مستقل من سطح المكتب أو قائمة التطبيقات، بدلاً من البحث عن تبويب المتصفح كل مرة."}</span>
+          ? "استخدم X-MOOD PLATFORM الآن من Safari وأضفها إلى الشاشة الرئيسية للوصول السريع."
+          : "افتح X-MOOD PLATFORM كتطبيق مستقل من سطح المكتب أو قائمة التطبيقات، بدلاً من البحث عن تبويب المتصفح كل مرة."}</span>
       </div>
-      <button class="mawdda-install-action" type="button">${deferredPrompt ? "تثبيت تطبيق مودة" : "عرض طريقة التثبيت"}</button>
-      <span class="mawdda-install-help" aria-live="polite"></span>
+      <button class="X-MOOD PLATFORM-install-action" type="button">${deferredPrompt ? "تثبيت تطبيق X-MOOD PLATFORM" : "عرض طريقة التثبيت"}</button>
+      <span class="X-MOOD PLATFORM-install-help" aria-live="polite"></span>
     `;
     document.body.appendChild(panel);
 
-    panel.querySelector(".mawdda-install-close").addEventListener("click", () => {
+    panel.querySelector(".X-MOOD PLATFORM-install-close").addEventListener("click", () => {
       setDismissedUntil(Date.now() + 7 * 24 * 60 * 60 * 1000);
       panel.remove();
       panel = null;
     });
 
-    panel.querySelector(".mawdda-install-action").addEventListener("click", async () => {
+    panel.querySelector(".X-MOOD PLATFORM-install-action").addEventListener("click", async () => {
       const currentPanel = panel;
-      const help = currentPanel?.querySelector(".mawdda-install-help");
-      const action = currentPanel?.querySelector(".mawdda-install-action");
+      const help = currentPanel?.querySelector(".X-MOOD PLATFORM-install-help");
+      const action = currentPanel?.querySelector(".X-MOOD PLATFORM-install-action");
       if (deferredPrompt) {
         const promptEvent = deferredPrompt;
         deferredPrompt = null;
@@ -105,8 +105,8 @@
     deferredPrompt = event;
     showPanel();
     if (panel) {
-      const action = panel.querySelector(".mawdda-install-action");
-      if (action) action.textContent = "تثبيت تطبيق مودة";
+      const action = panel.querySelector(".X-MOOD PLATFORM-install-action");
+      if (action) action.textContent = "تثبيت تطبيق X-MOOD PLATFORM";
     }
   });
 

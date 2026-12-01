@@ -37,7 +37,7 @@ class _ShopScreenState extends State<ShopScreen> {
 
   Future<void> _purchase(Map<String, dynamic> item) async {
     final itemId = item['itemId'] as String?;
-    final name = item['name'] as String? ?? 'عنصر مودة';
+    final name = item['name'] as String? ?? 'عنصر X-MOOD PLATFORM';
     final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
     final catalogVersion = (item['version'] as num?)?.toInt() ?? 0;
     if (itemId == null || itemId.isEmpty || price <= 0 ||
@@ -146,7 +146,7 @@ class _ShopScreenState extends State<ShopScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('متجر مودة'),
+        title: const Text('متجر X-MOOD PLATFORM'),
         actions: [
           IconButton(
             tooltip: 'سجل الاستحقاقات المجانية',
@@ -199,7 +199,7 @@ class _ShopScreenState extends State<ShopScreen> {
                     Icon(Icons.shopping_bag_outlined, size: 56),
                     SizedBox(height: 16),
                     Text(
-                      'يجري تجهيز متجر مودة.',
+                      'يجري تجهيز متجر X-MOOD PLATFORM.',
                       style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
                     ),
                     SizedBox(height: 8),
@@ -260,7 +260,7 @@ class _ShopScreenState extends State<ShopScreen> {
                   ),
                 ),
               ...visibleItems.map((item) {
-                final name = item['name'] as String? ?? 'عنصر من مودة';
+                final name = item['name'] as String? ?? 'عنصر من X-MOOD PLATFORM';
                 final description = item['description'] as String? ?? '';
                 final category = item['category'] as String? ?? 'feature';
                 final price = (item['priceCoins'] as num?)?.toInt() ?? 0;

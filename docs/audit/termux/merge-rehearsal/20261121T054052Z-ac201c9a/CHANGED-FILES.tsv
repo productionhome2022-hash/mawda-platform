@@ -227,7 +227,7 @@ codex/economy-recovery-2026-11-18	scanner/test/processors.integration.test.js
 codex/economy-recovery-2026-11-18	scanner/test/security.test.js
 codex/economy-recovery-2026-11-18	test/featured_ads_screen_test.dart
 codex/economy-recovery-2026-11-18	test/media_workspace_screen_test.dart
-codex/featured-ads-secure-lifecycle-20261118	.github/workflows/mawdda-domain-regression.yml
+codex/featured-ads-secure-lifecycle-20261118	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 codex/featured-ads-secure-lifecycle-20261118	docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md
 codex/featured-ads-secure-lifecycle-20261118	docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md
 codex/featured-ads-secure-lifecycle-20261118	docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
@@ -316,7 +316,7 @@ codex/featured-ads-serving-foundation	lib/screens/shop_screen.dart
 codex/featured-ads-serving-foundation	lib/services/member_media_upload_service.dart
 codex/featured-ads-serving-foundation	pubspec.yaml
 codex/featured-ads-serving-foundation	test/featured_ads_screen_test.dart
-codex/governance-biometric-integration-2026-11-19	.github/workflows/mawdda-domain-regression.yml
+codex/governance-biometric-integration-2026-11-19	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 codex/governance-biometric-integration-2026-11-19	.github/workflows/validate.yml
 codex/governance-biometric-integration-2026-11-19	README.md
 codex/governance-biometric-integration-2026-11-19	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
@@ -355,350 +355,350 @@ codex/governance-biometric-integration-2026-11-19	lib/screens/owner_biometric_re
 codex/governance-biometric-integration-2026-11-19	lib/screens/owner_chat_participation_screen.dart
 codex/governance-biometric-integration-2026-11-19	lib/screens/super_admin_screen.dart
 codex/governance-biometric-integration-2026-11-19	storage.rules
-codex/mawda-phase2-hardening	.github/workflows/validate.yml
-codex/mawda-phase2-hardening	docs/SECURE_MEDIA_INTAKE.md
-codex/mawda-phase2-hardening	firestore.indexes.json
-codex/mawda-phase2-hardening	functions/package.json
-codex/mawda-phase2-hardening	functions/scripts/test-signed-urls-http.cjs
-codex/mawda-phase2-hardening	functions/src/index.ts
-codex/mawda-phase2-hardening	functions/src/media-controls.ts
-codex/mawda-phase2-hardening	functions/src/media-quota.ts
-codex/mawda-phase2-hardening	functions/src/media-scanner.ts
-codex/mawda-phase2-hardening	functions/src/media.ts
-codex/mawda-phase2-hardening	functions/test/integration/media-callables.integration.test.js
-codex/mawda-phase2-hardening	functions/test/media-cleanup.test.js
-codex/mawda-phase2-hardening	functions/test/media-controls.test.js
-codex/mawda-phase2-hardening	functions/test/media-quota.test.js
-codex/mawda-phase2-hardening	functions/test/media-scanner.test.js
-codex/mawda-phase2-hardening	scanner/Dockerfile
-codex/mawda-phase2-hardening	scanner/README.md
-codex/mawda-phase2-hardening	scanner/clamd.conf
-codex/mawda-phase2-hardening	scanner/entrypoint.sh
-codex/mawda-phase2-hardening	scanner/freshclam.conf
-codex/mawda-phase2-hardening	scanner/package.json
-codex/mawda-phase2-hardening	scanner/server.mjs
-codex/mawda-phase2-hardening	scanner/test/server.test.mjs
-codex/mawda-unified-constitution-vision-2026-11-19	.github/workflows/mawdda-domain-regression.yml
-codex/mawda-unified-constitution-vision-2026-11-19	.github/workflows/validate.yml
-codex/mawda-unified-constitution-vision-2026-11-19	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/MAWADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-codex/mawda-unified-constitution-vision-2026-11-19	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
-codex/mawda-unified-constitution-vision-2026-11-19	firestore.rules
-codex/mawda-unified-constitution-vision-2026-11-19	functions/package.json
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/advertising-governance.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/biometric-media.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/biometric-review.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/biometric-verification.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/call-entitlements.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/call-usage-policy.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/group-call-economy.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/index.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/platform-role-identities.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/room-call-policy.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/room-rental.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/store-gifting.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/store-purchase.ts
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/advertising-governance.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/biometric-media.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/biometric-review.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/biometric-reward-security.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/biometric-verification.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/call-entitlements.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/call-usage-policy.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/group-call-economy.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/integration/biometric-verification.integration.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/integration/call-signaling.integration.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/integration/featured-ad-finance.integration.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/integration/guest-session.integration.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/integration/premium-profile.integration.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/integration/store-gifting.integration.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/integration/wallet-store.integration.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/member-social-links-access.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/member-social-links.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/platform-role-identities.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/room-call-policy.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/room-rental-catalog.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/store-gifting.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/store-purchase.test.js
-codex/mawda-unified-constitution-vision-2026-11-19	lib/screens/biometric_verification_screen.dart
-codex/mawda-unified-constitution-vision-2026-11-19	lib/screens/owner_biometric_review_screen.dart
-codex/mawda-unified-constitution-vision-2026-11-19	lib/screens/owner_chat_participation_screen.dart
-codex/mawda-unified-constitution-vision-2026-11-19	lib/screens/shop_screen.dart
-codex/mawda-unified-constitution-vision-2026-11-19	lib/screens/super_admin_screen.dart
-codex/mawda-unified-constitution-vision-2026-11-19	lib/services/super_admin_security_service.dart
-codex/mawda-unified-constitution-vision-2026-11-19	storage.rules
-codex/mawdda-audit-archive	functions/src/audit-archive.ts
-codex/mawdda-audit-archive	functions/src/index.ts
-codex/mawdda-audit-archive	functions/test/audit-archive.test.js
-codex/mawdda-audit-archive	infra/audit-archive/README.md
-codex/mawdda-audit-archive	infra/audit-archive/main.tf
-codex/mawdda-audit-archive	infra/audit-archive/variables.tf
-codex/mawdda-biometric-owner-review-policy-2026-11-20	docs/phase1/BIOMETRIC_SUPER_OWNER_MANUAL_REVIEW_POLICY_2026-11-20.md
-codex/mawdda-biometric-proof-gate-2026-11-20	docs/PHASE1_BRANCH_RECONCILIATION_AND_GAP_REGISTER_2026-11-20.md
-codex/mawdda-biometric-proof-gate-2026-11-20	docs/phase1/BIOMETRIC_PROOF_GATE_SCHEMA_2026-11-20.md
-codex/mawdda-biometric-proof-gate-2026-11-20	functions/src/biometric-verification.ts
-codex/mawdda-biometric-proof-gate-2026-11-20	functions/src/index.ts
-codex/mawdda-biometric-proof-gate-2026-11-20	functions/src/member-social-links-access.ts
-codex/mawdda-biometric-proof-gate-2026-11-20	functions/src/member-social-links.ts
-codex/mawdda-biometric-proof-gate-2026-11-20	functions/test/biometric-verification.test.js
-codex/mawdda-biometric-proof-gate-2026-11-20	functions/test/member-social-links-access.test.js
-codex/mawdda-biometric-proof-gate-2026-11-20	functions/test/member-social-links.test.js
-codex/mawdda-deep-governance-audit-2026-11-19	docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md
-codex/mawdda-economy-selective-port-2026-11-19	.github/workflows/mawdda-domain-regression.yml
-codex/mawdda-economy-selective-port-2026-11-19	.github/workflows/validate.yml
-codex/mawdda-economy-selective-port-2026-11-19	docs/STEP1_ECONOMY_PR43_VALIDATION_TRIGGER_2026-11-19.md
-codex/mawdda-economy-selective-port-2026-11-19	functions/package.json
-codex/mawdda-economy-selective-port-2026-11-19	functions/src/index.ts
-codex/mawdda-economy-selective-port-2026-11-19	functions/src/store-gifting.ts
-codex/mawdda-economy-selective-port-2026-11-19	functions/test/integration/store-gifting.integration.test.js
-codex/mawdda-economy-selective-port-2026-11-19	functions/test/store-gifting.test.js
-codex/mawdda-economy-selective-port-2026-11-19	lib/screens/shop_screen.dart
-codex/mawdda-group-call-capacity-2026-11-20	functions/src/index.ts
-codex/mawdda-group-call-capacity-2026-11-20	functions/src/room-call-policy.ts
-codex/mawdda-group-call-capacity-2026-11-20	functions/test/integration/call-signaling.integration.test.js
-codex/mawdda-group-call-capacity-2026-11-20	functions/test/room-call-policy.test.js
-codex/mawdda-group-call-capacity-2026-11-20-r2	functions/src/index.ts
-codex/mawdda-group-call-capacity-2026-11-20-r2	functions/src/room-call-policy.ts
-codex/mawdda-group-call-capacity-2026-11-20-r2	functions/test/integration/call-signaling.integration.test.js
-codex/mawdda-group-call-capacity-2026-11-20-r2	functions/test/room-call-policy.test.js
-codex/mawdda-independent-verification-cycles-2026-11-20	.github/workflows/validate.yml
-codex/mawdda-independent-verification-cycles-2026-11-20	docs/PHASE1_BRANCH_RECONCILIATION_AND_GAP_REGISTER_2026-11-20.md
-codex/mawdda-independent-verification-cycles-2026-11-20	functions/src/email-verification-cycle.ts
-codex/mawdda-independent-verification-cycles-2026-11-20	functions/src/index.ts
-codex/mawdda-independent-verification-cycles-2026-11-20	functions/src/verification-calendar.ts
-codex/mawdda-independent-verification-cycles-2026-11-20	functions/test/biometric-reward-security.test.js
-codex/mawdda-independent-verification-cycles-2026-11-20	functions/test/email-verification-cycle.test.js
-codex/mawdda-independent-verification-cycles-2026-11-20	functions/test/integration/email-verification-renewal.integration.test.js
-codex/mawdda-independent-verification-cycles-2026-11-20	functions/test/verification-calendar.test.js
-codex/mawdda-independent-verification-cycles-dev-2026-11-20	.github/workflows/validate.yml
-codex/mawdda-independent-verification-cycles-dev-2026-11-20	docs/phase1/INDEPENDENT_VERIFICATION_CYCLE_PROGRESS_2026-11-20.md
-codex/mawdda-independent-verification-cycles-dev-2026-11-20	functions/src/email-verification-cycle.ts
-codex/mawdda-independent-verification-cycles-dev-2026-11-20	functions/src/index.ts
-codex/mawdda-independent-verification-cycles-dev-2026-11-20	functions/src/verification-calendar.ts
-codex/mawdda-independent-verification-cycles-dev-2026-11-20	functions/test/biometric-reward-security.test.js
-codex/mawdda-independent-verification-cycles-dev-2026-11-20	functions/test/email-verification-cycle.test.js
-codex/mawdda-independent-verification-cycles-dev-2026-11-20	functions/test/integration/email-verification-renewal.integration.test.js
-codex/mawdda-independent-verification-cycles-dev-2026-11-20	functions/test/verification-calendar.test.js
-codex/mawdda-member-inbox	firestore.indexes.json
-codex/mawdda-member-inbox	functions/src/index.ts
-codex/mawdda-member-inbox	functions/test/integration/direct-message-deletion.integration.test.js
-codex/mawdda-member-inbox	lib/screens/conversations_screen.dart
-codex/mawdda-member-inbox	lib/screens/main_user_screen.dart
-codex/mawdda-member-inbox-rebased	firestore.indexes.json
-codex/mawdda-member-inbox-rebased	functions/src/index.ts
-codex/mawdda-member-inbox-rebased	functions/src/media.ts
-codex/mawdda-member-inbox-rebased	functions/test/integration/direct-message-deletion.integration.test.js
-codex/mawdda-member-inbox-rebased	functions/test/integration/media-callables.integration.test.js
-codex/mawdda-member-inbox-rebased	lib/screens/conversations_screen.dart
-codex/mawdda-member-inbox-rebased	lib/screens/main_user_screen.dart
-codex/mawdda-phase1-phase2-hardening	docs/PHASE1_PHASE2_CLOSURE_MATRIX.md
-codex/mawdda-premium-effects	lib/screens/guest_session_screen.dart
-codex/mawdda-premium-effects	lib/screens/profile_screen.dart
-codex/mawdda-premium-effects	lib/services/auth_service.dart
-codex/mawdda-premium-effects	lib/widgets/premium_profile_effects.dart
-codex/mawdda-retention-approval-ci-repair-2026-11-19	.github/workflows/mawdda-domain-regression.yml
-codex/mawdda-retention-approval-ci-repair-2026-11-19	.github/workflows/validate.yml
-codex/mawdda-retention-approval-ci-repair-2026-11-19	docs/IMPLEMENTATION_TRACEABILITY.md
-codex/mawdda-retention-approval-ci-repair-2026-11-19	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-codex/mawdda-retention-approval-ci-repair-2026-11-19	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-codex/mawdda-retention-approval-ci-repair-2026-11-19	functions/src/index.ts
-codex/mawdda-retention-approval-ci-repair-2026-11-19	functions/test/integration/featured-ad-finance.integration.test.js
-codex/mawdda-retention-approval-ci-repair-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js
-codex/mawdda-retention-approval-ci-repair-2026-11-19	functions/test/integration/premium-profile.integration.test.js
-codex/mawdda-retention-approval-ci-repair-2026-11-19	functions/test/integration/wallet-store.integration.test.js
-codex/mawdda-role-callable-deny-regressions-2026-11-20	functions/test/integration/specialized-role-capacity.integration.test.js
-codex/mawdda-role-capacity-after-retention-2026-11-19	.github/workflows/mawdda-domain-regression.yml
-codex/mawdda-role-capacity-after-retention-2026-11-19	.github/workflows/validate.yml
-codex/mawdda-role-capacity-after-retention-2026-11-19	docs/IMPLEMENTATION_TRACEABILITY.md
-codex/mawdda-role-capacity-after-retention-2026-11-19	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-codex/mawdda-role-capacity-after-retention-2026-11-19	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-codex/mawdda-role-capacity-after-retention-2026-11-19	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-codex/mawdda-role-capacity-after-retention-2026-11-19	functions/src/index.ts
-codex/mawdda-role-capacity-after-retention-2026-11-19	functions/src/platform-role-identities.ts
-codex/mawdda-role-capacity-after-retention-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js
-codex/mawdda-role-capacity-after-retention-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js
-codex/mawdda-role-capacity-after-retention-2026-11-19	functions/test/integration/wallet-store.integration.test.js
-codex/mawdda-role-capacity-after-retention-2026-11-19	functions/test/platform-role-identities.test.js
-codex/mawdda-role-capacity-consolidation-2026-11-19	.github/workflows/mawdda-domain-regression.yml
-codex/mawdda-role-capacity-consolidation-2026-11-19	.github/workflows/validate.yml
-codex/mawdda-role-capacity-consolidation-2026-11-19	functions/src/index.ts
-codex/mawdda-role-capacity-consolidation-2026-11-19	functions/src/platform-role-identities.ts
-codex/mawdda-role-capacity-consolidation-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js
-codex/mawdda-role-capacity-consolidation-2026-11-19	functions/test/platform-role-identities.test.js
-codex/mawdda-role-capacity-final-2026-11-19	.github/workflows/mawdda-domain-regression.yml
-codex/mawdda-role-capacity-final-2026-11-19	.github/workflows/validate.yml
-codex/mawdda-role-capacity-final-2026-11-19	docs/IMPLEMENTATION_TRACEABILITY.md
-codex/mawdda-role-capacity-final-2026-11-19	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-codex/mawdda-role-capacity-final-2026-11-19	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-codex/mawdda-role-capacity-final-2026-11-19	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-codex/mawdda-role-capacity-final-2026-11-19	functions/src/advertising-governance.ts
-codex/mawdda-role-capacity-final-2026-11-19	functions/src/index.ts
-codex/mawdda-role-capacity-final-2026-11-19	functions/src/platform-role-identities.ts
-codex/mawdda-role-capacity-final-2026-11-19	functions/test/advertising-governance.test.js
-codex/mawdda-role-capacity-final-2026-11-19	functions/test/integration/featured-ad-finance.integration.test.js
-codex/mawdda-role-capacity-final-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js
-codex/mawdda-role-capacity-final-2026-11-19	functions/test/integration/premium-profile.integration.test.js
-codex/mawdda-role-capacity-final-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js
-codex/mawdda-role-capacity-final-2026-11-19	functions/test/integration/wallet-store.integration.test.js
-codex/mawdda-role-capacity-final-2026-11-19	functions/test/platform-role-identities.test.js
-codex/mawdda-room-audio-duration-enforcement	functions/src/media-scanner.ts
-codex/mawdda-room-audio-duration-enforcement	functions/src/media.ts
-codex/mawdda-room-audio-duration-enforcement	functions/test/media-scanner.test.js
-codex/mawdda-room-audio-duration-enforcement	lib/screens/chat_room_screen.dart
-codex/mawdda-room-audio-duration-enforcement	lib/screens/guest_room_chat_screen.dart
-codex/mawdda-room-audio-duration-enforcement	lib/widgets/chat_audio_controls.dart
-codex/mawdda-room-audio-duration-enforcement	scanner/processors.js
-codex/mawdda-room-audio-duration-enforcement	scanner/security.js
-codex/mawdda-room-audio-duration-enforcement	scanner/server.js
-codex/mawdda-room-audio-duration-enforcement	scanner/test/processors.integration.test.js
-codex/mawdda-room-audio-duration-enforcement	scanner/test/processors.test.js
-codex/mawdda-room-audio-duration-enforcement	scanner/test/security.test.js
-codex/mawdda-room-events	functions/src/audit-archive.ts
-codex/mawdda-room-events	functions/src/index.ts
-codex/mawdda-room-events	functions/test/audit-archive.test.js
-codex/mawdda-room-events	infra/audit-archive/README.md
-codex/mawdda-step1-role-reconcile-2026-11-19	.github/workflows/mawdda-domain-regression.yml
-codex/mawdda-step1-role-reconcile-2026-11-19	.github/workflows/validate.yml
-codex/mawdda-step1-role-reconcile-2026-11-19	docs/IMPLEMENTATION_TRACEABILITY.md
-codex/mawdda-step1-role-reconcile-2026-11-19	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-codex/mawdda-step1-role-reconcile-2026-11-19	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-codex/mawdda-step1-role-reconcile-2026-11-19	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-codex/mawdda-step1-role-reconcile-2026-11-19	docs/STEP1_ROLE_PR42_VALIDATION_TRIGGER_2026-11-19.md
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/package.json
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/src/advertising-governance.ts
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/src/index.ts
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/src/platform-role-identities.ts
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/test/advertising-governance.test.js
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/test/integration/featured-ad-finance.integration.test.js
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/test/integration/premium-profile.integration.test.js
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/test/integration/wallet-store.integration.test.js
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/test/platform-role-identities.test.js
-codex/mawdda-store-entitlement-coverage	functions/test/integration/wallet-store.integration.test.js
-codex/mawdda-store-entitlement-coverage	lib/screens/shop_screen.dart
-codex/mawdda-store-entitlement-hardening	functions/test/integration/room-events.integration.test.js
-codex/mawdda-store-entitlement-hardening	functions/test/integration/wallet-store.integration.test.js
-codex/mawdda-store-entitlement-hardening-v2	functions/test/integration/wallet-store.integration.test.js
-codex/mawdda-store-wallet-entitlement-closure	functions/test/integration/premium-profile.integration.test.js
-codex/mawdda-store-wallet-entitlement-closure	lib/screens/shop_screen.dart
-codex/mawdda-store-wallet-entitlement-closure	lib/screens/user_profile_screen.dart
-codex/mawdda-super-owner-biometric-state-machine-2026-11-20	docs/phase1/BIOMETRIC_SUPER_OWNER_IMPLEMENTATION_GAPS_2026-11-20.md
-codex/mawdda-super-owner-biometric-state-machine-2026-11-20	functions/src/biometric-review-state.ts
-codex/mawdda-super-owner-biometric-state-machine-2026-11-20	functions/test/biometric-review-state.test.js
-codex/mawdda-super-owner-biometric-state-machine-2026-11-20	functions/test/integration/email-verification-renewal.integration.test.js
-codex/mawdda-test-account-system	.github/workflows/mawdda-test-center.yml
-codex/mawdda-test-account-system	.gitignore
-codex/mawdda-test-account-system	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-codex/mawdda-test-account-system	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
-codex/mawdda-test-account-system	functions/package.json
-codex/mawdda-test-account-system	functions/scripts/seed-test-accounts.cjs
-codex/mawdda-test-account-system	functions/test/feature-coverage-matrix.test.js
-codex/mawdda-test-account-system	functions/test/fixtures/feature-coverage-matrix.json
-codex/mawdda-test-account-system	functions/test/fixtures/test-account-personas.json
-codex/mawdda-test-account-system	functions/test/integration/test-persona-interaction.integration.test.js
-codex/mawdda-test-account-system	functions/test/test-account-personas.test.js
-codex/mawdda-unified-final	.github/workflows/validate.yml
-codex/mawdda-unified-final	functions/package.json
-codex/mawdda-unified-final	functions/src/index.ts
-codex/mawdda-unified-final	functions/test/integration/email-verification-renewal.integration.test.js
-codex/mawdda-unified-final	lib/screens/profile_screen.dart
-codex/mawdda-unified-release	functions/src/biometric-verification-cycle.ts
-codex/mawdda-unified-release	functions/src/index.ts
-codex/mawdda-unified-release	functions/test/biometric-verification-cycle.test.js
-codex/mawdda-unified-release	lib/screens/profile_screen.dart
-codex/mawdda-unified-test-2026-11-18	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
-codex/mawdda-unified-test-2026-11-18	docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
-codex/mawdda-unified-test-2026-11-18	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
-codex/mawdda-unified-test-2026-11-18	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
-codex/mawdda-unified-test-2026-11-18	docs/IMPLEMENTATION_TRACEABILITY.md
-codex/mawdda-unified-test-2026-11-18	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-codex/mawdda-unified-test-2026-11-18	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
-codex/mawdda-unified-test-2026-11-18	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-codex/mawdda-unified-test-2026-11-18	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
-codex/mawdda-unified-test-2026-11-18	firestore.indexes.json
-codex/mawdda-unified-test-2026-11-18	functions/package.json
-codex/mawdda-unified-test-2026-11-18	functions/src/capacity-media-management.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/coin-purchase-requests.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/default-store-catalog.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/economy-pricing.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/featured-ad-finance.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/featured-ad-rewards.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/featured-advertising.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/group-call-economy.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/index.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/media-derivative-contract.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/media-scanner.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/media-security.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/media.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/room-call-policy.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/sticker-catalog.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/sticker-policy.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/store-catalog.ts
-codex/mawdda-unified-test-2026-11-18	functions/src/store-gifting.ts
-codex/mawdda-unified-test-2026-11-18	functions/test/capacity-media-management.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/coin-purchase-requests.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/economy-pricing.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/featured-ad-finance.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/featured-ad-rewards.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/featured-advertising.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/fixtures/feature-coverage-matrix.json
-codex/mawdda-unified-test-2026-11-18	functions/test/group-call-economy.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/integration/call-signaling.integration.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/integration/engagement-rewards.integration.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/integration/media-callables.integration.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/integration/member-profile-media.integration.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/integration/wallet-store.integration.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/media-derivative-contract.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/media-scanner.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/media-security.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/room-call-policy.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/sticker-policy.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/store-catalog.test.js
-codex/mawdda-unified-test-2026-11-18	functions/test/store-gifting.test.js
-codex/mawdda-unified-test-2026-11-18	lib/screens/capacity_media_management_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/chat_room_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/direct_chat_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/economy_pricing_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/featured_ads_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/gift_coins_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/mawdda_call_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/media_workspace_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/member_gift_history_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/owner_advertising_intake_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/owner_advertising_rewards_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/owner_coin_purchase_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/owner_featured_ads_dashboard_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/owner_sticker_packs_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/profile_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/reward_center_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/shop_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/super_admin_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/screens/wallet_screen.dart
-codex/mawdda-unified-test-2026-11-18	lib/services/member_media_upload_service.dart
-codex/mawdda-unified-test-2026-11-18	lib/widgets/mawdda_sticker_widgets.dart
-codex/mawdda-unified-test-2026-11-18	pubspec.yaml
-codex/mawdda-unified-test-2026-11-18	scanner/processors.js
-codex/mawdda-unified-test-2026-11-18	scanner/security.js
-codex/mawdda-unified-test-2026-11-18	scanner/server.js
-codex/mawdda-unified-test-2026-11-18	scanner/test/processors.integration.test.js
-codex/mawdda-unified-test-2026-11-18	scanner/test/security.test.js
-codex/mawdda-unified-test-2026-11-18	test/featured_ads_screen_test.dart
+codex/X-MOOD PLATFORM-phase2-hardening	.github/workflows/validate.yml
+codex/X-MOOD PLATFORM-phase2-hardening	docs/SECURE_MEDIA_INTAKE.md
+codex/X-MOOD PLATFORM-phase2-hardening	firestore.indexes.json
+codex/X-MOOD PLATFORM-phase2-hardening	functions/package.json
+codex/X-MOOD PLATFORM-phase2-hardening	functions/scripts/test-signed-urls-http.cjs
+codex/X-MOOD PLATFORM-phase2-hardening	functions/src/index.ts
+codex/X-MOOD PLATFORM-phase2-hardening	functions/src/media-controls.ts
+codex/X-MOOD PLATFORM-phase2-hardening	functions/src/media-quota.ts
+codex/X-MOOD PLATFORM-phase2-hardening	functions/src/media-scanner.ts
+codex/X-MOOD PLATFORM-phase2-hardening	functions/src/media.ts
+codex/X-MOOD PLATFORM-phase2-hardening	functions/test/integration/media-callables.integration.test.js
+codex/X-MOOD PLATFORM-phase2-hardening	functions/test/media-cleanup.test.js
+codex/X-MOOD PLATFORM-phase2-hardening	functions/test/media-controls.test.js
+codex/X-MOOD PLATFORM-phase2-hardening	functions/test/media-quota.test.js
+codex/X-MOOD PLATFORM-phase2-hardening	functions/test/media-scanner.test.js
+codex/X-MOOD PLATFORM-phase2-hardening	scanner/Dockerfile
+codex/X-MOOD PLATFORM-phase2-hardening	scanner/README.md
+codex/X-MOOD PLATFORM-phase2-hardening	scanner/clamd.conf
+codex/X-MOOD PLATFORM-phase2-hardening	scanner/entrypoint.sh
+codex/X-MOOD PLATFORM-phase2-hardening	scanner/freshclam.conf
+codex/X-MOOD PLATFORM-phase2-hardening	scanner/package.json
+codex/X-MOOD PLATFORM-phase2-hardening	scanner/server.mjs
+codex/X-MOOD PLATFORM-phase2-hardening	scanner/test/server.test.mjs
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	.github/workflows/validate.yml
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/MAWADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	firestore.rules
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/package.json
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/advertising-governance.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/biometric-media.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/biometric-review.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/biometric-verification.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/call-entitlements.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/call-usage-policy.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/group-call-economy.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/index.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/platform-role-identities.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/room-call-policy.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/room-rental.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/store-gifting.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/store-purchase.ts
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/advertising-governance.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/biometric-media.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/biometric-review.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/biometric-reward-security.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/biometric-verification.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/call-entitlements.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/call-usage-policy.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/group-call-economy.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/integration/biometric-verification.integration.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/integration/call-signaling.integration.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/integration/featured-ad-finance.integration.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/integration/guest-session.integration.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/integration/premium-profile.integration.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/integration/store-gifting.integration.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/integration/wallet-store.integration.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/member-social-links-access.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/member-social-links.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/platform-role-identities.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/room-call-policy.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/room-rental-catalog.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/store-gifting.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/store-purchase.test.js
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	lib/screens/biometric_verification_screen.dart
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	lib/screens/owner_biometric_review_screen.dart
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	lib/screens/owner_chat_participation_screen.dart
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	lib/screens/shop_screen.dart
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	lib/screens/super_admin_screen.dart
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	lib/services/super_admin_security_service.dart
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	storage.rules
+codex/X-MOOD PLATFORM-audit-archive	functions/src/audit-archive.ts
+codex/X-MOOD PLATFORM-audit-archive	functions/src/index.ts
+codex/X-MOOD PLATFORM-audit-archive	functions/test/audit-archive.test.js
+codex/X-MOOD PLATFORM-audit-archive	infra/audit-archive/README.md
+codex/X-MOOD PLATFORM-audit-archive	infra/audit-archive/main.tf
+codex/X-MOOD PLATFORM-audit-archive	infra/audit-archive/variables.tf
+codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20	docs/phase1/BIOMETRIC_SUPER_OWNER_MANUAL_REVIEW_POLICY_2026-11-20.md
+codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20	docs/PHASE1_BRANCH_RECONCILIATION_AND_GAP_REGISTER_2026-11-20.md
+codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20	docs/phase1/BIOMETRIC_PROOF_GATE_SCHEMA_2026-11-20.md
+codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20	functions/src/biometric-verification.ts
+codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20	functions/src/index.ts
+codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20	functions/src/member-social-links-access.ts
+codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20	functions/src/member-social-links.ts
+codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20	functions/test/biometric-verification.test.js
+codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20	functions/test/member-social-links-access.test.js
+codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20	functions/test/member-social-links.test.js
+codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19	docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md
+codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19	.github/workflows/validate.yml
+codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19	docs/STEP1_ECONOMY_PR43_VALIDATION_TRIGGER_2026-11-19.md
+codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19	functions/package.json
+codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19	functions/src/index.ts
+codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19	functions/src/store-gifting.ts
+codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19	functions/test/integration/store-gifting.integration.test.js
+codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19	functions/test/store-gifting.test.js
+codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19	lib/screens/shop_screen.dart
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20	functions/src/index.ts
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20	functions/src/room-call-policy.ts
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20	functions/test/integration/call-signaling.integration.test.js
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20	functions/test/room-call-policy.test.js
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2	functions/src/index.ts
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2	functions/src/room-call-policy.ts
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2	functions/test/integration/call-signaling.integration.test.js
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2	functions/test/room-call-policy.test.js
+codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20	.github/workflows/validate.yml
+codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20	docs/PHASE1_BRANCH_RECONCILIATION_AND_GAP_REGISTER_2026-11-20.md
+codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20	functions/src/email-verification-cycle.ts
+codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20	functions/src/index.ts
+codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20	functions/src/verification-calendar.ts
+codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20	functions/test/biometric-reward-security.test.js
+codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20	functions/test/email-verification-cycle.test.js
+codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20	functions/test/integration/email-verification-renewal.integration.test.js
+codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20	functions/test/verification-calendar.test.js
+codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20	.github/workflows/validate.yml
+codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20	docs/phase1/INDEPENDENT_VERIFICATION_CYCLE_PROGRESS_2026-11-20.md
+codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20	functions/src/email-verification-cycle.ts
+codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20	functions/src/index.ts
+codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20	functions/src/verification-calendar.ts
+codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20	functions/test/biometric-reward-security.test.js
+codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20	functions/test/email-verification-cycle.test.js
+codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20	functions/test/integration/email-verification-renewal.integration.test.js
+codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20	functions/test/verification-calendar.test.js
+codex/X-MOOD PLATFORM-member-inbox	firestore.indexes.json
+codex/X-MOOD PLATFORM-member-inbox	functions/src/index.ts
+codex/X-MOOD PLATFORM-member-inbox	functions/test/integration/direct-message-deletion.integration.test.js
+codex/X-MOOD PLATFORM-member-inbox	lib/screens/conversations_screen.dart
+codex/X-MOOD PLATFORM-member-inbox	lib/screens/main_user_screen.dart
+codex/X-MOOD PLATFORM-member-inbox-rebased	firestore.indexes.json
+codex/X-MOOD PLATFORM-member-inbox-rebased	functions/src/index.ts
+codex/X-MOOD PLATFORM-member-inbox-rebased	functions/src/media.ts
+codex/X-MOOD PLATFORM-member-inbox-rebased	functions/test/integration/direct-message-deletion.integration.test.js
+codex/X-MOOD PLATFORM-member-inbox-rebased	functions/test/integration/media-callables.integration.test.js
+codex/X-MOOD PLATFORM-member-inbox-rebased	lib/screens/conversations_screen.dart
+codex/X-MOOD PLATFORM-member-inbox-rebased	lib/screens/main_user_screen.dart
+codex/X-MOOD PLATFORM-phase1-phase2-hardening	docs/PHASE1_PHASE2_CLOSURE_MATRIX.md
+codex/X-MOOD PLATFORM-premium-effects	lib/screens/guest_session_screen.dart
+codex/X-MOOD PLATFORM-premium-effects	lib/screens/profile_screen.dart
+codex/X-MOOD PLATFORM-premium-effects	lib/services/auth_service.dart
+codex/X-MOOD PLATFORM-premium-effects	lib/widgets/premium_profile_effects.dart
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19	.github/workflows/validate.yml
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19	docs/IMPLEMENTATION_TRACEABILITY.md
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19	functions/src/index.ts
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19	functions/test/integration/featured-ad-finance.integration.test.js
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19	functions/test/integration/premium-profile.integration.test.js
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19	functions/test/integration/wallet-store.integration.test.js
+codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20	functions/test/integration/specialized-role-capacity.integration.test.js
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	.github/workflows/validate.yml
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	docs/IMPLEMENTATION_TRACEABILITY.md
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	functions/src/index.ts
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	functions/src/platform-role-identities.ts
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	functions/test/integration/wallet-store.integration.test.js
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	functions/test/platform-role-identities.test.js
+codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19	.github/workflows/validate.yml
+codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19	functions/src/index.ts
+codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19	functions/src/platform-role-identities.ts
+codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js
+codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19	functions/test/platform-role-identities.test.js
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	.github/workflows/validate.yml
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	docs/IMPLEMENTATION_TRACEABILITY.md
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/src/advertising-governance.ts
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/src/index.ts
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/src/platform-role-identities.ts
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/test/advertising-governance.test.js
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/test/integration/featured-ad-finance.integration.test.js
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/test/integration/premium-profile.integration.test.js
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/test/integration/wallet-store.integration.test.js
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/test/platform-role-identities.test.js
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	functions/src/media-scanner.ts
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	functions/src/media.ts
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	functions/test/media-scanner.test.js
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	lib/screens/chat_room_screen.dart
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	lib/screens/guest_room_chat_screen.dart
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	lib/widgets/chat_audio_controls.dart
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	scanner/processors.js
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	scanner/security.js
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	scanner/server.js
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	scanner/test/processors.integration.test.js
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	scanner/test/processors.test.js
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	scanner/test/security.test.js
+codex/X-MOOD PLATFORM-room-events	functions/src/audit-archive.ts
+codex/X-MOOD PLATFORM-room-events	functions/src/index.ts
+codex/X-MOOD PLATFORM-room-events	functions/test/audit-archive.test.js
+codex/X-MOOD PLATFORM-room-events	infra/audit-archive/README.md
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	.github/workflows/validate.yml
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	docs/IMPLEMENTATION_TRACEABILITY.md
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	docs/STEP1_ROLE_PR42_VALIDATION_TRIGGER_2026-11-19.md
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/package.json
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/src/advertising-governance.ts
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/src/index.ts
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/src/platform-role-identities.ts
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/test/advertising-governance.test.js
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/test/integration/featured-ad-finance.integration.test.js
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/test/integration/premium-profile.integration.test.js
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/test/integration/wallet-store.integration.test.js
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/test/platform-role-identities.test.js
+codex/X-MOOD PLATFORM-store-entitlement-coverage	functions/test/integration/wallet-store.integration.test.js
+codex/X-MOOD PLATFORM-store-entitlement-coverage	lib/screens/shop_screen.dart
+codex/X-MOOD PLATFORM-store-entitlement-hardening	functions/test/integration/room-events.integration.test.js
+codex/X-MOOD PLATFORM-store-entitlement-hardening	functions/test/integration/wallet-store.integration.test.js
+codex/X-MOOD PLATFORM-store-entitlement-hardening-v2	functions/test/integration/wallet-store.integration.test.js
+codex/X-MOOD PLATFORM-store-wallet-entitlement-closure	functions/test/integration/premium-profile.integration.test.js
+codex/X-MOOD PLATFORM-store-wallet-entitlement-closure	lib/screens/shop_screen.dart
+codex/X-MOOD PLATFORM-store-wallet-entitlement-closure	lib/screens/user_profile_screen.dart
+codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20	docs/phase1/BIOMETRIC_SUPER_OWNER_IMPLEMENTATION_GAPS_2026-11-20.md
+codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20	functions/src/biometric-review-state.ts
+codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20	functions/test/biometric-review-state.test.js
+codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20	functions/test/integration/email-verification-renewal.integration.test.js
+codex/X-MOOD PLATFORM-test-account-system	.github/workflows/X-MOOD PLATFORM-test-center.yml
+codex/X-MOOD PLATFORM-test-account-system	.gitignore
+codex/X-MOOD PLATFORM-test-account-system	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
+codex/X-MOOD PLATFORM-test-account-system	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+codex/X-MOOD PLATFORM-test-account-system	functions/package.json
+codex/X-MOOD PLATFORM-test-account-system	functions/scripts/seed-test-accounts.cjs
+codex/X-MOOD PLATFORM-test-account-system	functions/test/feature-coverage-matrix.test.js
+codex/X-MOOD PLATFORM-test-account-system	functions/test/fixtures/feature-coverage-matrix.json
+codex/X-MOOD PLATFORM-test-account-system	functions/test/fixtures/test-account-personas.json
+codex/X-MOOD PLATFORM-test-account-system	functions/test/integration/test-persona-interaction.integration.test.js
+codex/X-MOOD PLATFORM-test-account-system	functions/test/test-account-personas.test.js
+codex/X-MOOD PLATFORM-unified-final	.github/workflows/validate.yml
+codex/X-MOOD PLATFORM-unified-final	functions/package.json
+codex/X-MOOD PLATFORM-unified-final	functions/src/index.ts
+codex/X-MOOD PLATFORM-unified-final	functions/test/integration/email-verification-renewal.integration.test.js
+codex/X-MOOD PLATFORM-unified-final	lib/screens/profile_screen.dart
+codex/X-MOOD PLATFORM-unified-release	functions/src/biometric-verification-cycle.ts
+codex/X-MOOD PLATFORM-unified-release	functions/src/index.ts
+codex/X-MOOD PLATFORM-unified-release	functions/test/biometric-verification-cycle.test.js
+codex/X-MOOD PLATFORM-unified-release	lib/screens/profile_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/IMPLEMENTATION_TRACEABILITY.md
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	firestore.indexes.json
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/package.json
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/capacity-media-management.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/coin-purchase-requests.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/default-store-catalog.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/economy-pricing.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/featured-ad-finance.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/featured-ad-rewards.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/featured-advertising.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/group-call-economy.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/index.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/media-derivative-contract.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/media-scanner.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/media-security.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/media.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/room-call-policy.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/sticker-catalog.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/sticker-policy.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/store-catalog.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/store-gifting.ts
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/capacity-media-management.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/coin-purchase-requests.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/economy-pricing.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/featured-ad-finance.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/featured-ad-rewards.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/featured-advertising.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/fixtures/feature-coverage-matrix.json
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/group-call-economy.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/call-signaling.integration.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/engagement-rewards.integration.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/media-callables.integration.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/member-profile-media.integration.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/wallet-store.integration.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/media-derivative-contract.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/media-scanner.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/media-security.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/room-call-policy.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/sticker-policy.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/store-catalog.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/store-gifting.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/capacity_media_management_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/chat_room_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/direct_chat_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/economy_pricing_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/featured_ads_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/gift_coins_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/mawdda_call_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/media_workspace_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/member_gift_history_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_advertising_intake_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_advertising_rewards_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_coin_purchase_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_featured_ads_dashboard_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_sticker_packs_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/profile_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/reward_center_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/shop_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/super_admin_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/wallet_screen.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/services/member_media_upload_service.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/widgets/mawdda_sticker_widgets.dart
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	pubspec.yaml
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/processors.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/security.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/server.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/test/processors.integration.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/test/security.test.js
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	test/featured_ads_screen_test.dart
 codex/phase1-branch-governance-audit-2026-11-20	docs/phase1/GITHUB_BRANCH_GOVERNANCE_AUDIT_2026-11-20.md
 codex/phase1-ci-coverage-role-store-2026-11-20	.github/workflows/validate.yml
 codex/phase1-ci-evidence-2026-11-20	docs/PHASE1_UNIFIED_INTEGRATION_STATUS_2026-11-19.md
@@ -728,7 +728,7 @@ codex/phase1-store-gift-concurrency-2026-11-20	.github/workflows/validate.yml
 codex/phase1-store-gift-concurrency-2026-11-20	functions/test/integration/store-gifting.integration.test.js
 codex/phase1-store-gift-permanent-entitlement-2026-11-20	functions/test/integration/store-gifting.integration.test.js
 codex/phase1-store-gifting-catalog-version-regressions-2026-11-20	functions/test/integration/store-gifting.integration.test.js
-codex/structural-governance-biometric-roles-2026-11-19	.github/workflows/mawdda-domain-regression.yml
+codex/structural-governance-biometric-roles-2026-11-19	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 codex/structural-governance-biometric-roles-2026-11-19	.github/workflows/validate.yml
 codex/structural-governance-biometric-roles-2026-11-19	README.md
 codex/structural-governance-biometric-roles-2026-11-19	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md

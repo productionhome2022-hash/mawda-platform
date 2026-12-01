@@ -1,4 +1,4 @@
-# Mawdda — Central Repository Documentation Archive
+# X-MOOD PLATFORM — Central Repository Documentation Archive
 
 This directory is the consolidated, SHA-preserving mirror of the repository's pre-existing `docs/` tree as of 2026-11-23.
 

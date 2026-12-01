@@ -25,7 +25,7 @@ index 812dbb25..93a12645 100644
      accountStatus: "active",
      profileVisibility: "public",
      age,
-     displayName: "Mawdda Test Member",
+     displayName: "X-MOOD PLATFORM Test Member",
      username: "member_test",
      bio: "A test profile",
      profession: "Engineer",
@@ -66,7 +66,7 @@ index 812dbb25..93a12645 100644
    const profileEntitlements = [
      ["vip_monthly", "عضوية VIP", "vip"],
      ["title_custom", "لقب النخبة", "title"],
-     ["badge_special", "وسام مودة", "badge"],
+     ["badge_special", "وسام X-MOOD PLATFORM", "badge"],
      ["avatar_frame_30d", "إطار مميز", "frame"],
      ["username_color_30d", "اسم ملون", "username_style"],
      ["username_animated_30d", "اسم متحرك", "username_style"],
@@ -99,9 +99,9 @@ index 812dbb25..93a12645 100644
      assert.equal(ownerView.profileAnalytics.last7DaysViews, 1);
      assert.equal(ownerView.vipActive, true);
      assert.equal(ownerView.activeTitle, "لقب النخبة");
-     await setMemberCustomTitle.run(call(targetUid, { title: "سفير مودة" }));
+     await setMemberCustomTitle.run(call(targetUid, { title: "سفير X-MOOD PLATFORM" }));
      const customizedTitleView = await getMemberProfile.run(call(targetUid, { userId: targetUid }));
-     assert.equal(customizedTitleView.activeTitle, "سفير مودة");
+     assert.equal(customizedTitleView.activeTitle, "سفير X-MOOD PLATFORM");
      await assert.rejects(
        () => setMemberCustomTitle.run(call(viewerUid, { title: "لقب غير مستحق" })),
        (error) => error && error.code === "failed-precondition",
@@ -124,10 +124,10 @@ index 812dbb25..93a12645 100644
        new Set(profileEntitlements.map(([itemId]) => itemId)),
      );
  
-     await setMemberProfileVisitorGreeting.run(call(targetUid, { greeting: "أهلاً بك في مودة!" }));
+     await setMemberProfileVisitorGreeting.run(call(targetUid, { greeting: "أهلاً بك في X-MOOD PLATFORM!" }));
      await setMemberPinnedProfileSection.run(call(targetUid, { section: "gallery" }));
      const updatedTarget = (await targetRef.get()).data();
-     assert.equal(updatedTarget.profileVisitorGreeting, "أهلاً بك في مودة!");
+     assert.equal(updatedTarget.profileVisitorGreeting, "أهلاً بك في X-MOOD PLATFORM!");
      assert.equal(updatedTarget.pinnedProfileSection, "gallery");
  
      const discovery = await discoverMembers.run(call(viewerUid));
@@ -233,9 +233,9 @@ index 812dbb25..93a12645 100644
 +    );
 +    assert.equal(profileView.discoveryBoostActive, true);
 +
-+    await setMemberCustomTitle.run(call(memberUid, { title: "سفير مودة" }));
++    await setMemberCustomTitle.run(call(memberUid, { title: "سفير X-MOOD PLATFORM" }));
 +    const customized = await getMemberProfile.run(call(memberUid, { userId: memberUid }));
-+    assert.equal(customized.activeTitle, "سفير مودة");
++    assert.equal(customized.activeTitle, "سفير X-MOOD PLATFORM");
 +
 +    await entitlementRefs[0].update({ expiresAt: Timestamp.fromMillis(Date.now() - 1000) });
 +    await entitlementRefs[2].update({ expiresAt: Timestamp.fromMillis(Date.now() - 1000) });
@@ -340,7 +340,7 @@ index dd98e075..63c2c7d7 100644
  
    Future<void> _purchase(Map<String, dynamic> item) async {
      final itemId = item['itemId'] as String?;
-     final name = item['name'] as String? ?? 'عنصر مودة';
+     final name = item['name'] as String? ?? 'عنصر X-MOOD PLATFORM';
      final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
      if (itemId == null || itemId.isEmpty || price <= 0 || _purchasingItemId != null) return;
      final confirmed = await showDialog<bool>(
@@ -441,7 +441,7 @@ index dd98e075..63c2c7d7 100644
    Widget build(BuildContext context) {
      return Scaffold(
        appBar: AppBar(
-         title: const Text('متجر مودة'),
+         title: const Text('متجر X-MOOD PLATFORM'),
          actions: [
            IconButton(
              tooltip: 'تحديث الكتالوج',
@@ -530,7 +530,7 @@ index fd02a599..eff13ce6 100644
 -              children: const [
 -                Icon(Icons.verified, color: Colors.pink, size: 18),
 -                SizedBox(width: 5),
--                Text('Mawda VIP Member', style: TextStyle(color: Colors.grey)),
+-                Text('X-MOOD PLATFORM VIP Member', style: TextStyle(color: Colors.grey)),
 -              ],
 -            ),
 +            if (userBadges.isNotEmpty)

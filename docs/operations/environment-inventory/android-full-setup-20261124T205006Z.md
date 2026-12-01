@@ -1,4 +1,4 @@
-# Mawdda Android Full Toolchain Setup
+# X-MOOD PLATFORM Android Full Toolchain Setup
 
 - Date: Tue Nov 24 20:57:56 UTC 2026
 - Architecture: arm64
@@ -81,7 +81,7 @@ Filesystem        Size  Used Avail Use% Mounted on
 ## Package manager audit
 
 ## Setup log
-/opt/mawdda-toolchain/logs/android-full-setup-20261124T205006Z.log
+/opt/X-MOOD PLATFORM-toolchain/logs/android-full-setup-20261124T205006Z.log
 Hit:1 http://ports.ubuntu.com/ubuntu-ports resolute InRelease
 Hit:2 http://ports.ubuntu.com/ubuntu-ports resolute-updates InRelease
 Hit:3 https://packages.cloud.google.com/apt cloud-sdk InRelease
@@ -192,7 +192,7 @@ invoke-rc.d: could not determine current runlevel
 invoke-rc.d: policy-rc.d denied execution of start.
 Processing triggers for libc-bin (2.43-2ubuntu2.4) ...
 curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
-/tmp/mawdda-android-setup-20261124T205006Z/android-commandline-tools.zip: FAILED
+/tmp/X-MOOD PLATFORM-android-setup-20261124T205006Z/android-commandline-tools.zip: FAILED
 sha1sum: WARNING: 1 computed checksum did NOT match
 curl: (35) Recv failure: Connection reset by peer
 curl: (6) Could not resolve host: services.gradle.org

@@ -8,7 +8,7 @@ MERGE BASE: 7fd1c6cd9b3810047bb0d87f1b6dd5d0dc8b4dd1
 489	79
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	README.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
@@ -45,7 +45,7 @@ M	lib/screens/super_admin_screen.dart
 M	storage.rules
 
 === CHANGE SUMMARY ===
- .github/workflows/mawdda-domain-regression.yml     |   1 +
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |   1 +
  .github/workflows/validate.yml                     |   1 +
  README.md                                          |   2 +
  .../MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md |  35 +-

@@ -2,7 +2,7 @@
 
 ## 2026-11-17 — Call signaling expiry enforcement
 
-**Scope:** development branch only: `codex/mawda-full-platform-implementation`.
+**Scope:** development branch only: `codex/X-MOOD PLATFORM-full-platform-implementation`.
 
 ### Finding
 The call-signal reader queried and returned pending SDP/ICE signaling documents before checking whether a ringing call had passed its server-owned expiry timestamp. The ICE-configuration callable also accepted a ringing call without independently enforcing its 45-second ring deadline. This allowed stale call setup material to remain readable until a scheduled cleanup or another endpoint changed the call state.
@@ -49,9 +49,9 @@ The call-signal reader queried and returned pending SDP/ICE signaling documents 
 
 **Exact-head automated verification:**
 - Code commit: `734f76cdd928824ef56225ce5b70ecc1d0108d95`.
-- [Validate Mawda run 44084733601](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44084733601): **success**, all three jobs passed. This includes the Firebase identity validator, Flutter analysis/tests/Web release build, Cloud Functions compilation/unit tests and configured emulator integration suites, Firestore/Storage rules tests, emulator backup/restore smoke test, scanner container processing tests and EICAR detection.
-- [Mawdda domain regression run 44084733644](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44084733644): **success**, both backend and Flutter jobs passed.
-- [CodeQL run 44084736734](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44084736734): **success**.
+- [Validate X-MOOD PLATFORM run 44084733601](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44084733601): **success**, all three jobs passed. This includes the Firebase identity validator, Flutter analysis/tests/Web release build, Cloud Functions compilation/unit tests and configured emulator integration suites, Firestore/Storage rules tests, emulator backup/restore smoke test, scanner container processing tests and EICAR detection.
+- [X-MOOD PLATFORM domain regression run 44084733644](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44084733644): **success**, both backend and Flutter jobs passed.
+- [CodeQL run 44084736734](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44084736734): **success**.
 - These results are automated CI/emulator evidence on the exact code commit; they do not prove live Firebase/GCP behavior or physical-device acceptance.
 
 **Phase 1 remains OPEN.** The following external/owner-controlled gates are not claimed complete:
@@ -78,8 +78,8 @@ No production Firebase resource, production data, billing setting, `main` branch
 
 **Verification status:**
 - Source changes are committed on the development branch.
-- Validate Mawda run: `44097181993` (queued at the time this entry was written).
-- Mawdda domain regression run: `44097182020` (running at the time this entry was written).
+- Validate X-MOOD PLATFORM run: `44097181993` (queued at the time this entry was written).
+- X-MOOD PLATFORM domain regression run: `44097182020` (running at the time this entry was written).
 - The owner-key signed-release workflow has **not** been dispatched; no production APK/AAB has been built because the owner-provisioned signing and production Firebase secrets are not available for inspection or use through this workflow session.
 - No physical-device installation/update, website/mirror publication, Google Play submission, production Firebase mutation, billing change, or merge to `main` has occurred.
 
@@ -96,7 +96,7 @@ No production Firebase resource, production data, billing setting, `main` branch
 
 ## 2026-11-17 — Web/PWA notification, member-home and release-candidate hardening
 
-**Scope:** development branch only: `codex/mawda-full-platform-implementation`.
+**Scope:** development branch only: `codex/X-MOOD PLATFORM-full-platform-implementation`.
 
 **Changes:**
 - Corrected the web push notification icon path and expanded CI checks for the PWA manifest, required icon assets, install prompt and Firebase messaging service worker.
@@ -115,7 +115,7 @@ No production Firebase resource, production data, billing setting, `main` branch
 - `d69c722d7bf5642e14897fb96e24adbeb941cb32` — correct production Firebase environment define.
 
 **Automated verification:**
-- Mawdda domain regression run `44165195670` on `08a1bea61ee9060239a441d9a0b75d5795d6eec2`: **success** (Flutter analysis/widget tests and retention/room reservation emulator regression).
+- X-MOOD PLATFORM domain regression run `44165195670` on `08a1bea61ee9060239a441d9a0b75d5795d6eec2`: **success** (Flutter analysis/widget tests and retention/room reservation emulator regression).
 - Validation and domain runs for latest commit `d69c722d7bf5642e14897fb96e24adbeb941cb32` were queued when this entry was written; no passing result is claimed for that exact SHA yet.
 - Earlier runs were cancelled by newer branch pushes and are not treated as acceptance evidence.
 
@@ -125,7 +125,7 @@ No production Firebase resource, production data, billing setting, `main` branch
 
 ## 2026-11-17 — PWA CI validator shell-quoting correction
 
-**Finding:** On commit `0e3a8898fd93b37f93960b64fff9e907e3086cf6`, the `Validate Mawda` workflow's Flutter job failed only at `Validate desktop install experience assets`. The inline `node -e` program contained shell-sensitive quote/parenthesis sequences and Bash rejected the generated command before Node executed. Flutter analysis, Flutter tests, non-production Web build, production-configured Web candidate build, Cloud Functions/emulator suites and scanner tests completed successfully in their respective jobs; the overall validation was therefore not green.
+**Finding:** On commit `0e3a8898fd93b37f93960b64fff9e907e3086cf6`, the `Validate X-MOOD PLATFORM` workflow's Flutter job failed only at `Validate desktop install experience assets`. The inline `node -e` program contained shell-sensitive quote/parenthesis sequences and Bash rejected the generated command before Node executed. Flutter analysis, Flutter tests, non-production Web build, production-configured Web candidate build, Cloud Functions/emulator suites and scanner tests completed successfully in their respective jobs; the overall validation was therefore not green.
 
 **Change:** Replaced the fragile inline JavaScript command with a quoted Node heredoc in `.github/workflows/validate.yml`. The check still validates the PWA manifest identity/display/icons, all required local assets, service-worker syntax, install-prompt syntax, and the notification icon target. The change does not weaken or skip any validation.
 
@@ -150,7 +150,7 @@ No production Firebase resource, production data, billing setting, `main` branch
 
 ## 2026-11-17 — Web-first implementation audit: calls and featured advertising
 
-**Audited head:** `adc82c3a42f3c5b3a8ce5ab952f355205638024a` on `codex/mawda-full-platform-implementation`.
+**Audited head:** `adc82c3a42f3c5b3a8ce5ab952f355205638024a` on `codex/X-MOOD PLATFORM-full-platform-implementation`.
 
 **Call lifecycle — partial implementation, not release-ready:**
 - Confirmed server callables exist for starting/responding to calls, active-call lookup, ICE configuration, signaling read/write and termination. The current backend performs participant, account-state, block, age and active-call-lock checks.
@@ -184,7 +184,7 @@ No production Firebase resource, production data, billing setting, `main` branch
 
 ## 2026-11-17 — Call duration guard, featured-ad reward policy alignment, and exact-head Web CI
 
-**Verified development head:** `75dd1c5c4725356916bdf0e28cb184082df09ad0` on `codex/mawda-full-platform-implementation`.
+**Verified development head:** `75dd1c5c4725356916bdf0e28cb184082df09ad0` on `codex/X-MOOD PLATFORM-full-platform-implementation`.
 
 **Call duration enforcement added:**
 - Added `markCallConnected`; caller and at least one accepted recipient must both report an established WebRTC peer connection before the server writes an immutable `connectedAt` and five-minute deadline.
@@ -201,8 +201,8 @@ No production Firebase resource, production data, billing setting, `main` branch
 - This is a helper/policy alignment only. It does **not** mean the featured-ad campaign feed, dedicated player, trusted evidence pipeline, wallet credit endpoint, or member reward-history service is complete or active.
 
 **Exact-head CI evidence on `75dd1c5c4725356916bdf0e28cb184082df09ad0`:**
-- `Validate Mawda` run `44174040074`: completed successfully. Cloud Functions compile/unit tests and the emulator integration suites passed, including call signaling, wallet/store transactions, room rental/events, retention, media authorization, FCM, rewards, safety, guest/privacy and Firestore/Storage rules. Flutter analysis/tests and standard plus production-configured Web release-candidate builds passed. The production-configured artifact was uploaded by CI; it was not deployed.
-- `Mawdda domain regression` run `44174040361`: both Flutter UI analysis/widget tests and retention/room reservation emulator regression jobs passed.
+- `Validate X-MOOD PLATFORM` run `44174040074`: completed successfully. Cloud Functions compile/unit tests and the emulator integration suites passed, including call signaling, wallet/store transactions, room rental/events, retention, media authorization, FCM, rewards, safety, guest/privacy and Firestore/Storage rules. Flutter analysis/tests and standard plus production-configured Web release-candidate builds passed. The production-configured artifact was uploaded by CI; it was not deployed.
+- `X-MOOD PLATFORM domain regression` run `44174040361`: both Flutter UI analysis/widget tests and retention/room reservation emulator regression jobs passed.
 - The isolated ClamAV scanner workflow passed its container build, GIF/audio/video/PDF sanitization tests and EICAR detection test.
 
 **Still open / not implied by this evidence:** call package entitlement consumption and paid continuation/ledger allocation; live browser/device WebRTC and TURN acceptance; separate featured-ad campaign approval/payment/targeting/player/reward/ledger integration; Media Saver entitlement-checked local-save flow; member/admin correspondence and unconnected routes; broader economy/store/grant audit beyond the suites listed; and live browser/PWA acceptance. The 5,000-persona simulation remains deferred and is not claimed as passed.

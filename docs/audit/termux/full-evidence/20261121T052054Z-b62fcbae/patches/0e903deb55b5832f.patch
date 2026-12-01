@@ -130,7 +130,7 @@ index 00000000..9e00329c
 +    throw new Error("INVALID_AUDIT_ARCHIVE_PAYLOAD_RANGE");
 +  }
 +  const header = {
-+    recordType: "mawdda-owner-audit-archive",
++    recordType: "X-MOOD PLATFORM-owner-audit-archive",
 +    archiveVersion: 1,
 +    chainId: "owner-review-v1",
 +    ...metadata,
@@ -324,7 +324,7 @@ index 03c46416..f83a2de4 100644
      });
      if (staleTokens > 0) await batch.commit();
    } catch (error) {
-     logger.warn("Mawda push notification delivery failed", { recipientUid: uid, error });
+     logger.warn("X-MOOD PLATFORM push notification delivery failed", { recipientUid: uid, error });
 @@ -4152,160 +4164,403 @@ export const exportOwnerReviewAuditPage = onCall(async (request) => {
    };
  });
@@ -815,7 +815,7 @@ index 00000000..0bacd266
 --- /dev/null
 +++ b/infra/audit-archive/README.md
 @@ -0,0 +1,60 @@
-+# Mawdda immutable owner-audit archive
++# X-MOOD PLATFORM immutable owner-audit archive
 +
 +This Terraform module creates a dedicated, private Cloud Storage bucket for the
 +hash-chained owner-review audit export. It deliberately requires an explicit
@@ -917,7 +917,7 @@ index 00000000..ee8dc351
 +  }
 +
 +  labels = {
-+    purpose     = "mawdda-owner-audit-archive"
++    purpose     = "X-MOOD PLATFORM-owner-audit-archive"
 +    data_class  = "restricted"
 +    retention   = "24-months"
 +    managed_by  = "terraform"
@@ -948,7 +948,7 @@ index 00000000..aedf3069
 +++ b/infra/audit-archive/variables.tf
 @@ -0,0 +1,30 @@
 +variable "project_id" {
-+  description = "GCP project hosting the Mawdda audit archive."
++  description = "GCP project hosting the X-MOOD PLATFORM audit archive."
 +  type        = string
 +}
 +

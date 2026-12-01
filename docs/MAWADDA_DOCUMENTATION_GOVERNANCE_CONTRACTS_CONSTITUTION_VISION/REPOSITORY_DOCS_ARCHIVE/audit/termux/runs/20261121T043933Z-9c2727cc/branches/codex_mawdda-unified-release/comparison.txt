@@ -1,6 +1,6 @@
-Branch: codex/mawdda-unified-release
+Branch: codex/X-MOOD PLATFORM-unified-release
 Branch SHA: 42e11d492584a556e018e70db2eed71de84616fa
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -26,7 +26,7 @@ M	lib/screens/profile_screen.dart
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-42e11d49 (origin/codex/mawdda-unified-release) Connect local biometric prompt to server reward cycle
+42e11d49 (origin/codex/X-MOOD PLATFORM-unified-release) Connect local biometric prompt to server reward cycle
 5c2f422f Add server-side biometric reward cycle callable
 13584717 Test biometric reward cycle policy
 f45589ec Add server-clocked biometric reward cycles

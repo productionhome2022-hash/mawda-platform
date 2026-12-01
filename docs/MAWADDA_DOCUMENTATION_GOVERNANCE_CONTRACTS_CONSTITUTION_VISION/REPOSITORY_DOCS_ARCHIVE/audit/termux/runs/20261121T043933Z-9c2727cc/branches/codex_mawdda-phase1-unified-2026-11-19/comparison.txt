@@ -1,6 +1,6 @@
-Branch: codex/mawdda-phase1-unified-2026-11-19
+Branch: codex/X-MOOD PLATFORM-phase1-unified-2026-11-19
 Branch SHA: e12897ad7dc5f383501d997117fb1211c67632e7
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---

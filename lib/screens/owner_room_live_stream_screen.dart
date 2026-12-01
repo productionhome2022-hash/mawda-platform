@@ -53,7 +53,7 @@ class _OwnerRoomLiveStreamScreenState extends State<OwnerRoomLiveStreamScreen> {
     appBar: AppBar(title: const Text('بث المالك إلى الغرف')),
     body: ListView(padding: const EdgeInsets.all(16), children: [
       const Card(child: Padding(padding: EdgeInsets.all(12), child: Text(
-        'يستطيع مالك مودة إرسال رابط بث إلى غرفة عامة نشطة أو غرفة خاصة مستأجرة ما زالت ضمن مدة الاستئجار. لا يشترط انضمام المالك كعضو. تُرفض الغرف المغلقة والمنتهية.',
+        'يستطيع مالك X-MOOD PLATFORM إرسال رابط بث إلى غرفة عامة نشطة أو غرفة خاصة مستأجرة ما زالت ضمن مدة الاستئجار. لا يشترط انضمام المالك كعضو. تُرفض الغرف المغلقة والمنتهية.',
       ))),
       TextField(controller: _roomId, enabled: !_sending,
         decoration: const InputDecoration(labelText: 'معرف الغرفة', border: OutlineInputBorder())),

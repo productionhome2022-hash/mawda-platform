@@ -1,9 +1,9 @@
 # مقارنة فهرسة فرعي التطوير — السابق والموحد
 
-**المستودع:** `productionhome2022-hash/mawda-platform`  
+**المستودع:** `productionhome2022-hash/x-mood-platform`  
 **الفرع السابق المؤرشف:** `archive/development-pre-unification-2026-11-15`  
 **SHA السابق:** `f068a8b2e3ad91551c2b27c9f554de04bbfc609e`  
-**الفرع الموحد المعتمد:** `codex/mawda-full-platform-implementation`  
+**الفرع الموحد المعتمد:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 **SHA الموحد عند الفحص:** `816461dbadeb43db252ebc080ba77b0e9e0d66ec`  
 **نطاق الفحص:** فهرسة الوثائق وسجلات الحوكمة والقرارات والتتبع وتقارير المصالحة الموجودة في الفرعين، ومقارنتها بجرد 11–21 نوفمبر الذي أضيف سابقاً.
 
@@ -44,7 +44,7 @@
 يوجد في الموحد تقرير `PHASE1_BRANCH_RECONCILIATION_AND_GAP_REGISTER_2026-11-20.md`، ويذكر أن `archive/development-pre-unification-2026-11-15` كان متأخراً بصفر commits فريدة ولا يملك delta ملفات فريداً مقارنة بهدف التكامل الذي دققه التقرير آنذاك. كما يصنف الفروع المؤرشفة كمصادر تاريخية لا تحذف.
 
 وفي المقابل، ملف المقارنة الأحدث ضمن حزمة التدقيق الشامل:
-`docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-archive_development-pre-unification-2026-11-15.txt`
+`docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-archive_development-pre-unification-2026-11-15.txt`
 يسجل علاقة commits على شكل `879 / 0` لكنه لا يوضح ترتيب معاملات المقارنة أو الأمر الذي أنتج الرقم، كما لا يعرض أي changed paths. لذلك لا يجوز تفسير اتجاه الرقم أو اعتباره دليلاً مستقلاً على أن القديم متقدم أو متأخر. يلزم إعادة إنتاج مقارنة commit graph بأداة Git مباشرة إذا كان اتجاه هذا الرقم مؤثراً في قرار الدمج.
 
 كذلك فإن تقرير التدقيق الشامل يحتوي على manifest منفصل للفرع المؤرشف وmanifest لفرع HEAD، وهذا يحفظ جرد أسماء الملفات لكل snapshot، لكنه لا يثبت وحده التكافؤ الدلالي لكل ملف أو أن كل commit قد نُقل.

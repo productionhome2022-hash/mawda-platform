@@ -1,6 +1,6 @@
 # Semantic review batch 009 — group-call pricing decisions and BetaCoins terminology
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Scope: unique UNMATCHED candidates 97–108 (12 commits).
 Inspected Full Platform files: docs/ECONOMIC_PHASE_COMPLETE_AUDIT_2026-11-18.md blob 0e58764259e5bc28200e8ddafbe377ee31ba95f8; docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md blob 6d3086e02e085f15270e2f190a36dae58a9b01fc; functions/src/index.ts blob 94e60843b5c6cedbc49aa4aa86735eeed2c62396; profile_screen.dart blob 94adac45754d7027c9f288497348d90069b76c44; member_entitlement_history_screen.dart blob 941423a8d41a57a5f838b9df15899bf14c08b972; coin_purchase_screen.dart blob 9433823403a6184d7f643531e37227a8c5ccaaca; shop_screen.dart blob 62ca5225ca436852e951fb9ad78a2a1005a5feb7; owner_entitlement_grants_screen.dart blob fdc28dfba35fc7b1eedcd7a9af531ef106ad3bb1; wallet_screen.dart blob 76630bea0e31d4378bdf6edc68191b41ce96e894.
 

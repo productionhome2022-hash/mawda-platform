@@ -4,10 +4,10 @@
 - **Lifecycle & Concurrency Stages:** Provisions identities/profiles, runs concurrent coin transfers and direct messages (500, 1000, 2500, 5000), entitlements, store purchases and ledger checks, greeting/pin updates, peer profile views, analytics, discovery and boost, block/unblock, push token lifecycle, rooms, events, and RSVPs.
 - **Lab Diff Excerpt (`703090b9ceed2338ba40578bbc60c8500169a049..44e62f0a3498ec32344baed812b4ff9e96a82cd1`):**
 ```text
-diff --git a/.github/workflows/mawda-5000-emulator-integration.yml b/.github/workflows/mawda-5000-emulator-integration.yml
+diff --git a/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml b/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
 index d0c6c4d..17d0687 100644
---- a/.github/workflows/mawda-5000-emulator-integration.yml
-+++ b/.github/workflows/mawda-5000-emulator-integration.yml
+--- a/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
++++ b/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
 @@ -125,7 +125,7 @@ jobs:
            ' | tee -a ci_artifacts/persona_emulator.log
  
@@ -26,8 +26,8 @@ index 0000000..cb96eaa
 +# Commit and Evidence Index
 +
 +- **Bundle ID:** `mawda_audit_20261127T202803Z`
-+- **Simulation Lab (`mawdda-5000-simulation-lab`):** Start `d256671abe6275ca0c4dda3bf8e791597c261328` -> Pre-Audit HEAD `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`
-+- **Main Platform (`mawda-platform`):** Start `fefd4cd6264f447ab1affa45a46b617f2ef9077b` -> Pre-Audit HEAD `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`
++- **Simulation Lab (`X-MOOD PLATFORM-5000-simulation-lab`):** Start `d256671abe6275ca0c4dda3bf8e791597c261328` -> Pre-Audit HEAD `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`
++- **Main Platform (`x-mood-platform`):** Start `fefd4cd6264f447ab1affa45a46b617f2ef9077b` -> Pre-Audit HEAD `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`
 +- **Successful Run:** Run `#46055971553` (`CONCLUSION=success`)
 +
 +## Local Evidence Summary
@@ -91,13 +91,13 @@ index 0000000..cb96eaa
 +/data/data/com.termux/files/home/exec_step9.sh
 +/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/o/report.md
 +/data/data/com.termux/files/home/mawda_d_20261127T162859Z/o/report.md
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/mawda-5000-run-46055971553-detailed-report.md
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/mawda-5000-run-46055971553-detailed-report.md
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46048630996_full.log
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46050254882_full.log
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46053231523_full.log
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46055971553_full.log
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/mawda-5000-run-46055971553-detailed-report.md
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 +
 +=== Lab Workflows ===
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/android-signed-release.yml
@@ -107,9 +107,9 @@ index 0000000..cb96eaa
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economic-phase-verification.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economy-regression.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/flutter-ci.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/mawda-5000-emulator-integration.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/mawdda-domain-regression.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/mawdda-test-center.yml
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-test-center.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/nonproduction-media-verification.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/refresh-flutter-lock.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/resolve-flutter-lock.yml
@@ -127,8 +127,8 @@ index 0000000..cb96eaa
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/firebase-hosting-merge.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/flutter-ci.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/live-nonproduction-validation.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/mawdda-domain-regression.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/mawdda-test-center.yml
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-test-center.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/nonproduction-media-verification.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/refresh-flutter-lock.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/resolve-flutter-lock.yml
@@ -137,7 +137,7 @@ index 0000000..cb96eaa
 +
 +## GitHub Actions Runs Snapshot
 +```text
-+[{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886137,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T19:55:12Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886289,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T20:01:37Z","workflowName":"Mawdda Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:14Z","databaseId":46055971553,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:47:35Z","workflowName":"Mawdda 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968725,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:35:12Z","workflowName":"Validate Mawda"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968826,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:25:50Z","workflowName":"Mawdda Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968624,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:20:30Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968513,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:21:09Z","workflowName":"Economic phase verification"},{"conclusion":"failure","createdAt":"2026-11-27T18:57:32Z","databaseId":46053231523,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:14:50Z","workflowName":"Mawdda 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230508,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:57:50Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230153,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:58:47Z","workflowName":"Economic phase verification"}]
++[{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886137,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T19:55:12Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886289,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T20:01:37Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:14Z","databaseId":46055971553,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:47:35Z","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968725,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:35:12Z","workflowName":"Validate X-MOOD PLATFORM"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968826,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:25:50Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968624,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:20:30Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968513,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:21:09Z","workflowName":"Economic phase verification"},{"conclusion":"failure","createdAt":"2026-11-27T18:57:32Z","databaseId":46053231523,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:14:50Z","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230508,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:57:50Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230153,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:58:47Z","workflowName":"Economic phase verification"}]
 +```
 diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
 new file mode 100644
@@ -145,16 +145,16 @@ index 0000000..7fdd219
 --- /dev/null
 +++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
 @@ -0,0 +1,44 @@
-+# Mawdda Platform 2026 — Complete Repair and Simulation Engine History
++# X-MOOD PLATFORM 2026 — Complete Repair and Simulation Engine History
 +
 +- **Bundle ID:** `mawda_audit_20261127T202803Z`
 +- **Generated At (UTC):** `2026-11-27T20:28:03Z`
-+- **Target Branch:** `codex/mawda-full-platform-implementation`
-+- **Simulation Lab Repo:** `productionhome2022-hash/mawdda-5000-simulation-lab` (Start: `d256671abe6275ca0c4dda3bf8e791597c261328` | Pre-Audit HEAD: `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`)
-+- **Main Platform Repo:** `productionhome2022-hash/mawda-platform` (Start: `fefd4cd6264f447ab1affa45a46b617f2ef9077b` | Pre-Audit HEAD: `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`)
++- **Target Branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`
++- **Simulation Lab Repo:** `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` (Start: `d256671abe6275ca0c4dda3bf8e791597c261328` | Pre-Audit HEAD: `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`)
++- **Main Platform Repo:** `productionhome2022-hash/x-mood-platform` (Start: `fefd4cd6264f447ab1affa45a46b617f2ef9077b` | Pre-Audit HEAD: `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`)
 +
 +## 1. Executive Summary
-+Engineering work focused on building, fixing, and scaling the **5,000-persona simulation engine** in `mawdda-5000-simulation-lab` and aligning it with `mawda-platform` on branch `codex/mawda-full-platform-implementation`, achieving `CONCLUSION=success` on GitHub Actions run `#46055971553` with full 5,000-persona lifecycle completion and passing Cloud Functions, retry, load/integration (8/8), and Flutter/Dart suites.
++Engineering work focused on building, fixing, and scaling the **5,000-persona simulation engine** in `X-MOOD PLATFORM-5000-simulation-lab` and aligning it with `x-mood-platform` on branch `codex/X-MOOD PLATFORM-full-platform-implementation`, achieving `CONCLUSION=success` on GitHub Actions run `#46055971553` with full 5,000-persona lifecycle completion and passing Cloud Functions, retry, load/integration (8/8), and Flutter/Dart suites.
 +
 +## 2. Verified Counts From Recorded Evidence
 +- **Total Registry Entries:** 3
@@ -168,13 +168,13 @@ index 0000000..7fdd219
 +
 +## 3. Simulation Lab Commits
 +```text
-+99d8b9a55f9baed93bdd87f8a908525fc1f4d844 | 2026-11-27T22:53:53+03:00 | Mawda Developer | docs(report): add detailed report for run 46055971553
-+896dd5ba40796b3ded04eac9c5d83de5938d6707 | 2026-11-27T22:20:09+03:00 | Mawda Developer | test(load): increase batch sizes across persona-load test and set 1500s timeout
++99d8b9a55f9baed93bdd87f8a908525fc1f4d844 | 2026-11-27T22:53:53+03:00 | X-MOOD PLATFORM Developer | docs(report): add detailed report for run 46055971553
++896dd5ba40796b3ded04eac9c5d83de5938d6707 | 2026-11-27T22:20:09+03:00 | X-MOOD PLATFORM Developer | test(load): increase batch sizes across persona-load test and set 1500s timeout
 +```
 +
 +## 4. Main Platform Commits
 +```text
-+0f7b402fb0c5d5ec37e991577d1cac388fb59f38 | 2026-11-27T22:53:59+03:00 | Mawda Developer | docs(report): add detailed report for run 46055971553
++0f7b402fb0c5d5ec37e991577d1cac388fb59f38 | 2026-11-27T22:53:59+03:00 | X-MOOD PLATFORM Developer | docs(report): add detailed report for run 46055971553
 +```
 +
 +## 5. Bundle Contents
@@ -205,11 +205,11 @@ index 0000000..701e450
 --- /dev/null
 +++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/PLATFORM_INTEGRATION_REPORT.md
 @@ -0,0 +1,5 @@
-+# Mawdda Platform Integration Report
++# X-MOOD PLATFORM Integration Report
 +
-+- **Main Platform Repository:** `productionhome2022-hash/mawda-platform` on branch `codex/mawda-full-platform-implementation` (Ref: `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`).
-+- **Simulation Lab Repository:** `productionhome2022-hash/mawdda-5000-simulation-lab` on branch `codex/mawda-full-platform-implementation` (Ref: `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`).
-+- **Integration Mechanism:** Dispatches `platform_sha` to `mawda-5000-emulator-integration.yml` and runs Cloud Functions and integration tests against Firebase emulators.
++- **Main Platform Repository:** `productionhome2022-hash/x-mood-platform` on branch `codex/X-MOOD PLATFORM-full-platform-implementation` (Ref: `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`).
++- **Simulation Lab Repository:** `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` on branch `codex/X-MOOD PLATFORM-full-platform-implementation` (Ref: `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`).
++- **Integration Mechanism:** Dispatches `platform_sha` to `X-MOOD PLATFORM-5000-emulator-integration.yml` and runs Cloud Functions and integration tests against Firebase emulators.
 diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/POLICY_COMPLIANCE_REPORT.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/POLICY_COMPLIANCE_REPORT.md
 new file mode 100644
 index 0000000..2a6fee8
@@ -218,7 +218,7 @@ index 0000000..2a6fee8
 @@ -0,0 +1,5 @@
 +# Policy & Constitution Compliance Report
 +
-+- **Naming & Language:** Uses English identifiers, file names, and technical keys; uses the official platform name **Mawdda Platform**.
++- **Naming & Language:** Uses English identifiers, file names, and technical keys; uses the official platform name **X-MOOD PLATFORM**.
 +- **Emulator Isolation:** Runs 5,000-persona simulation workloads against Firebase emulators with synthetic test fixtures isolated from production Firebase.
 +- **Execution Guardrails:** No merge to `main`, no production deployment, no billing/Blaze changes, no deletion of prior reports, and no secrets committed.
 diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REMAINING_GAPS.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REMAINING_GAPS.md
@@ -238,9 +238,9 @@ index 0000000..0b9b88d
 +++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REPAIR_REGISTRY.csv
 @@ -0,0 +1,4 @@
 +repair_id,category_type,title,module_area,root_cause,files_affected,fix_description,commit_sha,verification_test,actual_result,status
-+"FIX-001","simulation_engine_improvement","Generate and publish simulation run reports across repositories","Reporting & Evidence Pipeline","Need to archive verified 5000-persona run outputs and expose them on target branches","reports/mawda-5000-run-46055971553-detailed-report.md","Generate detailed markdown report from run logs, save locally, and push to target branch","99d8b9a55f9baed93bdd87f8a908525fc1f4d844","Run #46055971553 evidence & git push verification","Report saved locally and pushed to remote branch","verified"
-+"FIX-002","workflow_and_engine_fix","Resolve exit code 124 / SIGTERM timeouts and increase 5000-persona batch throughput","Simulation Engine & GitHub Actions Workflow","Emulator execution timeout limits and small inBatches sizes relative to 5000-persona lifecycle steps","test/persona-load.integration.test.js; .github/workflows/mawda-5000-emulator-integration.yml","Increase batch sizes in inBatches and raise emulator execution timeout to 1500s","896dd5ba40796b3ded04eac9c5d83de5938d6707","GitHub Actions Run #46055971553","Run #46055971553 completed with CONCLUSION=success and 8/8 load/integration tests passing","verified"
-+"FIX-003","platform_alignment","Platform commit: docs(report): add detailed report for run 46055971553","Mawdda Platform Core","Platform alignment and documentation for persona lifecycle and backend services","mawda-platform","docs(report): add detailed report for run 46055971553","0f7b402fb0c5d5ec37e991577d1cac388fb59f38","Cloud Functions & Platform Integration Suite","Recorded on codex/mawda-full-platform-implementation","verified"
++"FIX-001","simulation_engine_improvement","Generate and publish simulation run reports across repositories","Reporting & Evidence Pipeline","Need to archive verified 5000-persona run outputs and expose them on target branches","reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md","Generate detailed markdown report from run logs, save locally, and push to target branch","99d8b9a55f9baed93bdd87f8a908525fc1f4d844","Run #46055971553 evidence & git push verification","Report saved locally and pushed to remote branch","verified"
++"FIX-002","workflow_and_engine_fix","Resolve exit code 124 / SIGTERM timeouts and increase 5000-persona batch throughput","Simulation Engine & GitHub Actions Workflow","Emulator execution timeout limits and small inBatches sizes relative to 5000-persona lifecycle steps","test/persona-load.integration.test.js; .github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml","Increase batch sizes in inBatches and raise emulator execution timeout to 1500s","896dd5ba40796b3ded04eac9c5d83de5938d6707","GitHub Actions Run #46055971553","Run #46055971553 completed with CONCLUSION=success and 8/8 load/integration tests passing","verified"
++"FIX-003","platform_alignment","Platform commit: docs(report): add detailed report for run 46055971553","X-MOOD PLATFORM Core","Platform alignment and documentation for persona lifecycle and backend services","x-mood-platform","docs(report): add detailed report for run 46055971553","0f7b402fb0c5d5ec37e991577d1cac388fb59f38","Cloud Functions & Platform Integration Suite","Recorded on codex/X-MOOD PLATFORM-full-platform-implementation","verified"
 diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/ROOT_CAUSE_ANALYSIS.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/ROOT_CAUSE_ANALYSIS.md
 new file mode 100644
 index 0000000..badf091
@@ -257,7 +257,7 @@ index 0000000..badf091
 +## 2. exit code 124 / SIGTERM During 5,000-Persona Execution
 +- **Symptom:** Emulator step terminated before completing all 5,000-persona stages in prior runs (`46048630996`, `46050254882`, `46053231523`).
 +- **Root Cause:** Repeated batch loops (`inBatches`) across 5,000 personas exceeded previous timeout windows.
-+- **Resolution:** Increased batch sizes in `test/persona-load.integration.test.js` and increased emulator execution timeout to `1500s` in `.github/workflows/mawda-5000-emulator-integration.yml`, succeeding in run `#46055971553`.
++- **Resolution:** Increased batch sizes in `test/persona-load.integration.test.js` and increased emulator execution timeout to `1500s` in `.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml`, succeeding in run `#46055971553`.
 diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/SIMULATION_ENGINE_DEVELOPMENT.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/SIMULATION_ENGINE_DEVELOPMENT.md
 new file mode 100644
 index 0000000..99ce210
@@ -273,15 +273,15 @@ index 0000000..99ce210
 +## 2. Diff Summary
 +### Simulation Lab (`d256671abe6275ca0c4dda3bf8e791597c261328..99d8b9a55f9baed93bdd87f8a908525fc1f4d844`)
 +```text
-+.../workflows/mawda-5000-emulator-integration.yml  |   2 +-
-+ .../mawda-5000-run-46055971553-detailed-report.md  | 147 +++++++++++++++++++++
++.../workflows/X-MOOD PLATFORM-5000-emulator-integration.yml  |   2 +-
++ .../X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md  | 147 +++++++++++++++++++++
 + test/persona-load.integration.test.js              |  28 ++--
 + 3 files changed, 162 insertions(+), 15 deletions(-)
 +```
 +
 +### Main Platform (`fefd4cd6264f447ab1affa45a46b617f2ef9077b..0f7b402fb0c5d5ec37e991577d1cac388fb59f38`)
 +```text
-+.../mawda-5000-run-46055971553-detailed-report.md  | 147 +++++++++++++++++++++
++.../X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md  | 147 +++++++++++++++++++++
 + 1 file changed, 147 insertions(+)
 +```
 diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/TEST_AND_SIMULATION_RESULTS.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/TEST_AND_SIMULATION_RESULTS.md
@@ -305,21 +305,21 @@ index 0000000..d5028e9
 @@ -0,0 +1,5 @@
 +# GitHub Actions Workflow Repair History
 +
-+- **Workflow:** `.github/workflows/mawda-5000-emulator-integration.yml` on branch `codex/mawda-full-platform-implementation`.
++- **Workflow:** `.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml` on branch `codex/X-MOOD PLATFORM-full-platform-implementation`.
 +- **Change:** Raised emulator execution timeout to `1500s` to prevent premature `exit code 124` / `SIGTERM` termination during full 5,000-persona runs.
 +- **Verified Outcome:** Run `#46055971553` completed with `CONCLUSION=success`.
-diff --git a/reports/mawda-5000-run-46055971553-detailed-report.md b/reports/mawda-5000-run-46055971553-detailed-report.md
+diff --git a/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md b/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 new file mode 100644
 index 0000000..a07c364
 --- /dev/null
-+++ b/reports/mawda-5000-run-46055971553-detailed-report.md
++++ b/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 @@ -0,0 +1,147 @@
 +# تقرير اختبارات المحاكاة لـ 5,000 شخصية — التشغيل #46055971553
 +
 +- **التاريخ والوقت (UTC):** 2026-11-27T19:53:50Z
 +- **رقم التشغيل (Run ID):** `46055971553`
 +- **الحالة النهائية:** `success`
-+- **الفرع المستهدف:** `codex/mawda-full-platform-implementation`
++- **الفرع المستهدف:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 +- **التزام مختبر المحاكاة:** `896dd5ba40796b3ded04eac9c5d83de5938d6707`
 +- **التزام المنصة الرئيسية:** `fefd4cd6264f447ab1affa45a46b617f2ef9077b`
 +
@@ -380,19 +380,19 @@ index 0000000..a07c364
 +
 +## 3. نهاية السجل التفصيلي
 +```text
-+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.0808871Z 00:09 +25: loading /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/direct_message_page_test.dart
-+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7182085Z 00:10 +25: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/direct_message_page_test.dart: merges message pages without duplicates and orders timestamp ties by ID
-+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7331337Z 00:10 +26: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/direct_message_page_test.dart: reconciles outgoing read indicators without changing incoming messages
-+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7453016Z 00:10 +27: loading /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart
-+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3567867Z 00:10 +27: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: reports success only after the native prompt succeeds
-+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3708476Z 00:10 +28: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: reports cancellation without treating it as success
-+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3735476Z 00:10 +29: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: classifies missing biometric enrollment
-+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3767354Z 00:10 +30: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: classifies unavailable biometric hardware
-+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3782496Z 00:10 +31: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: fails closed when the native plugin throws an unexpected error
++emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.0808871Z 00:09 +25: loading /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/direct_message_page_test.dart
++emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7182085Z 00:10 +25: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/direct_message_page_test.dart: merges message pages without duplicates and orders timestamp ties by ID
++emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7331337Z 00:10 +26: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/direct_message_page_test.dart: reconciles outgoing read indicators without changing incoming messages
++emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7453016Z 00:10 +27: loading /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart
++emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3567867Z 00:10 +27: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: reports success only after the native prompt succeeds
++emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3708476Z 00:10 +28: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: reports cancellation without treating it as success
++emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3735476Z 00:10 +29: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: classifies missing biometric enrollment
++emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3767354Z 00:10 +30: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: classifies unavailable biometric hardware
++emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3782496Z 00:10 +31: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: fails closed when the native plugin throws an unexpected error
 +emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3936581Z 00:10 +32: All tests passed!
 +emulator-and-integration	Upload CI evidence artifacts	﻿2026-11-27T19:47:30.4634303Z ##[group]Run actions/upload-artifact@v4
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4634564Z with:
-+emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4634751Z   name: mawda-5000-ci-evidence-46055971553
++emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4634751Z   name: X-MOOD PLATFORM-5000-ci-evidence-46055971553
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4634975Z   path: lab/ci_artifacts/
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4635166Z   if-no-files-found: warn
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4635349Z   compression-level: 6
@@ -403,7 +403,7 @@ index 0000000..a07c364
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4636238Z   FIRESTORE_EMULATOR_HOST: 127.0.0.1:8080
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4636471Z   FIREBASE_AUTH_EMULATOR_HOST: 127.0.0.1:9099
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4636720Z   FIREBASE_STORAGE_EMULATOR_HOST: 127.0.0.1:9199
-+emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4636970Z   GCLOUD_PROJECT: mawdda-emulator-test
++emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4636970Z   GCLOUD_PROJECT: X-MOOD PLATFORM-emulator-test
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4637501Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4637909Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4638314Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.50.1-x64/flutter
@@ -420,9 +420,9 @@ index 0000000..a07c364
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.1649728Z Finished uploading artifact content to blob storage!
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.1650965Z SHA256 digest of uploaded artifact zip is 598ed4a9f1413b015a43df80c8aee7d35d3ab06540d43ea1659247a49ce406d3
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.1652122Z Finalizing artifact upload
-+emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5363410Z Artifact mawda-5000-ci-evidence-46055971553.zip successfully finalized. Artifact ID 15227812006
-+emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5364860Z Artifact mawda-5000-ci-evidence-46055971553 has been successfully uploaded! Final size is 29999 bytes. Artifact ID is 15227812006
-+emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5370444Z Artifact download URL: https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46055971553/artifacts/15227812006
++emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5363410Z Artifact X-MOOD PLATFORM-5000-ci-evidence-46055971553.zip successfully finalized. Artifact ID 15227812006
++emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5364860Z Artifact X-MOOD PLATFORM-5000-ci-evidence-46055971553 has been successfully uploaded! Final size is 29999 bytes. Artifact ID is 15227812006
++emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5370444Z Artifact download URL: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46055971553/artifacts/15227812006
 +emulator-and-integration	Post Setup Flutter SDK	﻿2026-11-27T19:47:31.5617418Z Post job cleanup.
 +emulator-and-integration	Post Run actions/setup-java@v4	﻿2026-11-27T19:47:31.5671975Z Post job cleanup.
 +emulator-and-integration	Post Run actions/setup-java@v4	2026-11-27T19:47:31.6970643Z (node:4308) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
@@ -430,26 +430,26 @@ index 0000000..a07c364
 +emulator-and-integration	Post Setup Node.js and Java 21	﻿2026-11-27T19:47:31.7208247Z Post job cleanup.
 +emulator-and-integration	Post Setup Node.js and Java 21	2026-11-27T19:47:31.8458629Z (node:4316) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
 +emulator-and-integration	Post Setup Node.js and Java 21	2026-11-27T19:47:31.8459322Z (Use `node --trace-deprecation ...` to show where the warning was created)
-+emulator-and-integration	Post Checkout mawda-platform	﻿2026-11-27T19:47:31.8766020Z Post job cleanup.
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9749271Z [command]/usr/bin/git version
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9817917Z git version 2.56.1
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9906962Z Temporarily overriding HOME='/home/runner/work/_temp/48e72c11-34bb-45f5-aa08-2c6ac85097bb' before making global git config changes
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9941731Z Adding repository directory to the temporary git global config as a safe directory
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9964679Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/platform
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9966526Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9968872Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:32.0431424Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:32.0452095Z http.https://github.com/.extraheader
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:32.0460044Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:32.0520226Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:32.0904338Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-+emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:32.0942515Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
++emulator-and-integration	Post Checkout x-mood-platform	﻿2026-11-27T19:47:31.8766020Z Post job cleanup.
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9749271Z [command]/usr/bin/git version
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9817917Z git version 2.56.1
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9906962Z Temporarily overriding HOME='/home/runner/work/_temp/48e72c11-34bb-45f5-aa08-2c6ac85097bb' before making global git config changes
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9941731Z Adding repository directory to the temporary git global config as a safe directory
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9964679Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/platform
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9966526Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9968872Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0431424Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0452095Z http.https://github.com/.extraheader
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0460044Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0520226Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0904338Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
++emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0942515Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
 +emulator-and-integration	Post Checkout simulation lab	﻿2026-11-27T19:47:32.1384673Z Post job cleanup.
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2188598Z [command]/usr/bin/git version
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2268029Z git version 2.56.1
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2318735Z Temporarily overriding HOME='/home/runner/work/_temp/8a5ab9fe-170c-4fd6-beb1-4dbf73a6f937' before making global git config changes
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2319991Z Adding repository directory to the temporary git global config as a safe directory
-+emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2368774Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab
++emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2368774Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2388569Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2439446Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2818423Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader

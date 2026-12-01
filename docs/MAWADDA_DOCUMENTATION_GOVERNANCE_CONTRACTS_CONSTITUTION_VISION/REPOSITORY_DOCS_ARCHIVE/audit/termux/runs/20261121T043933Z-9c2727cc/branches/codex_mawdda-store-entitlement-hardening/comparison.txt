@@ -1,6 +1,6 @@
-Branch: codex/mawdda-store-entitlement-hardening
+Branch: codex/X-MOOD PLATFORM-store-entitlement-hardening
 Branch SHA: bca089273f4c3652eeb01d27f5cc2788c386c060
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -22,7 +22,7 @@ M	functions/test/integration/wallet-store.integration.test.js
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-bca08927 (origin/codex/mawdda-store-entitlement-hardening) test: fix room event lifecycle cleanup assertion reference
+bca08927 (origin/codex/X-MOOD PLATFORM-store-entitlement-hardening) test: fix room event lifecycle cleanup assertion reference
 bcbd4659 test: cover every enabled store entitlement and idempotent purchase
 
 --- Merge-tree compatibility check ---

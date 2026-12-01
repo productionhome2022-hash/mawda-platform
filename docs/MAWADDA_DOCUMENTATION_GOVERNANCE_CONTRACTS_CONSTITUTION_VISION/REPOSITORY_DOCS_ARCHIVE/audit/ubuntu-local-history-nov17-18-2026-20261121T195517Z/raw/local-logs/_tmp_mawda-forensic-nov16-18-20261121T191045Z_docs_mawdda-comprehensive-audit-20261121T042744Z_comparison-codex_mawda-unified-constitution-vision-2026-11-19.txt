@@ -1,13 +1,13 @@
-SOURCE: /tmp/mawda-forensic-nov16-18-20261121T191045Z/docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
+SOURCE: /tmp/X-MOOD PLATFORM-forensic-nov16-18-20261121T191045Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
 MODIFIED: 2026-11-21 22:10:55.142225326 +0300
-Compared branch: codex/mawda-unified-constitution-vision-2026-11-19
-Target branch: codex/mawda-full-platform-implementation
+Compared branch: codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 === COMMIT RELATIONSHIP ===
 395	142
 
 === CHANGE SUMMARY ===
- .github/workflows/mawdda-domain-regression.yml     |    3 +
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |    3 +
  .github/workflows/validate.yml                     |    5 +
  ...IC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md |   58 +
  docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md |   54 +
@@ -74,7 +74,7 @@ Target branch: codex/mawda-full-platform-implementation
  64 files changed, 4761 insertions(+), 261 deletions(-)
 
 === CHANGED PATHS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 A	docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md

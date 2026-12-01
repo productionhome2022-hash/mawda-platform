@@ -86,7 +86,7 @@ A manually gated workflow has been added at `.github/workflows/live-nonproductio
 
 Before dispatching it:
 
-1. Create/protect the GitHub Environment named `mawda-nonproduction`; require an authorized reviewer if the repository plan/settings support environment approvals.
+1. Create/protect the GitHub Environment named `X-MOOD PLATFORM-nonproduction`; require an authorized reviewer if the repository plan/settings support environment approvals.
 2. Add these non-secret environment variables to that environment:
    - `MAWDA_NONPROD_WIF_PROVIDER`: full Workload Identity Provider resource name.
    - `MAWDA_NONPROD_SERVICE_ACCOUNT`: dedicated test operator service-account email.

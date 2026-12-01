@@ -1,7 +1,7 @@
-# Mawda Platform — Primary Repository Comprehensive Operations Report (2026-11-29)
+# X-MOOD PLATFORM — Primary Repository Comprehensive Operations Report (2026-11-29)
 
 - **Time Window:** From ~00:30 AM local time until 12:31 PM local time (2026-11-29).
-- **Repository & Branch:** `productionhome2022-hash/mawda-platform` on `codex/mawda-full-platform-implementation` (starting from `51ea680a`).
+- **Repository & Branch:** `productionhome2022-hash/x-mood-platform` on `codex/X-MOOD PLATFORM-full-platform-implementation` (starting from `51ea680a`).
 - **Safety Boundaries:** Primary branch workflow only; zero changes to production, no merge into `main`, and no simulator or CI workflow executions triggered in lab.
 
 ## 1. Room Billing & Expiry Remediation (Phases 03–04)
@@ -16,6 +16,6 @@
 
 ## 3. CI Workflows, Failure Triage & Dependency Audit (Phase 07)
 - Separated `cancelled` runs (8 in recent 30 runs) from actual `failure` runs.
-- Diagnosed `Validate Mawda` failure (run `46245924599`) caused by `unused_field` in `lib/services/room_billing_service.dart:5:27`, resolved in `bb054577`.
+- Diagnosed `Validate X-MOOD PLATFORM` failure (run `46245924599`) caused by `unused_field` in `lib/services/room_billing_service.dart:5:27`, resolved in `bb054577`.
 - Diagnosed `Dependency Security Audit` failure (run `46246754032`) showing `critical: 1` and `high: 11` across full `functions` dependencies while `--omit=dev` showed none in direct production dependencies; confirmed `npm run build` (`tsc`) succeeds and avoided forced breaking upgrades.
 - Restored `.github/workflows/dependency-security-audit.yml` after accidental doc search match in `969713b1` (fixed in `ccda143c`) and updated `docs/reports/remediation-progress-2026-11-29.md` (commit `51ea680a`).

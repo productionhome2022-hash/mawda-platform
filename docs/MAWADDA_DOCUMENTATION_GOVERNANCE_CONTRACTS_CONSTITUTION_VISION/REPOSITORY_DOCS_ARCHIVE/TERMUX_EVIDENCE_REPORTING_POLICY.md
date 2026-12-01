@@ -1,10 +1,10 @@
 # سياسة قناة أدلة Termux ومتابعة التوحيد
 
-**المعرّف:** GOV-MAWDDA-TERMUX-EVIDENCE-001  
+**المعرّف:** GOV-X-MOOD PLATFORM-TERMUX-EVIDENCE-001  
 **التاريخ:** 2026-11-21  
 **الحالة:** معتمدة بتصريح المالك في المحادثة  
-**المستودع:** `productionhome2022-hash/mawda-platform`  
-**فرع التطوير الموحد:** `codex/mawda-full-platform-implementation`  
+**المستودع:** `productionhome2022-hash/x-mood-platform`  
+**فرع التطوير الموحد:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 **مسار الأدلة:** `docs/audit/termux/`
 
 ## 1. القرار التنفيذي

@@ -1,5 +1,5 @@
-Compared branch: codex/mawdda-biometric-proof-gate-2026-11-20
-Target branch: codex/mawda-full-platform-implementation
+Compared branch: codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 === COMMIT RELATIONSHIP ===
 179	12

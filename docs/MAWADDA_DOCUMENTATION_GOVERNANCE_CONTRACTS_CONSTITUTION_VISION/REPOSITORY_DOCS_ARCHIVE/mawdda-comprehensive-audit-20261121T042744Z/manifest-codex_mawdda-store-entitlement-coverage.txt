@@ -1,4 +1,4 @@
-Branch: codex/mawdda-store-entitlement-coverage
+Branch: codex/X-MOOD PLATFORM-store-entitlement-coverage
 Commit: 7b53ad8e3418d3e9494517862ade66a010871564
 
 .firebaserc

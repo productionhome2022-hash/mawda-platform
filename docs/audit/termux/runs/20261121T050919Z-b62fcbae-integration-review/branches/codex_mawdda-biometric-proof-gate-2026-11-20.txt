@@ -1,5 +1,5 @@
-BRANCH: codex/mawdda-biometric-proof-gate-2026-11-20
-REF: refs/remotes/origin/codex/mawdda-biometric-proof-gate-2026-11-20
+BRANCH: codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20
+REF: refs/remotes/origin/codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20
 SHA: 73b53918e2de76d97d9f9cf7dff1706cc9d124b5
 
 MERGE BASE: 7d386a77818e3a9ec59977f1cbcb67b8eac6ba9d

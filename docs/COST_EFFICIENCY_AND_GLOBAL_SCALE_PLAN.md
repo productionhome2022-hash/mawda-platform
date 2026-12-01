@@ -1,8 +1,8 @@
-# Mawdda Platform — Cost Efficiency, Quality and Global Scale Plan
+# X-MOOD PLATFORM — Cost Efficiency, Quality and Global Scale Plan
 
 **Owner-approved direction:** preserve the complete member experience while reducing waste in storage, media transfer, database reads, background work and operational complexity.  
 **Planning date:** 2026-11-14  
-**Implementation branch:** `codex/mawda-full-platform-implementation`
+**Implementation branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 ## 1. Non-negotiable product principles
 

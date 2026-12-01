@@ -1,8 +1,8 @@
 # المرحلة الخامسة — فحص دلالي موجه للتغييرات عالية الأثر
 
 التاريخ: 2026-11-26  
-المستودع: `productionhome2022-hash/mawda-platform`  
-الفرع الوحيد المعتمد: `codex/mawda-full-platform-implementation`  
+المستودع: `productionhome2022-hash/x-mood-platform`  
+الفرع الوحيد المعتمد: `codex/X-MOOD PLATFORM-full-platform-implementation`  
 المرجعان الحاكمان: `FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md` و`FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
 
 ## 1. فحص مباشر لملفات محددة من الفروع التاريخية
@@ -24,7 +24,7 @@
 
 ### 1.2 سعة مكالمات الغرف
 
-المصدر: `codex/mawdda-group-call-capacity-2026-11-20-r2`  
+المصدر: `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2`  
 الملف: `functions/src/room-call-policy.ts`
 
 - Full Platform والمصدر التاريخي متطابقان تماماً.

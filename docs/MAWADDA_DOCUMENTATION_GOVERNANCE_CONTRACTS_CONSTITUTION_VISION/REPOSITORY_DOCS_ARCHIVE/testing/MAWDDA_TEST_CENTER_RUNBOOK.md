@@ -1,8 +1,8 @@
-# Mawdda Test Center — operator runbook
+# X-MOOD PLATFORM Test Center — operator runbook
 
 ## Purpose and release gates
 
-This is the repeatable engineering test environment for Mawdda Platform 2026. It is not a production account manager. All seeded identities and fixtures belong to Firebase Emulator Suite projects whose IDs start with `demo-mawda-` or `demo-mawdda-`. Never point this workflow at a live Firebase project.
+This is the repeatable engineering test environment for X-MOOD PLATFORM 2026. It is not a production account manager. All seeded identities and fixtures belong to Firebase Emulator Suite projects whose IDs start with `demo-X-MOOD PLATFORM-` or `demo-X-MOOD PLATFORM-`. Never point this workflow at a live Firebase project.
 
 A release candidate is not considered ready because one unit-test command passes. The release checklist is:
 1. backend TypeScript build and Node unit tests;
@@ -36,7 +36,7 @@ npm ci
 npm run test:seed-accounts
 ```
 
-This starts only Auth and Firestore emulators with a demo project ID. The script additionally requires explicit `MAWDDA_ALLOW_TEST_SEED=1`, emulator host variables, and the allowlisted project prefix. It writes newly generated credentials to `.mawdda-test-credentials.local.json` in the functions directory with owner-only file permissions. This file must never be committed or shared. Re-running rotates the emulator passwords.
+This starts only Auth and Firestore emulators with a demo project ID. The script additionally requires explicit `MAWDDA_ALLOW_TEST_SEED=1`, emulator host variables, and the allowlisted project prefix. It writes newly generated credentials to `.X-MOOD PLATFORM-test-credentials.local.json` in the functions directory with owner-only file permissions. This file must never be committed or shared. Re-running rotates the emulator passwords.
 
 The guest must be created using Firebase anonymous sign-in in the client test flow; the provisioner creates only its non-authenticated profile fixture.
 

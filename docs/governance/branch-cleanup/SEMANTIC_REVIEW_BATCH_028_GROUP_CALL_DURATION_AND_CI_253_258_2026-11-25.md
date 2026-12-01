@@ -1,6 +1,6 @@
 # Semantic review batch 028 — group-call duration proposal and CI workflow
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 253–258 (6 commits).
 

@@ -1,6 +1,6 @@
 # Semantic review batch 013 — store gifting identity, entitlement and history
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Scope: unique UNMATCHED candidates 145–156 (12 commits).
 Inspected Full Platform evidence: functions/src/index.ts blob 94e60843b5c6cedbc49aa4aa86735eeed2c62396; coin-purchase-requests.ts 422e392ce0657c8ff31af9790701d25e5de99a19; member_entitlement_history_screen.dart e0096748339978302486002f9dbd7a3a8a6adff7; profile_screen.dart 2e054da912c753c9d53e3e41f0cee84533cb2303; shop_screen.dart 5389c93569c8957c2e8ebb9ae51cbf4d0fb6bff9.
 

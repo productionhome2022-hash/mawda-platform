@@ -1,6 +1,6 @@
-Branch: codex/mawdda-unified-final
+Branch: codex/X-MOOD PLATFORM-unified-final
 Branch SHA: ddf9594ea6029036512ace621f513d6edf58a068
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -28,7 +28,7 @@ M	lib/screens/profile_screen.dart
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-ddf9594e (origin/codex/mawdda-unified-final) Validate recurring email verification rewards in CI
+ddf9594e (origin/codex/X-MOOD PLATFORM-unified-final) Validate recurring email verification rewards in CI
 4e424d8f Add email renewal emulator integration command
 80d815a0 Add email renewal reward integration test
 1d473eb1 Implement recurring 90-day email verification and reward

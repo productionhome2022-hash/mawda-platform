@@ -1,7 +1,7 @@
-MAWDDA SELECTIVE TEST INTEGRATION V1
+X-MOOD PLATFORM SELECTIVE TEST INTEGRATION V1
 
 Run: 20261121T054618Z-a8ce15c4
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Base SHA: 70d4c7c0cc90e9c8ce9f44f0a95e17463f0f5f3e
 
 Integration status: NOT_INTEGRATED

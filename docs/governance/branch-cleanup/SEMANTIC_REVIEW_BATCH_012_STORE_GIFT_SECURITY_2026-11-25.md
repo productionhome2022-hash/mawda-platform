@@ -1,7 +1,7 @@
 # Semantic review batch 012 — store-gift eligibility, history and profile flow, candidates 145–156
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Full Platform HEAD inspected after source updates: 6a536ef723a71b59f8c92bf66595f20b648caab7
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates at zero-based indexes 144–155 (candidate numbers 145–156).

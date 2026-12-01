@@ -1,6 +1,6 @@
 # Semantic review batch 026 — room admission, signaling, late media and catalog validation
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 241–252 (12 commits).
 Inspected Full Platform files: functions/src/index.ts 8ff3b07a0d3a7d1356bccd15e9c97d54aab8b4ec; functions/src/group-call-economy.ts 55d2df84872fc1f295aed802a094c9eb234b42b4; functions/test/group-call-economy.test.js f843774774d5df9064ac8475db02e3b484944c9; functions/test/integration/call-signaling.integration.test.js 1611c3399c331edc6ed22b7b8dc8a7c6f97e8183; functions/src/store-catalog.ts b31aaefa0ad331f3c431a6f2bc27ba951658d2dc; functions/test/store-catalog.test.js c97c16afff5a1ed8017a6982652f288754bcf384.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply Mawdda's native configuration after Flutter creates Android/iOS runners."""
+"""Apply X-MOOD PLATFORM's native configuration after Flutter creates Android/iOS runners."""
 
 from __future__ import annotations
 
@@ -8,8 +8,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PACKAGE = "com.mawdda.platform.app"
-APP_NAME = "Mawdda Platform 2026"
+PACKAGE = "com.X-MOOD PLATFORM.platform.app"
+APP_NAME = "X-MOOD PLATFORM 2026"
 
 
 def configure_android_gradle(source: str, *, kotlin_dsl: bool) -> str:
@@ -99,12 +99,12 @@ def configure_ios() -> None:
         values = plistlib.load(handle)
     values["CFBundleDisplayName"] = APP_NAME
     values["NSMicrophoneUsageDescription"] = (
-        "Mawdda uses the microphone only when you choose to record and send an audio message. "
+        "X-MOOD PLATFORM uses the microphone only when you choose to record and send an audio message. "
         "Recording is not started in the background."
     )
     values["NSFaceIDUsageDescription"] = (
-        "Mawdda uses Face ID only when you explicitly choose local device authentication. "
-        "Biometric data remains on your Apple device and is never collected by Mawdda."
+        "X-MOOD PLATFORM uses Face ID only when you explicitly choose local device authentication. "
+        "Biometric data remains on your Apple device and is never collected by X-MOOD PLATFORM."
     )
     with info.open("wb") as handle:
         plistlib.dump(values, handle, sort_keys=False)
@@ -127,7 +127,7 @@ def configure_ios() -> None:
 def main() -> None:
     configure_android()
     configure_ios()
-    print("Mawdda Android/iOS native configuration applied.")
+    print("X-MOOD PLATFORM Android/iOS native configuration applied.")
 
 
 if __name__ == "__main__":

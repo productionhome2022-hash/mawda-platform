@@ -1,6 +1,6 @@
 # Semantic review batch 015 — standard timed-ad quota candidates and economic amendments 175–180
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 175–180 (6 commits).
 

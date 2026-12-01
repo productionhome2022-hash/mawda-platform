@@ -4,14 +4,14 @@ const {
   validateMawddaMediaPlaneConfig,
   validateMawddaTurnUrls,
   evaluateMawddaMediaPlaneReadiness,
-} = require("../lib/mawdda-media-plane");
+} = require("../lib/X-MOOD PLATFORM-media-plane");
 
 const config = {
-  owner: "mawdda",
+  owner: "X-MOOD PLATFORM",
   deploymentId: "mawdda_sfu_2026",
-  sfuEndpoint: "wss://media.mawdda.example/sfu",
-  turnUrls: ["turns:turn.mawdda.example:5349"],
-  turnCredentialSecretRef: "secret-manager/mawdda-turn",
+  sfuEndpoint: "wss://media.X-MOOD PLATFORM.example/sfu",
+  turnUrls: ["turns:turn.X-MOOD PLATFORM.example:5349"],
+  turnCredentialSecretRef: "secret-manager/X-MOOD PLATFORM-turn",
   enabled: true,
 };
 const health = {
@@ -23,8 +23,8 @@ const health = {
   capacityAvailable: true,
 };
 
-test("accepts only Mawdda-owned secure SFU/TURN configuration with secret references", () => {
-  assert.equal(validateMawddaMediaPlaneConfig(config).owner, "mawdda");
+test("accepts only X-MOOD PLATFORM-owned secure SFU/TURN configuration with secret references", () => {
+  assert.equal(validateMawddaMediaPlaneConfig(config).owner, "X-MOOD PLATFORM");
   assert.throws(() => validateMawddaMediaPlaneConfig({
     ...config, sfuEndpoint: "http://media.example/sfu",
   }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
@@ -50,11 +50,11 @@ test("accepts only Mawdda-owned secure SFU/TURN configuration with secret refere
     ...config, turnCredentialSecretRef: "plain-secret-value",
   }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
   for (const secretRef of [
-    "/secret-manager/mawdda-turn",
-    "secret-manager/mawdda-turn/",
-    "secret-manager//mawdda-turn",
-    "secret-manager/../mawdda-turn",
-    "secret-manager/./mawdda-turn",
+    "/secret-manager/X-MOOD PLATFORM-turn",
+    "secret-manager/X-MOOD PLATFORM-turn/",
+    "secret-manager//X-MOOD PLATFORM-turn",
+    "secret-manager/../X-MOOD PLATFORM-turn",
+    "secret-manager/./X-MOOD PLATFORM-turn",
   ]) {
     assert.throws(() => validateMawddaMediaPlaneConfig({
       ...config, turnCredentialSecretRef: secretRef,
@@ -64,7 +64,7 @@ test("accepts only Mawdda-owned secure SFU/TURN configuration with secret refere
     ...config, turnUrls: [config.turnUrls[0], config.turnUrls[0]],
   }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
   assert.throws(() => validateMawddaMediaPlaneConfig({
-    ...config, turnUrls: [config.turnUrls[0], "TURNS:TURN.MAWDDA.EXAMPLE:5349"],
+    ...config, turnUrls: [config.turnUrls[0], "TURNS:TURN.X-MOOD PLATFORM.EXAMPLE:5349"],
   }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
 });
 

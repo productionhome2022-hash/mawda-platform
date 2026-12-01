@@ -1,6 +1,6 @@
-Branch: codex/mawdda-deep-governance-audit-2026-11-19
+Branch: codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19
 Branch SHA: ae21101e7e76001b64b43b6bf515c85ea028f34e
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -20,13 +20,13 @@ A	docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md
 docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md:2: trailing whitespace.
 +**Audit date:** 2026-11-19  
 docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md:3: trailing whitespace.
-+**Audit branch:** `codex/mawdda-deep-governance-audit-2026-11-19`  
++**Audit branch:** `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`  
 docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md:4: trailing whitespace.
-+**Audited development line:** `codex/mawda-full-platform-implementation`  
++**Audited development line:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 DIFF_CHECK: WARN
 
 --- Source-only commits ---
-ae21101e (origin/codex/mawdda-deep-governance-audit-2026-11-19) docs: record latest exact-head CI and integration gate status
+ae21101e (origin/codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19) docs: record latest exact-head CI and integration gate status
 f16bc899 docs: record role capacity emulator workflow correction
 59ca5575 docs: record stacked role-capacity integration and lab rerun
 91f563c4 docs: record critical store version defect and corrected validation

@@ -8,7 +8,7 @@ const rawStorageEmulatorHost = process.env.FIREBASE_STORAGE_EMULATOR_HOST ?? "12
 const storageEmulatorHost = rawStorageEmulatorHost.replace("https://", "").replace("http://", "");
 process.env.STORAGE_EMULATOR_HOST = `http://${storageEmulatorHost}`;
 const testScannerSecret = "scanner-callback-test-secret-".padEnd(48, "x");
-const testScannerProvider = "clamav-mawadda-gateway";
+const testScannerProvider = "clamav-X-MOOD PLATFORM-gateway";
 // defineString defaults are deployment configuration; explicitly seed the
 // emulator test process so the callback exercises the same provider identity.
 process.env.MAWDA_MEDIA_SCANNER_HMAC_SECRET = testScannerSecret;
@@ -52,18 +52,18 @@ const { randomUUID, createHash, createHmac } = require("node:crypto");
 // Generate an ephemeral, test-only service account key; never use production credentials.
 const testKey = generateKeyPairSync("rsa", { modulusLength: 2048 }).privateKey
   .export({ type: "pkcs8", format: "pem" });
-const testCredentialsPath = path.join(os.tmpdir(), `mawda-media-test-${process.pid}.json`);
+const testCredentialsPath = path.join(os.tmpdir(), `X-MOOD PLATFORM-media-test-${process.pid}.json`);
 fs.writeFileSync(testCredentialsPath, JSON.stringify({
-  type: "service_account", project_id: "demo-mawda-media", private_key_id: "test-only",
+  type: "service_account", project_id: "demo-X-MOOD PLATFORM-media", private_key_id: "test-only",
   private_key: testKey,
-  client_email: "firebase-adminsdk@demo-mawda-media.iam.gserviceaccount.com",
+  client_email: "firebase-adminsdk@demo-X-MOOD PLATFORM-media.iam.gserviceaccount.com",
   client_id: "123456789012345678901", token_uri: "https://oauth2.googleapis.com/token",
 }), { mode: 0o600 });
 process.env.GOOGLE_APPLICATION_CREDENTIALS = testCredentialsPath;
 after(() => { try { fs.unlinkSync(testCredentialsPath); } catch {} });
 
 if (getApps().length === 0) {
-  initializeApp({ projectId: "demo-mawda-media", storageBucket: "demo-mawda-media.appspot.com" });
+  initializeApp({ projectId: "demo-X-MOOD PLATFORM-media", storageBucket: "demo-X-MOOD PLATFORM-media.appspot.com" });
 }
 const db = getFirestore();
 const { runChatMediaRetentionSweep } = require("../../lib/retention");
@@ -464,7 +464,7 @@ test("owner receives only a hash-verified WebP derivative and never a Storage UR
       metadata: {
         mediaId,
         sourceGeneration,
-        scannerProvider: "clamav-mawadda-gateway",
+        scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
         processing: "sharp-decode-reencode-v1",
       },
     },
@@ -478,7 +478,7 @@ test("owner receives only a hash-verified WebP derivative and never a Storage UR
     objectPath,
     storageGeneration: sourceGeneration,
     status: "security_approved",
-    scannerProvider: "clamav-mawadda-gateway",
+    scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
     detectedContentType: "image/png",
     safePreviewPath: previewPath,
     safePreviewGeneration: String(previewMetadata.generation),
@@ -507,14 +507,14 @@ test("safe preview rejects stale generations and never falls back to original qu
       metadata: {
         mediaId,
         sourceGeneration: "10",
-        scannerProvider: "clamav-mawadda-gateway",
+        scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
       },
     },
   });
   await db.collection("mediaAssets").doc(mediaId).create({
     mediaId, ownerUid: "uploader", objectPath: `quarantine/uploader/${mediaId}`,
     storageGeneration: "10", status: "security_approved",
-    scannerProvider: "clamav-mawadda-gateway", detectedContentType: "image/png",
+    scannerProvider: "clamav-X-MOOD PLATFORM-gateway", detectedContentType: "image/png",
     safePreviewPath: previewPath, safePreviewGeneration: "1",
     safePreviewSha256: "a".repeat(64), safePreviewContentType: "image/webp",
   });
@@ -699,7 +699,7 @@ async function createReadyChatImage({ uid, purpose = "chat", mediaId = randomUUI
       contentType: "image/webp",
       metadata: {
         mediaId, sourceGeneration, sourceSha256,
-        scannerProvider: "clamav-mawadda-gateway",
+        scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
         processing: "sharp-decode-reencode-v1",
       },
     },
@@ -712,7 +712,7 @@ async function createReadyChatImage({ uid, purpose = "chat", mediaId = randomUUI
     status: "security_approved", processingStatus: "safe_raster_derivative_ready",
     processingPipelineVersion: "sharp-decode-reencode-v1",
     storageGeneration: sourceGeneration, scannerSha256: sourceSha256,
-    scannerProvider: "clamav-mawadda-gateway",
+    scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
     safePreviewPath: objectPath, safePreviewGeneration: String(stored.generation),
     safePreviewSha256, safePreviewContentType: "image/webp",
     safePreviewSizeBytes: bytes.length, retentionExpiresAt: Timestamp.fromMillis(Date.now() + 4 * 60 * 60 * 1000),
@@ -741,7 +741,7 @@ async function createReadyTypedChatMedia({ uid, category, purpose = "chat", medi
       contentType: spec.output,
       metadata: {
         mediaId, sourceGeneration, sourceSha256,
-        scannerProvider: "clamav-mawadda-gateway",
+        scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
         processing: spec.pipeline,
       },
     },
@@ -753,7 +753,7 @@ async function createReadyTypedChatMedia({ uid, category, purpose = "chat", medi
     detectedContentType: spec.source, status: "security_approved",
     processingStatus: spec.status, processingPipelineVersion: spec.pipeline,
     storageGeneration: sourceGeneration, scannerSha256: sourceSha256,
-    scannerProvider: "clamav-mawadda-gateway",
+    scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
     [spec.path]: objectPath, [spec.generation]: String(stored.generation), [spec.hash]: digest,
     retentionExpiresAt: Timestamp.fromMillis(Date.now() + 4 * 60 * 60 * 1000),
     legalHoldStatus: "none", deliveryState: "pending",
@@ -1168,7 +1168,7 @@ test("malicious scanner callback rejects the asset, audits the verdict and delet
     const request = {
       method: "POST",
       rawBody,
-      get: (name) => name.toLowerCase() === "x-mawadda-scanner-signature" ? signature : undefined,
+      get: (name) => name.toLowerCase() === "x-X-MOOD PLATFORM-scanner-signature" ? signature : undefined,
     };
     const response = new EventEmitter();
     Object.assign(response, {
@@ -1253,7 +1253,7 @@ test("scanner error callback returns retryable 503 without changing quarantined 
     const request = {
       method: "POST",
       rawBody,
-      get: (name) => name.toLowerCase() === "x-mawadda-scanner-signature" ? signature : undefined,
+      get: (name) => name.toLowerCase() === "x-X-MOOD PLATFORM-scanner-signature" ? signature : undefined,
     };
     const response = new EventEmitter();
     Object.assign(response, {

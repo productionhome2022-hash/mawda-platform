@@ -3,7 +3,7 @@
 - Addendum ID: `repair_registry_reconciliation_20261128T070000Z`
 - Recorded at: 2026-11-28 (UTC)
 - Applies to: `mawda_full_audit_3h_20261127T203941Z`
-- Branch: `codex/mawda-full-platform-implementation`
+- Branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Purpose: clarify historical registry parsing, normalize the interpretation of 13 records, and record the latest non-production CI evidence.
 - Preservation: the original eleven-file historical bundle and its original `REPAIR_REGISTRY.csv` remain unchanged.
 
@@ -33,16 +33,16 @@ This classification preserves every historical record and commit without inflati
 All listed runs are completed with success; their jobs and steps were inspected and showed completed/success.
 
 ### Main platform repository
-- Test Center: [46117443947](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46117443947) — backend/Firebase emulator journeys and Flutter analysis/tests/Web release artifact; all jobs and steps successful.
-- Economic phase verification: [46117443945](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46117443945) — Functions build/unit tests and call-signaling emulator integration; all steps successful.
-- CodeQL: [46117444117](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46117444117) — CodeQL analysis jobs successful.
+- Test Center: [46117443947](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46117443947) — backend/Firebase emulator journeys and Flutter analysis/tests/Web release artifact; all jobs and steps successful.
+- Economic phase verification: [46117443945](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46117443945) — Functions build/unit tests and call-signaling emulator integration; all steps successful.
+- CodeQL: [46117444117](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46117444117) — CodeQL analysis jobs successful.
 
 ### Simulation lab repository
-- Test Center: [46117438478](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46117438478) — backend/Firebase emulator journeys and Flutter analysis/tests/Web release artifact; all jobs and steps successful.
-- Economic phase verification: [46117438450](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46117438450) — Functions build/unit tests and call-signaling emulator integration; all steps successful.
-- 5,000-persona lifecycle: [46115183044](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46115183044) — successful.
-- Domain regression: [46115185748](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46115185748) — successful.
-- Offline media-scanner validation: [46115190369](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46115190369) — successful.
+- Test Center: [46117438478](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46117438478) — backend/Firebase emulator journeys and Flutter analysis/tests/Web release artifact; all jobs and steps successful.
+- Economic phase verification: [46117438450](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46117438450) — Functions build/unit tests and call-signaling emulator integration; all steps successful.
+- 5,000-persona lifecycle: [46115183044](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46115183044) — successful.
+- Domain regression: [46115185748](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46115185748) — successful.
+- Offline media-scanner validation: [46115190369](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46115190369) — successful.
 
 At the time of this check, neither repository had a queued, in-progress, or waiting run in the latest branch run listing. This statement is point-in-time, not a background monitor.
 

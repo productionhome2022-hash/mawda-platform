@@ -80,7 +80,7 @@ class _LocalAuthAdapter implements LocalBiometricAdapter {
 
   @override
   Future<bool> authenticate() => _auth.authenticate(
-        localizedReason: 'أكد المصادقة البيومترية محلياً للمتابعة في مودة.',
+        localizedReason: 'أكد المصادقة البيومترية محلياً للمتابعة في X-MOOD PLATFORM.',
         options: const AuthenticationOptions(
           biometricOnly: true,
           stickyAuth: true,

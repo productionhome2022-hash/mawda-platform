@@ -1,6 +1,6 @@
 Branch: codex/economic-phase-completion-2026-11-18
 Branch SHA: 0914885232ff8bcfb64536c6655e7bff01b78361
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---

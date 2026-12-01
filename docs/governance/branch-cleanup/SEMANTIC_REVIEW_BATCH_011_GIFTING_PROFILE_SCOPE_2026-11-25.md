@@ -1,6 +1,6 @@
 # Semantic review batch 011 — recipient-profile gifting candidates 133–144
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Pinned target HEAD before report: 0620c2bbec8b67efb179962400469bad19c5718f
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Source branch: codex/economic-phase1-closeout-2026-11-18

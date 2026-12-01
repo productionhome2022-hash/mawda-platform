@@ -1,12 +1,12 @@
-# Mawdda Android Release and Google Play Signing Runbook — 2026
+# X-MOOD PLATFORM Android Release and Google Play Signing Runbook — 2026
 
 **Owner decision:** prepare both Android distribution artifacts from the same reviewed source commit: APK for direct distribution and Android App Bundle (AAB) for Google Play.
 
 **Current identity**
-- Application ID: `com.mawdda.platform.app`.
+- Application ID: `com.X-MOOD PLATFORM.platform.app`.
 - Flutter version in `pubspec.yaml`: currently `1.0.0+1` (version name `1.0.0`, Android version code `1`).
-- Existing owner-controlled keystore: `mawdda-identity-key.jks`.
-- Alias: `mawdda-identity`.
+- Existing owner-controlled keystore: `X-MOOD PLATFORM-identity-key.jks`.
+- Alias: `X-MOOD PLATFORM-identity`.
 - Expected signing certificate SHA-256: `21:F9:E6:01:80:E2:03:8D:DD:57:4E:DC:F1:2A:63:4B:C6:25:D9:BA:3F:65:53:B2:9D:61:70:62:C6:36:84:56`.
 - The existing key is the required identity. Do not generate a replacement key for the APK distribution path.
 
@@ -14,7 +14,7 @@
 
 | Artifact | Purpose | Distribution |
 |---|---|---|
-| Universal Release APK | Simplest direct installation package for supported Android devices | Official Mawdda website and owner-approved mirrors |
+| Universal Release APK | Simplest direct installation package for supported Android devices | Official X-MOOD PLATFORM website and owner-approved mirrors |
 | ABI-specific Release APKs | Smaller device-architecture-specific direct-install packages | Only if the download portal clearly selects the compatible package; otherwise use the universal APK |
 | Release AAB | Store upload package; Google Play generates optimized APKs for devices | Google Play Console only; an AAB is not a normal sideload installer |
 
@@ -22,14 +22,14 @@ All APK mirrors must distribute the exact same approved APK bytes, not rebuild t
 
 ## 2. Signing workflow and custody
 
-**Additional production Firebase secret:** `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64` — base64 encoding of the actual production Android `google-services.json` downloaded from Firebase Console for project `mawda-app-2026` and package `com.mawdda.platform.app`. The owner provisions it directly in GitHub Actions Secrets; do not paste it into chat or commit it.
+**Additional production Firebase secret:** `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64` — base64 encoding of the actual production Android `google-services.json` downloaded from Firebase Console for project `mawda-app-2026` and package `com.X-MOOD PLATFORM.platform.app`. The owner provisions it directly in GitHub Actions Secrets; do not paste it into chat or commit it.
 
 
 The manual workflow is `.github/workflows/android-signed-release.yml`. It is restricted to the development branch and checks out the immutable `github.sha` captured by the dispatch event (not the moving branch head), so the CI-tested candidate SHA and artifact source SHA cannot silently diverge. It requires these GitHub Actions Secrets:
 
 - `MAWDDA_IDENTITY_KEY_B64`: base64 encoding of the existing JKS file.
 - `MAWDDA_STORE_PASSWORD`: keystore password.
-- `MAWDDA_KEY_ALIAS`: `mawdda-identity`.
+- `MAWDDA_KEY_ALIAS`: `X-MOOD PLATFORM-identity`.
 - `MAWDDA_KEY_PASSWORD`: private-key password.
 
 The owner must provision these secrets directly through GitHub's secure secret interface after confirming encrypted backups. Never paste the keystore, passwords, private key or base64 payload into chat, source control, issue comments, build logs or ordinary artifacts.
@@ -41,9 +41,9 @@ Before building, the workflow checks the private-key entry, RSA-2048 public key,
 2. ABI-specific signed Release APKs.
 3. A signed Release AAB.
 
-It verifies every APK with `apksigner`, verifies the AAB JAR signature, confirms that all signer fingerprints match the existing Mawdda certificate, and checks the Android package ID on each APK. A separate fail-closed validator now compares every APK's `aapt` package/version metadata and the AAB Gradle `output-metadata.json` against `pubspec.yaml`, validates the AAB ZIP structure and required base manifest, and records the size of each artifact. The workflow also records SHA-256 checksums and build metadata. Temporary signing files are removed at the end of the job.
+It verifies every APK with `apksigner`, verifies the AAB JAR signature, confirms that all signer fingerprints match the existing X-MOOD PLATFORM certificate, and checks the Android package ID on each APK. A separate fail-closed validator now compares every APK's `aapt` package/version metadata and the AAB Gradle `output-metadata.json` against `pubspec.yaml`, validates the AAB ZIP structure and required base manifest, and records the size of each artifact. The workflow also records SHA-256 checksums and build metadata. Temporary signing files are removed at the end of the job.
 
-Before uploading the review artifact, the workflow builds the isolated Mawdda ClamAV scanner image, refreshes its malware signatures, scans all generated APK/AAB archives with bounded archive/file limits, fails on detections or incomplete/over-limit scans, and retains the scan output in release evidence. This scan is an additional release gate; it does not replace live media-scanner acceptance or independent security review.\n\nThe workflow uploads a short-lived GitHub Actions artifact for review only. It does **not** publish to the website, a mirror, Google Play, Firebase Hosting or any other production service.
+Before uploading the review artifact, the workflow builds the isolated X-MOOD PLATFORM ClamAV scanner image, refreshes its malware signatures, scans all generated APK/AAB archives with bounded archive/file limits, fails on detections or incomplete/over-limit scans, and retains the scan output in release evidence. This scan is an additional release gate; it does not replace live media-scanner acceptance or independent security review.\n\nThe workflow uploads a short-lived GitHub Actions artifact for review only. It does **not** publish to the website, a mirror, Google Play, Firebase Hosting or any other production service.
 
 ## 3. Google Play App Signing and cross-channel updates
 
@@ -56,9 +56,9 @@ Official references:
 - [Google Play Console Help — Use Play App Signing](https://support.google.com/googleplay/android-developer/answer/9842756)
 - [Android Developers — Upload your app to Play Console](https://developer.android.com/studio/publish/upload-bundle)
 
-**Mawdda continuity requirement:** users who installed an APK from the official website or an approved mirror must be able to update to the Play-distributed app without uninstalling and losing local app state. Therefore, when creating the new Play app and configuring Play App Signing, the owner must explicitly select the existing Mawdda signing key as the **app signing key** using Google's supported secure key-transfer procedure. Do not accept a Google-generated app-signing key by default if seamless updates from already distributed Mawdda APKs are required. A different Play app-signing certificate can make Play-delivered APKs incompatible as updates to sideloaded APKs signed by the existing Mawdda key.
+**X-MOOD PLATFORM continuity requirement:** users who installed an APK from the official website or an approved mirror must be able to update to the Play-distributed app without uninstalling and losing local app state. Therefore, when creating the new Play app and configuring Play App Signing, the owner must explicitly select the existing X-MOOD PLATFORM signing key as the **app signing key** using Google's supported secure key-transfer procedure. Do not accept a Google-generated app-signing key by default if seamless updates from already distributed X-MOOD PLATFORM APKs are required. A different Play app-signing certificate can make Play-delivered APKs incompatible as updates to sideloaded APKs signed by the existing X-MOOD PLATFORM key.
 
-The current pipeline signs both APK and AAB with the existing Mawdda key. That allows the existing certificate to be selected as the Play app-signing key. After Play App Signing is configured, the owner may choose to create/register a separate upload key (recommended by Google for key separation); if that is adopted, the pipeline must be deliberately updated so that APKs continue to use the established app-signing identity while the AAB uses the separately registered upload key. Do not silently replace the key used for public APKs.
+The current pipeline signs both APK and AAB with the existing X-MOOD PLATFORM key. That allows the existing certificate to be selected as the Play app-signing key. After Play App Signing is configured, the owner may choose to create/register a separate upload key (recommended by Google for key separation); if that is adopted, the pipeline must be deliberately updated so that APKs continue to use the established app-signing identity while the AAB uses the separately registered upload key. Do not silently replace the key used for public APKs.
 
 This choice must be verified in the actual Play Console before the first rollout. Download/inspect the Play app-signing certificate and confirm the SHA-256 certificate and update path. If the owner chooses a Google-generated app-signing key instead, stop and document a migration plan and device/update compatibility tests before distributing any Play-signed release.
 
@@ -76,9 +76,9 @@ The Android release is **not ready for public launch** until all applicable item
 
 - [ ] Owner confirms encrypted backups of the original JKS and recovery information.
 - [ ] Owner provisions the four signing secrets and the production Android google-services JSON secret directly in GitHub Actions.
-- [ ] Production Android FirebaseOptions and injected google-services.json match project `mawda-app-2026`, project number `697303475139`, app ID and package `com.mawdda.platform.app`; every build command explicitly selects `MAWDDA_FIREBASE_ENV=production`.
+- [ ] Production Android FirebaseOptions and injected google-services.json match project `mawda-app-2026`, project number `697303475139`, app ID and package `com.X-MOOD PLATFORM.platform.app`; every build command explicitly selects `MAWDDA_FIREBASE_ENV=production`.
 - [ ] Manual signed-release workflow completes successfully on the exact candidate SHA.
-- [ ] Universal APK, ABI APKs and AAB all pass signature checks and use the expected Mawdda certificate.
+- [ ] Universal APK, ABI APKs and AAB all pass signature checks and use the expected X-MOOD PLATFORM certificate.
 - [ ] AAB signature is valid and its certificate matches the intended Play app-signing identity.
 - [ ] APK package ID, version name/code, SHA-256, file size and certificate fingerprint are recorded.
 - [ ] Clean install and in-place update succeed on real Android devices; verify app startup, sign-in, core flows, notifications, microphone and orientation.

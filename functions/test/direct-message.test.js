@@ -5,11 +5,11 @@ const { validateDirectMessageInput } = require("../lib/direct-message");
 test("normalizes a valid direct message request", () => {
   assert.deepEqual(validateDirectMessageInput({
     recipientUid: " recipient-1 ",
-    text: "  Hello Mawda  ",
+    text: "  Hello X-MOOD PLATFORM  ",
     clientMessageId: "message_123",
   }), {
     recipientUid: "recipient-1",
-    text: "Hello Mawda",
+    text: "Hello X-MOOD PLATFORM",
     clientMessageId: "message_123",
   });
 });

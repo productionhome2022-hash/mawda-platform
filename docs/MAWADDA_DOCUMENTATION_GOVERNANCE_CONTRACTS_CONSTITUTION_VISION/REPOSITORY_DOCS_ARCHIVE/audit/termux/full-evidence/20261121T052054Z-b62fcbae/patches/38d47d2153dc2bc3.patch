@@ -1,21 +1,21 @@
-diff --git a/.github/workflows/mawdda-domain-regression.yml b/.github/workflows/mawdda-domain-regression.yml
+diff --git a/.github/workflows/X-MOOD PLATFORM-domain-regression.yml b/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 index a0fbe565..bde5a39d 100644
---- a/.github/workflows/mawdda-domain-regression.yml
-+++ b/.github/workflows/mawdda-domain-regression.yml
+--- a/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
++++ b/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 @@ -1,65 +1,82 @@
- name: Mawdda domain regression
+ name: X-MOOD PLATFORM domain regression
  
  on:
    push:
      branches:
-       - codex/mawda-full-platform-implementation
+       - codex/X-MOOD PLATFORM-full-platform-implementation
 +      - codex/featured-ads-secure-lifecycle-20261118
  
  permissions:
    contents: read
  
  concurrency:
-   group: mawdda-domain-regression-${{ github.ref_name }}
+   group: X-MOOD PLATFORM-domain-regression-${{ github.ref_name }}
    cancel-in-progress: true
  
  jobs:
@@ -109,7 +109,7 @@ index 00000000..945f3e91
 +
 +## Verification
 +
-+GitHub Actions run [44219823324](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44219823324) passed for SHA `824585a43866cfcecf6014570f326508d39e5354`:
++GitHub Actions run [44219823324](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44219823324) passed for SHA `824585a43866cfcecf6014570f326508d39e5354`:
 +- TypeScript compilation and backend unit tests, including call-entitlement and store-catalog tests.
 +- Auth/Firestore/Storage media lifecycle emulator tests.
 +- Chat retention, room reservation/cancellation, owner entitlement grant/replay, voice/video call lifecycle, and timed-ad reward ledger emulator tests.
@@ -268,14 +268,14 @@ index 01f19bb5..1bdb5792 100644
 --- a/docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
 +++ b/docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
 @@ -1,109 +1,121 @@
- # Mawdda Platform — Owner Advertising and Rewards Specification
+ # X-MOOD PLATFORM — Owner Advertising and Rewards Specification
  
  Status: approved product direction; implementation is staged. This is a product/security contract, not a claim that every screen or integration is already implemented.
  
  ## 1. Two compatible advertising modes
  
- 1. **Platform-managed campaigns (initial mode; no external provider).** The owner creates and uploads the creative directly to Mawdda, chooses placement and eligibility, sets required viewing duration, and configures the member reward in Coins. This mode must work without an ad network, SDK, or provider account.
- 2. **Future provider-connected mode (optional and disabled until integrated).** If Mawdda later approves and connects an advertising provider, the Owner / Super Admin dashboard must expose a separate option allowing the owner to upload their own advertising creative directly to Mawdda and manage its campaign and reward settings. Provider connection must not remove the platform-managed mode. Provider-served ads and owner-uploaded Mawdda campaigns may coexist.
+ 1. **Platform-managed campaigns (initial mode; no external provider).** The owner creates and uploads the creative directly to X-MOOD PLATFORM, chooses placement and eligibility, sets required viewing duration, and configures the member reward in Coins. This mode must work without an ad network, SDK, or provider account.
+ 2. **Future provider-connected mode (optional and disabled until integrated).** If X-MOOD PLATFORM later approves and connects an advertising provider, the Owner / Super Admin dashboard must expose a separate option allowing the owner to upload their own advertising creative directly to X-MOOD PLATFORM and manage its campaign and reward settings. Provider connection must not remove the platform-managed mode. Provider-served ads and owner-uploaded X-MOOD PLATFORM campaigns may coexist.
  
  The dashboard must show a truthful integration state: Not connected, Connected, or Needs attention. Never show a fake connected state or enable provider controls before a real adapter is reviewed and configured.
  
@@ -304,7 +304,7 @@ index 01f19bb5..1bdb5792 100644
  - Store provider credentials only in managed server secrets, never Firestore documents, app config, source control or the client.
  - Adapter contract: connection health, campaign metadata, creative upload if supported, impression/reward verification, signed callbacks/webhooks, and safe disconnect/revocation.
  - If the provider supports owner-uploaded creatives, expose direct upload in the Owner dashboard and route the file through the same secure upload, MIME/content validation, malware scanning, moderation, storage and preview pipeline as platform-managed campaigns. If unsupported, clearly explain that; do not pretend upload succeeded.
- - Distinguish provider-served ads from owner-uploaded Mawdda campaigns, with explicit source, serving mode, billing responsibility and reward policy.
+ - Distinguish provider-served ads from owner-uploaded X-MOOD PLATFORM campaigns, with explicit source, serving mode, billing responsibility and reward policy.
  - Authenticate callbacks using signature verification, timestamp tolerance and replay/idempotency protection. Link every event to a known campaign/session/member. Never reward based on a client claim.
  - Owner-defined rewards are permitted only when provider terms and campaign economics allow them. Enforce per-view reward bounds, member/day caps, campaign budgets and fraud thresholds; reject or pause conflicting configurations.
  - Keep provider-independent campaign/session and wallet-ledger records so changing providers never requires rewriting member wallet history.
@@ -498,7 +498,7 @@ index 00000000..74c79ed1
 +- an ordinary recipient does not receive the daily exemption, even when the member has exhausted daily accounting;
 +- owner-directed intents are rejected when active upload admission limits are exhausted.
 +
-+Exact verification: GitHub Actions run [44212614351](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44212614351), commit `8ae97394c36150119deb7a5f09eb817d56b26c2e`, completed successfully. Both jobs passed:
++Exact verification: GitHub Actions run [44212614351](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44212614351), commit `8ae97394c36150119deb7a5f09eb817d56b26c2e`, completed successfully. Both jobs passed:
 +- backend TypeScript build and unit tests;
 +- media upload, recipient authorization and quota emulator lifecycle (Auth + Firestore + Storage);
 +- chat retention integration;
@@ -519,7 +519,7 @@ index 00000000..74c79ed1
 +- A verified-owner-directed upload is finalized through the callable; the active upload reservation is released while the sender's daily usage counters remain unchanged.
 +- An expired owner-directed upload intent is cleaned up; its source object is removed, the asset transitions to `expired`, active reservation counters are released, and daily usage counters are preserved.
 +
-+Verification: GitHub Actions run [44213277492](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44213277492), commit `38b50dc0e4b06217dabdb68ebc65ec131ad4dc5d`, completed successfully. The backend job explicitly passed:
++Verification: GitHub Actions run [44213277492](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44213277492), commit `38b50dc0e4b06217dabdb68ebc65ec131ad4dc5d`, completed successfully. The backend job explicitly passed:
 +- backend compile and unit tests (which include sticker-policy unit tests);
 +- media upload, recipient authorization and quota lifecycle against Auth + Firestore + Storage emulators;
 +- chat retention, room reservation/cancellation, owner entitlement grant/replay, call lifecycle, and timed advertising/reward-ledger emulator suites.
@@ -542,7 +542,7 @@ index 216e1184..27916735 100644
 --- a/docs/RELEASE_READINESS_CHECKLIST.md
 +++ b/docs/RELEASE_READINESS_CHECKLIST.md
 @@ -1,207 +1,211 @@
- # Mawadda Release Readiness Checklist
+ # X-MOOD PLATFORM Release Readiness Checklist
  
  This checklist is a release gate, not a statement that the listed work is complete. Keep the product on the development branch until every applicable gate is evidenced and reviewed.
  
@@ -562,11 +562,11 @@ index 216e1184..27916735 100644
  - [ ] Re-run all checks against the final release candidate commit.
  
  ## 2. Firebase project configuration
- - [ ] Verify the production Android `google-services.json` from Firebase Console against production project `mawda-app-2026`, project number `697303475139`, Android App ID and package `com.mawdda.platform.app`; provision it as `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64` for signed Release builds.
+ - [ ] Verify the production Android `google-services.json` from Firebase Console against production project `mawda-app-2026`, project number `697303475139`, Android App ID and package `com.X-MOOD PLATFORM.platform.app`; provision it as `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64` for signed Release builds.
  - [ ] Confirm every signed APK/AAB build explicitly uses `MAWDDA_FIREBASE_ENV=production`; retain `nonprod` only for debug/emulator builds.
  
  - [ ] Independently confirm the production Firebase project is `mawda-app-2026`.
- - [x] FlutterFire CLI found/registered Android (`com.mawdda.platform.app`), iOS (`com.mawdda.platform.app`), and Web apps in `mawda-app-2026` during native bootstrap run `43603789539`; independent Firebase Console review remains a production gate.
+ - [x] FlutterFire CLI found/registered Android (`com.X-MOOD PLATFORM.platform.app`), iOS (`com.X-MOOD PLATFORM.platform.app`), and Web apps in `mawda-app-2026` during native bootstrap run `43603789539`; independent Firebase Console review remains a production gate.
  - [x] Generate Android/iOS/Web FlutterFire options from the registered apps in `mawda-app-2026`; the native bootstrap workflow rejected placeholders and verified the expected package/bundle IDs and project IDs. Desktop platforms are not supported release targets and remain placeholders.
  - [x] CI verified the Android/iOS/Web Firebase options against `mawda-app-2026` and generated app IDs; independent Firebase Console review remains open.
  - [ ] Verify Firebase Authentication providers, authorized domains, Firestore, Storage, and Cloud Functions are configured.
@@ -617,7 +617,7 @@ index 216e1184..27916735 100644
  
  - [x] CI generated and built an Android debug APK on run `43603789539`.
  - [ ] Android release: build a universal APK plus ABI-specific APKs and a signed AAB from the same immutable SHA using the owner's existing keystore; verify every APK with apksigner and aapt, verify the AAB signature and Gradle package/version metadata plus required bundle structure, and confirm the matching owner certificate SHA-256; record hashes, file sizes, version and package identity; scan the candidate artifacts; install/update on physical Android phones and tablets; test sign-in, core workflows, microphone, push, portrait and landscape. The Debug APK is not a public release.
- - [ ] Google Play App Signing continuity: before Play rollout, explicitly select the existing Mawdda key as the app-signing key if direct-installed APK users must update through Play; verify the Play Console app-signing certificate. Do not treat the upload key as interchangeable with the app-signing key.
+ - [ ] Google Play App Signing continuity: before Play rollout, explicitly select the existing X-MOOD PLATFORM key as the app-signing key if direct-installed APK users must update through Play; verify the Play Console app-signing certificate. Do not treat the upload key as interchangeable with the app-signing key.
  - [ ] Increase the base Android versionCode for each release; before first Play rollout, use a base versionCode greater than the highest APK versionCode already distributed outside Play. The Universal APK and AAB share that base versionCode; Flutter ABI-split APKs use the documented +1000/+2000/+4000 offsets and must have unique versionCodes.
  - [ ] Android APK download link remains disabled until the signed Release artifact is verified and explicitly approved for experimental distribution.
  - [ ] Publish no AAB as a sideload download; retain AAB for the separately approved Google Play submission path only.
@@ -664,7 +664,7 @@ index 216e1184..27916735 100644
 +## 6.2. Five-thousand-persona simulation — required capacity gate
  
 -By the owner's current delivery instruction, the 5,000-persona load simulation and its separate simulation-lab workflow are **excluded from the current Web build, development completion and launch gate**. Do not block the Web release candidate on that simulation. Ordinary unit, security, rules, backend and emulator regression tests remain in scope; the existing seeded multi-user wallet regression is not the 5,000-persona load simulation and remains part of ordinary backend regression.
-+The separate 5,000-persona simulation lab is part of Mawdda's performance and capacity verification. It must be run against the exact candidate platform SHA and a recorded lab SHA before final release readiness is declared. A seeded multi-user unit/emulator regression is not a substitute.
++The separate 5,000-persona simulation lab is part of X-MOOD PLATFORM's performance and capacity verification. It must be run against the exact candidate platform SHA and a recorded lab SHA before final release readiness is declared. A seeded multi-user unit/emulator regression is not a substitute.
  
 -- [ ] Revisit the 5,000-persona simulation only in a separately planned post-launch performance/capacity phase.
 -- [ ] Do not describe the platform as having passed a 5,000-persona load test until that separate run is actually completed and its SHA, scenario, duration and results are recorded.
@@ -683,8 +683,8 @@ index 216e1184..27916735 100644
  - [ ] Owner separately approves production deployment.
  - [ ] Verify post-deployment health, authentication, Firestore access, Cloud Functions, and rollback readiness.
  
--**Current known blockers (15 November 2026):** Exact-head platform CI [run 43728964878](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43728964878) passed on code SHA `6e79f360f13c20ebec1f3214f78f822f554a290c`: Flutter analysis (no issues), 15 Flutter tests, Web release build, Cloud Functions compile/unit/integration suites, Firestore/Storage emulator rules, scanner tests, Node.js 22 container build, sanitization and EICAR detection. Node.js 22.23.4 and upload-artifact v7.0.2 are in use. Native workflow [run 43728956968](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43728956968) completed successfully for both Android debug APK and unsigned iOS build on ancestor SHA `82fedea62e09d5fc2a3c7472d3dd35f4cb40c917`; these are not signed releases or physical-device acceptance. The corrected 5,000-persona lab harness validation passed [run 43728976974](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43728976974), but the full 5,000-persona simulation has not been rerun on the exact current platform SHA. Current `functions/src/retention.ts` still applies a single seven-day text sweep: the approved temporary (4h inactivity/full conversation), normal (7d text), and important (30d text) modes are not implemented end-to-end. Current scanner code enforces MEDIA-005's 60-second audio cap for both chat and room purposes; stale PR #17 contains an older direct-chat 120-second patch and must not be merged without correction/reconciliation. Live non-production Storage/Cloud Run scanner validation, bucket reconciliation, physical-device acceptance, owner MFA verification/recovery, App Check and anonymous-account abuse resistance, independent security/privacy/legal review, observability and recovery drills remain open. Biometric rewards remain fail-closed pending cryptographic device-bound proof. No production merge/deployment, live Firebase mutation, billing upgrade, paid-resource activation, or irreversible retention/legal-hold change has been performed. CI success does not clear these release blockers.
-+**Current known blockers (18 November 2026):** Domain regression workflow [run 44210885242](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44210885242) completed successfully on documentation commit `737a367072d92c957f50ac92a0bd410439112f08`; this run is a focused domain regression and does not prove that the full release matrix passed on that SHA. The current branch head is `1c8a67d450f5d830aef2649aac08ce4ac0f86dd4` (this checklist correction is documentation-only). Sticker support remains policy-only: pack schema/management, catalog/search/favorites/recent, first-class sticker send, picker integration, scanner enforcement of decoded sticker limits, and cross-platform playback tests are not complete (see `docs/STICKER_SYSTEM_IMPLEMENTATION_RECORD.md`). Featured advertising currently has a pure showcase-selection policy and unit tests; the complete campaign approval/payment lifecycle, reward-session integration, campaign budgets/caps and owner console acceptance remain release gates. Capacity/media management has an observe-only policy screen; actual concurrent-user and media usage metering/reconciliation is not complete. Owner media quota exemption requires full upload/delivery/download/delete/cleanup integration verification. Calls have signaling foundations and quota/duration tests, but entitlement/paid continuation and real device/browser WebRTC/TURN acceptance remain open. Retention modes are not implemented end-to-end; do not activate deletion workers. The exact-head full 5,000-persona simulation has not been evidenced. Live non-production Storage/scanner validation, bucket reconciliation, physical-device acceptance, owner MFA verification/recovery, App Check and anonymous-account abuse resistance, independent security/privacy/legal review, observability and recovery drills remain open. Biometric rewards remain fail-closed pending cryptographic device-bound proof. Signed Android release artifacts, physical-device acceptance, PWA privacy/offline/update checks, owner visual approval and all release authorization gates remain open. No production merge/deployment, live Firebase mutation, billing upgrade, paid-resource activation, or irreversible retention/legal-hold change has been performed. CI success does not clear these release blockers.
+-**Current known blockers (15 November 2026):** Exact-head platform CI [run 43728964878](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43728964878) passed on code SHA `6e79f360f13c20ebec1f3214f78f822f554a290c`: Flutter analysis (no issues), 15 Flutter tests, Web release build, Cloud Functions compile/unit/integration suites, Firestore/Storage emulator rules, scanner tests, Node.js 22 container build, sanitization and EICAR detection. Node.js 22.23.4 and upload-artifact v7.0.2 are in use. Native workflow [run 43728956968](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43728956968) completed successfully for both Android debug APK and unsigned iOS build on ancestor SHA `82fedea62e09d5fc2a3c7472d3dd35f4cb40c917`; these are not signed releases or physical-device acceptance. The corrected 5,000-persona lab harness validation passed [run 43728976974](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43728976974), but the full 5,000-persona simulation has not been rerun on the exact current platform SHA. Current `functions/src/retention.ts` still applies a single seven-day text sweep: the approved temporary (4h inactivity/full conversation), normal (7d text), and important (30d text) modes are not implemented end-to-end. Current scanner code enforces MEDIA-005's 60-second audio cap for both chat and room purposes; stale PR #17 contains an older direct-chat 120-second patch and must not be merged without correction/reconciliation. Live non-production Storage/Cloud Run scanner validation, bucket reconciliation, physical-device acceptance, owner MFA verification/recovery, App Check and anonymous-account abuse resistance, independent security/privacy/legal review, observability and recovery drills remain open. Biometric rewards remain fail-closed pending cryptographic device-bound proof. No production merge/deployment, live Firebase mutation, billing upgrade, paid-resource activation, or irreversible retention/legal-hold change has been performed. CI success does not clear these release blockers.
++**Current known blockers (18 November 2026):** Domain regression workflow [run 44210885242](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44210885242) completed successfully on documentation commit `737a367072d92c957f50ac92a0bd410439112f08`; this run is a focused domain regression and does not prove that the full release matrix passed on that SHA. The current branch head is `1c8a67d450f5d830aef2649aac08ce4ac0f86dd4` (this checklist correction is documentation-only). Sticker support remains policy-only: pack schema/management, catalog/search/favorites/recent, first-class sticker send, picker integration, scanner enforcement of decoded sticker limits, and cross-platform playback tests are not complete (see `docs/STICKER_SYSTEM_IMPLEMENTATION_RECORD.md`). Featured advertising currently has a pure showcase-selection policy and unit tests; the complete campaign approval/payment lifecycle, reward-session integration, campaign budgets/caps and owner console acceptance remain release gates. Capacity/media management has an observe-only policy screen; actual concurrent-user and media usage metering/reconciliation is not complete. Owner media quota exemption requires full upload/delivery/download/delete/cleanup integration verification. Calls have signaling foundations and quota/duration tests, but entitlement/paid continuation and real device/browser WebRTC/TURN acceptance remain open. Retention modes are not implemented end-to-end; do not activate deletion workers. The exact-head full 5,000-persona simulation has not been evidenced. Live non-production Storage/scanner validation, bucket reconciliation, physical-device acceptance, owner MFA verification/recovery, App Check and anonymous-account abuse resistance, independent security/privacy/legal review, observability and recovery drills remain open. Biometric rewards remain fail-closed pending cryptographic device-bound proof. Signed Android release artifacts, physical-device acceptance, PWA privacy/offline/update checks, owner visual approval and all release authorization gates remain open. No production merge/deployment, live Firebase mutation, billing upgrade, paid-resource activation, or irreversible retention/legal-hold change has been performed. CI success does not clear these release blockers.
  ## Direct messaging implementation status
  
  - [x] Flutter one-to-one conversation screen includes message history, composer, refresh, and safe empty-conversation state; it calls trusted `getDirectMessages` and `sendDirectMessage` functions.
@@ -692,7 +692,7 @@ index 216e1184..27916735 100644
  - [ ] Complete callable/emulator integration coverage for cross-account reads, blocked/banned members, age policy, message replay, and notification privacy; complete device and accessibility tests.
  - [x] Shared in-app audio recording and playback controls are integrated into member direct chats and member public-room chats; Flutter analysis/tests and Web build passed in run `43606233324`. Physical-device microphone permission, upload, playback and interruption tests remain open.
  
- ## MAWADDA AI release gates (not yet implemented)
+ ## X-MOOD PLATFORM AI release gates (not yet implemented)
  
  - [ ] Technical support assistant is isolated behind a trusted backend gateway with case-scoped data access and an explicit tool/permission allowlist.
  - [ ] High-impact operations require separate owner confirmation, recent authentication/MFA where appropriate, and immutable audit records.
@@ -711,7 +711,7 @@ index 216e1184..27916735 100644
  
  
  
- ### Additional MAWADDA AI identity and link-policy release gates
+ ### Additional X-MOOD PLATFORM AI identity and link-policy release gates
  
  - [ ] Every AI character displays a persistent, accessible AI badge on avatar/cover and profile header; activating it explains the AI identity; it is not styled as human verification.
  - [ ] AI activity, followers, reactions, and popularity are separately labeled and never counted as human-member activity.
@@ -771,7 +771,7 @@ index 00000000..a7833115
 --- /dev/null
 +++ b/docs/STICKER_SYSTEM_IMPLEMENTATION_RECORD.md
 @@ -0,0 +1,56 @@
-+# Mawdda Sticker System — Implementation Record
++# X-MOOD PLATFORM Sticker System — Implementation Record
 +
 +## Product requirement
 +Provide one first-class sticker experience across direct chats and rooms on Android, Web, PWA and desktop:
@@ -997,7 +997,7 @@ index 469b43a6..9046b622 100644
 +++ b/functions/package.json
 @@ -1,54 +1,54 @@
  {
-   "name": "mawda-platform-functions",
+   "name": "x-mood-platform-functions",
    "private": true,
    "main": "lib/index.js",
    "engines": {
@@ -1008,37 +1008,37 @@ index 469b43a6..9046b622 100644
      "build:watch": "tsc --watch",
      "test": "npm run build && node --check scripts/bootstrap-owner.cjs && node --check scripts/test-signed-urls-http.cjs && node --check scripts/test-retention-storage.cjs && node --test test/*.test.js",
      "bootstrap:owner": "node scripts/bootstrap-owner.cjs",
-     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-rules \"node --test test/rules/*.test.js\"",
--    "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-media \"node --test test/integration/media-callables.integration.test.js\"",
-+    "test:media-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore,storage --project demo-mawda-media \"node --test test/integration/media-callables.integration.test.js\"",
+     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-rules \"node --test test/rules/*.test.js\"",
+-    "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-media \"node --test test/integration/media-callables.integration.test.js\"",
++    "test:media-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore,storage --project demo-X-MOOD PLATFORM-media \"node --test test/integration/media-callables.integration.test.js\"",
      "test:media-signed-urls-http": "npm run build && node scripts/test-signed-urls-http.cjs",
      "test:signed-urls-http": "node scripts/test-signed-urls-http.cjs",
-     "test:retention-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-retention \"node --test test/integration/chat-retention.integration.test.js\"",
-     "test:message-deletion-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-message-deletion \"node --test test/integration/direct-message-deletion.integration.test.js\"",
+     "test:retention-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-retention \"node --test test/integration/chat-retention.integration.test.js\"",
+     "test:message-deletion-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-message-deletion \"node --test test/integration/direct-message-deletion.integration.test.js\"",
      "test:retention-gcs": "npm run build && node scripts/test-retention-storage.cjs",
-     "test:owner-audit-export-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-owner-audit \"node --test test/integration/owner-audit-export.integration.test.js\"",
-     "test:media-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-legal-hold \"node --test test/integration/media-legal-hold.integration.test.js\"",
+     "test:owner-audit-export-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-audit \"node --test test/integration/owner-audit-export.integration.test.js\"",
+     "test:media-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-legal-hold \"node --test test/integration/media-legal-hold.integration.test.js\"",
      "test:media-scanner-live-e2e": "npm run build && node scripts/test-live-media-scanner-e2e.cjs",
-     "test:profile-media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-profile-media \"node --test test/integration/member-profile-media.integration.test.js\"",
-     "test:message-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-message-hold \"node --test test/integration/message-legal-hold.integration.test.js\"",
-     "test:wallet-store-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-wallet-store \"node --test test/integration/wallet-store.integration.test.js\"",
-     "test:guest-privacy-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-guest-privacy \"node --test test/integration/guest-privacy.integration.test.js\"",
-     "test:safety-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-safety \"node --test test/integration/safety-cases.integration.test.js\"",
-     "test:push-token-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-push-tokens \"node --test test/integration/push-token.integration.test.js\"",
-     "test:room-rental-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-rental \"node --test test/integration/room-rental.integration.test.js\"",
-     "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
-     "test:email-renewal-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-email-renewal \"node --test test/integration/email-verification-renewal.integration.test.js\"",
-     "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
-     "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-events \"node --test test/integration/room-events.integration.test.js\"",
+     "test:profile-media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-profile-media \"node --test test/integration/member-profile-media.integration.test.js\"",
+     "test:message-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-message-hold \"node --test test/integration/message-legal-hold.integration.test.js\"",
+     "test:wallet-store-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-wallet-store \"node --test test/integration/wallet-store.integration.test.js\"",
+     "test:guest-privacy-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-guest-privacy \"node --test test/integration/guest-privacy.integration.test.js\"",
+     "test:safety-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-safety \"node --test test/integration/safety-cases.integration.test.js\"",
+     "test:push-token-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-push-tokens \"node --test test/integration/push-token.integration.test.js\"",
+     "test:room-rental-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-rental \"node --test test/integration/room-rental.integration.test.js\"",
+     "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
+     "test:email-renewal-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-email-renewal \"node --test test/integration/email-verification-renewal.integration.test.js\"",
+     "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
+     "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-events \"node --test test/integration/room-events.integration.test.js\"",
      "test:emulator-backup-restore": "node scripts/test-emulator-backup-restore.cjs",
-     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-guest-session \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
-     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-personas \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
-     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=mawdda-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-persona-load 'MAWDDA_LOAD_FIXTURE=mawdda-load-artifacts/personas.json MAWDDA_LOAD_REPORT=mawdda-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
-     "test:engagement-rewards-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-engagement-rewards \"node --test test/integration/engagement-rewards.integration.test.js\"",
-     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
+     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-guest-session \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
+     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-personas \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
+     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=X-MOOD PLATFORM-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-load 'MAWDDA_LOAD_FIXTURE=X-MOOD PLATFORM-load-artifacts/personas.json MAWDDA_LOAD_REPORT=X-MOOD PLATFORM-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
+     "test:engagement-rewards-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-engagement-rewards \"node --test test/integration/engagement-rewards.integration.test.js\"",
+     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
      "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:media-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-entitlement-grants-integration && npm run test:wallet-store-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:call-signaling-integration && npm run test:emulator-backup-restore && npm run test:push-token-integration && npm run test:biometric-integration && npm run test:engagement-rewards-integration && npm run test:email-renewal-integration && npm run test:safety-integration && npm run test:guest-privacy-integration && npm run test:guest-session-integration && npm run test:owner-audit-export-integration && npm run test:media-legal-hold-integration && npm run test:profile-media-integration && npm run test:premium-profile-integration && npm run test:message-legal-hold-integration",
-     "test:owner-entitlement-grants-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-owner-entitlement-grants \"node --test test/integration/owner-entitlement-grants.integration.test.js\"",
-     "test:call-signaling-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-calls \"node --test test/integration/call-signaling.integration.test.js\""
+     "test:owner-entitlement-grants-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-entitlement-grants \"node --test test/integration/owner-entitlement-grants.integration.test.js\"",
+     "test:call-signaling-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-calls \"node --test test/integration/call-signaling.integration.test.js\""
    },
    "dependencies": {
      "firebase-admin": "^13.0.0",
@@ -1453,7 +1453,7 @@ index f0d97fc9..726a9e52 100644
      throw new Error("TIMED_AD_COUNTER_ID_INVALID");
    }
    return createHash("sha256")
-     .update("mawdda-timed-ad-member-counter-v1:" + uid + ":" + campaignId)
+     .update("X-MOOD PLATFORM-timed-ad-member-counter-v1:" + uid + ":" + campaignId)
      .digest("hex");
  }
 diff --git a/functions/src/featured-ad-finance.ts b/functions/src/featured-ad-finance.ts
@@ -4717,7 +4717,7 @@ index 19e67209..4ec8d794 100644
  const mediaBucketName = defineString("MAWDA_MEDIA_BUCKET_NAME", { default: "" });
  const mediaScannerUrl = defineString("MAWDA_MEDIA_SCANNER_URL", { default: "" });
  const mediaScannerCallbackUrl = defineString("MAWDA_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
- const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-mawadda-gateway" });
+ const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
  
  /**
   * Permanently removes one message-linked chat media asset and every exact-name
@@ -4783,7 +4783,7 @@ index 19e67209..4ec8d794 100644
    if (!shouldDelete) return;
  
 @@ -293,279 +294,299 @@ export const receiveMediaScanVerdict = onRequest(
-       !verifyScannerWebhook(rawBody, request.get("x-mawadda-scanner-signature"), secret)) {
+       !verifyScannerWebhook(rawBody, request.get("x-X-MOOD PLATFORM-scanner-signature"), secret)) {
      response.status(401).send("Unauthorized scanner callback");
      return;
    }
@@ -5103,7 +5103,7 @@ index 19e67209..4ec8d794 100644
        method: "POST",
        headers: {
          authorization: `Bearer ${identityToken}`,
-         "x-mawadda-scanner-token": apiToken,
+         "x-X-MOOD PLATFORM-scanner-token": apiToken,
          "content-type": "application/json",
          "idempotency-key": `${job.mediaId}:${job.objectGeneration}`,
        },
@@ -5223,7 +5223,7 @@ index 19e67209..4ec8d794 100644
      action: "read",
      expires: expiresAt,
      responseType: "image/webp",
-     responseDisposition: "inline; filename=mawadda-profile.webp",
+     responseDisposition: "inline; filename=X-MOOD PLATFORM-profile.webp",
    });
    await auditMediaAccess({
      actorUid: viewerUid,
@@ -5290,7 +5290,7 @@ index 19e67209..4ec8d794 100644
      action: "read",
      expires: mediaSignedUrlExpiresAt("owner-inspection"),
      responseType: "image/webp",
-     responseDisposition: "inline; filename=mawadda-story.webp",
+     responseDisposition: "inline; filename=X-MOOD PLATFORM-story.webp",
    });
    await auditMediaAccess({
      actorUid: viewerUid,
@@ -5413,7 +5413,7 @@ index 19e67209..4ec8d794 100644
        });
        tx.create(notificationRef, {
          notificationId: messageId, type: "direct_message", senderUid, chatId, messageId,
-         title: artifact.category === "document" ? "مستند من إدارة مودة" : "مرفق جديد", body: "لديك مرفق جديد في محادثة مودة.",
+         title: artifact.category === "document" ? "مستند من إدارة X-MOOD PLATFORM" : "مرفق جديد", body: "لديك مرفق جديد في محادثة X-MOOD PLATFORM.",
          isRead: false, createdAt: now,
        });
        tx.update(assetRef, {
@@ -5500,7 +5500,7 @@ index 19e67209..4ec8d794 100644
    }
    const expiresAt = Date.now() + 2 * 60 * 1000;
    const disposition = artifact.category === "document"
-     ? "attachment; filename=mawadda-document.pdf" : "inline";
+     ? "attachment; filename=X-MOOD PLATFORM-document.pdf" : "inline";
    const [url] = await file.getSignedUrl({
      version: "v4", action: "read", expires: expiresAt,
      responseType: artifact.contentType, responseDisposition: disposition,
@@ -6376,7 +6376,7 @@ index 19e67209..4ec8d794 100644
        });
        response.status(200).set({
          "Content-Type": "image/webp",
-         "Content-Disposition": "inline; filename=\"mawadda-preview.webp\"",
+         "Content-Disposition": "inline; filename=\"X-MOOD PLATFORM-preview.webp\"",
          "Cache-Control": "private, no-store, max-age=0",
          "Pragma": "no-cache",
          "X-Content-Type-Options": "nosniff",
@@ -6632,7 +6632,7 @@ index 19e67209..4ec8d794 100644
 +      });
 +      tx.create(notificationRef, {
 +        notificationId: messageId, type: "direct_message", senderUid, chatId, messageId,
-+        title: "ملصق جديد", body: "لديك ملصق جديد في محادثة مودة.",
++        title: "ملصق جديد", body: "لديك ملصق جديد في محادثة X-MOOD PLATFORM.",
 +        isRead: false, createdAt: now,
 +      });
 +      tx.create(db.collection("mediaAccessAudit").doc(), {
@@ -7545,8 +7545,8 @@ index 0ce98664..d4ca0e4b 100644
  
  test("timed-ad campaign validation bounds duration, rewards, dates and budget", () => {
    const valid = {
-     title: "Mawdda launch campaign",
-     sponsorLabel: "Mawdda Partner",
+     title: "X-MOOD PLATFORM launch campaign",
+     sponsorLabel: "X-MOOD PLATFORM Partner",
      body: "A test-only sponsored message for the reward center.",
      placement: "reward_center",
      durationSeconds: 30,
@@ -8438,7 +8438,7 @@ index 0a54a582..ad905949 100644
    try {
      const created = await setTimedAdCampaign.run(ownerRequest(ownerUid, {
        title: "Test campaign",
-       sponsorLabel: "Mawdda test sponsor",
+       sponsorLabel: "X-MOOD PLATFORM test sponsor",
        body: "This is a synthetic test-only advertisement for CI validation.",
        placement: "reward_center",
        durationSeconds: 15,
@@ -8701,7 +8701,7 @@ index 0a54a582..ad905949 100644
    try {
      const campaign = await setTimedAdCampaign.run(ownerRequest(ownerUid, {
        title: "Reserved budget campaign",
-       sponsorLabel: "Mawdda test sponsor",
+       sponsorLabel: "X-MOOD PLATFORM test sponsor",
        body: "Only one reward can be reserved for this synthetic campaign.",
        placement: "reward_center",
        durationSeconds: 15,
@@ -8775,7 +8775,7 @@ index 0a54a582..ad905949 100644
    try {
      const campaign = await setTimedAdCampaign.run(ownerRequest(ownerUid, {
        title: "Concurrent reservation campaign",
-       sponsorLabel: "Mawdda test sponsor",
+       sponsorLabel: "X-MOOD PLATFORM test sponsor",
        body: "Two simultaneous members compete for one reserved reward.",
        placement: "reward_center",
        durationSeconds: 15,
@@ -8892,7 +8892,7 @@ index 0a54a582..ad905949 100644
 +  try {
 +    const campaign = await setTimedAdCampaign.run(ownerRequest(ownerUid, {
 +      title: "Paused campaign test",
-+      sponsorLabel: "Mawdda test sponsor",
++      sponsorLabel: "X-MOOD PLATFORM test sponsor",
 +      body: "A synthetic campaign to verify pause invalidates an active reward session.",
 +      placement: "reward_center",
 +      durationSeconds: 15,
@@ -9314,18 +9314,18 @@ index 295526a5..5e4b501c 100644
  // Generate an ephemeral, test-only service account key; never use production credentials.
  const testKey = generateKeyPairSync("rsa", { modulusLength: 2048 }).privateKey
    .export({ type: "pkcs8", format: "pem" });
- const testCredentialsPath = path.join(os.tmpdir(), `mawda-media-test-${process.pid}.json`);
+ const testCredentialsPath = path.join(os.tmpdir(), `X-MOOD PLATFORM-media-test-${process.pid}.json`);
  fs.writeFileSync(testCredentialsPath, JSON.stringify({
-   type: "service_account", project_id: "demo-mawda-media", private_key_id: "test-only",
+   type: "service_account", project_id: "demo-X-MOOD PLATFORM-media", private_key_id: "test-only",
    private_key: testKey,
-   client_email: "firebase-adminsdk@demo-mawda-media.iam.gserviceaccount.com",
+   client_email: "firebase-adminsdk@demo-X-MOOD PLATFORM-media.iam.gserviceaccount.com",
    client_id: "123456789012345678901", token_uri: "https://oauth2.googleapis.com/token",
  }), { mode: 0o600 });
  process.env.GOOGLE_APPLICATION_CREDENTIALS = testCredentialsPath;
  after(() => { try { fs.unlinkSync(testCredentialsPath); } catch {} });
  
  if (getApps().length === 0) {
-   initializeApp({ projectId: "demo-mawda-media", storageBucket: "demo-mawda-media.appspot.com" });
+   initializeApp({ projectId: "demo-X-MOOD PLATFORM-media", storageBucket: "demo-X-MOOD PLATFORM-media.appspot.com" });
  }
  const db = getFirestore();
  
@@ -10091,7 +10091,7 @@ index a2d3769b..7047745c 100644
    const payload = {
      mediaId: "123e4567-e89b-12d3-a456-426614174000",
      purpose: "room",
-     provider: "clamav-mawadda-gateway",
+     provider: "clamav-X-MOOD PLATFORM-gateway",
      verdict: "clean",
      objectGeneration: "123456",
      sha256: "a".repeat(64),
@@ -10101,16 +10101,16 @@ index a2d3769b..7047745c 100644
      signatureDatabaseVersion: "28202",
      signatureDatabaseAgeMs: 60 * 60 * 1000,
    };
-   assert.equal(validateScannerVerdict(payload, "clamav-mawadda-gateway", now).verdict, "clean");
-   assert.equal(validateScannerVerdict({ ...payload, provider: "untrusted" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, purpose: "untrusted" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, objectGeneration: "latest" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, scannedAtMs: now - 700000 }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, verdict: "approved" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, scanEngine: "unknown" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, engineVersion: "latest" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseVersion: "unknown" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseAgeMs: 37 * 60 * 60 * 1000 }, "clamav-mawadda-gateway", now), null);
+   assert.equal(validateScannerVerdict(payload, "clamav-X-MOOD PLATFORM-gateway", now).verdict, "clean");
+   assert.equal(validateScannerVerdict({ ...payload, provider: "untrusted" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, purpose: "untrusted" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, objectGeneration: "latest" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, scannedAtMs: now - 700000 }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, verdict: "approved" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, scanEngine: "unknown" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, engineVersion: "latest" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseVersion: "unknown" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseAgeMs: 37 * 60 * 60 * 1000 }, "clamav-X-MOOD PLATFORM-gateway", now), null);
  });
  
  
@@ -10119,7 +10119,7 @@ index a2d3769b..7047745c 100644
 +  const base = {
 +    mediaId: "123e4567-e89b-12d3-a456-426614174000",
 +    purpose: "sticker",
-+    provider: "clamav-mawadda-gateway",
++    provider: "clamav-X-MOOD PLATFORM-gateway",
 +    verdict: "clean",
 +    objectGeneration: "123456",
 +    sha256: "a".repeat(64),
@@ -10151,7 +10151,7 @@ index a2d3769b..7047745c 100644
    const base = {
      mediaId: "123e4567-e89b-12d3-a456-426614174000",
      purpose: "room",
-     provider: "clamav-mawadda-gateway",
+     provider: "clamav-X-MOOD PLATFORM-gateway",
      verdict: "clean",
      objectGeneration: "123456",
      sha256: "a".repeat(64),
@@ -10177,7 +10177,7 @@ index a2d3769b..7047745c 100644
 +  const now = 1_800_000_000_000;
 +  const payload = {
 +    mediaId: "123e4567-e89b-12d3-a456-426614174000", purpose: "sticker",
-+    provider: "clamav-mawadda-gateway", verdict: "clean", objectGeneration: "123456",
++    provider: "clamav-X-MOOD PLATFORM-gateway", verdict: "clean", objectGeneration: "123456",
 +    sha256: "a".repeat(64), scannedAtMs: now, scanEngine: "ClamAV",
 +    engineVersion: "1.4.6", signatureDatabaseVersion: "28202",
 +    signatureDatabaseAgeMs: 60 * 60 * 1000,
@@ -10195,7 +10195,7 @@ index a2d3769b..7047745c 100644
    const base = {
      mediaId: "123e4567-e89b-12d3-a456-426614174000",
      purpose: "room",
-     provider: "clamav-mawadda-gateway",
+     provider: "clamav-X-MOOD PLATFORM-gateway",
      verdict: "clean",
      objectGeneration: "123456",
      sha256: "a".repeat(64),
@@ -11434,7 +11434,7 @@ index 565c395e..cced8193 100644
                                crossAxisAlignment: CrossAxisAlignment.start,
                                children: [
                                  Text(
-                                   isMe ? 'أنت' : (message['isPlatformOwnerMessage'] == true ? 'إدارة منصة مودة' : senderUid),
+                                   isMe ? 'أنت' : (message['isPlatformOwnerMessage'] == true ? 'إدارة منصة X-MOOD PLATFORM' : senderUid),
                                    style: Theme.of(context).textTheme.labelSmall,
                                  ),
                                  const SizedBox(height: 4),
@@ -11486,7 +11486,7 @@ index 565c395e..cced8193 100644
                                          }
                                          final isDocument = category == 'document';
                                          final label = category == 'audio' ? 'ملف صوتي آمن' :
-                                             category == 'video' ? 'مقطع فيديو آمن' : 'مستند PDF من إدارة مودة';
+                                             category == 'video' ? 'مقطع فيديو آمن' : 'مستند PDF من إدارة X-MOOD PLATFORM';
                                          final icon = category == 'audio' ? Icons.audio_file_outlined :
                                              category == 'video' ? Icons.video_file_outlined : Icons.picture_as_pdf_outlined;
                                          return SizedBox(
@@ -11633,7 +11633,7 @@ index 153ebbf5..ab3b2063 100644
    const DirectChatScreen({
      super.key,
      this.peerUid = '',
-     this.peerName = 'إدارة منصة مودة',
+     this.peerName = 'إدارة منصة X-MOOD PLATFORM',
      this.chatId,
      required this.currentUserId,
    });
@@ -11976,14 +11976,14 @@ index 153ebbf5..ab3b2063 100644
          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
            const Row(children: [
              Icon(Icons.live_tv_outlined), SizedBox(width: 8),
-             Text('بث مباشر من إدارة مودة', style: TextStyle(fontWeight: FontWeight.bold)),
+             Text('بث مباشر من إدارة X-MOOD PLATFORM', style: TextStyle(fontWeight: FontWeight.bold)),
            ]),
            const SizedBox(height: 8),
            Text(title, style: Theme.of(context).textTheme.titleMedium),
            if (description.isNotEmpty) Text(description),
            if (host.isNotEmpty) Text(host, style: Theme.of(context).textTheme.labelSmall),
            const SizedBox(height: 8),
-           const Text('يُفتح البث من المصدر الأصلي؛ قد لا تسمح بعض المنصات بالتشغيل المضمّن داخل مودة.'),
+           const Text('يُفتح البث من المصدر الأصلي؛ قد لا تسمح بعض المنصات بالتشغيل المضمّن داخل X-MOOD PLATFORM.'),
            const SizedBox(height: 8),
            FilledButton.icon(
              onPressed: url.isEmpty ? null : () => _openLiveStream(url),
@@ -12017,7 +12017,7 @@ index 153ebbf5..ab3b2063 100644
                      child: Padding(
                        padding: const EdgeInsets.only(bottom: 6),
                        child: Text(
-                         message['senderLabel'] as String? ?? 'إدارة منصة مودة',
+                         message['senderLabel'] as String? ?? 'إدارة منصة X-MOOD PLATFORM',
                          style: Theme.of(context).textTheme.labelLarge?.copyWith(
                            fontWeight: FontWeight.w700,
                          ),
@@ -12097,7 +12097,7 @@ index 153ebbf5..ab3b2063 100644
                          }
                          final isDocument = category == 'document';
                          final label = category == 'audio' ? 'ملف صوتي آمن' :
-                             category == 'video' ? 'مقطع فيديو آمن' : 'مستند PDF من إدارة مودة';
+                             category == 'video' ? 'مقطع فيديو آمن' : 'مستند PDF من إدارة X-MOOD PLATFORM';
                          final icon = category == 'audio' ? Icons.audio_file_outlined :
                              category == 'video' ? Icons.video_file_outlined : Icons.picture_as_pdf_outlined;
                          return SizedBox(
@@ -13367,7 +13367,7 @@ index d2bf0515..c8a36d8f 100644
    @override
    Widget build(BuildContext context) => Scaffold(
      appBar: AppBar(
-       title: const Text('إعلانات مودة ومكافآت الأعضاء'),
+       title: const Text('إعلانات X-MOOD PLATFORM ومكافآت الأعضاء'),
 -      actions: [IconButton(onPressed: _loading ? null : _load, icon: const Icon(Icons.refresh))],
 +      actions: [
 +        IconButton(
@@ -14435,7 +14435,7 @@ index 9c24a165..888764fe 100644
    @override
    Widget build(BuildContext context) => Scaffold(
      appBar: AppBar(
-       title: const Text('غرفة عمليات مالك مودة'),
+       title: const Text('غرفة عمليات مالك X-MOOD PLATFORM'),
        actions: [
          IconButton(
            tooltip: 'تسجيل خروج المالك',
@@ -14578,7 +14578,7 @@ index 9c24a165..888764fe 100644
                        builder: (_) => const OwnerProductionApplicationsScreen(),
                      )),
                      icon: const Icon(Icons.movie_creation_outlined),
-                     label: const Text('طلبات عضوية صُنّاع مودة'),
+                     label: const Text('طلبات عضوية صُنّاع X-MOOD PLATFORM'),
                    ),
                  ),
                  const SizedBox(height: 8),
@@ -14651,7 +14651,7 @@ index 9c24a165..888764fe 100644
                  ),
                  const SizedBox(height: 8),
                  const Text(
-                   'المركز السيادي المعتمد لصيانة مودة وتنظيف البيانات والوسائط السحابية ضمن نطاقات محددة. '
+                   'المركز السيادي المعتمد لصيانة X-MOOD PLATFORM وتنظيف البيانات والوسائط السحابية ضمن نطاقات محددة. '
                    'لن تُفعّل عمليات الحذف الجماعي قبل اكتمال المعاينة الخادمية، وتأكيد MFA، '
                    'والنسخ الاحتياطي القابل للاستعادة، وسجل التدقيق واختبارات الحماية.',
                  ),
@@ -14685,7 +14685,7 @@ index 9c24a165..888764fe 100644
                    subtitle: Text('فحص الصحة، ومزامنة التخزين، وإعادة بناء الفهارس والذاكرة المشتقة، ومعالجة المهام المتعثرة.'),
                  ),
                  const Text(
-                   'الحالة الحالية: مواصفة معتمدة ومسجلة في دستور مودة؛ لا توجد بعد أزرار حذف أو تنظيف فعّالة في هذه الشاشة.',
+                   'الحالة الحالية: مواصفة معتمدة ومسجلة في دستور X-MOOD PLATFORM؛ لا توجد بعد أزرار حذف أو تنظيف فعّالة في هذه الشاشة.',
                    style: TextStyle(fontWeight: FontWeight.w600),
                  ),
                ],
@@ -15260,7 +15260,7 @@ index 00000000..18b694c7
 +            Row(
 +              children: [
 +                const Expanded(
-+                  child: Text('ملصقات مودة', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
++                  child: Text('ملصقات X-MOOD PLATFORM', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
 +                ),
 +                IconButton(
 +                  tooltip: 'إغلاق',
@@ -15826,7 +15826,7 @@ index aa6a41f4..29045a83 100644
  
  const execFileAsync = promisify(execFile);
  const PORT = Number(process.env.PORT || 8080);
- const PROVIDER = process.env.SCANNER_PROVIDER || "clamav-mawadda-gateway";
+ const PROVIDER = process.env.SCANNER_PROVIDER || "clamav-X-MOOD PLATFORM-gateway";
  const API_TOKEN = process.env.SCANNER_API_TOKEN || "";
  const HMAC_SECRET = process.env.SCANNER_HMAC_SECRET || "";
  const CALLBACK_URL = process.env.SCANNER_CALLBACK_URL || "";
@@ -16034,7 +16034,7 @@ index aa6a41f4..29045a83 100644
      method: "POST",
      headers: {
        "content-type": "application/json",
-       "x-mawadda-scanner-signature": signature,
+       "x-X-MOOD PLATFORM-scanner-signature": signature,
        "idempotency-key": `${payload.mediaId}:${payload.objectGeneration}`,
      },
      body,
@@ -16049,7 +16049,7 @@ index aa6a41f4..29045a83 100644
    let tempDir;
    let scanRequest;
    try {
-     if (!equalSecret(request.headers["x-mawadda-scanner-token"], API_TOKEN)) {
+     if (!equalSecret(request.headers["x-X-MOOD PLATFORM-scanner-token"], API_TOKEN)) {
        json(response, 401, { error: "unauthorized" });
        return;
      }
@@ -16069,7 +16069,7 @@ index aa6a41f4..29045a83 100644
        return;
      }
  
-     tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "mawadda-scan-"));
+     tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-scan-"));
      const sourcePath = path.join(tempDir, "source.bin");
      await downloadToFile(scanRequest.downloadUrl, sourcePath);
      const sourceSha256 = await sha256File(sourcePath);
@@ -16196,7 +16196,7 @@ index e6e0e51b..259ea91b 100644
  
  const execFileAsync = promisify(execFile);
  const mediaId = "123e4567-e89b-42d3-a456-426614174000";
- const provider = "clamav-mawadda-gateway";
+ const provider = "clamav-X-MOOD PLATFORM-gateway";
  
  function fakeStorage() {
    const objects = new Map();
@@ -16258,7 +16258,7 @@ index e6e0e51b..259ea91b 100644
        "-pix_fmt", "yuv420p", output,
      ]);
    } else if (type === "pdf") {
-     const script = "from reportlab.pdfgen import canvas; import sys; c=canvas.Canvas(sys.argv[1]); c.drawString(40,800,'Mawda safe document test'); c.save()";
+     const script = "from reportlab.pdfgen import canvas; import sys; c=canvas.Canvas(sys.argv[1]); c.drawString(40,800,'X-MOOD PLATFORM safe document test'); c.save()";
      await execFileAsync("python3", ["-c", script, output]);
    }
    return output;
@@ -16273,7 +16273,7 @@ index e6e0e51b..259ea91b 100644
  
  for (const item of cases) {
    test(`real ${item.category} processor emits a bounded, provenance-bound derivative`, async () => {
-     const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "mawadda-processor-test-"));
+     const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-processor-test-"));
      try {
        const sourcePath = await makeFixture(item.fixture, tempDir);
        const sourceSha256 = createHash("sha256").update(await fs.readFile(sourcePath)).digest("hex");
@@ -16285,7 +16285,7 @@ index e6e0e51b..259ea91b 100644
            objectGeneration: "123456", contentType: item.contentType,
            purpose: item.category === "audio" ? "room" : "chat",
          },
-         sourceSha256, storage, bucketName: "mawadda-test", provider,
+         sourceSha256, storage, bucketName: "X-MOOD PLATFORM-test", provider,
        });
        assert.equal(result.safeDerivative.category, item.category);
        assert.equal(result.safeDerivative.path, `processed/member_1/${mediaId}/${item.path}`);
@@ -16313,7 +16313,7 @@ index e6e0e51b..259ea91b 100644
        if (item.category === "document") {
          const flattenedPath = path.join(tempDir, "safe-document.pdf");
          const extracted = await execFileAsync("pdftotext", [flattenedPath, "-"]);
-         assert.doesNotMatch(extracted.stdout, /Mawda safe document test/,
+         assert.doesNotMatch(extracted.stdout, /X-MOOD PLATFORM safe document test/,
            "raster-flattened PDF must not retain the source text layer");
        }
      } finally {
@@ -16323,7 +16323,7 @@ index e6e0e51b..259ea91b 100644
  }
  
 +test("sticker inspection derives actual GIF metadata and sanitized animation stays within the sticker ceiling", async () => {
-+  const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "mawadda-sticker-test-"));
++  const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-sticker-test-"));
 +  try {
 +    const sourcePath = await makeFixture("gif", tempDir);
 +    const stat = await fs.stat(sourcePath);
@@ -16343,7 +16343,7 @@ index e6e0e51b..259ea91b 100644
 +        mediaId, objectPath: `quarantine/member_1/${mediaId}`,
 +        objectGeneration: "123456", contentType: "image/gif", purpose: "sticker",
 +      },
-+      sourceSha256, storage, bucketName: "mawdda-test", provider,
++      sourceSha256, storage, bucketName: "X-MOOD PLATFORM-test", provider,
 +    });
 +    assert.equal(result.safeDerivative.category, "gif");
 +    assert.ok(Number(storage.objects.get(result.safeDerivative.path).metadata.size) <= 512 * 1024);
@@ -16354,7 +16354,7 @@ index e6e0e51b..259ea91b 100644
 +
  for (const purpose of ["chat", "room"]) {
    test(`real audio processor accepts a recording at the exact 60-second ceiling for ${purpose}`, async () => {
-     const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "mawdda-audio-boundary-test-"));
+     const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-audio-boundary-test-"));
      try {
        const sourcePath = path.join(tempDir, "exact-limit.wav");
        await execFileAsync("ffmpeg", [
@@ -16369,7 +16369,7 @@ index e6e0e51b..259ea91b 100644
            mediaId, objectPath: `quarantine/member_1/${mediaId}`,
            objectGeneration: "123456", contentType: "audio/wav", purpose,
          },
-         sourceSha256, storage, bucketName: "mawdda-test", provider,
+         sourceSha256, storage, bucketName: "X-MOOD PLATFORM-test", provider,
        });
        assert.equal(result.safeDerivative.category, "audio");
        assert.equal(result.safeDerivative.path, `processed/member_1/${mediaId}/audio.mp3`);
@@ -16380,7 +16380,7 @@ index e6e0e51b..259ea91b 100644
    });
  
    test(`real audio processor rejects recordings beyond 60 seconds for ${purpose}`, async () => {
-     const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "mawdda-audio-limit-test-"));
+     const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-audio-limit-test-"));
      try {
        const sourcePath = path.join(tempDir, "over-limit.wav");
        await execFileAsync("ffmpeg", [
@@ -16394,7 +16394,7 @@ index e6e0e51b..259ea91b 100644
            mediaId, objectPath: `quarantine/member_1/${mediaId}`,
            objectGeneration: "123456", contentType: "audio/wav", purpose,
          },
-         sourceSha256, storage: fakeStorage(), bucketName: "mawdda-test", provider,
+         sourceSha256, storage: fakeStorage(), bucketName: "X-MOOD PLATFORM-test", provider,
        }), /AUDIO_STREAM_OR_DURATION_INVALID/);
      } finally {
        await fs.rm(tempDir, { recursive: true, force: true });
@@ -16411,7 +16411,7 @@ index 2a8c5209..3cff418e 100644
  const assert = require("node:assert/strict");
  const { equalSecret, validateScanRequest, isSafeDerivativeMetadata, isSignatureDatabaseFresh, parseClamAvVersion, sanitizeScannerError } = require("../security");
  
- const bucket = "mawda-media-test.appspot.com";
+ const bucket = "X-MOOD PLATFORM-media-test.appspot.com";
  const mediaId = "123e4567-e89b-42d3-a456-426614174000";
  const generation = "1740000000000000";
  const url = `https://storage.googleapis.com/${bucket}/quarantine/user/${mediaId}?generation=${generation}&X-Goog-Signature=opaque`;
@@ -16428,18 +16428,18 @@ index 2a8c5209..3cff418e 100644
    const valid = {
      mediaId, objectPath: `quarantine/user/${mediaId}`,
      objectGeneration: generation, downloadUrl: url,
-     callbackUrl: "https://europe-west1-mawda-media-test.cloudfunctions.net/receiveMediaScanVerdict",
-     provider: "clamav-mawadda-gateway", contentType: "image/png", purpose: "room",
+     callbackUrl: "https://europe-west1-X-MOOD PLATFORM-media-test.cloudfunctions.net/receiveMediaScanVerdict",
+     provider: "clamav-X-MOOD PLATFORM-gateway", contentType: "image/png", purpose: "room",
    };
-   assert.deepEqual(validateScanRequest(valid, "clamav-mawadda-gateway", bucket, valid.callbackUrl), valid);
-   assert.equal(validateScanRequest({ ...valid, purpose: "untrusted" }, "clamav-mawadda-gateway", bucket, valid.callbackUrl), null);
+   assert.deepEqual(validateScanRequest(valid, "clamav-X-MOOD PLATFORM-gateway", bucket, valid.callbackUrl), valid);
+   assert.equal(validateScanRequest({ ...valid, purpose: "untrusted" }, "clamav-X-MOOD PLATFORM-gateway", bucket, valid.callbackUrl), null);
 +  assert.deepEqual(validateScanRequest({ ...valid, purpose: "sticker", contentType: "image/png" }, valid.provider, bucket, valid.callbackUrl).purpose, "sticker");
 +  assert.equal(validateScanRequest({ ...valid, purpose: "sticker", contentType: "image/jpeg" }, valid.provider, bucket, valid.callbackUrl), null);
 +  assert.equal(validateScanRequest({ ...valid, purpose: "sticker", contentType: "audio/mpeg" }, valid.provider, bucket, valid.callbackUrl), null);
    assert.equal(validateScanRequest({ ...valid, purpose: "advertisement", contentType: "audio/mpeg" }, valid.provider, bucket, valid.callbackUrl), null);
    assert.equal(validateScanRequest({ ...valid, purpose: "story", contentType: "application/pdf" }, valid.provider, bucket, valid.callbackUrl), null);
    assert.equal(validateScanRequest({ ...valid, purpose: "profile_album", contentType: "audio/mpeg" }, valid.provider, bucket, valid.callbackUrl), null);
-   assert.deepEqual(validateScanRequest({ ...valid, contentType: "image/gif" }, "clamav-mawadda-gateway", bucket, valid.callbackUrl).contentType, "image/gif");
+   assert.deepEqual(validateScanRequest({ ...valid, contentType: "image/gif" }, "clamav-X-MOOD PLATFORM-gateway", bucket, valid.callbackUrl).contentType, "image/gif");
    assert.equal(validateScanRequest({ ...valid, objectPath: `processed/user/${mediaId}` }, valid.provider, bucket, valid.callbackUrl), null);
    assert.equal(validateScanRequest({ ...valid, callbackUrl: "https://attacker.example/callback" }, valid.provider, bucket, valid.callbackUrl), null);
    assert.equal(validateScanRequest({ ...valid, objectGeneration: "latest" }, valid.provider, bucket, valid.callbackUrl), null);
@@ -16452,7 +16452,7 @@ index 2a8c5209..3cff418e 100644
  test("safe derivative reuse is bound to source hash, generation, provider and processing version", () => {
    const expected = {
      mediaId, objectGeneration: generation, sourceSha256: "a".repeat(64),
-     provider: "clamav-mawadda-gateway",
+     provider: "clamav-X-MOOD PLATFORM-gateway",
    };
    const metadata = {
      contentType: "image/webp", size: 4096,

@@ -1,5 +1,5 @@
-BRANCH: codex/mawdda-retention-approval-ci-repair-2026-11-19
-REF: refs/remotes/origin/codex/mawdda-retention-approval-ci-repair-2026-11-19
+BRANCH: codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19
+REF: refs/remotes/origin/codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19
 SHA: 179ba95fa582082c7ed32c3f3016b899b414b0ca
 
 MERGE BASE: 8a1c8d0b93ed43570c523ab2d8c2598648ddac0e
@@ -8,7 +8,7 @@ MERGE BASE: 8a1c8d0b93ed43570c523ab2d8c2598648ddac0e
 397	17
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
@@ -20,7 +20,7 @@ M	functions/test/integration/premium-profile.integration.test.js
 M	functions/test/integration/wallet-store.integration.test.js
 
 === CHANGE SUMMARY ===
- .github/workflows/mawdda-domain-regression.yml     |  1 +
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |  1 +
  .github/workflows/validate.yml                     |  1 +
  docs/IMPLEMENTATION_TRACEABILITY.md                |  2 +-
  .../MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md | 10 ++++

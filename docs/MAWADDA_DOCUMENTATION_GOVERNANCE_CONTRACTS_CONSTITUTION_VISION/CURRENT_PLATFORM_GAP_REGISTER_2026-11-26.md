@@ -1,14 +1,14 @@
-# Mawdda Platform — Current Gap Register
+# X-MOOD PLATFORM — Current Gap Register
 Date: 2026-11-26
-Target repository: productionhome2022-hash/mawda-platform
-Development branch: codex/mawda-full-platform-implementation
+Target repository: productionhome2022-hash/x-mood-platform
+Development branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Verified branch HEAD at review: f9797b322a7fd097f31ffb38ac25bf674bf5367b
 
 ## Verified CI state
 All four latest workflow runs on the verified HEAD completed successfully:
-- Mawdda Test Center: run 45883844566 — success.
-- Validate Mawda: run 45883844507 — success.
-- Mawdda economy regression: run 45883844516 — success.
+- X-MOOD PLATFORM Test Center: run 45883844566 — success.
+- Validate X-MOOD PLATFORM: run 45883844507 — success.
+- X-MOOD PLATFORM economy regression: run 45883844516 — success.
 - Economic phase verification: run 45883844466 — success.
 
 The prior failures on 18089de23c6cf424ef01b1482c48a068118721f7 were caused by an undefined `db` binding in functions/test/integration/capacity-media-management.integration.test.js. The test now initializes Firestore with Firebase Admin. The repaired HEAD has a complete green rerun; no production configuration was changed.
@@ -45,7 +45,7 @@ The prior failures on 18089de23c6cf424ef01b1482c48a068118721f7 were caused by an
 - Therefore it is historical successful simulation evidence only. A new run pinned to the current platform SHA is required before claiming current-HEAD 5,000-persona acceptance.
 
 ## Repository consolidation and cleanup gate
-- The primary repository currently exposes two branches: main and codex/mawda-full-platform-implementation.
+- The primary repository currently exposes two branches: main and codex/X-MOOD PLATFORM-full-platform-implementation.
 - The development branch remains isolated; no merge to main was performed.
 - The simulation lab is a separate private repository and currently has six branches. It must remain available as the isolated 5,000-persona test harness.
 - No branches, tags, refs, archived audit records, backups, or support artifacts were deleted in this pass. Before any cleanup, inventory every ref and artifact, prove its unique content is represented in the canonical platform tree or retained in the lab, confirm no workflow or recovery dependency remains, and obtain the owner's explicit approval for destructive cleanup.
@@ -66,23 +66,23 @@ The prior failures on 18089de23c6cf424ef01b1482c48a068118721f7 were caused by an
 **Authority:** This addendum records explicit owner decisions made on 2026-11-27. It supplements the gap register; it does not claim that the implementation gaps below are already closed.
 
 ### A. Single-platform and repository boundary
-1. The canonical product is one integrated Mawdda platform in `productionhome2022-hash/mawda-platform`, developed on `codex/mawda-full-platform-implementation`.
+1. The canonical product is one integrated X-MOOD PLATFORM in `productionhome2022-hash/x-mood-platform`, developed on `codex/X-MOOD PLATFORM-full-platform-implementation`.
 2. Every feature, service, adapter, data model, authorization rule, operational workflow, UI, test, and document for product functionality must be integrated into the canonical platform tree and its existing architecture.
 3. Do not create a parallel product, detached feature implementation, second business-logic repository, or standalone service outside the platform as a workaround. The separate 5,000-persona simulation lab remains only a validation harness; it is not a second platform implementation.
 4. Preserve existing Flutter/Dart, Firebase/Firestore, Cloud Functions, Storage, security rules, and platform interfaces. Inspect existing code and dependencies before changing architecture; reuse canonical services and avoid duplicate business logic.
 
-### B. Calls — Mawdda-owned voice/video service
-1. Mawdda is the owner and operator of its calls capability. A third-party calls provider is **not** a prerequisite or mandatory dependency for platform completion or the intended product architecture.
+### B. Calls — X-MOOD PLATFORM-owned voice/video service
+1. X-MOOD PLATFORM is the owner and operator of its calls capability. A third-party calls provider is **not** a prerequisite or mandatory dependency for platform completion or the intended product architecture.
 2. Build call lifecycle, signaling, membership, permissions, consent, room coordination, usage evidence, and economy integration inside the canonical platform.
-3. The intended media plane is operated under Mawdda's control. A self-managed SFU/media-server and TURN/NAT-traversal infrastructure may be required for reliable real-time audio/video; application code alone, Firebase callables, or signaling do not constitute a working media plane.
+3. The intended media plane is operated under X-MOOD PLATFORM's control. A self-managed SFU/media-server and TURN/NAT-traversal infrastructure may be required for reliable real-time audio/video; application code alone, Firebase callables, or signaling do not constitute a working media plane.
 4. Any media-server control plane, adapter, configuration contract, health/readiness checks, and tests must be platform-owned code in the canonical repository. Actual server hosting, network capacity, domains, certificates, and paid infrastructure are separate launch-readiness dependencies and require explicit owner approval before provisioning or spending.
 5. Optional integration with an external voice/video provider may be evaluated at experimental or production launch only if the owner later chooses it. It must remain optional and must not replace or fragment the canonical call domain.
 6. Group-call billing remains fail-closed and disabled in production until reservation, metering, atomic settlement, refund, retry, idempotency, participant disconnect/timeout, and reconciliation are implemented and verified. No production financial activation is authorized by this addendum.
 
-### C. Advertising — Mawdda-owned advertising system
-1. Mawdda creates, owns, moderates, serves, and accounts for its own ordinary and featured advertisements. No external ad network is a required provider.
+### C. Advertising — X-MOOD PLATFORM-owned advertising system
+1. X-MOOD PLATFORM creates, owns, moderates, serves, and accounts for its own ordinary and featured advertisements. No external ad network is a required provider.
 2. Campaign management, creative approval, placement/rotation, audience rules, delivery, server-side viewing evidence, rewards, wallet/ledger effects, budgets, reconciliation, moderation, and audit history belong inside the canonical platform.
-3. A server-side evidence/verification layer is permitted only as an internal module of Mawdda's advertising domain. It must not become a detached external-provider product or an independent platform.
+3. A server-side evidence/verification layer is permitted only as an internal module of X-MOOD PLATFORM's advertising domain. It must not become a detached external-provider product or an independent platform.
 4. Client heartbeat/telemetry alone is not authoritative proof of a rewarded view. Use server-verifiable internal delivery/playback/visibility evidence, replay protection, unique event identity, and atomic idempotent reward settlement. Where authoritative evidence cannot be established, fail closed and do not issue rewards.
 5. An external advertising provider may be considered optionally at a later launch stage only by a separate owner decision. Do not build or require an external ad-provider integration now.
 
@@ -90,7 +90,7 @@ The prior failures on 18089de23c6cf424ef01b1482c48a068118721f7 were caused by an
 1. The recipient may save received media immediately, at their discretion, subject to the platform's applicable entitlement and security checks. The sender has no veto over the recipient's local save action.
 2. The sender's message controls must distinguish **Delete for me** from **Delete for everyone**. Delete for me hides the item only for the requesting sender. Delete for everyone requests server-side removal/revocation for both conversation participants, subject to authorization, audit, legal-hold, and safe deletion controls.
 3. A recipient's copy already saved locally is outside the sender's subsequent deletion control. Delete for everyone must not be represented as erasing a previously saved copy from the recipient's device or other independent copies.
-4. Mawdda Media Saver remains the unified in-platform entitlement-controlled save flow. Verify entitlement server-side on every save operation; local saving must not extend server retention.
+4. X-MOOD PLATFORM Media Saver remains the unified in-platform entitlement-controlled save flow. Verify entitlement server-side on every save operation; local saving must not extend server retention.
 5. Existing retention durations remain: temporary private conversation — full conversation deletion after four hours from last server-recorded activity; normal — media four hours and text seven days; important — media four hours and text thirty days. Both parties must receive the applicable retention notice.
 6. This addendum settles recipient save authority and the sender's two deletion choices. **No bilateral consent, second-participant approval or veto is required** for the platform retention policy or the sender's authorized Delete for everyone action. The retention mode remains a platform policy state; no bilateral negotiation or approval workflow is created, and this clarification does not invent a new mode selector. The sender may delete their own sent item for themselves or for everyone; the recipient's already-saved local copy remains outside server deletion control. Do not activate/change production deletion schedules or retention behavior without the required implementation evidence and separate explicit production authorization. Preserve legal holds and audit requirements. This clause supersedes any older statement that left bilateral consent unresolved.
 
@@ -101,7 +101,7 @@ The prior failures on 18089de23c6cf424ef01b1482c48a068118721f7 were caused by an
 
 ### F. Required closure work
 The following remain implementation work until exact-HEAD evidence proves otherwise:
-- Complete the Mawdda-owned audio/video media-plane integration path and its call lifecycle; keep production billing disabled until the full financial cycle is safe.
+- Complete the X-MOOD PLATFORM-owned audio/video media-plane integration path and its call lifecycle; keep production billing disabled until the full financial cycle is safe.
 - Complete internal advertising delivery evidence and reward settlement; do not rely on client-only telemetry.
 - Connect all authoritative usage sources to central meters and the Super Owner projection.
 - Complete sticker lifecycle, including owner/member authorization, immutable scanned asset binding, moderation, safe derivatives, send/access, expiry, revocation, retention and late-object reconciliation.
@@ -123,11 +123,11 @@ The following remain implementation work until exact-HEAD evidence proves otherw
 This owner-approved addendum is the controlling direction for the listed domains where older planning text describes a mandatory external calls/ad network or leaves recipient saving subject to sender control. Historical records remain intact as history; update active implementation and decision indexes to point to this addendum rather than rewriting historical evidence. Any future deviation requires a new explicit owner decision.
 
 ### I. Owner-approved infrastructure boundary — Firebase + Google Cloud + Cloudflare (2026-11-27)
-1. The approved infrastructure ecosystem for all Mawdda product capabilities is limited to **Firebase, Google Cloud, and Cloudflare**. Do not introduce another cloud provider, managed backend, hosted media platform, external calls vendor, or external advertising network as a required dependency.
-2. Firebase remains the integrated application foundation for identity, Firestore data, Firebase/Google Cloud Storage where applicable, and existing Cloud Functions workflows. Google Cloud is the approved environment for Mawdda-controlled compute, networking, storage, and self-managed media infrastructure where required. Cloudflare is the approved edge layer for DNS, CDN, WAF, and supported HTTP(S)/WebSocket routing and protection.
-3. Calls remain a Mawdda-owned capability. Signaling/control traffic (HTTPS/WSS) and real-time media transport (ICE/STUN/TURN, UDP/TCP, DTLS/SRTP) are distinct network paths. Do not assume that ordinary Cloudflare HTTP proxying carries UDP media or provides a TURN relay. Any proposed Cloudflare product or routing mode must be verified against its documented protocol support before it is made part of the design.
-4. The self-managed SFU/TURN media plane must be designed and operated under Mawdda's control within the approved Google Cloud environment. Its application control plane, configuration, contracts, health checks, and tests remain integrated into this repository. No infrastructure provisioning, paid resource activation, DNS production cutover, certificate mutation, or billing enablement is authorized by this architecture decision.
-5. Advertising remains internal to Mawdda. Campaigns, creative review, serving, server-verifiable evidence, rewards, wallet/ledger accounting, budgets, reconciliation, moderation, and audit remain in the canonical platform. No external ad network or external ad-serving dependency is permitted.
+1. The approved infrastructure ecosystem for all X-MOOD PLATFORM product capabilities is limited to **Firebase, Google Cloud, and Cloudflare**. Do not introduce another cloud provider, managed backend, hosted media platform, external calls vendor, or external advertising network as a required dependency.
+2. Firebase remains the integrated application foundation for identity, Firestore data, Firebase/Google Cloud Storage where applicable, and existing Cloud Functions workflows. Google Cloud is the approved environment for X-MOOD PLATFORM-controlled compute, networking, storage, and self-managed media infrastructure where required. Cloudflare is the approved edge layer for DNS, CDN, WAF, and supported HTTP(S)/WebSocket routing and protection.
+3. Calls remain a X-MOOD PLATFORM-owned capability. Signaling/control traffic (HTTPS/WSS) and real-time media transport (ICE/STUN/TURN, UDP/TCP, DTLS/SRTP) are distinct network paths. Do not assume that ordinary Cloudflare HTTP proxying carries UDP media or provides a TURN relay. Any proposed Cloudflare product or routing mode must be verified against its documented protocol support before it is made part of the design.
+4. The self-managed SFU/TURN media plane must be designed and operated under X-MOOD PLATFORM's control within the approved Google Cloud environment. Its application control plane, configuration, contracts, health checks, and tests remain integrated into this repository. No infrastructure provisioning, paid resource activation, DNS production cutover, certificate mutation, or billing enablement is authorized by this architecture decision.
+5. Advertising remains internal to X-MOOD PLATFORM. Campaigns, creative review, serving, server-verifiable evidence, rewards, wallet/ledger accounting, budgets, reconciliation, moderation, and audit remain in the canonical platform. No external ad network or external ad-serving dependency is permitted.
 6. Existing third-party integrations that are not part of the approved Firebase/Google Cloud/Cloudflare ecosystem must be reviewed for necessity and removed from active product paths only after their call sites, data dependencies, migration impact, and tests are understood. Do not delete historical documentation, archived evidence, or dormant code solely by string match.
 7. Every new or modified capability must document its Firebase/Google Cloud/Cloudflare responsibility, network protocol, data/security boundary, cost implications, and non-production validation. Where a capability cannot be implemented safely within this ecosystem, record the exact technical limitation; do not silently substitute another provider.
 8. This infrastructure boundary does not authorize production changes, paid services, Blaze activation, external service subscriptions, or deployment. Those remain subject to separate explicit owner approval.
@@ -157,7 +157,7 @@ The previous statement that retention-mode selection and bilateral participant c
 
 ## Owner-approved single development branch and unified integration mandate — 2026-11-30
 
-**Status: binding owner instruction.** The sole authorized branch for all Mawdda product development, repair, integration, security hardening, testing, and release-readiness work is `codex/mawda-full-platform-implementation` in `productionhome2022-hash/mawda-platform`.
+**Status: binding owner instruction.** The sole authorized branch for all X-MOOD PLATFORM product development, repair, integration, security hardening, testing, and release-readiness work is `codex/X-MOOD PLATFORM-full-platform-implementation` in `productionhome2022-hash/x-mood-platform`.
 
 1. All product work must be implemented directly and coherently in the canonical platform tree on this branch. Do not create, use, or move product implementation to additional feature/development branches, parallel repositories, detached modules, or standalone product services.
 2. Integrate every product domain end-to-end across existing Flutter clients, shared models/state, trusted Cloud Functions, Firestore/Storage data paths, security rules, authorization, economic ledger, media/call/ad/sticker services, owner controls, observability, tests, and user experience. Reuse canonical contracts and services; do not duplicate business logic.

@@ -1,4 +1,4 @@
-BRANCH: codex/mawdda-economy-selective-port-2026-11-19
+BRANCH: codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19
 SHA: 7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 
@@ -32,7 +32,7 @@ c942341c4bd9f6e6d560fa4da1daa5346b6045fc test(economy): add store gifting valida
 + 7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0 test(economy): isolate store gifting catalog fixture
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/STEP1_ECONOMY_PR43_VALIDATION_TRIGGER_2026-11-19.md
 M	functions/package.json
@@ -43,7 +43,7 @@ A	functions/test/store-gifting.test.js
 M	lib/screens/shop_screen.dart
 
 === NUMSTAT ===
-3	0	.github/workflows/mawdda-domain-regression.yml
+3	0	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 1	0	.github/workflows/validate.yml
 7	0	docs/STEP1_ECONOMY_PR43_VALIDATION_TRIGGER_2026-11-19.md
 2	1	functions/package.json

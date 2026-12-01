@@ -1,7 +1,7 @@
 # Semantic review batch 029 — manual advertiser payment policy and receipt lifecycle 259–264
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Target HEAD at report creation: 0c2f7156928803cb29568322cdd1aa4976ffde4a
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 259–264 from codex/economic-phase-completion-2026-11-18.

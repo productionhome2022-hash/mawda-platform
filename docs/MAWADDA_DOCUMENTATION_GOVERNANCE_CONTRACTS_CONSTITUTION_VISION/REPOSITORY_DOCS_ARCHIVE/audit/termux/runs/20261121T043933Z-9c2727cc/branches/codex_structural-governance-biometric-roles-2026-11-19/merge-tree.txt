@@ -1,7 +1,7 @@
 0334646fd2383b5909080895e8d4f65dedb85f35
-100644 a0fbe565ffc16d53db7cc407bcfc000aa311508b 1	.github/workflows/mawdda-domain-regression.yml
-100644 24dcbb2ba4e0bdfc249aa33a4c9b219516c41e33 2	.github/workflows/mawdda-domain-regression.yml
-100644 b6a974af6cafba2b2fda123778e504a05b4c65ee 3	.github/workflows/mawdda-domain-regression.yml
+100644 a0fbe565ffc16d53db7cc407bcfc000aa311508b 1	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+100644 24dcbb2ba4e0bdfc249aa33a4c9b219516c41e33 2	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+100644 b6a974af6cafba2b2fda123778e504a05b4c65ee 3	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 100644 376ee3886a8c592a1b7f229b14cf468a801a3ddc 1	.github/workflows/validate.yml
 100644 d3802584cac2f493e00389baa9c003a12db26f2e 2	.github/workflows/validate.yml
 100644 05249b4011a28a74544e79524fad57a19561cfa7 3	.github/workflows/validate.yml
@@ -57,8 +57,8 @@
 100644 077e909ecda72e5ebc9506120263fc131b1e65e2 2	functions/test/platform-role-identities.test.js
 100644 59756fda5696db81ccd7ede8da6942ac30679f7d 3	functions/test/platform-role-identities.test.js
 
-Auto-merging .github/workflows/mawdda-domain-regression.yml
-CONFLICT (content): Merge conflict in .github/workflows/mawdda-domain-regression.yml
+Auto-merging .github/workflows/X-MOOD PLATFORM-domain-regression.yml
+CONFLICT (content): Merge conflict in .github/workflows/X-MOOD PLATFORM-domain-regression.yml
 Auto-merging .github/workflows/validate.yml
 CONFLICT (content): Merge conflict in .github/workflows/validate.yml
 Auto-merging README.md

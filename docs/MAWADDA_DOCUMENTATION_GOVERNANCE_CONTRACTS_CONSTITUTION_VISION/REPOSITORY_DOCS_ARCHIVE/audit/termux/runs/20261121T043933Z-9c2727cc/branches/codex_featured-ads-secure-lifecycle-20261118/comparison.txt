@@ -1,6 +1,6 @@
 Branch: codex/featured-ads-secure-lifecycle-20261118
 Branch SHA: b15b643f14bc6c1196bf914190778e053e2ac9b1
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -10,7 +10,7 @@ Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 c759083e04ffd98616691c2e736207095aaf2dbc
 
 --- Changed files relative to common ancestor ---
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 A	docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md
 A	docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md
 M	docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
@@ -70,7 +70,7 @@ M	scanner/test/security.test.js
 M	test/featured_ads_screen_test.dart
 
 --- Diff statistics ---
- .github/workflows/mawdda-domain-regression.yml     |  19 +-
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |  19 +-
  docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md     |  35 +
  ..._ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md | 130 +++
  docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md        |  12 +

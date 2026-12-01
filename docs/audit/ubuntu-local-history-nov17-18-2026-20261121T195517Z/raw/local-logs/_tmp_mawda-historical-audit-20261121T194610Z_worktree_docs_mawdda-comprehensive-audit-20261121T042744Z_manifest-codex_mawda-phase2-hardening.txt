@@ -1,6 +1,6 @@
-SOURCE: /tmp/mawda-historical-audit-20261121T194610Z/worktree/docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt
+SOURCE: /tmp/X-MOOD PLATFORM-historical-audit-20261121T194610Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt
 MODIFIED: 2026-11-21 22:46:26.634225453 +0300
-Branch: codex/mawda-phase2-hardening
+Branch: codex/X-MOOD PLATFORM-phase2-hardening
 Commit: f8abd722ececc988c555f0400cc7b558e762ae5a
 
 .firebaserc

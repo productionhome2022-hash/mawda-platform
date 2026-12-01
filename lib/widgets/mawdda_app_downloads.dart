@@ -44,10 +44,10 @@ class MawddaAppDownloads extends StatelessWidget {
       context: context,
       builder: (dialogContext) => AlertDialog(
         icon: const Icon(Icons.phone_iphone, size: 34),
-        title: const Text('تطبيق مودة لنظام iOS'),
+        title: const Text('تطبيق X-MOOD PLATFORM لنظام iOS'),
         content: const Text(
           'تطبيق iOS الأصلي قيد التجهيز والتجربة حالياً، ولا يتوفر تنزيله بعد. '
-          'يمكنك استخدام مودة الآن من نسخة الويب، وإضافتها إلى الشاشة الرئيسية من Safari '
+          'يمكنك استخدام X-MOOD PLATFORM الآن من نسخة الويب، وإضافتها إلى الشاشة الرئيسية من Safari '
           'عبر زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».',
           textAlign: TextAlign.center,
         ),
@@ -67,10 +67,10 @@ class MawddaAppDownloads extends StatelessWidget {
       context: context,
       builder: (dialogContext) => AlertDialog(
         icon: const Icon(Icons.install_desktop, size: 34),
-        title: const Text('ثبّت مودة كتطبيق مستقل'),
+        title: const Text('ثبّت X-MOOD PLATFORM كتطبيق مستقل'),
         content: const Text(
-          'إذا ظهر شريط التثبيت أعلى الصفحة، اضغط «تثبيت تطبيق مودة» ثم وافق في نافذة المتصفح. '
-          'وإذا لم يظهر، افتح قائمة المتصفح (⋮ أو …) وابحث عن «Install app» أو «تثبيت مودة». '
+          'إذا ظهر شريط التثبيت أعلى الصفحة، اضغط «تثبيت تطبيق X-MOOD PLATFORM» ثم وافق في نافذة المتصفح. '
+          'وإذا لم يظهر، افتح قائمة المتصفح (⋮ أو …) وابحث عن «Install app» أو «تثبيت X-MOOD PLATFORM». '
           'في Safari على macOS استخدم File ثم Add to Dock. '
           'على iPhone وiPad افتح قائمة المشاركة في Safari ثم «إضافة إلى الشاشة الرئيسية». '
           'قد تختلف الخيارات حسب المتصفح وإصدار نظام التشغيل. بعض المتصفحات تضيف اختصاراً فقط '
@@ -104,7 +104,7 @@ class MawddaAppDownloads extends StatelessWidget {
                 SizedBox(width: 8),
                 Flexible(
                   child: Text(
-                    'استخدم مودة على جميع أجهزتك',
+                    'استخدم X-MOOD PLATFORM على جميع أجهزتك',
                     textAlign: TextAlign.center,
                     style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
                   ),
@@ -123,7 +123,7 @@ class MawddaAppDownloads extends StatelessWidget {
             FilledButton.icon(
               onPressed: () => _showWebInstallHelp(context),
               icon: const Icon(Icons.install_desktop),
-              label: const Text('تثبيت مودة كتطبيق مستقل على الجهاز'),
+              label: const Text('تثبيت X-MOOD PLATFORM كتطبيق مستقل على الجهاز'),
             ),
             const SizedBox(height: 8),
             OutlinedButton.icon(
@@ -135,7 +135,7 @@ class MawddaAppDownloads extends StatelessWidget {
             const Text(
               'تظهر نافذة تثبيت المتصفح تلقائياً عندما يسمح المتصفح بذلك. '
               'إذا لم تكن مدعومة، ستجد إرشادات التثبيت المناسبة أعلاه. '
-              'لن نعرض رابط APK قبل التحقق من توقيعه بمفتاح مودة الأصلي.',
+              'لن نعرض رابط APK قبل التحقق من توقيعه بمفتاح X-MOOD PLATFORM الأصلي.',
               textAlign: TextAlign.center,
               style: TextStyle(color: Colors.white60, fontSize: 11, height: 1.5),
             ),

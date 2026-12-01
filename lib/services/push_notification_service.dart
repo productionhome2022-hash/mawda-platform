@@ -29,7 +29,7 @@ class PushNotificationService {
     void Function(RemoteMessage message)? onOpenedMessage,
   }) async {
     if (kIsWeb && _webVapidKey.isEmpty) {
-      debugPrint('Mawda push notifications are disabled: MAWDA_FCM_VAPID_KEY is not configured.');
+      debugPrint('X-MOOD PLATFORM push notifications are disabled: MAWDA_FCM_VAPID_KEY is not configured.');
       return;
     }
     try {
@@ -57,7 +57,7 @@ class PushNotificationService {
         if (value.isNotEmpty) unawaited(_register(value));
       });
     } catch (error) {
-      debugPrint('Mawda push token registration is unavailable: $error');
+      debugPrint('X-MOOD PLATFORM push token registration is unavailable: $error');
     }
   }
 
@@ -79,7 +79,7 @@ class PushNotificationService {
         });
       }
     } catch (error) {
-      debugPrint('Mawda push token deactivation failed: $error');
+      debugPrint('X-MOOD PLATFORM push token deactivation failed: $error');
     }
   }
 

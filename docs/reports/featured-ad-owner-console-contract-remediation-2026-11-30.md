@@ -1,7 +1,7 @@
 # Featured Ads Owner Console — Callable Contract Remediation
 - Date: 2026-11-30
-- Repository: `productionhome2022-hash/mawda-platform`
-- Authorized branch: `codex/mawda-full-platform-implementation`
+- Repository: `productionhome2022-hash/x-mood-platform`
+- Authorized branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Source-fix commit: `48ee713d60544f3bc82f0e1a54615c1767589094`
 - Verification head: `4eccb2a8212abf4897b3e550b5badf40efbcb826`
 - Status: `FIX_VERIFIED_ON_DEVELOPMENT_BRANCH_EXACT_HEAD`
@@ -9,7 +9,7 @@
 ## 1. Failure evidence and root cause
 
 The historical failures were tied to their own source revisions:
-- Validate Mawda run `46441011565` on `d2a3d42c680ca0065f4ef71eb1f3769f46983fa6`.
+- Validate X-MOOD PLATFORM run `46441011565` on `d2a3d42c680ca0065f4ef71eb1f3769f46983fa6`.
 - Economic phase verification run `46442680343` on `4b3d327ada1f4d65daedd436d0bc9afb63f16613`.
 
 Both failed in the Functions unit suite at `functions/test/client-callable-contract.test.js`. The test found legacy Flutter callables `getOwnerFeaturedAdFinancialEvents` and `saveFeaturedAdCampaign` in `lib/screens/owner_featured_ads_screen.dart`, while the backend no longer exposed those obsolete endpoints. The separate reward-policy assertion also targeted the retired featured-only form.
@@ -37,8 +37,8 @@ No obsolete backend callable was restored and no second advertising subsystem wa
 
 The fix is verified on development-branch head `4eccb2a8212abf4897b3e550b5badf40efbcb826`:
 
-- [Validate Mawda run 46455703327](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46455703327) — **success**.
-- [Economic phase verification run 46455703567](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46455703567) — **success**.
+- [Validate X-MOOD PLATFORM run 46455703327](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46455703327) — **success**.
+- [Economic phase verification run 46455703567](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46455703567) — **success**.
 
 The exact-head Validate run completed all five jobs successfully:
 - Cloud Functions compile and unit tests.

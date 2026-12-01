@@ -1,9 +1,9 @@
-# Mawdda Ubuntu Environment Inventory
+# X-MOOD PLATFORM Ubuntu Environment Inventory
 
 - Generated UTC: 20261124T195218Z
 - Account: productionhome2022-hash
-- Repository: productionhome2022-hash/mawda-platform
-- Target branch: codex/mawda-full-platform-implementation
+- Repository: productionhome2022-hash/x-mood-platform
+- Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 - Starting branch SHA: 925fd3606ff9534c7a580fecdd6cacdbf5dfbf73
 - Scope: environment inventory; no software changes.
 
@@ -987,9 +987,9 @@ wheel              0.46.3
 ## 9. Local Git repositories
 ```
 /root/flutter/.git
-/root/mawda-platform/.git
-/root/mawda-delete-18-20261123T174507Z/repository/.git
-/root/mawda-delete-two-20261123T191956Z/repository/.git
+/root/x-mood-platform/.git
+/root/X-MOOD PLATFORM-delete-18-20261123T174507Z/repository/.git
+/root/X-MOOD PLATFORM-delete-two-20261123T191956Z/repository/.git
 ```
 
 ## 10. Local repository status

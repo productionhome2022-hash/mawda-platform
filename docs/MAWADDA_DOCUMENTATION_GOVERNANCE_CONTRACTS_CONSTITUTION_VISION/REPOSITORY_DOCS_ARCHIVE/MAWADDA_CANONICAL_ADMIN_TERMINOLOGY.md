@@ -1,4 +1,4 @@
-# Mawdda Platform 2026 — Canonical Administrative Terminology
+# X-MOOD PLATFORM 2026 — Canonical Administrative Terminology
 
 **Status:** Approved naming standard. This document governs display terminology; it does not itself grant permissions or authorize a role migration.
 

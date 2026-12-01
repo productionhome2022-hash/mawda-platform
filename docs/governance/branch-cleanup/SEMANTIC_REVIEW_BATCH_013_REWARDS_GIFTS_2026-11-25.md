@@ -1,6 +1,6 @@
 # Semantic review batch 013 — store-gifting and timed-ad reward candidates 157–168
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Source branch: codex/economic-phase1-closeout-2026-11-18
 Scope: unique UNMATCHED candidates 157–168 (12 commits).

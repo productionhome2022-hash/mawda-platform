@@ -124,7 +124,7 @@ export function serializeOwnerAuditArchive(
     throw new Error("INVALID_AUDIT_ARCHIVE_PAYLOAD_RANGE");
   }
   const header = {
-    recordType: "mawdda-owner-audit-archive",
+    recordType: "X-MOOD PLATFORM-owner-audit-archive",
     archiveVersion: 1,
     chainId: "owner-review-v1",
     ...metadata,
@@ -205,7 +205,7 @@ export function serializeAuditCollectionArchive(
     throw new Error("INVALID_AUDIT_COLLECTION_ARCHIVE_PAYLOAD");
   }
   const header = {
-    recordType: "mawdda-audit-collection-archive",
+    recordType: "X-MOOD PLATFORM-audit-collection-archive",
     archiveVersion: 1,
     collectionName,
     ...metadata,

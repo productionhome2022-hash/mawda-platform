@@ -1,7 +1,7 @@
 # Semantic review batch 009 — BetaCoins UI and purchase security candidates 109–120
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Target HEAD at report creation: 1728da328f99d8d0000decda134425efb3b91ef4
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 109–120, continuing sequentially.

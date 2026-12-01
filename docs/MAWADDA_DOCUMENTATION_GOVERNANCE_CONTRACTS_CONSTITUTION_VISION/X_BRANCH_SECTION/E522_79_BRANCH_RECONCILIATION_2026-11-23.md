@@ -1,6 +1,6 @@
 # E522 — 79 X Branch Reconciliation and Repository Cleanup Audit
 Date: 2026-11-23
-Target branch: `codex/mawda-recovery-integration-2026-11-21`
+Target branch: `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`
 Target HEAD at audit start: `b8b167fe1cfd0c38e63901f02c17fa87487b750a`
 X archive branch: `archive/X-frozen-branches-2026-11-23`
 X archive commit: `e2883ca4d73285ccc7428a57e4624f923c637865`
@@ -22,30 +22,30 @@ These compare results were `ahead_by=0`; their refs are historical/redundant rel
 2. `codex/biometric-final-policy-drift-closure-2026-11-20`
 3. `codex/biometric-manual-review-gate-2026-11-20`
 4. `codex/biometric-video-duration-validation-2026-11-20`
-5. `codex/mawdda-audit-archive-full`
-6. `codex/mawdda-deep-audit-profile-store`
-7. `codex/mawdda-mfa-signin`
-8. `codex/mawdda-native-platform-scaffold`
-9. `codex/mawdda-phase1-unified-2026-11-19`
-10. `codex/mawdda-pr3-port`
-11. `codex/mawdda-premium-features`
-12. `codex/mawdda-safety-ui`
+5. `codex/X-MOOD PLATFORM-audit-archive-full`
+6. `codex/X-MOOD PLATFORM-deep-audit-profile-store`
+7. `codex/X-MOOD PLATFORM-mfa-signin`
+8. `codex/X-MOOD PLATFORM-native-platform-scaffold`
+9. `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19`
+10. `codex/X-MOOD PLATFORM-pr3-port`
+11. `codex/X-MOOD PLATFORM-premium-features`
+12. `codex/X-MOOD PLATFORM-safety-ui`
 13. `codex/phase1-integration-batch-01-inventory-2026-11-19`
 14. `codex/phase1-advertising-callable-auth-2026-11-20`
-15. `codex/mawdda-unified-final-v2`
-16. `codex/mawdda-unified-final-v3`
+15. `codex/X-MOOD PLATFORM-unified-final-v2`
+16. `codex/X-MOOD PLATFORM-unified-final-v3`
 17. `codex/production-readiness-tests`
 
 ## Divergent branches requiring exact review
 
 The remaining 62 branches have branch-only commits. High-priority candidates surfaced by compare include:
 
-- Economy and wallet: `codex/economy-recovery-2026-11-18`, `codex/economic-phase-completion-2026-11-18`, `codex/economic-phase1-closeout-2026-11-18`, `codex/economy-official-port-2026-11-18`, `codex/mawdda-economy-selective-port-2026-11-19`.
-- Governance and constitution: `codex/mawda-unified-constitution-vision-2026-11-19`, `codex/structural-governance-biometric-roles-2026-11-19`, `codex/governance-biometric-integration-2026-11-19`, `codex/mawdda-deep-governance-audit-2026-11-19`.
-- Biometric and identity: `codex/biometric-server-lifecycle-2026-11-20`, `codex/mawdda-biometric-proof-gate-2026-11-20`, `codex/mawdda-super-owner-biometric-state-machine-2026-11-20`.
+- Economy and wallet: `codex/economy-recovery-2026-11-18`, `codex/economic-phase-completion-2026-11-18`, `codex/economic-phase1-closeout-2026-11-18`, `codex/economy-official-port-2026-11-18`, `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19`.
+- Governance and constitution: `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`, `codex/structural-governance-biometric-roles-2026-11-19`, `codex/governance-biometric-integration-2026-11-19`, `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`.
+- Biometric and identity: `codex/biometric-server-lifecycle-2026-11-20`, `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20`, `codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20`.
 - Advertising: `codex/featured-ads-secure-lifecycle-20261118`, `codex/featured-ads-serving-foundation`, `codex/phase1-featured-ad-geography-all-arab-2026-11-20`.
-- Calls, rooms, media and retention: `codex/mawdda-room-audio-duration-enforcement`, `codex/mawdda-group-call-capacity-2026-11-20`, `codex/phase1-rented-room-call-gate-2026-11-20`, `codex/phase1-media-hold-delete-race-2026-11-20`, `codex/phase1-media-direct-delivery-denials-2026-11-20`.
-- Test infrastructure: `codex/mawdda-test-account-system`.
+- Calls, rooms, media and retention: `codex/X-MOOD PLATFORM-room-audio-duration-enforcement`, `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20`, `codex/phase1-rented-room-call-gate-2026-11-20`, `codex/phase1-media-hold-delete-race-2026-11-20`, `codex/phase1-media-direct-delivery-denials-2026-11-20`.
+- Test infrastructure: `codex/X-MOOD PLATFORM-test-account-system`.
 
 The full 79-name source list and immutable tip SHAs are in `X_FROZEN_BRANCH_ARCHIVE_MANIFEST_2026-11-23.md`.
 
@@ -57,9 +57,9 @@ The current E522 `functions/src/featured-advertising.ts` deliberately does not a
 
 ## Repository and archive inventory
 
-The installed GitHub connection search returned these two Mawdda repositories:
-- `productionhome2022-hash/mawda-platform` (default branch `main`)
-- `productionhome2022-hash/mawdda-5000-simulation-lab` (default branch `main`)
+The installed GitHub connection search returned these two X-MOOD PLATFORM repositories:
+- `productionhome2022-hash/x-mood-platform` (default branch `main`)
+- `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` (default branch `main`)
 
 The platform repository has the two historical archive refs:
 - `archive/development-pre-unification-2026-11-15` at `f068a8b2e3ad91551c2b27c9f554de04bbfc609e`
@@ -97,7 +97,7 @@ This report records the exact compare coverage and the first semantic conflict f
 
 ### Audio duration and media limits
 
-Compared `codex/mawdda-room-audio-duration-enforcement` with E522 for:
+Compared `codex/X-MOOD PLATFORM-room-audio-duration-enforcement` with E522 for:
 - `scanner/processors.js`
 - `functions/src/media.ts`
 - `functions/src/media-scanner.ts`

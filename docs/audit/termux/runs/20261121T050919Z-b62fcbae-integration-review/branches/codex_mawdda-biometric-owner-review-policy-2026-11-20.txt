@@ -1,5 +1,5 @@
-BRANCH: codex/mawdda-biometric-owner-review-policy-2026-11-20
-REF: refs/remotes/origin/codex/mawdda-biometric-owner-review-policy-2026-11-20
+BRANCH: codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20
+REF: refs/remotes/origin/codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20
 SHA: 693dc110a931107f2fcc1f829e08974932ab65db
 
 MERGE BASE: 0486afaad1414311c9c9daf136e3ec6ed46b592d

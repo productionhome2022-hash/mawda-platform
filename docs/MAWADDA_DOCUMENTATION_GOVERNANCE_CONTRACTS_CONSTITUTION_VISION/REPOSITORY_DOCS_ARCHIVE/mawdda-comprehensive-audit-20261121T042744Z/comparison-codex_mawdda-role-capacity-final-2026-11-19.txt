@@ -1,11 +1,11 @@
-Compared branch: codex/mawdda-role-capacity-final-2026-11-19
-Target branch: codex/mawda-full-platform-implementation
+Compared branch: codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 === COMMIT RELATIONSHIP ===
 395	40
 
 === CHANGE SUMMARY ===
- .github/workflows/mawdda-domain-regression.yml     |   4 +
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |   4 +
  .github/workflows/validate.yml                     |   2 +
  docs/IMPLEMENTATION_TRACEABILITY.md                |  27 ++++-
  .../MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md |  20 ++++
@@ -24,7 +24,7 @@ Target branch: codex/mawda-full-platform-implementation
  16 files changed, 462 insertions(+), 21 deletions(-)
 
 === CHANGED PATHS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md

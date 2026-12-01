@@ -1,7 +1,7 @@
-# Mawadda Brand & Product Experience Specification
+# X-MOOD PLATFORM Brand & Product Experience Specification
 
 Status: Approved direction / implementation roadmap (2026-11-12)
-Branch: codex/mawda-full-platform-implementation
+Branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 This document records the owner's approved brand and experience direction. It is a product specification, not a claim that every visual asset or feature is already implemented, tested, or production-ready.
 
@@ -9,14 +9,14 @@ Read this alongside the [Comprehensive Product Vision](MAWADDA_COMPREHENSIVE_PRO
 
 ## 1. Brand name and messaging
 
-- Arabic brand: مودة
-- Preferred Latin brand spelling: MAWADDA
+- Arabic brand: X-MOOD PLATFORM
+- Preferred Latin brand spelling: X-MOOD PLATFORM
 - Primary tagline: حين تلتقي القلوب… تبدأ الحكايات.
 - English tagline: Where Hearts Find Their Story.
-- Supporting line: مودة… عالم يجمع القلوب ويصنع الحكايات.
+- Supporting line: X-MOOD PLATFORM… عالم يجمع القلوب ويصنع الحكايات.
 - Brand promise: a welcoming global social community for friendship, meaningful connection, serious relationship intentions, and shared interests.
 
-Use MAWADDA consistently in Latin wordmarks, app-store metadata, and brand assets. Keep the Arabic name مودة as the primary Arabic identity. Before public launch, perform trademark, domain, app-store, and social-handle clearance in target markets.
+Use X-MOOD PLATFORM consistently in Latin wordmarks, app-store metadata, and brand assets. Keep the Arabic name X-MOOD PLATFORM as the primary Arabic identity. Before public launch, perform trademark, domain, app-store, and social-handle clearance in target markets.
 
 ## 2. Approved color system
 
@@ -65,26 +65,26 @@ Preferred creative direction:
 
 Required logo lockups:
 1. Symbol-only app icon.
-2. Symbol + MAWADDA Latin wordmark.
-3. Symbol + مودة Arabic wordmark.
+2. Symbol + X-MOOD PLATFORM Latin wordmark.
+3. Symbol + X-MOOD PLATFORM Arabic wordmark.
 
 Prepare flat/simplified vector variants for small sizes and accessibility, alongside the premium dimensional hero rendering. Do not rely on a raster 3D render as the only production logo.
 
-Suggested intro animation: two luminous paths approach, flow around one another and form the sculptural heart; a subtle double pulse illuminates the symbol; then the MAWADDA wordmark and Arabic tagline appear. Include skip, reduced-motion, and low-power behavior. Keep the intro brief and never block access to the app.
+Suggested intro animation: two luminous paths approach, flow around one another and form the sculptural heart; a subtle double pulse illuminates the symbol; then the X-MOOD PLATFORM wordmark and Arabic tagline appear. Include skip, reduced-motion, and low-power behavior. Keep the intro brief and never block access to the app.
 
 ## 6. Brand copy
 
 Primary:
-"مودة | MAWADDA — حين تلتقي القلوب… تبدأ الحكايات."
+"X-MOOD PLATFORM | X-MOOD PLATFORM — حين تلتقي القلوب… تبدأ الحكايات."
 
 Short bio:
 "ليست مجرد منصة… إنها عالم من اللقاءات والمشاعر والصداقات والحكايات الجميلة. اكتشف أشخاصاً يشاركونك اهتماماتك، عبّر عن نفسك، وانضم إلى مجتمع يصنع للتواصل معنى جديداً."
 
 Official description:
-"مرحباً بك في مودة MAWADDA، عالم اجتماعي صُمّم ليكون أكثر من مجرد مكان للتواصل. هنا تبدأ الحكايات بلقاء، وتنمو بالاهتمامات المشتركة، وتزدهر بالصداقة والمودة والتعارف الهادف. اكتشف أشخاصاً من ثقافات مختلفة، أنشئ ملفك الشخصي بأسلوبك الخاص، شارك لحظاتك وصورك وقصصك، وانضم إلى مجتمعات وغرف تجمع أصحاب الاهتمامات المتشابهة. استمتع بالمحادثات والتفاعل والفعاليات والهدايا والمكافآت، واكتشف عالماً من المزايا والتجارب التي تمنح حضورك طابعاً فريداً."
+"مرحباً بك في X-MOOD PLATFORM X-MOOD PLATFORM، عالم اجتماعي صُمّم ليكون أكثر من مجرد مكان للتواصل. هنا تبدأ الحكايات بلقاء، وتنمو بالاهتمامات المشتركة، وتزدهر بالصداقة وX-MOOD PLATFORM والتعارف الهادف. اكتشف أشخاصاً من ثقافات مختلفة، أنشئ ملفك الشخصي بأسلوبك الخاص، شارك لحظاتك وصورك وقصصك، وانضم إلى مجتمعات وغرف تجمع أصحاب الاهتمامات المتشابهة. استمتع بالمحادثات والتفاعل والفعاليات والهدايا والمكافآت، واكتشف عالماً من المزايا والتجارب التي تمنح حضورك طابعاً فريداً."
 
 English:
-"MAWADDA — Where Hearts Find Their Story."
+"X-MOOD PLATFORM — Where Hearts Find Their Story."
 
 ## 7. Personalization and audience inclusivity
 
@@ -132,7 +132,7 @@ These are approved product directions and staged roadmap items. They must not be
 
 ## 11. Cross-platform support and adaptive experience (owner-approved requirement)
 
-MAWADDA is intended for phones, tablets, desktop computers and modern web browsers across supported operating systems. This is a release requirement, not a promise that every target is already built or verified.
+X-MOOD PLATFORM is intended for phones, tablets, desktop computers and modern web browsers across supported operating systems. This is a release requirement, not a promise that every target is already built or verified.
 
 Target matrix:
 - Android phones and tablets.
@@ -237,7 +237,7 @@ Extend the Brand & Platform Content section so the platform owner can manage the
 - Separate desktop, tablet and phone crops/variants where needed; portrait and landscape previews; focal-point positioning and safe-area checks.
 - Optional localized or campaign-specific variants only through an explicit, versioned configuration model with clear fallback behavior.
 - Image format/type, file-signature, dimension, aspect-ratio and file-size validation; optimized responsive derivatives, caching and CDN delivery where supported; reject executable or malformed files and strip unsafe metadata where feasible.
-- Accessibility and readability controls: preview text and controls over the image, configurable approved overlay/contrast treatment, and reduced-motion behavior. **The fallback background used whenever a remotely managed background fails to load must be the exact approved launch background shipped with the initial release of the Mawadda platform/app.** Keep this launch background bundled locally in the app/web assets so it remains available offline and during network or CDN failures. It is the stable default fallback across supported devices until the owner explicitly publishes a replacement fallback through the same reviewed and versioned background-management workflow. A failed or invalid remote asset must never leave a blank surface or silently substitute an unrelated image.
+- Accessibility and readability controls: preview text and controls over the image, configurable approved overlay/contrast treatment, and reduced-motion behavior. **The fallback background used whenever a remotely managed background fails to load must be the exact approved launch background shipped with the initial release of the X-MOOD PLATFORM/app.** Keep this launch background bundled locally in the app/web assets so it remains available offline and during network or CDN failures. It is the stable default fallback across supported devices until the owner explicitly publishes a replacement fallback through the same reviewed and versioned background-management workflow. A failed or invalid remote asset must never leave a blank surface or silently substitute an unrelated image.
 - Draft/preview/publish/rollback workflow consistent with section 17.3. Publication is atomic; each change records owner UID, timestamp, placement, asset/version identifiers, reason and prior/new configuration in the immutable audit trail.
 - Server-verified platformOwner authorization, recent/step-up MFA for publication, restricted Storage paths and public read access only to currently published sanitized assets/configuration. Draft assets and unpublished variants remain owner-only.
 - No arbitrary remote image URLs or client-side Storage/Firestore writes to publish backgrounds. Use a trusted upload and validation pipeline.
@@ -246,7 +246,7 @@ This requirement covers shared platform/app surfaces only. Existing special-purp
 
 ## 18. Production Home Company identity within Media Workspace and ad viewing (owner-approved requirement, 19 November 2026)
 
-**Decision scope:** The owner explicitly requires the *Production Home Company corporate logo* (not the MAWADDA platform logo) to be part of the visual identity treatment for both the member-facing Media Workspace and the ad-viewing experience.
+**Decision scope:** The owner explicitly requires the *Production Home Company corporate logo* (not the X-MOOD PLATFORM logo) to be part of the visual identity treatment for both the member-facing Media Workspace and the ad-viewing experience.
 
 ### Media Workspace
 - Use the official Production Home Company logo as a deliberate, integrated background/visual identity element when a member opens Media Workspace.
@@ -258,11 +258,11 @@ This requirement covers shared platform/app surfaces only. Existing special-purp
 - Give the section's button types, controls and icons a coordinated visual treatment derived from the corporate identity, while keeping the advertisement itself, playback controls, disclosures, reward conditions and member actions clear and unobstructed.
 
 ### Asset and brand-separation safeguards
-- The corporate logo is distinct from the MAWADDA product/platform logo. Do not substitute one for the other or treat any proposed MAWADDA logo as finally approved by this decision.
+- The corporate logo is distinct from the X-MOOD PLATFORM product/platform logo. Do not substitute one for the other or treat any proposed X-MOOD PLATFORM logo as finally approved by this decision.
 - Use only the verified official Production Home Company logo asset supplied/identified by the owner. Do not redraw, approximate, generate, recolor or fabricate a corporate logo. Until the exact asset is verified in the repository/assets, document the requirement and reserve the integration point; do not claim the logo asset has been installed.
-- Do not infer or invent corporate brand colors, typography or logo-clear-space rules from the MAWADDA palette. Derive the detailed treatment from the verified company brand asset/guidelines when available.
+- Do not infer or invent corporate brand colors, typography or logo-clear-space rules from the X-MOOD PLATFORM palette. Derive the detailed treatment from the verified company brand asset/guidelines when available.
 - Preserve responsive performance, low-end Android support, reduced-motion behavior, Arabic RTL/localization, accessibility contrast and touch-target requirements.
-- This section-specific corporate identity decision does not authorize a redesign of the overall MAWADDA app, its global backgrounds, general color system, buttons or logo. Those remain subject to the owner's separately scheduled visual-design phase and approval.
+- This section-specific corporate identity decision does not authorize a redesign of the overall X-MOOD PLATFORM app, its global backgrounds, general color system, buttons or logo. Those remain subject to the owner's separately scheduled visual-design phase and approval.
 
 **Status:** Owner-approved design requirement; official company logo asset verification, visual implementation, responsive/accessibility review and UI tests remain open. This entry records the requirement only and is not evidence that the visual changes are implemented or tested.
 

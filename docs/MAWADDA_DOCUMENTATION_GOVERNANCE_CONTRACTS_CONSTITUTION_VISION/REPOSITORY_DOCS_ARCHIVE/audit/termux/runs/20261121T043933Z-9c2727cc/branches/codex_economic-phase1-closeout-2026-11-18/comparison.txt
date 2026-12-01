@@ -1,6 +1,6 @@
 Branch: codex/economic-phase1-closeout-2026-11-18
 Branch SHA: 10564784494310761bb4249d703d646020209e35
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -86,7 +86,7 @@ M	lib/screens/wallet_screen.dart
 docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md:3: trailing whitespace.
 +الحالة: **تدقيق مصدر موثق؛ إصلاح اختباري محدود؛ التنفيذ الوظيفي غير مكتمل**  
 docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md:4: trailing whitespace.
-+المستودع: `productionhome2022-hash/mawda-platform`  
++المستودع: `productionhome2022-hash/x-mood-platform`  
 docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md:5: trailing whitespace.
 +فرع العمل: `codex/economic-phase1-closeout-2026-11-18`  
 docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md:6: trailing whitespace.

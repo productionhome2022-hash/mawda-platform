@@ -1,6 +1,6 @@
 # Semantic review batch 005 — biometric, governance and call candidates 61–72
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Pinned target HEAD before report: 0b4ce216623ea35e2248b4d7dcd7d3ae662b4426
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 61–72 (12 commits), spanning biometric policy/evidence, canonical roles and call reservation/economy documentation.

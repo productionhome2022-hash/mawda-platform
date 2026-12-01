@@ -350,7 +350,7 @@ class _RoomModerationScreenState extends State<RoomModerationScreen> {
                 final isOwner = role == 'owner';
                 return Card(
                   child: ListTile(
-                    title: Text(member['displayName'] as String? ?? 'عضو مودة'),
+                    title: Text(member['displayName'] as String? ?? 'عضو X-MOOD PLATFORM'),
                     subtitle: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [

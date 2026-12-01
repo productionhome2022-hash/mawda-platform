@@ -1,7 +1,7 @@
 # Phase 1 — Integration inventory and conflict map
 
 **Audit date:** 2026-11-19  
-**Baseline branch:** `codex/mawda-full-platform-implementation`  
+**Baseline branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 **Baseline SHA:** `946ead61208f5007299802c5293f31c329b7c2d2`  
 **Scope:** read-only inventory and integration sequencing. This document does not merge source branches, activate production resources, or certify feature completion.
 
@@ -9,8 +9,8 @@
 
 | PR | Head branch | Base branch | Current state at audit | Scope |
 |---|---|---|---|---|
-| #35 | `codex/mawdda-retention-approval-ci-repair-2026-11-19` | official development | open draft; mergeable=false; dirty | retention 30-day confirmation, workflow triggers, store catalog versioning and regression fixtures |
-| #38 | `codex/mawdda-role-capacity-final-2026-11-19` | PR #35 head branch | open draft; mergeable=true; clean against its immediate base | specialized five-seat role capacity, role identity validation and integration coverage |
+| #35 | `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` | official development | open draft; mergeable=false; dirty | retention 30-day confirmation, workflow triggers, store catalog versioning and regression fixtures |
+| #38 | `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | PR #35 head branch | open draft; mergeable=true; clean against its immediate base | specialized five-seat role capacity, role identity validation and integration coverage |
 | #39 | `codex/economic-phase-controlled-integration-2026-11-19` | official development | open draft; mergeable=false; dirty | economic phase execution plan, legal governance audit, decision and traceability documentation |
 | #31 | `codex/economic-phase-completion-2026-11-18` | official development | open draft | broad economic engine and UI integration proposal |
 | #30 | `codex/economy-official-port-2026-11-18` | official development | open draft | manual coin purchase and wallet replay hardening |
@@ -24,7 +24,7 @@ PR metadata and changed-file lists were read from GitHub API during this audit. 
 ### PR #35 ↔ PR #38
 
 Both modify:
-- `.github/workflows/mawdda-domain-regression.yml`
+- `.github/workflows/X-MOOD PLATFORM-domain-regression.yml`
 - `.github/workflows/validate.yml`
 - `docs/IMPLEMENTATION_TRACEABILITY.md`
 - `docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`
@@ -63,8 +63,8 @@ PR #33 additionally changes `functions/src/index.ts`, `firestore.rules`, `storag
 ## Workflow evidence at baseline
 
 For baseline SHA `946ead61208f5007299802c5293f31c329b7c2d2`, the latest observed runs were:
-- Validate Mawda: run 44536273825 — completed successfully.
-- Mawdda domain regression: run 44536273794 — completed successfully.
+- Validate X-MOOD PLATFORM: run 44536273825 — completed successfully.
+- X-MOOD PLATFORM domain regression: run 44536273794 — completed successfully.
 - PR #2 validation: run 44536277144 — completed successfully.
 
 The Validate run's three reported jobs passed: ClamAV scanner gateway tests/image build; Flutter analysis, tests and web build; Cloud Functions compile and unit tests.
@@ -155,7 +155,7 @@ These are path intersections only, not proof of duplicate content or semantic eq
 
 The workflow YAML was fetched from the exact #35 and #38 heads.
 
-- Both `validate.yml` and `mawdda-domain-regression.yml` use **push** branch filters plus `workflow_dispatch`; they do not declare a `pull_request` trigger.
+- Both `validate.yml` and `X-MOOD PLATFORM-domain-regression.yml` use **push** branch filters plus `workflow_dispatch`; they do not declare a `pull_request` trigger.
 - The #35 workflow revision includes push filters for the official development branch, the governance branch (#33), and the retention branch (#35).
 - The #38 workflow revision additionally includes the role-capacity branch (#38).
 - The inspected revisions do not include branch filters for #30, #31, #39 or #40. Therefore those branch pushes are not covered by these two workflow definitions as inspected.

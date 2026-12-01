@@ -1,22 +1,22 @@
-diff --git a/.github/workflows/mawdda-domain-regression.yml b/.github/workflows/mawdda-domain-regression.yml
+diff --git a/.github/workflows/X-MOOD PLATFORM-domain-regression.yml b/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 index 643b25f5..858b55c8 100644
---- a/.github/workflows/mawdda-domain-regression.yml
-+++ b/.github/workflows/mawdda-domain-regression.yml
+--- a/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
++++ b/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 @@ -1,66 +1,69 @@
- name: Mawdda domain regression
+ name: X-MOOD PLATFORM domain regression
  
  on:
    push:
      branches:
-       - codex/mawda-full-platform-implementation
+       - codex/X-MOOD PLATFORM-full-platform-implementation
        - codex/governance-biometric-integration-2026-11-19
-+      - codex/mawdda-economy-selective-port-2026-11-19
++      - codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19
  
  permissions:
    contents: read
  
  concurrency:
-   group: mawdda-domain-regression-${{ github.ref_name }}
+   group: X-MOOD PLATFORM-domain-regression-${{ github.ref_name }}
    cancel-in-progress: true
  
  jobs:
@@ -77,7 +77,7 @@ index 5b1ebc0a..d56006cb 100644
 --- a/.github/workflows/validate.yml
 +++ b/.github/workflows/validate.yml
 @@ -1,90 +1,91 @@
- name: Validate Mawda
+ name: Validate X-MOOD PLATFORM
  
  on:
    # This workflow is new on the development branch and is not yet present on
@@ -85,14 +85,14 @@ index 5b1ebc0a..d56006cb 100644
    # every development-branch push directly; keep manual dispatch available.
    push:
      branches:
-       - codex/mawda-full-platform-implementation
+       - codex/X-MOOD PLATFORM-full-platform-implementation
        - codex/governance-biometric-integration-2026-11-19
-+      - codex/mawdda-economy-selective-port-2026-11-19
++      - codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19
    workflow_dispatch:
  
  concurrency:
    # Keep only the newest validation for the development branch.
-   group: mawda-validation-${{ github.ref_name }}
+   group: X-MOOD PLATFORM-validation-${{ github.ref_name }}
    cancel-in-progress: true
  
  permissions:
@@ -116,7 +116,7 @@ index 5b1ebc0a..d56006cb 100644
        - name: Upload resolved dependency lockfile for review
          uses: actions/upload-artifact@v7.0.2
          with:
-           name: mawda-pubspec-lock-${{ github.sha }}
+           name: X-MOOD PLATFORM-pubspec-lock-${{ github.sha }}
            path: pubspec.lock
            if-no-files-found: error
            retention-days: 7
@@ -135,13 +135,13 @@ index 5b1ebc0a..d56006cb 100644
            node <<'NODE'
            const fs = require('node:fs');
            const manifest = JSON.parse(fs.readFileSync('web/manifest.json', 'utf8'));
-           if (manifest.name !== 'Mawdda Platform 2026' || manifest.display !== 'standalone' || !manifest.icons?.length) {
+           if (manifest.name !== 'X-MOOD PLATFORM 2026' || manifest.display !== 'standalone' || !manifest.icons?.length) {
              throw new Error('PWA manifest identity, standalone display, or icons are invalid');
            }
            for (const file of [
-             'web/mawdda-app-icon.svg',
-             'web/icons/mawdda-192.svg',
-             'web/icons/mawdda-512.svg',
+             'web/X-MOOD PLATFORM-app-icon.svg',
+             'web/icons/X-MOOD PLATFORM-192.svg',
+             'web/icons/X-MOOD PLATFORM-512.svg',
              'web/install-prompt.js',
              'web/firebase-messaging-sw.js',
            ]) {
@@ -164,7 +164,7 @@ index 5b1ebc0a..d56006cb 100644
          if: ${{ always() && steps.build_web.outcome == 'success' }}
          uses: actions/upload-artifact@v7.0.2
          with:
-           name: mawda-web-build-${{ github.sha }}
+           name: X-MOOD PLATFORM-web-build-${{ github.sha }}
            path: build/web/
            if-no-files-found: error
            retention-days: 7
@@ -178,8 +178,8 @@ index 00000000..22642793
 +
 +Date: 2026-11-19
 +Purpose: trigger the branch-scoped GitHub Actions push workflows on the selective store-gifting PR head.
-+Target branch: codex/mawdda-economy-selective-port-2026-11-19
-+Expected workflows: Validate Mawda; Mawdda domain regression.
++Target branch: codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19
++Expected workflows: Validate X-MOOD PLATFORM; X-MOOD PLATFORM domain regression.
 +This marker is not a test result or acceptance record. Record actual workflow run IDs, tested SHA, job outcomes, and remediation separately.
 diff --git a/functions/package.json b/functions/package.json
 index 2ec84bf9..91ab6c14 100644
@@ -187,7 +187,7 @@ index 2ec84bf9..91ab6c14 100644
 +++ b/functions/package.json
 @@ -1,55 +1,56 @@
  {
-   "name": "mawda-platform-functions",
+   "name": "x-mood-platform-functions",
    "private": true,
    "main": "lib/index.js",
    "engines": {
@@ -198,39 +198,39 @@ index 2ec84bf9..91ab6c14 100644
      "build:watch": "tsc --watch",
      "test": "npm run build && node --check scripts/bootstrap-owner.cjs && node --check scripts/test-signed-urls-http.cjs && node --check scripts/test-retention-storage.cjs && node --test test/*.test.js",
      "bootstrap:owner": "node scripts/bootstrap-owner.cjs",
-     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-rules \"node --test test/rules/*.test.js\"",
-     "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-media \"node --test test/integration/media-callables.integration.test.js\"",
+     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-rules \"node --test test/rules/*.test.js\"",
+     "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-media \"node --test test/integration/media-callables.integration.test.js\"",
      "test:media-signed-urls-http": "npm run build && node scripts/test-signed-urls-http.cjs",
      "test:signed-urls-http": "node scripts/test-signed-urls-http.cjs",
-     "test:retention-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-retention \"node --test test/integration/chat-retention.integration.test.js\"",
-     "test:message-deletion-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-message-deletion \"node --test test/integration/direct-message-deletion.integration.test.js\"",
+     "test:retention-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-retention \"node --test test/integration/chat-retention.integration.test.js\"",
+     "test:message-deletion-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-message-deletion \"node --test test/integration/direct-message-deletion.integration.test.js\"",
      "test:retention-gcs": "npm run build && node scripts/test-retention-storage.cjs",
-     "test:owner-audit-export-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-owner-audit \"node --test test/integration/owner-audit-export.integration.test.js\"",
-     "test:media-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-legal-hold \"node --test test/integration/media-legal-hold.integration.test.js\"",
+     "test:owner-audit-export-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-audit \"node --test test/integration/owner-audit-export.integration.test.js\"",
+     "test:media-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-legal-hold \"node --test test/integration/media-legal-hold.integration.test.js\"",
      "test:media-scanner-live-e2e": "npm run build && node scripts/test-live-media-scanner-e2e.cjs",
-     "test:profile-media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-profile-media \"node --test test/integration/member-profile-media.integration.test.js\"",
-     "test:message-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-message-hold \"node --test test/integration/message-legal-hold.integration.test.js\"",
-     "test:wallet-store-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-wallet-store \"node --test test/integration/wallet-store.integration.test.js\"",
-     "test:guest-privacy-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-guest-privacy \"node --test test/integration/guest-privacy.integration.test.js\"",
-     "test:safety-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-safety \"node --test test/integration/safety-cases.integration.test.js\"",
-     "test:push-token-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-push-tokens \"node --test test/integration/push-token.integration.test.js\"",
-     "test:room-rental-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-rental \"node --test test/integration/room-rental.integration.test.js\"",
-     "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
-     "test:email-renewal-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-email-renewal \"node --test test/integration/email-verification-renewal.integration.test.js\"",
-     "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
-     "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-events \"node --test test/integration/room-events.integration.test.js\"",
+     "test:profile-media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-profile-media \"node --test test/integration/member-profile-media.integration.test.js\"",
+     "test:message-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-message-hold \"node --test test/integration/message-legal-hold.integration.test.js\"",
+     "test:wallet-store-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-wallet-store \"node --test test/integration/wallet-store.integration.test.js\"",
+     "test:guest-privacy-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-guest-privacy \"node --test test/integration/guest-privacy.integration.test.js\"",
+     "test:safety-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-safety \"node --test test/integration/safety-cases.integration.test.js\"",
+     "test:push-token-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-push-tokens \"node --test test/integration/push-token.integration.test.js\"",
+     "test:room-rental-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-rental \"node --test test/integration/room-rental.integration.test.js\"",
+     "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
+     "test:email-renewal-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-email-renewal \"node --test test/integration/email-verification-renewal.integration.test.js\"",
+     "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
+     "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-events \"node --test test/integration/room-events.integration.test.js\"",
      "test:emulator-backup-restore": "node scripts/test-emulator-backup-restore.cjs",
-     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-guest-session \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
-     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-personas \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
-     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=mawdda-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-persona-load 'MAWDDA_LOAD_FIXTURE=mawdda-load-artifacts/personas.json MAWDDA_LOAD_REPORT=mawdda-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
-     "test:engagement-rewards-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-engagement-rewards \"node --test test/integration/engagement-rewards.integration.test.js\"",
-     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
+     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-guest-session \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
+     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-personas \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
+     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=X-MOOD PLATFORM-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-load 'MAWDDA_LOAD_FIXTURE=X-MOOD PLATFORM-load-artifacts/personas.json MAWDDA_LOAD_REPORT=X-MOOD PLATFORM-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
+     "test:engagement-rewards-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-engagement-rewards \"node --test test/integration/engagement-rewards.integration.test.js\"",
+     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
      "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:media-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-entitlement-grants-integration && npm run test:wallet-store-integration && npm run test:featured-ad-finance-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:call-signaling-integration && npm run test:emulator-backup-restore && npm run test:push-token-integration && npm run test:biometric-integration && npm run test:engagement-rewards-integration && npm run test:email-renewal-integration && npm run test:safety-integration && npm run test:guest-privacy-integration && npm run test:guest-session-integration && npm run test:owner-audit-export-integration && npm run test:media-legal-hold-integration && npm run test:profile-media-integration && npm run test:premium-profile-integration && npm run test:message-legal-hold-integration",
-     "test:owner-entitlement-grants-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-owner-entitlement-grants \"node --test test/integration/owner-entitlement-grants.integration.test.js\"",
-     "test:call-signaling-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-calls \"node --test test/integration/call-signaling.integration.test.js\"",
--    "test:featured-ad-finance-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-featured-ad-finance \"node --test test/integration/featured-ad-finance.integration.test.js\""
-+    "test:featured-ad-finance-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-featured-ad-finance \"node --test test/integration/featured-ad-finance.integration.test.js\"",
-+    "test:store-gifting-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-store-gifting \"node --test test/integration/store-gifting.integration.test.js\""
+     "test:owner-entitlement-grants-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-entitlement-grants \"node --test test/integration/owner-entitlement-grants.integration.test.js\"",
+     "test:call-signaling-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-calls \"node --test test/integration/call-signaling.integration.test.js\"",
+-    "test:featured-ad-finance-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-featured-ad-finance \"node --test test/integration/featured-ad-finance.integration.test.js\""
++    "test:featured-ad-finance-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-featured-ad-finance \"node --test test/integration/featured-ad-finance.integration.test.js\"",
++    "test:store-gifting-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-store-gifting \"node --test test/integration/store-gifting.integration.test.js\""
    },
    "dependencies": {
      "firebase-admin": "^13.0.0",
@@ -341,7 +341,7 @@ index 0872a94f..0bf91be9 100644
        (room.data()?.ownerUid === uid && room.data()?.status === "frozen")))
      .map((room) => ({
        roomId: room.id,
-       name: room.data()?.name ?? "غرفة مودة",
+       name: room.data()?.name ?? "غرفة X-MOOD PLATFORM",
        kind: room.data()?.kind ?? "public",
        audience: room.data()?.audience ?? "unknown",
        memberCount: room.data()?.memberCount ?? 0,
@@ -376,7 +376,7 @@ index 0872a94f..0bf91be9 100644
        const data = room.data();
        return {
          roomId: room.id,
-         name: data.name ?? "غرفة مودة",
+         name: data.name ?? "غرفة X-MOOD PLATFORM",
          kind: "public",
          audience: data.audience ?? "unknown",
          memberCount: data.memberCount ?? 0,
@@ -452,7 +452,7 @@ index 0872a94f..0bf91be9 100644
 +  const recipientRef = db.collection("users").doc(recipientUid);
 +  const itemRef = db.collection("storeCatalog").doc(itemId);
 +  const giftId = createHash("sha256").update(
-+    `mawdda-store-gift-v1:${senderUid}:${requestId}`,
++    `X-MOOD PLATFORM-store-gift-v1:${senderUid}:${requestId}`,
 +  ).digest("hex");
 +  const giftRef = db.collection("storeGifts").doc(giftId);
 +  const ledgerRef = senderRef.collection("walletLedger").doc(`store_gift_${giftId}`);
@@ -1021,7 +1021,7 @@ index 00000000..baabcfb3
 +  const recipientRef = db.collection("users").doc(recipientUid);
 +  const entitlementRef = recipientRef.collection("entitlements").doc(itemId);
 +  const giftId = createHash("sha256").update(
-+    `mawdda-store-gift-v1:${senderUid}:${requestId}`,
++    `X-MOOD PLATFORM-store-gift-v1:${senderUid}:${requestId}`,
 +  ).digest("hex");
 +  const giftRef = db.collection("storeGifts").doc(giftId);
 +  const ledgerRef = senderRef.collection("walletLedger").doc(`store_gift_${giftId}`);
@@ -1182,7 +1182,7 @@ index 0838c057..b6dde4a0 100644
  
    Future<void> _purchase(Map<String, dynamic> item) async {
      final itemId = item['itemId'] as String?;
-     final name = item['name'] as String? ?? 'عنصر مودة';
+     final name = item['name'] as String? ?? 'عنصر X-MOOD PLATFORM';
      final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
      if (itemId == null || itemId.isEmpty || price <= 0 || _purchasingItemId != null) return;
      final category = item['category'] as String? ?? '';
@@ -1260,7 +1260,7 @@ index 0838c057..b6dde4a0 100644
 +
 +  Future<void> _gift(Map<String, dynamic> item) async {
 +    final itemId = item['itemId'] as String?;
-+    final name = item['name'] as String? ?? 'عنصر مودة';
++    final name = item['name'] as String? ?? 'عنصر X-MOOD PLATFORM';
 +    final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
 +    final catalogVersion = (item['version'] as num?)?.toInt() ?? 0;
 +    if (itemId == null || itemId.isEmpty || price <= 0 ||
@@ -1382,7 +1382,7 @@ index 0838c057..b6dde4a0 100644
    Widget build(BuildContext context) {
      return Scaffold(
        appBar: AppBar(
-         title: const Text('متجر مودة'),
+         title: const Text('متجر X-MOOD PLATFORM'),
          actions: [
            IconButton(
              tooltip: 'سجل الاستحقاقات المجانية',
@@ -1478,7 +1478,7 @@ index 0838c057..b6dde4a0 100644
                    ),
                  ),
                ...visibleItems.map((item) {
-                 final name = item['name'] as String? ?? 'عنصر من مودة';
+                 final name = item['name'] as String? ?? 'عنصر من X-MOOD PLATFORM';
                  final description = item['description'] as String? ?? '';
                  final category = item['category'] as String? ?? 'feature';
                  final price = (item['priceCoins'] as num?)?.toInt() ?? 0;

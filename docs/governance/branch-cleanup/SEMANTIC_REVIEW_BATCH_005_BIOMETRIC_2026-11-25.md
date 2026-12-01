@@ -1,6 +1,6 @@
 # Semantic review batch 005 — biometric media/scanner controls
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Scope: unique UNMATCHED candidates 25–36 (12 commits), previously left pending while batches 003 and 004 were reviewed.
 Full Platform biometric lifecycle SHA inspected: 9b78166147187ef6fa7357538a64703d88ac116d
 Full Platform media service SHA inspected: c2f6891afece8200e550e3eaa89ccf73452558c5

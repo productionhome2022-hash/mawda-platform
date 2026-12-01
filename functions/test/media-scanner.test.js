@@ -19,7 +19,7 @@ test("scanner verdict binds provider, object generation, hash and freshness", ()
   const payload = {
     mediaId: "123e4567-e89b-12d3-a456-426614174000",
     purpose: "room",
-    provider: "clamav-mawadda-gateway",
+    provider: "clamav-X-MOOD PLATFORM-gateway",
     verdict: "clean",
     objectGeneration: "123456",
     sha256: "a".repeat(64),
@@ -29,16 +29,16 @@ test("scanner verdict binds provider, object generation, hash and freshness", ()
     signatureDatabaseVersion: "28202",
     signatureDatabaseAgeMs: 60 * 60 * 1000,
   };
-  assert.equal(validateScannerVerdict(payload, "clamav-mawadda-gateway", now).verdict, "clean");
-  assert.equal(validateScannerVerdict({ ...payload, provider: "untrusted" }, "clamav-mawadda-gateway", now), null);
-  assert.equal(validateScannerVerdict({ ...payload, purpose: "untrusted" }, "clamav-mawadda-gateway", now), null);
-  assert.equal(validateScannerVerdict({ ...payload, objectGeneration: "latest" }, "clamav-mawadda-gateway", now), null);
-  assert.equal(validateScannerVerdict({ ...payload, scannedAtMs: now - 700000 }, "clamav-mawadda-gateway", now), null);
-  assert.equal(validateScannerVerdict({ ...payload, verdict: "approved" }, "clamav-mawadda-gateway", now), null);
-  assert.equal(validateScannerVerdict({ ...payload, scanEngine: "unknown" }, "clamav-mawadda-gateway", now), null);
-  assert.equal(validateScannerVerdict({ ...payload, engineVersion: "latest" }, "clamav-mawadda-gateway", now), null);
-  assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseVersion: "unknown" }, "clamav-mawadda-gateway", now), null);
-  assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseAgeMs: 37 * 60 * 60 * 1000 }, "clamav-mawadda-gateway", now), null);
+  assert.equal(validateScannerVerdict(payload, "clamav-X-MOOD PLATFORM-gateway", now).verdict, "clean");
+  assert.equal(validateScannerVerdict({ ...payload, provider: "untrusted" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+  assert.equal(validateScannerVerdict({ ...payload, purpose: "untrusted" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+  assert.equal(validateScannerVerdict({ ...payload, objectGeneration: "latest" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+  assert.equal(validateScannerVerdict({ ...payload, scannedAtMs: now - 700000 }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+  assert.equal(validateScannerVerdict({ ...payload, verdict: "approved" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+  assert.equal(validateScannerVerdict({ ...payload, scanEngine: "unknown" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+  assert.equal(validateScannerVerdict({ ...payload, engineVersion: "latest" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+  assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseVersion: "unknown" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+  assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseAgeMs: 37 * 60 * 60 * 1000 }, "clamav-X-MOOD PLATFORM-gateway", now), null);
 });
 
 
@@ -47,7 +47,7 @@ test("scanner verdict accepts a fully bound safe WebP derivative and rejects par
   const base = {
     mediaId: "123e4567-e89b-12d3-a456-426614174000",
     purpose: "room",
-    provider: "clamav-mawadda-gateway",
+    provider: "clamav-X-MOOD PLATFORM-gateway",
     verdict: "clean",
     objectGeneration: "123456",
     sha256: "a".repeat(64),
@@ -74,7 +74,7 @@ test("scanner callback validates exact GIF, audio, video and flattened-PDF deriv
   const base = {
     mediaId: "123e4567-e89b-12d3-a456-426614174000",
     purpose: "room",
-    provider: "clamav-mawadda-gateway",
+    provider: "clamav-X-MOOD PLATFORM-gateway",
     verdict: "clean",
     objectGeneration: "123456",
     sha256: "a".repeat(64),
@@ -128,7 +128,7 @@ test("scanner malicious and error verdicts are valid only without safe derivativ
   const base = {
     mediaId: "123e4567-e89b-12d3-a456-426614174000",
     purpose: "room",
-    provider: "clamav-mawadda-gateway",
+    provider: "clamav-X-MOOD PLATFORM-gateway",
     objectGeneration: "123456",
     sha256: "a".repeat(64),
     scannedAtMs: now,
@@ -180,7 +180,7 @@ test("scanner callback validates clean biometric media and defers advertisement 
   const now = 1_800_000_000_000;
   const base = {
     mediaId: "123e4567-e89b-12d3-a456-426614174000",
-    purpose: "biometric", provider: "clamav-mawadda-gateway",
+    purpose: "biometric", provider: "clamav-X-MOOD PLATFORM-gateway",
     verdict: "clean", objectGeneration: "123456", sha256: "a".repeat(64),
     scannedAtMs: now, scanEngine: "ClamAV", engineVersion: "1.4.6",
     signatureDatabaseVersion: "28202", signatureDatabaseAgeMs: 60 * 60 * 1000,
@@ -218,7 +218,7 @@ test("scanner callback enforces the 60-second audio derivative limit and rejects
   const now = 1_800_000_000_000;
   const base = {
     mediaId: "123e4567-e89b-12d3-a456-426614174000",
-    purpose: "room", provider: "clamav-mawadda-gateway", verdict: "clean",
+    purpose: "room", provider: "clamav-X-MOOD PLATFORM-gateway", verdict: "clean",
     objectGeneration: "123456", sha256: "a".repeat(64), scannedAtMs: now,
     scanEngine: "ClamAV", engineVersion: "1.4.6",
     signatureDatabaseVersion: "28202", signatureDatabaseAgeMs: 60 * 60 * 1000,

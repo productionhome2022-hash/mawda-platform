@@ -1,4 +1,4 @@
-BRANCH: codex/mawdda-store-entitlement-hardening
+BRANCH: codex/X-MOOD PLATFORM-store-entitlement-hardening
 SHA: bca089273f4c3652eeb01d27f5cc2788c386c060
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 

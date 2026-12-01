@@ -57,7 +57,7 @@ index 8eeaa562..a32dcf07 100644
      try {
        const members = await roomRef.collection("members").limit(1000).get();
        await Promise.all(members.docs.filter((member) => member.id !== uid).map((member) =>
-         sendPushToMember(member.id, "رسالة جديدة في غرفة مودة", "هناك رسالة جديدة في إحدى غرفك. افتح مودة لمتابعتها.",
+         sendPushToMember(member.id, "رسالة جديدة في غرفة X-MOOD PLATFORM", "هناك رسالة جديدة في إحدى غرفك. افتح X-MOOD PLATFORM لمتابعتها.",
            { type: "room_message", roomId, messageId })));
      } catch (error) {
        logger.warn("Room push fan-out failed", { roomId, error });
@@ -225,7 +225,7 @@ index 649a4093..5308f631 100644
  const mediaBucketName = defineString("MAWDA_MEDIA_BUCKET_NAME", { default: "" });
  const mediaScannerUrl = defineString("MAWDA_MEDIA_SCANNER_URL", { default: "" });
  const mediaScannerCallbackUrl = defineString("MAWDA_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
- const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-mawadda-gateway" });
+ const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
  
  /**
   * Permanently removes one message-linked chat media asset and every exact-name
@@ -476,7 +476,7 @@ index 102fdd7e..caa75543 100644
  const storageEmulatorHost = rawStorageEmulatorHost.replace("https://", "").replace("http://", "");
  process.env.STORAGE_EMULATOR_HOST = `http://${storageEmulatorHost}`;
  const testScannerSecret = "scanner-callback-test-secret-".padEnd(48, "x");
- const testScannerProvider = "clamav-mawadda-gateway";
+ const testScannerProvider = "clamav-X-MOOD PLATFORM-gateway";
  // defineString defaults are deployment configuration; explicitly seed the
  // emulator test process so the callback exercises the same provider identity.
  process.env.MAWDA_MEDIA_SCANNER_HMAC_SECRET = testScannerSecret;
@@ -520,18 +520,18 @@ index 102fdd7e..caa75543 100644
  // Generate an ephemeral, test-only service account key; never use production credentials.
  const testKey = generateKeyPairSync("rsa", { modulusLength: 2048 }).privateKey
    .export({ type: "pkcs8", format: "pem" });
- const testCredentialsPath = path.join(os.tmpdir(), `mawda-media-test-${process.pid}.json`);
+ const testCredentialsPath = path.join(os.tmpdir(), `X-MOOD PLATFORM-media-test-${process.pid}.json`);
  fs.writeFileSync(testCredentialsPath, JSON.stringify({
-   type: "service_account", project_id: "demo-mawda-media", private_key_id: "test-only",
+   type: "service_account", project_id: "demo-X-MOOD PLATFORM-media", private_key_id: "test-only",
    private_key: testKey,
-   client_email: "firebase-adminsdk@demo-mawda-media.iam.gserviceaccount.com",
+   client_email: "firebase-adminsdk@demo-X-MOOD PLATFORM-media.iam.gserviceaccount.com",
    client_id: "123456789012345678901", token_uri: "https://oauth2.googleapis.com/token",
  }), { mode: 0o600 });
  process.env.GOOGLE_APPLICATION_CREDENTIALS = testCredentialsPath;
  after(() => { try { fs.unlinkSync(testCredentialsPath); } catch {} });
  
  if (getApps().length === 0) {
-   initializeApp({ projectId: "demo-mawda-media", storageBucket: "demo-mawda-media.appspot.com" });
+   initializeApp({ projectId: "demo-X-MOOD PLATFORM-media", storageBucket: "demo-X-MOOD PLATFORM-media.appspot.com" });
  }
  const db = getFirestore();
  
@@ -663,7 +663,7 @@ index 102fdd7e..caa75543 100644
        contentType: "image/webp",
        metadata: {
          mediaId, sourceGeneration, sourceSha256,
-         scannerProvider: "clamav-mawadda-gateway",
+         scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
          processing: "sharp-decode-reencode-v1",
        },
      },
@@ -676,7 +676,7 @@ index 102fdd7e..caa75543 100644
      status: "security_approved", processingStatus: "safe_raster_derivative_ready",
      processingPipelineVersion: "sharp-decode-reencode-v1",
      storageGeneration: sourceGeneration, scannerSha256: sourceSha256,
-     scannerProvider: "clamav-mawadda-gateway",
+     scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
      safePreviewPath: objectPath, safePreviewGeneration: String(stored.generation),
      safePreviewSha256, safePreviewContentType: "image/webp",
      safePreviewSizeBytes: bytes.length, retentionExpiresAt: Timestamp.fromMillis(Date.now() + 4 * 60 * 60 * 1000),
@@ -705,7 +705,7 @@ index 102fdd7e..caa75543 100644
        contentType: spec.output,
        metadata: {
          mediaId, sourceGeneration, sourceSha256,
-         scannerProvider: "clamav-mawadda-gateway",
+         scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
          processing: spec.pipeline,
        },
      },
@@ -717,7 +717,7 @@ index 102fdd7e..caa75543 100644
      detectedContentType: spec.source, status: "security_approved",
      processingStatus: spec.status, processingPipelineVersion: spec.pipeline,
      storageGeneration: sourceGeneration, scannerSha256: sourceSha256,
-     scannerProvider: "clamav-mawadda-gateway",
+     scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
      [spec.path]: objectPath, [spec.generation]: String(stored.generation), [spec.hash]: digest,
      retentionExpiresAt: Timestamp.fromMillis(Date.now() + 4 * 60 * 60 * 1000),
      legalHoldStatus: "none", deliveryState: "pending",
@@ -993,7 +993,7 @@ index 102fdd7e..caa75543 100644
      const request = {
        method: "POST",
        rawBody,
-       get: (name) => name.toLowerCase() === "x-mawadda-scanner-signature" ? signature : undefined,
+       get: (name) => name.toLowerCase() === "x-X-MOOD PLATFORM-scanner-signature" ? signature : undefined,
      };
      const response = new EventEmitter();
      Object.assign(response, {

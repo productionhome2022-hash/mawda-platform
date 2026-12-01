@@ -4,7 +4,7 @@ index 1c68bf6d..b1081441 100644
 +++ b/docs/PHASE1_BRANCH_RECONCILIATION_AND_GAP_REGISTER_2026-11-20.md
 @@ -123,80 +123,136 @@ This section supersedes the pending-review wording above where a later exact-fil
  - The older private-rented-room `room-call-policy.ts` and call-signaling integration test are byte-identical to the unified branch. Its older `index.ts` changes do not supersede the unified account-standing and transaction checks.
- - Store-gifting helper, unit test and Shop screen from `codex/mawdda-economy-selective-port-2026-11-19` are byte-identical to unified. The unified `giftStoreItem` callable differs materially and has additional catalog-version snapshot, replay, ledger/audit, sender-standing and entitlement validation. The unified integration test is larger and includes additional coverage.
+ - Store-gifting helper, unit test and Shop screen from `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` are byte-identical to unified. The unified `giftStoreItem` callable differs materially and has additional catalog-version snapshot, replay, ledger/audit, sender-standing and entitlement validation. The unified integration test is larger and includes additional coverage.
  - The unified specialized-role capacity suite is broader than the older role-capacity source branch: independent seat limits, owner capacity changes, concurrent fifth-seat assignment, open-ended team supervisors, safe-integer version overflow, expired assignments, suspension and revocation are present. Do not replace it with the older branch version.
  - The old direct-call transaction-revalidation branch's room-call policy and unit test are byte-identical; its Functions entry-point variant is older and lacks current room-message account-standing checks.
  
@@ -23,9 +23,9 @@ index 1c68bf6d..b1081441 100644
  ### Current unified head and exact-head tests
  
  - Unified head after the two reconciliation/audit documents: `120ce89d0af0b4dc07403b4226ebcac8822de297`.
- - Comparison with official development baseline `codex/mawda-full-platform-implementation`: **73 commits ahead, 0 behind**.
+ - Comparison with official development baseline `codex/X-MOOD PLATFORM-full-platform-implementation`: **73 commits ahead, 0 behind**.
  - Domain Regression run `44730418986`: **success**. Both jobs passed, including the Flutter UI/widget suite and retention/room reservation Emulator regression. The backend job also explicitly passed store-gifting, specialized-role capacity, retention, room, call-signaling and timed-ad reward integration steps.
- - Validate Mawda run `44730419089`: still **pending** at the latest check; no jobs were exposed by the GitHub Actions jobs endpoint. Do not claim this run passed. Earlier specialist-audit SHA `c1edba1432b5ef783c7eb5fb4493128c7a595cb1` had Validate and Domain Regression both completed successfully, but the unified head subsequently advanced.
+ - Validate X-MOOD PLATFORM run `44730419089`: still **pending** at the latest check; no jobs were exposed by the GitHub Actions jobs endpoint. Do not claim this run passed. Earlier specialist-audit SHA `c1edba1432b5ef783c7eb5fb4493128c7a595cb1` had Validate and Domain Regression both completed successfully, but the unified head subsequently advanced.
  - PR #71 was closed as superseded after its audit document was copied into the unified branch. Its exact-head Validate run `44728900495` and Domain Regression run `44728900683` both passed.
  - No 5,000-persona simulation or external/manual/device/live-production test was run.
  
@@ -35,7 +35,7 @@ index 1c68bf6d..b1081441 100644
  Audit target HEAD before this documentation update: `d18b1c234a2b72413ba9814382c7ce7b996c6416`.
  
  ### PR #42 — specialized role capacity
- - PR #42 head: `ea6b05253ab702e773611ec48d31518a50943acd`; branch `codex/mawdda-step1-role-reconcile-2026-11-19`; PR base is the older retention-repair branch.
+ - PR #42 head: `ea6b05253ab702e773611ec48d31518a50943acd`; branch `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19`; PR base is the older retention-repair branch.
  - Compare against the unified line: 32 commits ahead / 214 behind; the branch is divergent and must not be merged wholesale.
  - Exact-file review confirms the unified implementation supersedes the PR version:
    - `functions/src/platform-role-identities.ts` on unified is broader (115 lines versus 87), preserving the PR role IDs/capacity/labels and adding Production Quality Reviewer, Legal and Administrative Supervisor, plus the explicit owner-configurable General Production Supervisor capacity.
@@ -57,11 +57,11 @@ index 1c68bf6d..b1081441 100644
  - Keep reward and privileges disabled until the approved cryptographic gate is met. This preserves the owner's explicit request for Owner review without violating the already-approved anti-forgery requirement.
  
  ### Inbox and member profiles
- - `codex/mawdda-member-inbox-rebased`: 7 commits ahead / 1,340 behind. Its `conversations_screen.dart` is byte-identical to unified (blob `91e2e922380319a59942becc800251996099ca54`). Its direct-message deletion integration test is older/smaller (748 lines) than unified (848 lines); unified adds timestamp-tie pagination and deletion-revision reconciliation assertions. Its `functions/src/index.ts` is an older snapshot and is not safe to port.
- - `codex/mawdda-deep-audit-profile-store`: 0 commits ahead / 1,363 behind, with no unique file delta. Existing unified premium-profile integration coverage is already included in exact-head CI. No duplicate profile/inbox files were copied.
+ - `codex/X-MOOD PLATFORM-member-inbox-rebased`: 7 commits ahead / 1,340 behind. Its `conversations_screen.dart` is byte-identical to unified (blob `91e2e922380319a59942becc800251996099ca54`). Its direct-message deletion integration test is older/smaller (748 lines) than unified (848 lines); unified adds timestamp-tie pagination and deletion-revision reconciliation assertions. Its `functions/src/index.ts` is an older snapshot and is not safe to port.
+ - `codex/X-MOOD PLATFORM-deep-audit-profile-store`: 0 commits ahead / 1,363 behind, with no unique file delta. Existing unified premium-profile integration coverage is already included in exact-head CI. No duplicate profile/inbox files were copied.
  
  ### Economy
- - `codex/mawdda-economy-selective-port-2026-11-19`: 10 commits ahead / 130 behind. The store-gifting helper, unit tests and Shop screen were already verified byte-identical to unified in the previous audit; the unified callable and integration suite are newer and broader. Its older `index.ts` is not a safe replacement. No duplicate economy code was ported.
+ - `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19`: 10 commits ahead / 130 behind. The store-gifting helper, unit tests and Shop screen were already verified byte-identical to unified in the previous audit; the unified callable and integration suite are newer and broader. Its older `index.ts` is not a safe replacement. No duplicate economy code was ported.
  - Exact-head Domain Regression and Validate runs both include successful store-gifting and wallet/entitlement integration steps.
  
  ### Ads and media
@@ -73,8 +73,8 @@ index 1c68bf6d..b1081441 100644
  
  ### Exact-head GitHub Actions evidence
  For unified HEAD `d18b1c234a2b72413ba9814382c7ce7b996c6416`, the following runs were polled to completion:
- - Validate Mawda: `44731027874`, `44731018627` — all jobs completed successfully, including Functions compile/unit tests, media callable and direct-message deletion integration, store gifting, specialized role capacity, biometric-cycle regression, premium-profile integration, Flutter tests and scanner tests.
- - Mawdda Domain Regression: `44731027859`, `44731018700` — both jobs completed successfully, including specialized-role capacity/concurrency, store gifting, retention/room reservation and Flutter widget/unit tests.
+ - Validate X-MOOD PLATFORM: `44731027874`, `44731018627` — all jobs completed successfully, including Functions compile/unit tests, media callable and direct-message deletion integration, store gifting, specialized role capacity, biometric-cycle regression, premium-profile integration, Flutter tests and scanner tests.
+ - X-MOOD PLATFORM Domain Regression: `44731027859`, `44731018700` — both jobs completed successfully, including specialized-role capacity/concurrency, store gifting, retention/room reservation and Flutter widget/unit tests.
  - These are GitHub Actions results only. No 5,000-persona simulation, external/device/manual test, live-production test, deployment, financial operation or main merge was performed.
  
  ### Remaining blockers
@@ -88,7 +88,7 @@ index 1c68bf6d..b1081441 100644
 +## 9. P0 lifecycle follow-up — biometric proof gate, role wiring, media and calls (2026-11-20)
 +
 +### Biometric proof hardening branch / PR #73
-+- Branch `codex/mawdda-biometric-proof-gate-2026-11-20` is based on the unified line and is proposed through Draft PR #73.
++- Branch `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20` is based on the unified line and is proposed through Draft PR #73.
 +- Initial PR commit SHA: `fb1a54fd66b568e0bf781ab2b6de174a9abf2267`; subsequent documentation/audit commits advanced the branch head. Base unified line was `7d386a77818e3a9ec59977f1cbcb67b8eac6ba9d`.
 +- Files changed are limited to the biometric eligibility helper, its profile/social-link call sites and tests, plus the proof-gate schema note.
 +- The eligibility helper now requires the expected account UID and a persisted server-proof record with an allowlisted platform provider, matching account UID, device key ID, one-time challenge ID, proof digest, server signature/attestation verification markers, consumed nonce and ordered server timestamps. Legacy verified flags and client OS prompt claims fail closed.
@@ -151,8 +151,8 @@ index 00000000..e0e19b69
 +
 +**Hardening gate only; the cryptographic verification pipeline is not complete and no reward/privilege is enabled.**
 +
-+Branch: `codex/mawdda-biometric-proof-gate-2026-11-20`  
-+Base: `codex/mawdda-phase1-unified-2026-11-19`  
++Branch: `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20`  
++Base: `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19`  
 +Related issue: #72
 +
 +## Changes in this branch
@@ -638,9 +638,9 @@ index a32dcf07..4b444094 100644
        roomId = input.targetId;
        transaction.create(messageRef, {
          messageId, senderUid: actorUid,
-         content: input.title || "بث مباشر من مالك منصة مودة",
+         content: input.title || "بث مباشر من مالك منصة X-MOOD PLATFORM",
          type: "live_stream", liveStream, isPlatformOwnerMessage: true,
-         senderLabel: "إدارة منصة مودة", isDeleted: false, createdAt: now,
+         senderLabel: "إدارة منصة X-MOOD PLATFORM", isDeleted: false, createdAt: now,
        });
      }
      transaction.create(auditRef, {
@@ -653,7 +653,7 @@ index a32dcf07..4b444094 100644
    });
    if (!result.idempotentReplay) {
      if (recipientUid) {
-       await sendPushToMember(recipientUid, "بث مباشر من مالك مودة",
+       await sendPushToMember(recipientUid, "بث مباشر من مالك X-MOOD PLATFORM",
          "أرسل مالك المنصة رابط بث مباشر في محادثتك.",
          { type: "owner_live_stream", chatId: input.targetId, messageId });
      } else if (roomId !== null) {
@@ -661,7 +661,7 @@ index a32dcf07..4b444094 100644
        try {
          const members = await db.collection("rooms").doc(broadcastRoomId).collection("members").limit(1000).get();
          await Promise.all(members.docs.map((member) =>
-           sendPushToMember(member.id, "بث مباشر من مالك مودة",
+           sendPushToMember(member.id, "بث مباشر من مالك X-MOOD PLATFORM",
              "أرسل مالك المنصة بثاً مباشراً في غرفتك.",
              { type: "owner_live_stream", roomId: broadcastRoomId, messageId })));
        } catch (error) {
@@ -778,14 +778,14 @@ index a32dcf07..4b444094 100644
          chatId,
          messageId,
          title: "رسالة جديدة",
-         body: "لديك رسالة جديدة. افتح مودة لقراءتها.",
+         body: "لديك رسالة جديدة. افتح X-MOOD PLATFORM لقراءتها.",
          isRead: false,
          createdAt,
        });
        return { chatId, messageId, replayed: false };
      });
      if (!result.replayed) {
-       await sendPushToMember(recipientUid, "رسالة جديدة في مودة", "لديك رسالة جديدة. افتح مودة لقراءتها.",
+       await sendPushToMember(recipientUid, "رسالة جديدة في X-MOOD PLATFORM", "لديك رسالة جديدة. افتح X-MOOD PLATFORM لقراءتها.",
          { type: "direct_message", chatId, messageId });
      }
      return result;
@@ -918,7 +918,7 @@ index a32dcf07..4b444094 100644
      try {
        const members = await roomRef.collection("members").limit(1000).get();
        await Promise.all(members.docs.filter((member) => member.id !== uid).map((member) =>
-         sendPushToMember(member.id, "رسالة جديدة في غرفة مودة", "هناك رسالة جديدة في إحدى غرفك. افتح مودة لمتابعتها.",
+         sendPushToMember(member.id, "رسالة جديدة في غرفة X-MOOD PLATFORM", "هناك رسالة جديدة في إحدى غرفك. افتح X-MOOD PLATFORM لمتابعتها.",
            { type: "room_message", roomId, messageId })));
      } catch (error) {
        logger.warn("Room push fan-out failed", { roomId, error });

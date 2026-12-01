@@ -1,15 +1,15 @@
-# قرار توحيد جسم Mawdda وخطة إغلاق الفروع — 2026-11-24
+# قرار توحيد جسم X-MOOD PLATFORM وخطة إغلاق الفروع — 2026-11-24
 
 ## 1. توجيه المالك والنتيجة
 
-بناءً على توجيه المالك بتاريخ 2026-11-24، يكون فرع `codex/mawda-full-platform-implementation` هو **جسم التطوير البرمجي الوحيد لمنصة Mawdda Platform 2026**. ويحل محل E522 بوصفه خط الأساس النشط للتطوير.
+بناءً على توجيه المالك بتاريخ 2026-11-24، يكون فرع `codex/X-MOOD PLATFORM-full-platform-implementation` هو **جسم التطوير البرمجي الوحيد لمنصة X-MOOD PLATFORM 2026**. ويحل محل E522 بوصفه خط الأساس النشط للتطوير.
 
-- جسم المنصة المعتمد للتطوير: `codex/mawda-full-platform-implementation`
+- جسم المنصة المعتمد للتطوير: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - SHA نقطة التدقيق: `5f7fc7bfafe0bcfbe339efb47cb1e6dd3ff05f7e`
 - E522 التاريخي: `e522acb5a47964b529b84f49bacd9db0167a6dc5` — مرجع أصل/نسب تاريخي فقط، وليس وجهة التطوير النشطة.
-- فرع التوثيق والحوكمة والسجلات المحتفظ به: `codex/mawda-recovery-integration-2026-11-21`
+- فرع التوثيق والحوكمة والسجلات المحتفظ به: `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`
 - SHA فرع Recovery عند بدء التدقيق: `2161265aa1f6784598df166fe5d7f16003fb71da`
-- مختبر محاكاة 5000 شخصية: المستودع المستقل `productionhome2022-hash/mawdda-5000-simulation-lab`، ويبقى مستقلاً.
+- مختبر محاكاة 5000 شخصية: المستودع المستقل `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab`، ويبقى مستقلاً.
 - `main`: يبقى مرجع الإصدار/الإنتاج المحمي، وليس فرع تطوير أو تكامل. لا دمج إليه ولا تعديل إنتاجي ضمن هذه الخطة.
 
 هذا القرار يستبدل E522 كجسم نشط، ولا يمحو SHA الخاص به من تاريخ Git. فـE522 commit تاريخي داخل سلسلة النسب، وإزالته مادياً تتطلب إعادة كتابة التاريخ/force-push، وهذا غير مطلوب ولا آمن.
@@ -37,16 +37,16 @@
 ## 3. نتائج CI على نقطة التدقيق
 
 على SHA `5f7fc7bfafe0bcfbe339efb47cb1e6dd3ff05f7e` كانت مسارات GitHub Actions الأربعة التالية ناجحة:
-- Validate Mawda — run 45353263473
-- Mawdda Test Center — run 45353263471
+- Validate X-MOOD PLATFORM — run 45353263473
+- X-MOOD PLATFORM Test Center — run 45353263471
 - Economic phase verification — run 45353263456
-- Mawdda economy regression — run 45353263522
+- X-MOOD PLATFORM economy regression — run 45353263522
 
 هذه النتائج تثبت نجاح الوظائف التي شغّلتها تلك المسارات على SHA المحدد، ولا تعني قبول أجهزة حقيقية أو محاكاة 5000 شخصية أو جاهزية نشر.
 
 ## 4. تنظيم فرع Recovery
 
-يُحتفظ بفرع `codex/mawda-recovery-integration-2026-11-21` ليصبح فرع الوثائق والحوكمة والسجلات والأدلة التاريخية فقط، وليس جسماً بديلاً للكود.
+يُحتفظ بفرع `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` ليصبح فرع الوثائق والحوكمة والسجلات والأدلة التاريخية فقط، وليس جسماً بديلاً للكود.
 
 المقارنة بين Full Platform وRecovery على رؤوس التدقيق أظهرت:
 - 296 مساراً وثائقياً مختلفاً/مضافاً ضمن المقارنة.
@@ -163,18 +163,18 @@
 
 ## Repository branch-protection status correction — 2026-11-24
 
-The GitHub branches API reports `protected: false` for both `main` and `codex/mawda-full-platform-implementation` at the time of this audit. Therefore `main` is the release/production reference by project policy, but it is **not technically protected by GitHub branch protection at present**. Do not describe it as protected until repository settings are actually configured and verified. No settings were changed in this audit. Preserve `main` and do not merge to it; review branch protection as a separate governance/security task.
+The GitHub branches API reports `protected: false` for both `main` and `codex/X-MOOD PLATFORM-full-platform-implementation` at the time of this audit. Therefore `main` is the release/production reference by project policy, but it is **not technically protected by GitHub branch protection at present**. Do not describe it as protected until repository settings are actually configured and verified. No settings were changed in this audit. Preserve `main` and do not merge to it; review branch protection as a separate governance/security task.
 
 
 ## قرار المالك الحاكم والمحدّث — تثبيت Full Platform جسماً وحيداً (2026-11-24)
 
 هذا القسم هو التوجيه التنفيذي الأحدث، ويُقدّم على أي صياغة أقدم أو متعارضة في هذه الوثيقة أو في سجلات الفروع:
 
-1. **جسم Mawdda الوحيد:** الفرع `codex/mawda-full-platform-implementation` هو الشجرة الوحيدة التي تحمل منصة Mawdda ويُبنى عليها ويُطوّر ويُختبر ويُقاس التقدم مقابلها. لا يوجد جسم موازٍ أو بديل، ولا يُعاد فتح E522 أو Recovery أو أي فرع آخر كقاعدة تطوير.
+1. **جسم X-MOOD PLATFORM الوحيد:** الفرع `codex/X-MOOD PLATFORM-full-platform-implementation` هو الشجرة الوحيدة التي تحمل منصة X-MOOD PLATFORM ويُبنى عليها ويُطوّر ويُختبر ويُقاس التقدم مقابلها. لا يوجد جسم موازٍ أو بديل، ولا يُعاد فتح E522 أو Recovery أو أي فرع آخر كقاعدة تطوير.
 2. **وجهة كل الأعمال:** جميع الفروع الأخرى مصادر مراجعة واختبار ومصالحة فقط. يُفحص كل فرع/commit/patch مقابل رأس Full Platform الحالي. إذا ثبتت فائدة تغيير فريد وتوافقه مع الدستور والسياسات، يُنقل مباشرة إلى Full Platform مع الاختبارات والتوثيق المناسبة؛ لا يُنشأ فرع تكامل وسيط ولا تُستبدل ملفات كاملة بلا مراجعة دلالية.
 3. **قاعدة المقارنة:** Full Platform هو المرجع الوحيد لمقارنة محتوى الفروع وقياس ما هو موجود أو مفقود أو متعارض أو متكرر. تُسجل لكل دفعة: المصدر وSHA وPatch-ID إن أمكن، الملفات والسلوك المتأثر، قرار النقل/الرفض، اختبارات التحقق، وSHA الناتج على Full.
 4. **E522:** commit `e522acb5a47964b529b84f49bacd9db0167a6dc5` مرجع تاريخي في نسب Git فقط، وليس اسماً لجسم نشط ولا هدفاً لأي عمل أو مقارنة مستقبلية. لا يُعاد توجيه أي فرع إليه ولا يُبنى عليه. لا يُمحى commit من التاريخ المشترك بإعادة كتابة التاريخ أو force-push؛ لا توجد حاجة تشغيلية لذلك، ومحو سجل النسب ليس جزءاً من هذه الخطة.
-5. **Recovery:** يظل الفرع `codex/mawda-recovery-integration-2026-11-21` مخصصاً للوثائق والحوكمة والسجلات والأدلة التاريخية فقط بعد حسم اختلافاته البرمجية ونقل المفيد منها مباشرة إلى Full Platform. لا يصبح جسماً برمجياً بديلاً.
+5. **Recovery:** يظل الفرع `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` مخصصاً للوثائق والحوكمة والسجلات والأدلة التاريخية فقط بعد حسم اختلافاته البرمجية ونقل المفيد منها مباشرة إلى Full Platform. لا يصبح جسماً برمجياً بديلاً.
 6. **الفروع الأخرى:** تظل فروعاً مرشحة للفحص فقط إلى أن يُحسم كل تغيير فريد فيها. لا يُحذف فرع لمجرد قدمه أو تباعده؛ يُحذف بعد إثبات عدم وجود عمل فريد مفيد غير منقول، وحفظ سجلاته، والتحقق من أثر الحذف. لا يُنشأ أي فرع جديد.
 7. **حدود السيادة:** لا يجيز هذا القرار الدمج إلى `main` أو النشر أو تعديل Firebase الإنتاجي أو الفوترة أو تغيير سياسات الاحتفاظ الحية أو حذف موارد إنتاجية.
 

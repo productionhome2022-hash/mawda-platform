@@ -2,7 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { equalSecret, validateScanRequest, isSafeDerivativeMetadata, isSignatureDatabaseFresh, parseClamAvVersion, sanitizeScannerError } = require("../security");
 
-const bucket = "mawda-media-test.appspot.com";
+const bucket = "X-MOOD PLATFORM-media-test.appspot.com";
 const mediaId = "123e4567-e89b-42d3-a456-426614174000";
 const generation = "1740000000000000";
 const url = `https://storage.googleapis.com/${bucket}/quarantine/user/${mediaId}?generation=${generation}&X-Goog-Signature=opaque`;
@@ -19,15 +19,15 @@ test("scan request accepts only exact quarantine path, UUID, generation and Goog
   const valid = {
     mediaId, objectPath: `quarantine/user/${mediaId}`,
     objectGeneration: generation, downloadUrl: url,
-    callbackUrl: "https://europe-west1-mawda-media-test.cloudfunctions.net/receiveMediaScanVerdict",
-    provider: "clamav-mawadda-gateway", contentType: "image/png", purpose: "room",
+    callbackUrl: "https://europe-west1-X-MOOD PLATFORM-media-test.cloudfunctions.net/receiveMediaScanVerdict",
+    provider: "clamav-X-MOOD PLATFORM-gateway", contentType: "image/png", purpose: "room",
   };
-  assert.deepEqual(validateScanRequest(valid, "clamav-mawadda-gateway", bucket, valid.callbackUrl), valid);
-  assert.equal(validateScanRequest({ ...valid, purpose: "untrusted" }, "clamav-mawadda-gateway", bucket, valid.callbackUrl), null);
+  assert.deepEqual(validateScanRequest(valid, "clamav-X-MOOD PLATFORM-gateway", bucket, valid.callbackUrl), valid);
+  assert.equal(validateScanRequest({ ...valid, purpose: "untrusted" }, "clamav-X-MOOD PLATFORM-gateway", bucket, valid.callbackUrl), null);
   assert.equal(validateScanRequest({ ...valid, purpose: "advertisement", contentType: "audio/mpeg" }, valid.provider, bucket, valid.callbackUrl), null);
   assert.equal(validateScanRequest({ ...valid, purpose: "story", contentType: "application/pdf" }, valid.provider, bucket, valid.callbackUrl), null);
   assert.equal(validateScanRequest({ ...valid, purpose: "profile_album", contentType: "audio/mpeg" }, valid.provider, bucket, valid.callbackUrl), null);
-  assert.deepEqual(validateScanRequest({ ...valid, contentType: "image/gif" }, "clamav-mawadda-gateway", bucket, valid.callbackUrl).contentType, "image/gif");
+  assert.deepEqual(validateScanRequest({ ...valid, contentType: "image/gif" }, "clamav-X-MOOD PLATFORM-gateway", bucket, valid.callbackUrl).contentType, "image/gif");
   assert.equal(validateScanRequest({ ...valid, purpose: "sticker", contentType: "image/gif" }, valid.provider, bucket, valid.callbackUrl).purpose, "sticker");
   assert.equal(validateScanRequest({ ...valid, purpose: "sticker", contentType: "image/png" }, valid.provider, bucket, valid.callbackUrl).purpose, "sticker");
   assert.equal(validateScanRequest({ ...valid, purpose: "sticker", contentType: "image/webp" }, valid.provider, bucket, valid.callbackUrl).purpose, "sticker");
@@ -45,7 +45,7 @@ test("scan request accepts only exact quarantine path, UUID, generation and Goog
 test("safe derivative reuse is bound to source hash, generation, provider and processing version", () => {
   const expected = {
     mediaId, objectGeneration: generation, sourceSha256: "a".repeat(64),
-    provider: "clamav-mawadda-gateway",
+    provider: "clamav-X-MOOD PLATFORM-gateway",
   };
   const metadata = {
     contentType: "image/webp", size: 4096,
@@ -98,8 +98,8 @@ test("scanner accepts biometric audio and video only under the biometric purpose
   const base = {
     mediaId, objectPath: `quarantine/user/${mediaId}`,
     objectGeneration: generation, downloadUrl: url,
-    callbackUrl: "https://europe-west1-mawda-media-test.cloudfunctions.net/receiveMediaScanVerdict",
-    provider: "clamav-mawadda-gateway", purpose: "biometric",
+    callbackUrl: "https://europe-west1-X-MOOD PLATFORM-media-test.cloudfunctions.net/receiveMediaScanVerdict",
+    provider: "clamav-X-MOOD PLATFORM-gateway", purpose: "biometric",
   };
   assert.equal(validateScanRequest({ ...base, contentType: "audio/mp4" }, base.provider, bucket, base.callbackUrl).purpose, "biometric");
   assert.equal(validateScanRequest({ ...base, contentType: "video/mp4" }, base.provider, bucket, base.callbackUrl).purpose, "biometric");

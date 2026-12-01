@@ -20,9 +20,9 @@ BASE="$(git -C "$REPO" rev-parse "refs/remotes/origin/$TARGET")"
 git -C "$REPO" ls-remote --heads origin "refs/heads/$TARGET" \
 git -C "$REPO" worktree add --detach "$INT" "$BASE" ||
 git -C "$INT" config user.name \
-  "$(git -C "$REPO" config user.name || echo Mawdda Integration)"
+  "$(git -C "$REPO" config user.name || echo X-MOOD PLATFORM Integration)"
 git -C "$INT" config user.email \
-  "$(git -C "$REPO" config user.email || echo mawdda-integration@users.noreply.github.com)"
+  "$(git -C "$REPO" config user.email || echo X-MOOD PLATFORM-integration@users.noreply.github.com)"
   COUNT="$(git -C "$REPO" rev-list --count "$BASE..$SHA" 2>/dev/null || echo 0)"
   if ! git -C "$REPO" merge-base "$BASE" "$SHA" >/dev/null 2>&1; then
   FILES="$(git -C "$REPO" diff --name-only "$BASE...$SHA" 2>/dev/null || true)"

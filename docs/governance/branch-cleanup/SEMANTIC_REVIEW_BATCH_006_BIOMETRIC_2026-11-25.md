@@ -1,6 +1,6 @@
 # Semantic review batch 006 — biometric media purpose, audit and lifecycle
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Pinned Full Platform HEAD before this report: 3bc690a72fc5f71884b04394e532ec0c09b3146a
 Scope: unique UNMATCHED candidates 49–60 (12 commits).
 Relevant inspected Full Platform blobs: media-security.ts 92fb52d9a99279d3dcd83a9382932d6b13ac3107; biometric-lifecycle.ts 9b78166147187ef6fa7357538a64703d88ac116d; biometric integration test 20f19857a11713f9bc935cc9aa7f0c706a99758b.

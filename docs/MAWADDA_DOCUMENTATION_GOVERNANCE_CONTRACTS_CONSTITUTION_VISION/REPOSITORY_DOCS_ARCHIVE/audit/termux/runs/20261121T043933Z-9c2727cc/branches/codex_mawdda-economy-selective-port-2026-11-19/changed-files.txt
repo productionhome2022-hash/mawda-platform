@@ -1,4 +1,4 @@
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/STEP1_ECONOMY_PR43_VALIDATION_TRIGGER_2026-11-19.md
 M	functions/package.json

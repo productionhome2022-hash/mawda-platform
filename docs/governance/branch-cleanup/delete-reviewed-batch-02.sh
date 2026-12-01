@@ -4,8 +4,8 @@
 # main, Recovery, all archive refs, and the separate simulation repository are excluded.
 set -Eeuo pipefail
 
-REPO="productionhome2022-hash/mawda-platform"
-RECOVERY="codex/mawda-recovery-integration-2026-11-21"
+REPO="productionhome2022-hash/x-mood-platform"
+RECOVERY="codex/X-MOOD PLATFORM-recovery-integration-2026-11-21"
 MIN_RECOVERY_SHA="f733493833a1bf1557faf628bdb7d362b71b7103"
 EXPECTED_MAIN_SHA="a2dfa7e75352eeb6b8d5029a8e5838fb271b924f"
 EXPECTED_X_ARCHIVE_SHA="e2883ca4d73285ccc7428a57e4624f923c637865"
@@ -22,17 +22,17 @@ codex/phase1-scanner-error-callback-test-2026-11-20|20519494a898b19f08bcaf4f22e4
 codex/phase1-store-gift-concurrency-2026-11-20|2f175165ed17a1a02b47439bacfbb187b1e00d6e
 codex/phase1-store-gift-permanent-entitlement-2026-11-20|b4546e69543b70a08b4e50c678316ac848c70c06
 codex/phase1-store-gifting-catalog-version-regressions-2026-11-20|3c8ab48d320e3a4b827d4c3eca558691d6c01c75
-codex/mawdda-role-callable-deny-regressions-2026-11-20|ce899717f77ad3c76d676903aa0c026ba7596490
+codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20|ce899717f77ad3c76d676903aa0c026ba7596490
 EOF
 )
 
 ROOT="$(git rev-parse --show-toplevel 2>/dev/null || true)"
 if [[ -z "$ROOT" ]]; then
-  echo "ABORTED: run inside the local mawda-platform Git repository."
+  echo "ABORTED: run inside the local x-mood-platform Git repository."
   exit 1
 fi
 cd "$ROOT"
-REPORT_TMP="$(mktemp -t mawda-batch02-report.XXXXXX)"
+REPORT_TMP="$(mktemp -t X-MOOD PLATFORM-batch02-report.XXXXXX)"
 STARTED_UTC="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 DELETED_COUNT=0
 FAILED_COUNT=0
@@ -40,7 +40,7 @@ FAILED_COUNT=0
 log() { printf '%s\n' "$*" | tee -a "$REPORT_TMP"; }
 
 publish_report() {
-  WT_PARENT="$(mktemp -d -t mawda-batch02-publish.XXXXXX)"
+  WT_PARENT="$(mktemp -d -t X-MOOD PLATFORM-batch02-publish.XXXXXX)"
   WT="$WT_PARENT/recovery-report"
   if ! git fetch origin "refs/heads/$RECOVERY:refs/remotes/origin/$RECOVERY" >> "$REPORT_TMP" 2>&1; then
     rmdir "$WT_PARENT" 2>/dev/null || true
@@ -57,7 +57,7 @@ publish_report() {
     rmdir "$WT_PARENT" 2>/dev/null || true
     return 1
   fi
-  if ! git -C "$WT" -c user.name="Mawdda Governance Reporter" -c user.email="mawdda-governance-reporter@users.noreply.github.com" commit -m "docs(governance): record reviewed branch deletion batch 02" >> "$REPORT_TMP" 2>&1; then
+  if ! git -C "$WT" -c user.name="X-MOOD PLATFORM Governance Reporter" -c user.email="X-MOOD PLATFORM-governance-reporter@users.noreply.github.com" commit -m "docs(governance): record reviewed branch deletion batch 02" >> "$REPORT_TMP" 2>&1; then
     git worktree remove --force "$WT" >/dev/null 2>&1 || true
     rmdir "$WT_PARENT" 2>/dev/null || true
     return 1
@@ -98,8 +98,8 @@ finish() {
   if publish_report; then
     echo "REPORT_UPLOADED: $RECOVERY:$REPORT_REL"
   else
-    cp "$REPORT_TMP" "$HOME/mawda-batch-02-report-2026-11-23.md"
-    echo "REPORT_UPLOAD_FAILED: local report preserved at $HOME/mawda-batch-02-report-2026-11-23.md"
+    cp "$REPORT_TMP" "$HOME/X-MOOD PLATFORM-batch-02-report-2026-11-23.md"
+    echo "REPORT_UPLOAD_FAILED: local report preserved at $HOME/X-MOOD PLATFORM-batch-02-report-2026-11-23.md"
   fi
   rm -f "$REPORT_TMP"
   exit "$STATUS"

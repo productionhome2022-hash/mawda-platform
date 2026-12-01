@@ -38,7 +38,7 @@ export function projectPublicMemberProfile(
 
   return {
     uid,
-    displayName: safeText(data.displayName) || safeText(data.fullName) || "Mawda Member",
+    displayName: safeText(data.displayName) || safeText(data.fullName) || "X-MOOD PLATFORM Member",
     username: safeText(data.username),
     bio: safeText(data.bio).slice(0, 500),
     profession: safeText(data.profession),

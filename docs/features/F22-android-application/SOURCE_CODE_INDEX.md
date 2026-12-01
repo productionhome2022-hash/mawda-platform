@@ -8,7 +8,7 @@
 - `android/app/google-services.json`
 - `android/app/src/debug/AndroidManifest.xml`
 - `android/app/src/main/AndroidManifest.xml`
-- `android/app/src/main/kotlin/com/mawdda/platform/app/MainActivity.kt`
+- `android/app/src/main/kotlin/com/X-MOOD PLATFORM/platform/app/MainActivity.kt`
 - `android/app/src/main/res/drawable-v21/launch_background.xml`
 - `android/app/src/main/res/drawable/launch_background.xml`
 - `android/app/src/main/res/mipmap-hdpi/ic_launcher.png`

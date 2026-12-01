@@ -68,6 +68,6 @@ class DefaultFirebaseOptions {
     messagingSenderId: '12102454568',
     projectId: 'mawda-platform-nonprod-2026',
     storageBucket: 'mawda-platform-nonprod-2026.firebasestorage.app',
-    iosBundleId: 'com.mawdda.platform.app',
+    iosBundleId: 'com.X-MOOD PLATFORM.platform.app',
   );
 }

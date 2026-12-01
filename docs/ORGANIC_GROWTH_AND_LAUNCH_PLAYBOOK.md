@@ -1,4 +1,4 @@
-# Mawdda Platform — Six-Month Organic Growth and Launch Playbook
+# X-MOOD PLATFORM — Six-Month Organic Growth and Launch Playbook
 
 **Approved marketing ceiling:** USD 0–100 per month  
 **Base planning spend:** USD 300 total over six months  
@@ -7,7 +7,7 @@
 
 ## 1. Positioning and launch promise
 
-Position Mawdda as a welcoming Arabic-first social community with conversations, public rooms, member profiles and community interaction. Explain only features that have passed the relevant product acceptance checks. Do not advertise real-money payments, identity verification, biometric rewards, in-app voice/video calls, privacy add-ons, or other features while they remain disabled, incomplete or unaccepted.
+Position X-MOOD PLATFORM as a welcoming Arabic-first social community with conversations, public rooms, member profiles and community interaction. Explain only features that have passed the relevant product acceptance checks. Do not advertise real-money payments, identity verification, biometric rewards, in-app voice/video calls, privacy add-ons, or other features while they remain disabled, incomplete or unaccepted.
 
 The product promise should emphasize:
 - A comfortable, responsive experience on mobile.

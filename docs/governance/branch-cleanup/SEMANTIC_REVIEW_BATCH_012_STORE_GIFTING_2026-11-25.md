@@ -1,7 +1,7 @@
 # Semantic review batch 012 — store gifting backend and recipient history candidates 145–156
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Target HEAD at report creation: d303f2169c5e376c38e7017af71f1a81460e3b7d
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 145–156, continuing sequentially.

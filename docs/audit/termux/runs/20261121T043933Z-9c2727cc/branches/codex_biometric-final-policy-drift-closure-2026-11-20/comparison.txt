@@ -1,6 +1,6 @@
 Branch: codex/biometric-final-policy-drift-closure-2026-11-20
 Branch SHA: 0089c556a7e241454cfbfb3223fff500cc8763bb
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---

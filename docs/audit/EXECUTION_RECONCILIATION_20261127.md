@@ -1,16 +1,16 @@
-# Mawdda Platform — Execution & Reconciliation Audit
+# X-MOOD PLATFORM — Execution & Reconciliation Audit
 
 **Audit date (UTC):** 2026-11-27  
-**Primary repository:** `productionhome2022-hash/mawda-platform`  
-**Primary branch:** `codex/mawda-full-platform-implementation`  
+**Primary repository:** `productionhome2022-hash/x-mood-platform`  
+**Primary branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 **Primary HEAD at audit start:** `4fdcac0a451f9b848709ea72285b7209a5d8bf7c`  
-**Simulation repository:** `productionhome2022-hash/mawdda-5000-simulation-lab`  
-**Simulation branch:** `codex/mawda-full-platform-implementation`  
+**Simulation repository:** `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab`  
+**Simulation branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 **Simulation HEAD at audit start:** `1547d96ea95d717a67a7beb34ef418d8e992de34`
 
 ## 1. Governance and repository state
 
-- Both repositories report `codex/mawda-full-platform-implementation` as their default branch.
+- Both repositories report `codex/X-MOOD PLATFORM-full-platform-implementation` as their default branch.
 - The primary repository's `docs/governance/FULL_PLATFORM_FINAL_CONSTITUTION_LOCK.md` identifies that branch as the sole platform development/build/integration branch and the lab as simulation-only.
 - The lab's isolation policy identifies the primary repository as the only product-code source and requires exact immutable platform SHA pinning for each simulation.
 - No production Firebase, Google Cloud, Cloudflare, billing, deployment, iOS identity or live data operation was performed during this audit.
@@ -50,7 +50,7 @@
 1. Dispatch the lab's `Run 5,000-persona simulation` workflow on the canonical lab branch, allow it to resolve the current Full Platform HEAD, then inspect the complete run and artifact. Acceptance requires all 5,000 personas to complete every required lifecycle stage.
 2. Continue the full Super Owner console-to-backend trace: every control, callable, data path, role/delegation operation, audit event, MFA gate and negative authorization test. The owner-session helper alone is not full acceptance.
 3. Continue a module-by-module code and documentation audit for Flutter, Functions, Firestore/Storage rules, calls, rooms, media, retention, wallet/economy, store, advertising, biometric verification and recovery.
-4. Reconcile remaining refs before any deletion. The branch search still showed platform refs `audit/execution-report-20261127T104649Z` and `codex/repair-firebase-workflow-guard-20261127` alongside Full Platform. The lab search showed historical refs `codex/fix-store-catalog-version-contract`, `codex/integrate-5000-simulation-harness-20261127`, `codex/mawdda-5000-rsvp-retry-validation-2026-11-19`, `codex/repair-lab-firebase-workflow-guard-20261127`, `fix/room-join-contention-5000`, `fix/room-join-retry-5000`, `fix/serialize-room-joins-per-room-2026-11-15`, `governance/owner-control-master-agreement`, and `main` alongside Full Platform. These refs were not deleted because they require per-ref preservation review and the available connector exposes no branch/ref deletion action. Both repositories now have zero open PRs in the queried first-page results.
+4. Reconcile remaining refs before any deletion. The branch search still showed platform refs `audit/execution-report-20261127T104649Z` and `codex/repair-firebase-workflow-guard-20261127` alongside Full Platform. The lab search showed historical refs `codex/fix-store-catalog-version-contract`, `codex/integrate-5000-simulation-harness-20261127`, `codex/X-MOOD PLATFORM-5000-rsvp-retry-validation-2026-11-19`, `codex/repair-lab-firebase-workflow-guard-20261127`, `fix/room-join-contention-5000`, `fix/room-join-retry-5000`, `fix/serialize-room-joins-per-room-2026-11-15`, `governance/owner-control-master-agreement`, and `main` alongside Full Platform. These refs were not deleted because they require per-ref preservation review and the available connector exposes no branch/ref deletion action. Both repositories now have zero open PRs in the queried first-page results.
 5. Review PR #97's older execution report against this newer audit and close or replace it as appropriate. Do not treat its historical SHA values as current.
 
 ## 5. Acceptance boundary

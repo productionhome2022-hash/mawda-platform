@@ -21,7 +21,7 @@ function profile(age, extra = {}) {
     coins: 0,
     profileVisibility: "public",
     age,
-    displayName: "Mawdda Test Member",
+    displayName: "X-MOOD PLATFORM Test Member",
     username: "member_test",
     bio: "A test profile",
     profession: "Engineer",
@@ -62,7 +62,7 @@ test("premium profile features enforce entitlements, count unique views, and ran
   const profileEntitlements = [
     ["vip_monthly", "عضوية VIP", "vip"],
     ["title_custom", "لقب النخبة", "title"],
-    ["badge_special", "وسام مودة", "badge"],
+    ["badge_special", "وسام X-MOOD PLATFORM", "badge"],
     ["avatar_frame_30d", "إطار مميز", "frame"],
     ["username_color_30d", "اسم ملون", "username_style"],
     ["username_animated_30d", "اسم متحرك", "username_style"],
@@ -95,9 +95,9 @@ test("premium profile features enforce entitlements, count unique views, and ran
     assert.equal(ownerView.profileAnalytics.last7DaysViews, 1);
     assert.equal(ownerView.vipActive, true);
     assert.equal(ownerView.activeTitle, "لقب النخبة");
-    await setMemberCustomTitle.run(call(targetUid, { title: "سفير مودة" }));
+    await setMemberCustomTitle.run(call(targetUid, { title: "سفير X-MOOD PLATFORM" }));
     const customizedTitleView = await getMemberProfile.run(call(targetUid, { userId: targetUid }));
-    assert.equal(customizedTitleView.activeTitle, "سفير مودة");
+    assert.equal(customizedTitleView.activeTitle, "سفير X-MOOD PLATFORM");
     await assert.rejects(
       () => setMemberCustomTitle.run(call(viewerUid, { title: "لقب غير مستحق" })),
       (error) => error && error.code === "failed-precondition",
@@ -107,9 +107,9 @@ test("premium profile features enforce entitlements, count unique views, and ran
       (error) => error && error.code === "invalid-argument",
     );
     // Ordinary Latin letters, digits and spaces are valid title characters.
-    await setMemberCustomTitle.run(call(targetUid, { title: "Mawdda 2026" }));
+    await setMemberCustomTitle.run(call(targetUid, { title: "X-MOOD PLATFORM 2026" }));
     const asciiTitleView = await getMemberProfile.run(call(targetUid, { userId: targetUid }));
-    assert.equal(asciiTitleView.activeTitle, "Mawdda 2026");
+    assert.equal(asciiTitleView.activeTitle, "X-MOOD PLATFORM 2026");
     // Actual control characters are rejected; the validator must not reject
     // ordinary letters such as "u" or digits as if they were escape syntax.
     await assert.rejects(
@@ -130,10 +130,10 @@ test("premium profile features enforce entitlements, count unique views, and ran
       new Set(profileEntitlements.map(([itemId]) => itemId)),
     );
 
-    await setMemberProfileVisitorGreeting.run(call(targetUid, { greeting: "أهلاً بك في مودة!" }));
+    await setMemberProfileVisitorGreeting.run(call(targetUid, { greeting: "أهلاً بك في X-MOOD PLATFORM!" }));
     await setMemberPinnedProfileSection.run(call(targetUid, { section: "gallery" }));
     const updatedTarget = (await targetRef.get()).data();
-    assert.equal(updatedTarget.profileVisitorGreeting, "أهلاً بك في مودة!");
+    assert.equal(updatedTarget.profileVisitorGreeting, "أهلاً بك في X-MOOD PLATFORM!");
     assert.equal(updatedTarget.pinnedProfileSection, "gallery");
 
     const discovery = await discoverMembers.run(call(viewerUid));
@@ -246,9 +246,9 @@ test("real store purchases flow into the member profile and disappear when their
     );
     assert.equal(profileView.discoveryBoostActive, true);
 
-    await setMemberCustomTitle.run(call(memberUid, { title: "سفير مودة" }));
+    await setMemberCustomTitle.run(call(memberUid, { title: "سفير X-MOOD PLATFORM" }));
     const customized = await getMemberProfile.run(call(memberUid, { userId: memberUid }));
-    assert.equal(customized.activeTitle, "سفير مودة");
+    assert.equal(customized.activeTitle, "سفير X-MOOD PLATFORM");
 
     await entitlementRefs[0].update({ expiresAt: Timestamp.fromMillis(Date.now() - 1000) });
     await entitlementRefs[2].update({ expiresAt: Timestamp.fromMillis(Date.now() - 1000) });

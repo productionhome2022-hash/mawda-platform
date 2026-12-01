@@ -3,8 +3,8 @@
 ## Scope and safety
 This record audits the current development branch for the phase-3 integration of economy, calls, advertising, entitlements, wallet ledger, and their tests. It is an integration assessment, not a claim of phase acceptance.
 
-- Repository: `productionhome2022-hash/mawda-platform`
-- Branch: `codex/mawda-full-platform-implementation`
+- Repository: `productionhome2022-hash/x-mood-platform`
+- Branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Audited HEAD before this record: `40d129264479185b00e33fd9a4d55ef7e346f19c`
 - No production resources, Firebase configuration, billing, payment provider, deployment, or `main` branch were changed.
 - No price, quota, call tariff, or payment method was invented or enabled.
@@ -129,7 +129,7 @@ This follow-up integrates owner-controlled test prices into call-session metadat
    - The member history projection remains restricted to the authenticated sender or recipient and whitelisted display fields.
 
 ## Exact branch verification after follow-up
-- Official branch: `codex/mawda-full-platform-implementation`
+- Official branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Verified HEAD: `831adb42de982df6e489df9746b583e99adfa4f9`
 - GitHub compare of branch against this commit: `identical`, ahead 0, behind 0.
 - Combined commit status and PR-associated workflow lookup returned no checks/runs for this commit; this is not a test pass.

@@ -2,20 +2,20 @@
 
 ## Scope and safety
 - Comparison baseline: `e522acb5a47964b529b84f49bacd9db0167a6dc5`.
-- Working branch: `codex/mawda-recovery-integration-2026-11-21`.
+- Working branch: `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`.
 - This is a read-only source inventory and decision record. No source code was ported in this pass.
 - No merge to the official development branch or `main`, no deployment, and no production/Firebase/billing/retention changes were performed.
 
 ## Findings
 
 ### Historical unified branches
-- `codex/mawdda-phase1-unified-2026-11-19` compares as 0 ahead / 421 behind the baseline, with `e12897ad7dc5f383501d997117fb1211c67632e7` as merge base. Its integrated history is already carried by the baseline.
-- `codex/mawdda-unified-test-2026-11-18` is divergent (311 ahead / 771 behind; 77 changed paths in the compare response). It is a historical source for review, not a safe whole-branch merge candidate.
-- `codex/mawdda-unified-final` and `codex/mawdda-unified-release` are divergent and show only a small set of unique paths; they are not suitable as replacement baselines without file-level review.
-- `codex/mawdda-unified-final-v2` and `codex/mawdda-unified-final-v3` are behind the selected baseline.
+- `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19` compares as 0 ahead / 421 behind the baseline, with `e12897ad7dc5f383501d997117fb1211c67632e7` as merge base. Its integrated history is already carried by the baseline.
+- `codex/X-MOOD PLATFORM-unified-test-2026-11-18` is divergent (311 ahead / 771 behind; 77 changed paths in the compare response). It is a historical source for review, not a safe whole-branch merge candidate.
+- `codex/X-MOOD PLATFORM-unified-final` and `codex/X-MOOD PLATFORM-unified-release` are divergent and show only a small set of unique paths; they are not suitable as replacement baselines without file-level review.
+- `codex/X-MOOD PLATFORM-unified-final-v2` and `codex/X-MOOD PLATFORM-unified-final-v3` are behind the selected baseline.
 
 ### Economy and store
-- Several economy branches are divergent from the selected baseline, including `codex/economic-phase1-closeout-2026-11-18`, `codex/economic-phase-completion-2026-11-18`, `codex/economy-official-port-2026-11-18`, and `codex/mawdda-economy-selective-port-2026-11-19`.
+- Several economy branches are divergent from the selected baseline, including `codex/economic-phase1-closeout-2026-11-18`, `codex/economic-phase-completion-2026-11-18`, `codex/economy-official-port-2026-11-18`, and `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19`.
 - `codex/economy-recovery-2026-11-18` is substantially divergent (618 ahead / 771 behind; 105 changed paths). It must not be merged wholesale.
 - Store hardening branches have small unique deltas (e.g. wallet/store entitlement closure and gift-concurrency regressions). These require semantic comparison against the more recent baseline and current tests before any port.
 - No pricing, quota, or entitlement policy is to be inferred from branch names or historical snapshots.
@@ -33,8 +33,8 @@
 
 ### Media and messaging
 - Media specialist branches are divergent with small commit deltas. Their snapshots of `functions/src/media.ts`, media integration tests and scanner tests are shorter than the selected baseline files. This indicates the branch files are older snapshots, not a safe source to overwrite the baseline with.
-- `codex/mawdda-deep-audit-profile-store` compares as behind the selected baseline.
-- `codex/mawdda-member-inbox-rebased` is divergent with seven changed paths; inspect individual test/index/UI deltas before any port.
+- `codex/X-MOOD PLATFORM-deep-audit-profile-store` compares as behind the selected baseline.
+- `codex/X-MOOD PLATFORM-member-inbox-rebased` is divergent with seven changed paths; inspect individual test/index/UI deltas before any port.
 
 ## Current decision
 1. Keep `e522acb5` as the integrated recovery baseline.
@@ -50,10 +50,10 @@ Compare endpoints expose branch ancestry and changed-file summaries, not the ful
 
 ## Additional role, capacity and room-media comparisons
 
-- `codex/mawdda-role-capacity-final-2026-11-19` is divergent (40 ahead / 679 behind; 16 changed paths), but its copies of `platform-role-identities.ts`, `platform-role-identities.test.js`, and `advertising-governance.ts` are smaller than the selected baseline. The selected baseline versions are therefore not to be overwritten by this older branch snapshot.
-- The same role-family pattern appears in `codex/mawdda-role-capacity-after-retention-2026-11-19` and `codex/mawdda-step1-role-reconcile-2026-11-19`: divergent histories and several unique docs/tests, but no justification for whole-branch integration.
-- `codex/mawdda-room-audio-duration-enforcement` is divergent (5 ahead / 1,649 behind; 12 changed paths). Its versions of `media.ts` and scanner code are smaller than the selected baseline. Its Flutter room/audio UI files should be reviewed as regression-test references, not copied over current screens without a targeted gap.
-- `codex/mawdda-room-events` is a separate audit-archive concern (4 changed paths: audit archive service, exports, tests and README). It is not the room rental/call lifecycle and must be evaluated independently.
+- `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` is divergent (40 ahead / 679 behind; 16 changed paths), but its copies of `platform-role-identities.ts`, `platform-role-identities.test.js`, and `advertising-governance.ts` are smaller than the selected baseline. The selected baseline versions are therefore not to be overwritten by this older branch snapshot.
+- The same role-family pattern appears in `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19` and `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19`: divergent histories and several unique docs/tests, but no justification for whole-branch integration.
+- `codex/X-MOOD PLATFORM-room-audio-duration-enforcement` is divergent (5 ahead / 1,649 behind; 12 changed paths). Its versions of `media.ts` and scanner code are smaller than the selected baseline. Its Flutter room/audio UI files should be reviewed as regression-test references, not copied over current screens without a targeted gap.
+- `codex/X-MOOD PLATFORM-room-events` is a separate audit-archive concern (4 changed paths: audit archive service, exports, tests and README). It is not the room rental/call lifecycle and must be evaluated independently.
 - `codex/phase1-store-gifting-catalog-version-regressions-2026-11-20` contains a one-file test-only delta in the store-gifting integration suite. Review its exact assertions against the current suite before deciding whether a test-only port is warranted.
 
 ## Revised port decision

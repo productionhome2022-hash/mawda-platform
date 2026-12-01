@@ -188,7 +188,7 @@ index 4032d9e7..39bceb3c 100644
    const secret = mediaScannerHmacSecret.value();
    const provider = mediaScannerProvider.value();
    if (!rawBody || rawBody.length > 16 * 1024 || !secret || !provider ||
-       !verifyScannerWebhook(rawBody, request.get("x-mawadda-scanner-signature"), secret)) {
+       !verifyScannerWebhook(rawBody, request.get("x-X-MOOD PLATFORM-scanner-signature"), secret)) {
      response.status(401).send("Unauthorized scanner callback");
      return;
    }
@@ -482,7 +482,7 @@ index 4032d9e7..39bceb3c 100644
        method: "POST",
        headers: {
          authorization: `Bearer ${identityToken}`,
-         "x-mawadda-scanner-token": apiToken,
+         "x-X-MOOD PLATFORM-scanner-token": apiToken,
          "content-type": "application/json",
          "idempotency-key": `${job.mediaId}:${job.objectGeneration}`,
        },
@@ -596,7 +596,7 @@ index 6107991c..9bea8331 100644
    const payload = {
      mediaId: "123e4567-e89b-12d3-a456-426614174000",
 +    purpose: "room",
-     provider: "clamav-mawadda-gateway",
+     provider: "clamav-X-MOOD PLATFORM-gateway",
      verdict: "clean",
      objectGeneration: "123456",
      sha256: "a".repeat(64),
@@ -606,16 +606,16 @@ index 6107991c..9bea8331 100644
      signatureDatabaseVersion: "28202",
      signatureDatabaseAgeMs: 60 * 60 * 1000,
    };
-   assert.equal(validateScannerVerdict(payload, "clamav-mawadda-gateway", now).verdict, "clean");
-   assert.equal(validateScannerVerdict({ ...payload, provider: "untrusted" }, "clamav-mawadda-gateway", now), null);
-+  assert.equal(validateScannerVerdict({ ...payload, purpose: "untrusted" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, objectGeneration: "latest" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, scannedAtMs: now - 700000 }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, verdict: "approved" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, scanEngine: "unknown" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, engineVersion: "latest" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseVersion: "unknown" }, "clamav-mawadda-gateway", now), null);
-   assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseAgeMs: 37 * 60 * 60 * 1000 }, "clamav-mawadda-gateway", now), null);
+   assert.equal(validateScannerVerdict(payload, "clamav-X-MOOD PLATFORM-gateway", now).verdict, "clean");
+   assert.equal(validateScannerVerdict({ ...payload, provider: "untrusted" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
++  assert.equal(validateScannerVerdict({ ...payload, purpose: "untrusted" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, objectGeneration: "latest" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, scannedAtMs: now - 700000 }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, verdict: "approved" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, scanEngine: "unknown" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, engineVersion: "latest" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseVersion: "unknown" }, "clamav-X-MOOD PLATFORM-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseAgeMs: 37 * 60 * 60 * 1000 }, "clamav-X-MOOD PLATFORM-gateway", now), null);
  });
  
  
@@ -624,7 +624,7 @@ index 6107991c..9bea8331 100644
    const base = {
      mediaId: "123e4567-e89b-12d3-a456-426614174000",
 +    purpose: "room",
-     provider: "clamav-mawadda-gateway",
+     provider: "clamav-X-MOOD PLATFORM-gateway",
      verdict: "clean",
      objectGeneration: "123456",
      sha256: "a".repeat(64),
@@ -651,7 +651,7 @@ index 6107991c..9bea8331 100644
    const base = {
      mediaId: "123e4567-e89b-12d3-a456-426614174000",
 +    purpose: "room",
-     provider: "clamav-mawadda-gateway",
+     provider: "clamav-X-MOOD PLATFORM-gateway",
      verdict: "clean",
      objectGeneration: "123456",
      sha256: "a".repeat(64),
@@ -714,7 +714,7 @@ index 5daf8d15..0916b627 100644
                                          }
                                          final isDocument = category == 'document';
                                          final label = category == 'audio' ? 'ملف صوتي آمن' :
-                                             category == 'video' ? 'مقطع فيديو آمن' : 'مستند PDF من إدارة مودة';
+                                             category == 'video' ? 'مقطع فيديو آمن' : 'مستند PDF من إدارة X-MOOD PLATFORM';
                                          final icon = category == 'audio' ? Icons.audio_file_outlined :
                                              category == 'video' ? Icons.video_file_outlined : Icons.picture_as_pdf_outlined;
                                          return SizedBox(
@@ -1504,7 +1504,7 @@ index db7a03b4..b9c662ed 100644
      method: "POST",
      headers: {
        "content-type": "application/json",
-       "x-mawadda-scanner-signature": signature,
+       "x-X-MOOD PLATFORM-scanner-signature": signature,
        "idempotency-key": `${payload.mediaId}:${payload.objectGeneration}`,
      },
      body,
@@ -1519,7 +1519,7 @@ index db7a03b4..b9c662ed 100644
    let tempDir;
    let scanRequest;
    try {
-     if (!equalSecret(request.headers["x-mawadda-scanner-token"], API_TOKEN)) {
+     if (!equalSecret(request.headers["x-X-MOOD PLATFORM-scanner-token"], API_TOKEN)) {
        json(response, 401, { error: "unauthorized" });
        return;
      }
@@ -1539,7 +1539,7 @@ index db7a03b4..b9c662ed 100644
        return;
      }
  
-     tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "mawadda-scan-"));
+     tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-scan-"));
      const sourcePath = path.join(tempDir, "source.bin");
      await downloadToFile(scanRequest.downloadUrl, sourcePath);
      const sourceSha256 = await sha256File(sourcePath);
@@ -1691,7 +1691,7 @@ index d0ae1e44..8ad9932b 100644
        "-pix_fmt", "yuv420p", output,
      ]);
    } else if (type === "pdf") {
-     const script = "from reportlab.pdfgen import canvas; import sys; c=canvas.Canvas(sys.argv[1]); c.drawString(40,800,'Mawda safe document test'); c.save()";
+     const script = "from reportlab.pdfgen import canvas; import sys; c=canvas.Canvas(sys.argv[1]); c.drawString(40,800,'X-MOOD PLATFORM safe document test'); c.save()";
      await execFileAsync("python3", ["-c", script, output]);
    }
    return output;
@@ -1706,7 +1706,7 @@ index d0ae1e44..8ad9932b 100644
  
  for (const item of cases) {
    test(`real ${item.category} processor emits a bounded, provenance-bound derivative`, async () => {
-     const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "mawadda-processor-test-"));
+     const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-processor-test-"));
      try {
        const sourcePath = await makeFixture(item.fixture, tempDir);
        const sourceSha256 = createHash("sha256").update(await fs.readFile(sourcePath)).digest("hex");
@@ -1718,7 +1718,7 @@ index d0ae1e44..8ad9932b 100644
            objectGeneration: "123456", contentType: item.contentType,
 +          purpose: item.category === "audio" ? "room" : "chat",
          },
-         sourceSha256, storage, bucketName: "mawadda-test", provider,
+         sourceSha256, storage, bucketName: "X-MOOD PLATFORM-test", provider,
        });
        assert.equal(result.safeDerivative.category, item.category);
        assert.equal(result.safeDerivative.path, `processed/member_1/${mediaId}/${item.path}`);
@@ -1746,7 +1746,7 @@ index d0ae1e44..8ad9932b 100644
        if (item.category === "document") {
          const flattenedPath = path.join(tempDir, "safe-document.pdf");
          const extracted = await execFileAsync("pdftotext", [flattenedPath, "-"]);
-         assert.doesNotMatch(extracted.stdout, /Mawda safe document test/,
+         assert.doesNotMatch(extracted.stdout, /X-MOOD PLATFORM safe document test/,
            "raster-flattened PDF must not retain the source text layer");
        }
      } finally {
@@ -1804,7 +1804,7 @@ index 1099fa8e..9b03cdd7 100644
  const assert = require("node:assert/strict");
  const { equalSecret, validateScanRequest, isSafeDerivativeMetadata, isSignatureDatabaseFresh, parseClamAvVersion, sanitizeScannerError } = require("../security");
  
- const bucket = "mawda-media-test.appspot.com";
+ const bucket = "X-MOOD PLATFORM-media-test.appspot.com";
  const mediaId = "123e4567-e89b-42d3-a456-426614174000";
  const generation = "1740000000000000";
  const url = `https://storage.googleapis.com/${bucket}/quarantine/user/${mediaId}?generation=${generation}&X-Goog-Signature=opaque`;
@@ -1821,13 +1821,13 @@ index 1099fa8e..9b03cdd7 100644
    const valid = {
      mediaId, objectPath: `quarantine/user/${mediaId}`,
      objectGeneration: generation, downloadUrl: url,
-     callbackUrl: "https://europe-west1-mawda-media-test.cloudfunctions.net/receiveMediaScanVerdict",
--    provider: "clamav-mawadda-gateway", contentType: "image/png",
-+    provider: "clamav-mawadda-gateway", contentType: "image/png", purpose: "room",
+     callbackUrl: "https://europe-west1-X-MOOD PLATFORM-media-test.cloudfunctions.net/receiveMediaScanVerdict",
+-    provider: "clamav-X-MOOD PLATFORM-gateway", contentType: "image/png",
++    provider: "clamav-X-MOOD PLATFORM-gateway", contentType: "image/png", purpose: "room",
    };
-   assert.deepEqual(validateScanRequest(valid, "clamav-mawadda-gateway", bucket, valid.callbackUrl), valid);
+   assert.deepEqual(validateScanRequest(valid, "clamav-X-MOOD PLATFORM-gateway", bucket, valid.callbackUrl), valid);
 +  assert.equal(validateScanRequest({ ...valid, purpose: "untrusted" }, valid.provider, bucket, valid.callbackUrl), null);
-   assert.deepEqual(validateScanRequest({ ...valid, contentType: "image/gif" }, "clamav-mawadda-gateway", bucket, valid.callbackUrl).contentType, "image/gif");
+   assert.deepEqual(validateScanRequest({ ...valid, contentType: "image/gif" }, "clamav-X-MOOD PLATFORM-gateway", bucket, valid.callbackUrl).contentType, "image/gif");
    assert.equal(validateScanRequest({ ...valid, objectPath: `processed/user/${mediaId}` }, valid.provider, bucket, valid.callbackUrl), null);
    assert.equal(validateScanRequest({ ...valid, callbackUrl: "https://attacker.example/callback" }, valid.provider, bucket, valid.callbackUrl), null);
    assert.equal(validateScanRequest({ ...valid, objectGeneration: "latest" }, valid.provider, bucket, valid.callbackUrl), null);
@@ -1840,7 +1840,7 @@ index 1099fa8e..9b03cdd7 100644
  test("safe derivative reuse is bound to source hash, generation, provider and processing version", () => {
    const expected = {
      mediaId, objectGeneration: generation, sourceSha256: "a".repeat(64),
-     provider: "clamav-mawadda-gateway",
+     provider: "clamav-X-MOOD PLATFORM-gateway",
    };
    const metadata = {
      contentType: "image/webp", size: 4096,

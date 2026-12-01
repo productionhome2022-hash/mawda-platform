@@ -1,6 +1,6 @@
 # Semantic review supplement — biometric candidates 25–36
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Pinned target HEAD before report: 65f6de5cf79686e44861910149de73259b46af5a
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Source branch: codex/biometric-server-lifecycle-2026-11-20

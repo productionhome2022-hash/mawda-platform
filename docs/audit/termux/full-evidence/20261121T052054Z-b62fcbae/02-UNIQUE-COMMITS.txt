@@ -1500,7 +1500,7 @@ a601b965847a970641c8d11a107923706ba13465 Add reviewed biometric and canonical ro
 cde71c69b4993db91802ebd25bd9ea4a46c048e0 Add reviewed biometric and canonical role policy helpers
 20b5df5f1b715fdc4786f024692e91ff98c1c7c4 Add reviewed biometric and canonical role policy helpers
 
-### codex/mawda-phase2-hardening
+### codex/X-MOOD PLATFORM-phase2-hardening
 f8abd722ececc988c555f0400cc7b558e762ae5a docs(media): record owner-only download gate after clean verdict
 c08675a7cb854e7aa37f2fe98c2c3e178297a62b test(media): prevent owner access to unscanned originals
 9bbe8d12d63308c70d450293b5cbf72665936096 security(media): block owner downloads of unscanned or rejected originals
@@ -1580,7 +1580,7 @@ a8981f8311e89d8d2cfae358906ec157a6dd0242 test(media): cover cleanup trigger with
 1532f756030c93d60819de3ae237d1ddc3033c63 fix(media): enforce expiry grace and generation-safe cleanup
 793f3b65cdde9c5573df91ccfa0643b8cd3cb2f8 test(media): cover abandoned upload cleanup eligibility
 
-### codex/mawda-unified-constitution-vision-2026-11-19
+### codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
 53bf236076d617f625b1b4225eb014e5c90e17fb test: assert featured-ad event stores immutable financial snapshot
 5e6ac39fd4974d0024cda09639e84be24c0df877 fix: verify featured-ad replay against immutable financial snapshot
 be0c8db457c6c9fc5946be44c213a94c45272a63 fix: reject anonymous sessions before financial store and coin operations
@@ -1724,7 +1724,7 @@ aa9650ba734e203a555d9d4542bb1a0a1206e088 feat: port isolated biometric governanc
 1220a781280162c8b9122c6678307a1168e36116 docs: port biometric governance specification as reference
 a70f75345bb2a5db617725e2bb8896d5a722ae2c docs: add unified governance and branch reconciliation dossier
 
-### codex/mawdda-audit-archive
+### codex/X-MOOD PLATFORM-audit-archive
 6a94a078695bd8d70884a843efb7cf9d3bfc740a Anchor audit archive cursor to immutable GCS object metadata
 1603e497df35cea5878cf3028e4b35de38a63f89 Require a conservative 731-day audit retention floor
 54ce1f6be8de37654f09b9bba62289f15d2980cc Require a conservative 731-day audit retention floor
@@ -1740,13 +1740,13 @@ b9cd5e126e6dcab78f75fc542b120465cc9ee440 Add Terraform bucket for immutable audi
 bc3cc8146324763581e1bed249a9efdb730e5012 Test locked audit archive retention and chain verification
 870225515e3352dfd0957dc16894f5668bf43d03 Add immutable audit archive policy and chain verification helpers
 
-### codex/mawdda-audit-archive-full
+### codex/X-MOOD PLATFORM-audit-archive-full
 
-### codex/mawdda-biometric-owner-review-policy-2026-11-20
+### codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20
 693dc110a931107f2fcc1f829e08974932ab65db docs(verification): clarify fully independent email and biometric tracks
 6fc769608b3d317edd9666402500069fbf3c520f docs(biometric): record Super Owner manual review policy amendment
 
-### codex/mawdda-biometric-proof-gate-2026-11-20
+### codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20
 73b53918e2de76d97d9f9cf7dff1706cc9d124b5 docs: clarify initial biometric PR commit reference
 bf8bcfedc5592c72330b8860571d87c85d1e88b8 docs: record Media Saver and call entitlement port blockers
 c08b0cc0b3b21e33e636fb971b52d7c8c47328d2 docs: record P0 biometric, role, media and call lifecycle audit
@@ -1760,9 +1760,9 @@ b201bd75f2bc9ef92dfd27d5ecbe02d34ded937f security: require account-bound server 
 147fb4a33c7bf0c63468dcac876fe29c205bc175 security: require account-bound server biometric proof
 da1dc672d4026de4eec3f61de5e672f496aed935 security: require account-bound server biometric proof
 
-### codex/mawdda-deep-audit-profile-store
+### codex/X-MOOD PLATFORM-deep-audit-profile-store
 
-### codex/mawdda-deep-governance-audit-2026-11-19
+### codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19
 ae21101e7e76001b64b43b6bf515c85ea028f34e docs: record latest exact-head CI and integration gate status
 f16bc8994f819d0d55a4b3384a00ed6070462d02 docs: record role capacity emulator workflow correction
 59ca55751c692005a455a1e06a3e4a6b8de05483 docs: record stacked role-capacity integration and lab rerun
@@ -1774,7 +1774,7 @@ ab554531ac0a04097c07a40b6eb676519a18c885 docs: record owner retention confirmati
 b50b47e6a75e12e7db007ff1b30c7b2182c155d3 docs: record governance branch divergence against current development head
 922eccc97006209331d97b92789e55a4446b551e docs: record deep governance and implementation audit blockers
 
-### codex/mawdda-economy-selective-port-2026-11-19
+### codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19
 7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0 test(economy): isolate store gifting catalog fixture
 16f4eeeb6b40ac5d94cd8409df675d20ebbe6bb4 ci(step1): trigger exact-head validation for PR 43
 21092dbac9a23f700f47ca273a7a8fee88eb04b3 feat(shop): add server-validated store gifting action
@@ -1786,12 +1786,12 @@ a49703b9ec0f4d44f637863abf79b8d98d654ce8 ci(economy): run store gifting integrat
 c942341c4bd9f6e6d560fa4da1daa5346b6045fc test(economy): add store gifting validation and emulator coverage
 92351517a18ebeff68ffc584ab5d00f847fbe3d0 feat(economy): add audited store gifting and catalog snapshots
 
-### codex/mawdda-final-archive-v2
+### codex/X-MOOD PLATFORM-final-archive-v2
 f79b112c628c8a1709f860a8d25c1f975eddcace Port full audit archive implementation: functions/test/audit-archive.test.js
 3a64d2ce8c8593e347026d90d089f083be2bc9b9 Port full audit archive implementation: functions/src/index.ts
 75ae00e8f2529decf3e9c717e81000108888fa13 Port full audit archive implementation: functions/src/audit-archive.ts
 
-### codex/mawdda-group-call-capacity-2026-11-20
+### codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20
 2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a fix: revalidate group call capacity inside creation transaction
 a8c7546e3b4fa34c38070dd075c1177973ef4f98 test: cover audio group sizes and room-capacity overflow
 dee3250e39cc276c55ba634dbdbfa356ae36ed5d test: cover room-capacity audio and four-person group video calls
@@ -1799,14 +1799,14 @@ f4c74bec42d45233d86639810f3fd6422a7fee44 fix: enforce room-capacity audio and fo
 3e8cf7d076d8cc9e69456a62a9879d69a73e0ef8 test: verify room-based audio and four-person video call limits
 2df1ab494b2415721860c782bbfcacfdfc340dbc fix: derive group call limits from room capacity and video cap
 
-### codex/mawdda-group-call-capacity-2026-11-20-r2
+### codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2
 c0a14ef27b3c0442c969f872243214e637cdc188 test: use valid minimum room capacity for small audio groups
 37ebe8c64d85fe3a7fbe3d47f0422ae4f9fdf415 test: cover audio group sizes and video participant ceiling
 47e411b75dc9747c7b543dad3a94950cc905d9f0 fix: enforce and transactionally revalidate group call capacity
 ba1282dab557da8e8dc787a3acee27a86fb250b8 test: verify room-based audio and four-person video call limits
 e0876b8816bb1364fed566a67c875d77028ad9d4 fix: derive group call limits from room capacity and video cap
 
-### codex/mawdda-independent-verification-cycles-2026-11-20
+### codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20
 615f9f974ea9e252772bee43339261288b7a2729 test(verification): keep source-boundary assertion aligned with calendar cycle docs
 c8185ecf5a3d035c0451064a9ff59f6bde32a8ad docs(email-verification): describe calendar-month renewal interval
 35be6abd44901b8dcdc2746a56d3f34d278490ae test(email-verification): fix calendar-expired emulator fixture
@@ -1820,7 +1820,7 @@ b2427995c7718eb33361b4fe77a67100aa874c3a fix(email-verification): use three cale
 7867c192316b275f62c2ab8e307923a6b24b6ed0 test(verification): cover independent calendar-month renewal clocks
 48460cb043343516f1d8f8e4cacc6e464176511c feat(verification): add independent calendar-month renewal clocks
 
-### codex/mawdda-independent-verification-cycles-dev-2026-11-20
+### codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20
 2064bbcc98aa360ac2d46d05d15cbf8f90561817 test(verification): keep source-boundary assertion aligned with calendar cycle docs
 21599093304893806bad991f3636de067756a272 docs(email-verification): describe calendar-month renewal interval
 650d6eb7162862961a892ae6aeba30bf9942e211 test(email-verification): fix calendar-expired emulator fixture
@@ -1833,14 +1833,14 @@ d3448bfab8067bafe12245d7bada4e78524aaa7d test(email-verification): align emulato
 14eec83b8e5ddfa3962cbc818efdd4147411d746 test(verification): cover independent calendar-month clocks
 9c32dd930103625bea4db2761c19b9f0f02b32bd feat(verification): add independent calendar-month clocks
 
-### codex/mawdda-member-inbox
+### codex/X-MOOD PLATFORM-member-inbox
 f55e1d15423abee81dc125315e95a9acea199fdf feat: expose member inbox and stories from the home dashboard
 841ac54d8b2ff132c53b4f612e74daddbaae1654 feat: add member conversations inbox screen
 3bb36a64802aaf827fa94f14e439026290cd11ea test: cover member inbox unread state and block privacy
 2f3a88cea5fcf038cd8e27a05d0f09d767e6d794 db: add index for member direct-message inbox
 8f8f4e8a988558e22a64e115b4f2d887084c45a2 feat: add secure member inbox and enforce block privacy on reads
 
-### codex/mawdda-member-inbox-rebased
+### codex/X-MOOD PLATFORM-member-inbox-rebased
 4933e76a38501ac533c37fbac2fc9c7078f5c597 test: deny direct media downloads after participant block
 dd5273d79b7aa8c287042cb5f3876a9e1b1c78de fix: enforce block and account standing before direct chat media delivery
 3666f16f3e6890679609cd5481b6f9689557841e feat: add member conversations inbox screen
@@ -1849,27 +1849,27 @@ ccaf65dd54b797b454ed3613b4cc9286f956cb9d feat: rebase member inbox changes (func
 6c48d7f59f1c20c7f6ef42978fb797fafb97a017 feat: rebase member inbox changes (functions/src/index.ts)
 ed3e6f0b4c568b8c1d5f2e0ddd59bb13f1e134e2 feat: rebase member inbox changes (firestore.indexes.json)
 
-### codex/mawdda-mfa-signin
+### codex/X-MOOD PLATFORM-mfa-signin
 
-### codex/mawdda-native-platform-scaffold
+### codex/X-MOOD PLATFORM-native-platform-scaffold
 
-### codex/mawdda-phase1-phase2-hardening
+### codex/X-MOOD PLATFORM-phase1-phase2-hardening
 cacdc51f22f7146145a81c5e4d0729aee5f5063d docs: add phase 1 and phase 2 closure matrix
 
-### codex/mawdda-phase1-unified-2026-11-19
+### codex/X-MOOD PLATFORM-phase1-unified-2026-11-19
 
-### codex/mawdda-pr3-port
+### codex/X-MOOD PLATFORM-pr3-port
 
-### codex/mawdda-premium-effects
+### codex/X-MOOD PLATFORM-premium-effects
 5203d25ab38df8ae2a2bd700537e2f0d14bfbde3 Add user-confirmed guest session deletion
 117215764d16f1c03a69bd81f2ffee6c7dedf3a3 Add explicit anonymous guest account termination
 f0e1b642ac3590049c89a07c4370a67ccad23726 Avoid animation controller when animated username is not purchased
 95c1e605fcaabc29d67f5566ae64865f4f89bc1f Use looping animated avatar frames and premium usernames
 028dbc81757e53f4c2305df2e7d223c2bf846d11 Add animated premium avatar frames and usernames
 
-### codex/mawdda-premium-features
+### codex/X-MOOD PLATFORM-premium-features
 
-### codex/mawdda-retention-approval-ci-repair-2026-11-19
+### codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19
 179ba95fa582082c7ed32c3f3016b899b414b0ca test: cover store catalog version overflow boundary
 15f14733eb71aafbdae0c97a966906efd3d22826 fix: reject unsafe store catalog version overflow
 6fb0091d2d8e59e48e58fbf7ce6d414e87e2d8f2 test: assert immutable featured-ad event snapshot fields
@@ -1888,10 +1888,10 @@ a8c0656b648bfbec3877c86f25838729904bf074 docs: record confirmed retention policy
 7d058c0de0887b025fd8072caa96eccd9bb47e47 docs: record owner-approved 30-day important chat retention
 124731af4e13725fffc8527010531660c42bafaf test: correct purchasable owner entitlement fixture
 
-### codex/mawdda-role-callable-deny-regressions-2026-11-20
+### codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20
 ce899717f77ad3c76d676903aa0c026ba7596490 test: prevent specialist grants from bypassing sovereign role guards
 
-### codex/mawdda-role-capacity-after-retention-2026-11-19
+### codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19
 5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51 ci: invoke Firebase CLI from locked local dependencies
 c324e960077c0970ec7718273837dbac84feaeff ci: run role capacity integration test inside Firestore emulator
 6d33c17117370328af83a595397775653bcb47b9 docs: trace role capacity implementation and remaining lifecycle gates
@@ -1915,7 +1915,7 @@ a8c0656b648bfbec3877c86f25838729904bf074 docs: record confirmed retention policy
 7d058c0de0887b025fd8072caa96eccd9bb47e47 docs: record owner-approved 30-day important chat retention
 124731af4e13725fffc8527010531660c42bafaf test: correct purchasable owner entitlement fixture
 
-### codex/mawdda-role-capacity-consolidation-2026-11-19
+### codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19
 7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c ci: validate role capacity consolidation branch
 d0f455dd6f58894502007885fca460970231fe96 ci: test role capacity on governance consolidation branch
 5cbe6131d66b6af469a145c7b016352e8d237d7b feat: enforce transactional five-seat supervisor capacity
@@ -1923,7 +1923,7 @@ d7aa745a3c19bbbb2093ce4ce6e2cf889e692731 feat: add canonical platform role ident
 0445e318297aa7629c7191fe4046704a97a8d1cf feat: add canonical platform role identity and capacity tests
 c378e6e6371df8fd2a58eb3ba1cdca732030b432 feat: add canonical platform role identity and capacity tests
 
-### codex/mawdda-role-capacity-final-2026-11-19
+### codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19
 138d9b5d6624d111d61b6b71bf0cb60a8b17050d fix(roles): preserve expired-grant capacity reconciliation
 a824a00095bae1d342964362185fdbb29a11254b perf(roles): bound active seat-capacity transaction reads
 a54737916c09cb92ef8d5ec97bd559b496bbf7c0 test(security): exercise actual control character in resource scope
@@ -1965,23 +1965,23 @@ a8c0656b648bfbec3877c86f25838729904bf074 docs: record confirmed retention policy
 7d058c0de0887b025fd8072caa96eccd9bb47e47 docs: record owner-approved 30-day important chat retention
 124731af4e13725fffc8527010531660c42bafaf test: correct purchasable owner entitlement fixture
 
-### codex/mawdda-room-audio-duration-enforcement
+### codex/X-MOOD PLATFORM-room-audio-duration-enforcement
 dc1c1a43f6c8b4cfb198544ad21975612f89ca83 test(scanner): lock direct and room audio duration limits
 22998d7cea91190d94699ff7a6dfe4d92e7d96a4 fix(scanner): enforce 120-second direct audio ceiling
 3b3f65233ab759e129006c3277377aee6f4f5d5a test(scanner): provide trusted media purpose to processor fixtures
 184473dc85dc7fee6fe536447ce3474ecaa2e7b7 test: include trusted media purpose in scanner verdict fixtures
 33afd071dfa42ebb3fca10a8b6b2c8f68a8bb1b4 fix: enforce room audio duration in trusted scanner pipeline
 
-### codex/mawdda-room-events
+### codex/X-MOOD PLATFORM-room-events
 b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615 Document full approved audit collection archive coverage
 dc1127ca11bfcde43c669774a5e9d6d7243569fb Archive verification privacy media profile deletion and room audit collections
 63d1816de1a63055ad3eb1cf2cac40b7bec2a3f8 Correct newline assertion for audit collection archive payload
 9e82df8fdebbffd1faba4cf0c209ad6694a91d75 Test immutable archive manifests for audit collections
 6f220fa1cc351de65acd0617167a70045ff168d5 Add archive manifest helpers for all audit collections
 
-### codex/mawdda-safety-ui
+### codex/X-MOOD PLATFORM-safety-ui
 
-### codex/mawdda-step1-role-reconcile-2026-11-19
+### codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19
 ea6b05253ab702e773611ec48d31518a50943acd ci(step1): trigger exact-head validation for PR 42
 d4d519300a84ff7f76f752cdddab0a68488a2e46 docs(index): link canonical administrative terminology
 66b4a211d5fe0b841183a8043d0222701d9dd34b docs(governance): record canonical administrative role boundaries
@@ -2015,24 +2015,24 @@ a8c0656b648bfbec3877c86f25838729904bf074 docs: record confirmed retention policy
 7d058c0de0887b025fd8072caa96eccd9bb47e47 docs: record owner-approved 30-day important chat retention
 124731af4e13725fffc8527010531660c42bafaf test: correct purchasable owner entitlement fixture
 
-### codex/mawdda-store-entitlement-coverage
-7b53ad8e3418d3e9494517862ade66a010871564 feat: separate Mawdda store categories in shop UI
+### codex/X-MOOD PLATFORM-store-entitlement-coverage
+7b53ad8e3418d3e9494517862ade66a010871564 feat: separate X-MOOD PLATFORM store categories in shop UI
 524650561cf4678fa1f11901b63973d8548bc532 test: cover every enabled store entitlement and idempotent purchase
 
-### codex/mawdda-store-entitlement-hardening
+### codex/X-MOOD PLATFORM-store-entitlement-hardening
 bca089273f4c3652eeb01d27f5cc2788c386c060 test: fix room event lifecycle cleanup assertion reference
 bcbd4659bbdd75aa0012f23a290e015043424503 test: cover every enabled store entitlement and idempotent purchase
 
-### codex/mawdda-store-entitlement-hardening-v2
+### codex/X-MOOD PLATFORM-store-entitlement-hardening-v2
 7506f5d4034b58477fe0bfbc28ab90ead4f77eb0 test: cover every enabled store entitlement and idempotent purchase
 
-### codex/mawdda-store-wallet-entitlement-closure
+### codex/X-MOOD PLATFORM-store-wallet-entitlement-closure
 201f5bfc8d73a982e9edab9be6858b085c2b2eb8 test: fix premium entitlement category assertion
 7118cdb85aa92119a3592c22038937ebc0c9ca9e fix: remove hardcoded VIP status from legacy profile
 f1d3f892733d6c0da5380807214b60f50d8e46d2 fix: show verified store purchase receipt
 c9bb19981913b81f7f74bf1dce6a6dc192c3b970 test: verify store purchase profile fulfillment and concurrency
 
-### codex/mawdda-super-owner-biometric-state-machine-2026-11-20
+### codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20
 40845f2de04106081640b9e83bb8d0fa983fbf49 test(verification): assert email renewal leaves biometric state unchanged
 e14406cfbf59705a08f2677003c2453ddceb56c4 test(biometric): reject malformed fourth-attempt state
 9b05e25e4e5319ab8f311cde0b2879c83fd2d90b fix(biometric): validate persisted review state invariants
@@ -2040,7 +2040,7 @@ ffeeeb51861a34b6ed4622d50e7899d55a78c6e3 docs(biometric): record retry state mac
 901e3438b6abc95bef9ff6f9ba70a9e5da744160 test(biometric): cover three attempts and calendar-month retries
 8e333b3d316937bfbe3cc6bf12b8ff01d46e6e8c feat(biometric): add Super Owner three-attempt review state machine
 
-### codex/mawdda-test-account-system
+### codex/X-MOOD PLATFORM-test-account-system
 d89d30a623369e5b687525297b97257192a27462 docs: clarify emulator wallet fixture is not a reward
 a72583bdf0ef0b3d7a689612bf87c64002a13d9b fix: seed complete canonical member profile fixtures
 86a6ff9af22514cdf9b344261c4855ee858df6d6 test: allow biometric persona dedicated challenge capability
@@ -2059,27 +2059,27 @@ e8b33e47537c0a0584390127f4c3272996a32863 Keep seeded profile wallet fixtures con
 001d49c50f01c796738fd0925e0044116a93ea4d Document cross-persona seeded interaction test
 3541dd84f21b20959a498bf5a172b650d9f43332 Add cross-persona live emulator interaction journey
 23774c8b32dc7c33806bda3f692149c66dd06b32 Add seeded account interaction test to complete test-center run
-47a614077a838071e4e221afb00c4c730cfd8a74 Test real seeded Mawdda member-to-member wallet interaction
+47a614077a838071e4e221afb00c4c730cfd8a74 Test real seeded X-MOOD PLATFORM member-to-member wallet interaction
 111ee1b149e678311e039799bce30f19c3a43ada Provision test personas as usable emulator member records
 04a09d01029d277c9e8431af21f89cea40e7abaf Fix coverage matrix test command and capability comparison checks
 946a78de6e817788b496419181b09e1bbd3a5a9d Align counterparty persona with full member feature permissions
 8038080e49355ab61ca5f1371a4fc6062281813d Validate complete feature coverage and persona interaction matrix
-e6920ea07e25d2d562f12bb33ec363db60774891 Define complete Mawdda persona interaction and release coverage matrix
-2fbc04438ff34a39b03cc7fc66f1be8ed755ac3f Ignore local Mawdda emulator credentials and test data
+e6920ea07e25d2d562f12bb33ec363db60774891 Define complete X-MOOD PLATFORM persona interaction and release coverage matrix
+2fbc04438ff34a39b03cc7fc66f1be8ed755ac3f Ignore local X-MOOD PLATFORM emulator credentials and test data
 b201a0095484fd651b7c4a89f6375392a028f5a8 Validate complete persona profile fixture coverage
 a2c38672f73189171e5509dca6141cdb47a442f0 Seed complete isolated persona profile fixtures
-8e91401bbc7caefce8da4548b39bc75e7afc7c92 Add complete isolated sample profiles for Mawdda test personas
-e5536e462c5771075d95eac864cba806d67329b2 Add pull request validation workflow for Mawdda Test Center
+8e91401bbc7caefce8da4548b39bc75e7afc7c92 Add complete isolated sample profiles for X-MOOD PLATFORM test personas
+e5536e462c5771075d95eac864cba806d67329b2 Add pull request validation workflow for X-MOOD PLATFORM Test Center
 c90ddf28145d5210725b61df587ae01d5cd03bcf Include emulator account provisioning in full test-center run
-3c8a9e22457d947967648c73552b12348346ee34 Add unified Mawdda emulator test suite command and fix seed project guard
-ce6790d4f732a6d60e4742a966ea50cc60f16b4c Document Mawdda Test Center operations and release gates
+3c8a9e22457d947967648c73552b12348346ee34 Add unified X-MOOD PLATFORM emulator test suite command and fix seed project guard
+ce6790d4f732a6d60e4742a966ea50cc60f16b4c Document X-MOOD PLATFORM Test Center operations and release gates
 cc227b5b6cc8f1fb31511c8dbfd427ea0ab1275d Wire emulator-only test account seeding into backend scripts
-39a9a2dcd639c1789d14ab51413b20337b1aa55e Add emulator-only Mawdda test account provisioner
-3c38f663173986688e56f651bd9c29ea526f4166 Add Mawdda test-account system foundation
-d6b622280d15e8d190b4e05c56b2e92b740ff22b Add Mawdda test-account system foundation
-0e449f676e2cf33476f4c82486d3ca7c7c56b4e6 Add Mawdda test-account system foundation
+39a9a2dcd639c1789d14ab51413b20337b1aa55e Add emulator-only X-MOOD PLATFORM test account provisioner
+3c38f663173986688e56f651bd9c29ea526f4166 Add X-MOOD PLATFORM test-account system foundation
+d6b622280d15e8d190b4e05c56b2e92b740ff22b Add X-MOOD PLATFORM test-account system foundation
+0e449f676e2cf33476f4c82486d3ca7c7c56b4e6 Add X-MOOD PLATFORM test-account system foundation
 
-### codex/mawdda-unified-final
+### codex/X-MOOD PLATFORM-unified-final
 ddf9594ea6029036512ace621f513d6edf58a068 Validate recurring email verification rewards in CI
 4e424d8ff597b2048fdd18855f43fd2dca35f667 Add email renewal emulator integration command
 80d815a04b8352cc71eed44feeaec64707aacc6f Add email renewal reward integration test
@@ -2098,17 +2098,17 @@ abfc375e9b2d75f7da078b94fdcfb36d140166e0 Add server-side biometric reward cycle 
 4786250299c205c56ec70cb3e1668e85dca972e9 Test biometric reward cycle policy
 d06e108c05778b1e406555405d4acacebcbb2bfc Add server-clocked biometric reward cycles
 
-### codex/mawdda-unified-final-v2
+### codex/X-MOOD PLATFORM-unified-final-v2
 
-### codex/mawdda-unified-final-v3
+### codex/X-MOOD PLATFORM-unified-final-v3
 
-### codex/mawdda-unified-release
+### codex/X-MOOD PLATFORM-unified-release
 42e11d492584a556e018e70db2eed71de84616fa Connect local biometric prompt to server reward cycle
 5c2f422f299ee882ad59e32dd7e401571a8cb4e6 Add server-side biometric reward cycle callable
 1358471763ebe7eeea08f039c6fdfd79c420a66f Test biometric reward cycle policy
 f45589ec9a4595b5575286e91b6e8ebdbdc7cd76 Add server-clocked biometric reward cycles
 
-### codex/mawdda-unified-test-2026-11-18
+### codex/X-MOOD PLATFORM-unified-test-2026-11-18
 b62fcbae7ea3cd0c2b473f730cb625b35335de67 test: seed server-attested featured ad evidence
 af746792dbdf8b592f81aa7d135493bfc7a46fb0 test: use UUIDs for featured ad viewing sessions
 46fffb60e5bf8265c6264fc8a025e3f1f6cdf85b test: seed direct chat for call connection ceiling

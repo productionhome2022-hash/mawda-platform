@@ -127,7 +127,7 @@ index 11c678a7..ec3e6066 100644
 +- Evidence originals and safe derivatives are deleted after a final decision, with retryable cleanup and legal-hold protection. Abandoned requests without upload intents expire after the upload URL TTL.
 +
 +## Remaining acceptance gates
-+- Exact-head Validate Mawda and Mawdda Domain Regression must both pass after the latest candidate changes; emulator tests must prove the full scanner-approved lifecycle, rejection calendar, third-attempt closure, concurrent decision idempotency, reward and deletion.
++- Exact-head Validate X-MOOD PLATFORM and X-MOOD PLATFORM Domain Regression must both pass after the latest candidate changes; emulator tests must prove the full scanner-approved lifecycle, rejection calendar, third-attempt closure, concurrent decision idempotency, reward and deletion.
 +- Member Flutter upload/status/submission UI and Super Owner review/playback/decision UI are not yet connected to these callables.
 +- The 5,000-persona simulation has not yet been accepted against the final merged candidate SHA.
 +- Review Firestore/Storage rules and the final UI-to-callable contract before the PR can be marked Ready.
@@ -140,7 +140,7 @@ index 803d72de..3c672577 100644
 +++ b/functions/package.json
 @@ -1,57 +1,57 @@
  {
-   "name": "mawda-platform-functions",
+   "name": "x-mood-platform-functions",
    "private": true,
    "main": "lib/index.js",
    "engines": {
@@ -151,40 +151,40 @@ index 803d72de..3c672577 100644
      "build:watch": "tsc --watch",
      "test": "npm run build && node --check scripts/bootstrap-owner.cjs && node --check scripts/test-signed-urls-http.cjs && node --check scripts/test-retention-storage.cjs && node --test test/*.test.js",
      "bootstrap:owner": "node scripts/bootstrap-owner.cjs",
-     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-rules \"node --test test/rules/*.test.js\"",
-     "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-media \"node --test test/integration/media-callables.integration.test.js\"",
+     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-rules \"node --test test/rules/*.test.js\"",
+     "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-media \"node --test test/integration/media-callables.integration.test.js\"",
      "test:media-signed-urls-http": "npm run build && node scripts/test-signed-urls-http.cjs",
      "test:signed-urls-http": "node scripts/test-signed-urls-http.cjs",
-     "test:retention-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-retention \"node --test test/integration/chat-retention.integration.test.js\"",
-     "test:message-deletion-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-message-deletion \"node --test test/integration/direct-message-deletion.integration.test.js\"",
+     "test:retention-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-retention \"node --test test/integration/chat-retention.integration.test.js\"",
+     "test:message-deletion-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-message-deletion \"node --test test/integration/direct-message-deletion.integration.test.js\"",
      "test:retention-gcs": "npm run build && node scripts/test-retention-storage.cjs",
-     "test:owner-audit-export-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-owner-audit \"node --test test/integration/owner-audit-export.integration.test.js\"",
-     "test:media-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-legal-hold \"node --test test/integration/media-legal-hold.integration.test.js\"",
+     "test:owner-audit-export-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-audit \"node --test test/integration/owner-audit-export.integration.test.js\"",
+     "test:media-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-legal-hold \"node --test test/integration/media-legal-hold.integration.test.js\"",
      "test:media-scanner-live-e2e": "npm run build && node scripts/test-live-media-scanner-e2e.cjs",
-     "test:profile-media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-profile-media \"node --test test/integration/member-profile-media.integration.test.js\"",
-     "test:message-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-message-hold \"node --test test/integration/message-legal-hold.integration.test.js\"",
-     "test:wallet-store-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-wallet-store \"node --test test/integration/wallet-store.integration.test.js\"",
-     "test:guest-privacy-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-guest-privacy \"node --test test/integration/guest-privacy.integration.test.js\"",
-     "test:safety-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-safety \"node --test test/integration/safety-cases.integration.test.js\"",
-     "test:push-token-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-push-tokens \"node --test test/integration/push-token.integration.test.js\"",
-     "test:room-rental-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-rental \"node --test test/integration/room-rental.integration.test.js\"",
--    "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
-+    "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
-     "test:email-renewal-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-email-renewal \"node --test test/integration/email-verification-renewal.integration.test.js\"",
-     "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
-     "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-events \"node --test test/integration/room-events.integration.test.js\"",
+     "test:profile-media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-profile-media \"node --test test/integration/member-profile-media.integration.test.js\"",
+     "test:message-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-message-hold \"node --test test/integration/message-legal-hold.integration.test.js\"",
+     "test:wallet-store-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-wallet-store \"node --test test/integration/wallet-store.integration.test.js\"",
+     "test:guest-privacy-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-guest-privacy \"node --test test/integration/guest-privacy.integration.test.js\"",
+     "test:safety-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-safety \"node --test test/integration/safety-cases.integration.test.js\"",
+     "test:push-token-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-push-tokens \"node --test test/integration/push-token.integration.test.js\"",
+     "test:room-rental-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-rental \"node --test test/integration/room-rental.integration.test.js\"",
+-    "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
++    "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
+     "test:email-renewal-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-email-renewal \"node --test test/integration/email-verification-renewal.integration.test.js\"",
+     "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
+     "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-events \"node --test test/integration/room-events.integration.test.js\"",
      "test:emulator-backup-restore": "node scripts/test-emulator-backup-restore.cjs",
-     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-guest-session \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
-     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-personas \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
-     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=mawdda-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-persona-load 'MAWDDA_LOAD_FIXTURE=mawdda-load-artifacts/personas.json MAWDDA_LOAD_REPORT=mawdda-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
-     "test:engagement-rewards-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-engagement-rewards \"node --test test/integration/engagement-rewards.integration.test.js\"",
-     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
+     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-guest-session \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
+     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-personas \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
+     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=X-MOOD PLATFORM-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-load 'MAWDDA_LOAD_FIXTURE=X-MOOD PLATFORM-load-artifacts/personas.json MAWDDA_LOAD_REPORT=X-MOOD PLATFORM-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
+     "test:engagement-rewards-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-engagement-rewards \"node --test test/integration/engagement-rewards.integration.test.js\"",
+     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
      "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:media-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-entitlement-grants-integration && npm run test:wallet-store-integration && npm run test:featured-ad-finance-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:call-signaling-integration && npm run test:emulator-backup-restore && npm run test:push-token-integration && npm run test:biometric-integration && npm run test:engagement-rewards-integration && npm run test:email-renewal-integration && npm run test:safety-integration && npm run test:guest-privacy-integration && npm run test:guest-session-integration && npm run test:owner-audit-export-integration && npm run test:media-legal-hold-integration && npm run test:profile-media-integration && npm run test:premium-profile-integration && npm run test:message-legal-hold-integration && npm run test:specialized-role-capacity-integration && npm run test:store-gifting-integration",
-     "test:owner-entitlement-grants-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-owner-entitlement-grants \"node --test test/integration/owner-entitlement-grants.integration.test.js\"",
-     "test:call-signaling-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-calls \"node --test test/integration/call-signaling.integration.test.js\"",
-     "test:featured-ad-finance-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-featured-ad-finance \"node --test test/integration/featured-ad-finance.integration.test.js\"",
-     "test:specialized-role-capacity-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-role-capacity \"node --test test/integration/specialized-role-capacity.integration.test.js\"",
-     "test:store-gifting-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-store-gifting \"node --test test/integration/store-gifting.integration.test.js\""
+     "test:owner-entitlement-grants-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-entitlement-grants \"node --test test/integration/owner-entitlement-grants.integration.test.js\"",
+     "test:call-signaling-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-calls \"node --test test/integration/call-signaling.integration.test.js\"",
+     "test:featured-ad-finance-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-featured-ad-finance \"node --test test/integration/featured-ad-finance.integration.test.js\"",
+     "test:specialized-role-capacity-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-role-capacity \"node --test test/integration/specialized-role-capacity.integration.test.js\"",
+     "test:store-gifting-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-store-gifting \"node --test test/integration/store-gifting.integration.test.js\""
    },
    "dependencies": {
      "firebase-admin": "^13.0.0",
@@ -1509,7 +1509,7 @@ index 1cc1b463..5dad1243 100644
  const mediaBucketName = defineString("MAWDA_MEDIA_BUCKET_NAME", { default: "" });
  const mediaScannerUrl = defineString("MAWDA_MEDIA_SCANNER_URL", { default: "" });
  const mediaScannerCallbackUrl = defineString("MAWDA_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
- const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-mawadda-gateway" });
+ const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
  
  /**
   * Permanently removes one message-linked chat media asset and every exact-name
@@ -1629,7 +1629,7 @@ index 1cc1b463..5dad1243 100644
    }
    const expiresAt = Date.now() + 2 * 60 * 1000;
    const disposition = artifact.category === "document"
-     ? "attachment; filename=mawadda-document.pdf" : "inline";
+     ? "attachment; filename=X-MOOD PLATFORM-document.pdf" : "inline";
    const [url] = await file.getSignedUrl({
      version: "v4", action: "read", expires: expiresAt,
      responseType: artifact.contentType, responseDisposition: disposition,
@@ -2162,7 +2162,7 @@ index 1cc1b463..5dad1243 100644
        response.status(200);
        response.set({
          "Content-Type": "application/octet-stream",
-         "Content-Disposition": "attachment; filename=\"mawadda-owner-inspection.bin\"",
+         "Content-Disposition": "attachment; filename=\"X-MOOD PLATFORM-owner-inspection.bin\"",
          "Content-Length": String(metadata.size),
          "Cache-Control": "private, no-store, max-age=0",
          "Pragma": "no-cache",
@@ -2272,7 +2272,7 @@ index 1cc1b463..5dad1243 100644
        });
        response.status(200).set({
          "Content-Type": "image/webp",
-         "Content-Disposition": "inline; filename=\"mawadda-preview.webp\"",
+         "Content-Disposition": "inline; filename=\"X-MOOD PLATFORM-preview.webp\"",
          "Cache-Control": "private, no-store, max-age=0",
          "Pragma": "no-cache",
          "X-Content-Type-Options": "nosniff",
@@ -2958,7 +2958,7 @@ index e133a9cf..a9b9fe27 100644
    const base = {
      mediaId: "123e4567-e89b-12d3-a456-426614174000",
      purpose: "room",
-     provider: "clamav-mawadda-gateway",
+     provider: "clamav-X-MOOD PLATFORM-gateway",
      objectGeneration: "123456",
      sha256: "a".repeat(64),
      scannedAtMs: now,
@@ -3010,7 +3010,7 @@ index e133a9cf..a9b9fe27 100644
 +  const now = 1_800_000_000_000;
 +  const base = {
 +    mediaId: "123e4567-e89b-12d3-a456-426614174000",
-+    purpose: "biometric", provider: "clamav-mawadda-gateway",
++    purpose: "biometric", provider: "clamav-X-MOOD PLATFORM-gateway",
 +    verdict: "clean", objectGeneration: "123456", sha256: "a".repeat(64),
 +    scannedAtMs: now, scanEngine: "ClamAV", engineVersion: "1.4.6",
 +    signatureDatabaseVersion: "28202", signatureDatabaseAgeMs: 60 * 60 * 1000,
@@ -3779,15 +3779,15 @@ index 2a8c5209..4f2a9df1 100644
    const valid = {
      mediaId, objectPath: `quarantine/user/${mediaId}`,
      objectGeneration: generation, downloadUrl: url,
-     callbackUrl: "https://europe-west1-mawda-media-test.cloudfunctions.net/receiveMediaScanVerdict",
-     provider: "clamav-mawadda-gateway", contentType: "image/png", purpose: "room",
+     callbackUrl: "https://europe-west1-X-MOOD PLATFORM-media-test.cloudfunctions.net/receiveMediaScanVerdict",
+     provider: "clamav-X-MOOD PLATFORM-gateway", contentType: "image/png", purpose: "room",
    };
-   assert.deepEqual(validateScanRequest(valid, "clamav-mawadda-gateway", bucket, valid.callbackUrl), valid);
-   assert.equal(validateScanRequest({ ...valid, purpose: "untrusted" }, "clamav-mawadda-gateway", bucket, valid.callbackUrl), null);
+   assert.deepEqual(validateScanRequest(valid, "clamav-X-MOOD PLATFORM-gateway", bucket, valid.callbackUrl), valid);
+   assert.equal(validateScanRequest({ ...valid, purpose: "untrusted" }, "clamav-X-MOOD PLATFORM-gateway", bucket, valid.callbackUrl), null);
    assert.equal(validateScanRequest({ ...valid, purpose: "advertisement", contentType: "audio/mpeg" }, valid.provider, bucket, valid.callbackUrl), null);
    assert.equal(validateScanRequest({ ...valid, purpose: "story", contentType: "application/pdf" }, valid.provider, bucket, valid.callbackUrl), null);
    assert.equal(validateScanRequest({ ...valid, purpose: "profile_album", contentType: "audio/mpeg" }, valid.provider, bucket, valid.callbackUrl), null);
-   assert.deepEqual(validateScanRequest({ ...valid, contentType: "image/gif" }, "clamav-mawadda-gateway", bucket, valid.callbackUrl).contentType, "image/gif");
+   assert.deepEqual(validateScanRequest({ ...valid, contentType: "image/gif" }, "clamav-X-MOOD PLATFORM-gateway", bucket, valid.callbackUrl).contentType, "image/gif");
    assert.equal(validateScanRequest({ ...valid, objectPath: `processed/user/${mediaId}` }, valid.provider, bucket, valid.callbackUrl), null);
    assert.equal(validateScanRequest({ ...valid, callbackUrl: "https://attacker.example/callback" }, valid.provider, bucket, valid.callbackUrl), null);
    assert.equal(validateScanRequest({ ...valid, objectGeneration: "latest" }, valid.provider, bucket, valid.callbackUrl), null);
@@ -3800,7 +3800,7 @@ index 2a8c5209..4f2a9df1 100644
  test("safe derivative reuse is bound to source hash, generation, provider and processing version", () => {
    const expected = {
      mediaId, objectGeneration: generation, sourceSha256: "a".repeat(64),
-     provider: "clamav-mawadda-gateway",
+     provider: "clamav-X-MOOD PLATFORM-gateway",
    };
    const metadata = {
      contentType: "image/webp", size: 4096,
@@ -3853,8 +3853,8 @@ index 2a8c5209..4f2a9df1 100644
 +  const base = {
 +    mediaId, objectPath: `quarantine/user/${mediaId}`,
 +    objectGeneration: generation, downloadUrl: url,
-+    callbackUrl: "https://europe-west1-mawda-media-test.cloudfunctions.net/receiveMediaScanVerdict",
-+    provider: "clamav-mawadda-gateway", purpose: "biometric",
++    callbackUrl: "https://europe-west1-X-MOOD PLATFORM-media-test.cloudfunctions.net/receiveMediaScanVerdict",
++    provider: "clamav-X-MOOD PLATFORM-gateway", purpose: "biometric",
 +  };
 +  assert.equal(validateScanRequest({ ...base, contentType: "audio/mp4" }, base.provider, bucket, base.callbackUrl).purpose, "biometric");
 +  assert.equal(validateScanRequest({ ...base, contentType: "video/mp4" }, base.provider, bucket, base.callbackUrl).purpose, "biometric");

@@ -1,6 +1,6 @@
 /// Allow-list policy for public Android APK download URLs.
 ///
-/// The official Mawdda website should be the primary configured URL. Other
+/// The official X-MOOD PLATFORM website should be the primary configured URL. Other
 /// distribution hosts may be added explicitly as approved mirrors. Exact host
 /// matching is intentional: wildcards and arbitrary HTTPS destinations are
 /// not accepted.

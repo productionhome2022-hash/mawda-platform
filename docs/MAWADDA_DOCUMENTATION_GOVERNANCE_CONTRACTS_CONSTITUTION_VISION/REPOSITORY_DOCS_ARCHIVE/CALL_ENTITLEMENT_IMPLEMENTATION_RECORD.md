@@ -15,7 +15,7 @@ Branch: `codex/featured-ads-secure-lifecycle-20261118`
 
 ## Verification
 
-GitHub Actions run [44219823324](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44219823324) passed for SHA `824585a43866cfcecf6014570f326508d39e5354`:
+GitHub Actions run [44219823324](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44219823324) passed for SHA `824585a43866cfcecf6014570f326508d39e5354`:
 - TypeScript compilation and backend unit tests, including call-entitlement and store-catalog tests.
 - Auth/Firestore/Storage media lifecycle emulator tests.
 - Chat retention, room reservation/cancellation, owner entitlement grant/replay, voice/video call lifecycle, and timed-ad reward ledger emulator tests.

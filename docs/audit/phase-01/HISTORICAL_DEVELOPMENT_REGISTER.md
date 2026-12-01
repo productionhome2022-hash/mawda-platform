@@ -1,4 +1,4 @@
-# Mawda Platform 2026 — Historical Development Register
+# X-MOOD PLATFORM 2026 — Historical Development Register
 
 ## Before 18 November 2026 (2026-11-18T00:00:00Z)
 - `c759083e04ffd98616691c2e736207095aaf2dbc|2026-11-18T00:48:30+03:00|docs: reconcile call readiness with current signaling code`

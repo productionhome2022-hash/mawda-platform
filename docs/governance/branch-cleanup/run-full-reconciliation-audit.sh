@@ -3,21 +3,21 @@
 # Produces a secret-safe report and publishes it to the approved Recovery branch.
 set -Eeuo pipefail
 
-REPO="productionhome2022-hash/mawda-platform"
-RECOVERY="codex/mawda-recovery-integration-2026-11-21"
+REPO="productionhome2022-hash/x-mood-platform"
+RECOVERY="codex/X-MOOD PLATFORM-recovery-integration-2026-11-21"
 REPORT_REL="docs/audit/branch-reconciliation/$(date -u +%Y%m%dT%H%M%SZ)-DIRECT-TREE-RECONCILIATION.md"
 
 ROOT="$(git rev-parse --show-toplevel 2>/dev/null || true)"
 if [[ -z "$ROOT" ]]; then
-  echo "ABORTED: run inside the local mawda-platform Git repository."
+  echo "ABORTED: run inside the local x-mood-platform Git repository."
   exit 1
 fi
 cd "$ROOT"
 
 ORIGIN="$(git remote get-url origin 2>/dev/null || true)"
 case "$ORIGIN" in
-  *github.com*productionhome2022-hash/mawda-platform*) ;;
-  *) echo "ABORTED: origin is not the approved Mawdda repository."; exit 1 ;;
+  *github.com*productionhome2022-hash/x-mood-platform*) ;;
+  *) echo "ABORTED: origin is not the approved X-MOOD PLATFORM repository."; exit 1 ;;
 esac
 
 # Fetch refs without printing remote URLs or credential-bearing diagnostics.
@@ -35,13 +35,13 @@ RECOVERY_SHA="$(git rev-parse "$RECOVERY_REF")"
 MAIN_SHA="$(git rev-parse refs/remotes/origin/main 2>/dev/null || echo MISSING)"
 ARCHIVE_SHA="$(git rev-parse refs/remotes/origin/archive/X-frozen-branches-2026-11-23 2>/dev/null || echo MISSING)"
 
-REPORT_TMP="$(mktemp -t mawda-direct-tree-audit.XXXXXX)"
+REPORT_TMP="$(mktemp -t X-MOOD PLATFORM-direct-tree-audit.XXXXXX)"
 STARTED="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 cleanup(){ rm -f "$REPORT_TMP"; }
 trap cleanup EXIT
 
 {
-  echo "# Mawdda direct-tree branch reconciliation"
+  echo "# X-MOOD PLATFORM direct-tree branch reconciliation"
   echo
   echo "- Started UTC: $STARTED"
   echo "- Repository: $REPO"
@@ -58,7 +58,7 @@ trap cleanup EXIT
   echo
 } > "$REPORT_TMP"
 
-BRANCH_LIST_TMP="$(mktemp -t mawda-branch-list.XXXXXX)"
+BRANCH_LIST_TMP="$(mktemp -t X-MOOD PLATFORM-branch-list.XXXXXX)"
 git for-each-ref --format='%(refname:short)' refs/remotes/origin/codex/ | sed 's#^origin/##' | sort > "$BRANCH_LIST_TMP"
 BRANCHES=()
 while IFS= read -r BRANCH_NAME; do
@@ -80,7 +80,7 @@ for NAME in "${BRANCHES[@]}"; do
     ANCESTRY="diverged"
   fi
 
-  DIFF_FILE="$(mktemp -t mawda-branch-diff.XXXXXX)"
+  DIFF_FILE="$(mktemp -t X-MOOD PLATFORM-branch-diff.XXXXXX)"
   git diff --no-ext-diff --no-renames --name-status "$RECOVERY_REF" "$SRC_REF" > "$DIFF_FILE"
   CHANGED="$(wc -l < "$DIFF_FILE" | tr -d ' ')"
 
@@ -123,23 +123,23 @@ done
 } >> "$REPORT_TMP"
 
 # Publish the report using a detached worktree based on the current remote Recovery.
-WT_PARENT="$(mktemp -d -t mawda-audit-publish.XXXXXX)"
+WT_PARENT="$(mktemp -d -t X-MOOD PLATFORM-audit-publish.XXXXXX)"
 WT="$WT_PARENT/recovery"
 if ! git fetch origin "refs/heads/$RECOVERY:refs/remotes/origin/$RECOVERY" >/dev/null 2>&1; then
-  cp "$REPORT_TMP" "$HOME/mawda-direct-tree-reconciliation-report.md"
-  echo "REPORT_UPLOAD_FAILED: saved locally at $HOME/mawda-direct-tree-reconciliation-report.md"
+  cp "$REPORT_TMP" "$HOME/X-MOOD PLATFORM-direct-tree-reconciliation-report.md"
+  echo "REPORT_UPLOAD_FAILED: saved locally at $HOME/X-MOOD PLATFORM-direct-tree-reconciliation-report.md"
   exit 2
 fi
 LATEST_RECOVERY="$(git rev-parse "refs/remotes/origin/$RECOVERY")"
 if ! git worktree add --detach "$WT" "$LATEST_RECOVERY" >/dev/null 2>&1; then
-  cp "$REPORT_TMP" "$HOME/mawda-direct-tree-reconciliation-report.md"
-  echo "REPORT_UPLOAD_FAILED: saved locally at $HOME/mawda-direct-tree-reconciliation-report.md"
+  cp "$REPORT_TMP" "$HOME/X-MOOD PLATFORM-direct-tree-reconciliation-report.md"
+  echo "REPORT_UPLOAD_FAILED: saved locally at $HOME/X-MOOD PLATFORM-direct-tree-reconciliation-report.md"
   exit 2
 fi
 mkdir -p "$WT/$(dirname "$REPORT_REL")"
 cp "$REPORT_TMP" "$WT/$REPORT_REL"
 git -C "$WT" add "$REPORT_REL"
-git -C "$WT" -c user.name="Mawdda Reconciliation Reporter" -c user.email="mawdda-reconciliation@users.noreply.github.com" commit -m "docs(audit): record full direct-tree branch reconciliation" >/dev/null 2>&1
+git -C "$WT" -c user.name="X-MOOD PLATFORM Reconciliation Reporter" -c user.email="X-MOOD PLATFORM-reconciliation@users.noreply.github.com" commit -m "docs(audit): record full direct-tree branch reconciliation" >/dev/null 2>&1
 
 PUBLISHED=0
 for attempt in 1 2 3; do
@@ -164,7 +164,7 @@ if [[ "$PUBLISHED" -eq 1 ]]; then
   echo "REPORT_PATH=$RECOVERY:$REPORT_REL"
   echo "REPORT_URL=https://github.com/$REPO/blob/$RECOVERY/$REPORT_REL"
 else
-  cp "$REPORT_TMP" "$HOME/mawda-direct-tree-reconciliation-report.md"
-  echo "REPORT_UPLOAD_FAILED: saved locally at $HOME/mawda-direct-tree-reconciliation-report.md"
+  cp "$REPORT_TMP" "$HOME/X-MOOD PLATFORM-direct-tree-reconciliation-report.md"
+  echo "REPORT_UPLOAD_FAILED: saved locally at $HOME/X-MOOD PLATFORM-direct-tree-reconciliation-report.md"
   exit 2
 fi

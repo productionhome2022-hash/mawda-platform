@@ -1,8 +1,8 @@
 # توجيه المالك التنفيذي — حسم مسارات المنصة الموحدة 2026-11-26
 
-الحالة: توجيه مالك معتمد في محادثة Mawdda Platform 2026 — HQ بتاريخ 2026-11-26.
-المستودع: `productionhome2022-hash/mawda-platform`
-فرع التنفيذ الوحيد: `codex/mawda-full-platform-implementation`
+الحالة: توجيه مالك معتمد في محادثة X-MOOD PLATFORM 2026 — HQ بتاريخ 2026-11-26.
+المستودع: `productionhome2022-hash/x-mood-platform`
+فرع التنفيذ الوحيد: `codex/X-MOOD PLATFORM-full-platform-implementation`
 رأس الفرع عند التوثيق: `efb0768bf558fe017e4808b1f4e1b539277cbbd2`
 
 هذا السجل يوضح قرارات المالك الأحدث ويقدّمها على أي صياغة سابقة متعارضة في نطاقها. لا يثبت هذا السجل أن التنفيذ البرمجي أو الاختبارات أو النشر قد اكتملت.
@@ -43,7 +43,7 @@
 ## 5. الفروع التاريخية — وقف المطابقة الدلالية الموسعة
 
 - أوقف المالك صراحة مشروع المقارنة الدلالية الكاملة لـ1,665 SHA/مرشحاً، ولا يُطلب استكمال هذه المقارنة أو تقديمها شرطاً لإنهاء المرحلة.
-- لا تنشأ فروع تطوير جديدة أو أجسام موازية. كل إصلاح أو دمج مطلوب يتم داخل `codex/mawda-full-platform-implementation` فقط.
+- لا تنشأ فروع تطوير جديدة أو أجسام موازية. كل إصلاح أو دمج مطلوب يتم داخل `codex/X-MOOD PLATFORM-full-platform-implementation` فقط.
 - المطلوب الآن جرد الفروع الأخرى، وتوثيق الاسم وSHA الرأس، وتصنيف ما هو تاريخي/مكرر/مرتبط بوثائق أو تغييرات معروفة بالاعتماد على الأدلة المتاحة، دون إجراء المقارنة الدلالية الشاملة.
 - لا يُحذف أي فرع في هذه المرحلة. يقدم سجل الحذف المقترح للمالك للموافقة الصريحة المستقلة قبل أي حذف.
 - فرع `main` ليس فرع تطوير ولا يدمج إليه شيء ضمن هذه المرحلة. مختبر محاكاة 5000 شخصية ومستودعه خارج نطاق هذه المهمة ولا يُمس.
@@ -74,21 +74,21 @@
 | `codex/featured-ads-secure-lifecycle-20261118` | `b15b643f14bc6c1196bf914190778e053e2ac9b1` |
 | `codex/featured-ads-serving-foundation` | `0fe15db693eb0a36a73c11a6e563e189069e74ba` |
 | `codex/governance-biometric-integration-2026-11-19` | `619eab643e2d5849b3b2c055461d53ba2be01753` |
-| `codex/mawda-unified-constitution-vision-2026-11-19` | `53bf236076d617f625b1b4225eb014e5c90e17fb` |
-| `codex/mawdda-biometric-proof-gate-2026-11-20` | `73b53918e2de76d97d9f9cf7dff1706cc9d124b5` |
-| `codex/mawdda-cleanup-report-20261125T163333Z` | `c158ae1dd9b16648c0175e2f3ab0dde865bc79eb` |
-| `codex/mawdda-deep-governance-audit-2026-11-19` | `ae21101e7e76001b64b43b6bf515c85ea028f34e` |
-| `codex/mawdda-economy-selective-port-2026-11-19` | `7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0` |
-| `codex/mawdda-group-call-capacity-2026-11-20-r2` | `c0a14ef27b3c0442c969f872243214e637cdc188` |
-| `codex/mawdda-group-call-capacity-2026-11-20` | `2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a` |
-| `codex/mawdda-independent-verification-cycles-2026-11-20` | `615f9f974ea9e252772bee43339261288b7a2729` |
-| `codex/mawdda-independent-verification-cycles-dev-2026-11-20` | `2064bbcc98aa360ac2d46d05d15cbf8f90561817` |
-| `codex/mawdda-retention-approval-ci-repair-2026-11-19` | `179ba95fa582082c7ed32c3f3016b899b414b0ca` |
-| `codex/mawdda-role-capacity-after-retention-2026-11-19` | `5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51` |
-| `codex/mawdda-role-capacity-consolidation-2026-11-19` | `7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c` |
-| `codex/mawdda-role-capacity-final-2026-11-19` | `138d9b5d6624d111d61b6b71bf0cb60a8b17050d` |
-| `codex/mawdda-step1-role-reconcile-2026-11-19` | `ea6b05253ab702e773611ec48d31518a50943acd` |
-| `codex/mawdda-super-owner-biometric-state-machine-2026-11-20` | `40845f2de04106081640b9e83bb8d0fa983fbf49` |
+| `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19` | `53bf236076d617f625b1b4225eb014e5c90e17fb` |
+| `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20` | `73b53918e2de76d97d9f9cf7dff1706cc9d124b5` |
+| `codex/X-MOOD PLATFORM-cleanup-report-20261125T163333Z` | `c158ae1dd9b16648c0175e2f3ab0dde865bc79eb` |
+| `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | `ae21101e7e76001b64b43b6bf515c85ea028f34e` |
+| `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` | `7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0` |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2` | `c0a14ef27b3c0442c969f872243214e637cdc188` |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20` | `2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a` |
+| `codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20` | `615f9f974ea9e252772bee43339261288b7a2729` |
+| `codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20` | `2064bbcc98aa360ac2d46d05d15cbf8f90561817` |
+| `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` | `179ba95fa582082c7ed32c3f3016b899b414b0ca` |
+| `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19` | `5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51` |
+| `codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19` | `7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c` |
+| `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | `138d9b5d6624d111d61b6b71bf0cb60a8b17050d` |
+| `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19` | `ea6b05253ab702e773611ec48d31518a50943acd` |
+| `codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20` | `40845f2de04106081640b9e83bb8d0fa983fbf49` |
 | `codex/phase1-ci-coverage-role-store-2026-11-20` | `d46cd7095915bf98480ef38574356c62d72e6a95` |
 | `codex/phase1-direct-call-transaction-revalidation-2026-11-20` | `b78817d0e6d7a73398fcce1d54c7df4f6707d045` |
 | `codex/phase1-featured-ad-geography-all-arab-2026-11-20` | `ac22ff635c41e4a36603c8864af53942e22e3fcb` |

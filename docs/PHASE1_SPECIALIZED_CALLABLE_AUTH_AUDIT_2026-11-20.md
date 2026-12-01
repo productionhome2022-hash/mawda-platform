@@ -2,7 +2,7 @@
 
 ## Scope and method
 
-Read-only source audit on `codex/phase1-specialist-callable-auth-2026-11-20`, created from the current `codex/mawdda-phase1-unified-2026-11-19` development line. Reviewed:
+Read-only source audit on `codex/phase1-specialist-callable-auth-2026-11-20`, created from the current `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19` development line. Reviewed:
 
 - `functions/src/advertising-governance.ts`
 - `functions/src/index.ts`, including the advertising intake, production application, timed-ad campaign, specialist-grant, and contract callable sections.
@@ -52,7 +52,7 @@ Client-supplied scope strings, role labels, or arbitrary document IDs are not au
 2. Add a server-only authorization helper that loads grants from Firestore and derives scope from the canonical resource document inside the trusted callable path.
 3. Keep platform Owner authority exclusive; reject malformed, stale, suspended, revoked, expired, cross-family, missing, and mismatched grants.
 4. Add callable-level Emulator allow/deny tests for Owner, valid assigned scope, wrong scope, expired/suspended/revoked/missing grants, and cross-family permission attempts.
-5. Run exact-head Validate Mawda and Mawdda domain regression before any delegated capability is considered.
+5. Run exact-head Validate X-MOOD PLATFORM and X-MOOD PLATFORM domain regression before any delegated capability is considered.
 
 ## Acceptance status
 

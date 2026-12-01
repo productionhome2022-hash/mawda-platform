@@ -9,7 +9,7 @@ index 00000000..80fbb001
 +**الإصدار:** 1.0  
 +**التاريخ:** 19 نوفمبر 2026  
 +**فرع التكامل المخصص:** `codex/economic-phase-controlled-integration-2026-11-19`  
-+**الفرع المرجعي الذي أُنشئ منه:** `codex/mawda-full-platform-implementation`  
++**الفرع المرجعي الذي أُنشئ منه:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 +**SHA الأساس عند إنشاء الفرع:** `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`  
 +**الحالة:** OPEN — خطة تنفيذ وضبط تكامل، وليست شهادة اكتمال أو إذناً للنشر.
 +
@@ -45,12 +45,12 @@ index 00000000..80fbb001
 +| PR #22 | `codex/economic-phase1-closeout-2026-11-18` | +124 / -92، 34 ملفاً | مراجعة تقارير الإغلاق والقرارات واختبارات المكالمات والمكافآت؛ تحقق من تكرار/تعارض PR #31 |
 +| PR #28 | `codex/economy-recovery-2026-11-18` | +618 / -92، 105 ملفات | فرع تجميعي شديد الاتساع؛ لا دمج شامل. استخراج فقط التغييرات الفريدة الموثقة بعد تحليل الاعتماديات |
 +| PR #24 | `codex/featured-ads-secure-lifecycle-20261118` | +199 / -93، 58 ملفاً | مراجعة دورة الإعلانات المميزة/الوسائط/الملصقات والاختبارات، ومقارنتها مع PR #31 |
-+| PR #25 | `codex/mawda-phase2-hardening` | +78 / -2120، 23 ملفاً | خط أساس قديم جداً؛ مراجعة تغييرات أمان الوسائط فقط مقابل الكود الحالي، لا إعادة دمج البنية القديمة |
-+| PR #26 | `codex/mawdda-test-account-system` | +37 / -1124، 11 ملفاً | استخراج مصفوفة التغطية وأدوات الحسابات التجريبية الآمنة فقط؛ عدم خلطها بمختبر 5,000 |
-+| PR #27 | `codex/mawdda-unified-final` | +17 / -1249، 5 ملفات | مراجعة تجديد البريد والملف الشخصي فقط؛ انتقاء أي delta غير موجود بالأساس الحالي |
-+| PR #35 | `codex/mawdda-retention-approval-ci-repair-2026-11-19` | +12 / 0، 8 ملفات | فرع قريب من التطوير الحالي؛ إصلاح version لكتالوج المتجر وقرار الاحتفاظ واختبارات المحفظة. لا يُدمج قبل CI كامل أخضر |
-+| PR #38 | `codex/mawdda-role-capacity-final-2026-11-19` | +24 / 0، 12 ملفاً | فرع مكدّس فوق PR #35؛ مراجعة سعة الأدوار واختباراته، ولا يخلط بمتطلبات اقتصاد المستخدم إلا حيث تؤثر صلاحيات المالك |
-+| PR #34 | `codex/mawdda-deep-governance-audit-2026-11-19` | وثائق تدقيق | مصدر تدقيق حوكمي؛ ترحيل النتائج إلى هذا المسار مع حفظ التقرير الأصلي |
++| PR #25 | `codex/X-MOOD PLATFORM-phase2-hardening` | +78 / -2120، 23 ملفاً | خط أساس قديم جداً؛ مراجعة تغييرات أمان الوسائط فقط مقابل الكود الحالي، لا إعادة دمج البنية القديمة |
++| PR #26 | `codex/X-MOOD PLATFORM-test-account-system` | +37 / -1124، 11 ملفاً | استخراج مصفوفة التغطية وأدوات الحسابات التجريبية الآمنة فقط؛ عدم خلطها بمختبر 5,000 |
++| PR #27 | `codex/X-MOOD PLATFORM-unified-final` | +17 / -1249، 5 ملفات | مراجعة تجديد البريد والملف الشخصي فقط؛ انتقاء أي delta غير موجود بالأساس الحالي |
++| PR #35 | `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` | +12 / 0، 8 ملفات | فرع قريب من التطوير الحالي؛ إصلاح version لكتالوج المتجر وقرار الاحتفاظ واختبارات المحفظة. لا يُدمج قبل CI كامل أخضر |
++| PR #38 | `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | +24 / 0، 12 ملفاً | فرع مكدّس فوق PR #35؛ مراجعة سعة الأدوار واختباراته، ولا يخلط بمتطلبات اقتصاد المستخدم إلا حيث تؤثر صلاحيات المالك |
++| PR #34 | `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | وثائق تدقيق | مصدر تدقيق حوكمي؛ ترحيل النتائج إلى هذا المسار مع حفظ التقرير الأصلي |
 +| PR #32/#33 | فروع الحوكمة/البيومتري | متشعبة ومتداخلة | مصالحة مستقلة؛ لا دمج الاثنين. نقل ما يلزم من صلاحيات المالك والتدقيق فقط بعد حسم سياسة البيومتري |
 +| PR #2 | فرع المنصة الكامل مقابل main | واسع النطاق | خارج نطاق دمج هذه المرحلة إلى main؛ main غير صالح كهدف دمج مباشر حتى استبدال قواعده وبنيته القديمة بمراجعة شاملة |
 +
@@ -271,12 +271,12 @@ index 00000000..80fbb001
 +
 +### 11.1 نجاح مثبت في مختبر 5,000 شخصية
 +
-+- Workflow run: `44476167496` — [تشغيل المحاكاة](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/44476167496).
++- Workflow run: `44476167496` — [تشغيل المحاكاة](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/44476167496).
 +- Lab branch SHA: `fdc25b2893b832ec34de6ab2eb10cab73e3d764e`.
 +- Exact platform source SHA checked out by the lab: `63916ade25d9c6d5db640204637053042415fa06` (commit subject: return server catalog version from transactional publish).
 +- Result: 8/8 test cases passed; `completedRows=5000`; all 13 reported lifecycle counters reached 5000.
 +- Covered stages: premium entitlement provisioning, store purchase, receipt/ledger verification, greeting and pinned section, peer profile view, profile analytics, discovery, boosted discovery, block/unblock, push-token lifecycle, room join, event listing, event RSVP.
-+- A machine-readable report artifact was uploaded: `mawdda-5000-simulation-44476167496`, artifact ID `14507784453`, SHA-256 `dc8292bd38b0c273c5eca28c6200d97058ab98ba6f667e52621c8a33b3cecf8c`.
++- A machine-readable report artifact was uploaded: `X-MOOD PLATFORM-5000-simulation-44476167496`, artifact ID `14507784453`, SHA-256 `dc8292bd38b0c273c5eca28c6200d97058ab98ba6f667e52621c8a33b3cecf8c`.
 +- **Scope limitation:** this run does not establish 5,000-persona call billing, group-call media, Media Saver/local downloads, full media scanner throughput, manual payment, featured-ad financial settlement, or every economic lifecycle. It is a successful 5,000-persona member/store/profile/discovery/room/event scenario only. It does not close the economic phase.
 +
 +### 11.2 Exact-head CI findings on PR #35
@@ -385,7 +385,7 @@ index 00000000..bf514960
 --- /dev/null
 +++ b/docs/ECONOMIC_PHASE_EXECUTION_CHECKLIST_AND_STAGE_CLOSURE_2026-11-19.md
 @@ -0,0 +1,95 @@
-+# سجل الإغلاق التنفيذي المرحلي — Mawdda Platform 2026
++# سجل الإغلاق التنفيذي المرحلي — X-MOOD PLATFORM 2026
 +
 +**البرنامج:** ECON-PHASE-001  
 +**الإصدار:** 1.0  
@@ -468,7 +468,7 @@ index 00000000..bf514960
 +- الفروع: 46 فرعاً ظاهراً في الصفحة الأولى (100 عنصر كحد أقصى)، بما فيها `main` وفروع `archive/*` وفروع `codex/*`.
 +- طلبات الدمج: 34 طلباً ظاهراً في الصفحة الأولى (100 عنصر كحد أقصى): 15 مفتوحاً و19 مغلقاً؛ من المغلق 7 مدمج و12 مغلق دون دمج.
 +- تمت قراءة قائمة الملفات المتغيرة لكل طلب دمج مفتوح ذي صلة: #39، #38، #35، #34، #33، #32، #31، #30، #28، #27، #26، #25، #24، #22، #2. تبيّن وجود تداخلات فعلية في ملفات محورية مثل `functions/src/index.ts` وملفات المحفظة/الشراء/المتجر/الإعلانات/المكالمات والحوكمة؛ لذلك لا يجوز الدمج التلقائي.
-+- workflows الموجودة في فرع التكامل: `android-signed-release.yml`، `bootstrap-native-platforms.yml`، `flutter-ci.yml`، `mawdda-domain-regression.yml`، `mawdda-test-center.yml`، `resolve-flutter-lock.yml`، `validate.yml`.
++- workflows الموجودة في فرع التكامل: `android-signed-release.yml`، `bootstrap-native-platforms.yml`، `flutter-ci.yml`، `X-MOOD PLATFORM-domain-regression.yml`، `X-MOOD PLATFORM-test-center.yml`، `resolve-flutter-lock.yml`، `validate.yml`.
 +- قراءة GitHub rulesets أعادت قائمة فارغة. فحص حماية `main` تعذر بسبب صلاحية API غير متاحة للتكامل (403)، لذلك لا يمكن تأكيد إعدادات Branch Protection من هذا الاتصال.
 +- نقاط جرد مفتوحة: استكمال صفحات الفروع/طلبات الدمج إن تجاوزت الصفحة الأولى، مراجعة جميع الفروع غير المرتبطة بطلب مفتوح، مراجعة commits والملفات المتغيرة كاملة لكل PR، تدقيق workflows والـ security features المتاحة، وتصنيف كل تغيير إلى port/duplicate/stale/archive/block.
 +
@@ -485,7 +485,7 @@ index 3fcd1dc5..8786ed14 100644
 --- a/docs/IMPLEMENTATION_TRACEABILITY.md
 +++ b/docs/IMPLEMENTATION_TRACEABILITY.md
 @@ -620,80 +620,92 @@ Status: **implemented in source; automated validation pending; device/network ac
- - CodeQL run [44183648075](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44183648075) completed successfully, including JavaScript/TypeScript and Actions analysis.
+ - CodeQL run [44183648075](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44183648075) completed successfully, including JavaScript/TypeScript and Actions analysis.
  - This is exact-head automated CI evidence only. It does not prove live Firebase/GCS/Cloud Run behavior, physical-device acceptance, 5,000-persona completion, or release readiness.
  
  ### Featured advertising — AD-001 remains the first implementation priority
@@ -501,9 +501,9 @@ index 3fcd1dc5..8786ed14 100644
  - CALL-002 remains unimplemented: no connected-time metering, atomic per-party billing allocation, balance debit or call wallet ledger. The approved 120/400 per-minute allocation rules are not sufficient to infer a rounding/billing unit; owner decision is still required before enabling paid continuation.
  
  ### 5,000-persona lab
- - Lab PR #2 retry branch is at `f024ebda492add4028f0ffb2a6901953e9ece48b`; its harness validation run [43772590541](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43772590541) passed.
- - Lab PR #3 contention/runtime branch validation run [43783308441](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43783308441) passed on `f148e25f5bd6579c3f5f301db3b0b0f588817557).
- - The latest full simulation available in the audit, run [43773980276](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43773980276), failed at RSVP contention (851/5,000 lifecycle completions). Harness validation is not a full simulation. No 5,000/5,000 acceptance is claimed.
+ - Lab PR #2 retry branch is at `f024ebda492add4028f0ffb2a6901953e9ece48b`; its harness validation run [43772590541](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43772590541) passed.
+ - Lab PR #3 contention/runtime branch validation run [43783308441](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43783308441) passed on `f148e25f5bd6579c3f5f301db3b0b0f588817557).
+ - The latest full simulation available in the audit, run [43773980276](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43773980276), failed at RSVP contention (851/5,000 lifecycle completions). Harness validation is not a full simulation. No 5,000/5,000 acceptance is claimed.
  - The connected GitHub actions interface exposes run/job reads and reruns, but no workflow-dispatch operation; a new full simulation has not been dispatched.
  
  ### Execution order
@@ -583,7 +583,7 @@ index 00000000..ff0c12d0
 --- /dev/null
 +++ b/docs/LEGAL_GOVERNANCE_DOCUMENT_CONTROL_AUDIT_2026-11-19.md
 @@ -0,0 +1,133 @@
-+# تدقيق ضبط الوثائق القانونية والحوكمة — Mawdda 2026
++# تدقيق ضبط الوثائق القانونية والحوكمة — X-MOOD PLATFORM 2026
 +
 +**التاريخ:** 19 نوفمبر 2026  
 +**فرع العمل:** `codex/economic-phase-controlled-integration-2026-11-19`  
@@ -638,7 +638,7 @@ index 00000000..ff0c12d0
 +
 +### 4.2 تعارض وصف التحقق البيومتري
 +
-+- إشعار الخصوصية يصف إصداراً أولياً يستخدم Android BiometricPrompt وApple LocalAuthentication، ويذكر أن مودة لا تستقبل القوالب الخام.
++- إشعار الخصوصية يصف إصداراً أولياً يستخدم Android BiometricPrompt وApple LocalAuthentication، ويذكر أن X-MOOD PLATFORM لا تستقبل القوالب الخام.
 +- `LOCAL_BIOMETRIC_INTEGRATION.md` يوضح أن المصادقة المحلية وحدها لا تثبت الهوية ولا تحقق إثباتاً خادمياً، وأن مكافأة 1,500 كوين معطلة حتى وجود challenge وتوقيع ومكافحة replay.
 +- فرع الحوكمة PR #33 يقدم نموذج مراجعة يدوية لملف/تحدي صوتي أو مرئي من المالك، وهو تغيير جوهري عن معنى المصادقة المحلية. لم تُسجل موافقة مالك صريحة نهائية على هذا المعنى في سجل القرارات بعد.
 +
@@ -738,7 +738,7 @@ index 79ce868d..445238d0 100644
  
  ## CREATOR-001 — Fifth Media Workspace route: Creator Content & Influencer Proposals (16 November 2026)
  
- **Authority:** Explicit owner approval in the Mawdda HQ conversation on 16 November 2026. This is a binding product-scope decision, not evidence of implementation or legal clearance.
+ **Authority:** Explicit owner approval in the X-MOOD PLATFORM HQ conversation on 16 November 2026. This is a binding product-scope decision, not evidence of implementation or legal clearance.
  
  - Add a fifth peer-level Media Workspace destination named **Creator Content & Influencer Proposals** for influencers, YouTubers, public-page owners, video creators, photographers and advertising-content producers.
  - Creators may submit a public channel/account/post/portfolio URL, supported media uploaded through the secure media pipeline, or a written proposal with optional attachments. The platform/source name and a substantive proposal description are required.
@@ -783,12 +783,12 @@ index 79ce868d..445238d0 100644
  | المعرّف | القرار المعتمد من المالك | حالة التنفيذ / بوابة القبول |
  |---|---|---|
  | LAUNCH-PAY-001 | المرحلة الأولى بلا بوابة دفع أو checkout أو تحصيل آلي؛ الاتفاق والدفع بالتواصل المباشر مع Super Owner فقط، والاعتماد اليدوي بعد تحقق خارجي موثق | مسار طلبات الشراء اليدوي موجود جزئياً؛ يلزم إثبات سجل التدقيق الكامل، حماية MFA، واختبارات عدم إصدار الكوينز قبل اعتماد المالك |
- | LAUNCH-APK-001 | موقع Mawdda قناة APK الأساسية والموصى بها، وليست حصرية؛ يجوز التوزيع عبر قنوات موثوقة إضافية بموافقة المالك | أضيفت سياسة exact-host لروابط HTTPS وقائمة مضيفين معتمدة؛ يلزم ضبط النطاق الأساسي والمرايا، بناء Release موقّع، اختبار الأجهزة والنشر العام |
- | LAUNCH-SIGN-001 | كل القنوات توزع التطبيق الرسمي نفسه وبهوية توقيع Mawdda المتوافقة؛ لا APK غير موقع أو Debug | workflow توقيع يدوي موجود لكنه لم يثبت تشغيله؛ النسخ الاحتياطية المشفرة والأسرار والبناء والتحقق الفعلي ما زالت بوابات مفتوحة |
+ | LAUNCH-APK-001 | موقع X-MOOD PLATFORM قناة APK الأساسية والموصى بها، وليست حصرية؛ يجوز التوزيع عبر قنوات موثوقة إضافية بموافقة المالك | أضيفت سياسة exact-host لروابط HTTPS وقائمة مضيفين معتمدة؛ يلزم ضبط النطاق الأساسي والمرايا، بناء Release موقّع، اختبار الأجهزة والنشر العام |
+ | LAUNCH-SIGN-001 | كل القنوات توزع التطبيق الرسمي نفسه وبهوية توقيع X-MOOD PLATFORM المتوافقة؛ لا APK غير موقع أو Debug | workflow توقيع يدوي موجود لكنه لم يثبت تشغيله؛ النسخ الاحتياطية المشفرة والأسرار والبناء والتحقق الفعلي ما زالت بوابات مفتوحة |
  | LAUNCH-PWA-001 | تثبيت نسخة الويب كتطبيق PWA في المرحلة الأولى على Android وSafari iOS ومتصفحات سطح المكتب المدعومة | manifest وإرشادات التثبيت موجودة؛ يلزم اختبار installability فعلي لكل متصفح/جهاز وتوثيق القيود |
  | LAUNCH-IOS-001 | تأجيل التطبيق الأصلي ومتجر Apple ورسوم العضوية؛ لا يُخلط Safari PWA مع تطبيق iOS أصلي | قرار موثق؛ التسجيل الأصلي والتوقيع والاختبارات والنشر مؤجلة |
  | LAUNCH-PLAY-001 | تأجيل Google Play ورسوم Play Console إلى ما بعد نجاح التجربة وموافقة المالك | قرار موثق؛ عند الانتقال يجب إعداد حزمة المتجر المناسبة (AAB عادة للتطبيقات الجديدة) واختبار توافق التوقيع والتحديث |
- | ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع Mawdda؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
+ | ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع X-MOOD PLATFORM؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
  | LAUNCH-CLOUD-001 | عدم تفعيل Blaze أو خدمات/اشتراكات مدفوعة أو إجراء نشر/تغيير إنتاجي دون موافقة منفصلة وتقدير تكلفة وأهلية | قرار موثق؛ لم يتم تفعيل فوترة أو نشر إنتاجي ضمن هذا التغيير |
  
  **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
@@ -841,17 +841,17 @@ index 00619459..d38dc209 100644
 --- a/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
 +++ b/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
 @@ -1,67 +1,79 @@
- # فهرس الوثائق ومصالحة المصادر — Mawdda 2026
+ # فهرس الوثائق ومصالحة المصادر — X-MOOD PLATFORM 2026
  
  **تاريخ الحصر:** 19 نوفمبر 2026  
  **الفترة المطلوبة:** 16–19 نوفمبر 2026 (UTC)  
--**الفرع الذي أُنشئت عليه هذه النسخة:** `codex/mawda-full-platform-implementation`
-+**الفرع المرجعي الأصلي:** `codex/mawda-full-platform-implementation`  
+-**الفرع الذي أُنشئت عليه هذه النسخة:** `codex/X-MOOD PLATFORM-full-platform-implementation`
++**الفرع المرجعي الأصلي:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 +**فرع توحيد خطة المرحلة الاقتصادية:** `codex/economic-phase-controlled-integration-2026-11-19`
  
  ## الملفات المركزية الجديدة
  - [سجل العقود والحوكمة الموحد](MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
- - [دستور مودة الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md)
+ - [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md)
  - [الرؤية الشاملة الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md)
  - [سجل القرارات والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
  
@@ -896,7 +896,7 @@ index 00619459..d38dc209 100644
  4. تبقى سياسة اختيار الاحتفاظ وموافقة الطرفين معلقة.
  5. المكافأة البيومترية 1500 كوين معطلة حتى الإثبات الخادمي التشفيري.
  6. فوترة المكالمات المفتوحة ودفع العمولة والدفع الآلي تبقى معطلة حتى استكمال الشروط والاختبارات والموافقة.
- 7. شعار الشركة الرسمي أصل مستقل؛ لا يُستبدل بشعار Mawdda، ولا تُنشأ نسخة مصطنعة. يلزم ربط ملف الأصل المصدق من المالك في سجل الأصول.
+ 7. شعار الشركة الرسمي أصل مستقل؛ لا يُستبدل بشعار X-MOOD PLATFORM، ولا تُنشأ نسخة مصطنعة. يلزم ربط ملف الأصل المصدق من المالك في سجل الأصول.
  8. لا دمج إلى main أو نشر أو إنتاج أو فوترة أو موارد مدفوعة دون موافقة مستقلة.
  
  ## بوابة مراجعة المالك
@@ -925,7 +925,7 @@ diff --git a/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md b/docs/MAWADDA_UNIFIED_CO
 index 879604b0..32420edf 100644
 --- a/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
 +++ b/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-@@ -138,80 +138,93 @@ Mawdda Media Saver منتج موحد لحفظ الوسائط محلياً في 
+@@ -138,80 +138,93 @@ X-MOOD PLATFORM Media Saver منتج موحد لحفظ الوسائط محلياً في 
  - المكاتب التابعة: حلب، سوريا؛ غازي عنتاب، كهرمان مرعاش، أنطاكيا، إسطنبول، تركيا؛ الجزائر العاصمة ووهران، الجزائر؛ القاهرة، مصر.
  - بيانات البريد والهاتف الرسمية لا تكتب أو تُخمن من ذاكرة غير موثقة؛ تؤخذ من سجل بيانات الشركة المعتمد والوثيقة المصدرية.
  - رأس العقد يميز الشركة عن المنتج، ويعرض الشعار والاسم ووسائل الاتصال والعنوان الرئيسي والمكاتب حسب النسخة المعتمدة، دون إظهار بيانات شخصية غير لازمة.
@@ -948,7 +948,7 @@ index 879604b0..32420edf 100644
  
  **ب. مصادقة الجهاز المحلية:**
  - LocalAuthentication/BiometricPrompt تتحقق محلياً من حضور المستخدم على جهازه فقط؛ لا تثبت وحدها الهوية المدنية أو liveness أو قرار التوثيق اليدوي أو إثباتاً تشفيرياً للخادم.
- - لا ترفع Mawdda عينات/قوالب/صور البصمة أو الوجه في مسار المصادقة المحلية. نجاح النافذة المحلية أو تصريح العميل لا يمنح 1,500 BetaCoins ولا شارة التوثيق اليدوي.
+ - لا ترفع X-MOOD PLATFORM عينات/قوالب/صور البصمة أو الوجه في مسار المصادقة المحلية. نجاح النافذة المحلية أو تصريح العميل لا يمنح 1,500 BetaCoins ولا شارة التوثيق اليدوي.
  - أي مزود تحقق تشفيري/خارجي آخر يحتاج موافقة ومراجعة مستقلة ولا يستبدل المسار اليدوي المعتمد تلقائياً.
  
  ## 15. الأمن والخصوصية والبيانات
@@ -963,7 +963,7 @@ index 879604b0..32420edf 100644
  
  - Flutter/Dart، Firebase Authentication، Firestore، Storage، Cloud Functions، PWA، Android، iOS وفق مصفوفة القدرات.
  - Firebase المعتمد: `mawda-app-2026`، Project Number `697303475139`.
- - تسجيل iOS الحالي `com.mawdda.platform.app` محمي: لا تغيير أو حذف أو إعادة إنشاء أو استبدال إعداداته الصحيحة دون موافقة مستقلة.
+ - تسجيل iOS الحالي `com.X-MOOD PLATFORM.platform.app` محمي: لا تغيير أو حذف أو إعادة إنشاء أو استبدال إعداداته الصحيحة دون موافقة مستقلة.
  - Android يحافظ على هوية مفتاح التوقيع المعتمدة؛ لا مفتاح جديد ولا نشر Debug كإصدار عام. لا ترفع مفاتيح أو أسرار.
  - PWA لا يخزن الرسائل أو المحفظة أو بيانات الاعتماد في Cache غير آمن.
  - بيئة التطوير والمحاكيات منفصلة عن الإنتاج؛ لا تشغيل اختبارات أو seed على بيانات حقيقية.
@@ -980,7 +980,7 @@ index 879604b0..32420edf 100644
  
  - كل بند في الرؤية والدستور له معرف تتبع، ملف/مسار، اختبار، SHA، دليل ومالك قرار.
  - بحسب الحاجة: Flutter Analyze/Tests، Unit/Widget، Functions، Firestore/Storage Emulator، قواعد الأمان، تكامل، اقتصاد، احتفاظ، حجوزات، مكالمات، إعلانات، CodeQL وفحص البرمجيات الضارة.
- - مختبر 5000 شخصية مستودع مستقل: `productionhome2022-hash/mawdda-5000-simulation-lab`. لا يعلن نجاح 5000 إلا بتقرير يثبت SHA المنصة والمختبر والسيناريو والحجم والمدة والنتائج.
+ - مختبر 5000 شخصية مستودع مستقل: `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab`. لا يعلن نجاح 5000 إلا بتقرير يثبت SHA المنصة والمختبر والسيناريو والحجم والمدة والنتائج.
  - التمييز إلزامي بين كتابة الكود، نجاح التحليل، نجاح الاختبار، نجاح البناء، التوقيع، قبول الجهاز الحقيقي، النشر.
  - أي إخفاق يمنع إغلاق المسار المعني؛ لا تتجاوز الفجوات ولا تخفِها.
  
@@ -1042,7 +1042,7 @@ index 5945a07e..575feadc 100644
  
  ## 5. الوسائط والذاكرة المحلية
  
- صور/GIF/صوت/فيديو بحدود تقنية صارمة، ماسح آمن، حجر، مشتقات، صلاحيات وصول واحتفاظ. PDF للمالك المثبت فقط. Mawdda Media Saver منتج موحد للحفظ المحلي مع تحقق استحقاق خادمي لكل عملية، دون تمديد الاحتفاظ السحابي. أوضاع الاحتفاظ محددة، لكن سلطة اختيار الوضع وموافقة الطرفين ما زالت مسألة معلقة، لذا لا حذف حي مبني على افتراض.
+ صور/GIF/صوت/فيديو بحدود تقنية صارمة، ماسح آمن، حجر، مشتقات، صلاحيات وصول واحتفاظ. PDF للمالك المثبت فقط. X-MOOD PLATFORM Media Saver منتج موحد للحفظ المحلي مع تحقق استحقاق خادمي لكل عملية، دون تمديد الاحتفاظ السحابي. أوضاع الاحتفاظ محددة، لكن سلطة اختيار الوضع وموافقة الطرفين ما زالت مسألة معلقة، لذا لا حذف حي مبني على افتراض.
  
  ## 6. الاقتصاد الموحد
  
@@ -1064,7 +1064,7 @@ index 5945a07e..575feadc 100644
  
  مركز العقود عبر الويب حصراً. نماذج منفصلة للعضوية والتكليفات والإعلانات والمندوبين والمؤثرين والإشراف القانوني والتفويض والتعليق/الإنهاء. الاتفاقية العامة للمؤثر منفصلة عن عقد كل عمل. العمولة تحدد لكل إعلان بقرار المالك ويقبلها المندوب صراحة؛ لا معدل عام. التوقيع متبادل والتحقق والتدقيق والأرشفة إلزامية. لا صرف عمولة قبل تعريف التسوية والضرائب والرسوم والاسترداد والنزاعات والمراجعة القانونية.
  
- ## 10. Mawdda AI
+ ## 10. X-MOOD PLATFORM AI
  
  مساعد تقني وشخصيات اجتماعية AI مستقبلية بوسم واضح، فصل بيانات، موافقة، اعتدال وسلامة، 18+ للمحتوى الرومانسي، ميزانيات وحدود إيقاف. هذه رؤية معتمدة وليست خدمة مكتملة أو إذناً بإطلاقها.
  

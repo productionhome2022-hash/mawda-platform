@@ -1,5 +1,5 @@
-BRANCH: codex/mawdda-step1-role-reconcile-2026-11-19
-REF: refs/remotes/origin/codex/mawdda-step1-role-reconcile-2026-11-19
+BRANCH: codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19
+REF: refs/remotes/origin/codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19
 SHA: ea6b05253ab702e773611ec48d31518a50943acd
 
 MERGE BASE: 8a1c8d0b93ed43570c523ab2d8c2598648ddac0e
@@ -8,7 +8,7 @@ MERGE BASE: 8a1c8d0b93ed43570c523ab2d8c2598648ddac0e
 397	32
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
@@ -28,7 +28,7 @@ M	functions/test/integration/wallet-store.integration.test.js
 A	functions/test/platform-role-identities.test.js
 
 === CHANGE SUMMARY ===
- .github/workflows/mawdda-domain-regression.yml     |   4 +
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |   4 +
  .github/workflows/validate.yml                     |   2 +
  docs/IMPLEMENTATION_TRACEABILITY.md                |  17 ++-
  .../MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md |  20 +++

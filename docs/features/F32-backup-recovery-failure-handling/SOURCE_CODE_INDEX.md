@@ -21,8 +21,8 @@
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-complete-recovery-20261121T191525Z_docs_mawdda-comprehensive-audit-20261121T042744Z_manifest-codex_mawda-full-platform-implementation.txt`
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-complete-recovery-20261121T191525Z_docs_mawdda-comprehensive-audit-20261121T042744Z_manifest-codex_mawda-phase2-hardening.txt`
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-complete-recovery-20261121T191525Z_docs_mawdda-comprehensive-audit-20261121T042744Z_manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economy-recovery-2026-11-18.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economy-recovery-2026-11-18.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economy-recovery-2026-11-18.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy-recovery-2026-11-18.txt`
 - `docs/_archive/recovery-conflict-snapshots-2026-11-24/AD_VIEWING_AND_OWNER_SOVEREIGN_ECONOMY_POLICY_2026-11-22.md`
 - `docs/_archive/recovery-conflict-snapshots-2026-11-24/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`
 - `docs/_archive/recovery-conflict-snapshots-2026-11-24/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md`

@@ -1,4 +1,4 @@
-# Mawdda Platform 2026 — Structural Governance & Biometric Verification Decisions
+# X-MOOD PLATFORM 2026 — Structural Governance & Biometric Verification Decisions
 
 **Decision date:** 2026-11-19  
 **Status:** Owner-approved requirements; implementation is in progress on an isolated development branch. This document is not evidence that the workflows are already implemented or production-ready.
@@ -24,7 +24,7 @@ Do not deploy, merge to `main`, change production Firebase resources, enable pai
 ### 2.1 Member submission
 
 - Biometric verification is voluntary and initiated from the member's account.
-- The member records an audio sample reading a short phrase generated/displayed by Mawdda from the platform's approved phrase options.
+- The member records an audio sample reading a short phrase generated/displayed by X-MOOD PLATFORM from the platform's approved phrase options.
 - The member then records a live video clip of movement using the in-app camera. Required duration: **3–5 seconds**.
 - The request is submitted with the account's registered full name, username, immutable UID, and registered gender value, plus submission timestamp and attempt number.
 - A member may have only one active/pending request at a time. Repeated submissions, modified clients, and concurrent calls must not create parallel requests or extra attempts.

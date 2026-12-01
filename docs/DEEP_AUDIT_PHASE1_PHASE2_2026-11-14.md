@@ -1,9 +1,9 @@
-# Mawdda Platform — Deep Audit of Phase 1 and Phase 2
+# X-MOOD PLATFORM — Deep Audit of Phase 1 and Phase 2
 **Audit date:** 2026-11-14  
 **Initial audited head:** `4ed7394235ea531e4b4abbb24431731da15eaf47`. This historical audit has been reconciled by the 14 November follow-up below.  
 **Current development head at reconciliation:** `570bfe410d33a8aa698dd1d2bcd2d8b76788743c`.  
-**Current exact-head validation:** [run 43607804675](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43607804675), all 3 jobs successful.  
-**Native build validation:** [run 43606228297](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43606228297), Android debug APK and unsigned iOS build plus native scaffolding commit successful.  
+**Current exact-head validation:** [run 43607804675](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43607804675), all 3 jobs successful.  
+**Native build validation:** [run 43606228297](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43606228297), Android debug APK and unsigned iOS build plus native scaffolding commit successful.  
 **Release decision:** Phase 1 and Phase 2 remain OPEN. This audit is not production approval.
 
 ## 1. Executive result
@@ -147,7 +147,7 @@ At the initial audit snapshot, native Android/iOS projects were absent. Follow-u
 
 ## 7. CI evidence and test scope
 
-Baseline run [43578704801](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43578704801) passed all three jobs on exact commit `5d4bc4c9bf531d5106f9c91a47c1224729391e93`:
+Baseline run [43578704801](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43578704801) passed all three jobs on exact commit `5d4bc4c9bf531d5106f9c91a47c1224729391e93`:
 1. Flutter analysis, unit tests and Web release build.
 2. Cloud Functions TypeScript build/unit suite plus configured Firestore/Auth/Storage emulator integration and rules tests.
 3. Isolated ClamAV scanner source/security tests, container build, processing tests and EICAR detection.

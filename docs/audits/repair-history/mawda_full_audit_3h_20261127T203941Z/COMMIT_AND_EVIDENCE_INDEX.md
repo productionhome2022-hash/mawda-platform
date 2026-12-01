@@ -11,12 +11,12 @@
 /data/data/com.termux/files/home/.cache/gh/run-log-46050254882-1795804358.zip
 /data/data/com.termux/files/home/.cache/gh/run-log-46053231523-1795805852.zip
 /data/data/com.termux/files/home/.cache/gh/run-log-46055971553-1795807214.zip
-/data/data/com.termux/files/home/Mawdda-Workspace/mawda-platform/audit-reports
-/data/data/com.termux/files/home/Mawdda-Workspace/mawda-platform/audit-reports/merged-pr-audit-20261126T173723Z
-/data/data/com.termux/files/home/Mawdda-Workspace/mawda-platform/docs/audit
-/data/data/com.termux/files/home/Mawdda-Workspace/mawda-platform/docs/audits
-/data/data/com.termux/files/home/Mawdda-Workspace/mawda-platform/docs/mawdda-comprehensive-audit-20261121T042744Z
-/data/data/com.termux/files/home/Mawdda-Workspace/mawda-platform/infra/audit-archive
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audit-reports
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audit-reports/merged-pr-audit-20261126T173723Z
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/infra/audit-archive
 /data/data/com.termux/files/home/exec_step1.sh
 /data/data/com.termux/files/home/exec_step10.sh
 /data/data/com.termux/files/home/exec_step11.sh
@@ -69,16 +69,16 @@
 /data/data/com.termux/files/home/exec_step7.sh
 /data/data/com.termux/files/home/exec_step8.sh
 /data/data/com.termux/files/home/exec_step9.sh
-/data/data/com.termux/files/home/mawda-platform/functions/lib/audit-archive.js
-/data/data/com.termux/files/home/mawda-platform/functions/lib/owner-audit-chain.js
-/data/data/com.termux/files/home/mawda-platform/functions/lib/owner-audit-export.js
-/data/data/com.termux/files/home/mawda-platform/functions/src/audit-archive.ts
-/data/data/com.termux/files/home/mawda-platform/functions/src/owner-audit-chain.ts
-/data/data/com.termux/files/home/mawda-platform/functions/src/owner-audit-export.ts
-/data/data/com.termux/files/home/mawda-platform/functions/test/audit-archive.test.js
-/data/data/com.termux/files/home/mawda-platform/functions/test/owner-audit-chain.test.js
-/data/data/com.termux/files/home/mawda-platform/functions/test/owner-audit-export.test.js
-/data/data/com.termux/files/home/mawda-platform/infra/audit-archive
+/data/data/com.termux/files/home/x-mood-platform/functions/lib/audit-archive.js
+/data/data/com.termux/files/home/x-mood-platform/functions/lib/owner-audit-chain.js
+/data/data/com.termux/files/home/x-mood-platform/functions/lib/owner-audit-export.js
+/data/data/com.termux/files/home/x-mood-platform/functions/src/audit-archive.ts
+/data/data/com.termux/files/home/x-mood-platform/functions/src/owner-audit-chain.ts
+/data/data/com.termux/files/home/x-mood-platform/functions/src/owner-audit-export.ts
+/data/data/com.termux/files/home/x-mood-platform/functions/test/audit-archive.test.js
+/data/data/com.termux/files/home/x-mood-platform/functions/test/owner-audit-chain.test.js
+/data/data/com.termux/files/home/x-mood-platform/functions/test/owner-audit-export.test.js
+/data/data/com.termux/files/home/x-mood-platform/infra/audit-archive
 /data/data/com.termux/files/home/mawda_audit_archives
 /data/data/com.termux/files/home/mawda_audit_archives/mawda_audit_20261127T202803Z
 /data/data/com.termux/files/home/mawda_audit_archives/mawda_full_audit_2h_20261127T203641Z
@@ -89,14 +89,14 @@
 /data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/audit-reports/merged-pr-audit-20261126T173723Z
 /data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/docs/audit
 /data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/docs/audits
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/docs/mawdda-comprehensive-audit-20261121T042744Z
+/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
 /data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/infra/audit-archive
 /data/data/com.termux/files/home/mawda_ci_20261127T163816Z/o/report.md
 /data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/audit-reports
 /data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/audit-reports/merged-pr-audit-20261126T173723Z
 /data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/docs/audit
 /data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/docs/audits
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/docs/mawdda-comprehensive-audit-20261121T042744Z
+/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
 /data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/infra/audit-archive
 /data/data/com.termux/files/home/mawda_comprehensive_audit_and_publish.sh
 /data/data/com.termux/files/home/mawda_d_20261127T162859Z/o/report.md
@@ -105,11 +105,11 @@
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/audit-reports/merged-pr-audit-20261126T173723Z
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/docs/audit
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/docs/audits
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/docs/mawdda-comprehensive-audit-20261121T042744Z
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/infra/audit-archive
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/mawda-5000-run-46055971553-detailed-report.md
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/audit
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/mawda-5000-run-46055971553-detailed-report.md
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46048630996_full.log
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46050254882_full.log
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46053231523_full.log
@@ -118,63 +118,63 @@
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/audit-reports/merged-pr-audit-20261126T173723Z
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/docs/audit
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/docs/audits
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/docs/mawdda-comprehensive-audit-20261121T042744Z
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/infra/audit-archive
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/mawda-5000-run-46055971553-detailed-report.md
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 /data/data/com.termux/files/home/mawda_forensic_audit_20261121T115934Z
 /data/data/com.termux/files/home/mawda_full_audit_work_mawda_full_audit_2h_20261127T203641Z
 /data/data/com.termux/files/home/mawda_full_audit_work_mawda_full_audit_3h_20261127T203941Z
 /data/data/com.termux/files/home/mawda_index_forensic_audit.sh
-/data/data/com.termux/files/home/mawdda-audit-M7ey39
-/data/data/com.termux/files/home/mawdda-audit-M7ey39/repo/docs/audit
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/audit
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive-full.txt
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive.txt
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-audit-profile-store.txt
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive-full.txt
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive.txt
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-audit-profile-store.txt
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/functions/src/audit-archive.ts
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/functions/src/owner-audit-chain.ts
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/functions/src/owner-audit-export.ts
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/functions/test/audit-archive.test.js
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/functions/test/owner-audit-chain.test.js
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/functions/test/owner-audit-export.test.js
-/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/infra/audit-archive
-/data/data/com.termux/files/home/mawdda-audit-reports
-/data/data/com.termux/files/home/mawdda-audit-reports/20261121T043933Z-9c2727cc/09-previous-audit-discovery.txt
-/data/data/com.termux/files/home/mawdda-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive
-/data/data/com.termux/files/home/mawdda-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive-full
-/data/data/com.termux/files/home/mawdda-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store
-/data/data/com.termux/files/home/mawdda-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-governance-audit-2026-11-19
-/data/data/com.termux/files/home/mawdda-audit-reports/20261121T043933Z-9c2727cc/branches/codex_phase1-branch-governance-audit-2026-11-20
-/data/data/com.termux/files/home/mawdda-audit-v2-kWq439
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-audit-archive-full.txt
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-audit-archive.txt
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-deep-audit-profile-store.txt
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-audit-archive-full.txt
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-audit-archive.txt
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-deep-audit-profile-store.txt
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/repository/docs/mawdda-comprehensive-audit-20261121T042744Z
-/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/repository/infra/audit-archive
-/data/data/com.termux/files/home/mawdda-pr-audit-20261126T170827Z
-/data/data/com.termux/files/home/mawdda-pr-audit-20261126T170827Z/audit.git
-/data/data/com.termux/files/home/mawdda-pr-audit-20261126T170827Z/audit.git/refs/audit
-/data/data/com.termux/files/home/mawdda-pr-content-audit-20261126T171210Z
-/data/data/com.termux/files/home/mawdda-unified-integration-20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-audit-archive.log
-/data/data/com.termux/files/home/mawdda-unified-integration-20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-deep-governance-audit-2026-11-19.log
-/data/data/com.termux/files/home/mawdda-unified-integration-20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_phase1-branch-governance-audit-2026-11-20.log
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-M7ey39
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-M7ey39/repo/docs/audit
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/audit
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive-full.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-audit-profile-store.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive-full.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-audit-profile-store.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/src/audit-archive.ts
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/src/owner-audit-chain.ts
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/src/owner-audit-export.ts
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/test/audit-archive.test.js
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/test/owner-audit-chain.test.js
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/test/owner-audit-export.test.js
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/infra/audit-archive
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/09-previous-audit-discovery.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive-full
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-governance-audit-2026-11-19
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_phase1-branch-governance-audit-2026-11-20
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v2-kWq439
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-audit-archive-full.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-audit-archive.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-deep-audit-profile-store.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-audit-archive-full.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-audit-archive.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-deep-audit-profile-store.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/repository/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/repository/infra/audit-archive
+/data/data/com.termux/files/home/X-MOOD PLATFORM-pr-audit-20261126T170827Z
+/data/data/com.termux/files/home/X-MOOD PLATFORM-pr-audit-20261126T170827Z/audit.git
+/data/data/com.termux/files/home/X-MOOD PLATFORM-pr-audit-20261126T170827Z/audit.git/refs/audit
+/data/data/com.termux/files/home/X-MOOD PLATFORM-pr-content-audit-20261126T171210Z
+/data/data/com.termux/files/home/X-MOOD PLATFORM-unified-integration-20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-audit-archive.log
+/data/data/com.termux/files/home/X-MOOD PLATFORM-unified-integration-20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-deep-governance-audit-2026-11-19.log
+/data/data/com.termux/files/home/X-MOOD PLATFORM-unified-integration-20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_phase1-branch-governance-audit-2026-11-20.log
 /data/data/com.termux/files/home/mawdda_audit_v3.sh
 /data/data/com.termux/files/home/mawdda_forensic_audit.sh
 /data/data/com.termux/files/home/mawdda_full_audit.sh
@@ -196,9 +196,9 @@
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economic-phase-verification.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economy-regression.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/flutter-ci.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/mawda-5000-emulator-integration.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/mawdda-domain-regression.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/mawdda-test-center.yml
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-test-center.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/nonproduction-media-verification.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/refresh-flutter-lock.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/resolve-flutter-lock.yml
@@ -214,21 +214,21 @@
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/firebase-hosting-merge.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/flutter-ci.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/live-nonproduction-validation.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/mawdda-domain-regression.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/mawdda-test-center.yml
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-test-center.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/nonproduction-media-verification.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/refresh-flutter-lock.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/resolve-flutter-lock.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/validate.yml
 
 === Simulation Workflow Excerpt ===
-name: Mawdda 5000 Emulator & Flutter Integration
+name: X-MOOD PLATFORM 5000 Emulator & Flutter Integration
 
 on:
   workflow_dispatch:
     inputs:
       platform_sha:
-        description: "Target mawda-platform SHA or 'latest' to resolve branch HEAD"
+        description: "Target x-mood-platform SHA or 'latest' to resolve branch HEAD"
         required: true
         default: "latest"
 
@@ -243,20 +243,20 @@ jobs:
       FIRESTORE_EMULATOR_HOST: "127.0.0.1:8080"
       FIREBASE_AUTH_EMULATOR_HOST: "127.0.0.1:9099"
       FIREBASE_STORAGE_EMULATOR_HOST: "127.0.0.1:9199"
-      GCLOUD_PROJECT: "mawdda-emulator-test"
+      GCLOUD_PROJECT: "X-MOOD PLATFORM-emulator-test"
     steps:
       - name: Checkout simulation lab
         uses: actions/checkout@v4
         with:
-          repository: productionhome2022-hash/mawdda-5000-simulation-lab
-          ref: codex/mawda-full-platform-implementation
+          repository: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab
+          ref: codex/X-MOOD PLATFORM-full-platform-implementation
           path: lab
 
-      - name: Checkout mawda-platform
+      - name: Checkout x-mood-platform
         uses: actions/checkout@v4
         with:
-          repository: productionhome2022-hash/mawda-platform
-          ref: codex/mawda-full-platform-implementation
+          repository: productionhome2022-hash/x-mood-platform
+          ref: codex/X-MOOD PLATFORM-full-platform-implementation
           path: platform
 
       - name: Pin and verify target platform_sha
@@ -327,7 +327,7 @@ jobs:
               return {
                 personaId,
                 testOnly: true,
-                email: personaId + "@test.mawdda.invalid",
+                email: personaId + "@test.X-MOOD PLATFORM.invalid",
                 displayName: "Persona " + n,
                 username: "persona_" + pad,
                 age: 22 + (n % 25),
@@ -367,11 +367,11 @@ jobs:
         uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: mawda-5000-ci-evidence-${{ github.run_id }}
+          name: X-MOOD PLATFORM-5000-ci-evidence-${{ github.run_id }}
           path: lab/ci_artifacts/
 ```
 
 ## GitHub Actions Runs
 ```text
-[{"conclusion":"","createdAt":"2026-11-27T20:37:01Z","databaseId":46064846371,"headSha":"dbc86d3daeaa6fa304a120c7694d2d76b3638453","status":"in_progress","updatedAt":"2026-11-27T20:37:04Z","workflowName":"Mawdda Test Center"},{"conclusion":"success","createdAt":"2026-11-27T20:37:01Z","databaseId":46064846460,"headSha":"dbc86d3daeaa6fa304a120c7694d2d76b3638453","status":"completed","updatedAt":"2026-11-27T20:38:12Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T20:28:26Z","databaseId":46063863182,"headSha":"44e62f0a3498ec32344baed812b4ff9e96a82cd1","status":"completed","updatedAt":"2026-11-27T20:29:35Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T20:28:26Z","databaseId":46063863173,"headSha":"44e62f0a3498ec32344baed812b4ff9e96a82cd1","status":"completed","updatedAt":"2026-11-27T20:34:33Z","workflowName":"Mawdda Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886137,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T19:55:12Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886289,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T20:01:37Z","workflowName":"Mawdda Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:14Z","databaseId":46055971553,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:47:35Z","workflowName":"Mawdda 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968725,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:35:12Z","workflowName":"Validate Mawda"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968826,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:25:50Z","workflowName":"Mawdda Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968624,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:20:30Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968513,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:21:09Z","workflowName":"Economic phase verification"},{"conclusion":"failure","createdAt":"2026-11-27T18:57:32Z","databaseId":46053231523,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:14:50Z","workflowName":"Mawdda 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230508,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:57:50Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230153,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:58:47Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230402,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:02:57Z","workflowName":"Mawdda Test Center"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230149,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:12:08Z","workflowName":"Validate Mawda"},{"conclusion":"failure","createdAt":"2026-11-27T18:32:38Z","databaseId":46050254882,"headSha":"703090b9ceed2338ba40578bbc60c8500169a049","status":"completed","updatedAt":"2026-11-27T18:44:45Z","workflowName":"Mawdda 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:31:45Z","databaseId":46050147503,"headSha":"703090b9ceed2338ba40578bbc60c8500169a049","status":"completed","updatedAt":"2026-11-27T18:39:36Z","workflowName":"Mawdda Test Center"},{"conclusion":"success","createdAt":"2026-11-27T18:31:45Z","databaseId":46050147505,"headSha":"703090b9ceed2338ba40578bbc60c8500169a049","status":"completed","updatedAt":"2026-11-27T18:32:08Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:31:45Z","databaseId":46050147420,"headSha":"703090b9ceed2338ba40578bbc60c8500169a049","status":"completed","updatedAt":"2026-11-27T18:32:51Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T18:31:45Z","databaseId":46050147425,"headSha":"703090b9ceed2338ba40578bbc60c8500169a049","status":"completed","updatedAt":"2026-11-27T18:48:48Z","workflowName":"Validate Mawda"},{"conclusion":"failure","createdAt":"2026-11-27T18:19:47Z","databaseId":46048630996,"headSha":"779b831d2a9cdcf4a47efc4b1cf25db2e8e0fd96","status":"completed","updatedAt":"2026-11-27T18:27:14Z","workflowName":"Mawdda 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:19:12Z","databaseId":46048561036,"headSha":"779b831d2a9cdcf4a47efc4b1cf25db2e8e0fd96","status":"completed","updatedAt":"2026-11-27T18:20:16Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T18:19:12Z","databaseId":46048561000,"headSha":"779b831d2a9cdcf4a47efc4b1cf25db2e8e0fd96","status":"completed","updatedAt":"2026-11-27T18:19:26Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:19:12Z","databaseId":46048561124,"headSha":"779b831d2a9cdcf4a47efc4b1cf25db2e8e0fd96","status":"completed","updatedAt":"2026-11-27T18:27:03Z","workflowName":"Mawdda Test Center"}]
+[{"conclusion":"","createdAt":"2026-11-27T20:37:01Z","databaseId":46064846371,"headSha":"dbc86d3daeaa6fa304a120c7694d2d76b3638453","status":"in_progress","updatedAt":"2026-11-27T20:37:04Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T20:37:01Z","databaseId":46064846460,"headSha":"dbc86d3daeaa6fa304a120c7694d2d76b3638453","status":"completed","updatedAt":"2026-11-27T20:38:12Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T20:28:26Z","databaseId":46063863182,"headSha":"44e62f0a3498ec32344baed812b4ff9e96a82cd1","status":"completed","updatedAt":"2026-11-27T20:29:35Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T20:28:26Z","databaseId":46063863173,"headSha":"44e62f0a3498ec32344baed812b4ff9e96a82cd1","status":"completed","updatedAt":"2026-11-27T20:34:33Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886137,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T19:55:12Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886289,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T20:01:37Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:14Z","databaseId":46055971553,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:47:35Z","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968725,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:35:12Z","workflowName":"Validate X-MOOD PLATFORM"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968826,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:25:50Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968624,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:20:30Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968513,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:21:09Z","workflowName":"Economic phase verification"},{"conclusion":"failure","createdAt":"2026-11-27T18:57:32Z","databaseId":46053231523,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:14:50Z","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230508,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:57:50Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230153,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:58:47Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230402,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:02:57Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230149,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:12:08Z","workflowName":"Validate X-MOOD PLATFORM"},{"conclusion":"failure","createdAt":"2026-11-27T18:32:38Z","databaseId":46050254882,"headSha":"703090b9ceed2338ba40578bbc60c8500169a049","status":"completed","updatedAt":"2026-11-27T18:44:45Z","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:31:45Z","databaseId":46050147503,"headSha":"703090b9ceed2338ba40578bbc60c8500169a049","status":"completed","updatedAt":"2026-11-27T18:39:36Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T18:31:45Z","databaseId":46050147505,"headSha":"703090b9ceed2338ba40578bbc60c8500169a049","status":"completed","updatedAt":"2026-11-27T18:32:08Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:31:45Z","databaseId":46050147420,"headSha":"703090b9ceed2338ba40578bbc60c8500169a049","status":"completed","updatedAt":"2026-11-27T18:32:51Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T18:31:45Z","databaseId":46050147425,"headSha":"703090b9ceed2338ba40578bbc60c8500169a049","status":"completed","updatedAt":"2026-11-27T18:48:48Z","workflowName":"Validate X-MOOD PLATFORM"},{"conclusion":"failure","createdAt":"2026-11-27T18:19:47Z","databaseId":46048630996,"headSha":"779b831d2a9cdcf4a47efc4b1cf25db2e8e0fd96","status":"completed","updatedAt":"2026-11-27T18:27:14Z","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:19:12Z","databaseId":46048561036,"headSha":"779b831d2a9cdcf4a47efc4b1cf25db2e8e0fd96","status":"completed","updatedAt":"2026-11-27T18:20:16Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T18:19:12Z","databaseId":46048561000,"headSha":"779b831d2a9cdcf4a47efc4b1cf25db2e8e0fd96","status":"completed","updatedAt":"2026-11-27T18:19:26Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:19:12Z","databaseId":46048561124,"headSha":"779b831d2a9cdcf4a47efc4b1cf25db2e8e0fd96","status":"completed","updatedAt":"2026-11-27T18:27:03Z","workflowName":"X-MOOD PLATFORM Test Center"}]
 ```

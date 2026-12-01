@@ -1,6 +1,6 @@
-Branch: codex/mawdda-premium-effects
+Branch: codex/X-MOOD PLATFORM-premium-effects
 Branch SHA: 5203d25ab38df8ae2a2bd700537e2f0d14bfbde3
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -26,7 +26,7 @@ A	lib/widgets/premium_profile_effects.dart
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-5203d25a (origin/codex/mawdda-premium-effects) Add user-confirmed guest session deletion
+5203d25a (origin/codex/X-MOOD PLATFORM-premium-effects) Add user-confirmed guest session deletion
 11721576 Add explicit anonymous guest account termination
 f0e1b642 Avoid animation controller when animated username is not purchased
 95c1e605 Use looping animated avatar frames and premium usernames

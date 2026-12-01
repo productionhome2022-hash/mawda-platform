@@ -1,5 +1,5 @@
-BRANCH: codex/mawdda-group-call-capacity-2026-11-20
-REF: refs/remotes/origin/codex/mawdda-group-call-capacity-2026-11-20
+BRANCH: codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20
+REF: refs/remotes/origin/codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20
 SHA: 2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a
 
 MERGE BASE: 7d386a77818e3a9ec59977f1cbcb67b8eac6ba9d

@@ -1,7 +1,7 @@
 # Second-stage SHA-deduplicated review — 17–21 Nov 2026
 
-- Repository: `productionhome2022-hash/mawda-platform`
-- Recovery reference examined in the source audit: `codex/mawda-recovery-integration-2026-11-21`
+- Repository: `productionhome2022-hash/x-mood-platform`
+- Recovery reference examined in the source audit: `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`
 - Input: previously uploaded chronological CSV (blob `296134e6de35b04304413a090469e79c3fb13388`)
 - Scope remains committer timestamps 2026-11-17 00:00 UTC through 2026-11-21 23:59:59 UTC.
 - This report is a deduplicated re-analysis of that CSV; it does not pretend to be a fresh full-history Git object scan.
@@ -26,28 +26,28 @@ The earlier figure 2,145 is branch-row appearances, not distinct commits. SHA de
 | `codex/economy-recovery-2026-11-18` | 611 | 111 |
 | `codex/featured-ads-secure-lifecycle-20261118` | 197 | 58 |
 | `codex/economic-phase-completion-2026-11-18` | 172 | 39 |
-| `codex/mawda-unified-constitution-vision-2026-11-19` | 131 | 61 |
+| `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19` | 131 | 61 |
 | `codex/economic-phase1-closeout-2026-11-18` | 122 | 35 |
 | `codex/governance-biometric-integration-2026-11-19` | 81 | 38 |
 | `codex/structural-governance-biometric-roles-2026-11-19` | 77 | 33 |
 | `codex/biometric-server-lifecycle-2026-11-20` | 64 | 15 |
-| `codex/mawdda-role-capacity-final-2026-11-19` | 27 | 13 |
+| `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | 27 | 13 |
 | `codex/economic-phase-controlled-integration-2026-11-19` | 18 | 6 |
 | `codex/economy-official-port-2026-11-18` | 17 | 6 |
-| `codex/mawdda-retention-approval-ci-repair-2026-11-19` | 15 | 9 |
-| `codex/mawdda-step1-role-reconcile-2026-11-19` | 13 | 11 |
-| `codex/mawdda-biometric-proof-gate-2026-11-20` | 12 | 9 |
-| `codex/mawdda-independent-verification-cycles-2026-11-20` | 12 | 9 |
+| `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` | 15 | 9 |
+| `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19` | 13 | 11 |
+| `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20` | 12 | 9 |
+| `codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20` | 12 | 9 |
 | `codex/phase1-scanner-error-callback-test-2026-11-20` | 12 | 3 |
-| `codex/mawdda-role-capacity-after-retention-2026-11-19` | 11 | 9 |
-| `codex/mawdda-deep-governance-audit-2026-11-19` | 10 | 1 |
-| `codex/mawdda-independent-verification-cycles-dev-2026-11-20` | 10 | 8 |
+| `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19` | 11 | 9 |
+| `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | 10 | 1 |
+| `codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20` | 10 | 8 |
 | `codex/phase1-media-hold-delete-race-2026-11-20` | 7 | 3 |
-| `codex/mawdda-economy-selective-port-2026-11-19` | 6 | 5 |
-| `codex/mawdda-group-call-capacity-2026-11-20` | 6 | 4 |
-| `codex/mawdda-role-capacity-consolidation-2026-11-19` | 6 | 6 |
-| `codex/mawdda-super-owner-biometric-state-machine-2026-11-20` | 6 | 4 |
-| `codex/mawdda-group-call-capacity-2026-11-20-r2` | 5 | 4 |
+| `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` | 6 | 5 |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20` | 6 | 4 |
+| `codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19` | 6 | 6 |
+| `codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20` | 6 | 4 |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2` | 5 | 4 |
 | `codex/phase1-direct-call-transaction-revalidation-2026-11-20` | 5 | 3 |
 | `codex/phase1-rented-room-call-gate-2026-11-20` | 4 | 2 |
 | `codex/phase1-media-direct-delivery-denials-2026-11-20` | 3 | 2 |
@@ -81,7 +81,7 @@ The earlier figure 2,145 is branch-row appearances, not distinct commits. SHA de
 - `M	lib/screens/owner_featured_ads_dashboard_screen.dart` — 22
 - `M	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md` — 20
 - `M	functions/test/store-catalog.test.js` — 19
-- `M	.github/workflows/mawdda-domain-regression.yml` — 19
+- `M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml` — 19
 - `M	lib/screens/shop_screen.dart` — 18
 - `M	lib/screens/super_admin_screen.dart` — 18
 - `M	functions/src/store-catalog.ts` — 16

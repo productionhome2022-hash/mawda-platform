@@ -21,12 +21,12 @@
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-retention-approval-ci-repair-2026-11-19.txt`
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-role-capacity-after-retention-2026-11-19.txt`
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_phase1-media-hold-delete-race-2026-11-20.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-after-retention-2026-11-19.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-hold-delete-race-2026-11-20.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-after-retention-2026-11-19.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-hold-delete-race-2026-11-20.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-after-retention-2026-11-19.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-hold-delete-race-2026-11-20.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-after-retention-2026-11-19.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-hold-delete-race-2026-11-20.txt`
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/policies/STICKER_RETENTION_POLICY_2026-11-22.md`
 - `docs/PHASE2_RETENTION_OPERATIONS.md`
 - `docs/audit/termux/PHASE_05_RETENTION_POLICY_IMPLEMENTATION.md`
@@ -57,8 +57,8 @@
 - `docs/governance/branch-cleanup/delete-reviewed-batch-02.sh`
 - `docs/governance/branch-cleanup/delete-reviewed-batch-02a-docs-only.sh`
 - `docs/governance/branch-cleanup/delete-reviewed-batch-02a-reconciled-refs.sh`
-- `docs/governance/history/2026-11-19/codex/mawdda-retention-approval-ci-repair-2026-11-19/docs/IMPLEMENTATION_TRACEABILITY.md`
-- `docs/governance/history/2026-11-19/codex/mawdda-retention-approval-ci-repair-2026-11-19/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`
-- `docs/governance/history/2026-11-19/codex/mawdda-retention-approval-ci-repair-2026-11-19/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md`
-- `docs/governance/history/2026-11-19/codex/mawdda-role-capacity-after-retention-2026-11-19/docs/IMPLEMENTATION_TRACEABILITY.md`
-- `docs/governance/history/2026-11-19/codex/mawdda-role-capacity-after-retention-2026-11-19/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`
+- `docs/governance/history/2026-11-19/codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19/docs/IMPLEMENTATION_TRACEABILITY.md`
+- `docs/governance/history/2026-11-19/codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`
+- `docs/governance/history/2026-11-19/codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md`
+- `docs/governance/history/2026-11-19/codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19/docs/IMPLEMENTATION_TRACEABILITY.md`
+- `docs/governance/history/2026-11-19/codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`

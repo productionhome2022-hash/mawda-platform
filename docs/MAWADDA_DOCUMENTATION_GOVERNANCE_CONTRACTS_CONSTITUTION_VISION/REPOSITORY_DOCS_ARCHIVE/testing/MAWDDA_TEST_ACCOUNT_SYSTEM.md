@@ -1,4 +1,4 @@
-# Mawdda Platform — Test Account System
+# X-MOOD PLATFORM — Test Account System
 
 Status: **Phase 0/1 foundation**. This specification and its validated persona catalogue are committed; it does not claim that Firebase test users, profile screens, owner console impersonation, payment rails, or every end-to-end scenario have already been provisioned.
 

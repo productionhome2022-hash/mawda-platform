@@ -12,8 +12,8 @@
 - `.github/workflows/firebase-hosting-merge.yml`
 - `.github/workflows/flutter-ci.yml`
 - `.github/workflows/live-nonproduction-validation.yml`
-- `.github/workflows/mawdda-domain-regression.yml`
-- `.github/workflows/mawdda-test-center.yml`
+- `.github/workflows/X-MOOD PLATFORM-domain-regression.yml`
+- `.github/workflows/X-MOOD PLATFORM-test-center.yml`
 - `.github/workflows/nonproduction-media-verification.yml`
 - `.github/workflows/refresh-flutter-lock.yml`
 - `.github/workflows/resolve-flutter-lock.yml`

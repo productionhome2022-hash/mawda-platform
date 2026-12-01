@@ -1,6 +1,6 @@
-# Mawdda Platform — Unified Body Integration Status
+# X-MOOD PLATFORM — Unified Body Integration Status
 Date: 2026-11-25
-Canonical development branch: `codex/mawda-full-platform-implementation`
+Canonical development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 Verified source head at record creation: `54814119e20dc56b012c01d712dd14e1aee689e6`
 
 ## Scope
@@ -24,10 +24,10 @@ Changes committed to the canonical branch:
 - `54814119e20dc56b012c01d712dd14e1aee689e6`: add scanner request-validation tests for sticker purpose and reject audio under that purpose.
 
 ## CI evidence on this pass
-- Earlier exact-head run on `6b83d582030ea94bf5c72cb6069e1fd50bad977c`: Mawdda Test Center passed; economic regression passed; economic phase verification passed; Validate Mawda failed only at the isolated ClamAV scanner processor integration test, where the missing `inspectStickerMedia` export was reported.
+- Earlier exact-head run on `6b83d582030ea94bf5c72cb6069e1fd50bad977c`: X-MOOD PLATFORM Test Center passed; economic regression passed; economic phase verification passed; Validate X-MOOD PLATFORM failed only at the isolated ClamAV scanner processor integration test, where the missing `inspectStickerMedia` export was reported.
 - New runs on `54814119e20dc56b012c01d712dd14e1aee689e6`:
-  - Mawdda Test Center run `45626002195`: Flutter analysis, Flutter tests and Web release build job passed; comprehensive backend emulator job was still running when this record was prepared.
-  - Validate Mawda run `45626002134`: Cloud Functions compile/unit job passed; server evidence/authorization/biometric reward integration job passed; Flutter and scanner stages were still running when this record was prepared.
+  - X-MOOD PLATFORM Test Center run `45626002195`: Flutter analysis, Flutter tests and Web release build job passed; comprehensive backend emulator job was still running when this record was prepared.
+  - Validate X-MOOD PLATFORM run `45626002134`: Cloud Functions compile/unit job passed; server evidence/authorization/biometric reward integration job passed; Flutter and scanner stages were still running when this record was prepared.
   - Economic phase verification run `45626002124`: passed.
 - No result is claimed for a job that was still running. Recheck exact-head CI after completion.
 

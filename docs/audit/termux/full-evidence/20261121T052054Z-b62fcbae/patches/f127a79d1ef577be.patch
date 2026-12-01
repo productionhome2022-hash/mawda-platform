@@ -3,7 +3,7 @@ index e6858b42..2e376add 100644
 --- a/.github/workflows/validate.yml
 +++ b/.github/workflows/validate.yml
 @@ -105,154 +105,154 @@ jobs:
-           name: mawda-web-production-candidate-${{ github.sha }}
+           name: X-MOOD PLATFORM-web-production-candidate-${{ github.sha }}
            path: build/web/
            if-no-files-found: error
            retention-days: 7
@@ -35,7 +35,7 @@ index e6858b42..2e376add 100644
        - name: Upload compiled Cloud Functions artifact
          uses: actions/upload-artifact@v7.0.2
          with:
-           name: mawda-cloud-functions-${{ github.sha }}
+           name: X-MOOD PLATFORM-cloud-functions-${{ github.sha }}
            path: functions/lib/
            if-no-files-found: error
            retention-days: 7
@@ -144,12 +144,12 @@ index e6858b42..2e376add 100644
            sh -n scanner/start.sh
            node --test scanner/test/security.test.js scanner/test/processors.test.js
        - name: Build isolated ClamAV scanner container
-         run: docker build --tag mawda-clamav-scanner:ci scanner
+         run: docker build --tag X-MOOD PLATFORM-clamav-scanner:ci scanner
        - name: Run real GIF, audio, video and PDF sanitization tests inside the scanner image
-         run: docker run --rm --entrypoint npm mawda-clamav-scanner:ci test
+         run: docker run --rm --entrypoint npm X-MOOD PLATFORM-clamav-scanner:ci test
        - name: Verify ClamAV detects the harmless EICAR test signature
          run: |
-           docker run --rm --entrypoint sh mawda-clamav-scanner:ci -c '
+           docker run --rm --entrypoint sh X-MOOD PLATFORM-clamav-scanner:ci -c '
              set -eu
              freshclam --stdout --log=/tmp/freshclam.log
              printf '%s' 'WDVPIVAlQEFQWzRcUFpYNTQoUF4pN0NDKTd9JEVJQ0FSLVNUQU5EQVJELUFOVElWSVJVUy1URVNULUZJTEUhJEgrSCo=' | base64 -d > /tmp/eicar.com
@@ -166,7 +166,7 @@ index b1081441..90505422 100644
 @@ -179,80 +179,99 @@ Audit target HEAD before this documentation update: `d18b1c234a2b72413ba9814382c
  
  ### Economy
- - `codex/mawdda-economy-selective-port-2026-11-19`: 10 commits ahead / 130 behind. The store-gifting helper, unit tests and Shop screen were already verified byte-identical to unified in the previous audit; the unified callable and integration suite are newer and broader. Its older `index.ts` is not a safe replacement. No duplicate economy code was ported.
+ - `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19`: 10 commits ahead / 130 behind. The store-gifting helper, unit tests and Shop screen were already verified byte-identical to unified in the previous audit; the unified callable and integration suite are newer and broader. Its older `index.ts` is not a safe replacement. No duplicate economy code was ported.
  - Exact-head Domain Regression and Validate runs both include successful store-gifting and wallet/entitlement integration steps.
  
  ### Ads and media
@@ -178,8 +178,8 @@ index b1081441..90505422 100644
  
  ### Exact-head GitHub Actions evidence
  For unified HEAD `d18b1c234a2b72413ba9814382c7ce7b996c6416`, the following runs were polled to completion:
- - Validate Mawda: `44731027874`, `44731018627` — all jobs completed successfully, including Functions compile/unit tests, media callable and direct-message deletion integration, store gifting, specialized role capacity, biometric-cycle regression, premium-profile integration, Flutter tests and scanner tests.
- - Mawdda Domain Regression: `44731027859`, `44731018700` — both jobs completed successfully, including specialized-role capacity/concurrency, store gifting, retention/room reservation and Flutter widget/unit tests.
+ - Validate X-MOOD PLATFORM: `44731027874`, `44731018627` — all jobs completed successfully, including Functions compile/unit tests, media callable and direct-message deletion integration, store gifting, specialized role capacity, biometric-cycle regression, premium-profile integration, Flutter tests and scanner tests.
+ - X-MOOD PLATFORM Domain Regression: `44731027859`, `44731018700` — both jobs completed successfully, including specialized-role capacity/concurrency, store gifting, retention/room reservation and Flutter widget/unit tests.
  - These are GitHub Actions results only. No 5,000-persona simulation, external/device/manual test, live-production test, deployment, financial operation or main merge was performed.
  
  ### Remaining blockers
@@ -193,7 +193,7 @@ index b1081441..90505422 100644
  ## 9. P0 lifecycle follow-up — biometric proof gate, role wiring, media and calls (2026-11-20)
  
  ### Biometric proof hardening branch / PR #73
- - Branch `codex/mawdda-biometric-proof-gate-2026-11-20` is based on the unified line and is proposed through Draft PR #73.
+ - Branch `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20` is based on the unified line and is proposed through Draft PR #73.
  - Initial PR commit SHA: `fb1a54fd66b568e0bf781ab2b6de174a9abf2267`; subsequent documentation/audit commits advanced the branch head. Base unified line was `7d386a77818e3a9ec59977f1cbcb67b8eac6ba9d`.
  - Files changed are limited to the biometric eligibility helper, its profile/social-link call sites and tests, plus the proof-gate schema note.
  - The eligibility helper now requires the expected account UID and a persisted server-proof record with an allowlisted platform provider, matching account UID, device key ID, one-time challenge ID, proof digest, server signature/attestation verification markers, consumed nonce and ordered server timestamps. Legacy verified flags and client OS prompt claims fail closed.
@@ -305,7 +305,7 @@ index f435e261..ead43c71 100644
      throw new Error("INVALID_CYCLE_CLOCK_OR_SEQUENCE");
    }
    const cycleId = createHash("sha256")
-     .update("mawda-email-verification-v1|" + uid + "|" + email + "|" + input.sequence)
+     .update("X-MOOD PLATFORM-email-verification-v1|" + uid + "|" + email + "|" + input.sequence)
      .digest("hex");
    return {
      cycleId, uid, email, sequence: input.sequence, status: "pending",

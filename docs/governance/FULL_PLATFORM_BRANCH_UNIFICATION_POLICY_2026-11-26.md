@@ -1,16 +1,16 @@
-# السجل التاريخي الملزم لتوحيد فروع Mawdda داخل Full Platform
+# السجل التاريخي الملزم لتوحيد فروع X-MOOD PLATFORM داخل Full Platform
 
 - **الحالة:** سياسة وقرار معتمدان وملزمان داخل مسار التطوير
 - **تاريخ الاعتماد والتوثيق:** 2026-11-26
-- **المستودع:** `productionhome2022-hash/mawda-platform`
-- **فرع العمل الوحيد:** `codex/mawda-full-platform-implementation`
+- **المستودع:** `productionhome2022-hash/x-mood-platform`
+- **فرع العمل الوحيد:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 - **رأس الفرع عند إنشاء هذه الوثيقة:** `413f1822638e63ca4769fe454cde8ac032c19889`
 - **نطاق القرار:** توحيد جميع الأكواد والتقنيات والوثائق والسجلات والفهارس والاختبارات التابعة للمنتج داخل شجرة Full Platform، مع منع فقدان أي محتوى مطلوب.
 - **قيد صارم:** لا يشمل هذا القرار مختبر أو مستودع محاكاة 5000 شخصية بأي صورة.
 
 ## 1. القرار الملزم
 
-يعتمد المالك شجرة `Full Platform` الموجودة على الفرع `codex/mawda-full-platform-implementation` بوصفها شجرة التطوير والتكامل والتوثيق الوحيدة لمشروع Mawdda داخل المستودع الأساسي.
+يعتمد المالك شجرة `Full Platform` الموجودة على الفرع `codex/X-MOOD PLATFORM-full-platform-implementation` بوصفها شجرة التطوير والتكامل والتوثيق الوحيدة لمشروع X-MOOD PLATFORM داخل المستودع الأساسي.
 
 تُنفذ جميع أعمال الفحص والمقارنة الدلالية والنقل والإصلاح والاختبار والتوثيق على هذا الفرع وحده. لا يجوز إنشاء فروع تطوير موازية جديدة، ولا اعتماد شجرة بديلة أو مسار تطوير منفصل. وجود الفروع التاريخية المدرجة في هذه الوثيقة لا يمنحها صفة فروع تطوير معتمدة.
 
@@ -20,7 +20,7 @@
 
 يُحظر ضمن هذه المهمة وهذه السياسة:
 - تشغيل أو طلب أو جدولة أي اختبار أو محاكاة أو حمل أو تحقق على مختبر 5000 شخصية.
-- تعديل مستودع `productionhome2022-hash/mawdda-5000-simulation-lab` أو فروعه أو ملفاته أو إعداداته أو سجلاته أو بياناته أو نتائجه أو اختباراته.
+- تعديل مستودع `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` أو فروعه أو ملفاته أو إعداداته أو سجلاته أو بياناته أو نتائجه أو اختباراته.
 - نقل أو نسخ أو إعادة إنشاء أو حذف أو إعادة تسمية أي سجل أو اختبار أو أثر تابع للمختبر.
 - استخدام المختبر كشرط قبول أو كدليل تحقق لهذه المهمة.
 
@@ -48,21 +48,21 @@
 7. `codex/featured-ads-secure-lifecycle-20261118`
 8. `codex/featured-ads-serving-foundation`
 9. `codex/governance-biometric-integration-2026-11-19`
-10. `codex/mawda-unified-constitution-vision-2026-11-19`
-11. `codex/mawdda-biometric-proof-gate-2026-11-20`
-12. `codex/mawdda-cleanup-report-20261125T163333Z`
-13. `codex/mawdda-deep-governance-audit-2026-11-19`
-14. `codex/mawdda-economy-selective-port-2026-11-19`
-15. `codex/mawdda-group-call-capacity-2026-11-20-r2`
-16. `codex/mawdda-group-call-capacity-2026-11-20`
-17. `codex/mawdda-independent-verification-cycles-2026-11-20`
-18. `codex/mawdda-independent-verification-cycles-dev-2026-11-20`
-19. `codex/mawdda-retention-approval-ci-repair-2026-11-19`
-20. `codex/mawdda-role-capacity-after-retention-2026-11-19`
-21. `codex/mawdda-role-capacity-consolidation-2026-11-19`
-22. `codex/mawdda-role-capacity-final-2026-11-19`
-23. `codex/mawdda-step1-role-reconcile-2026-11-19`
-24. `codex/mawdda-super-owner-biometric-state-machine-2026-11-20`
+10. `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`
+11. `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20`
+12. `codex/X-MOOD PLATFORM-cleanup-report-20261125T163333Z`
+13. `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`
+14. `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19`
+15. `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2`
+16. `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20`
+17. `codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20`
+18. `codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20`
+19. `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19`
+20. `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19`
+21. `codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19`
+22. `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19`
+23. `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19`
+24. `codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20`
 25. `codex/phase1-ci-coverage-role-store-2026-11-20`
 26. `codex/phase1-direct-call-transaction-revalidation-2026-11-20`
 27. `codex/phase1-featured-ad-geography-all-arab-2026-11-20`
@@ -171,6 +171,6 @@
 
 ## 12. قاعدة الأولوية
 
-عند أي تعارض بين هذه السياسة وأي إجراء تطويري سابق أو تعليمات تشغيلية فرعية، يُلتزم بقرار المالك الأحدث وبالدستور التنفيذي لمشروع Mawdda. وتُقرأ هذه الوثيقة باعتبارها توضيحاً تنفيذياً ملزماً لقرار الشجرة الواحدة، لا تفويضاً لتجاوز الصلاحيات السيادية.
+عند أي تعارض بين هذه السياسة وأي إجراء تطويري سابق أو تعليمات تشغيلية فرعية، يُلتزم بقرار المالك الأحدث وبالدستور التنفيذي لمشروع X-MOOD PLATFORM. وتُقرأ هذه الوثيقة باعتبارها توضيحاً تنفيذياً ملزماً لقرار الشجرة الواحدة، لا تفويضاً لتجاوز الصلاحيات السيادية.
 
 **النتيجة المستهدفة الوحيدة:** شجرة Full Platform واحدة تحتوي كل المحتوى المطلوب والمتحقق منه، دون فقدان كود أو تقنية أو وثيقة أو سجل، مع بقاء مختبر 5000 شخصية وسجلاته واختباراته خارج نطاق هذه الأعمال تماماً.

@@ -2,13 +2,13 @@
 set -Eeuo pipefail
 umask 077
 
-REPO="productionhome2022-hash/mawda-platform"
-RECOVERY="codex/mawda-recovery-integration-2026-11-21"
+REPO="productionhome2022-hash/x-mood-platform"
+RECOVERY="codex/X-MOOD PLATFORM-recovery-integration-2026-11-21"
 STAMP="$(date -u +%Y%m%dT%H%M%SZ)"
-BASE="${HOME}/mawda-reconciliation"
+BASE="${HOME}/X-MOOD PLATFORM-reconciliation"
 WORK="${BASE}/work"
 REPORT_DIR="${BASE}/reports"
-REPORT="${REPORT_DIR}/MAWDDA-BRANCH-RECONCILIATION-${STAMP}.md"
+REPORT="${REPORT_DIR}/X-MOOD PLATFORM-BRANCH-RECONCILIATION-${STAMP}.md"
 REMOTE="https://github.com/${REPO}.git"
 
 mkdir -p "$BASE" "$REPORT_DIR"
@@ -34,7 +34,7 @@ MAIN_SHA="MISSING"
 if git show-ref --verify --quiet "$MAIN_REF"; then MAIN_SHA="$(git rev-parse "$MAIN_REF")"; fi
 
 {
-  echo "# Mawdda full branch reconciliation"
+  echo "# X-MOOD PLATFORM full branch reconciliation"
   echo
   echo "- Generated UTC: $STAMP"
   echo "- Repository: $REPO"
@@ -147,11 +147,11 @@ if grep -Eqi '(github_pat_[A-Za-z0-9_]{20,}|gh[pousr]_[A-Za-z0-9]{20,}|-----BEGI
   exit 12
 fi
 
-DEST="docs/audit/branch-reconciliation/MAWDDA-BRANCH-RECONCILIATION-$STAMP.md"
+DEST="docs/audit/branch-reconciliation/X-MOOD PLATFORM-BRANCH-RECONCILIATION-$STAMP.md"
 mkdir -p "$(dirname "$DEST")"
 cp "$REPORT" "$DEST"
 git add "$DEST"
-git -c user.name="Mawdda Reconciliation Reporter" -c user.email="mawdda-reconciliation@users.noreply.github.com" commit -m "docs(audit): full branch reconciliation $STAMP" >/dev/null
+git -c user.name="X-MOOD PLATFORM Reconciliation Reporter" -c user.email="X-MOOD PLATFORM-reconciliation@users.noreply.github.com" commit -m "docs(audit): full branch reconciliation $STAMP" >/dev/null
 
 if ! GIT_TERMINAL_PROMPT=0 git push origin "HEAD:refs/heads/$RECOVERY"; then
   echo "UPLOAD_FAILED=GITHUB_REJECTED_PUSH"

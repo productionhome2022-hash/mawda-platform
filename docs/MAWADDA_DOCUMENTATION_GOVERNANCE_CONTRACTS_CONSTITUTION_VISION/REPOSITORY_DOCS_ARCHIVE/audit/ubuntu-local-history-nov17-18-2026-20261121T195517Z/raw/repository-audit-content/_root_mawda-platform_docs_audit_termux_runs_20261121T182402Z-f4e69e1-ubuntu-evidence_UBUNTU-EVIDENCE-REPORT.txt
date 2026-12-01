@@ -1,18 +1,18 @@
-SOURCE: /root/mawda-platform/docs/audit/termux/runs/20261121T182402Z-f4e69e1-ubuntu-evidence/UBUNTU-EVIDENCE-REPORT.txt
+SOURCE: /root/x-mood-platform/docs/audit/termux/runs/20261121T182402Z-f4e69e1-ubuntu-evidence/UBUNTU-EVIDENCE-REPORT.txt
 MODIFIED: 2026-11-21 21:24:17.534225159 +0300
 
 ===== AUDIT METADATA =====
 Generated UTC: 20261121T182402Z
-Repository path: /root/mawda-platform
-Branch: codex/mawda-full-platform-implementation
+Repository path: /root/x-mood-platform
+Branch: codex/X-MOOD PLATFORM-full-platform-implementation
 HEAD: f4e69e166f6ad7651f63fdf5391f1844ee124c9e
 HEAD subject: fix(guest): use explicit Firestore cursor type
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 This audit does not run tests or modify application source.
 
 ===== UBUNTU AND KERNEL =====
 Sat Nov 21 18:24:02 UTC 2026
-/root/mawda-platform
+/root/x-mood-platform
 PRETTY_NAME="Ubuntu 26.04.1 LTS"
 NAME="Ubuntu"
 VERSION_ID="26.04"
@@ -113,7 +113,7 @@ OpenJDK 64-Bit Server VM (build 21.0.11, mixed mode)
 
 ===== GIT STATE =====
 ?? docs/audit/
-codex/mawda-full-platform-implementation
+codex/X-MOOD PLATFORM-full-platform-implementation
 f4e69e166f6ad7651f63fdf5391f1844ee124c9e
 commit f4e69e166f6ad7651f63fdf5391f1844ee124c9e
 Author:     production home <productionhome2022@gmail.com>
@@ -126,69 +126,69 @@ Remote names only (URLs intentionally excluded):
 origin
 
 ===== LOCAL BRANCH INVENTORY =====
-* codex/mawda-full-platform-implementation                     f4e69e1 [origin/codex/mawda-full-platform-implementation] fix(guest): use explicit Firestore cursor type
+* codex/X-MOOD PLATFORM-full-platform-implementation                     f4e69e1 [origin/codex/X-MOOD PLATFORM-full-platform-implementation] fix(guest): use explicit Firestore cursor type
   main                                                         5d49a8c [origin/main: ahead 35, behind 57] fix: build web with default release renderer
   remotes/origin/HEAD                                          -> origin/main
-  remotes/origin/codex/mawda-full-platform-implementation      f4e69e1 fix(guest): use explicit Firestore cursor type
-  remotes/origin/codex/mawda-phase2-hardening                  f8abd72 docs(media): record owner-only download gate after clean verdict
-  remotes/origin/codex/mawdda-audit-archive                    6a94a07 Anchor audit archive cursor to immutable GCS object metadata
-  remotes/origin/codex/mawdda-audit-archive-full               5fb2b28 Update status for full audit collection archive coverage
-  remotes/origin/codex/mawdda-deep-audit-profile-store         4ed7394 ux: guide members to check inbox and spam for verification email
-  remotes/origin/codex/mawdda-final-archive-v2                 f79b112 Port full audit archive implementation: functions/test/audit-archive.test.js
-  remotes/origin/codex/mawdda-member-inbox                     f55e1d1 feat: expose member inbox and stories from the home dashboard
-  remotes/origin/codex/mawdda-member-inbox-rebased             4933e76 test: deny direct media downloads after participant block
-  remotes/origin/codex/mawdda-mfa-signin                       607647e feat: require owner MFA enrollment before opening platform
-  remotes/origin/codex/mawdda-native-platform-scaffold         d556a99 ci: generate and validate Android and iOS native runners
-  remotes/origin/codex/mawdda-phase1-phase2-hardening          cacdc51 docs: add phase 1 and phase 2 closure matrix
-  remotes/origin/codex/mawdda-pr3-port                         6e11d5a Test abandoned media upload cleanup grace period
-  remotes/origin/codex/mawdda-premium-effects                  5203d25 Add user-confirmed guest session deletion
-  remotes/origin/codex/mawdda-premium-features                 f388406 Seed realistic purchasedAt fields in premium entitlement tests
-  remotes/origin/codex/mawdda-room-audio-duration-enforcement  184473d test: include trusted media purpose in scanner verdict fixtures
-  remotes/origin/codex/mawdda-room-events                      b0b5214 Document full approved audit collection archive coverage
-  remotes/origin/codex/mawdda-safety-ui                        1e4c6aa Add blocked-account management to safety center
-  remotes/origin/codex/mawdda-store-entitlement-coverage       7b53ad8 feat: separate Mawdda store categories in shop UI
-  remotes/origin/codex/mawdda-store-entitlement-hardening      bca0892 test: fix room event lifecycle cleanup assertion reference
-  remotes/origin/codex/mawdda-store-entitlement-hardening-v2   7506f5d test: cover every enabled store entitlement and idempotent purchase
-  remotes/origin/codex/mawdda-store-wallet-entitlement-closure 201f5bf test: fix premium entitlement category assertion
-  remotes/origin/codex/mawdda-test-account-system              d89d30a docs: clarify emulator wallet fixture is not a reward
-  remotes/origin/codex/mawdda-unified-final                    ddf9594 Validate recurring email verification rewards in CI
-  remotes/origin/codex/mawdda-unified-final-v2                 e249c66 Configure Auth emulator for email renewal integration
-  remotes/origin/codex/mawdda-unified-final-v3                 ab5e37e Accept Cloud Storage generation number and string representations
-  remotes/origin/codex/mawdda-unified-release                  42e11d4 Connect local biometric prompt to server reward cycle
-  remotes/origin/codex/production-readiness-tests              424599a Merge pull request #1 from productionhome2022-hash/codex/mawda-stability-2026-11-11
+  remotes/origin/codex/X-MOOD PLATFORM-full-platform-implementation      f4e69e1 fix(guest): use explicit Firestore cursor type
+  remotes/origin/codex/X-MOOD PLATFORM-phase2-hardening                  f8abd72 docs(media): record owner-only download gate after clean verdict
+  remotes/origin/codex/X-MOOD PLATFORM-audit-archive                    6a94a07 Anchor audit archive cursor to immutable GCS object metadata
+  remotes/origin/codex/X-MOOD PLATFORM-audit-archive-full               5fb2b28 Update status for full audit collection archive coverage
+  remotes/origin/codex/X-MOOD PLATFORM-deep-audit-profile-store         4ed7394 ux: guide members to check inbox and spam for verification email
+  remotes/origin/codex/X-MOOD PLATFORM-final-archive-v2                 f79b112 Port full audit archive implementation: functions/test/audit-archive.test.js
+  remotes/origin/codex/X-MOOD PLATFORM-member-inbox                     f55e1d1 feat: expose member inbox and stories from the home dashboard
+  remotes/origin/codex/X-MOOD PLATFORM-member-inbox-rebased             4933e76 test: deny direct media downloads after participant block
+  remotes/origin/codex/X-MOOD PLATFORM-mfa-signin                       607647e feat: require owner MFA enrollment before opening platform
+  remotes/origin/codex/X-MOOD PLATFORM-native-platform-scaffold         d556a99 ci: generate and validate Android and iOS native runners
+  remotes/origin/codex/X-MOOD PLATFORM-phase1-phase2-hardening          cacdc51 docs: add phase 1 and phase 2 closure matrix
+  remotes/origin/codex/X-MOOD PLATFORM-pr3-port                         6e11d5a Test abandoned media upload cleanup grace period
+  remotes/origin/codex/X-MOOD PLATFORM-premium-effects                  5203d25 Add user-confirmed guest session deletion
+  remotes/origin/codex/X-MOOD PLATFORM-premium-features                 f388406 Seed realistic purchasedAt fields in premium entitlement tests
+  remotes/origin/codex/X-MOOD PLATFORM-room-audio-duration-enforcement  184473d test: include trusted media purpose in scanner verdict fixtures
+  remotes/origin/codex/X-MOOD PLATFORM-room-events                      b0b5214 Document full approved audit collection archive coverage
+  remotes/origin/codex/X-MOOD PLATFORM-safety-ui                        1e4c6aa Add blocked-account management to safety center
+  remotes/origin/codex/X-MOOD PLATFORM-store-entitlement-coverage       7b53ad8 feat: separate X-MOOD PLATFORM store categories in shop UI
+  remotes/origin/codex/X-MOOD PLATFORM-store-entitlement-hardening      bca0892 test: fix room event lifecycle cleanup assertion reference
+  remotes/origin/codex/X-MOOD PLATFORM-store-entitlement-hardening-v2   7506f5d test: cover every enabled store entitlement and idempotent purchase
+  remotes/origin/codex/X-MOOD PLATFORM-store-wallet-entitlement-closure 201f5bf test: fix premium entitlement category assertion
+  remotes/origin/codex/X-MOOD PLATFORM-test-account-system              d89d30a docs: clarify emulator wallet fixture is not a reward
+  remotes/origin/codex/X-MOOD PLATFORM-unified-final                    ddf9594 Validate recurring email verification rewards in CI
+  remotes/origin/codex/X-MOOD PLATFORM-unified-final-v2                 e249c66 Configure Auth emulator for email renewal integration
+  remotes/origin/codex/X-MOOD PLATFORM-unified-final-v3                 ab5e37e Accept Cloud Storage generation number and string representations
+  remotes/origin/codex/X-MOOD PLATFORM-unified-release                  42e11d4 Connect local biometric prompt to server reward cycle
+  remotes/origin/codex/production-readiness-tests              424599a Merge pull request #1 from productionhome2022-hash/codex/X-MOOD PLATFORM-stability-2026-11-11
   remotes/origin/main                                          13ca8a8 revert: remove accidentally created owner screen from main
 
 ===== COMMITS AROUND NOVEMBER 17, 2026 =====
 
 ===== ALL-REFS REFLOG =====
-f4e69e1 refs/heads/codex/mawda-full-platform-implementation@{2026-11-14T19:01:27+03:00}: branch: Created from origin/codex/mawda-full-platform-implementation
-f4e69e1 HEAD@{2026-11-14T19:01:27+03:00}: checkout: moving from main to codex/mawda-full-platform-implementation
-f4e69e1 refs/remotes/origin/codex/mawda-full-platform-implementation@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-f8abd72 refs/remotes/origin/codex/mawda-phase2-hardening@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-6a94a07 refs/remotes/origin/codex/mawdda-audit-archive@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-5fb2b28 refs/remotes/origin/codex/mawdda-audit-archive-full@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-4ed7394 refs/remotes/origin/codex/mawdda-deep-audit-profile-store@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-f79b112 refs/remotes/origin/codex/mawdda-final-archive-v2@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-f55e1d1 refs/remotes/origin/codex/mawdda-member-inbox@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-4933e76 refs/remotes/origin/codex/mawdda-member-inbox-rebased@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-607647e refs/remotes/origin/codex/mawdda-mfa-signin@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-d556a99 refs/remotes/origin/codex/mawdda-native-platform-scaffold@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-cacdc51 refs/remotes/origin/codex/mawdda-phase1-phase2-hardening@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-6e11d5a refs/remotes/origin/codex/mawdda-pr3-port@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-5203d25 refs/remotes/origin/codex/mawdda-premium-effects@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-f388406 refs/remotes/origin/codex/mawdda-premium-features@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-184473d refs/remotes/origin/codex/mawdda-room-audio-duration-enforcement@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-b0b5214 refs/remotes/origin/codex/mawdda-room-events@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-1e4c6aa refs/remotes/origin/codex/mawdda-safety-ui@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-7b53ad8 refs/remotes/origin/codex/mawdda-store-entitlement-coverage@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-bca0892 refs/remotes/origin/codex/mawdda-store-entitlement-hardening@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-7506f5d refs/remotes/origin/codex/mawdda-store-entitlement-hardening-v2@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-201f5bf refs/remotes/origin/codex/mawdda-store-wallet-entitlement-closure@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-d89d30a refs/remotes/origin/codex/mawdda-test-account-system@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-ddf9594 refs/remotes/origin/codex/mawdda-unified-final@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-e249c66 refs/remotes/origin/codex/mawdda-unified-final-v2@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-ab5e37e refs/remotes/origin/codex/mawdda-unified-final-v3@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
-42e11d4 refs/remotes/origin/codex/mawdda-unified-release@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+f4e69e1 refs/heads/codex/X-MOOD PLATFORM-full-platform-implementation@{2026-11-14T19:01:27+03:00}: branch: Created from origin/codex/X-MOOD PLATFORM-full-platform-implementation
+f4e69e1 HEAD@{2026-11-14T19:01:27+03:00}: checkout: moving from main to codex/X-MOOD PLATFORM-full-platform-implementation
+f4e69e1 refs/remotes/origin/codex/X-MOOD PLATFORM-full-platform-implementation@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+f8abd72 refs/remotes/origin/codex/X-MOOD PLATFORM-phase2-hardening@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+6a94a07 refs/remotes/origin/codex/X-MOOD PLATFORM-audit-archive@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+5fb2b28 refs/remotes/origin/codex/X-MOOD PLATFORM-audit-archive-full@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+4ed7394 refs/remotes/origin/codex/X-MOOD PLATFORM-deep-audit-profile-store@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+f79b112 refs/remotes/origin/codex/X-MOOD PLATFORM-final-archive-v2@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+f55e1d1 refs/remotes/origin/codex/X-MOOD PLATFORM-member-inbox@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+4933e76 refs/remotes/origin/codex/X-MOOD PLATFORM-member-inbox-rebased@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+607647e refs/remotes/origin/codex/X-MOOD PLATFORM-mfa-signin@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+d556a99 refs/remotes/origin/codex/X-MOOD PLATFORM-native-platform-scaffold@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+cacdc51 refs/remotes/origin/codex/X-MOOD PLATFORM-phase1-phase2-hardening@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+6e11d5a refs/remotes/origin/codex/X-MOOD PLATFORM-pr3-port@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+5203d25 refs/remotes/origin/codex/X-MOOD PLATFORM-premium-effects@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+f388406 refs/remotes/origin/codex/X-MOOD PLATFORM-premium-features@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+184473d refs/remotes/origin/codex/X-MOOD PLATFORM-room-audio-duration-enforcement@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+b0b5214 refs/remotes/origin/codex/X-MOOD PLATFORM-room-events@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+1e4c6aa refs/remotes/origin/codex/X-MOOD PLATFORM-safety-ui@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+7b53ad8 refs/remotes/origin/codex/X-MOOD PLATFORM-store-entitlement-coverage@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+bca0892 refs/remotes/origin/codex/X-MOOD PLATFORM-store-entitlement-hardening@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+7506f5d refs/remotes/origin/codex/X-MOOD PLATFORM-store-entitlement-hardening-v2@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+201f5bf refs/remotes/origin/codex/X-MOOD PLATFORM-store-wallet-entitlement-closure@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+d89d30a refs/remotes/origin/codex/X-MOOD PLATFORM-test-account-system@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+ddf9594 refs/remotes/origin/codex/X-MOOD PLATFORM-unified-final@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+e249c66 refs/remotes/origin/codex/X-MOOD PLATFORM-unified-final-v2@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+ab5e37e refs/remotes/origin/codex/X-MOOD PLATFORM-unified-final-v3@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
+42e11d4 refs/remotes/origin/codex/X-MOOD PLATFORM-unified-release@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
 424599a refs/remotes/origin/codex/production-readiness-tests@{2026-11-14T19:01:26+03:00}: fetch origin: storing head
 13ca8a8 refs/remotes/origin/main@{2026-11-14T19:01:26+03:00}: fetch origin: forced-update
 5d49a8c refs/remotes/origin/main@{2026-11-11T03:28:45+03:00}: update by push
@@ -270,13 +270,13 @@ c35eae7 HEAD@{2026-11-10T20:22:07+03:00}: commit: Fix GitHub Actions secrets syn
 998c380 refs/heads/main@{2026-11-10T16:22:53+03:00}: commit: Add GitHub Actions cloud build workflow for Flutter web
 998c380 HEAD@{2026-11-10T16:22:53+03:00}: commit: Add GitHub Actions cloud build workflow for Flutter web
 1cd6878 refs/remotes/origin/main@{2026-11-10T16:17:31+03:00}: update by push
-1cd6878 refs/heads/main@{2026-11-10T16:17:26+03:00}: commit: Auto sync full Mawda platform files and structure
-1cd6878 HEAD@{2026-11-10T16:17:26+03:00}: commit: Auto sync full Mawda platform files and structure
+1cd6878 refs/heads/main@{2026-11-10T16:17:26+03:00}: commit: Auto sync full X-MOOD PLATFORM files and structure
+1cd6878 HEAD@{2026-11-10T16:17:26+03:00}: commit: Auto sync full X-MOOD PLATFORM files and structure
 92c1660 refs/remotes/origin/main@{2026-11-10T11:25:19+03:00}: update by push
 92c1660 HEAD@{2026-11-10T11:23:42+03:00}: rebase (abort): returning to refs/heads/main
 f2db71d HEAD@{2026-11-10T11:22:55+03:00}: pull origin main --rebase (start): checkout f2db71d26d3909e9c2d35f84df4511245c01c9c0
-92c1660 refs/heads/main@{2026-11-10T11:21:35+03:00}: commit: Build release version for Mawda platform public launch
-92c1660 HEAD@{2026-11-10T11:21:35+03:00}: commit: Build release version for Mawda platform public launch
+92c1660 refs/heads/main@{2026-11-10T11:21:35+03:00}: commit: Build release version for X-MOOD PLATFORM public launch
+92c1660 HEAD@{2026-11-10T11:21:35+03:00}: commit: Build release version for X-MOOD PLATFORM public launch
 f2db71d refs/remotes/origin/main@{2026-11-10T10:59:32+03:00}: pull origin main --rebase: forced-update
 0f019ea HEAD@{2026-11-10T10:58:48+03:00}: reset: moving to HEAD
 0f019ea refs/heads/main@{2026-11-10T10:42:40+03:00}: commit: Update core source files and pubspec configuration
@@ -301,18 +301,18 @@ d669641 HEAD@{2026-11-08T01:52:24Z}: pull origin main --rebase (pick): trigger c
 2cd8411 refs/remotes/origin/main@{2026-11-08T01:52:22Z}: pull origin main --rebase: fast-forward
 e171bbe refs/heads/main@{2026-11-08T01:07:29Z}: commit: trigger cloud build
 e171bbe HEAD@{2026-11-08T01:07:29Z}: commit: trigger cloud build
-7f9ecdc refs/heads/main@{2026-11-08T00:24:56Z}: clone: from https://github.com/productionhome2022-hash/mawda-platform.git
-7f9ecdc refs/remotes/origin/HEAD@{2026-11-08T00:24:56Z}: clone: from https://github.com/productionhome2022-hash/mawda-platform.git
-7f9ecdc HEAD@{2026-11-08T00:24:56Z}: clone: from https://github.com/productionhome2022-hash/mawda-platform.git
+7f9ecdc refs/heads/main@{2026-11-08T00:24:56Z}: clone: from https://github.com/productionhome2022-hash/x-mood-platform.git
+7f9ecdc refs/remotes/origin/HEAD@{2026-11-08T00:24:56Z}: clone: from https://github.com/productionhome2022-hash/x-mood-platform.git
+7f9ecdc HEAD@{2026-11-08T00:24:56Z}: clone: from https://github.com/productionhome2022-hash/x-mood-platform.git
 
 ===== HISTORICAL REPORT FILE DISCOVERY =====
-/root/mawda-platform/docs/DEEP_AUDIT_PHASE1_PHASE2_2026-11-14.md
-/root/mawda-platform/functions/src/audit-archive.ts
-/root/mawda-platform/functions/src/owner-audit-chain.ts
-/root/mawda-platform/functions/src/owner-audit-export.ts
-/root/mawda-platform/functions/test/audit-archive.test.js
-/root/mawda-platform/functions/test/integration/owner-audit-export.integration.test.js
-/root/mawda-platform/functions/test/owner-audit-chain.test.js
-/root/mawda-platform/functions/test/owner-audit-export.test.js
+/root/x-mood-platform/docs/DEEP_AUDIT_PHASE1_PHASE2_2026-11-14.md
+/root/x-mood-platform/functions/src/audit-archive.ts
+/root/x-mood-platform/functions/src/owner-audit-chain.ts
+/root/x-mood-platform/functions/src/owner-audit-export.ts
+/root/x-mood-platform/functions/test/audit-archive.test.js
+/root/x-mood-platform/functions/test/integration/owner-audit-export.integration.test.js
+/root/x-mood-platform/functions/test/owner-audit-chain.test.js
+/root/x-mood-platform/functions/test/owner-audit-export.test.js
 
 ===== EXISTING TERMUX AUDIT DIRECTORIES =====

@@ -1,11 +1,11 @@
-# Mawdda Platform — Owner Advertising and Rewards Specification
+# X-MOOD PLATFORM — Owner Advertising and Rewards Specification
 
 Status: approved product direction; implementation is staged. This is a product/security contract, not a claim that every screen or integration is already implemented.
 
 ## 1. Two compatible advertising modes
 
-1. **Platform-managed campaigns (initial mode; no external provider).** The owner creates and uploads the creative directly to Mawdda, chooses placement and eligibility, sets required viewing duration, and configures the member reward in Coins. This mode must work without an ad network, SDK, or provider account.
-2. **Future provider-connected mode (optional and disabled until integrated).** If Mawdda later approves and connects an advertising provider, the Owner / Super Admin dashboard must expose a separate option allowing the owner to upload their own advertising creative directly to Mawdda and manage its campaign and reward settings. Provider connection must not remove the platform-managed mode. Provider-served ads and owner-uploaded Mawdda campaigns may coexist.
+1. **Platform-managed campaigns (initial mode; no external provider).** The owner creates and uploads the creative directly to X-MOOD PLATFORM, chooses placement and eligibility, sets required viewing duration, and configures the member reward in Coins. This mode must work without an ad network, SDK, or provider account.
+2. **Future provider-connected mode (optional and disabled until integrated).** If X-MOOD PLATFORM later approves and connects an advertising provider, the Owner / Super Admin dashboard must expose a separate option allowing the owner to upload their own advertising creative directly to X-MOOD PLATFORM and manage its campaign and reward settings. Provider connection must not remove the platform-managed mode. Provider-served ads and owner-uploaded X-MOOD PLATFORM campaigns may coexist.
 
 The dashboard must show a truthful integration state: Not connected, Connected, or Needs attention. Never show a fake connected state or enable provider controls before a real adapter is reviewed and configured.
 
@@ -34,7 +34,7 @@ Provider integration is optional behind a stable server-side adapter. It must no
 - Store provider credentials only in managed server secrets, never Firestore documents, app config, source control or the client.
 - Adapter contract: connection health, campaign metadata, creative upload if supported, impression/reward verification, signed callbacks/webhooks, and safe disconnect/revocation.
 - If the provider supports owner-uploaded creatives, expose direct upload in the Owner dashboard and route the file through the same secure upload, MIME/content validation, malware scanning, moderation, storage and preview pipeline as platform-managed campaigns. If unsupported, clearly explain that; do not pretend upload succeeded.
-- Distinguish provider-served ads from owner-uploaded Mawdda campaigns, with explicit source, serving mode, billing responsibility and reward policy.
+- Distinguish provider-served ads from owner-uploaded X-MOOD PLATFORM campaigns, with explicit source, serving mode, billing responsibility and reward policy.
 - Authenticate callbacks using signature verification, timestamp tolerance and replay/idempotency protection. Link every event to a known campaign/session/member. Never reward based on a client claim.
 - Owner-defined rewards are permitted only when provider terms and campaign economics allow them. Enforce per-view reward bounds, member/day caps, campaign budgets and fraud thresholds; reject or pause conflicting configurations.
 - Keep provider-independent campaign/session and wallet-ledger records so changing providers never requires rewriting member wallet history.

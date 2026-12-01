@@ -1,6 +1,6 @@
-Branch: codex/mawdda-audit-archive
+Branch: codex/X-MOOD PLATFORM-audit-archive
 Branch SHA: 6a94a078695bd8d70884a843efb7cf9d3bfc740a
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -30,7 +30,7 @@ A	infra/audit-archive/variables.tf
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-6a94a078 (origin/codex/mawdda-audit-archive) Anchor audit archive cursor to immutable GCS object metadata
+6a94a078 (origin/codex/X-MOOD PLATFORM-audit-archive) Anchor audit archive cursor to immutable GCS object metadata
 1603e497 Require a conservative 731-day audit retention floor
 54ce1f6b Require a conservative 731-day audit retention floor
 4f48f769 Require a conservative 731-day audit retention floor

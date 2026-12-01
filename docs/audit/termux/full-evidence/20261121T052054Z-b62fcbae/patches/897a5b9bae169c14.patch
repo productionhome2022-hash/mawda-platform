@@ -131,7 +131,7 @@ index 5308f631..1cc1b463 100644
    }
    const expiresAt = Date.now() + 2 * 60 * 1000;
    const disposition = artifact.category === "document"
-     ? "attachment; filename=mawadda-document.pdf" : "inline";
+     ? "attachment; filename=X-MOOD PLATFORM-document.pdf" : "inline";
    const [url] = await file.getSignedUrl({
      version: "v4", action: "read", expires: expiresAt,
      responseType: artifact.contentType, responseDisposition: disposition,
@@ -181,7 +181,7 @@ index 45dff6fa..c0fdf934 100644
 @@ -738,160 +738,209 @@ async function createReadyTypedChatMedia({ uid, category, purpose = "chat", medi
        metadata: {
          mediaId, sourceGeneration, sourceSha256,
-         scannerProvider: "clamav-mawadda-gateway",
+         scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
          processing: spec.pipeline,
        },
      },
@@ -193,7 +193,7 @@ index 45dff6fa..c0fdf934 100644
      detectedContentType: spec.source, status: "security_approved",
      processingStatus: spec.status, processingPipelineVersion: spec.pipeline,
      storageGeneration: sourceGeneration, scannerSha256: sourceSha256,
-     scannerProvider: "clamav-mawadda-gateway",
+     scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
      [spec.path]: objectPath, [spec.generation]: String(stored.generation), [spec.hash]: digest,
      retentionExpiresAt: Timestamp.fromMillis(Date.now() + 4 * 60 * 60 * 1000),
      legalHoldStatus: "none", deliveryState: "pending",

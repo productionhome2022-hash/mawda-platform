@@ -4,8 +4,8 @@
 
 ## النطاق والمرجعية
 
-- المستودع: `productionhome2022-hash/mawda-platform`
-- فرع التنفيذ الوحيد: `codex/mawda-full-platform-implementation`
+- المستودع: `productionhome2022-hash/x-mood-platform`
+- فرع التنفيذ الوحيد: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - وثائق الحوكمة الملزمة:
   - `docs/governance/FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md`
   - `docs/governance/FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
@@ -40,8 +40,8 @@
 ## اختبارات GitHub Actions المرصودة عند التدقيق
 
 - Economic phase verification — run `45839153155`: اكتمل بنجاح، بما في ذلك بناء Functions واختبارات الوحدات واختبارات تكامل call signaling على Firestore Emulator.
-- Validate Mawda — run `45839153279`: وظائف البناء واختبارات Functions وتكاملات التفويض/الوسائط/الهدايا/الإعلانات/المكافآت/التحقق البيومتري اكتملت بنجاح. كانت وظيفة Flutter لا تزال قيد التنفيذ عند آخر قراءة؛ تحليل Dart نجح، واختبارات Flutter كانت جارية، ولم يكن بناء الويب قد بدأ بعد.
-- Mawdda Test Center — run `45839153227`: وظيفة Flutter وتحليل Dart واختبارات Flutter وبناء الويب اكتملت بنجاح. وظيفة Backend/Firebase emulator كانت لا تزال قيد التنفيذ عند آخر قراءة.
+- Validate X-MOOD PLATFORM — run `45839153279`: وظائف البناء واختبارات Functions وتكاملات التفويض/الوسائط/الهدايا/الإعلانات/المكافآت/التحقق البيومتري اكتملت بنجاح. كانت وظيفة Flutter لا تزال قيد التنفيذ عند آخر قراءة؛ تحليل Dart نجح، واختبارات Flutter كانت جارية، ولم يكن بناء الويب قد بدأ بعد.
+- X-MOOD PLATFORM Test Center — run `45839153227`: وظيفة Flutter وتحليل Dart واختبارات Flutter وبناء الويب اكتملت بنجاح. وظيفة Backend/Firebase emulator كانت لا تزال قيد التنفيذ عند آخر قراءة.
 - لا يُعلن نجاح أي تشغيل كامل قبل أن تكون جميع وظائفه في حالة `completed` مع `conclusion: success`.
 
 ## خطة الإغلاق المطلوبة داخل Full Platform

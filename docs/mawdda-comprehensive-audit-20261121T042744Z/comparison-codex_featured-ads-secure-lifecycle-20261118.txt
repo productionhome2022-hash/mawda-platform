@@ -1,11 +1,11 @@
 Compared branch: codex/featured-ads-secure-lifecycle-20261118
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 === COMMIT RELATIONSHIP ===
 488	199
 
 === CHANGE SUMMARY ===
- .github/workflows/mawdda-domain-regression.yml     |  19 +-
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |  19 +-
  docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md     |  35 +
  ..._ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md | 130 +++
  docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md        |  12 +
@@ -66,7 +66,7 @@ Target branch: codex/mawda-full-platform-implementation
  58 files changed, 6143 insertions(+), 341 deletions(-)
 
 === CHANGED PATHS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 A	docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md
 A	docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md
 M	docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md

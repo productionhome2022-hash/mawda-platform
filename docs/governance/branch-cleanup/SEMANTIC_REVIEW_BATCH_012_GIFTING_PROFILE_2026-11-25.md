@@ -1,6 +1,6 @@
 # Semantic review batch 012 — recipient-profile gifting architecture
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Scope: unique UNMATCHED candidates 133–144 (12 commits).
 Inspected Full Platform evidence: coin-purchase-requests.test.js b8a0ada141d7556f839cfa0ba7f5846968729e8a; coin-purchase-requests.ts 422e392ce0657c8ff31af9790701d25e5de99a19; profile_screen.dart 2e054da912c753c9d53e3e41f0cee84533cb2303; shop_screen.dart 5389c93569c8957c2e8ebb9ae51cbf4d0fb6bff9; functions/src/index.ts 94e60843b5c6cedbc49aa4aa86735eeed2c62396; economic audit 0e58764259e5bc28200e8ddafbe377ee31ba95f8.
 

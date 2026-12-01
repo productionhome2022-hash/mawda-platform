@@ -1,9 +1,9 @@
 # Phase 02 — P02-B Messaging, Rooms, Retention & Media Verification Record
 
-- **Phase ID:** MAWDA-PHASE-02-TECHNICAL-VERIFICATION
+- **Phase ID:** X-MOOD PLATFORM-PHASE-02-TECHNICAL-VERIFICATION
 - **Segment ID:** P02-B (F05, F06, F07, F08, F09, F14, F15, F16, F17, F18)
 - **Timestamp (UTC):** 2026-11-29T15:57:08Z
-- **Branch:** codex/mawda-full-platform-implementation (Local: 877a71fa, Remote: 877a71fa)
+- **Branch:** codex/X-MOOD PLATFORM-full-platform-implementation (Local: 877a71fa, Remote: 877a71fa)
 
 ## 1. Tracked File Footprint & Governing Policies
 - Room / Rental matching tracked paths: 8

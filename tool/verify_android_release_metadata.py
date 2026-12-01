@@ -11,9 +11,9 @@ import zipfile
 from pathlib import Path
 
 
-PACKAGE_ID = "com.mawdda.platform.app"
+PACKAGE_ID = "com.X-MOOD PLATFORM.platform.app"
 APK_VERSION_CODE_OFFSETS = {
-    "mawdda-universal-release.apk": 0,
+    "X-MOOD PLATFORM-universal-release.apk": 0,
     "app-armeabi-v7a-release.apk": 1000,
     "app-arm64-v8a-release.apk": 2000,
     "app-x86_64-release.apk": 4000,
@@ -68,7 +68,7 @@ def validate_aab_output_metadata(
     if artifact_type.get("type") != "AAB":
         raise ValueError("Gradle output metadata does not describe an Android App Bundle")
     if metadata.get("applicationId") != expected_package:
-        raise ValueError("AAB applicationId does not match the approved Mawdda package ID")
+        raise ValueError("AAB applicationId does not match the approved X-MOOD PLATFORM package ID")
     if str(metadata.get("variantName", "")).lower() != "release":
         raise ValueError("AAB Gradle variant is not release")
     elements = metadata.get("elements")

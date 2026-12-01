@@ -1,8 +1,8 @@
 # المرحلة الرابعة — جرد الفروع والتحقق من نقاط المقارنة
 
 التاريخ: 2026-11-26  
-المستودع: `productionhome2022-hash/mawda-platform`  
-الشجرة الوحيدة: `codex/mawda-full-platform-implementation`  
+المستودع: `productionhome2022-hash/x-mood-platform`  
+الشجرة الوحيدة: `codex/X-MOOD PLATFORM-full-platform-implementation`  
 المرجع الحاكم: `FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md`  
 سياسة المطابقة: `FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
 
@@ -32,21 +32,21 @@
 | featured-ads-secure-lifecycle-20261118 | diverged | 199 | 1344 | 58 |
 | featured-ads-serving-foundation | diverged | 139 | 1343 | 31 |
 | governance-biometric-integration-2026-11-19 | diverged | 89 | 1340 | 39 |
-| mawda-unified-constitution-vision-2026-11-19 | diverged | 142 | 1251 | 64 |
-| mawdda-biometric-proof-gate-2026-11-20 | diverged | 12 | 1035 | 9 |
-| mawdda-cleanup-report-20261125T163333Z | no common ancestor / compare 404 | — | — | — |
-| mawdda-deep-governance-audit-2026-11-19 | diverged | 10 | 1251 | 1 |
-| mawdda-economy-selective-port-2026-11-19 | diverged | 10 | 1167 | 9 |
-| mawdda-group-call-capacity-2026-11-20-r2 | diverged | 5 | 1033 | 4 |
-| mawdda-group-call-capacity-2026-11-20 | diverged | 6 | 1035 | 4 |
-| mawdda-independent-verification-cycles-2026-11-20 | diverged | 12 | 1033 | 9 |
-| mawdda-independent-verification-cycles-dev-2026-11-20 | diverged | 11 | 1111 | 9 |
-| mawdda-retention-approval-ci-repair-2026-11-19 | diverged | 17 | 1251 | 10 |
-| mawdda-role-capacity-after-retention-2026-11-19 | diverged | 22 | 1251 | 12 |
-| mawdda-role-capacity-consolidation-2026-11-19 | diverged | 6 | 1251 | 6 |
-| mawdda-role-capacity-final-2026-11-19 | diverged | 40 | 1251 | 16 |
-| mawdda-step1-role-reconcile-2026-11-19 | diverged | 32 | 1251 | 18 |
-| mawdda-super-owner-biometric-state-machine-2026-11-20 | diverged | 6 | 1032 | 4 |
+| X-MOOD PLATFORM-unified-constitution-vision-2026-11-19 | diverged | 142 | 1251 | 64 |
+| X-MOOD PLATFORM-biometric-proof-gate-2026-11-20 | diverged | 12 | 1035 | 9 |
+| X-MOOD PLATFORM-cleanup-report-20261125T163333Z | no common ancestor / compare 404 | — | — | — |
+| X-MOOD PLATFORM-deep-governance-audit-2026-11-19 | diverged | 10 | 1251 | 1 |
+| X-MOOD PLATFORM-economy-selective-port-2026-11-19 | diverged | 10 | 1167 | 9 |
+| X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2 | diverged | 5 | 1033 | 4 |
+| X-MOOD PLATFORM-group-call-capacity-2026-11-20 | diverged | 6 | 1035 | 4 |
+| X-MOOD PLATFORM-independent-verification-cycles-2026-11-20 | diverged | 12 | 1033 | 9 |
+| X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20 | diverged | 11 | 1111 | 9 |
+| X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19 | diverged | 17 | 1251 | 10 |
+| X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19 | diverged | 22 | 1251 | 12 |
+| X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19 | diverged | 6 | 1251 | 6 |
+| X-MOOD PLATFORM-role-capacity-final-2026-11-19 | diverged | 40 | 1251 | 16 |
+| X-MOOD PLATFORM-step1-role-reconcile-2026-11-19 | diverged | 32 | 1251 | 18 |
+| X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20 | diverged | 6 | 1032 | 4 |
 | phase1-ci-coverage-role-store-2026-11-20 | diverged | 1 | 1076 | 1 |
 | phase1-direct-call-transaction-revalidation-2026-11-20 | diverged | 5 | 1060 | 3 |
 | phase1-featured-ad-geography-all-arab-2026-11-20 | diverged | 2 | 1053 | 2 |
@@ -62,7 +62,7 @@
 ## 3. الاستنتاجات والقيود
 
 1. 32 فرعاً أعادت مقارنة بنيوية بحالة diverged؛ وهذا لا يعني أن تغييراتها الـahead كلها فريدة أو غير منقولة.
-2. فرع `codex/mawdda-cleanup-report-20261125T163333Z` أعاد خطأ 404 برسالة عدم وجود common ancestor. لم يصنف على أنه مكرر أو غير مهم؛ يحتاج تحقيقاً مستقلاً بمقارنة الأشجار والملفات والتاريخ.
+2. فرع `codex/X-MOOD PLATFORM-cleanup-report-20261125T163333Z` أعاد خطأ 404 برسالة عدم وجود common ancestor. لم يصنف على أنه مكرر أو غير مهم؛ يحتاج تحقيقاً مستقلاً بمقارنة الأشجار والملفات والتاريخ.
 3. لا يجوز استخدام أرقام ahead أو عدد الملفات كقرار نقل أو حذف.
 4. لم تُنجز بعد المطابقة الدلالية لكل ملف وتغيير في الفروع الـ33. تبقى جميعها محفوظة.
 5. لا توجد في هذه المرحلة موافقة على حذف أي فرع. الحذف إجراء مستقل بعد اكتمال الأدلة وموافقة المالك الصريحة.

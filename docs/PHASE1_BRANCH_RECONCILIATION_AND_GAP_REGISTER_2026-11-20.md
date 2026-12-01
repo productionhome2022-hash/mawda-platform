@@ -1,7 +1,7 @@
 # Phase 1 — Branch reconciliation and gap register
 Date: 2026-11-20
-Repository: `productionhome2022-hash/mawda-platform`
-Integration target: `codex/mawdda-phase1-unified-2026-11-19`
+Repository: `productionhome2022-hash/x-mood-platform`
+Integration target: `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19`
 Audited target baseline: `818b004f82759426699f47193c7ef8d22b870315`
 Scope: GitHub branch/ref comparisons and source/PR metadata review. No 5,000-persona run, external test, production deployment, Firebase production mutation, billing, or main merge was performed.
 
@@ -17,18 +17,18 @@ The following refs compare as `behind` with zero commits ahead and no unique fil
 
 - `archive/development-pre-unification-2026-11-15`
 - `archive/main-pre-unification-2026-11-15`
-- `codex/mawda-full-platform-implementation` (the older development baseline; integration candidate is 71 commits ahead)
+- `codex/X-MOOD PLATFORM-full-platform-implementation` (the older development baseline; integration candidate is 71 commits ahead)
 - `codex/phase1-advertising-callable-auth-2026-11-20`
 - `codex/phase1-integration-batch-01-inventory-2026-11-19`
 - `codex/production-readiness-tests`
-- `codex/mawdda-deep-audit-profile-store`
-- `codex/mawdda-mfa-signin`
-- `codex/mawdda-native-platform-scaffold`
-- `codex/mawdda-premium-features`
-- `codex/mawdda-safety-ui`
-- `codex/mawdda-audit-archive-full`
-- `codex/mawdda-unified-final-v2`
-- `codex/mawdda-unified-final-v3`
+- `codex/X-MOOD PLATFORM-deep-audit-profile-store`
+- `codex/X-MOOD PLATFORM-mfa-signin`
+- `codex/X-MOOD PLATFORM-native-platform-scaffold`
+- `codex/X-MOOD PLATFORM-premium-features`
+- `codex/X-MOOD PLATFORM-safety-ui`
+- `codex/X-MOOD PLATFORM-audit-archive-full`
+- `codex/X-MOOD PLATFORM-unified-final-v2`
+- `codex/X-MOOD PLATFORM-unified-final-v3`
 
 These are not deleted or rewritten. Archive refs remain historical evidence.
 
@@ -53,13 +53,13 @@ These are not deleted or rewritten. Archive refs remain historical evidence.
 
 These branches have unique commits but also lag the integration target. They are not safe for wholesale merges:
 
-- Economy: `codex/mawdda-economy-selective-port-2026-11-19`, `codex/economic-phase1-closeout-2026-11-18`, `codex/economic-phase-completion-2026-11-18`, `codex/economic-phase-controlled-integration-2026-11-19`, `codex/economy-official-port-2026-11-18`, `codex/economy-recovery-2026-11-18`.
-- Ads/media: `codex/featured-ads-secure-lifecycle-20261118`, `codex/featured-ads-serving-foundation`, `codex/mawda-phase2-hardening`.
-- Governance/roles: `codex/governance-biometric-integration-2026-11-19`, `codex/mawda-unified-constitution-vision-2026-11-19`, `codex/mawdda-role-capacity-after-retention-2026-11-19`, `codex/mawdda-role-capacity-consolidation-2026-11-19`, `codex/mawdda-role-capacity-final-2026-11-19`, `codex/mawdda-step1-role-reconcile-2026-11-19`, `codex/structural-governance-biometric-roles-2026-11-19`.
-- Chat/profile/rooms: `codex/mawdda-member-inbox`, `codex/mawdda-member-inbox-rebased`, `codex/mawdda-room-audio-duration-enforcement`, `codex/mawdda-room-events`, `codex/mawdda-premium-effects`.
-- Store/entitlements: `codex/mawdda-store-entitlement-coverage`, `codex/mawdda-store-entitlement-hardening`, `codex/mawdda-store-entitlement-hardening-v2`, `codex/mawdda-store-wallet-entitlement-closure`.
-- Audit archive: `codex/mawdda-audit-archive`.
-- Older unified candidates: `codex/mawdda-unified-final`, `codex/mawdda-unified-release`, `codex/mawdda-unified-test-2026-11-18`, `codex/mawdda-final-archive-v2`.
+- Economy: `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19`, `codex/economic-phase1-closeout-2026-11-18`, `codex/economic-phase-completion-2026-11-18`, `codex/economic-phase-controlled-integration-2026-11-19`, `codex/economy-official-port-2026-11-18`, `codex/economy-recovery-2026-11-18`.
+- Ads/media: `codex/featured-ads-secure-lifecycle-20261118`, `codex/featured-ads-serving-foundation`, `codex/X-MOOD PLATFORM-phase2-hardening`.
+- Governance/roles: `codex/governance-biometric-integration-2026-11-19`, `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`, `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19`, `codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19`, `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19`, `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19`, `codex/structural-governance-biometric-roles-2026-11-19`.
+- Chat/profile/rooms: `codex/X-MOOD PLATFORM-member-inbox`, `codex/X-MOOD PLATFORM-member-inbox-rebased`, `codex/X-MOOD PLATFORM-room-audio-duration-enforcement`, `codex/X-MOOD PLATFORM-room-events`, `codex/X-MOOD PLATFORM-premium-effects`.
+- Store/entitlements: `codex/X-MOOD PLATFORM-store-entitlement-coverage`, `codex/X-MOOD PLATFORM-store-entitlement-hardening`, `codex/X-MOOD PLATFORM-store-entitlement-hardening-v2`, `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure`.
+- Audit archive: `codex/X-MOOD PLATFORM-audit-archive`.
+- Older unified candidates: `codex/X-MOOD PLATFORM-unified-final`, `codex/X-MOOD PLATFORM-unified-release`, `codex/X-MOOD PLATFORM-unified-test-2026-11-18`, `codex/X-MOOD PLATFORM-final-archive-v2`.
 
 The largest collision hotspots are `functions/src/index.ts`, `functions/test/integration/media-callables.integration.test.js`, `functions/test/integration/wallet-store.integration.test.js`, `firestore.rules`, `storage.rules`, `.github/workflows/validate.yml`, and the approved-decision/traceability documents. Port only a self-contained behavior with its tests, then run the affected GitHub Actions workflows.
 
@@ -121,7 +121,7 @@ This section supersedes the pending-review wording above where a later exact-fil
 - `functions/test/integration/store-gifting.integration.test.js` on `codex/phase1-store-gift-permanent-entitlement-2026-11-20` is byte-identical to the unified file. The older catalog-version test file's assertions are already contained in the larger unified test file.
 - Featured-ad geography source and unit test, group-call settlement helper and unit test, direct-media delivery source and integration test are byte-identical between their phase1 source branches and the unified branch.
 - The older private-rented-room `room-call-policy.ts` and call-signaling integration test are byte-identical to the unified branch. Its older `index.ts` changes do not supersede the unified account-standing and transaction checks.
-- Store-gifting helper, unit test and Shop screen from `codex/mawdda-economy-selective-port-2026-11-19` are byte-identical to unified. The unified `giftStoreItem` callable differs materially and has additional catalog-version snapshot, replay, ledger/audit, sender-standing and entitlement validation. The unified integration test is larger and includes additional coverage.
+- Store-gifting helper, unit test and Shop screen from `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` are byte-identical to unified. The unified `giftStoreItem` callable differs materially and has additional catalog-version snapshot, replay, ledger/audit, sender-standing and entitlement validation. The unified integration test is larger and includes additional coverage.
 - The unified specialized-role capacity suite is broader than the older role-capacity source branch: independent seat limits, owner capacity changes, concurrent fifth-seat assignment, open-ended team supervisors, safe-integer version overflow, expired assignments, suspension and revocation are present. Do not replace it with the older branch version.
 - The old direct-call transaction-revalidation branch's room-call policy and unit test are byte-identical; its Functions entry-point variant is older and lacks current room-message account-standing checks.
 
@@ -140,9 +140,9 @@ The divergent `codex/governance-biometric-integration-2026-11-19` / `codex/struc
 ### Current unified head and exact-head tests
 
 - Unified head after the two reconciliation/audit documents: `120ce89d0af0b4dc07403b4226ebcac8822de297`.
-- Comparison with official development baseline `codex/mawda-full-platform-implementation`: **73 commits ahead, 0 behind**.
+- Comparison with official development baseline `codex/X-MOOD PLATFORM-full-platform-implementation`: **73 commits ahead, 0 behind**.
 - Domain Regression run `44730418986`: **success**. Both jobs passed, including the Flutter UI/widget suite and retention/room reservation Emulator regression. The backend job also explicitly passed store-gifting, specialized-role capacity, retention, room, call-signaling and timed-ad reward integration steps.
-- Validate Mawda run `44730419089`: still **pending** at the latest check; no jobs were exposed by the GitHub Actions jobs endpoint. Do not claim this run passed. Earlier specialist-audit SHA `c1edba1432b5ef783c7eb5fb4493128c7a595cb1` had Validate and Domain Regression both completed successfully, but the unified head subsequently advanced.
+- Validate X-MOOD PLATFORM run `44730419089`: still **pending** at the latest check; no jobs were exposed by the GitHub Actions jobs endpoint. Do not claim this run passed. Earlier specialist-audit SHA `c1edba1432b5ef783c7eb5fb4493128c7a595cb1` had Validate and Domain Regression both completed successfully, but the unified head subsequently advanced.
 - PR #71 was closed as superseded after its audit document was copied into the unified branch. Its exact-head Validate run `44728900495` and Domain Regression run `44728900683` both passed.
 - No 5,000-persona simulation or external/manual/device/live-production test was run.
 
@@ -152,7 +152,7 @@ The divergent `codex/governance-biometric-integration-2026-11-19` / `codex/struc
 Audit target HEAD before this documentation update: `d18b1c234a2b72413ba9814382c7ce7b996c6416`.
 
 ### PR #42 — specialized role capacity
-- PR #42 head: `ea6b05253ab702e773611ec48d31518a50943acd`; branch `codex/mawdda-step1-role-reconcile-2026-11-19`; PR base is the older retention-repair branch.
+- PR #42 head: `ea6b05253ab702e773611ec48d31518a50943acd`; branch `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19`; PR base is the older retention-repair branch.
 - Compare against the unified line: 32 commits ahead / 214 behind; the branch is divergent and must not be merged wholesale.
 - Exact-file review confirms the unified implementation supersedes the PR version:
   - `functions/src/platform-role-identities.ts` on unified is broader (115 lines versus 87), preserving the PR role IDs/capacity/labels and adding Production Quality Reviewer, Legal and Administrative Supervisor, plus the explicit owner-configurable General Production Supervisor capacity.
@@ -174,11 +174,11 @@ Audit target HEAD before this documentation update: `d18b1c234a2b72413ba9814382c
 - Keep reward and privileges disabled until the approved cryptographic gate is met. This preserves the owner's explicit request for Owner review without violating the already-approved anti-forgery requirement.
 
 ### Inbox and member profiles
-- `codex/mawdda-member-inbox-rebased`: 7 commits ahead / 1,340 behind. Its `conversations_screen.dart` is byte-identical to unified (blob `91e2e922380319a59942becc800251996099ca54`). Its direct-message deletion integration test is older/smaller (748 lines) than unified (848 lines); unified adds timestamp-tie pagination and deletion-revision reconciliation assertions. Its `functions/src/index.ts` is an older snapshot and is not safe to port.
-- `codex/mawdda-deep-audit-profile-store`: 0 commits ahead / 1,363 behind, with no unique file delta. Existing unified premium-profile integration coverage is already included in exact-head CI. No duplicate profile/inbox files were copied.
+- `codex/X-MOOD PLATFORM-member-inbox-rebased`: 7 commits ahead / 1,340 behind. Its `conversations_screen.dart` is byte-identical to unified (blob `91e2e922380319a59942becc800251996099ca54`). Its direct-message deletion integration test is older/smaller (748 lines) than unified (848 lines); unified adds timestamp-tie pagination and deletion-revision reconciliation assertions. Its `functions/src/index.ts` is an older snapshot and is not safe to port.
+- `codex/X-MOOD PLATFORM-deep-audit-profile-store`: 0 commits ahead / 1,363 behind, with no unique file delta. Existing unified premium-profile integration coverage is already included in exact-head CI. No duplicate profile/inbox files were copied.
 
 ### Economy
-- `codex/mawdda-economy-selective-port-2026-11-19`: 10 commits ahead / 130 behind. The store-gifting helper, unit tests and Shop screen were already verified byte-identical to unified in the previous audit; the unified callable and integration suite are newer and broader. Its older `index.ts` is not a safe replacement. No duplicate economy code was ported.
+- `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19`: 10 commits ahead / 130 behind. The store-gifting helper, unit tests and Shop screen were already verified byte-identical to unified in the previous audit; the unified callable and integration suite are newer and broader. Its older `index.ts` is not a safe replacement. No duplicate economy code was ported.
 - Exact-head Domain Regression and Validate runs both include successful store-gifting and wallet/entitlement integration steps.
 
 ### Ads and media
@@ -190,8 +190,8 @@ Audit target HEAD before this documentation update: `d18b1c234a2b72413ba9814382c
 
 ### Exact-head GitHub Actions evidence
 For unified HEAD `d18b1c234a2b72413ba9814382c7ce7b996c6416`, the following runs were polled to completion:
-- Validate Mawda: `44731027874`, `44731018627` — all jobs completed successfully, including Functions compile/unit tests, media callable and direct-message deletion integration, store gifting, specialized role capacity, biometric-cycle regression, premium-profile integration, Flutter tests and scanner tests.
-- Mawdda Domain Regression: `44731027859`, `44731018700` — both jobs completed successfully, including specialized-role capacity/concurrency, store gifting, retention/room reservation and Flutter widget/unit tests.
+- Validate X-MOOD PLATFORM: `44731027874`, `44731018627` — all jobs completed successfully, including Functions compile/unit tests, media callable and direct-message deletion integration, store gifting, specialized role capacity, biometric-cycle regression, premium-profile integration, Flutter tests and scanner tests.
+- X-MOOD PLATFORM Domain Regression: `44731027859`, `44731018700` — both jobs completed successfully, including specialized-role capacity/concurrency, store gifting, retention/room reservation and Flutter widget/unit tests.
 - These are GitHub Actions results only. No 5,000-persona simulation, external/device/manual test, live-production test, deployment, financial operation or main merge was performed.
 
 ### Remaining blockers
@@ -205,7 +205,7 @@ For unified HEAD `d18b1c234a2b72413ba9814382c7ce7b996c6416`, the following runs 
 ## 9. P0 lifecycle follow-up — biometric proof gate, role wiring, media and calls (2026-11-20)
 
 ### Biometric proof hardening branch / PR #73
-- Branch `codex/mawdda-biometric-proof-gate-2026-11-20` is based on the unified line and is proposed through Draft PR #73.
+- Branch `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20` is based on the unified line and is proposed through Draft PR #73.
 - Initial PR commit SHA: `fb1a54fd66b568e0bf781ab2b6de174a9abf2267`; subsequent documentation/audit commits advanced the branch head. Base unified line was `7d386a77818e3a9ec59977f1cbcb67b8eac6ba9d`.
 - Files changed are limited to the biometric eligibility helper, its profile/social-link call sites and tests, plus the proof-gate schema note.
 - The eligibility helper now requires the expected account UID and a persisted server-proof record with an allowlisted platform provider, matching account UID, device key ID, one-time challenge ID, proof digest, server signature/attestation verification markers, consumed nonce and ordered server timestamps. Legacy verified flags and client OS prompt claims fail closed.

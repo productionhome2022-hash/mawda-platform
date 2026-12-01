@@ -49,7 +49,7 @@ const mediaScannerApiToken = defineSecret("MAWDA_MEDIA_SCANNER_API_TOKEN");
 const mediaBucketName = defineString("MAWDA_MEDIA_BUCKET_NAME", { default: "" });
 const mediaScannerUrl = defineString("MAWDA_MEDIA_SCANNER_URL", { default: "" });
 const mediaScannerCallbackUrl = defineString("MAWDA_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
-const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-mawadda-gateway" });
+const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
 
 /**
  * Permanently removes one message-linked chat media asset and every exact-name
@@ -200,7 +200,7 @@ export function createMediaScanVerdictHandler(
   const secret = getSecret();
   const provider = getProvider();
   if (!rawBody || rawBody.length > 16 * 1024 || !secret || !provider ||
-      !verifyScannerWebhook(rawBody, request.get("x-mawadda-scanner-signature"), secret)) {
+      !verifyScannerWebhook(rawBody, request.get("x-X-MOOD PLATFORM-scanner-signature"), secret)) {
     response.status(401).send("Unauthorized scanner callback");
     return;
   }
@@ -605,7 +605,7 @@ export const dispatchMediaSecurityScan = onDocumentCreated(
       method: "POST",
       headers: {
         authorization: `Bearer ${identityToken}`,
-        "x-mawadda-scanner-token": apiToken,
+        "x-X-MOOD PLATFORM-scanner-token": apiToken,
         "content-type": "application/json",
         "idempotency-key": `${job.mediaId}:${job.objectGeneration}`,
       },
@@ -721,7 +721,7 @@ export const getMemberProfileMediaUrl = onCall(async (request) => {
     action: "read",
     expires: expiresAt,
     responseType: "image/webp",
-    responseDisposition: "inline; filename=mawadda-profile.webp",
+    responseDisposition: "inline; filename=X-MOOD PLATFORM-profile.webp",
   });
   await auditMediaAccess({
     actorUid: viewerUid,
@@ -806,7 +806,7 @@ export const listMemberProfileGallery = onCall(async (request) => {
       action: "read",
       expires: mediaSignedUrlExpiresAt("owner-inspection"),
       responseType: "image/webp",
-      responseDisposition: "inline; filename=mawadda-gallery.webp",
+      responseDisposition: "inline; filename=X-MOOD PLATFORM-gallery.webp",
     });
     await auditMediaAccess({
       actorUid: viewerUid,
@@ -876,7 +876,7 @@ export const getMemberStoryMediaUrl = onCall(async (request) => {
     action: "read",
     expires: mediaSignedUrlExpiresAt("owner-inspection"),
     responseType: "image/webp",
-    responseDisposition: "inline; filename=mawadda-story.webp",
+    responseDisposition: "inline; filename=X-MOOD PLATFORM-story.webp",
   });
   await auditMediaAccess({
     actorUid: viewerUid,
@@ -1016,7 +1016,7 @@ export const sendChatImageAttachment = onCall(async (request) => {
       });
       tx.create(notificationRef, {
         notificationId: messageId, type: "direct_message", senderUid, chatId, messageId,
-        title: artifact.category === "document" ? "مستند من إدارة مودة" : "مرفق جديد", body: "لديك مرفق جديد في محادثة مودة.",
+        title: artifact.category === "document" ? "مستند من إدارة X-MOOD PLATFORM" : "مرفق جديد", body: "لديك مرفق جديد في محادثة X-MOOD PLATFORM.",
         isRead: false, createdAt: sentAt,
       });
       tx.update(assetRef, {
@@ -1105,7 +1105,7 @@ async function issueChatMediaDeliveryUrl(
     if (!entitlements.some((snapshot) =>
       snapshot.exists && isStoreEntitlementActive(snapshot.data()),
     )) {
-      throw new HttpsError("failed-precondition", "استحقاق Mawdda Media Saver غير نشط.");
+      throw new HttpsError("failed-precondition", "استحقاق X-MOOD PLATFORM Media Saver غير نشط.");
     }
   }
   const scope = data.scope;
@@ -1217,7 +1217,7 @@ async function issueChatMediaDeliveryUrl(
     asset as never, asset.uploaderRole === "platform_owner",
   );
   if (mediaSaver && !["image", "gif", "video", "audio"].includes(String(artifact?.category))) {
-    throw new HttpsError("failed-precondition", "Mawdda Media Saver لا يدعم هذا النوع من الملفات.");
+    throw new HttpsError("failed-precondition", "X-MOOD PLATFORM Media Saver لا يدعم هذا النوع من الملفات.");
   }
   if (mediaUploaderTypeFromToken(authToken) === "guest" &&
       (scope !== "room" || artifact?.category !== "audio")) {
@@ -1254,7 +1254,7 @@ async function issueChatMediaDeliveryUrl(
   }
   const expiresAt = Math.min(Date.now() + 2 * 60 * 1000, mediaExpiryAt.toMillis());
   const disposition = artifact.category === "document"
-    ? "attachment; filename=mawadda-document.pdf" : "inline";
+    ? "attachment; filename=X-MOOD PLATFORM-document.pdf" : "inline";
   const [url] = await file.getSignedUrl({
     version: "v4", action: "read", expires: expiresAt,
     responseType: artifact.contentType, responseDisposition: disposition,
@@ -2084,7 +2084,7 @@ export const ownerMediaInspectionStream = onRequest(
       response.status(200);
       response.set({
         "Content-Type": "application/octet-stream",
-        "Content-Disposition": "attachment; filename=\"mawadda-owner-inspection.bin\"",
+        "Content-Disposition": "attachment; filename=\"X-MOOD PLATFORM-owner-inspection.bin\"",
         "Content-Length": String(metadata.size),
         "Cache-Control": "private, no-store, max-age=0",
         "Pragma": "no-cache",
@@ -2193,7 +2193,7 @@ export const ownerMediaPreview = onRequest(
       });
       response.status(200).set({
         "Content-Type": "image/webp",
-        "Content-Disposition": "inline; filename=\"mawadda-preview.webp\"",
+        "Content-Disposition": "inline; filename=\"X-MOOD PLATFORM-preview.webp\"",
         "Cache-Control": "private, no-store, max-age=0",
         "Pragma": "no-cache",
         "X-Content-Type-Options": "nosniff",
@@ -2470,7 +2470,7 @@ export const sendStickerMessage = onCall(async (request) => {
         attachmentStatus: "ready", isDeleted: false, createdAt: sentAt });
       tx.create(notificationRef, {
         notificationId: messageId, type: "direct_message", senderUid, chatId, messageId,
-        title: "ملصق جديد", body: "لديك ملصق جديد في محادثة مودة.",
+        title: "ملصق جديد", body: "لديك ملصق جديد في محادثة X-MOOD PLATFORM.",
         isRead: false, createdAt: now,
       });
       tx.update(assetRef, { stickerLastSentAt: now, updatedAt: now });

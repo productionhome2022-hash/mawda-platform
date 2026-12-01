@@ -1,7 +1,7 @@
-# Mawdda Platform 2026 — Deep Governance, Constitution and Implementation Audit
+# X-MOOD PLATFORM 2026 — Deep Governance, Constitution and Implementation Audit
 **Audit date:** 2026-11-19  
-**Audit branch:** `codex/mawdda-deep-governance-audit-2026-11-19`  
-**Audited development line:** `codex/mawda-full-platform-implementation`  
+**Audit branch:** `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`  
+**Audited development line:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 **Scope:** documentation authority, owner decisions, contracts, role governance, implementation traceability, security rules, CI evidence, and the 5,000-persona lab boundary.
 
 > **Status: OPEN — NOT A MERGE OR RELEASE APPROVAL.** This record captures verified findings and blockers. It does not silently resolve owner decisions, legal questions, or policy conflicts. No production Firebase mutation, deployment, billing activation, live-data change, or merge to `main` was performed.
@@ -21,10 +21,10 @@ The most important blockers are:
 
 ## 2. Repository and branch boundary
 
-- Product repository: `productionhome2022-hash/mawda-platform` (default branch `main`).
-- Simulation repository: `productionhome2022-hash/mawdda-5000-simulation-lab` (private, separate repository).
+- Product repository: `productionhome2022-hash/x-mood-platform` (default branch `main`).
+- Simulation repository: `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` (private, separate repository).
 - The 5,000-persona harness must remain in the lab repository. The product repository may contain small deterministic fixtures/tests, but not absorb the full-scale harness.
-- Development branch used as the integration source: `codex/mawda-full-platform-implementation`.
+- Development branch used as the integration source: `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - Audit work is isolated on this branch and does not alter the development or production branch.
 
 ### Relevant governance PRs
@@ -82,7 +82,7 @@ The current unified constitution and `RET-003` traceability row state:
 - Normal chat: media four hours; text seven days.
 - Important chat: media four hours; text **30 days**.
 
-An earlier owner-approved Mawdda requirement recorded for the project specifies important-chat text retention of **90 days**. This is a material policy conflict, not a wording issue.
+An earlier owner-approved X-MOOD PLATFORM requirement recorded for the project specifies important-chat text retention of **90 days**. This is a material policy conflict, not a wording issue.
 
 **Do not change live deletion behavior or treat either value as finally reconciled until the approved source decision is confirmed and the constitution, vision, decision register, traceability matrix, retention worker, and boundary tests all agree.**
 
@@ -100,7 +100,7 @@ The traceability record states that the worker currently applies normal 7-day an
 
 The unified constitution and decision register use fixed 24-hour / 7-day / 30-day entitlement periods. The owner-facing requirement is 24 hours / one week / one month with a separately configurable price for each product and period. Standardize the display language while preserving exact duration semantics (one week = 7 days; one month = the explicitly defined 30-day commercial term unless the owner later approves a calendar-month rule).
 
-Mawdda Media Saver remains a paid entitlement across direct chats, public rooms, and rented private rooms. The server must check entitlement on every save, and saving locally must not extend server retention. Do not mark it complete until the save window, media types, room scopes, expired/no-entitlement denial, and preservation of the original deletion deadline are covered end to end.
+X-MOOD PLATFORM Media Saver remains a paid entitlement across direct chats, public rooms, and rented private rooms. The server must check entitlement on every save, and saving locally must not extend server retention. Do not mark it complete until the save window, media types, room scopes, expired/no-entitlement denial, and preservation of the original deletion deadline are covered end to end.
 
 ### 5.3 Economy and cost safety
 
@@ -230,7 +230,7 @@ A review of the exact development-head workflow run `44467678163` on SHA `8a1c8d
 - Room-event reservation integration suite: passed (1/1).
 - Owner entitlement grant integration suite: failed (2/3). The failing case calls a member purchase after granting the entitlement, but its fixture explicitly seeds `purchaseEnabled: false`; the purchase callable correctly rejects that disabled catalog item. The fixture is internally contradictory, not evidence that the purchase guard should be weakened.
 
-A focused isolated-branch correction now sets the test fixture to a valid published/purchasable item (`version: 1`, `purchaseEnabled: true`, `fulfillmentReady: true`) while preserving the production guard. This correction has been committed on `codex/mawdda-retention-approval-ci-repair-2026-11-19`; its CI result must be checked before treating the failure as closed.
+A focused isolated-branch correction now sets the test fixture to a valid published/purchasable item (`version: 1`, `purchaseEnabled: true`, `fulfillmentReady: true`) while preserving the production guard. This correction has been committed on `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19`; its CI result must be checked before treating the failure as closed.
 
 **Updated disposition:** the retention-period decision conflict is resolved. The integration gate remains blocked by outstanding retention lifecycle requirements, role/biometric work, CI repair and exact-head validation, stale governance PR reconciliation, the 5,000-persona full run, and the unsafe legacy `main` baseline. No production deployment, billing activation, destructive retention action, or merge to `main` was performed.
 
@@ -239,12 +239,12 @@ A focused isolated-branch correction now sets the test fixture to a valid publis
 The previous statement that PR #33's exact-head CI was unverified is now superseded by retrieved GitHub Actions evidence:
 
 - PR #33 head `619eab643e2d5849b3b2c055461d53ba2be01753`:
-  - Validate Mawda run `44466032043`: **success** — Flutter analysis/tests/web build, isolated ClamAV scanner gateway tests/image build, and Cloud Functions compile/unit tests all succeeded.
+  - Validate X-MOOD PLATFORM run `44466032043`: **success** — Flutter analysis/tests/web build, isolated ClamAV scanner gateway tests/image build, and Cloud Functions compile/unit tests all succeeded.
   - Domain regression run `44466032143`: **success** — retention/room-reservation emulator regression and Flutter UI/widget tests both succeeded.
   - This is strong exact-head automated CI evidence for that PR head, but it does not provide physical Android/iOS capture/device acceptance, live non-production upload/playback/deletion acceptance, or resolve graph divergence from the current development head.
 - PR #32 head `e71f3eb559e7f86edecd97fb366ad9c69b5817c5`:
   - Domain regression run `44420075581`: **success**.
-  - Validate Mawda run `44420075589`: **failure**. Its Storage rules suite failed the positive member upload case because the Storage rule evaluated a null Firestore setting (`storage.rules` line 11); 10/11 Storage tests passed. PR #33's later Storage rules version passed its exact-head CI, but it still must be reconciled to current development source rather than merged wholesale.
+  - Validate X-MOOD PLATFORM run `44420075589`: **failure**. Its Storage rules suite failed the positive member upload case because the Storage rule evaluated a null Firestore setting (`storage.rules` line 11); 10/11 Storage tests passed. PR #33's later Storage rules version passed its exact-head CI, but it still must be reconciled to current development source rather than merged wholesale.
 
 A tree/blob comparison against the current development head confirms that neither governance PR is a simple fast-forward:
 - 34 of 35 PR #32 changed paths overlap PR #33; PR #32 alone has `functions/test/platform-terminology-docs.test.js`.
@@ -254,7 +254,7 @@ A tree/blob comparison against the current development head confirms that neithe
 
 **Reconciliation recommendation:** use PR #33 as the stronger tested reference snapshot, preserve PR #32's unique terminology-doc test, and reconstruct one fresh governance change set from the current development head. This is a prioritization recommendation, not a claim that PR #33 is a semantic superset or safe to merge. Review every shared-file diff, preserve unrelated newer development work, rerun exact-head CI, and retain the physical-device acceptance gate.
 
-For the focused retention/entitlement repair PR #35, the domain-regression run `44474795068` on head `4cf8c090bd4aef72ff0e87891b645f914d02c46b` completed successfully. Its backend compile/unit tests, chat-retention integration, room-event integration, owner-entitlement grant integration, call-signaling integration, and timed-ad reward integration steps all passed; Flutter UI/widget tests also passed. The broader Validate Mawda run `44474795061` on the same head was still in progress at the time of this update, so no full-validation pass is claimed.
+For the focused retention/entitlement repair PR #35, the domain-regression run `44474795068` on head `4cf8c090bd4aef72ff0e87891b645f914d02c46b` completed successfully. Its backend compile/unit tests, chat-retention integration, room-event integration, owner-entitlement grant integration, call-signaling integration, and timed-ad reward integration steps all passed; Flutter UI/widget tests also passed. The broader Validate X-MOOD PLATFORM run `44474795061` on the same head was still in progress at the time of this update, so no full-validation pass is claimed.
 ## 15. Latest verified 5,000-persona lab result
 
 Rechecking the simulation repository's actual Actions history confirms that the latest full simulation run remains a failure, even though the latest harness-validation workflow passed:
@@ -265,12 +265,12 @@ Rechecking the simulation repository's actual Actions history confirms that the 
 **Disposition:** the lab is not accepted. The 851/5,000 result is the verified latest full-run snapshot, not a completed workload. Retry/lock-contention changes must be tested in a new full run pinned to the exact current platform SHA, with a complete machine-readable report and no false success threshold that counts partial lifecycle stages as completed personas.
 ## 16. Follow-up validation diagnosis and repair branches
 
-On PR #35's earlier candidate head `4cf8c090bd4aef72ff0e87891b645f914d02c46b`, the broader Validate Mawda workflow completed with failure after Flutter analysis/tests, web release builds, scanner tests/image build, backend compilation/unit tests, chat retention and several other integration suites passed. The failure log identified three concrete issues:
+On PR #35's earlier candidate head `4cf8c090bd4aef72ff0e87891b645f914d02c46b`, the broader Validate X-MOOD PLATFORM workflow completed with failure after Flutter analysis/tests, web release builds, scanner tests/image build, backend compilation/unit tests, chat retention and several other integration suites passed. The failure log identified three concrete issues:
 - Wallet/store purchase integration fixture omitted the catalog `itemId` and `version`, so the otherwise enabled/fulfillment-ready test SKU failed the server's purchasability guard. The fixture now includes both fields; the guard is unchanged.
 - Manual custom-coin request integration fixture omitted owner-configured `customCoinRequestBounds`, so the server correctly rejected the request. The fixture now supplies explicit bounded values.
 - Featured-ad finance integration expected an immutable timed-ad campaign version document, but `setTimedAdCampaign` only wrote the mutable campaign document. The server now creates an append-only version snapshot in the same Firestore transaction as the campaign write.
 
-These changes are isolated on PR #35, head `032a66b35b8d31caaa92c50ad7b7dc18317da7b9`. Its domain regression run `44475451605` passed. The latest full Validate Mawda run `44475449966` for this exact head was queued/pending at the time of this update; the fixes are not accepted until that exact run completes successfully.
+These changes are isolated on PR #35, head `032a66b35b8d31caaa92c50ad7b7dc18317da7b9`. Its domain regression run `44475451605` passed. The latest full Validate X-MOOD PLATFORM run `44475449966` for this exact head was queued/pending at the time of this update; the fixes are not accepted until that exact run completes successfully.
 
 In the separate lab repository, PR #4 now carries forward the complete PR #3 harness/runtime changes and adds a bounded retry only for transient RSVP transaction-abort/lock-timeout errors. It records retry counts and runs the full emulator-only simulation against the pinned platform candidate SHA `4cf8c090bd4aef72ff0e87891b645f914d02c46b`. Exact-head run `44475336848` is in progress. No 5,000/5,000 success is claimed yet.
 ## 17. Critical store-catalog version defect discovered by the 5,000-persona lab
@@ -281,7 +281,7 @@ Root cause found in the primary platform source: `setStoreCatalogItem` wrote the
 
 Fix committed on PR #35: the owner catalog callable now increments a monotonic server-owned version within the same Firestore transaction, includes that version in its audit event, and returns it. The wallet/store integration test now exercises the actual owner callable, verifies version 1 then version 2 on update, and performs a purchase using the published catalog record. This also gives the 5,000-persona lab a valid owner-published SKU without weakening the server guard.
 
-Latest platform candidate head: `63916ade25d9c6d5db640204637053042415fa06`. Its domain regression run `44476138547` is in progress; full Validate Mawda run `44476138506` is queued/pending. Latest full 5,000-persona run `44476167496` is in progress against this corrected platform SHA with the bounded RSVP retry enabled. No result is claimed until both workflows complete.
+Latest platform candidate head: `63916ade25d9c6d5db640204637053042415fa06`. Its domain regression run `44476138547` is in progress; full Validate X-MOOD PLATFORM run `44476138506` is queued/pending. Latest full 5,000-persona run `44476167496` is in progress against this corrected platform SHA with the bounded RSVP retry enabled. No result is claimed until both workflows complete.
 ## 18. Role-capacity transfer and dependency-safe PR stacking
 
 A focused role-capacity port was created from the tested governance reference. It adds the platform role identity/label helper, transactional five-seat guards for Admin Media and General Production Supervisor, and unit/emulator tests for capacity and concurrent assignment.
@@ -300,7 +300,7 @@ PR #37's first emulator integration attempt was not a role-capacity product fail
 Latest exact-head domain run `44476873545` on PR #37 head `5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51` is now running. The latest full validation run `44476873277` is queued. No role-capacity test pass is claimed until the corrected emulator step itself completes successfully.
 ## 20. Latest CI checkpoint — 19 November 2026
 
-- PR #35 candidate head `9d0cadc4b460b0b540a56503846977593f7994b7`: domain regression run `44476789499` **passed**. The latest full Validate Mawda run `44476789455` is in progress. Backend compile/unit tests, retention, direct-message deletion, owner-entitlement grants, wallet/store purchase, room rental, room events and call signaling all passed; featured-ad finance integration is still failing. The backup/restore and remaining rules suites were still running when checked. Flutter analysis/tests/build were also running. The remaining featured-ad failure must be diagnosed from the completed job log before this PR can be accepted.
+- PR #35 candidate head `9d0cadc4b460b0b540a56503846977593f7994b7`: domain regression run `44476789499` **passed**. The latest full Validate X-MOOD PLATFORM run `44476789455` is in progress. Backend compile/unit tests, retention, direct-message deletion, owner-entitlement grants, wallet/store purchase, room rental, room events and call signaling all passed; featured-ad finance integration is still failing. The backup/restore and remaining rules suites were still running when checked. Flutter analysis/tests/build were also running. The remaining featured-ad failure must be diagnosed from the completed job log before this PR can be accepted.
 - PR #38 is the refreshed role-capacity integration based on PR #35's latest head. Its exact-head workflows are now running/queued after correcting the emulator command to use `npx firebase emulators:exec`; no role-capacity pass is claimed yet.
 - Lab PR #4 full simulation `44476167496` is still in progress against platform SHA `63916ade25d9c6d5db640204637053042415fa06`, with the bounded RSVP retry and store catalog version fix. The 5,000/5,000 acceptance result is not yet available.
 - No PR has been merged to `main`; production deployment and live Firebase changes remain blocked.

@@ -12,7 +12,7 @@ index 00000000..41f70998
 +      - codex/economic-phase-completion-2026-11-18
 +  pull_request:
 +    branches:
-+      - codex/mawda-full-platform-implementation
++      - codex/X-MOOD PLATFORM-full-platform-implementation
 +    paths:
 +      - "functions/**"
 +      - "firebase.json"
@@ -79,7 +79,7 @@ index 731c813a..9c87445d 100644
 +      - ".github/workflows/flutter-ci.yml"
 +  pull_request:
 +    branches:
-+      - codex/mawda-full-platform-implementation
++      - codex/X-MOOD PLATFORM-full-platform-implementation
 +    paths:
 +      - "lib/**"
 +      - "test/**"
@@ -127,10 +127,10 @@ index 00000000..eb773483
 @@ -0,0 +1,58 @@
 +# Economic phase — GitHub integration audit
 +Date: 2026-11-18
-+Repository: `productionhome2022-hash/mawda-platform`
++Repository: `productionhome2022-hash/x-mood-platform`
 +Working branch: `codex/economic-phase-completion-2026-11-18`
 +Working PR: #31 (Draft)
-+Baseline development branch: `codex/mawda-full-platform-implementation`
++Baseline development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 +Baseline SHA at branch creation: `7fd1c6cd9b3810047bb0d87f1b6dd5d0dc8b4dd1`
 +
 +## Scope and safety
@@ -140,9 +140,9 @@ index 00000000..eb773483
 +
 +| PR | Head branch | Base branch | Comparison against official development | Decision |
 +|---|---|---|---:|---|
-+| #22 | `codex/economic-phase1-closeout-2026-11-18` | `codex/mawdda-unified-test-2026-11-18` | 124 commits ahead of official development; 34 changed files | Do not merge wholesale. Select compatible, independently reviewed files/hunks only. |
-+| #28 | `codex/economy-recovery-2026-11-18` | `codex/mawdda-unified-test-2026-11-18` | 618 commits ahead of official development; 53 changed files | Do not merge wholesale. It contains broad overlapping changes to Functions, Flutter, scanner, dependencies and workflow files; requires selective port and conflict review. |
-+| #30 | `codex/economy-official-port-2026-11-18` | `codex/mawda-full-platform-implementation` | 20 commits ahead of official development; 9 changed files | Correctly targets the official development line. Keep as a separate reviewed draft until its wallet/payment changes are integrated in a controlled sequence. |
++| #22 | `codex/economic-phase1-closeout-2026-11-18` | `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | 124 commits ahead of official development; 34 changed files | Do not merge wholesale. Select compatible, independently reviewed files/hunks only. |
++| #28 | `codex/economy-recovery-2026-11-18` | `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | 618 commits ahead of official development; 53 changed files | Do not merge wholesale. It contains broad overlapping changes to Functions, Flutter, scanner, dependencies and workflow files; requires selective port and conflict review. |
++| #30 | `codex/economy-official-port-2026-11-18` | `codex/X-MOOD PLATFORM-full-platform-implementation` | 20 commits ahead of official development; 9 changed files | Correctly targets the official development line. Keep as a separate reviewed draft until its wallet/payment changes are integrated in a controlled sequence. |
 +
 +The three PRs share the official development baseline SHA shown above, but PR #22 and #28 target a different integration branch. Their PR mergeability flags are not proof that they are safe to merge into the official development branch. In particular, #28's 618-commit ancestry makes a wholesale merge inappropriate for this closeout.
 +
@@ -1029,7 +1029,7 @@ index f0d97fc9..b2ea3e6d 100644
      throw new Error("TIMED_AD_COUNTER_ID_INVALID");
    }
    return createHash("sha256")
-     .update("mawdda-timed-ad-member-counter-v1:" + uid + ":" + campaignId)
+     .update("X-MOOD PLATFORM-timed-ad-member-counter-v1:" + uid + ":" + campaignId)
      .digest("hex");
  }
 diff --git a/functions/src/featured-ad-finance.ts b/functions/src/featured-ad-finance.ts
@@ -1660,7 +1660,7 @@ index f996aee7..3a9e0bb4 100644
      throw new HttpsError("invalid-argument", "بيانات مشاركة المالك أو تسمية الظهور غير صالحة.");
    }
    const labels = {
-     platform_admin: "إدارة منصة مودة",
+     platform_admin: "إدارة منصة X-MOOD PLATFORM",
 -    super_admin: "السوبر أدمن",
 +    super_admin: "Super Owner (مالك المنصة)",
      anonymous: "مجهول",
@@ -1775,7 +1775,7 @@ index f996aee7..3a9e0bb4 100644
        (room.data()?.ownerUid === uid && room.data()?.status === "frozen")))
      .map((room) => ({
        roomId: room.id,
-       name: room.data()?.name ?? "غرفة مودة",
+       name: room.data()?.name ?? "غرفة X-MOOD PLATFORM",
        kind: room.data()?.kind ?? "public",
        audience: room.data()?.audience ?? "unknown",
        memberCount: room.data()?.memberCount ?? 0,
@@ -1810,7 +1810,7 @@ index f996aee7..3a9e0bb4 100644
        const data = room.data();
        return {
          roomId: room.id,
-         name: data.name ?? "غرفة مودة",
+         name: data.name ?? "غرفة X-MOOD PLATFORM",
          kind: "public",
          audience: data.audience ?? "unknown",
          memberCount: data.memberCount ?? 0,
@@ -1865,7 +1865,7 @@ index f996aee7..3a9e0bb4 100644
 +  const recipientRef = db.collection("users").doc(recipientUid);
 +  const itemRef = db.collection("storeCatalog").doc(itemId);
 +  const giftId = createHash("sha256").update(
-+    `mawdda-store-gift-v1:${senderUid}:${requestId}`,
++    `X-MOOD PLATFORM-store-gift-v1:${senderUid}:${requestId}`,
 +  ).digest("hex");
 +  const giftRef = db.collection("storeGifts").doc(giftId);
 +  const ledgerRef = senderRef.collection("walletLedger").doc(`store_gift_${giftId}`);
@@ -2229,7 +2229,7 @@ index f996aee7..3a9e0bb4 100644
    requestId: string,
    reason: string,
  ): Promise<Record<string, unknown>> {
-   const grantId = createHash("sha256").update(`mawdda-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
+   const grantId = createHash("sha256").update(`X-MOOD PLATFORM-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
    const memberRef = db.collection("users").doc(targetUid);
    const itemRef = db.collection("storeCatalog").doc(itemId);
    const entitlementRef = memberRef.collection("entitlements").doc(itemId);
@@ -3112,13 +3112,13 @@ index f996aee7..3a9e0bb4 100644
 +          "\nالسعر: " + (input.agreedPriceMinor / Math.pow(10, input.currencyExponent)).toFixed(input.currencyExponent) + " " + input.currency +
            "\nالتعليمات: " + input.instructions,
          type: "text", isPlatformOwnerMessage: true,
-         senderLabel: "إدارة منصة مودة", adminMessageType: "coin_purchase_payment_instructions",
+         senderLabel: "إدارة منصة X-MOOD PLATFORM", adminMessageType: "coin_purchase_payment_instructions",
          createdAt: now,
        });
      }
      transaction.set(notificationRef, {
        notificationId, type: "coin_purchase_payment_instructions", senderUid: actorUid,
-       chatId, messageId, title: "تعليمات دفع من مالك مودة",
+       chatId, messageId, title: "تعليمات دفع من مالك X-MOOD PLATFORM",
        body: "أرسل مالك المنصة تعليمات الدفع لطلب الكوينز. افتح المحادثة للاطلاع عليها.",
        isRead: false, createdAt: now,
      });
@@ -3139,7 +3139,7 @@ index f996aee7..3a9e0bb4 100644
        chatId, messageId, instructionsVersion: nextVersion, createdAt: now,
      });
    });
-   await sendPushToMember(requesterUid, "تعليمات دفع من مالك مودة",
+   await sendPushToMember(requesterUid, "تعليمات دفع من مالك X-MOOD PLATFORM",
      "أرسل مالك المنصة تعليمات الدفع لطلب الكوينز. افتح المحادثة للاطلاع عليها.",
      { type: "coin_purchase_payment_instructions", chatId, messageId });
    return { requestId: input.requestId, status: "payment_instructions_sent", chatId, messageId };
@@ -5133,7 +5133,7 @@ index f996aee7..3a9e0bb4 100644
    if (!result.idempotentReplay) {
      await Promise.all(recipientUids.map((uid) => sendPushToMember(
        uid, input.mode === "video" ? "مكالمة مرئية واردة" : "مكالمة صوتية واردة",
-       "لديك مكالمة واردة في مودة.",
+       "لديك مكالمة واردة في X-MOOD PLATFORM.",
        { type: "incoming_call", callId: input.callId, scope: input.scope, targetId: input.targetId },
      )));
    }
@@ -7069,8 +7069,8 @@ index 0ce98664..b5380a97 100644
  
  test("timed-ad campaign validation bounds duration, rewards, dates and budget", () => {
    const valid = {
-     title: "Mawdda launch campaign",
-     sponsorLabel: "Mawdda Partner",
+     title: "X-MOOD PLATFORM launch campaign",
+     sponsorLabel: "X-MOOD PLATFORM Partner",
      body: "A test-only sponsored message for the reward center.",
      placement: "reward_center",
      durationSeconds: 30,
@@ -8544,7 +8544,7 @@ index 00000000..8f72ba20
 +  const recipientRef = db.collection("users").doc(recipientUid);
 +  const entitlementRef = recipientRef.collection("entitlements").doc(itemId);
 +  const giftId = createHash("sha256").update(
-+    `mawdda-store-gift-v1:${senderUid}:${requestId}`,
++    `X-MOOD PLATFORM-store-gift-v1:${senderUid}:${requestId}`,
 +  ).digest("hex");
 +  const giftRef = db.collection("storeGifts").doc(giftId);
 +  const ledgerRef = senderRef.collection("walletLedger").doc(`store_gift_${giftId}`);
@@ -10691,7 +10691,7 @@ index 321b28ab..a35006f1 100644
      body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
        padding: const EdgeInsets.all(16), children: [
          const Card(child: Padding(padding: EdgeInsets.all(14), child: Text(
-           'تُنفذ الطلبات بالتواصل المباشر مع مالك مودة. لا يتم إصدار أي كوينز عند تقديم الطلب أو إرسال التعليمات؛ يضيفها الخادم فقط بعد تحقق المالك من وصول الدفعة الخارجية.',
+           'تُنفذ الطلبات بالتواصل المباشر مع مالك X-MOOD PLATFORM. لا يتم إصدار أي كوينز عند تقديم الطلب أو إرسال التعليمات؛ يضيفها الخادم فقط بعد تحقق المالك من وصول الدفعة الخارجية.',
          ))),
          if (_error != null) Text(_error!, style: TextStyle(color: Theme.of(context).colorScheme.error)),
          Text('الباقات المتاحة', style: Theme.of(context).textTheme.titleLarge),
@@ -10750,7 +10750,7 @@ index 321b28ab..a35006f1 100644
                      builder: (_) => DirectChatScreen(
                        chatId: item['chatId'] as String,
                        currentUserId: FirebaseAuth.instance.currentUser!.uid,
-                       peerName: 'إدارة منصة مودة',
+                       peerName: 'إدارة منصة X-MOOD PLATFORM',
                      ),
                    )),
                    icon: const Icon(Icons.chat_outlined),
@@ -11027,8 +11027,8 @@ index f266b557..36ecb7b1 100644
 -
    @override
    Widget build(BuildContext context) => Scaffold(
--    appBar: AppBar(title: const Text('اقتصاد مودة والأسعار')),
-+    appBar: AppBar(title: const Text('اقتصاد مودة والأسعار'),
+-    appBar: AppBar(title: const Text('اقتصاد X-MOOD PLATFORM والأسعار')),
++    appBar: AppBar(title: const Text('اقتصاد X-MOOD PLATFORM والأسعار'),
 +      actions: [IconButton(onPressed: _loading || _saving ? null : _load, icon: const Icon(Icons.refresh))]),
      body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
 -      padding: const EdgeInsets.all(16), children: [
@@ -11808,7 +11808,7 @@ index 5de33c59..383a233a 100644
      body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
        padding: const EdgeInsets.all(16), children: [
          const Card(child: Padding(padding: EdgeInsets.all(12), child: Text(
-           'المسار يدوي فقط. لا تستخدم الاعتماد إلا بعد فحص وصول الدفعة خارج مودة. كل اعتماد يضيف الكوينز وسجل المحفظة وسجل التدقيق في معاملة خادمية واحدة.',
+           'المسار يدوي فقط. لا تستخدم الاعتماد إلا بعد فحص وصول الدفعة خارج X-MOOD PLATFORM. كل اعتماد يضيف الكوينز وسجل المحفظة وسجل التدقيق في معاملة خادمية واحدة.',
          ))),
          if (_error != null) Text(_error!, style: TextStyle(color: Theme.of(context).colorScheme.error)),
          if (_requests.isEmpty) const Text('لا توجد طلبات شراء حالياً.'),
@@ -12022,7 +12022,7 @@ index 0838c057..ecdce68a 100644
  
    Future<void> _purchase(Map<String, dynamic> item) async {
      final itemId = item['itemId'] as String?;
-     final name = item['name'] as String? ?? 'عنصر مودة';
+     final name = item['name'] as String? ?? 'عنصر X-MOOD PLATFORM';
      final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
 -    if (itemId == null || itemId.isEmpty || price <= 0 || _purchasingItemId != null) return;
 -    final category = item['category'] as String? ?? '';
@@ -12105,7 +12105,7 @@ index 0838c057..ecdce68a 100644
  
 +  Future<void> _gift(Map<String, dynamic> item) async {
 +    final itemId = item['itemId'] as String?;
-+    final name = item['name'] as String? ?? 'عنصر مودة';
++    final name = item['name'] as String? ?? 'عنصر X-MOOD PLATFORM';
 +    final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
 +    final catalogVersion = (item['version'] as num?)?.toInt() ?? 0;
 +    if (itemId == null || itemId.isEmpty || price <= 0 ||
@@ -12225,7 +12225,7 @@ index 0838c057..ecdce68a 100644
    Widget build(BuildContext context) {
      return Scaffold(
        appBar: AppBar(
-         title: const Text('متجر مودة'),
+         title: const Text('متجر X-MOOD PLATFORM'),
          actions: [
            IconButton(
              tooltip: 'سجل الاستحقاقات المجانية',
@@ -12278,7 +12278,7 @@ index 0838c057..ecdce68a 100644
                      Icon(Icons.shopping_bag_outlined, size: 56),
                      SizedBox(height: 16),
                      Text(
-                       'يجري تجهيز متجر مودة.',
+                       'يجري تجهيز متجر X-MOOD PLATFORM.',
                        style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
                      ),
                      SizedBox(height: 8),
@@ -12356,7 +12356,7 @@ index 0838c057..ecdce68a 100644
                    ),
                  ),
                ...visibleItems.map((item) {
-                 final name = item['name'] as String? ?? 'عنصر من مودة';
+                 final name = item['name'] as String? ?? 'عنصر من X-MOOD PLATFORM';
                  final description = item['description'] as String? ?? '';
                  final category = item['category'] as String? ?? 'feature';
                  final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
@@ -12852,7 +12852,7 @@ index 9c24a165..ca9ead25 100644
                        builder: (_) => const OwnerProductionApplicationsScreen(),
                      )),
                      icon: const Icon(Icons.movie_creation_outlined),
-                     label: const Text('طلبات عضوية صُنّاع مودة'),
+                     label: const Text('طلبات عضوية صُنّاع X-MOOD PLATFORM'),
                    ),
                  ),
                  const SizedBox(height: 8),

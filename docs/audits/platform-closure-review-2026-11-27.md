@@ -1,7 +1,7 @@
-# Mawdda Platform closure review — 2026-11-27
+# X-MOOD PLATFORM closure review — 2026-11-27
 
-Repository: `productionhome2022-hash/mawda-platform`
-Branch: `codex/mawda-full-platform-implementation`
+Repository: `productionhome2022-hash/x-mood-platform`
+Branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 Audited HEAD: `dc335e3386fc2241cc16a4c36eeea55f4c6ed6d4`
 Scope: six owner-requested closure tracks. Read-only source, test, workflow and historical-artifact inspection; no production access or writes.
 
@@ -78,7 +78,7 @@ Required: add emulator integration coverage for campaign-version changes, unpaid
 - Distinguish: implemented in source, covered by tests, passed in CI, and accepted for production. These are four different states.
 
 ### 6. 5,000-persona run failure — exact evidence
-Lab repository: `productionhome2022-hash/mawdda-5000-simulation-lab`
+Lab repository: `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab`
 Failed run: `45885668322`
 Job: `140135635235`
 Platform revision checked out by the lab: `dc335e3386fc2241cc16a4c36eeea55f4c6ed6d4`

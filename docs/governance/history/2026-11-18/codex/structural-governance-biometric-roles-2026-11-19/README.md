@@ -1,10 +1,10 @@
-# مودة | MAWADDA
+# X-MOOD PLATFORM | X-MOOD PLATFORM
 
 منصة اجتماعية عربية للصداقة والتعارف والعلاقات الجادة والتواصل الإنساني.
 
 ## Project status
 
-The repository contains the staged Mawdda Platform 2026 implementation and trusted Firebase backend on a development branch. Automated Web, backend/emulator, scanner, Android debug APK, and unsigned iOS build validations have passed on recorded commits. These results do not yet authorize production use, real-money transactions, or public launch.
+The repository contains the staged X-MOOD PLATFORM 2026 implementation and trusted Firebase backend on a development branch. Automated Web, backend/emulator, scanner, Android debug APK, and unsigned iOS build validations have passed on recorded commits. These results do not yet authorize production use, real-money transactions, or public launch.
 
 - Flutter client: `lib/`
 - Firebase configuration: `firebase.json`, `.firebaserc`, `lib/firebase_options.dart`
@@ -36,8 +36,8 @@ npm test
 
 - [Canonical administrative terminology and role glossary](docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md)
 
-- [Comprehensive Mawdda Platform 2026 vision](docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md)
-- [Mawdda Product Constitution — highest-level approved rules](docs/MAWADDA_PRODUCT_CONSTITUTION.md)
+- [Comprehensive X-MOOD PLATFORM 2026 vision](docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md)
+- [X-MOOD PLATFORM Product Constitution — highest-level approved rules](docs/MAWADDA_PRODUCT_CONSTITUTION.md)
 - [Approved decisions and implementation traceability register](docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md)
 - [Brand and product experience specification](docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md)
 - [Seven-phase execution plan](docs/SEVEN_PHASE_EXECUTION_PLAN.md)
@@ -47,12 +47,12 @@ npm test
 
 ## Product specification
 
-The approved Mawdda product constitution is maintained through the project decisions and implementation plan. Major areas include identity and profiles, authentication, messaging and rooms, stores, coin wallet and transfers, attendance and advertising rewards, moderation, owner administration, privacy, trust and safety, and platform security.
+The approved X-MOOD PLATFORM product constitution is maintained through the project decisions and implementation plan. Major areas include identity and profiles, authentication, messaging and rooms, stores, coin wallet and transfers, attendance and advertising rewards, moderation, owner administration, privacy, trust and safety, and platform security.
 
 
 ## Authentication and access-control foundation
 
-The current implementation includes Firebase email/password registration and sign-in, email verification, password-reset email, and an auth-state gate. A verified Firebase identity is not yet a completed Mawdda member profile; profile completion and server-created member records are a separate implementation stage.
+The current implementation includes Firebase email/password registration and sign-in, email verification, password-reset email, and an auth-state gate. A verified Firebase identity is not yet a completed X-MOOD PLATFORM member profile; profile completion and server-created member records are a separate implementation stage.
 
 Firestore client rules are deny-by-default except for a member reading their own profile and their own wallet ledger, and reading a transfer in which they are a participant. All client writes to balances, ledgers, transfers, settings, audit logs, and profile documents are denied. Trusted Cloud Functions use the Admin SDK for approved server-side writes.
 
@@ -101,7 +101,7 @@ The owner-only callable `setRegistrationPolicy` controls registration at `platfo
 
 ## Firebase Security Rules emulator tests
 
-The CI backend job runs Firestore and Storage authorization tests against the Firebase emulators using a demo project (`demo-mawda-rules`). The tests verify member-only profile and wallet-ledger reads, transfer-participant access, and denial of client writes and Storage access. These tests do not connect to or modify the production Firebase project. Run them locally from `functions/` with `npm install` followed by `npm run test:rules`; Java 21 is required by the emulator toolchain.
+The CI backend job runs Firestore and Storage authorization tests against the Firebase emulators using a demo project (`demo-X-MOOD PLATFORM-rules`). The tests verify member-only profile and wallet-ledger reads, transfer-participant access, and denial of client writes and Storage access. These tests do not connect to or modify the production Firebase project. Run them locally from `functions/` with `npm install` followed by `npm run test:rules`; Java 21 is required by the emulator toolchain.
 
 
 The backend unit suite also covers registration-policy validation boundaries and fail-closed behavior: only explicit booleans and integer minimum ages from 16 through 120 are accepted; the callable separately enforces the platform-owner claim before changing settings.

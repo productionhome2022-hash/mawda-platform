@@ -1,8 +1,8 @@
 # تقرير المطابقة الدلالية — الدفعة الثانية
 
 - التاريخ: 2026-11-26
-- المستودع: `productionhome2022-hash/mawda-platform`
-- الفرع الوحيد المستهدف: `codex/mawda-full-platform-implementation`
+- المستودع: `productionhome2022-hash/x-mood-platform`
+- الفرع الوحيد المستهدف: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - نطاق الفحص: استكمال فحص ملفات فرع البيومتري/الوسائط، والتحقق من تسمية Super Owner، ومقارنة اختبار وقواعد Featured Ads.
 - SHA الملفات المستهدفة مثبتة أدناه. لم تُجرَ أي تعديلات على كود التطبيق في هذه الدفعة.
 - لم تُشغّل اختبارات أو GitHub Actions في هذه الدفعة؛ لذلك لا توجد نتيجة اختبار ناجح يمكن إعلانها.

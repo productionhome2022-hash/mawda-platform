@@ -29,14 +29,14 @@ const validOptions = [
   "  messagingSenderId: '697303475139',",
   "  projectId: '" + projectId + "',",
   "  storageBucket: 'mawda-app-2026.firebasestorage.app',",
-  "  iosBundleId: 'com.mawdda.platform.app',",
+  "  iosBundleId: 'com.X-MOOD PLATFORM.platform.app',",
   "  );",
 ].join("\n");
 
 const expectedNonprodApps = {
   web: { appId: "1:12102454568:web:e5b292ae20b9a55ca2141d", messagingSenderId: "12102454568", storageBucket: nonprodProjectId + ".firebasestorage.app" },
   android: { appId: "1:12102454568:android:5f8907b71af845cfa2141d", messagingSenderId: "12102454568", storageBucket: nonprodProjectId + ".firebasestorage.app" },
-  ios: { appId: "1:12102454568:ios:c03ae42bbcfca114a2141d", messagingSenderId: "12102454568", storageBucket: nonprodProjectId + ".firebasestorage.app", iosBundleId: "com.mawdda.platform.app" },
+  ios: { appId: "1:12102454568:ios:c03ae42bbcfca114a2141d", messagingSenderId: "12102454568", storageBucket: nonprodProjectId + ".firebasestorage.app", iosBundleId: "com.X-MOOD PLATFORM.platform.app" },
 };
 
 function makeNonprodOptions(overrides = {}) {
@@ -61,7 +61,7 @@ function validate(optionsSource = validOptions, productionAlias = projectId,
     optionsSource, expectedProjectId: projectId, expectedWebAppId: webAppId,
     expectedNativeApps: {
       android: { appId: androidAppId, messagingSenderId: "697303475139", storageBucket: projectId + ".firebasestorage.app" },
-      ios: { appId: iosAppId, messagingSenderId: "697303475139", storageBucket: projectId + ".firebasestorage.app", iosBundleId: "com.mawdda.platform.app" },
+      ios: { appId: iosAppId, messagingSenderId: "697303475139", storageBucket: projectId + ".firebasestorage.app", iosBundleId: "com.X-MOOD PLATFORM.platform.app" },
     },
     nonprodOptionsSource: nonprodSource, expectedNonprodProjectId: nonprodProject,
     expectedNonprodApps,
@@ -78,7 +78,7 @@ test("rejects a production default alias", () => {
   assert.ok(validate(validOptions, projectId, projectId).errors.includes("FIREBASE_CLI_DEFAULT_NOT_NONPRODUCTION"));
 });
 test("rejects a FlutterFire production project mismatch", () => {
-  assert.ok(validate(validOptions.replace(projectId, "mawda-platform")).errors.includes("FIREBASE_WEB_PROJECT_MISMATCH"));
+  assert.ok(validate(validOptions.replace(projectId, "x-mood-platform")).errors.includes("FIREBASE_WEB_PROJECT_MISMATCH"));
 });
 test("rejects an unregistered production Web app ID", () => {
   assert.ok(validate(validOptions.replace(webAppId, "1:1234567890:web:abcdef123456789")).errors.includes("FIREBASE_WEB_APP_ID_MISMATCH"));
@@ -116,7 +116,7 @@ test("rejects production and non-production aliases that resolve to the same pro
 
 test("rejects mismatched production Android/iOS app identities", () => {
   assert.ok(validate(validOptions.replace(androidAppId, "1:1234567890:android:abcdef123456789")).errors.includes("FIREBASE_ANDROID_APP_ID_MISMATCH"));
-  assert.ok(validate(validOptions.replace("com.mawdda.platform.app", "com.example.wrong")).errors.includes("FIREBASE_IOS_BUNDLE_ID_MISMATCH"));
+  assert.ok(validate(validOptions.replace("com.X-MOOD PLATFORM.platform.app", "com.example.wrong")).errors.includes("FIREBASE_IOS_BUNDLE_ID_MISMATCH"));
 });
 test("rejects missing production native registrations", () => {
   const missingAndroid = validOptions.replace(/static const FirebaseOptions android = FirebaseOptions\([\s\S]*?\n  \);\n?/, "");

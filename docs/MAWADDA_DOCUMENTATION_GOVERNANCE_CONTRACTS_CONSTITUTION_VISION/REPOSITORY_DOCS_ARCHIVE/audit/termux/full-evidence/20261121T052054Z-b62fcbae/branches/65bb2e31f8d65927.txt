@@ -1,4 +1,4 @@
-BRANCH: codex/mawdda-super-owner-biometric-state-machine-2026-11-20
+BRANCH: codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20
 SHA: 40845f2de04106081640b9e83bb8d0fa983fbf49
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 

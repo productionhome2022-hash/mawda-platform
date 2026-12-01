@@ -1,5 +1,5 @@
 /**
- * Mawdda-owned real-time media-plane contract.
+ * X-MOOD PLATFORM-owned real-time media-plane contract.
  *
  * This module validates the control-plane configuration and health evidence
  * for a self-managed SFU/TURN deployment. It does not pretend that signaling
@@ -41,7 +41,7 @@ export function validateMawddaTurnUrls(value: unknown): string[] {
 }
 
 export interface MawddaMediaPlaneConfig {
-  owner: "mawdda";
+  owner: "X-MOOD PLATFORM";
   deploymentId: string;
   sfuEndpoint: string;
   turnUrls: string[];
@@ -118,7 +118,7 @@ export function validateMawddaMediaPlaneConfig(value: unknown): MawddaMediaPlane
     throw new Error("MAWDDA_MEDIA_PLANE_CONFIG_INVALID");
   }
   const input = value as Record<string, unknown>;
-  if (input.owner !== "mawdda" ||
+  if (input.owner !== "X-MOOD PLATFORM" ||
       typeof input.deploymentId !== "string" ||
       !/^[A-Za-z0-9_-]{8,100}$/.test(input.deploymentId) ||
       !isSecureMediaUrl(input.sfuEndpoint, ["wss:"]) ||
@@ -137,7 +137,7 @@ export function validateMawddaMediaPlaneConfig(value: unknown): MawddaMediaPlane
     throw new Error("MAWDDA_MEDIA_PLANE_CONFIG_INVALID");
   }
   return {
-    owner: "mawdda",
+    owner: "X-MOOD PLATFORM",
     deploymentId: input.deploymentId,
     sfuEndpoint: input.sfuEndpoint,
     turnUrls: [...input.turnUrls] as string[],

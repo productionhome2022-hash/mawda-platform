@@ -1,10 +1,10 @@
-# Mawdda — Advertising Department & Media Workspace Specification
+# X-MOOD PLATFORM — Advertising Department & Media Workspace Specification
 
 **Status:** Owner-approved product requirements for phase-one engineering. This document is a requirements contract, not proof of implementation, legal validity, or production activation.
 
 ## 1. Purpose and product boundary
 
-Build the Advertising Department as an independent, auditable subsystem within Mawdda. It is not ordinary member chat plus a media upload button. It includes applicant onboarding and electronic commercial-cooperation agreements; up to five Admin Media 1–5 with individually delegated permissions; an unlimited number of approved Advertising Representatives (مندوب إعلانات معتمد); a dedicated Media Workspace separated from personal chats; structured requests with mandatory creative descriptions; secure media/link intake and previews; owner-controlled per-ad commission terms and acceptance; review, scheduling, publication, emergency pause/withdrawal and geographic distribution; durable notifications, finance handoff, audit evidence and retention controls.
+Build the Advertising Department as an independent, auditable subsystem within X-MOOD PLATFORM. It is not ordinary member chat plus a media upload button. It includes applicant onboarding and electronic commercial-cooperation agreements; up to five Admin Media 1–5 with individually delegated permissions; an unlimited number of approved Advertising Representatives (مندوب إعلانات معتمد); a dedicated Media Workspace separated from personal chats; structured requests with mandatory creative descriptions; secure media/link intake and previews; owner-controlled per-ad commission terms and acceptance; review, scheduling, publication, emergency pause/withdrawal and geographic distribution; durable notifications, finance handoff, audit evidence and retention controls.
 
 Existing member-to-member chats, personal disappearing messages and personal retention settings must not be reused as the authority or storage model for Media Workspace.
 
@@ -149,7 +149,7 @@ There is no global commission percentage, default rate or fallback. Only Owner s
 
 ### 7.1 Official email identity
 
-- Representative's official notice address is the verified email on their Mawdda account. Changing it requires re-verification and an auditable event.
+- Representative's official notice address is the verified email on their X-MOOD PLATFORM account. Changing it requires re-verification and an auditable event.
 - Company's notice address is the actual official company email stored in approved server-controlled company settings; do not invent or hardcode an unverified address.
 - Owner's Firebase identity authenticates the authorized Company signatory. It must be linked to the Company email/authorized actor through verified configuration; Firebase account existence alone is not a signature.
 
@@ -288,7 +288,7 @@ Before implementation, inspect existing code, models, owner authorization, chat/
 
 ### 16.1 Two distinct homepage destinations
 
-The Mawdda main screen on both the mobile application and web platform must present two separate, peer-level destinations alongside one another:
+The X-MOOD PLATFORM main screen on both the mobile application and web platform must present two separate, peer-level destinations alongside one another:
 
 1. **Media Workspace** — the operational hub for advertising requests, collaboration applications and authorized administrative communication.
 2. **Watch Ads / مشاهدة الإعلانات** — the member-facing experience for discovering and watching eligible advertisements, with its own reward-eligibility and reward-accounting flow.
@@ -299,21 +299,21 @@ These are separate product areas, not tabs or modes of one shared section. Their
 
 On entry, Media Workspace presents exactly these six primary options:
 
-1. **Join / Collaboration Applications** — submit an application to cooperate with Mawdda, including an application to become an Advertising Representative. Do not describe the relationship as employment by default; any legal classification requires jurisdiction-specific review.
+1. **Join / Collaboration Applications** — submit an application to cooperate with X-MOOD PLATFORM, including an application to become an Advertising Representative. Do not describe the relationship as employment by default; any legal classification requires jurisdiction-specific review.
 2. **Message Admin Media** — show the actual currently appointed and active Admin Media 1–5 by their configured display names and permitted contact availability. Never seed fictitious names or expose personal contact details. The maximum is five appointed supervisors, with individually delegated permissions.
 3. **Message Admin N** — a distinct route to the Super Owner administration inbox. The Owner can answer directly or assign/route the conversation to a specifically authorized Admin Media. Routing must be auditable and must not grant the assignee broader permissions.
 4. **Advertise Directly** — submit a direct advertising inquiry/request as an individual or business without requiring Advertising Representative status or a signed representative agreement.
-5. **Creator Content & Influencer Proposals** — a separate intake route for influencers, YouTubers, public-page owners, video creators, photographers and advertising-content producers who want to present their channels, published work, creator portfolio or completed campaigns directly to Mawdda administration for review and possible commercial collaboration.
+5. **Creator Content & Influencer Proposals** — a separate intake route for influencers, YouTubers, public-page owners, video creators, photographers and advertising-content producers who want to present their channels, published work, creator portfolio or completed campaigns directly to X-MOOD PLATFORM administration for review and possible commercial collaboration.
 6. **Featured Ad Viewing Rewards / مكافآت مشاهدة الإعلانات المميزة** — a member-facing information and history route showing the eligibility rules, qualified featured-ad views, earned coin credits and reward history. It is not an advertising-request route and does not grant coins merely when opened; members must enter the separate Watch Ads destination and complete a server-validated eligible view.
 
 These five options must be independently permissioned and route to their respective workflows. Direct advertiser inquiries must not be forced into the representative-only request flow.
 
 ### 16.3 Creator content and influencer proposals
 
-This route is distinct from **Advertise Directly**. Direct advertising is for an individual or business seeking to promote a product, service or activity. Creator proposals are submitted by creators who want Mawdda to review and potentially collaborate around their channel, audience, published content, creator portfolio or advertising work. Similar media may appear in both routes, but each request keeps its own request type, review checklist, terms and audit trail.
+This route is distinct from **Advertise Directly**. Direct advertising is for an individual or business seeking to promote a product, service or activity. Creator proposals are submitted by creators who want X-MOOD PLATFORM to review and potentially collaborate around their channel, audience, published content, creator portfolio or advertising work. Similar media may appear in both routes, but each request keeps its own request type, review checklist, terms and audit trail.
 
 The intake must support:
-- Creator identity and professional/display name, linked Mawdda account, preferred verified contact channel and creator category (influencer, YouTuber, public-page owner, video creator, photographer, advertising producer or extensible Owner-controlled category).
+- Creator identity and professional/display name, linked X-MOOD PLATFORM account, preferred verified contact channel and creator category (influencer, YouTuber, public-page owner, video creator, photographer, advertising producer or extensible Owner-controlled category).
 - Platform name and exact public channel/account/post/portfolio URL, with an optional description of the creator's audience and content focus.
 - One or more presentation methods: external public URL with source platform/name; secure upload of supported image/video/design media; or a written proposal with title, description and optional attachments.
 - Mandatory explanation of the proposed content/collaboration and confirmation that the submitter has the rights or permissions needed to submit the material and authorize the proposed use. A submitted URL is not proof of ownership or usage rights.
@@ -328,11 +328,11 @@ No proposal automatically creates an advertising campaign, inventory reservation
 
 The direct advertising form must support structured categories, including but not limited to: image creative, video creative, product promotion, service promotion, company/brand, retail/store, food and beverages, real estate/land, construction/contracting, digital marketing/technology, education/training, travel/hospitality, vehicles, health/beauty/personal care, events, applications/websites/digital services, and Other with a free-text category. The taxonomy is extensible and Owner-controlled; multiple applicable categories may be selected.
 
-The form collects advertiser identity/business name, Mawdda account identity, contact preference, mandatory detailed advertisement description, creative format and secure upload or external URL (including source platform/site name), requested target geography, requested display duration, and proposed/expected budget. The proposed budget may be omitted through an explicit “request an administration quote” choice. The requested duration and budget are proposals only, not accepted price, availability, booking or publication commitments.
+The form collects advertiser identity/business name, X-MOOD PLATFORM account identity, contact preference, mandatory detailed advertisement description, creative format and secure upload or external URL (including source platform/site name), requested target geography, requested display duration, and proposed/expected budget. The proposed budget may be omitted through an explicit “request an administration quote” choice. The requested duration and budget are proposals only, not accepted price, availability, booking or publication commitments.
 
 On submission, the server creates a unique inquiry/request ID and a private conversation bound to that request. The inquiry enters an administrative review queue and is visible only to the advertiser, Owner and explicitly authorized assignees. The Owner may handle it directly, assign a named Admin Media with suitable permissions, or route it to an Advertising Representative when appropriate. Assignment does not itself authorize the representative to act outside their own role and agreement.
 
-Administration responds through the advertiser's Mawdda account-bound private inbox/conversation. Offers must state the proposed final price, duration, placement/geographic scope and relevant terms. Preserve versioned offers, advertiser acceptance/rejection, assignment history and audit events. No direct inquiry may publish or reserve inventory automatically. Publication requires the existing Owner-controlled approval and actual-payment-confirmation gates. Any later handoff into the representative campaign workflow must preserve the original inquiry ID and audit linkage.
+Administration responds through the advertiser's X-MOOD PLATFORM account-bound private inbox/conversation. Offers must state the proposed final price, duration, placement/geographic scope and relevant terms. Preserve versioned offers, advertiser acceptance/rejection, assignment history and audit events. No direct inquiry may publish or reserve inventory automatically. Publication requires the existing Owner-controlled approval and actual-payment-confirmation gates. Any later handoff into the representative campaign workflow must preserve the original inquiry ID and audit linkage.
 
 ### 16.5 Watch Ads is a separate member-facing system
 
@@ -393,9 +393,9 @@ The separate homepage entry **Watch Ads / مشاهدة الإعلانات** open
 
 ### 17.2 Selected-ad viewing surface — 75% player / 25% persistent app area
 
-When a member explicitly selects an ad card, open a focused viewing surface sized to approximately **75% of the usable application viewport** on mobile and desktop. Preserve approximately **25% of the usable application viewport** as an available lower/context area for the member's other Mawdda activity, such as a conversation, public room or other permitted application content.
+When a member explicitly selects an ad card, open a focused viewing surface sized to approximately **75% of the usable application viewport** on mobile and desktop. Preserve approximately **25% of the usable application viewport** as an available lower/context area for the member's other X-MOOD PLATFORM activity, such as a conversation, public room or other permitted application content.
 
-This ratio refers to the usable Mawdda application viewport, not the physical display including operating-system status/navigation bars, browser chrome, safe areas or the on-screen keyboard. Respect safe areas, orientation, accessibility scaling and responsive constraints. Do not cover OS controls or trap the member in an unescapable player.
+This ratio refers to the usable X-MOOD PLATFORM application viewport, not the physical display including operating-system status/navigation bars, browser chrome, safe areas or the on-screen keyboard. Respect safe areas, orientation, accessibility scaling and responsive constraints. Do not cover OS controls or trap the member in an unescapable player.
 
 - The selected ad player occupies the upper approximately 75% viewing region.
 - The lower approximately 25% remains available for the member's permitted in-app context/activity. It must not be consumed by a full-screen ad overlay.
@@ -513,7 +513,7 @@ The two entry points serve different intents:
 
 Featured-ad reward credits must have a distinct ledger transaction type/source marker (for example, `featured_ad_reward`) while using the canonical wallet and the already-approved experimental baseline: 2 coins per qualified view, no more than 10 eligible views / 20 coins per member per UTC day, and no more than one reward for the same member/campaign in a rolling 24-hour window. These values remain Owner-editable server configuration; this route does not create an additional bonus on top of the existing ad-view reward.
 
-The 75% player / 25% persistent Mawdda activity split applies to the selected full-ad player, not to the discovery screen or the home button. The discovery screen must remain responsive and provide honest empty/error/loading states. The lower context area must preserve any existing chat/room state and remain accessible. Commercial featured placement and member reward funding/accounting are separate: an advertiser's commercial payment does not itself mint member coins, and the reward budget must be explicitly reserved by the platform's approved campaign/reward configuration.
+The 75% player / 25% persistent X-MOOD PLATFORM activity split applies to the selected full-ad player, not to the discovery screen or the home button. The discovery screen must remain responsive and provide honest empty/error/loading states. The lower context area must preserve any existing chat/room state and remain accessible. Commercial featured placement and member reward funding/accounting are separate: an advertiser's commercial payment does not itself mint member coins, and the reward budget must be explicitly reserved by the platform's approved campaign/reward configuration.
 
 Acceptance:
 - The homepage button routes directly to the featured-ad discovery route.

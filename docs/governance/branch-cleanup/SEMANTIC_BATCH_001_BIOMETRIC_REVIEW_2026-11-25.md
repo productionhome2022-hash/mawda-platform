@@ -6,8 +6,8 @@
 - Candidate tip SHA: `f79f146e96b9a4ae1210a1fcc37a861ebebcd294`
 - Candidate set: first 20 distinct UNMATCHED SHAs in the recovered CSV's deterministic row order.
 - CSV blob: `296134e6de35b04304413a090469e79c3fb13388`
-- Full Platform branch: `codex/mawda-full-platform-implementation`, latest documented ref at start of this review `aa3ef0bece6cb4c3220166d5b8292ce6afa1f275`.
-- Recovery branch: `codex/mawda-recovery-integration-2026-11-21`, pinned tip `49b502638718e4dbb29a9429f392b3a70c8d6d95`.
+- Full Platform branch: `codex/X-MOOD PLATFORM-full-platform-implementation`, latest documented ref at start of this review `aa3ef0bece6cb4c3220166d5b8292ce6afa1f275`.
+- Recovery branch: `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`, pinned tip `49b502638718e4dbb29a9429f392b3a70c8d6d95`.
 
 The 20 candidate commits were fetched with their actual GitHub diffs. Six relevant current files were fetched from both Full Platform and Recovery. The following blob IDs were identical on both refs:
 - `functions/src/biometric-lifecycle.ts`: `9b78166147187ef6fa7357538a64703d88ac116d`

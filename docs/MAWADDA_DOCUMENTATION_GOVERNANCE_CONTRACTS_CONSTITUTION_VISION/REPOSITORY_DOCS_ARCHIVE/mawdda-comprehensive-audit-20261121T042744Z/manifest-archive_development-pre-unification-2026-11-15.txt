@@ -5,8 +5,8 @@ Commit: f068a8b2e3ad91551c2b27c9f554de04bbfc609e
 .github/workflows/android-signed-release.yml
 .github/workflows/bootstrap-native-platforms.yml
 .github/workflows/flutter-ci.yml
-.github/workflows/mawdda-domain-regression.yml
-.github/workflows/mawdda-test-center.yml
+.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+.github/workflows/X-MOOD PLATFORM-test-center.yml
 .github/workflows/validate.yml
 .gitignore
 README.md
@@ -15,7 +15,7 @@ android/app/build.gradle.kts
 android/app/google-services.json
 android/app/src/debug/AndroidManifest.xml
 android/app/src/main/AndroidManifest.xml
-android/app/src/main/kotlin/com/mawdda/platform/app/MainActivity.kt
+android/app/src/main/kotlin/com/X-MOOD PLATFORM/platform/app/MainActivity.kt
 android/app/src/main/res/drawable-v21/launch_background.xml
 android/app/src/main/res/drawable/launch_background.xml
 android/app/src/main/res/mipmap-hdpi/ic_launcher.png
@@ -326,9 +326,9 @@ tool/test_configure_native_platforms.py
 tool/test_native_workflow_contract.py
 tool/test_patch_android_plugin_compile_sdk.py
 web/firebase-messaging-sw.js
-web/icons/mawdda-192.svg
-web/icons/mawdda-512.svg
+web/icons/X-MOOD PLATFORM-192.svg
+web/icons/X-MOOD PLATFORM-512.svg
 web/index.html
 web/install-prompt.js
 web/manifest.json
-web/mawdda-app-icon.svg
+web/X-MOOD PLATFORM-app-icon.svg

@@ -1,7 +1,7 @@
 # Semantic review batch 018 — pricing UI compatibility and deferred room-call lobby flow, candidates 217–228
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Full Platform source snapshot inspected: 8f49b9948696c73469a50c7b4abdeade93d8960c
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates at zero-based indexes 216–227 (candidate numbers 217–228).

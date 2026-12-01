@@ -1,4 +1,4 @@
-Branch: codex/mawdda-store-wallet-entitlement-closure
+Branch: codex/X-MOOD PLATFORM-store-wallet-entitlement-closure
 Commit: 201f5bfc8d73a982e9edab9be6858b085c2b2eb8
 
 .firebaserc

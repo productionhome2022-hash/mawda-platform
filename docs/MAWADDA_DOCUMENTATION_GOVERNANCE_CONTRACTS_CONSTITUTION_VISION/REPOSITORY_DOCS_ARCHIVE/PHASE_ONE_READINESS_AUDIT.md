@@ -1,4 +1,4 @@
-# Mawdda Platform 2026 — Phase 1 Readiness Audit
+# X-MOOD PLATFORM 2026 — Phase 1 Readiness Audit
 
 Audit snapshot: 2026-11-15  
 Scope: current development branch, CI workflows, Flutter entry/auth screens, Firebase rules, Cloud Functions, media pipeline, and emulator test inventory.
@@ -127,7 +127,7 @@ No production deployment, paid-service activation, irreversible retention settin
 - The 5,000-persona integration test has been extended so each persona must send and receive a direct message, complete its assigned wallet transfer, and have its linked wallet-ledger role reconciled. The final JSON report now includes a per-persona coverage row for all 5,000 identities. Change committed as `37e3b44c824057c8fa791ed82b0505eb7f7b87ba`.
 - The enhanced persona test has not yet been evidenced by a completed CI run at the time this addendum was authored. Its success must be confirmed from the run logs and uploaded report before treating the new coverage as passed.
 - This extension narrows the load-test evidence gap but does not close the complete 5,000-persona lifecycle requirement. Profile/discovery, store/premium, room/rental/event, media, notifications, safety, guest lifecycle, and session termination remain separate suites or device/live non-production acceptance items.
-- Previous CI at commit `84f8dcd2ac1e4bc19a5f9c46d375d53baa43516f` completed successfully for Validate Mawda, PR #2 checks, and native build. The newer persona coverage change is pending its own validation.
+- Previous CI at commit `84f8dcd2ac1e4bc19a5f9c46d375d53baa43516f` completed successfully for Validate X-MOOD PLATFORM, PR #2 checks, and native build. The newer persona coverage change is pending its own validation.
 
 
 ## 2026-11-15 engineering addendum — Android auth recovery and callable diagnostics
@@ -148,8 +148,8 @@ No production deployment, paid-service activation, irreversible retention settin
 - The scenario runs within the existing `npm run test:persona-load` command already present in `.github/workflows/validate.yml`; no separate production or live Firebase workflow is involved.
 - Premium entitlements in this test are explicitly seeded sandbox fixtures, **not** proof of the purchase/receipt flow. Actual store purchase-to-entitlement remains validated by the separate wallet/store and premium-profile integration suites.
 - This expansion does **not yet** mean that every one of the 5,000 personas has completed every platform capability. Media upload/scanning/playback, notification delivery, safety report/appeal, guest session lifecycle, room rental billing/renewal/transfer/expiry, message deletion/retention/legal hold, and session termination still require either per-persona orchestration or explicit cross-suite coverage. Device/live cloud acceptance remains separate.
-- Changes committed on `codex/mawda-full-platform-implementation`: `a6d378b662e45c945d98e0b5e1d78e1262e3e2ea` (initial lifecycle expansion) and `142ea77d1236f3b44b778c30b469245ce8e2f91c` (deterministic two-pass profile update/read ordering).
-- **Validation is pending.** Do not treat this new 5,000-persona lifecycle scenario as passed until the full `Validate Mawda` workflow completes successfully and the uploaded JSON report confirms 5,000/5,000 coverage for every required stage.
+- Changes committed on `codex/X-MOOD PLATFORM-full-platform-implementation`: `a6d378b662e45c945d98e0b5e1d78e1262e3e2ea` (initial lifecycle expansion) and `142ea77d1236f3b44b778c30b469245ce8e2f91c` (deterministic two-pass profile update/read ordering).
+- **Validation is pending.** Do not treat this new 5,000-persona lifecycle scenario as passed until the full `Validate X-MOOD PLATFORM` workflow completes successfully and the uploaded JSON report confirms 5,000/5,000 coverage for every required stage.
 
 
 ### Follow-up extension — per-persona store fulfillment

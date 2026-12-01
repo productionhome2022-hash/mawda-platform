@@ -34,7 +34,7 @@ resource "google_storage_bucket" "owner_audit_archive" {
   }
 
   labels = {
-    purpose     = "mawdda-owner-audit-archive"
+    purpose     = "X-MOOD PLATFORM-owner-audit-archive"
     data_class  = "restricted"
     retention   = "24-months"
     managed_by  = "terraform"

@@ -36,7 +36,7 @@ test("store gift debits sender and grants recipient once with immutable terms", 
   const recipientRef = db.collection("users").doc(recipientUid);
   const entitlementRef = recipientRef.collection("entitlements").doc(itemId);
   const giftId = createHash("sha256").update(
-    `mawdda-store-gift-v1:${senderUid}:${requestId}`,
+    `X-MOOD PLATFORM-store-gift-v1:${senderUid}:${requestId}`,
   ).digest("hex");
   const giftRef = db.collection("storeGifts").doc(giftId);
   const ledgerRef = senderRef.collection("walletLedger").doc(`store_gift_${giftId}`);

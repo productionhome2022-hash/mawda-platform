@@ -101,7 +101,7 @@ New integration cases verify:
 - an ordinary recipient does not receive the daily exemption, even when the member has exhausted daily accounting;
 - owner-directed intents are rejected when active upload admission limits are exhausted.
 
-Exact verification: GitHub Actions run [44212614351](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44212614351), commit `8ae97394c36150119deb7a5f09eb817d56b26c2e`, completed successfully. Both jobs passed:
+Exact verification: GitHub Actions run [44212614351](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44212614351), commit `8ae97394c36150119deb7a5f09eb817d56b26c2e`, completed successfully. Both jobs passed:
 - backend TypeScript build and unit tests;
 - media upload, recipient authorization and quota emulator lifecycle (Auth + Firestore + Storage);
 - chat retention integration;
@@ -122,7 +122,7 @@ Added two Auth/Firestore/Storage emulator integration cases in
 - A verified-owner-directed upload is finalized through the callable; the active upload reservation is released while the sender's daily usage counters remain unchanged.
 - An expired owner-directed upload intent is cleaned up; its source object is removed, the asset transitions to `expired`, active reservation counters are released, and daily usage counters are preserved.
 
-Verification: GitHub Actions run [44213277492](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44213277492), commit `38b50dc0e4b06217dabdb68ebc65ec131ad4dc5d`, completed successfully. The backend job explicitly passed:
+Verification: GitHub Actions run [44213277492](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44213277492), commit `38b50dc0e4b06217dabdb68ebc65ec131ad4dc5d`, completed successfully. The backend job explicitly passed:
 - backend compile and unit tests (which include sticker-policy unit tests);
 - media upload, recipient authorization and quota lifecycle against Auth + Firestore + Storage emulators;
 - chat retention, room reservation/cancellation, owner entitlement grant/replay, call lifecycle, and timed advertising/reward-ledger emulator suites.

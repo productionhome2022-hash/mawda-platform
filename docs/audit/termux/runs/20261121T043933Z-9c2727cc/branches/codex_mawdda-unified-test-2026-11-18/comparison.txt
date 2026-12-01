@@ -1,6 +1,6 @@
-Branch: codex/mawdda-unified-test-2026-11-18
+Branch: codex/X-MOOD PLATFORM-unified-test-2026-11-18
 Branch SHA: b62fcbae7ea3cd0c2b473f730cb625b35335de67
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -175,7 +175,7 @@ functions/test/featured-advertising.test.js:129: trailing whitespace.
 DIFF_CHECK: WARN
 
 --- Source-only commits ---
-b62fcbae (HEAD -> codex/mawdda-unified-test-2026-11-18, origin/codex/mawdda-unified-test-2026-11-18) test: seed server-attested featured ad evidence
+b62fcbae (HEAD -> codex/X-MOOD PLATFORM-unified-test-2026-11-18, origin/codex/X-MOOD PLATFORM-unified-test-2026-11-18) test: seed server-attested featured ad evidence
 af746792 test: use UUIDs for featured ad viewing sessions
 46fffb60 test: seed direct chat for call connection ceiling
 94973f23 test: use UUID for featured ad viewing session fixture

@@ -24,7 +24,7 @@ class _PrivacyAcknowledgementScreenState
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: const Text('إشعار خصوصية مودة')),
+        appBar: AppBar(title: const Text('إشعار خصوصية X-MOOD PLATFORM')),
         body: SafeArea(
           child: Center(
             child: ConstrainedBox(
@@ -34,7 +34,7 @@ class _PrivacyAcknowledgementScreenState
                 child: Column(
                   children: [
                     const Text(
-                      'قبل متابعة استخدام مودة، يرجى قراءة إشعار الخصوصية الحالي.',
+                      'قبل متابعة استخدام X-MOOD PLATFORM، يرجى قراءة إشعار الخصوصية الحالي.',
                       style: TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
                       textAlign: TextAlign.center,
                     ),

@@ -1,4 +1,4 @@
-BRANCH: codex/mawdda-role-capacity-consolidation-2026-11-19
+BRANCH: codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19
 SHA: 7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 
@@ -24,7 +24,7 @@ c378e6e6371df8fd2a58eb3ba1cdca732030b432 feat: add canonical platform role ident
 + 7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c ci: validate role capacity consolidation branch
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	functions/src/index.ts
 A	functions/src/platform-role-identities.ts
@@ -32,7 +32,7 @@ A	functions/test/integration/specialized-role-capacity.integration.test.js
 A	functions/test/platform-role-identities.test.js
 
 === NUMSTAT ===
-3	0	.github/workflows/mawdda-domain-regression.yml
+3	0	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 1	0	.github/workflows/validate.yml
 43	0	functions/src/index.ts
 86	0	functions/src/platform-role-identities.ts

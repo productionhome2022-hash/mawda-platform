@@ -1,4 +1,4 @@
-# Mawdda immutable owner-audit archive
+# X-MOOD PLATFORM immutable owner-audit archive
 
 This Terraform module creates a dedicated, private Cloud Storage bucket for the
 hash-chained owner-review audit export. It deliberately requires an explicit

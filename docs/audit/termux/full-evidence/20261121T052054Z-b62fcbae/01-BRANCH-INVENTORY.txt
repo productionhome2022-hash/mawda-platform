@@ -78,218 +78,218 @@ REF=refs/remotes/origin/codex/governance-biometric-integration-2026-11-19
 SHA=619eab643e2d5849b3b2c055461d53ba2be01753
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawda-phase2-hardening
-REF=refs/remotes/origin/codex/mawda-phase2-hardening
+BRANCH=codex/X-MOOD PLATFORM-phase2-hardening
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-phase2-hardening
 SHA=f8abd722ececc988c555f0400cc7b558e762ae5a
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawda-unified-constitution-vision-2026-11-19
-REF=refs/remotes/origin/codex/mawda-unified-constitution-vision-2026-11-19
+BRANCH=codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
 SHA=53bf236076d617f625b1b4225eb014e5c90e17fb
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-audit-archive
-REF=refs/remotes/origin/codex/mawdda-audit-archive
+BRANCH=codex/X-MOOD PLATFORM-audit-archive
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-audit-archive
 SHA=6a94a078695bd8d70884a843efb7cf9d3bfc740a
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-audit-archive-full
-REF=refs/remotes/origin/codex/mawdda-audit-archive-full
+BRANCH=codex/X-MOOD PLATFORM-audit-archive-full
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-audit-archive-full
 SHA=5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-biometric-owner-review-policy-2026-11-20
-REF=refs/remotes/origin/codex/mawdda-biometric-owner-review-policy-2026-11-20
+BRANCH=codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20
 SHA=693dc110a931107f2fcc1f829e08974932ab65db
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-biometric-proof-gate-2026-11-20
-REF=refs/remotes/origin/codex/mawdda-biometric-proof-gate-2026-11-20
+BRANCH=codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20
 SHA=73b53918e2de76d97d9f9cf7dff1706cc9d124b5
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-deep-audit-profile-store
-REF=refs/remotes/origin/codex/mawdda-deep-audit-profile-store
+BRANCH=codex/X-MOOD PLATFORM-deep-audit-profile-store
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-deep-audit-profile-store
 SHA=4ed7394235ea531e4b4abbb24431731da15eaf47
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-deep-governance-audit-2026-11-19
-REF=refs/remotes/origin/codex/mawdda-deep-governance-audit-2026-11-19
+BRANCH=codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19
 SHA=ae21101e7e76001b64b43b6bf515c85ea028f34e
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-economy-selective-port-2026-11-19
-REF=refs/remotes/origin/codex/mawdda-economy-selective-port-2026-11-19
+BRANCH=codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19
 SHA=7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-final-archive-v2
-REF=refs/remotes/origin/codex/mawdda-final-archive-v2
+BRANCH=codex/X-MOOD PLATFORM-final-archive-v2
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-final-archive-v2
 SHA=f79b112c628c8a1709f860a8d25c1f975eddcace
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-group-call-capacity-2026-11-20
-REF=refs/remotes/origin/codex/mawdda-group-call-capacity-2026-11-20
+BRANCH=codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20
 SHA=2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-group-call-capacity-2026-11-20-r2
-REF=refs/remotes/origin/codex/mawdda-group-call-capacity-2026-11-20-r2
+BRANCH=codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2
 SHA=c0a14ef27b3c0442c969f872243214e637cdc188
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-independent-verification-cycles-2026-11-20
-REF=refs/remotes/origin/codex/mawdda-independent-verification-cycles-2026-11-20
+BRANCH=codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20
 SHA=615f9f974ea9e252772bee43339261288b7a2729
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-independent-verification-cycles-dev-2026-11-20
-REF=refs/remotes/origin/codex/mawdda-independent-verification-cycles-dev-2026-11-20
+BRANCH=codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20
 SHA=2064bbcc98aa360ac2d46d05d15cbf8f90561817
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-member-inbox
-REF=refs/remotes/origin/codex/mawdda-member-inbox
+BRANCH=codex/X-MOOD PLATFORM-member-inbox
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-member-inbox
 SHA=f55e1d15423abee81dc125315e95a9acea199fdf
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-member-inbox-rebased
-REF=refs/remotes/origin/codex/mawdda-member-inbox-rebased
+BRANCH=codex/X-MOOD PLATFORM-member-inbox-rebased
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-member-inbox-rebased
 SHA=4933e76a38501ac533c37fbac2fc9c7078f5c597
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-mfa-signin
-REF=refs/remotes/origin/codex/mawdda-mfa-signin
+BRANCH=codex/X-MOOD PLATFORM-mfa-signin
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-mfa-signin
 SHA=607647ec0325eaf56bd58a4c2283aedaa47e7e68
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-native-platform-scaffold
-REF=refs/remotes/origin/codex/mawdda-native-platform-scaffold
+BRANCH=codex/X-MOOD PLATFORM-native-platform-scaffold
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-native-platform-scaffold
 SHA=d556a9990ffe4472fe86ab48acc696adc9c109f6
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-phase1-phase2-hardening
-REF=refs/remotes/origin/codex/mawdda-phase1-phase2-hardening
+BRANCH=codex/X-MOOD PLATFORM-phase1-phase2-hardening
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-phase1-phase2-hardening
 SHA=cacdc51f22f7146145a81c5e4d0729aee5f5063d
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-phase1-unified-2026-11-19
-REF=refs/remotes/origin/codex/mawdda-phase1-unified-2026-11-19
+BRANCH=codex/X-MOOD PLATFORM-phase1-unified-2026-11-19
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-phase1-unified-2026-11-19
 SHA=e12897ad7dc5f383501d997117fb1211c67632e7
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-pr3-port
-REF=refs/remotes/origin/codex/mawdda-pr3-port
+BRANCH=codex/X-MOOD PLATFORM-pr3-port
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-pr3-port
 SHA=6e11d5a631d61f9e92b37fd64c827f37ec8e9c11
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-premium-effects
-REF=refs/remotes/origin/codex/mawdda-premium-effects
+BRANCH=codex/X-MOOD PLATFORM-premium-effects
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-premium-effects
 SHA=5203d25ab38df8ae2a2bd700537e2f0d14bfbde3
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-premium-features
-REF=refs/remotes/origin/codex/mawdda-premium-features
+BRANCH=codex/X-MOOD PLATFORM-premium-features
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-premium-features
 SHA=f3884061a5d7be3836adc6d6b94de10e534625ab
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-retention-approval-ci-repair-2026-11-19
-REF=refs/remotes/origin/codex/mawdda-retention-approval-ci-repair-2026-11-19
+BRANCH=codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19
 SHA=179ba95fa582082c7ed32c3f3016b899b414b0ca
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-role-callable-deny-regressions-2026-11-20
-REF=refs/remotes/origin/codex/mawdda-role-callable-deny-regressions-2026-11-20
+BRANCH=codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20
 SHA=ce899717f77ad3c76d676903aa0c026ba7596490
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-role-capacity-after-retention-2026-11-19
-REF=refs/remotes/origin/codex/mawdda-role-capacity-after-retention-2026-11-19
+BRANCH=codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19
 SHA=5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-role-capacity-consolidation-2026-11-19
-REF=refs/remotes/origin/codex/mawdda-role-capacity-consolidation-2026-11-19
+BRANCH=codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19
 SHA=7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-role-capacity-final-2026-11-19
-REF=refs/remotes/origin/codex/mawdda-role-capacity-final-2026-11-19
+BRANCH=codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19
 SHA=138d9b5d6624d111d61b6b71bf0cb60a8b17050d
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-room-audio-duration-enforcement
-REF=refs/remotes/origin/codex/mawdda-room-audio-duration-enforcement
+BRANCH=codex/X-MOOD PLATFORM-room-audio-duration-enforcement
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-room-audio-duration-enforcement
 SHA=dc1c1a43f6c8b4cfb198544ad21975612f89ca83
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-room-events
-REF=refs/remotes/origin/codex/mawdda-room-events
+BRANCH=codex/X-MOOD PLATFORM-room-events
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-room-events
 SHA=b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-safety-ui
-REF=refs/remotes/origin/codex/mawdda-safety-ui
+BRANCH=codex/X-MOOD PLATFORM-safety-ui
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-safety-ui
 SHA=1e4c6aa97a679d0eaa88708571341e79e9e06c68
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-step1-role-reconcile-2026-11-19
-REF=refs/remotes/origin/codex/mawdda-step1-role-reconcile-2026-11-19
+BRANCH=codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19
 SHA=ea6b05253ab702e773611ec48d31518a50943acd
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-store-entitlement-coverage
-REF=refs/remotes/origin/codex/mawdda-store-entitlement-coverage
+BRANCH=codex/X-MOOD PLATFORM-store-entitlement-coverage
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-store-entitlement-coverage
 SHA=7b53ad8e3418d3e9494517862ade66a010871564
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-store-entitlement-hardening
-REF=refs/remotes/origin/codex/mawdda-store-entitlement-hardening
+BRANCH=codex/X-MOOD PLATFORM-store-entitlement-hardening
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-store-entitlement-hardening
 SHA=bca089273f4c3652eeb01d27f5cc2788c386c060
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-store-entitlement-hardening-v2
-REF=refs/remotes/origin/codex/mawdda-store-entitlement-hardening-v2
+BRANCH=codex/X-MOOD PLATFORM-store-entitlement-hardening-v2
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-store-entitlement-hardening-v2
 SHA=7506f5d4034b58477fe0bfbc28ab90ead4f77eb0
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-store-wallet-entitlement-closure
-REF=refs/remotes/origin/codex/mawdda-store-wallet-entitlement-closure
+BRANCH=codex/X-MOOD PLATFORM-store-wallet-entitlement-closure
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-store-wallet-entitlement-closure
 SHA=201f5bfc8d73a982e9edab9be6858b085c2b2eb8
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-super-owner-biometric-state-machine-2026-11-20
-REF=refs/remotes/origin/codex/mawdda-super-owner-biometric-state-machine-2026-11-20
+BRANCH=codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20
 SHA=40845f2de04106081640b9e83bb8d0fa983fbf49
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-test-account-system
-REF=refs/remotes/origin/codex/mawdda-test-account-system
+BRANCH=codex/X-MOOD PLATFORM-test-account-system
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-test-account-system
 SHA=d89d30a623369e5b687525297b97257192a27462
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-unified-final
-REF=refs/remotes/origin/codex/mawdda-unified-final
+BRANCH=codex/X-MOOD PLATFORM-unified-final
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-unified-final
 SHA=ddf9594ea6029036512ace621f513d6edf58a068
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-unified-final-v2
-REF=refs/remotes/origin/codex/mawdda-unified-final-v2
+BRANCH=codex/X-MOOD PLATFORM-unified-final-v2
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-unified-final-v2
 SHA=e249c664f9a48dd8a198e274b38033a7cbba0a3d
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-unified-final-v3
-REF=refs/remotes/origin/codex/mawdda-unified-final-v3
+BRANCH=codex/X-MOOD PLATFORM-unified-final-v3
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-unified-final-v3
 SHA=ab5e37e6d7f437a491e85883b91e8bcde76d438e
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-unified-release
-REF=refs/remotes/origin/codex/mawdda-unified-release
+BRANCH=codex/X-MOOD PLATFORM-unified-release
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-unified-release
 SHA=42e11d492584a556e018e70db2eed71de84616fa
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 
-BRANCH=codex/mawdda-unified-test-2026-11-18
-REF=refs/remotes/origin/codex/mawdda-unified-test-2026-11-18
+BRANCH=codex/X-MOOD PLATFORM-unified-test-2026-11-18
+REF=refs/remotes/origin/codex/X-MOOD PLATFORM-unified-test-2026-11-18
 SHA=b62fcbae7ea3cd0c2b473f730cb625b35335de67
 BASE=51106aa973aefafc20b9bd30080e09f3fb1738d0
 

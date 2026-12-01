@@ -1,5 +1,5 @@
-Compared branch: codex/mawdda-group-call-capacity-2026-11-20-r2
-Target branch: codex/mawda-full-platform-implementation
+Compared branch: codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 === COMMIT RELATIONSHIP ===
 177	5

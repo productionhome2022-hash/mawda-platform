@@ -1,6 +1,6 @@
 # Semantic review batch 011 — coin package gifting integrity and history
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Scope: unique UNMATCHED candidates 121–132 (12 commits).
 Inspected Full Platform evidence: functions/src/index.ts blob 94e60843b5c6cedbc49aa4aa86735eeed2c62396; owner_coin_purchase_screen.dart blob 615be636568d04e89d2c82a57d2bf643e49f9eb8; coin_purchase_screen.dart blob 35c81bafbfc6fdc13a4e4966b976a72915c9de09; member_entitlement_history_screen.dart blob e0096748339978302486002f9dbd7a3a8a6adff7; economic audit blob 0e58764259e5bc28200e8ddafbe377ee31ba95f8.
 

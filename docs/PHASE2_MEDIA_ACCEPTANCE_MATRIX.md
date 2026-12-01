@@ -24,12 +24,12 @@ Status snapshot: 2026-11-13. This document is a release gate, not a claim that e
 
 ## Automated validation evidence
 
-- **Latest full green validation of the retention implementation:** commit `4f9d317291c3ecdab049256b32c8450f776aaaf5`, workflow run [43383055516](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43383055516), completed successfully on 2026-11-13. Earlier baseline validation also passed on `45b707eee0f765af9ccf260753622fada47a753f` in run `43379943559`.
+- **Latest full green validation of the retention implementation:** commit `4f9d317291c3ecdab049256b32c8450f776aaaf5`, workflow run [43383055516](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43383055516), completed successfully on 2026-11-13. Earlier baseline validation also passed on `45b707eee0f765af9ccf260753622fada47a753f` in run `43379943559`.
 - The exact run passed all three jobs: Flutter analysis, Flutter tests and Web release build; Cloud Functions TypeScript compilation/unit tests, media callable authorization/audit integration tests, and Firestore/Storage rules emulator tests; isolated ClamAV scanner source/security tests, container build and EICAR signature detection.
-- Earlier run [43379722894](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43379722894) failed because it attempted a V4 signed HTTP PUT against the Storage Emulator, which returns HTTP 501 for that endpoint. The current emulator integration test now uses the supported Admin Storage API to exercise object creation with the generation precondition and callable finalization. The test explicitly does not claim to validate the signed HTTP wire protocol.
+- Earlier run [43379722894](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43379722894) failed because it attempted a V4 signed HTTP PUT against the Storage Emulator, which returns HTTP 501 for that endpoint. The current emulator integration test now uses the supported Admin Storage API to exercise object creation with the generation precondition and callable finalization. The test explicitly does not claim to validate the signed HTTP wire protocol.
 - **Real Cloud Storage signed URL HTTP verification remains pending.** The opt-in script `functions/scripts/test-signed-urls-http.cjs` must be run against a disposable non-production GCS bucket with approved credentials; it covers real PUT/GET, create-only replay, exact byte-range rejection and expiry. Emulator success is not a substitute.
-- PR #3 workflow run [43379722396](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43379722396) passed its CI jobs, but PR #3 remains based on a divergent development snapshot and its changes must be reconciled selectively, not merged wholesale.
-- Track the remaining non-production infrastructure, real-GCS, audit export/retention and owner-approval gates in [issue #4](https://github.com/productionhome2022-hash/mawda-platform/issues/4).
+- PR #3 workflow run [43379722396](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43379722396) passed its CI jobs, but PR #3 remains based on a divergent development snapshot and its changes must be reconciled selectively, not merged wholesale.
+- Track the remaining non-production infrastructure, real-GCS, audit export/retention and owner-approval gates in [issue #4](https://github.com/productionhome2022-hash/x-mood-platform/issues/4).
 
 ## Required release gates
 
@@ -54,7 +54,7 @@ Status snapshot: 2026-11-13. This document is a release gate, not a claim that e
 3. **Chat media remains a separate universal rule:** all media in all three chat types is destroyed within 4 hours, not retained until the 7-day text-message purge.
 4. **Universal chat-media self-destruction (all chat types):** every image, animated image, video, audio/voice recording, document, file and other attachment sent in direct one-to-one conversations, public chats or rented private rooms must be destroyed no later than 4 hours after sending/upload. This is independent of message retention and applies equally to all chat types. No chat media may be retained as a cloud archive or kept beyond that 4-hour lifecycle. This prohibition includes platform-controlled backup copies, object generations/versions, soft-deleted or recoverable objects, snapshots, replicas, archive tiers, CDN/cache copies and disaster-recovery copies. Storage lifecycle/configuration must prevent those mechanisms from retaining chat-media payloads beyond the four-hour deadline; metadata may retain only non-content audit evidence needed for security/accountability. Delete the original object and every platform-controlled derivative/copy (thumbnail, preview, transcoded/sanitized version, temporary processing object and cached copy), revoke access capabilities, and remove or tombstone database references. Run frequent scheduled deletion plus event-driven cleanup, with retries and exact-generation checks; the 7-day text-message purge must never extend media lifetime. Do not claim control over copies a recipient independently downloaded, screen-recorded or captured outside the platform.
 5. **Profile gallery media:** every 7 days, purge member-uploaded gallery media so uploaded photos and other media do not remain in the profile gallery. A valid deletion request must be processed sooner where technically possible; do not retain gallery originals as a long-term archive.
-6. **Avatar and cover:** retain only the currently selected avatar/cover asset. A superseded asset must be deleted within 30 days. A selected avatar/cover is valid for at most 30 days from its selection/upload; at expiry the member must replace it, otherwise the platform must switch the profile to the built-in Mawda default avatar/cover and delete the expired custom object. Confirm product behavior for separate avatar and cover defaults during implementation.
+6. **Avatar and cover:** retain only the currently selected avatar/cover asset. A superseded asset must be deleted within 30 days. A selected avatar/cover is valid for at most 30 days from its selection/upload; at expiry the member must replace it, otherwise the platform must switch the profile to the built-in X-MOOD PLATFORM default avatar/cover and delete the expired custom object. Confirm product behavior for separate avatar and cover defaults during implementation.
 7. **Operational media logs:** retain for 3 months (90 days), then expire them through a controlled scheduled process.
 8. **Owner-review and sensitive security audit evidence:** retain for 24 months. Preserve integrity verification, exportability and legal-hold support; never silently shorten this period.
 9. **Unfinished upload intents:** clean only after the signed upload capability expires plus the configured grace period, with a missing-object recheck and exact-generation safety.
@@ -67,13 +67,13 @@ A successful malware verdict does not by itself authorize member delivery. Only 
 ## Per-user media deletion isolation (13 November 2026)
 
 - Firestore/Storage emulator tests now prove that delete-for-me hides a media message only for the requester, leaves it visible to the peer, and preserves the original Storage object and media asset in both direct chats and rooms.
-- Full CI passed on `faf5a2e20fc4d6c8874db8cc86ecac3c0d8e7b67` in [run 43391790845](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43391790845), including all backend integration, Flutter, rules and scanner jobs.
+- Full CI passed on `faf5a2e20fc4d6c8874db8cc86ecac3c0d8e7b67` in [run 43391790845](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43391790845), including all backend integration, Flutter, rules and scanner jobs.
 
 ## Cross-client refresh and all attachment categories (13 November 2026)
 
 - Direct and room message reads suppress `deletionPending` messages. Both Flutter chat screens refresh from their trusted callable every 8 seconds to converge across active devices; this is eventual polling, not realtime push.
 - Integration tests now cover image, video, audio and PDF/document media IDs, including multiple attachments in one direct message. Legal-hold blocking and retry-after-release are tested.
-- Full validation on `8da2204f0325d19a172979da33125fb29e03e4db` passed in [run 43390815304](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43390815304), including Flutter analyze/tests/Web release, Functions compile/unit/integration, Firestore/Storage rules, scanner tests, container build and EICAR.
+- Full validation on `8da2204f0325d19a172979da33125fb29e03e4db` passed in [run 43390815304](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43390815304), including Flutter analyze/tests/Web release, Functions compile/unit/integration, Firestore/Storage rules, scanner tests, container build and EICAR.
 - This does not create a media upload/send/rendering UX. All media categories are supported by the deletion reference contract, but member-facing upload/delivery integration remains a separate open gate.
 
 ## Manual message-media deletion update (13 November 2026)
@@ -81,12 +81,12 @@ A successful malware verdict does not by itself authorize member delivery. Only 
 - Direct and room delete-for-everyone now recognize message-linked `mediaId` / `mediaIds`, hide the message while erasure is pending, and delete the exact original object generations, sanitized WebP preview and validated known derived object paths before removing the message and notifications.
 - An active legal hold blocks media erasure. The original expiry clock is preserved; after release, the same deletion request can be retried. The media asset becomes a content-free `manually_deleted` tombstone and receives an operational audit event.
 - Integration tests run against Firestore and Storage emulators and cover direct and room media erasure, original/preview object removal, pending visibility during a legal hold, and successful retry after release.
-- Full CI passed on `602f29a02d9c569c8c252913a3b1bc1dfb671428` in [run 43390455210](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43390455210), including Flutter, Functions, all emulator integration suites, rules, scanner tests, container build and EICAR.
+- Full CI passed on `602f29a02d9c569c8c252913a3b1bc1dfb671428` in [run 43390455210](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43390455210), including Flutter, Functions, all emulator integration suites, rules, scanner tests, container build and EICAR.
 - Still not complete: member-facing media send/delivery is not wired for all media types; deletion of CDN/cache/backup/PITR replicas and real GCS soft-delete/version behavior is not proven. The helper deletes exact known object paths and visible generations only.
 
 ## Latest CI result (13 November 2026)
 
-- Commit `8b82bd2d72c1bec461ba9f57fd34f4a7c0eae6c3` passed full workflow [43389618699](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43389618699).
+- Commit `8b82bd2d72c1bec461ba9f57fd34f4a7c0eae6c3` passed full workflow [43389618699](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43389618699).
 - All Flutter analysis/tests/Web release build, Functions compile/unit tests, media/retention/deletion/audit-export/legal-hold Firestore emulator integration tests, Firestore/Storage rules tests, scanner security tests, Docker build and EICAR detection passed.
 - Real non-production GCS signed URL, generation/soft-delete, Cloud Run scanner deployment, backup/PITR, cache/CDN and production infrastructure evidence remain unverified.
 
@@ -111,7 +111,7 @@ A successful malware verdict does not by itself authorize member delivery. Only 
 
 - Manual deletion tombstones retain exact object-name references in `deletedObjectPaths`, allowing the Storage-finalized trigger to remove an original object recreated by a still-live signed PUT URL, as well as known derivatives. The manual delete helper also retries against tombstoned paths.
 - The Firestore/Storage emulator integration test simulates a post-delete upload replay and verifies a second exact-generation cleanup.
-- Commit `1a6c6ad3686b887c75416e039e553ecb5b95aefc` passed full CI in [run 43391265176](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43391265176), including all backend integration suites, Flutter analysis/tests/Web build, Firestore/Storage rules, ClamAV/container/EICAR.
+- Commit `1a6c6ad3686b887c75416e039e553ecb5b95aefc` passed full CI in [run 43391265176](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43391265176), including all backend integration suites, Flutter analysis/tests/Web build, Firestore/Storage rules, ClamAV/container/EICAR.
 - This is emulator proof only. The separate manual non-production GCS workflow must still be dispatched successfully to prove real signed URL expiry/replay and real bucket generation/soft-delete behavior.
 
 ## Real GCS verification workflow (manual, non-production only)
@@ -130,7 +130,7 @@ The selected service account needs `roles/storage.objectAdmin` on the dedicated 
 
 - Direct delete-for-me removes the requester's direct-message notification atomically with the per-user hide marker; it does not delete the message or media object for the peer.
 - `MAWDA_MEDIA_BUCKET_NAME` is now an explicit Functions parameter. The non-production scanner deployment workflow writes the same bucket into the project-specific Functions environment, preventing the scanner and Firebase Functions from silently targeting different default buckets.
-- Full CI passed on `912f48a86a90eee851dc212d84c65c05628cb75b` in [run 43392935983](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43392935983).
+- Full CI passed on `912f48a86a90eee851dc212d84c65c05628cb75b` in [run 43392935983](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43392935983).
 
 ## Live non-production ClamAV deployment and Firebase connection workflow
 
@@ -180,7 +180,7 @@ The deployer service account needs Artifact Registry, Cloud Run, API enablement,
 
 - Validated custom `avatar_cover` uploads receive a 30-day expiry. A member-only callable selects a clean asset for exactly one slot and starts the selected 30-day clock.
 - Replaced assets receive a superseded deadline no later than 30 days after replacement, without extending an earlier expiry.
-- At expiry, if the asset is still current, the backend atomically switches the member record to the Mawda default flag before deleting exact original/preview generations. Under an active legal hold, the default fallback still occurs on time while the object remains preserved until release.
+- At expiry, if the asset is still current, the backend atomically switches the member record to the X-MOOD PLATFORM default flag before deleting exact original/preview generations. Under an active legal hold, the default fallback still occurs on time while the object remains preserved until release.
 - Firestore + Storage emulator tests cover selection, supersession, expiry, default fallback and legal-hold release; upload-finalization expiry is tested separately.
 - GitHub Actions run `43397290259` passed on commit `0ae25ab`: Functions/integration/rules, Flutter analyze/tests/Web release, ClamAV container/EICAR.
 - Remaining: Flutter upload/select/display UI and member-side media access are not yet connected to this backend lifecycle.
@@ -197,7 +197,7 @@ PR #2 and PR #3 are separate draft proposals. PR #3's head is based on an older 
 - A separate gated worker permanently deletes message documents in `directChats/{chatId}/messages` and `rooms/{roomId}/messages` at seven days, deletes direct-message notification documents, and clears expired direct-chat text previews.
 - Media access audit events receive 90-day expiry and a scheduled cleanup path.
 - Retention workers default to disabled and refuse to run unless the project is explicitly identified as non-production. No production deletion has run.
-- Full CI passed on `4f9d317291c3ecdab049256b32c8450f776aaaf5` in [run 43383055516](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43383055516): backend compile/unit tests, chat-retention Firestore integration, media callable integration, Firestore/Storage rules, ClamAV EICAR container, Flutter analyze/tests and Web release build.
+- Full CI passed on `4f9d317291c3ecdab049256b32c8450f776aaaf5` in [run 43383055516](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43383055516): backend compile/unit tests, chat-retention Firestore integration, media callable integration, Firestore/Storage rules, ClamAV EICAR container, Flutter analyze/tests and Web release build.
 - Still pending: real non-production GCS generation/soft-delete test, real signed-URL HTTP test, live Cloud Run scanner lifecycle, backup/PITR configuration proof, legal-hold behavior, audit export/checkpoint retention, and story/gallery/avatar/cover jobs.
 
 
@@ -261,9 +261,9 @@ Remaining acceptance gaps:
 
 This section supersedes older statements above that describe the typed media CI or expanded legal-hold test as pending. Those statements are historical snapshots.
 
-- Development branch: `codex/mawda-full-platform-implementation`.
+- Development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - Exact tested head: `5d89d4a3fb7deb607535afab41eae5c1f510fdfe`.
-- GitHub Actions run: [43446631493](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43446631493) — completed **success** on this exact head; all three jobs and every listed step completed successfully.
+- GitHub Actions run: [43446631493](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43446631493) — completed **success** on this exact head; all three jobs and every listed step completed successfully.
 - Scanner job: scanner source/security contract tests, isolated Docker image build, actual GIF/audio/video/PDF processing integration tests inside the image, and harmless EICAR detection.
 - Functions job: TypeScript compile and unit suite; media callable authorization/audit; seven-day chat retention; direct-message deletion/erasure; owner audit export pagination/redaction; expanded media legal-hold/release including original and all derivative classes plus late derivative reconciliation; avatar/cover lifecycle; message legal-hold/resumed retention; Firestore and Storage rules emulator tests.
 - Flutter job: strict dependency install from committed lockfile, `flutter analyze`, `flutter test`, and `flutter build web --release`.

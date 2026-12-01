@@ -2,7 +2,7 @@
 
 ## Baseline
 
-- Repository: `productionhome2022-hash/mawda-platform`
+- Repository: `productionhome2022-hash/x-mood-platform`
 - Full Platform baseline: `f9a686ddbb260a998825d046695a4fa817a99835`
 - Recovery baseline: `49b502638718e4dbb29a9429f392b3a70c8d6d95`
 - CSV source blob: `296134e6de35b04304413a090469e79c3fb13388`

@@ -1,7 +1,7 @@
 # Semantic review batch 010 — coin-package gift integrity and history, candidates 121–132
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Target HEAD inspected: 71b1cd7f454f63daec805e90a3da3687c862a99e
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates at zero-based indexes 120–131 (candidate numbers 121–132).

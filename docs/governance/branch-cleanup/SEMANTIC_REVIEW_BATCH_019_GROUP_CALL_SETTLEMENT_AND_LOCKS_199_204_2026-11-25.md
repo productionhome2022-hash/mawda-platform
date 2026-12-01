@@ -1,6 +1,6 @@
 # Semantic review batch 019 — group-call settlement batching and lock cleanup
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 199–204 (6 commits).
 

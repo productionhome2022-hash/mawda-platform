@@ -18,7 +18,7 @@ void main() {
                 ResponsiveRoomCard(
                   summary: const ListTile(
                     leading: CircleAvatar(child: Icon(Icons.meeting_room_outlined)),
-                    title: Text('غرفة مودة التجريبية'),
+                    title: Text('غرفة X-MOOD PLATFORM التجريبية'),
                     subtitle: Text('غرفة خاصة • الأعضاء: 25 / 100'),
                   ),
                   actions: [
@@ -46,7 +46,7 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      expect(find.text('غرفة مودة التجريبية'), findsOneWidget);
+      expect(find.text('غرفة X-MOOD PLATFORM التجريبية'), findsOneWidget);
       expect(find.byTooltip('إدارة مشرفي الغرفة'), findsOneWidget);
       expect(find.byTooltip('مغادرة الغرفة'), findsOneWidget);
       expect(find.byTooltip('فتح الغرفة'), findsOneWidget);

@@ -50,7 +50,7 @@
 - `functions/src/index.ts`
 - `functions/src/legal-portal-access.ts`
 - `functions/src/link-policy.ts`
-- `functions/src/mawdda-media-plane.ts`
+- `functions/src/X-MOOD PLATFORM-media-plane.ts`
 - `functions/src/media-cleanup.ts`
 - `functions/src/media-controls.ts`
 - `functions/src/media-derivative-contract.ts`

@@ -1,8 +1,8 @@
-# Mawdda Development and Simulation Boundary
+# X-MOOD PLATFORM Development and Simulation Boundary
 
-## Primary repository: Mawdda Platform 2026
+## Primary repository: X-MOOD PLATFORM 2026
 
-Repository: productionhome2022-hash/mawda-platform
+Repository: productionhome2022-hash/x-mood-platform
 
 The primary repository is the sole source of truth for the product. It contains the Flutter application, backend and Cloud Functions, Firebase rules and configuration, owner controls, economy, store, wallet, rooms, messaging, media, calls, security, product documentation, and all ordinary engineering tests.
 
@@ -15,9 +15,9 @@ The primary CI pipeline is build-and-test only:
 
 No workflow in the primary repository may deploy Firebase Hosting, Cloud Functions, a scanner, or modify live infrastructure. Production deployment is not authorized. Any future change to this boundary requires a separate explicit owner decision.
 
-## Separate repository: Mawdda 5000 Simulation Lab
+## Separate repository: X-MOOD PLATFORM 5000 Simulation Lab
 
-Repository: productionhome2022-hash/mawdda-5000-simulation-lab (private)
+Repository: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab (private)
 
 The separate repository contains only the large-scale synthetic-persona harness:
 - 5,000 synthetic persona fixture generator.
@@ -80,8 +80,8 @@ Do not merge the primary development branch into main until:
 
 The owner reconfirmed this prohibition repeatedly today (owner-reported: more than twenty repetitions since 00:00) and stated that it had already been documented in the documentation/governance section. This explicit owner decision overrides any older workflow definition or inherited CI behavior:
 
-- The 5,000-persona simulation and its large-scale lifecycle/load scenarios MUST NOT run, be invoked, scheduled, or be included in any workflow, job, step, reusable workflow, composite action, script, package command, test suite, build, or automated check in productionhome2022-hash/mawda-platform.
-- The only repository boundary for the large-scale harness remains productionhome2022-hash/mawdda-5000-simulation-lab. This decision does not authorize running or modifying that lab; separate explicit owner instruction is required.
+- The 5,000-persona simulation and its large-scale lifecycle/load scenarios MUST NOT run, be invoked, scheduled, or be included in any workflow, job, step, reusable workflow, composite action, script, package command, test suite, build, or automated check in productionhome2022-hash/x-mood-platform.
+- The only repository boundary for the large-scale harness remains productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab. This decision does not authorize running or modifying that lab; separate explicit owner instruction is required.
 - Ordinary deterministic product unit, integration, security, and build tests remain in the primary repository only when they do not invoke the 5,000-persona harness or large-scale simulation.
 - Compliance must be checked by static inspection only. Never run the simulation to verify compliance. A historical successful run does not authorize future runs.
 - Any exception or amendment requires a separate explicit owner approval.

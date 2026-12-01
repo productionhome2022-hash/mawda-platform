@@ -2,7 +2,7 @@
 
 ## Pinned references used
 
-- Repository: `productionhome2022-hash/mawda-platform`
+- Repository: `productionhome2022-hash/x-mood-platform`
 - Full Platform head observed before this batch: `3c3e682208660d35e0948638ab53055479ad852a`
 - Recovery head: `49b502638718e4dbb29a9429f392b3a70c8d6d95`
 - Source inventory: CSV blob `296134e6de35b04304413a090469e79c3fb13388`

@@ -2,9 +2,9 @@
 
 ## النطاق والضوابط
 
-- فرع التجميع الوحيد: `codex/mawdda-unified-test-2026-11-18`.
+- فرع التجميع الوحيد: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
 - يمنع الدمج إلى `main` قبل إغلاق المرحلة الاقتصادية والاختبارات المحلية والقبول الصريح.
-- مستودع `productionhome2022-hash/mawdda-5000-simulation-lab` خارج النطاق تماماً؛ لا دمج ولا تعديل.
+- مستودع `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` خارج النطاق تماماً؛ لا دمج ولا تعديل.
 - لا تُشغّل GitHub Actions أو CI البعيد ضمن هذه المرحلة.
 - لا تُدمج ملفات المحاور المشتركة (خصوصاً `functions/src/index.ts`, `functions/src/media.ts`, `functions/package.json`, `firestore.indexes.json`, وشاشات الاقتصاد/الملف الشخصي) آلياً دون مراجعة دلالية واختبارات محلية.
 - لا يُقبل أي دمج متعارض لمجرد أن GitHub يسمح بتغيير حالة PR؛ يجب أولاً حل التعارضات وفحص السلوك.
@@ -120,19 +120,19 @@
 
 | الفرع | commits فريدة تقريباً | الملفات المتغيرة | قرار المراجعة |
 |---|---:|---:|---|
-| `codex/mawdda-member-inbox` | 5 | 5 | مراجعة متداخلة: `index.ts` و`firestore.indexes.json` مع شاشات المحادثات؛ لا دمج شامل. |
-| `codex/mawdda-member-inbox-rebased` | 7 | 7 | يضيف أيضاً `media.ts` واختبار media callables؛ يجب دمجه مع مسارات الخصوصية والحذف الحالية لا استبدالها. |
-| `codex/mawdda-premium-effects` | 5 | 4 | عنصر واجهة مستقل قابل للنقل لاحقاً، لكن AuthService وprofile screen متداخلان؛ لا نقل قبل فحص التكامل والاستحقاق. |
-| `codex/mawdda-room-audio-duration-enforcement` | 5 | 12 | **مرفوض بصورته الحالية**: الواجهة تسمح حتى 120 ثانية، والمعالج يضع الصوت العام 120 ثانية و25 MiB وGIF 100 إطار/30 ثانية/5 MiB؛ هذا يخالف الحدود المعتمدة للصوت 60 ثانية/5 MiB وGIF 20 ثانية/50 إطار/3 MiB. لا يُنقل قبل تصحيح كل الحدود والاختبارات. |
-| `codex/mawdda-room-events` | 5 | 4 | وحدة أرشفة سجل التدقيق واختباراتها مستقلة نسبياً، لكن تتطلب مراجعة سياسة الاحتفاظ ومخزن GCS والجدولة قبل إدخالها. |
-| `codex/mawdda-store-entitlement-coverage` | 2 | 2 | اختبارات تكامل المتجر وشاشة المتجر؛ تتطلب مطابقة مع الكتالوج المركزي الحالي قبل الدمج. |
-| `codex/mawdda-store-entitlement-hardening` | 2 | 2 | اختبارات تكامل فقط؛ يلزم فحص fixtures وتوقعات الاستحقاقات مقابل السياسة الحالية. |
-| `codex/mawdda-store-entitlement-hardening-v2` | 1 | 1 | نسخة متفرعة من اختبار المحفظة؛ لا تدمج فوق النسخ الأخرى قبل اختيار اختبار مرجعي واحد ودمج تغطيتها. |
-| `codex/mawdda-store-wallet-entitlement-closure` | 4 | 3 | تغييرات اختبار وشاشات المتجر والملف الشخصي؛ تداخل مع #22 و#27. |
-| `codex/mawdda-phase1-phase2-hardening` | 1 | 1 | مصفوفة إغلاق مفيدة كوثيقة مراجعة، لكنها تسجل إخفاقات تكامل سابقة؛ لا تُعامل كدليل نجاح. |
-| `codex/mawdda-unified-release` | 4 | 4 | وحدة تحقق بيومتري ومكافأة 1,500 BetaCoins كل 30 يوماً؛ **لا تعتمد** لأن مبلغ/دورية المكافأة غير معتمدين في قرارات المالك، ولأن دورة التحقق المحلي ليست إثبات هوية حيوي خادمي. |
-| `codex/mawdda-audit-archive` | 14 | 6 | كود أرشفة + Terraform لمخزن GCS يتطلب قفل احتفاظ غير قابل للعكس؛ لا تفعيل أو تطبيق أو دمج بنية تحتية قبل موافقة مستقلة وسياسة احتفاظ معتمدة. |
-| `codex/mawdda-final-archive-v2` | 3 | لا تغييرات ملفات ظاهرة في compare | يبقى مرجعاً تاريخياً ولا يطبق منه شيء حتى تحديد محتوى commits الفريد. |
+| `codex/X-MOOD PLATFORM-member-inbox` | 5 | 5 | مراجعة متداخلة: `index.ts` و`firestore.indexes.json` مع شاشات المحادثات؛ لا دمج شامل. |
+| `codex/X-MOOD PLATFORM-member-inbox-rebased` | 7 | 7 | يضيف أيضاً `media.ts` واختبار media callables؛ يجب دمجه مع مسارات الخصوصية والحذف الحالية لا استبدالها. |
+| `codex/X-MOOD PLATFORM-premium-effects` | 5 | 4 | عنصر واجهة مستقل قابل للنقل لاحقاً، لكن AuthService وprofile screen متداخلان؛ لا نقل قبل فحص التكامل والاستحقاق. |
+| `codex/X-MOOD PLATFORM-room-audio-duration-enforcement` | 5 | 12 | **مرفوض بصورته الحالية**: الواجهة تسمح حتى 120 ثانية، والمعالج يضع الصوت العام 120 ثانية و25 MiB وGIF 100 إطار/30 ثانية/5 MiB؛ هذا يخالف الحدود المعتمدة للصوت 60 ثانية/5 MiB وGIF 20 ثانية/50 إطار/3 MiB. لا يُنقل قبل تصحيح كل الحدود والاختبارات. |
+| `codex/X-MOOD PLATFORM-room-events` | 5 | 4 | وحدة أرشفة سجل التدقيق واختباراتها مستقلة نسبياً، لكن تتطلب مراجعة سياسة الاحتفاظ ومخزن GCS والجدولة قبل إدخالها. |
+| `codex/X-MOOD PLATFORM-store-entitlement-coverage` | 2 | 2 | اختبارات تكامل المتجر وشاشة المتجر؛ تتطلب مطابقة مع الكتالوج المركزي الحالي قبل الدمج. |
+| `codex/X-MOOD PLATFORM-store-entitlement-hardening` | 2 | 2 | اختبارات تكامل فقط؛ يلزم فحص fixtures وتوقعات الاستحقاقات مقابل السياسة الحالية. |
+| `codex/X-MOOD PLATFORM-store-entitlement-hardening-v2` | 1 | 1 | نسخة متفرعة من اختبار المحفظة؛ لا تدمج فوق النسخ الأخرى قبل اختيار اختبار مرجعي واحد ودمج تغطيتها. |
+| `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure` | 4 | 3 | تغييرات اختبار وشاشات المتجر والملف الشخصي؛ تداخل مع #22 و#27. |
+| `codex/X-MOOD PLATFORM-phase1-phase2-hardening` | 1 | 1 | مصفوفة إغلاق مفيدة كوثيقة مراجعة، لكنها تسجل إخفاقات تكامل سابقة؛ لا تُعامل كدليل نجاح. |
+| `codex/X-MOOD PLATFORM-unified-release` | 4 | 4 | وحدة تحقق بيومتري ومكافأة 1,500 BetaCoins كل 30 يوماً؛ **لا تعتمد** لأن مبلغ/دورية المكافأة غير معتمدين في قرارات المالك، ولأن دورة التحقق المحلي ليست إثبات هوية حيوي خادمي. |
+| `codex/X-MOOD PLATFORM-audit-archive` | 14 | 6 | كود أرشفة + Terraform لمخزن GCS يتطلب قفل احتفاظ غير قابل للعكس؛ لا تفعيل أو تطبيق أو دمج بنية تحتية قبل موافقة مستقلة وسياسة احتفاظ معتمدة. |
+| `codex/X-MOOD PLATFORM-final-archive-v2` | 3 | لا تغييرات ملفات ظاهرة في compare | يبقى مرجعاً تاريخياً ولا يطبق منه شيء حتى تحديد محتوى commits الفريد. |
 | `codex/production-readiness-tests` | 0 | 0 | خلف فرع التجميع ولا يحمل تغييرات فريدة حالياً. |
 
 ### قرارات رفض/حماية مؤكدة من فحص المصدر
@@ -229,7 +229,7 @@ Commit: `efb80d130793ba2f3f5c5d6a58ced11f4fb08736`.
 - لم يُنشر scanner worker ولم يُربط ببيئة Firebase غير إنتاجية. لم تُختبر callback حية أو Storage generations في بيئة فعلية.
 - لم تُنفذ ميزات البحث والمفضلة والمستخدمة حديثاً، ولا ضوابط الحركة المخففة/إيقاف autoplay عند إخفاء الشاشة/حدود الذاكرة وإمكانية الوصول.
 - يلزم اعتماد سياسة دورة حياة أصول الملصقات وإزالة الحزم والأصول اليتيمة قبل تفعيل أي حذف آلي لها.
-- لا توجد بيئة محلية متصلة بالمستودع في جلسة التنفيذ: محاولة clone إلى `/tmp/mawda-unified` فشلت بسبب تعذر حل `github.com`. لذلك لم تُشغّل اختبارات Node/Functions أو scanner أو Flutter أو Emulator. لا توجد شهادة build أو test pass لهذه التغييرات.
+- لا توجد بيئة محلية متصلة بالمستودع في جلسة التنفيذ: محاولة clone إلى `/tmp/X-MOOD PLATFORM-unified` فشلت بسبب تعذر حل `github.com`. لذلك لم تُشغّل اختبارات Node/Functions أو scanner أو Flutter أو Emulator. لا توجد شهادة build أو test pass لهذه التغييرات.
 
 ### سياسة الحصص
 
@@ -330,7 +330,7 @@ Commits:
 
 ### Immutable branch evidence
 
-- Unified test branch: `codex/mawdda-unified-test-2026-11-18`.
+- Unified test branch: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
 - Branch HEAD verified from GitHub: `37e0b27dd2c676ac67e5d1e27dfb565cd831c722`.
 - Comparison against `main`: ahead 2807, behind 0; main base SHA remains `460a79a7dc2e16f4ad146af22aab58e152ad1e8c`.
 - No workflow runs were returned for this exact HEAD. No CI or remote Actions run was initiated in this checkpoint.
@@ -364,7 +364,7 @@ Commits:
 
 ### PR #26 — test-account system and coverage matrix
 
-Decision: **no cherry-pick required; the safe assets are already present on the unified branch, with later/evolved versions in several files.** Compared source branch `codex/mawdda-test-account-system` with the unified branch:
+Decision: **no cherry-pick required; the safe assets are already present on the unified branch, with later/evolved versions in several files.** Compared source branch `codex/X-MOOD PLATFORM-test-account-system` with the unified branch:
 
 - Both test-account specifications and the operator runbook are byte-identical to the source PR.
 - The unified branch already has `functions/scripts/seed-test-accounts.cjs`, the emulator-only persona catalogue, coverage matrix, static tests, and the seeded-persona integration test. The unified persona/matrix test fixtures differ from the PR's older versions and include later guest-session and call-journey coverage; do not overwrite them with the older PR versions.
@@ -400,7 +400,7 @@ Decision: **no whole-PR merge.** The current unified branch has evolved versions
 ## متابعة تنفيذية انتقائية — PR #22 و#24 و#25 — 2026-11-18
 
 ### لقطة المصدر
-- فرع التجميع: `codex/mawdda-unified-test-2026-11-18`.
+- فرع التجميع: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
 - HEAD قبل هذا التوثيق: `5587546f46151fb8f771bbb9b005164bbeebd0a3`.
 - أُعيد فحص metadata وملفات التغيير والـpatches الفعلية للطلبات #22 و#24 و#25، مع قراءة ملفات المصدر المقابلة من فرع التجميع.
 - الطلبات الثلاثة ما زالت مفتوحة وغير مدمجة؛ لم يتم تغيير حالتها أو دمج أي منها.
@@ -444,7 +444,7 @@ Decision: **no whole-PR merge.** The current unified branch has evolved versions
 
 - رأس فرع التجميع قبل هذا التوثيق: `beab3dd2f1d4b31e90232269bc8bb36181b68498`.
 - `main` بقي عند `460a79a7dc2e16f4ad146af22aab58e152ad1e8c`؛ لم يحدث دمج أو تحديث.
-- مختبر `productionhome2022-hash/mawdda-5000-simulation-lab` لم يُلمس؛ رأسه المقروء عند الفحص `c9a3a330c914e84a8e0a3bbb524028d79264cf30`.
+- مختبر `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` لم يُلمس؛ رأسه المقروء عند الفحص `c9a3a330c914e84a8e0a3bbb524028d79264cf30`.
 - PR #22 و#24 و#25 ما زالت مفتوحة وغير مدمجة، وقواعدها جميعاً فرع التجميع. لم يُنفذ merge أو CI بعيد.
 
 ### الإهداء والمحفظة

@@ -8,18 +8,18 @@ if (firebase.apps.length > 0 && firebase.messaging) {
     if (!supported) return;
     const messaging = firebase.messaging();
     messaging.onBackgroundMessage((payload) => {
-      const title = payload.notification?.title || 'إشعار جديد من مودة';
+      const title = payload.notification?.title || 'إشعار جديد من X-MOOD PLATFORM';
       const options = {
-        body: payload.notification?.body || 'لديك تحديث جديد. افتح مودة لمتابعته.',
-        icon: '/icons/mawdda-192.svg',
+        body: payload.notification?.body || 'لديك تحديث جديد. افتح X-MOOD PLATFORM لمتابعته.',
+        icon: '/icons/X-MOOD PLATFORM-192.svg',
         data: payload.data || {},
-        tag: payload.data?.messageId || payload.data?.roomId || 'mawda-notification',
+        tag: payload.data?.messageId || payload.data?.roomId || 'X-MOOD PLATFORM-notification',
         renotify: false,
       };
       self.registration.showNotification(title, options);
     });
   }).catch((error) => {
-    console.warn('Mawda background messaging is unavailable', error);
+    console.warn('X-MOOD PLATFORM background messaging is unavailable', error);
   });
 }
 

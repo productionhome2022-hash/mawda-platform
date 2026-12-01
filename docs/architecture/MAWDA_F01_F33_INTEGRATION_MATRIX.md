@@ -1,8 +1,8 @@
-# Mawda Platform 2026 — F01–F33 Integration & Acceptance Matrix
+# X-MOOD PLATFORM 2026 — F01–F33 Integration & Acceptance Matrix
 
 - **Updated (UTC):** 2026-11-30T08:17:43Z
-- **Repository:** `productionhome2022-hash/mawda-platform`
-- **Branch:** `codex/mawda-full-platform-implementation`
+- **Repository:** `productionhome2022-hash/x-mood-platform`
+- **Branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 - **Phase 02 / P02-A / Pilot Readiness Status:** **OPEN (NOT CLOSED / NOT PILOT-READY)**
 
 | ID | Feature | Source | Service | DB / Storage | Permissions | Client UI | Tests | Status |
@@ -46,7 +46,7 @@
 
 Latest exact tested revision: `8a635e8ded012362a24aee6322938651b92f3072`.
 
-- Validate Mawda run `46424310283`: success — Functions compile/unit, server evidence/authorization/biometric integration, Flutter analysis/tests/web build, comprehensive backend emulator integration, and isolated ClamAV scanner tests/image build.
+- Validate X-MOOD PLATFORM run `46424310283`: success — Functions compile/unit, server evidence/authorization/biometric integration, Flutter analysis/tests/web build, comprehensive backend emulator integration, and isolated ClamAV scanner tests/image build.
 - Economic phase verification run `46424310361`: success.
 - Canonical push analysis run `46424311110`: both analysis jobs succeeded.
 - Dependency Security Audit run `46424310296`: **failure** — 0 critical, 5 high, 21 moderate, 0 low.

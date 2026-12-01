@@ -1,6 +1,6 @@
-Branch: codex/mawdda-biometric-proof-gate-2026-11-20
+Branch: codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20
 Branch SHA: 73b53918e2de76d97d9f9cf7dff1706cc9d124b5
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -34,13 +34,13 @@ M	functions/test/member-social-links.test.js
 
 --- Whitespace / patch validation ---
 docs/phase1/BIOMETRIC_PROOF_GATE_SCHEMA_2026-11-20.md:7: trailing whitespace.
-+Branch: `codex/mawdda-biometric-proof-gate-2026-11-20`  
++Branch: `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20`  
 docs/phase1/BIOMETRIC_PROOF_GATE_SCHEMA_2026-11-20.md:8: trailing whitespace.
-+Base: `codex/mawdda-phase1-unified-2026-11-19`  
++Base: `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19`  
 DIFF_CHECK: WARN
 
 --- Source-only commits ---
-73b53918 (origin/codex/mawdda-biometric-proof-gate-2026-11-20) docs: clarify initial biometric PR commit reference
+73b53918 (origin/codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20) docs: clarify initial biometric PR commit reference
 bf8bcfed docs: record Media Saver and call entitlement port blockers
 c08b0cc0 docs: record P0 biometric, role, media and call lifecycle audit
 fb1a54fd docs: define fail-closed biometric proof gate contract

@@ -1,7 +1,7 @@
 # Semantic review batch 016 — group-call settlement blockers and bounded lock cleanup, candidates 193–204
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Full Platform HEAD inspected: d8e3e38d35ee550194a07e6cbd56fb1352d6defc
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates at zero-based indexes 192–203 (candidate numbers 193–204).

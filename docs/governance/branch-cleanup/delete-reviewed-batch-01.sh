@@ -4,8 +4,8 @@
 # against each reviewed SHA. It never targets main, Recovery, or archive refs.
 set -Eeuo pipefail
 
-REPO="productionhome2022-hash/mawda-platform"
-RECOVERY="codex/mawda-recovery-integration-2026-11-21"
+REPO="productionhome2022-hash/x-mood-platform"
+RECOVERY="codex/X-MOOD PLATFORM-recovery-integration-2026-11-21"
 MIN_RECOVERY_SHA="1f48e408db346b1b2ced9d3df527094d634705e3"
 EXPECTED_MAIN_SHA="a2dfa7e75352eeb6b8d5029a8e5838fb271b924f"
 REPORT="docs/governance/branch-cleanup/BRANCH_DELETION_BATCH_01_2026-11-23.md"
@@ -15,19 +15,19 @@ codex/biometric-final-owner-policy-2026-11-20|08ffcf8d9435cdc1b295aba35ff6b3bc7e
 codex/biometric-final-policy-drift-closure-2026-11-20|0089c556a7e241454cfbfb3223fff500cc8763bb
 codex/biometric-manual-review-gate-2026-11-20|a82a0614f7526bfb56c6bcc93764a5b907406e95
 codex/biometric-video-duration-validation-2026-11-20|be9b8109c8ae4b62a0b17e9b70a851307a3294f6
-codex/mawdda-audit-archive-full|5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47
-codex/mawdda-deep-audit-profile-store|4ed7394235ea531e4b4abbb24431731da15eaf47
-codex/mawdda-mfa-signin|607647ec0325eaf56bd58a4c2283aedaa47e7e68
-codex/mawdda-native-platform-scaffold|d556a9990ffe4472fe86ab48acc696adc9c109f6
-codex/mawdda-phase1-unified-2026-11-19|e12897ad7dc5f383501d997117fb1211c67632e7
-codex/mawdda-pr3-port|6e11d5a631d61f9e92b37fd64c827f37ec8e9c11
-codex/mawdda-premium-features|f3884061a5d7be3836adc6d6b94de10e534625ab
-codex/mawdda-safety-ui|1e4c6aa97a679d0eaa88708571341e79e9e06c68
+codex/X-MOOD PLATFORM-audit-archive-full|5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47
+codex/X-MOOD PLATFORM-deep-audit-profile-store|4ed7394235ea531e4b4abbb24431731da15eaf47
+codex/X-MOOD PLATFORM-mfa-signin|607647ec0325eaf56bd58a4c2283aedaa47e7e68
+codex/X-MOOD PLATFORM-native-platform-scaffold|d556a9990ffe4472fe86ab48acc696adc9c109f6
+codex/X-MOOD PLATFORM-phase1-unified-2026-11-19|e12897ad7dc5f383501d997117fb1211c67632e7
+codex/X-MOOD PLATFORM-pr3-port|6e11d5a631d61f9e92b37fd64c827f37ec8e9c11
+codex/X-MOOD PLATFORM-premium-features|f3884061a5d7be3836adc6d6b94de10e534625ab
+codex/X-MOOD PLATFORM-safety-ui|1e4c6aa97a679d0eaa88708571341e79e9e06c68
 codex/phase1-advertising-callable-auth-2026-11-20|d857497c50eca8d7dcf105e938c8060402ae85e3
 codex/phase1-integration-batch-01-inventory-2026-11-19|2fff6276055de44bc488cc123cec16491421a8e6
 codex/production-readiness-tests|424599a34acc9ec33b4e759ba166dc6d0a9df04d
-codex/mawdda-unified-final-v2|e249c664f9a48dd8a198e274b38033a7cbba0a3d
-codex/mawdda-unified-final-v3|ab5e37e6d7f437a491e85883b91e8bcde76d438e
+codex/X-MOOD PLATFORM-unified-final-v2|e249c664f9a48dd8a198e274b38033a7cbba0a3d
+codex/X-MOOD PLATFORM-unified-final-v3|ab5e37e6d7f437a491e85883b91e8bcde76d438e
 EOF
 )
 
@@ -39,7 +39,7 @@ die() {
   exit 1
 }
 
-ROOT="$(git rev-parse --show-toplevel 2>/dev/null)" || die "Run this script from inside the local mawda-platform Git repository."
+ROOT="$(git rev-parse --show-toplevel 2>/dev/null)" || die "Run this script from inside the local x-mood-platform Git repository."
 cd "$ROOT"
 ORIGIN="$(git remote get-url origin 2>/dev/null || true)"
 [[ "$ORIGIN" == *"$REPO"* ]] || die "origin is not $REPO (found: $ORIGIN)"

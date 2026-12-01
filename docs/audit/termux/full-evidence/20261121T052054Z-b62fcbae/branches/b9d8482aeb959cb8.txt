@@ -1,4 +1,4 @@
-BRANCH: codex/mawdda-group-call-capacity-2026-11-20-r2
+BRANCH: codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2
 SHA: c0a14ef27b3c0442c969f872243214e637cdc188
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 

@@ -4,7 +4,7 @@ const { initializeApp, deleteApp } = require("firebase-admin/app");
 const { getFirestore, Timestamp } = require("firebase-admin/firestore");
 const { getStorage } = require("firebase-admin/storage");
 
-const projectId = process.env.GCLOUD_PROJECT || "demo-mawda-retention";
+const projectId = process.env.GCLOUD_PROJECT || "demo-X-MOOD PLATFORM-retention";
 const rawStorageEmulatorHost = process.env.FIREBASE_STORAGE_EMULATOR_HOST ?? "127.0.0.1:9199";
 process.env.STORAGE_EMULATOR_HOST = `http://${rawStorageEmulatorHost.replace("https://", "").replace("http://", "")}`;
 const app = initializeApp({

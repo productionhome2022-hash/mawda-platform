@@ -1,9 +1,9 @@
-# السياسة الإدارية والهندسية الملزمة: فرع تطوير موحد واحد — MAWADDA 2026
+# السياسة الإدارية والهندسية الملزمة: فرع تطوير موحد واحد — X-MOOD PLATFORM 2026
 
 **المعرّف:** GOV-DEV-001  
 **الحالة:** معتمد بتوجيه صريح من مالك المنصة في 20 نوفمبر 2026  
 **النطاق:** جميع أعمال البرمجة، والتطوير، والتكامل، والبناء، والاختبار، والتوثيق، ومراجعة الجاهزية في المستودع الرئيسي.  
-**الفرع المرجعي الوحيد:** `codex/mawda-full-platform-implementation`  
+**الفرع المرجعي الوحيد:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 **فرع الإنتاج المحمي:** `main`
 
 > هذه السياسة إلزامية للمالك والوكيل البرمجي وكل مساهم أو أداة آلية تعمل على المستودع. وهي تعديل إداري وهندسي ملزم للميثاق الموحد، وتُقرأ معه ومع الدستور وسجل القرارات.
@@ -12,7 +12,7 @@
 
 يعتمد المشروع **فرع تطوير متكامل موحد واحد فقط**. الفرع الوحيد المعتمد مرجعاً للتطوير والدمج الداخلي والنقل والبناء والاختبارات هو:
 
-`codex/mawda-full-platform-implementation`
+`codex/X-MOOD PLATFORM-full-platform-implementation`
 
 يُمنع إنشاء أو اعتماد فروع تطوير موازية للميزات أو المراحل أو الإصلاحات أو الاختبارات أو التخصصات. لا تنشأ فروع جديدة لمجرد تقسيم العمل أو تسهيل إدارة المهام. يجب أن تبقى أعمال المنصة وتبعياتها وتكاملاتها في خط تطوير واحد متصل.
 
@@ -20,7 +20,7 @@
 
 ## 2. ترتيب الفروع والسلطة
 
-1. **فرع التطوير الوحيد:** `codex/mawda-full-platform-implementation`. كل تغيير جديد يبدأ وينتهي عليه.
+1. **فرع التطوير الوحيد:** `codex/X-MOOD PLATFORM-full-platform-implementation`. كل تغيير جديد يبدأ وينتهي عليه.
 2. **فرع الإنتاج:** `main`. مستقل ومحمي، ولا يُستخدم للتطوير اليومي أو التجارب أو البناء التطويري.
 3. لا يوجد فرع تطوير رسمي ثانٍ أو فرع تكامل مرحلي بديل.
 4. مختبر محاكاة 5000 شخصية مستودع منفصل وفق حدوده المعتمدة، وليس فرعاً أو بديلاً عن مستودع المنصة الرئيسي.
@@ -84,24 +84,24 @@
 
 ## 8. إجراء منع التكرار والمساءلة
 
-قبل أي عملية GitHub مستقبلية، يجب على الوكيل البرمجي التحقق من اسم الفرع الحالي. إذا لم يكن `codex/mawda-full-platform-implementation`، فلا يبدأ تغييراً تطويرياً عليه؛ يعود إلى الفرع الموحد وينفذ العمل هناك بعد التحقق من HEAD. إذا تعذر ذلك تقنياً، يتوقف ويشرح العائق بدلاً من إنشاء فرع بديل.
+قبل أي عملية GitHub مستقبلية، يجب على الوكيل البرمجي التحقق من اسم الفرع الحالي. إذا لم يكن `codex/X-MOOD PLATFORM-full-platform-implementation`، فلا يبدأ تغييراً تطويرياً عليه؛ يعود إلى الفرع الموحد وينفذ العمل هناك بعد التحقق من HEAD. إذا تعذر ذلك تقنياً، يتوقف ويشرح العائق بدلاً من إنشاء فرع بديل.
 
 أي طلب يتطلب مراجعة مصدر مستقل لا يبرر إنشاء فرع تطوير. تتم المراجعة قراءةً ومقارنةً، ثم النقل الانتقائي مباشرة إلى المرجع الوحيد.
 
 ## 9. سجل التطبيق الأول — 20 نوفمبر 2026
 
-- تمت مقارنة `codex/mawda-full-platform-implementation` مع `codex/mawdda-phase1-unified-2026-11-19`.
+- تمت مقارنة `codex/X-MOOD PLATFORM-full-platform-implementation` مع `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19`.
 - كان فرع المرحلة متقدماً بـ118 commit، ومتأخراً بصفر commits.
 - تم تحديث الفرع الموحد تحديثاً غير إجباري إلى SHA `e12897ad7dc5f383501d997117fb1211c67632e7`.
 - أُعيدت المقارنة وأصبحت النتيجة متطابقة: 0 ahead / 0 behind.
 - أُغلق PR #47 بوصفه سطح دمج مكرراً بعد وصول كامل تاريخه إلى الفرع الموحد.
-- نجحت على SHA الموحد عمليات Validate Mawda وMawdda domain regression؛ وظائف Flutter analysis/tests/web build وClamAV scanner tests/image build وCloud Functions compile/unit tests وRetention/room reservation emulator regression وFlutter UI/widget tests جميعها أظهرت success.
+- نجحت على SHA الموحد عمليات Validate X-MOOD PLATFORM وMawdda domain regression؛ وظائف Flutter analysis/tests/web build وClamAV scanner tests/image build وCloud Functions compile/unit tests وRetention/room reservation emulator regression وFlutter UI/widget tests جميعها أظهرت success.
 - هذا يثبت توحيد ذلك الفرع المحدد واجتياز هذه الوظائف فقط؛ ولا يثبت مصالحة كل الفروع الأخرى أو قبول المشروع كاملاً.
 - لم يحدث دمج إلى `main` أو نشر أو تعديل Firebase الإنتاجي أو تفعيل فوترة.
 
 ## 10. قاعدة الاستمرار
 
-من تاريخ اعتماد هذه السياسة، كل تطوير أو نقل أو بناء أو اختبار جديد للمستودع الرئيسي يتم على `codex/mawda-full-platform-implementation` وحده. لا يُنشأ فرع تطوير جديد مرة أخرى. وتبقى هذه السياسة سارية حتى يعدلها المالك صراحةً.
+من تاريخ اعتماد هذه السياسة، كل تطوير أو نقل أو بناء أو اختبار جديد للمستودع الرئيسي يتم على `codex/X-MOOD PLATFORM-full-platform-implementation` وحده. لا يُنشأ فرع تطوير جديد مرة أخرى. وتبقى هذه السياسة سارية حتى يعدلها المالك صراحةً.
 
 
 ## 11. قاعدة الفحص والتدقيق والاختبار العميق الإلزامي — GOV-QA-001
@@ -146,10 +146,10 @@
 
 ### 12.1 لقطة الجرد والمقارنة
 
-- أعاد GitHub عدد **82 ref/فرعاً** في المستودع عند بدء هذه الجولة. بعد استثناء فرع التطوير المرجعي و`main` وفروع `archive/*`، جرت مقارنة **78 فرعاً مرشحاً** مع `codex/mawda-full-platform-implementation`.
+- أعاد GitHub عدد **82 ref/فرعاً** في المستودع عند بدء هذه الجولة. بعد استثناء فرع التطوير المرجعي و`main` وفروع `archive/*`، جرت مقارنة **78 فرعاً مرشحاً** مع `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - أظهرت المقارنة **61 فرعاً متشعب التاريخ** (ahead/behind)، و**17 فرعاً متأخراً فقط دون commits أمام المرجع**. أعداد commits هي بيانات ancestry وليست دليلاً على أن كل تغيير في الفرع فريد أو صالح أو غير موجود بصياغة أخرى في المرجع.
-- الفروع المتأخرة فقط، والتي لا تحمل commits جديدة فوق تاريخ المرجع، هي: `codex/biometric-final-owner-policy`, `codex/biometric-final-policy-drift`, `codex/biometric-manual-review-gate`, `codex/video-duration-enforcement`, `codex/mawdda-audit-archive-full`, `codex/mawdda-deep-audit-profile-store`, `codex/mawdda-mfa-signin`, `codex/mawdda-native-platform-scaffold`, `codex/mawdda-phase1-unified-2026-11-19`, `codex/mawdda-pr3-port`, `codex/mawdda-premium-features`, `codex/mawdda-safety-ui`, `codex/mawdda-unified-final-v2`, `codex/mawdda-unified-final-v3`, `codex/phase1-auth-privacy-audit`, `codex/phase1-integration-batch-01-inventory-2026-11-19`, `codex/production-readiness-tests`.
-- الفروع المتشعبة التي ما زالت تحتاج مصالحة ملفية/دلالية، لا دمجاً شاملاً، هي: `codex/biometric-server-lifecycle`, `codex/canonical-role-terminology-owner-confirmation-2026-11-19`, `codex/economic-phase1-closeout-2026-11-18`, `codex/economic-phase-completion-2026-11-18`, `codex/economic-phase-controlled-integration-2026-11-19`, `codex/economy-official-port-2026-11-18`, `codex/economy-recovery-2026-11-18`, `codex/featured-ads-secure-lifecycle-20261118`, `codex/featured-ads-serving-foundation`, `codex/governance-biometric-integration-2026-11-19`, `codex/mawda-phase2-hardening`, `codex/mawda-unified-constitution-vision-2026-11-19`, `codex/mawdda-audit-archive`, `codex/mawdda-biometric-owner-review-policy-2026-11-20`, `codex/mawdda-biometric-proof-gate-2026-11-20`, `codex/mawdda-deep-governance-audit-2026-11-19`, `codex/mawdda-economy-selective-port-2026-11-19`, `codex/mawdda-final-archive-v2`, `codex/mawdda-group-call-billing-r2`, `codex/mawdda-group-call-billing`, `codex/mawdda-independent-verification-cycles-2026-11-20`, `codex/mawdda-dev`, `codex/mawdda-member-inbox`, `codex/mawdda-member-inbox-rebased`, `codex/mawdda-phase1-phase2-hardening`, `codex/mawdda-premium-effects`, `codex/mawdda-retention-approval-ci-repair-2026-11-19`, `codex/mawdda-role-callable-auth-audit`, `codex/mawdda-role-capacity-after-retention-2026-11-19`, `codex/mawdda-role-capacity-consolidation-2026-11-19`, `codex/mawdda-role-capacity-final-2026-11-19`, `codex/mawdda-room-audio-duration-enforcement`, `codex/mawdda-room-events`, `codex/mawdda-step1-role-reconcile-2026-11-19`, `codex/mawdda-store-entitlement-coverage`, `codex/mawdda-store-entitlement-hardening`, `codex/mawdda-store-entitlement-hardening-v2`, `codex/mawdda-store-wallet-entitlement-closure`, `codex/mawdda-super-owner-biometric-state-machine`, `codex/mawdda-test-account-system`, `codex/mawdda-unified-final`, `codex/mawdda-unified-release`, `codex/mawdda-unified-test-2026-11-18`, `codex/phase1-branch-governance-audit-2026-11-20`, `codex/phase1-ci-coverage-role-store-2026-11-20`, `codex/phase1-ci-evidence-2026-11-20`, `codex/phase1-direct-call-transaction-revalidation-2026-11-20`, `codex/phase1-featured-ad-geography-2026-11-20`, `codex/phase1-group-call-remainder-to-initiator-2026-11-20`, `codex/phase1-media-direct-delivery-denials-2026-11-20`, `codex/phase1-media-hold-delete-race-2026-11-20`, `codex/phase1-media-scanner-duplicate-replay-2026-11-20`, `codex/phase1-media-scanner-verdict-tests-2026-11-20`, `codex/phase1-rented-room-call-gate-2026-11-20`, `codex/phase1-scanner-error-callback-test-2026-11-20`, `codex/phase1-specialist-callable-auth-2026-11-20`, `codex/phase1-specialized-callable-auth-inventory-2026-11-20`, `codex/phase1-store-gift-concurrent-replay-2026-11-20`, `codex/phase1-store-gift-permanent-entitlement-2026-11-20`, `codex/phase1-store-gift-catalog-regression-2026-11-20`, `codex/structural-governance-biometric-roles-2026-11-19`.
+- الفروع المتأخرة فقط، والتي لا تحمل commits جديدة فوق تاريخ المرجع، هي: `codex/biometric-final-owner-policy`, `codex/biometric-final-policy-drift`, `codex/biometric-manual-review-gate`, `codex/video-duration-enforcement`, `codex/X-MOOD PLATFORM-audit-archive-full`, `codex/X-MOOD PLATFORM-deep-audit-profile-store`, `codex/X-MOOD PLATFORM-mfa-signin`, `codex/X-MOOD PLATFORM-native-platform-scaffold`, `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19`, `codex/X-MOOD PLATFORM-pr3-port`, `codex/X-MOOD PLATFORM-premium-features`, `codex/X-MOOD PLATFORM-safety-ui`, `codex/X-MOOD PLATFORM-unified-final-v2`, `codex/X-MOOD PLATFORM-unified-final-v3`, `codex/phase1-auth-privacy-audit`, `codex/phase1-integration-batch-01-inventory-2026-11-19`, `codex/production-readiness-tests`.
+- الفروع المتشعبة التي ما زالت تحتاج مصالحة ملفية/دلالية، لا دمجاً شاملاً، هي: `codex/biometric-server-lifecycle`, `codex/canonical-role-terminology-owner-confirmation-2026-11-19`, `codex/economic-phase1-closeout-2026-11-18`, `codex/economic-phase-completion-2026-11-18`, `codex/economic-phase-controlled-integration-2026-11-19`, `codex/economy-official-port-2026-11-18`, `codex/economy-recovery-2026-11-18`, `codex/featured-ads-secure-lifecycle-20261118`, `codex/featured-ads-serving-foundation`, `codex/governance-biometric-integration-2026-11-19`, `codex/X-MOOD PLATFORM-phase2-hardening`, `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`, `codex/X-MOOD PLATFORM-audit-archive`, `codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20`, `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20`, `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`, `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19`, `codex/X-MOOD PLATFORM-final-archive-v2`, `codex/X-MOOD PLATFORM-group-call-billing-r2`, `codex/X-MOOD PLATFORM-group-call-billing`, `codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20`, `codex/X-MOOD PLATFORM-dev`, `codex/X-MOOD PLATFORM-member-inbox`, `codex/X-MOOD PLATFORM-member-inbox-rebased`, `codex/X-MOOD PLATFORM-phase1-phase2-hardening`, `codex/X-MOOD PLATFORM-premium-effects`, `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19`, `codex/X-MOOD PLATFORM-role-callable-auth-audit`, `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19`, `codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19`, `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19`, `codex/X-MOOD PLATFORM-room-audio-duration-enforcement`, `codex/X-MOOD PLATFORM-room-events`, `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19`, `codex/X-MOOD PLATFORM-store-entitlement-coverage`, `codex/X-MOOD PLATFORM-store-entitlement-hardening`, `codex/X-MOOD PLATFORM-store-entitlement-hardening-v2`, `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure`, `codex/X-MOOD PLATFORM-super-owner-biometric-state-machine`, `codex/X-MOOD PLATFORM-test-account-system`, `codex/X-MOOD PLATFORM-unified-final`, `codex/X-MOOD PLATFORM-unified-release`, `codex/X-MOOD PLATFORM-unified-test-2026-11-18`, `codex/phase1-branch-governance-audit-2026-11-20`, `codex/phase1-ci-coverage-role-store-2026-11-20`, `codex/phase1-ci-evidence-2026-11-20`, `codex/phase1-direct-call-transaction-revalidation-2026-11-20`, `codex/phase1-featured-ad-geography-2026-11-20`, `codex/phase1-group-call-remainder-to-initiator-2026-11-20`, `codex/phase1-media-direct-delivery-denials-2026-11-20`, `codex/phase1-media-hold-delete-race-2026-11-20`, `codex/phase1-media-scanner-duplicate-replay-2026-11-20`, `codex/phase1-media-scanner-verdict-tests-2026-11-20`, `codex/phase1-rented-room-call-gate-2026-11-20`, `codex/phase1-scanner-error-callback-test-2026-11-20`, `codex/phase1-specialist-callable-auth-2026-11-20`, `codex/phase1-specialized-callable-auth-inventory-2026-11-20`, `codex/phase1-store-gift-concurrent-replay-2026-11-20`, `codex/phase1-store-gift-permanent-entitlement-2026-11-20`, `codex/phase1-store-gift-catalog-regression-2026-11-20`, `codex/structural-governance-biometric-roles-2026-11-19`.
 
 ### 12.2 تغييرات ثبت وجودها بالفعل في المرجع
 
@@ -172,11 +172,11 @@
 
 ### 12.4 الموانع التي تمنع الدمج الشامل حالياً
 
-1. **البيومتري:** PR #85 على SHA `f79f146e96b9a4ae1210a1fcc37a861ebebcd294` فشل في `Mawdda domain regression` رقم `44789805357` وفي `Validate Mawda` رقم `44789805359`. فشل اختبار ماسح الوسائط عند `functions/test/media-scanner.test.js:175` لأن callback أعاد نتيجة clean لإعلان بينما كان الاختبار يتوقع رفضاً؛ وفشل اختبار تكامل البيومتري بحالات `DEADLINE_EXCEEDED`. نجاح Flutter وClamAV image لا يعالج فشل الخادم والبيومتري. كما أن واجهات العضو والمالك لم تكتمل.
+1. **البيومتري:** PR #85 على SHA `f79f146e96b9a4ae1210a1fcc37a861ebebcd294` فشل في `X-MOOD PLATFORM domain regression` رقم `44789805357` وفي `Validate X-MOOD PLATFORM` رقم `44789805359`. فشل اختبار ماسح الوسائط عند `functions/test/media-scanner.test.js:175` لأن callback أعاد نتيجة clean لإعلان بينما كان الاختبار يتوقع رفضاً؛ وفشل اختبار تكامل البيومتري بحالات `DEADLINE_EXCEEDED`. نجاح Flutter وClamAV image لا يعالج فشل الخادم والبيومتري. كما أن واجهات العضو والمالك لم تكتمل.
 2. **حُسم تعارض سياسة البيومتري بقرار المالك المباشر 2026-11-20 (BIO-002):** تكفي مراجعة Super Owner الشخصية للأدلة وقراره الصريح وحدهما؛ لا يُشترط إثبات جهاز تشفيري أو Play Integrity أو App Attest أو provider attestation أو تصنيف آلي. بعد القبول تُمنح 1,500 BetaCoins عبر دفتر الاقتصاد المركزي مرة واحدة للدورة المؤهلة. تبقى بوابات التفويض الخادمي وخصوصية الأدلة والتدقيق والمعاملة الذرية وidempotency والتجديد والحذف والاختبارات شروط تنفيذ وأمان، وليست شروط إثبات تشفيري. يجب اعتبار أي فرع يفرض الإثبات التشفيري مخالفاً للقرار وعدم نقله كما هو.
 3. **المكالمات الجماعية المدفوعة:** PR #31 ومصادره تضيف سياسة تسعير وتسوية جديدة، لكن لا يوجد اعتماد تفصيلي للأسعار/المدد/موافقة كل مشارك ولا تشغيل CI على HEAD المصدر. تظل الميزة معطلة ولا تُدمج كتفعيل تجاري.
 4. **الاقتصاد:** مصدر EUR-only أقدم من نموذج العملات المتعددة الحالي. لا تُستبدل النسخة الحالية بتغييرات أقدم. فروع الاقتصاد الكبيرة تتضمن تعديلات متداخلة على المحفظة والمتجر والإعلانات والتسوية ويجب مراجعتها كحزم مترابطة.
-5. **الإعلانات والملصقات وإدارة سعة الوسائط:** فرع `codex/mawdda-unified-test-2026-11-18` يختلف بـ311 commit أماماً و359 خلفاً، ويعرض ملفات وواجهات جديدة للملصقات وإدارة سعة الوسائط ولوحة الإعلانات. لم يُثبت بعد اعتماد هذه الميزات أو تكاملها مع دورة الأسعار والاستحقاق والصلاحيات والواجهات والاختبارات الحالية؛ تبقى مصدراً للمراجعة لا تُدمج عميانياً.
+5. **الإعلانات والملصقات وإدارة سعة الوسائط:** فرع `codex/X-MOOD PLATFORM-unified-test-2026-11-18` يختلف بـ311 commit أماماً و359 خلفاً، ويعرض ملفات وواجهات جديدة للملصقات وإدارة سعة الوسائط ولوحة الإعلانات. لم يُثبت بعد اعتماد هذه الميزات أو تكاملها مع دورة الأسعار والاستحقاق والصلاحيات والواجهات والاختبارات الحالية؛ تبقى مصدراً للمراجعة لا تُدمج عميانياً.
 6. **البيانات والقواعد:** أي اختلاف في `functions/src/index.ts` أو `firestore.rules` أو `storage.rules` أو `firestore.indexes.json` أو ملفات الوسائط يتطلب مراجعة كل caller والـschema والـrules والاختبارات قبل النقل. لا يكفي أن يكون الملف أحدث تاريخاً أو أطول حجماً.
 7. **مختبر 5000 شخصية:** يظل في مستودعه المنفصل؛ لا تُنقل أدوات الحمل الكاملة أو هويات المختبر إلى تطبيق الإنتاج.
 
@@ -184,8 +184,8 @@
 
 على SHA الحالي عند تسجيل هذه الجولة `3d4c3d7d0c2a239fa9fab47e8aadee26f349f154` نجح:
 
-- Validate Mawda: run `44795349191` — جميع الوظائف الثلاث: Flutter analysis/tests/Web build، ClamAV scanner/image/EICAR، Cloud Functions compile/unit/emulator suites.
-- Mawdda domain regression: run `44795349255` — Flutter UI/widget tests وRetention/room reservation emulator regression.
+- Validate X-MOOD PLATFORM: run `44795349191` — جميع الوظائف الثلاث: Flutter analysis/tests/Web build، ClamAV scanner/image/EICAR، Cloud Functions compile/unit/emulator suites.
+- X-MOOD PLATFORM domain regression: run `44795349255` — Flutter UI/widget tests وRetention/room reservation emulator regression.
 
 هذه النتائج تثبت نجاح الاختبارات على هذا الـSHA فقط؛ لا تثبت اكتمال كل الميزات أو مصالحة جميع الفروع أو قبول الأجهزة الحقيقية أو جاهزية الإصدار.
 
@@ -214,7 +214,7 @@
 
 ## OPS-001 — قاعدة الاستجابة والتنفيذ السريع المنضبط (اعتماد المالك 2026-11-21)
 
-**قرار معتمد وملزم لجميع أعمال Mawdda التقنية والتنفيذية، ويُطبق في جميع المحادثات ومراحل التطوير والبناء والاختبار والتوثيق:**
+**قرار معتمد وملزم لجميع أعمال X-MOOD PLATFORM التقنية والتنفيذية، ويُطبق في جميع المحادثات ومراحل التطوير والبناء والاختبار والتوثيق:**
 
 1. **الاستجابة المباشرة:** تكون الإجابة الأولى مباشرة ومحددة، مع توضيح ما هو معلوم وما لم يثبت بعد. لا تؤخر الإجابة بسبب فحوصات إضافية إذا أمكن تقديم جزء صحيح ومفيد فوراً.
 2. **تقليل زمن الانتظار:** تجنب المقدمات الطويلة، والاستدعاءات المتكررة، وإعادة الفحوصات الناجحة بلا داعٍ. اجمع عمليات القراءة والفحص المستقلة في دفعات متوازية عندما يكون ذلك آمناً، ثم اعرض النتيجة بوضوح.
@@ -226,7 +226,7 @@
 8. **الإغلاق بالأدلة:** لا تُغلق أي مهمة قبل توثيق النتيجة، والاختبارات، والقيود، والموانع، والخطوة التالية. نجاح CI لا يساوي قبولاً على جهاز حقيقي ولا يجيز النشر.
 9. **حدود الصلاحيات:** لا يغير هذا القرار ضوابط المالك السيادية؛ لا دمج إلى main ولا نشر ولا تعديل Firebase الإنتاجي ولا تفعيل فوترة أو خدمات مدفوعة ولا حذف موارد إنتاجية دون موافقة صريحة مستقلة.
 
-**قاعدة تواصل ملزمة:** إجابة موجزة أولاً، ثم الأدلة والشرح اللازم. لا تكرر الأسئلة التي سبق حسمها، ولا تجعل المالك يعيد شرح القرار المعتمد. يسري هذا القرار على جميع المحادثات المتخصصة وأعمال Mawdda اللاحقة.
+**قاعدة تواصل ملزمة:** إجابة موجزة أولاً، ثم الأدلة والشرح اللازم. لا تكرر الأسئلة التي سبق حسمها، ولا تجعل المالك يعيد شرح القرار المعتمد. يسري هذا القرار على جميع المحادثات المتخصصة وأعمال X-MOOD PLATFORM اللاحقة.
 
 
 ## GOV-SIM-5000-001 — precedence clarification (21 November 2026)

@@ -8,4 +8,4 @@
 ## 2. exit code 124 / SIGTERM During 5,000-Persona Execution
 - **Symptom:** Emulator step terminated before completing all 5,000-persona stages in prior runs (`46048630996`, `46050254882`, `46053231523`).
 - **Root Cause:** Repeated batch loops (`inBatches`) across 5,000 personas exceeded previous timeout windows.
-- **Resolution:** Increased batch sizes in `test/persona-load.integration.test.js` and increased emulator execution timeout to `1500s` in `.github/workflows/mawda-5000-emulator-integration.yml`, succeeding in run `#46055971553`.
+- **Resolution:** Increased batch sizes in `test/persona-load.integration.test.js` and increased emulator execution timeout to `1500s` in `.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml`, succeeding in run `#46055971553`.

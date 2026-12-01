@@ -1,6 +1,6 @@
 # Semantic review batch 027 — group-call duration and advertiser payment policy
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 253–264 (12 commits).
 Inspected Full Platform evidence: .github/workflows/economic-phase-verification.yml de1462d28e6b11f97f4446f3959988cb72d6aa38; call-usage-policy.ts 787bdbc29e82467a3357a5972f304d0c36c28f4e; call-usage-policy.test.js ec24ac4e362d5562ba26ff762bb2bfa02d4c2344; economy_pricing_screen.dart 36ecb7b18e98937169a45eee8563286c634355eb; featured-ad-finance.integration.test.js 5ff392e21ca8d0586e8d7efce63e27430e4d6dbf; index.ts e93b9247cc6c5a21c7bd4a3419b9f87b735011a4.

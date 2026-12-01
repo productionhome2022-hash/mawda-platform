@@ -1,10 +1,10 @@
-# الوثيقة الحاكمة الموحدة: سياسة المصدر الوحيد للحقيقة وتوحيد المستودعات وجاهزية الدمج — Mawdda Platform 2026
+# الوثيقة الحاكمة الموحدة: سياسة المصدر الوحيد للحقيقة وتوحيد المستودعات وجاهزية الدمج — X-MOOD PLATFORM 2026
 
 - الحالة: الوثيقة الحاكمة الموحدة لتوجيهات المالك في نطاق توحيد المستودعات، تنظيم Full Platform، الاختبارات الداخلية، وجاهزية الدمج. موثقة على فرع التطوير؛ لا تجيز الدمج إلى `main` أو النشر أو أي تغيير إنتاجي.
 - تاريخ التوثيق: 2026-11-25
-- المستودع الأساسي: `productionhome2022-hash/mawda-platform`
-- فرع جسم المنصة الوحيد: `codex/mawda-full-platform-implementation`
-- مختبر المحاكاة المستقل: `productionhome2022-hash/mawdda-5000-simulation-lab`
+- المستودع الأساسي: `productionhome2022-hash/x-mood-platform`
+- فرع جسم المنصة الوحيد: `codex/X-MOOD PLATFORM-full-platform-implementation`
+- مختبر المحاكاة المستقل: `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab`
 
 ## 1. الغاية والنتيجة النهائية
 
@@ -14,11 +14,11 @@
 
 ## 2. الهيكل النهائي المستهدف
 
-يبقى ضمن منظومة Mawdda فقط:
+يبقى ضمن منظومة X-MOOD PLATFORM فقط:
 
-1. المستودع الأساسي `productionhome2022-hash/mawda-platform`، مع الاحتفاظ بفرعه الأساسي القديم `main` بوصفه خط الأساس التاريخي/الرئيسي المحمي.
-2. فرع التطوير الوحيد `codex/mawda-full-platform-implementation` داخل المستودع نفسه. هذا هو جسم المنصة الذي يجري عليه التطوير والبناء والاختبارات والتحضير للدمج.
-3. مستودع المحاكاة المستقل `productionhome2022-hash/mawdda-5000-simulation-lab`، بوصفه مختبراً منفصلاً فقط، وليس جسماً بديلاً أو مصدراً لكود المنتج.
+1. المستودع الأساسي `productionhome2022-hash/x-mood-platform`، مع الاحتفاظ بفرعه الأساسي القديم `main` بوصفه خط الأساس التاريخي/الرئيسي المحمي.
+2. فرع التطوير الوحيد `codex/X-MOOD PLATFORM-full-platform-implementation` داخل المستودع نفسه. هذا هو جسم المنصة الذي يجري عليه التطوير والبناء والاختبارات والتحضير للدمج.
+3. مستودع المحاكاة المستقل `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab`، بوصفه مختبراً منفصلاً فقط، وليس جسماً بديلاً أو مصدراً لكود المنتج.
 
 لا يُسمح ببقاء مستودعات أو فروع تطوير موازية أو مستودعات وثائق منفصلة بعد إتمام الجرد والمقارنة والاستيعاب والتوثيق. لا تُحذف أي مصادر قديمة قبل إغلاق جميع عناصرها وفق هذه السياسة.
 
@@ -140,7 +140,7 @@
 - أي تعديل لهذه السياسة يتطلب توجيهاً صريحاً من المالك وتحديث سجل القرارات والتتبع.
 
 ---
-**المرجعية التنفيذية:** هذه الوثيقة تُقرأ مع دستور Mawdda وسجل القرارات المعتمدة ووثيقة حدود المستودع والمختبر وخطة التنفيذ وقائمة قبول الإطلاق. عند وجود تعارض، يُوقف الإجراء المتأثر ويُحسم التعارض وفق أحدث قرار صريح للمالك قبل التنفيذ.
+**المرجعية التنفيذية:** هذه الوثيقة تُقرأ مع دستور X-MOOD PLATFORM وسجل القرارات المعتمدة ووثيقة حدود المستودع والمختبر وخطة التنفيذ وقائمة قبول الإطلاق. عند وجود تعارض، يُوقف الإجراء المتأثر ويُحسم التعارض وفق أحدث قرار صريح للمالك قبل التنفيذ.
 
 
 ## 12. التوجيهات والتوضيحات الملزمة الموحّدة من المالك
@@ -149,7 +149,7 @@
 
 ### 12.1 Full Platform هو المنصة نفسها
 
-- فرع `codex/mawda-full-platform-implementation` ليس مجرد فرع تجميع أو مكان مؤقت لحفظ الملفات؛ إنه جسم المنتج الفعلي الذي ستُبنى عليه المنصة وتطبيقاتها وتستمر عليه أعمال التطوير.
+- فرع `codex/X-MOOD PLATFORM-full-platform-implementation` ليس مجرد فرع تجميع أو مكان مؤقت لحفظ الملفات؛ إنه جسم المنتج الفعلي الذي ستُبنى عليه المنصة وتطبيقاتها وتستمر عليه أعمال التطوير.
 - يجب أن يحتوي هذا الفرع على كامل شجرة المنتج اللازمة للبناء والتطوير المباشر: التطبيقات، الواجهات، الخدمات، الحزم، الإعدادات، الاختبارات الداخلية، عمليات البناء، الوثائق والسجلات والفهارس المعتمدة.
 - لا يجوز أن تعتمد عملية بناء المنتج أو تطويره بصورة دائمة على كود أو وثائق تشغيلية موزعة في Recovery أو مستودع آخر أو فرع تطوير موازٍ.
 - يجب أن تكون بنية Full Platform نظيفة ومتماسكة ومفهومة، بلا ملفات يتيمة أو نسخ مكررة أو مسارات متضاربة أو إعدادات بناء مكسورة أو اعتماديات غير مبررة. لا تُنشأ مجلدات أو طبقات شكلية لمجرد تحسين المظهر؛ التنظيم يتبع البنية الفعلية للتطبيق.
@@ -174,9 +174,9 @@
 
 ### 12.4 عدم التوسع خارج الهيكل النهائي
 
-- المستودع الوحيد للمنتج هو `productionhome2022-hash/mawda-platform`، وجسم التطوير الوحيد هو فرع Full Platform المحدد في رأس الوثيقة.
+- المستودع الوحيد للمنتج هو `productionhome2022-hash/x-mood-platform`، وجسم التطوير الوحيد هو فرع Full Platform المحدد في رأس الوثيقة.
 - يبقى `main` محفوظاً كفرع أساسي، ولا يستخدم كمسار تطوير يومي.
-- يبقى مستودع `productionhome2022-hash/mawdda-5000-simulation-lab` هو المستودع المستقل الوحيد المسموح به خارج مستودع المنتج، لوظيفة المختبر فقط.
+- يبقى مستودع `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` هو المستودع المستقل الوحيد المسموح به خارج مستودع المنتج، لوظيفة المختبر فقط.
 - لا تنشأ مستودعات منتج أو وثائق أو Recovery بديلة دائمة، ولا فروع تطوير دائمة موازية. الفروع المؤقتة التقنية التي تنشئها آلية GitHub لا تعد أجسام تطوير مستقلة ويجب إغلاقها بعد إنجاز غرضها.
 - كل وثيقة حاكمة أو سجل أو فهرس معتمد خاص بالمنصة يجب أن يكون داخل Full Platform. تحفظ النسخ التاريخية والمتعارضة داخله مع تمييز حالتها ومصدرها، ولا تترك كمرجع تشغيلي موزع.
 
@@ -202,12 +202,12 @@
 
 ### 14.1 نقطة القياس ومصدر الأدلة
 
-- المستودع: `productionhome2022-hash/mawda-platform`.
-- فرع العمل الوحيد: `codex/mawda-full-platform-implementation`.
+- المستودع: `productionhome2022-hash/x-mood-platform`.
+- فرع العمل الوحيد: `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - SHA فرع Full Platform عند إغلاق الجرد الأولي: `8e3360355d620d3bbd87c28be43b2be1ba8634d0`.
 - SHA الشجرة المقابلة: `13d9e5efbb1d7119aa4f60049e192876c3b337ae`.
 - لم يُعدّل `main` ولم يُدمج إليه شيء.
-- المستودعات الخمسة الظاهرة في حساب المالك: `mawda-platform` و`mawdda-5000-simulation-lab` و`mawdda-X-archive` و`salonat-alghayth` و`syriacash`. المستودعان الأخيران غير تابعين لنطاق Mawdda ولم يُلمسا. مستودع X archive حجمه صفر ولا تظهر له فروع؛ لم يُحذف.
+- المستودعات الخمسة الظاهرة في حساب المالك: `x-mood-platform` و`X-MOOD PLATFORM-5000-simulation-lab` و`X-MOOD PLATFORM-X-archive` و`salonat-alghayth` و`syriacash`. المستودعان الأخيران غير تابعين لنطاق X-MOOD PLATFORM ولم يُلمسا. مستودع X archive حجمه صفر ولا تظهر له فروع؛ لم يُحذف.
 - لم تظهر مراجع Tags؛ طلب `git/refs/tags` أعاد 404، لذلك لا توجد Tags مثبتة في جرد هذه الجولة.
 
 ### 14.2 جرد الفروع والمقارنات
@@ -227,23 +227,23 @@ codex/economy-recovery-2026-11-18
 codex/featured-ads-secure-lifecycle-20261118
 codex/featured-ads-serving-foundation
 codex/governance-biometric-integration-2026-11-19
-codex/mawda-full-platform-implementation
-codex/mawda-recovery-integration-2026-11-21
-codex/mawda-unified-constitution-vision-2026-11-19
-codex/mawdda-biometric-proof-gate-2026-11-20
-codex/mawdda-deep-governance-audit-2026-11-19
-codex/mawdda-economy-selective-port-2026-11-19
-codex/mawdda-group-call-capacity-2026-11-20-r2
-codex/mawdda-group-call-capacity-2026-11-20
-codex/mawdda-independent-verification-cycles-2026-11-20
-codex/mawdda-independent-verification-cycles-dev-2026-11-20
-codex/mawdda-retention-approval-ci-repair-2026-11-19
-codex/mawdda-role-capacity-after-retention-2026-11-19
-codex/mawdda-role-capacity-consolidation-2026-11-19
-codex/mawdda-role-capacity-final-2026-11-19
-codex/mawdda-step1-role-reconcile-2026-11-19
-codex/mawdda-super-owner-biometric-state-machine-2026-11-20
-codex/mawdda-unified-test-2026-11-18
+codex/X-MOOD PLATFORM-full-platform-implementation
+codex/X-MOOD PLATFORM-recovery-integration-2026-11-21
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
+codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20
+codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19
+codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20
+codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20
+codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19
+codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19
+codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20
+codex/X-MOOD PLATFORM-unified-test-2026-11-18
 codex/phase1-ci-coverage-role-store-2026-11-20
 codex/phase1-direct-call-transaction-revalidation-2026-11-20
 codex/phase1-featured-ad-geography-all-arab-2026-11-20
@@ -281,7 +281,7 @@ main
   - `.github/workflows/live-nonproduction-validation.yml` — منع اختبارات GCS الحية.
   - `.github/workflows/nonproduction-media-verification.yml` — منع التحقق الحي والحذف الفعلي في GCS.
 - لم تُشغّل هذه Workflows، ولم تُجرَ أي عملية نشر أو تعديل سحابي. بقيت Workflows الاختبار والبناء الداخلي متاحة. لم يظهر استدعاء لمختبر 5000 شخصية من Workflows المنصة.
-- تشغيل التحقق الاقتصادي على SHA `8e3360355d620d3bbd87c28be43b2be1ba8634d0` انتهى بنجاح (Run `45490939338`). تشغيل Mawdda Test Center والتحقق العام على SHA نفسه كانا قيد الانتظار وقت تسجيل هذه الحالة؛ لذلك لا يُعلن نجاحهما قبل قراءة النتيجة النهائية. يوجد تشغيل Test Center سابق ناجح على SHA `d5f64a082b65629565c04562eb224b1bb407c855`، لكنه ليس SHA الحالي.
+- تشغيل التحقق الاقتصادي على SHA `8e3360355d620d3bbd87c28be43b2be1ba8634d0` انتهى بنجاح (Run `45490939338`). تشغيل X-MOOD PLATFORM Test Center والتحقق العام على SHA نفسه كانا قيد الانتظار وقت تسجيل هذه الحالة؛ لذلك لا يُعلن نجاحهما قبل قراءة النتيجة النهائية. يوجد تشغيل Test Center سابق ناجح على SHA `d5f64a082b65629565c04562eb224b1bb407c855`، لكنه ليس SHA الحالي.
 
 ### 14.6 نتائج الفحص الوظيفي الأولي والعوائق
 

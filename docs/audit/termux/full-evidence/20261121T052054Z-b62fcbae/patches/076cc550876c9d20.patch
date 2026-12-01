@@ -1,26 +1,26 @@
-diff --git a/.github/workflows/mawdda-test-center.yml b/.github/workflows/mawdda-test-center.yml
+diff --git a/.github/workflows/X-MOOD PLATFORM-test-center.yml b/.github/workflows/X-MOOD PLATFORM-test-center.yml
 new file mode 100644
 index 00000000..01502b49
 --- /dev/null
-+++ b/.github/workflows/mawdda-test-center.yml
++++ b/.github/workflows/X-MOOD PLATFORM-test-center.yml
 @@ -0,0 +1,69 @@
-+name: Mawdda Test Center
++name: X-MOOD PLATFORM Test Center
 +
 +on:
 +  pull_request:
 +    branches:
 +      - main
-+      - codex/mawda-full-platform-implementation
++      - codex/X-MOOD PLATFORM-full-platform-implementation
 +  push:
 +    branches:
-+      - codex/mawdda-test-account-system
++      - codex/X-MOOD PLATFORM-test-account-system
 +  workflow_dispatch:
 +
 +permissions:
 +  contents: read
 +
 +concurrency:
-+  group: mawdda-test-center-${{ github.ref }}
++  group: X-MOOD PLATFORM-test-center-${{ github.ref }}
 +  cancel-in-progress: true
 +
 +jobs:
@@ -69,7 +69,7 @@ index 00000000..01502b49
 +        if: always()
 +        uses: actions/upload-artifact@v6
 +        with:
-+          name: mawdda-test-center-fixtures
++          name: X-MOOD PLATFORM-test-center-fixtures
 +          path: functions/test/fixtures/test-account-personas.json
 +          if-no-files-found: error
 +          retention-days: 7
@@ -104,9 +104,9 @@ index ba26aaa2..c96712df 100644
  # Firebase Emulator debug logs
  firestore-debug.log
 +
-+# Local Mawdda emulator test credentials and data (never commit)
-+functions/.mawdda-test-credentials.local.json
-+.mawdda-test-credentials.local.json
++# Local X-MOOD PLATFORM emulator test credentials and data (never commit)
++functions/.X-MOOD PLATFORM-test-credentials.local.json
++.X-MOOD PLATFORM-test-credentials.local.json
 +functions/.emulator-data/
 diff --git a/docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md b/docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
 new file mode 100644
@@ -114,7 +114,7 @@ index 00000000..ebc8af38
 --- /dev/null
 +++ b/docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
 @@ -0,0 +1,59 @@
-+# Mawdda Platform — Test Account System
++# X-MOOD PLATFORM — Test Account System
 +
 +Status: **Phase 0/1 foundation**. This specification and its validated persona catalogue are committed; it does not claim that Firebase test users, profile screens, owner console impersonation, payment rails, or every end-to-end scenario have already been provisioned.
 +
@@ -180,11 +180,11 @@ index 00000000..9f22c84e
 --- /dev/null
 +++ b/docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
 @@ -0,0 +1,84 @@
-+# Mawdda Test Center — operator runbook
++# X-MOOD PLATFORM Test Center — operator runbook
 +
 +## Purpose and release gates
 +
-+This is the repeatable engineering test environment for Mawdda Platform 2026. It is not a production account manager. All seeded identities and fixtures belong to Firebase Emulator Suite projects whose IDs start with `demo-mawda-` or `demo-mawdda-`. Never point this workflow at a live Firebase project.
++This is the repeatable engineering test environment for X-MOOD PLATFORM 2026. It is not a production account manager. All seeded identities and fixtures belong to Firebase Emulator Suite projects whose IDs start with `demo-X-MOOD PLATFORM-` or `demo-X-MOOD PLATFORM-`. Never point this workflow at a live Firebase project.
 +
 +A release candidate is not considered ready because one unit-test command passes. The release checklist is:
 +1. backend TypeScript build and Node unit tests;
@@ -218,7 +218,7 @@ index 00000000..9f22c84e
 +npm run test:seed-accounts
 +```
 +
-+This starts only Auth and Firestore emulators with a demo project ID. The script additionally requires explicit `MAWDDA_ALLOW_TEST_SEED=1`, emulator host variables, and the allowlisted project prefix. It writes newly generated credentials to `.mawdda-test-credentials.local.json` in the functions directory with owner-only file permissions. This file must never be committed or shared. Re-running rotates the emulator passwords.
++This starts only Auth and Firestore emulators with a demo project ID. The script additionally requires explicit `MAWDDA_ALLOW_TEST_SEED=1`, emulator host variables, and the allowlisted project prefix. It writes newly generated credentials to `.X-MOOD PLATFORM-test-credentials.local.json` in the functions directory with owner-only file permissions. This file must never be committed or shared. Re-running rotates the emulator passwords.
 +
 +The guest must be created using Firebase anonymous sign-in in the client test flow; the provisioner creates only its non-authenticated profile fixture.
 +
@@ -270,7 +270,7 @@ index 0abea53f..b4bd6319 100644
 +++ b/functions/package.json
 @@ -1,46 +1,49 @@
  {
-   "name": "mawda-platform-functions",
+   "name": "x-mood-platform-functions",
    "private": true,
    "main": "lib/index.js",
    "engines": {
@@ -283,31 +283,31 @@ index 0abea53f..b4bd6319 100644
 +    "test": "npm run build && node --check scripts/bootstrap-owner.cjs && node --check scripts/test-signed-urls-http.cjs && node --check scripts/test-retention-storage.cjs && node --check scripts/seed-test-accounts.cjs && node --test test/*.test.js",
 +    "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:guest-privacy-integration && npm run test:wallet-store-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:biometric-integration && npm run test:email-renewal-integration && npm run test:premium-profile-integration && npm run test:safety-integration && npm run test:push-token-integration && npm run test:media-integration && npm run test:profile-media-integration && npm run test:media-legal-hold-integration && npm run test:message-legal-hold-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-audit-export-integration",
      "bootstrap:owner": "node scripts/bootstrap-owner.cjs",
-+    "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
-     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-rules \"node --test test/rules/*.test.js\"",
-     "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-media \"node --test test/integration/media-callables.integration.test.js\"",
++    "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
+     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-rules \"node --test test/rules/*.test.js\"",
+     "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-media \"node --test test/integration/media-callables.integration.test.js\"",
      "test:media-signed-urls-http": "npm run build && node scripts/test-signed-urls-http.cjs",
      "test:signed-urls-http": "node scripts/test-signed-urls-http.cjs",
-     "test:retention-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-retention \"node --test test/integration/chat-retention.integration.test.js\"",
-     "test:message-deletion-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-message-deletion \"node --test test/integration/direct-message-deletion.integration.test.js\"",
+     "test:retention-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-retention \"node --test test/integration/chat-retention.integration.test.js\"",
+     "test:message-deletion-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-message-deletion \"node --test test/integration/direct-message-deletion.integration.test.js\"",
      "test:retention-gcs": "npm run build && node scripts/test-retention-storage.cjs",
-     "test:owner-audit-export-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-owner-audit \"node --test test/integration/owner-audit-export.integration.test.js\"",
-     "test:media-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-legal-hold \"node --test test/integration/media-legal-hold.integration.test.js\"",
+     "test:owner-audit-export-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-audit \"node --test test/integration/owner-audit-export.integration.test.js\"",
+     "test:media-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-legal-hold \"node --test test/integration/media-legal-hold.integration.test.js\"",
      "test:media-scanner-live-e2e": "npm run build && node scripts/test-live-media-scanner-e2e.cjs",
-     "test:profile-media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-profile-media \"node --test test/integration/member-profile-media.integration.test.js\"",
-     "test:message-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-message-hold \"node --test test/integration/message-legal-hold.integration.test.js\"",
-     "test:wallet-store-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-wallet-store \"node --test test/integration/wallet-store.integration.test.js\"",
-     "test:guest-privacy-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-guest-privacy \"node --test test/integration/guest-privacy.integration.test.js\"",
-     "test:safety-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-safety \"node --test test/integration/safety-cases.integration.test.js\"",
-     "test:push-token-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-push-tokens \"node --test test/integration/push-token.integration.test.js\"",
-     "test:room-rental-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-rental \"node --test test/integration/room-rental.integration.test.js\"",
-     "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
-     "test:email-renewal-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-email-renewal \"node --test test/integration/email-verification-renewal.integration.test.js\"",
-     "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
-     "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-events \"node --test test/integration/room-events.integration.test.js\"",
+     "test:profile-media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-profile-media \"node --test test/integration/member-profile-media.integration.test.js\"",
+     "test:message-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-message-hold \"node --test test/integration/message-legal-hold.integration.test.js\"",
+     "test:wallet-store-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-wallet-store \"node --test test/integration/wallet-store.integration.test.js\"",
+     "test:guest-privacy-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-guest-privacy \"node --test test/integration/guest-privacy.integration.test.js\"",
+     "test:safety-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-safety \"node --test test/integration/safety-cases.integration.test.js\"",
+     "test:push-token-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-push-tokens \"node --test test/integration/push-token.integration.test.js\"",
+     "test:room-rental-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-rental \"node --test test/integration/room-rental.integration.test.js\"",
+     "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
+     "test:email-renewal-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-email-renewal \"node --test test/integration/email-verification-renewal.integration.test.js\"",
+     "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
+     "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-events \"node --test test/integration/room-events.integration.test.js\"",
 -    "test:emulator-backup-restore": "node scripts/test-emulator-backup-restore.cjs"
 +    "test:emulator-backup-restore": "node scripts/test-emulator-backup-restore.cjs",
-+    "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-persona-interaction \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\""
++    "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-interaction \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\""
    },
    "dependencies": {
      "firebase-admin": "^13.0.0",
@@ -339,7 +339,7 @@ index 00000000..39d5184a
 +const catalogue = require("../test/fixtures/test-account-personas.json");
 +
 +function fail(message) {
-+  console.error(`[mawdda-test-seed] REFUSED: ${message}`);
++  console.error(`[X-MOOD PLATFORM-test-seed] REFUSED: ${message}`);
 +  process.exit(1);
 +}
 +
@@ -374,8 +374,8 @@ index 00000000..39d5184a
 +const app = getApps()[0] || initializeApp({ projectId });
 +const auth = getAuth(app);
 +const db = getFirestore(app);
-+const testEmailDomain = "test.mawdda.invalid";
-+const outputPath = path.resolve(process.cwd(), ".mawdda-test-credentials.local.json");
++const testEmailDomain = "test.X-MOOD PLATFORM.invalid";
++const outputPath = path.resolve(process.cwd(), ".X-MOOD PLATFORM-test-credentials.local.json");
 +
 +function randomPassword() {
 +  return `Mw!${crypto.randomBytes(24).toString("base64url")}9a`;
@@ -517,7 +517,7 @@ index 00000000..39d5184a
 +}
 +
 +main().catch((error) => {
-+  console.error("[mawdda-test-seed] failed:", error);
++  console.error("[X-MOOD PLATFORM-test-seed] failed:", error);
 +  process.exitCode = 1;
 +});
 diff --git a/functions/test/feature-coverage-matrix.test.js b/functions/test/feature-coverage-matrix.test.js
@@ -1064,7 +1064,7 @@ index 00000000..2b2be672
 +{
 +  "schemaVersion": 1,
 +  "environmentPolicy": {
-+    "allowedProjectIdPrefix": "demo-mawda-",
++    "allowedProjectIdPrefix": "demo-X-MOOD PLATFORM-",
 +    "requiredEmulators": [
 +      "FIREBASE_AUTH_EMULATOR_HOST",
 +      "FIRESTORE_EMULATOR_HOST"
@@ -1074,7 +1074,7 @@ index 00000000..2b2be672
 +  "personas": [
 +    {
 +      "id": "guest-preview",
-+      "displayName": "زائر مودة التجريبي",
++      "displayName": "زائر X-MOOD PLATFORM التجريبي",
 +      "accountKind": "anonymous",
 +      "emailVerified": false,
 +      "biometricFixture": false,
@@ -1176,7 +1176,7 @@ index 00000000..2b2be672
 +    },
 +    {
 +      "id": "counterparty-member",
-+      "displayName": "عضو مودة المقابل التجريبي",
++      "displayName": "عضو X-MOOD PLATFORM المقابل التجريبي",
 +      "accountKind": "emailPassword",
 +      "emailVerified": true,
 +      "biometricFixture": false,
@@ -1205,7 +1205,7 @@ index 00000000..2b2be672
 +    },
 +    {
 +      "id": "owner-operator",
-+      "displayName": "مالك مودة التجريبي",
++      "displayName": "مالك X-MOOD PLATFORM التجريبي",
 +      "accountKind": "emailPassword",
 +      "emailVerified": true,
 +      "biometricFixture": false,
@@ -1420,7 +1420,7 @@ index 00000000..94c0ecbd
 +const db = getFirestore();
 +const suffix = () => `${Date.now()}_${Math.random().toString(36).slice(2, 10)}`;
 +
-+test("seeded Mawdda member personas can transact with each other inside the isolated lab", async () => {
++test("seeded X-MOOD PLATFORM member personas can transact with each other inside the isolated lab", async () => {
 +  assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
 +  assert.ok(process.env.FIREBASE_AUTH_EMULATOR_HOST, "Auth emulator is required");
 +  const [senderProfile, recipientProfile] = await Promise.all([

@@ -1,4 +1,4 @@
-Branch: codex/mawdda-member-inbox-rebased
+Branch: codex/X-MOOD PLATFORM-member-inbox-rebased
 Commit: 4933e76a38501ac533c37fbac2fc9c7078f5c597
 
 .firebaserc

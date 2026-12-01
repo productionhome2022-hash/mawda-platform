@@ -1,6 +1,6 @@
-SOURCE: /tmp/mawda-ubuntu-historical-20261121T190749Z/docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt
+SOURCE: /tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt
 MODIFIED: 2026-11-21 22:08:07.746225316 +0300
-Branch: codex/mawda-phase2-hardening
+Branch: codex/X-MOOD PLATFORM-phase2-hardening
 Commit: f8abd722ececc988c555f0400cc7b558e762ae5a
 
 .firebaserc

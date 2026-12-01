@@ -35,7 +35,7 @@ index 5a9b47d1..9ebcf29c 100644
      minorRef.set({ profileCompleted: true, accountStatus: "active", age: 17 }),
      roomRef.set({
        roomId,
-       name: "اختبار أحداث مودة",
+       name: "اختبار أحداث X-MOOD PLATFORM",
        ownerUid,
        kind: "public",
        audience: "adult",

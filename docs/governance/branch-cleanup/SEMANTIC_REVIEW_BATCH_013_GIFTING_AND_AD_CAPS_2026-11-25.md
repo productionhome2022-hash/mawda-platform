@@ -1,7 +1,7 @@
 # Semantic review batch 013 — store gifting regression coverage and timed-ad cap history, candidates 157–168
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Full Platform HEAD inspected: 66cf62a282dafeaacb75e19c88535da7c1f18cfc
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates at zero-based indexes 156–167 (candidate numbers 157–168).

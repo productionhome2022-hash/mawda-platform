@@ -1,6 +1,6 @@
 Branch: codex/phase1-group-call-remainder-to-initiator-2026-11-20
 Branch SHA: 99639a6c7adf25c32eca6b93c0cc393d130f8e8f
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---

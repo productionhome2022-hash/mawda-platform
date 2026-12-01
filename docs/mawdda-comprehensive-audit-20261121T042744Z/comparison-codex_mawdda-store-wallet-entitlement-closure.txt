@@ -1,5 +1,5 @@
-Compared branch: codex/mawdda-store-wallet-entitlement-closure
-Target branch: codex/mawda-full-platform-implementation
+Compared branch: codex/X-MOOD PLATFORM-store-wallet-entitlement-closure
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 === COMMIT RELATIONSHIP ===
 1519	4

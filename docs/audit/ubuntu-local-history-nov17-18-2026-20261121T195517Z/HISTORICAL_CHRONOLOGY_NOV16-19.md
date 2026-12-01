@@ -1,9 +1,9 @@
-# Mawdda historical chronology — 16–19 November 2026
+# X-MOOD PLATFORM historical chronology — 16–19 November 2026
 
 ## Scope and method
 
 This is a historical reconstruction only. No tests, builds, installs, deployments, or environment commands were run to prepare this chronology. It combines:
-1. GitHub commit metadata on `codex/mawda-full-platform-implementation`, using Git author/committer timestamps.
+1. GitHub commit metadata on `codex/X-MOOD PLATFORM-full-platform-implementation`, using Git author/committer timestamps.
 2. The Ubuntu shell-history extract and local file inventory collected on 21 November 2026.
 
 All dates below are **local time UTC+03:00** unless explicitly marked UTC. GitHub commit timestamps are converted from UTC by adding three hours.
@@ -21,7 +21,7 @@ All dates below are **local time UTC+03:00** unless explicitly marked UTC. GitHu
 The saved shell history contains commands in these groups:
 
 - Environment setup: `apt update`, installation of Git/curl/unzip/XZ/libGLU, cloning Flutter stable, adding Flutter to PATH, enabling Flutter web.
-- Repository setup: cloning `mawda-platform`, changing into the repository, inspecting workflow files, staging/committing/pushing changes, changing Git remotes, and fetching/pulling branches.
+- Repository setup: cloning `x-mood-platform`, changing into the repository, inspecting workflow files, staging/committing/pushing changes, changing Git remotes, and fetching/pulling branches.
 - Flutter work: `flutter pub get`, `flutter clean`, `flutter analyze`, and several `flutter build web` variants (release/profile/debug, renderer and source-map flags).
 - Project file edits: writing or replacing Firebase options, `main.dart`, user model and coin service source files; searching model files and editing screen imports.
 - Cloud tooling: checking `gcloud` authentication, selecting the `mawda-app-2026` project, and invoking Cloud Shell setup scripts.
@@ -83,8 +83,8 @@ GitHub history shows a large documentation, governance, economy, and phase-one i
 - 20:00–23:08 local: unified phase-one integration, store gifting, specialist-role capacity, CI workflow concurrency diagnosis, PR validation trigger, and additional media/security lifecycle changes.
 
 Representative commits include:
-- `0bf6316df9` — unified Mawdda platform vision.
-- `a8402d85d1` — consolidated Mawdda constitution.
+- `0bf6316df9` — unified X-MOOD PLATFORM vision.
+- `a8402d85d1` — consolidated X-MOOD PLATFORM constitution.
 - `275b56ef7f` — centralize per-service payment controls and pricing versions.
 - `152c4b303b` — read-only owner wallet reconciliation endpoint.
 - `dd7fef947c` — integrate audited store gifting and transactional role capacity.
@@ -112,4 +112,4 @@ Representative commits include:
 - [shell-history-relevant.txt](raw/shell-history-relevant.txt)
 - [local-log-file-list.txt](raw/local-log-file-list.txt)
 - [environment-and-git.txt](raw/environment-and-git.txt)
-- [GitHub Actions run #3647](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44183645018)
+- [GitHub Actions run #3647](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44183645018)

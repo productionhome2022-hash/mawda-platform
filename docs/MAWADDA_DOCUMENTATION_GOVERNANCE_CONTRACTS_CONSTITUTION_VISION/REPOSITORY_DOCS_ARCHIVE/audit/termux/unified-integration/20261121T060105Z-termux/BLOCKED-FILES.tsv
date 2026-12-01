@@ -157,118 +157,118 @@ codex/governance-biometric-integration-2026-11-19	lib/screens/owner_biometric_re
 codex/governance-biometric-integration-2026-11-19	lib/screens/owner_chat_participation_screen.dart	SENSITIVE_REVIEW_REQUIRED
 codex/governance-biometric-integration-2026-11-19	lib/screens/super_admin_screen.dart	SENSITIVE_REVIEW_REQUIRED
 codex/governance-biometric-integration-2026-11-19	storage.rules	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-phase2-hardening	firestore.indexes.json	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-phase2-hardening	functions/src/media-controls.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-phase2-hardening	functions/src/media-quota.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-phase2-hardening	functions/src/media-scanner.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-phase2-hardening	functions/src/media.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-phase2-hardening	functions/test/integration/media-callables.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-phase2-hardening	functions/test/media-cleanup.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-phase2-hardening	functions/test/media-controls.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-phase2-hardening	functions/test/media-quota.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-phase2-hardening	functions/test/media-scanner.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	firestore.rules	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/biometric-media.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/call-entitlements.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/group-call-economy.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/platform-role-identities.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/room-call-policy.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/src/room-rental.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/biometric-media.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/biometric-reward-security.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/call-entitlements.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/group-call-economy.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/platform-role-identities.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/room-call-policy.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	functions/test/room-rental-catalog.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	lib/screens/owner_biometric_review_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	lib/screens/owner_chat_participation_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	lib/screens/super_admin_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	lib/services/super_admin_security_service.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawda-unified-constitution-vision-2026-11-19	storage.rules	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-group-call-capacity-2026-11-20	functions/src/room-call-policy.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-group-call-capacity-2026-11-20	functions/test/room-call-policy.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-group-call-capacity-2026-11-20-r2	functions/src/room-call-policy.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-group-call-capacity-2026-11-20-r2	functions/test/room-call-policy.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-independent-verification-cycles-2026-11-20	functions/test/biometric-reward-security.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-independent-verification-cycles-dev-2026-11-20	functions/test/biometric-reward-security.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-member-inbox	firestore.indexes.json	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-member-inbox-rebased	firestore.indexes.json	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-member-inbox-rebased	functions/src/media.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-member-inbox-rebased	functions/test/integration/media-callables.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-premium-effects	lib/services/auth_service.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-retention-approval-ci-repair-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-retention-approval-ci-repair-2026-11-19	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-callable-deny-regressions-2026-11-20	functions/test/integration/specialized-role-capacity.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-after-retention-2026-11-19	functions/src/platform-role-identities.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-after-retention-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-after-retention-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-after-retention-2026-11-19	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-after-retention-2026-11-19	functions/test/platform-role-identities.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-consolidation-2026-11-19	functions/src/platform-role-identities.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-consolidation-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-consolidation-2026-11-19	functions/test/platform-role-identities.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-final-2026-11-19	functions/src/platform-role-identities.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-final-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-final-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-final-2026-11-19	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-role-capacity-final-2026-11-19	functions/test/platform-role-identities.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-room-audio-duration-enforcement	functions/src/media-scanner.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-room-audio-duration-enforcement	functions/src/media.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-room-audio-duration-enforcement	functions/test/media-scanner.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-room-audio-duration-enforcement	lib/screens/chat_room_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-room-audio-duration-enforcement	lib/screens/guest_room_chat_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-room-audio-duration-enforcement	lib/widgets/chat_audio_controls.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-room-audio-duration-enforcement	scanner/security.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-room-audio-duration-enforcement	scanner/test/security.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/src/platform-role-identities.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-step1-role-reconcile-2026-11-19	functions/test/platform-role-identities.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-store-entitlement-coverage	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-store-entitlement-hardening	functions/test/integration/room-events.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-store-entitlement-hardening	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-store-entitlement-hardening-v2	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	firestore.indexes.json	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/src/capacity-media-management.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/src/coin-purchase-requests.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/src/economy-pricing.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/src/group-call-economy.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/src/media-derivative-contract.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/src/media-scanner.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/src/media-security.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/src/media.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/src/room-call-policy.ts	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/test/capacity-media-management.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/test/coin-purchase-requests.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/test/economy-pricing.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/test/group-call-economy.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/test/integration/media-callables.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/test/integration/member-profile-media.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/test/media-derivative-contract.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/test/media-scanner.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/test/media-security.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	functions/test/room-call-policy.test.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/screens/capacity_media_management_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/screens/chat_room_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/screens/economy_pricing_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/screens/gift_coins_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/screens/media_workspace_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/screens/owner_advertising_intake_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/screens/owner_advertising_rewards_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/screens/owner_coin_purchase_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/screens/owner_featured_ads_dashboard_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/screens/owner_sticker_packs_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/screens/super_admin_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/screens/wallet_screen.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	lib/services/member_media_upload_service.dart	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	scanner/security.js	SENSITIVE_REVIEW_REQUIRED
-codex/mawdda-unified-test-2026-11-18	scanner/test/security.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-phase2-hardening	firestore.indexes.json	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-phase2-hardening	functions/src/media-controls.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-phase2-hardening	functions/src/media-quota.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-phase2-hardening	functions/src/media-scanner.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-phase2-hardening	functions/src/media.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-phase2-hardening	functions/test/integration/media-callables.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-phase2-hardening	functions/test/media-cleanup.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-phase2-hardening	functions/test/media-controls.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-phase2-hardening	functions/test/media-quota.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-phase2-hardening	functions/test/media-scanner.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	firestore.rules	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/biometric-media.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/call-entitlements.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/group-call-economy.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/platform-role-identities.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/room-call-policy.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/src/room-rental.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/biometric-media.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/biometric-reward-security.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/call-entitlements.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/group-call-economy.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/platform-role-identities.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/room-call-policy.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	functions/test/room-rental-catalog.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	lib/screens/owner_biometric_review_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	lib/screens/owner_chat_participation_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	lib/screens/super_admin_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	lib/services/super_admin_security_service.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	storage.rules	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20	functions/src/room-call-policy.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20	functions/test/room-call-policy.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2	functions/src/room-call-policy.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2	functions/test/room-call-policy.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20	functions/test/biometric-reward-security.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20	functions/test/biometric-reward-security.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-member-inbox	firestore.indexes.json	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-member-inbox-rebased	firestore.indexes.json	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-member-inbox-rebased	functions/src/media.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-member-inbox-rebased	functions/test/integration/media-callables.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-premium-effects	lib/services/auth_service.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20	functions/test/integration/specialized-role-capacity.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	functions/src/platform-role-identities.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19	functions/test/platform-role-identities.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19	functions/src/platform-role-identities.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19	functions/test/platform-role-identities.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/src/platform-role-identities.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19	functions/test/platform-role-identities.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	functions/src/media-scanner.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	functions/src/media.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	functions/test/media-scanner.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	lib/screens/chat_room_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	lib/screens/guest_room_chat_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	lib/widgets/chat_audio_controls.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	scanner/security.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement	scanner/test/security.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/src/platform-role-identities.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/test/integration/owner-entitlement-grants.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/test/integration/specialized-role-capacity.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19	functions/test/platform-role-identities.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-store-entitlement-coverage	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-store-entitlement-hardening	functions/test/integration/room-events.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-store-entitlement-hardening	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-store-entitlement-hardening-v2	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	firestore.indexes.json	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/capacity-media-management.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/coin-purchase-requests.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/economy-pricing.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/group-call-economy.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/media-derivative-contract.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/media-scanner.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/media-security.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/media.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/room-call-policy.ts	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/capacity-media-management.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/coin-purchase-requests.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/economy-pricing.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/group-call-economy.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/media-callables.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/member-profile-media.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/wallet-store.integration.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/media-derivative-contract.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/media-scanner.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/media-security.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/room-call-policy.test.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/capacity_media_management_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/chat_room_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/economy_pricing_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/gift_coins_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/media_workspace_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_advertising_intake_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_advertising_rewards_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_coin_purchase_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_featured_ads_dashboard_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_sticker_packs_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/super_admin_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/wallet_screen.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/services/member_media_upload_service.dart	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/security.js	SENSITIVE_REVIEW_REQUIRED
+codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/test/security.test.js	SENSITIVE_REVIEW_REQUIRED
 codex/phase1-direct-call-transaction-revalidation-2026-11-20	functions/src/room-call-policy.ts	SENSITIVE_REVIEW_REQUIRED
 codex/phase1-direct-call-transaction-revalidation-2026-11-20	functions/test/room-call-policy.test.js	SENSITIVE_REVIEW_REQUIRED
 codex/phase1-group-call-remainder-to-initiator-2026-11-20	functions/src/group-call-economy.ts	SENSITIVE_REVIEW_REQUIRED

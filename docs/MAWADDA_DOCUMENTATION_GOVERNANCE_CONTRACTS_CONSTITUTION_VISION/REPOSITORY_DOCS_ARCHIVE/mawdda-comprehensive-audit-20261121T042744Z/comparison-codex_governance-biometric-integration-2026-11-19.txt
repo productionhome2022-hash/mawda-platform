@@ -1,11 +1,11 @@
 Compared branch: codex/governance-biometric-integration-2026-11-19
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 === COMMIT RELATIONSHIP ===
 484	89
 
 === CHANGE SUMMARY ===
- .github/workflows/mawdda-domain-regression.yml     |   2 +
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |   2 +
  .github/workflows/validate.yml                     |   2 +
  README.md                                          |   8 +-
  docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md           |  16 +-
@@ -47,7 +47,7 @@ Target branch: codex/mawda-full-platform-implementation
  39 files changed, 2934 insertions(+), 131 deletions(-)
 
 === CHANGED PATHS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	README.md
 M	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md

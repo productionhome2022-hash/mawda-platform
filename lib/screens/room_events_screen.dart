@@ -294,7 +294,7 @@ class _RoomEventsScreenState extends State<RoomEventsScreen> {
           children: [
             Row(
               children: [
-                Expanded(child: Text(event['title'] as String? ?? 'حدث مودة', style: Theme.of(context).textTheme.titleMedium)),
+                Expanded(child: Text(event['title'] as String? ?? 'حدث X-MOOD PLATFORM', style: Theme.of(context).textTheme.titleMedium)),
                 Chip(label: Text(_statusLabel(status))),
               ],
             ),

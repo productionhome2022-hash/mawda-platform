@@ -1,7 +1,7 @@
-# F16 — Mawdda Media Saver
+# F16 — X-MOOD PLATFORM Media Saver
 
 - **Feature ID:** F16
-- **Feature Name:** Mawdda Media Saver
+- **Feature Name:** X-MOOD PLATFORM Media Saver
 - **Parent Subsystem:** Media & Retention
 - **Classification:** User-facing & Backend
 - **Primary Status:** IMPLEMENTED_AND_VERIFIED
@@ -19,4 +19,4 @@
 - [CURRENT_STATUS_AND_ACCEPTANCE.md](./CURRENT_STATUS_AND_ACCEPTANCE.md)
 
 ## Functional Purpose & Scope
-Documented under Phase 01 (`MAWDA-HQ-PHASE-01-2026-11-29`) based on repository inspection of `productionhome2022-hash/mawda-platform` on branch `codex/mawda-full-platform-implementation`.
+Documented under Phase 01 (`X-MOOD PLATFORM-HQ-PHASE-01-2026-11-29`) based on repository inspection of `productionhome2022-hash/x-mood-platform` on branch `codex/X-MOOD PLATFORM-full-platform-implementation`.

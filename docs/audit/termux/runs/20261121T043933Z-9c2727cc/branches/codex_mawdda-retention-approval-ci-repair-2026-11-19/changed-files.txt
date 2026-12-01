@@ -1,4 +1,4 @@
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md

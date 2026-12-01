@@ -4,17 +4,17 @@
 - **Lifecycle & Concurrency Stages:** Provisions identities/profiles, runs concurrent coin transfers and direct messages (500, 1000, 2500, 5000), entitlements, store purchases and ledger checks, greeting/pin updates, peer profile views, analytics, discovery and boost, block/unblock, push token lifecycle, rooms, events, and RSVPs.
 - **Lab Diff Excerpt (`6fdf995d85bdbe8eaaf7422d64d0809e8344ab0c..dbc86d3daeaa6fa304a120c7694d2d76b3638453`):**
 ```text
-diff --git a/.github/workflows/mawda-5000-emulator-integration.yml b/.github/workflows/mawda-5000-emulator-integration.yml
+diff --git a/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml b/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
 index c96dbd3..17d0687 100644
---- a/.github/workflows/mawda-5000-emulator-integration.yml
-+++ b/.github/workflows/mawda-5000-emulator-integration.yml
+--- a/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
++++ b/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
 @@ -102,7 +102,8 @@ jobs:
                const personaId = "persona_" + pad;
                return {
                  personaId,
--                email: personaId + "@mawdda-sim.local",
+-                email: personaId + "@X-MOOD PLATFORM-sim.local",
 +                testOnly: true,
-+                email: personaId + "@test.mawdda.invalid",
++                email: personaId + "@test.X-MOOD PLATFORM.invalid",
                  displayName: "Persona " + n,
                  username: "persona_" + pad,
                  age: 22 + (n % 25),
@@ -47,8 +47,8 @@ index 0000000..cb96eaa
 +# Commit and Evidence Index
 +
 +- **Bundle ID:** `mawda_audit_20261127T202803Z`
-+- **Simulation Lab (`mawdda-5000-simulation-lab`):** Start `d256671abe6275ca0c4dda3bf8e791597c261328` -> Pre-Audit HEAD `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`
-+- **Main Platform (`mawda-platform`):** Start `fefd4cd6264f447ab1affa45a46b617f2ef9077b` -> Pre-Audit HEAD `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`
++- **Simulation Lab (`X-MOOD PLATFORM-5000-simulation-lab`):** Start `d256671abe6275ca0c4dda3bf8e791597c261328` -> Pre-Audit HEAD `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`
++- **Main Platform (`x-mood-platform`):** Start `fefd4cd6264f447ab1affa45a46b617f2ef9077b` -> Pre-Audit HEAD `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`
 +- **Successful Run:** Run `#46055971553` (`CONCLUSION=success`)
 +
 +## Local Evidence Summary
@@ -112,13 +112,13 @@ index 0000000..cb96eaa
 +/data/data/com.termux/files/home/exec_step9.sh
 +/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/o/report.md
 +/data/data/com.termux/files/home/mawda_d_20261127T162859Z/o/report.md
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/mawda-5000-run-46055971553-detailed-report.md
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/mawda-5000-run-46055971553-detailed-report.md
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46048630996_full.log
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46050254882_full.log
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46053231523_full.log
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46055971553_full.log
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/mawda-5000-run-46055971553-detailed-report.md
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 +
 +=== Lab Workflows ===
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/android-signed-release.yml
@@ -128,9 +128,9 @@ index 0000000..cb96eaa
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economic-phase-verification.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economy-regression.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/flutter-ci.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/mawda-5000-emulator-integration.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/mawdda-domain-regression.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/mawdda-test-center.yml
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-test-center.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/nonproduction-media-verification.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/refresh-flutter-lock.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/resolve-flutter-lock.yml
@@ -148,8 +148,8 @@ index 0000000..cb96eaa
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/firebase-hosting-merge.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/flutter-ci.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/live-nonproduction-validation.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/mawdda-domain-regression.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/mawdda-test-center.yml
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-test-center.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/nonproduction-media-verification.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/refresh-flutter-lock.yml
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/resolve-flutter-lock.yml
@@ -158,7 +158,7 @@ index 0000000..cb96eaa
 +
 +## GitHub Actions Runs Snapshot
 +```text
-+[{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886137,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T19:55:12Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886289,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T20:01:37Z","workflowName":"Mawdda Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:14Z","databaseId":46055971553,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:47:35Z","workflowName":"Mawdda 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968725,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:35:12Z","workflowName":"Validate Mawda"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968826,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:25:50Z","workflowName":"Mawdda Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968624,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:20:30Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968513,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:21:09Z","workflowName":"Economic phase verification"},{"conclusion":"failure","createdAt":"2026-11-27T18:57:32Z","databaseId":46053231523,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:14:50Z","workflowName":"Mawdda 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230508,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:57:50Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230153,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:58:47Z","workflowName":"Economic phase verification"}]
++[{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886137,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T19:55:12Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886289,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T20:01:37Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:14Z","databaseId":46055971553,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:47:35Z","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968725,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:35:12Z","workflowName":"Validate X-MOOD PLATFORM"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968826,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:25:50Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968624,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:20:30Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968513,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:21:09Z","workflowName":"Economic phase verification"},{"conclusion":"failure","createdAt":"2026-11-27T18:57:32Z","databaseId":46053231523,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:14:50Z","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230508,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:57:50Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230153,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:58:47Z","workflowName":"Economic phase verification"}]
 +```
 diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
 new file mode 100644
@@ -166,16 +166,16 @@ index 0000000..7fdd219
 --- /dev/null
 +++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
 @@ -0,0 +1,44 @@
-+# Mawdda Platform 2026 — Complete Repair and Simulation Engine History
++# X-MOOD PLATFORM 2026 — Complete Repair and Simulation Engine History
 +
 +- **Bundle ID:** `mawda_audit_20261127T202803Z`
 +- **Generated At (UTC):** `2026-11-27T20:28:03Z`
-+- **Target Branch:** `codex/mawda-full-platform-implementation`
-+- **Simulation Lab Repo:** `productionhome2022-hash/mawdda-5000-simulation-lab` (Start: `d256671abe6275ca0c4dda3bf8e791597c261328` | Pre-Audit HEAD: `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`)
-+- **Main Platform Repo:** `productionhome2022-hash/mawda-platform` (Start: `fefd4cd6264f447ab1affa45a46b617f2ef9077b` | Pre-Audit HEAD: `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`)
++- **Target Branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`
++- **Simulation Lab Repo:** `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` (Start: `d256671abe6275ca0c4dda3bf8e791597c261328` | Pre-Audit HEAD: `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`)
++- **Main Platform Repo:** `productionhome2022-hash/x-mood-platform` (Start: `fefd4cd6264f447ab1affa45a46b617f2ef9077b` | Pre-Audit HEAD: `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`)
 +
 +## 1. Executive Summary
-+Engineering work focused on building, fixing, and scaling the **5,000-persona simulation engine** in `mawdda-5000-simulation-lab` and aligning it with `mawda-platform` on branch `codex/mawda-full-platform-implementation`, achieving `CONCLUSION=success` on GitHub Actions run `#46055971553` with full 5,000-persona lifecycle completion and passing Cloud Functions, retry, load/integration (8/8), and Flutter/Dart suites.
++Engineering work focused on building, fixing, and scaling the **5,000-persona simulation engine** in `X-MOOD PLATFORM-5000-simulation-lab` and aligning it with `x-mood-platform` on branch `codex/X-MOOD PLATFORM-full-platform-implementation`, achieving `CONCLUSION=success` on GitHub Actions run `#46055971553` with full 5,000-persona lifecycle completion and passing Cloud Functions, retry, load/integration (8/8), and Flutter/Dart suites.
 +
 +## 2. Verified Counts From Recorded Evidence
 +- **Total Registry Entries:** 3
@@ -189,13 +189,13 @@ index 0000000..7fdd219
 +
 +## 3. Simulation Lab Commits
 +```text
-+99d8b9a55f9baed93bdd87f8a908525fc1f4d844 | 2026-11-27T22:53:53+03:00 | Mawda Developer | docs(report): add detailed report for run 46055971553
-+896dd5ba40796b3ded04eac9c5d83de5938d6707 | 2026-11-27T22:20:09+03:00 | Mawda Developer | test(load): increase batch sizes across persona-load test and set 1500s timeout
++99d8b9a55f9baed93bdd87f8a908525fc1f4d844 | 2026-11-27T22:53:53+03:00 | X-MOOD PLATFORM Developer | docs(report): add detailed report for run 46055971553
++896dd5ba40796b3ded04eac9c5d83de5938d6707 | 2026-11-27T22:20:09+03:00 | X-MOOD PLATFORM Developer | test(load): increase batch sizes across persona-load test and set 1500s timeout
 +```
 +
 +## 4. Main Platform Commits
 +```text
-+0f7b402fb0c5d5ec37e991577d1cac388fb59f38 | 2026-11-27T22:53:59+03:00 | Mawda Developer | docs(report): add detailed report for run 46055971553
++0f7b402fb0c5d5ec37e991577d1cac388fb59f38 | 2026-11-27T22:53:59+03:00 | X-MOOD PLATFORM Developer | docs(report): add detailed report for run 46055971553
 +```
 +
 +## 5. Bundle Contents
@@ -226,11 +226,11 @@ index 0000000..701e450
 --- /dev/null
 +++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/PLATFORM_INTEGRATION_REPORT.md
 @@ -0,0 +1,5 @@
-+# Mawdda Platform Integration Report
++# X-MOOD PLATFORM Integration Report
 +
-+- **Main Platform Repository:** `productionhome2022-hash/mawda-platform` on branch `codex/mawda-full-platform-implementation` (Ref: `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`).
-+- **Simulation Lab Repository:** `productionhome2022-hash/mawdda-5000-simulation-lab` on branch `codex/mawda-full-platform-implementation` (Ref: `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`).
-+- **Integration Mechanism:** Dispatches `platform_sha` to `mawda-5000-emulator-integration.yml` and runs Cloud Functions and integration tests against Firebase emulators.
++- **Main Platform Repository:** `productionhome2022-hash/x-mood-platform` on branch `codex/X-MOOD PLATFORM-full-platform-implementation` (Ref: `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`).
++- **Simulation Lab Repository:** `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` on branch `codex/X-MOOD PLATFORM-full-platform-implementation` (Ref: `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`).
++- **Integration Mechanism:** Dispatches `platform_sha` to `X-MOOD PLATFORM-5000-emulator-integration.yml` and runs Cloud Functions and integration tests against Firebase emulators.
 diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/POLICY_COMPLIANCE_REPORT.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/POLICY_COMPLIANCE_REPORT.md
 new file mode 100644
 index 0000000..2a6fee8
@@ -239,7 +239,7 @@ index 0000000..2a6fee8
 @@ -0,0 +1,5 @@
 +# Policy & Constitution Compliance Report
 +
-+- **Naming & Language:** Uses English identifiers, file names, and technical keys; uses the official platform name **Mawdda Platform**.
++- **Naming & Language:** Uses English identifiers, file names, and technical keys; uses the official platform name **X-MOOD PLATFORM**.
 +- **Emulator Isolation:** Runs 5,000-persona simulation workloads against Firebase emulators with synthetic test fixtures isolated from production Firebase.
 +- **Execution Guardrails:** No merge to `main`, no production deployment, no billing/Blaze changes, no deletion of prior reports, and no secrets committed.
 diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REMAINING_GAPS.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REMAINING_GAPS.md
@@ -259,9 +259,9 @@ index 0000000..0b9b88d
 +++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REPAIR_REGISTRY.csv
 @@ -0,0 +1,4 @@
 +repair_id,category_type,title,module_area,root_cause,files_affected,fix_description,commit_sha,verification_test,actual_result,status
-+"FIX-001","simulation_engine_improvement","Generate and publish simulation run reports across repositories","Reporting & Evidence Pipeline","Need to archive verified 5000-persona run outputs and expose them on target branches","reports/mawda-5000-run-46055971553-detailed-report.md","Generate detailed markdown report from run logs, save locally, and push to target branch","99d8b9a55f9baed93bdd87f8a908525fc1f4d844","Run #46055971553 evidence & git push verification","Report saved locally and pushed to remote branch","verified"
-+"FIX-002","workflow_and_engine_fix","Resolve exit code 124 / SIGTERM timeouts and increase 5000-persona batch throughput","Simulation Engine & GitHub Actions Workflow","Emulator execution timeout limits and small inBatches sizes relative to 5000-persona lifecycle steps","test/persona-load.integration.test.js; .github/workflows/mawda-5000-emulator-integration.yml","Increase batch sizes in inBatches and raise emulator execution timeout to 1500s","896dd5ba40796b3ded04eac9c5d83de5938d6707","GitHub Actions Run #46055971553","Run #46055971553 completed with CONCLUSION=success and 8/8 load/integration tests passing","verified"
-+"FIX-003","platform_alignment","Platform commit: docs(report): add detailed report for run 46055971553","Mawdda Platform Core","Platform alignment and documentation for persona lifecycle and backend services","mawda-platform","docs(report): add detailed report for run 46055971553","0f7b402fb0c5d5ec37e991577d1cac388fb59f38","Cloud Functions & Platform Integration Suite","Recorded on codex/mawda-full-platform-implementation","verified"
++"FIX-001","simulation_engine_improvement","Generate and publish simulation run reports across repositories","Reporting & Evidence Pipeline","Need to archive verified 5000-persona run outputs and expose them on target branches","reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md","Generate detailed markdown report from run logs, save locally, and push to target branch","99d8b9a55f9baed93bdd87f8a908525fc1f4d844","Run #46055971553 evidence & git push verification","Report saved locally and pushed to remote branch","verified"
++"FIX-002","workflow_and_engine_fix","Resolve exit code 124 / SIGTERM timeouts and increase 5000-persona batch throughput","Simulation Engine & GitHub Actions Workflow","Emulator execution timeout limits and small inBatches sizes relative to 5000-persona lifecycle steps","test/persona-load.integration.test.js; .github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml","Increase batch sizes in inBatches and raise emulator execution timeout to 1500s","896dd5ba40796b3ded04eac9c5d83de5938d6707","GitHub Actions Run #46055971553","Run #46055971553 completed with CONCLUSION=success and 8/8 load/integration tests passing","verified"
++"FIX-003","platform_alignment","Platform commit: docs(report): add detailed report for run 46055971553","X-MOOD PLATFORM Core","Platform alignment and documentation for persona lifecycle and backend services","x-mood-platform","docs(report): add detailed report for run 46055971553","0f7b402fb0c5d5ec37e991577d1cac388fb59f38","Cloud Functions & Platform Integration Suite","Recorded on codex/X-MOOD PLATFORM-full-platform-implementation","verified"
 diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/ROOT_CAUSE_ANALYSIS.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/ROOT_CAUSE_ANALYSIS.md
 new file mode 100644
 index 0000000..badf091
@@ -278,7 +278,7 @@ index 0000000..badf091
 +## 2. exit code 124 / SIGTERM During 5,000-Persona Execution
 +- **Symptom:** Emulator step terminated before completing all 5,000-persona stages in prior runs (`46048630996`, `46050254882`, `46053231523`).
 +- **Root Cause:** Repeated batch loops (`inBatches`) across 5,000 personas exceeded previous timeout windows.
-+- **Resolution:** Increased batch sizes in `test/persona-load.integration.test.js` and increased emulator execution timeout to `1500s` in `.github/workflows/mawda-5000-emulator-integration.yml`, succeeding in run `#46055971553`.
++- **Resolution:** Increased batch sizes in `test/persona-load.integration.test.js` and increased emulator execution timeout to `1500s` in `.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml`, succeeding in run `#46055971553`.
 diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/SIMULATION_ENGINE_DEVELOPMENT.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/SIMULATION_ENGINE_DEVELOPMENT.md
 new file mode 100644
 index 0000000..99ce210
@@ -294,15 +294,15 @@ index 0000000..99ce210
 +## 2. Diff Summary
 +### Simulation Lab (`d256671abe6275ca0c4dda3bf8e791597c261328..99d8b9a55f9baed93bdd87f8a908525fc1f4d844`)
 +```text
-+.../workflows/mawda-5000-emulator-integration.yml  |   2 +-
-+ .../mawda-5000-run-46055971553-detailed-report.md  | 147 +++++++++++++++++++++
++.../workflows/X-MOOD PLATFORM-5000-emulator-integration.yml  |   2 +-
++ .../X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md  | 147 +++++++++++++++++++++
 + test/persona-load.integration.test.js              |  28 ++--
 + 3 files changed, 162 insertions(+), 15 deletions(-)
 +```
 +
 +### Main Platform (`fefd4cd6264f447ab1affa45a46b617f2ef9077b..0f7b402fb0c5d5ec37e991577d1cac388fb59f38`)
 +```text
-+.../mawda-5000-run-46055971553-detailed-report.md  | 147 +++++++++++++++++++++
++.../X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md  | 147 +++++++++++++++++++++
 + 1 file changed, 147 insertions(+)
 +```
 diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/TEST_AND_SIMULATION_RESULTS.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/TEST_AND_SIMULATION_RESULTS.md
@@ -326,7 +326,7 @@ index 0000000..d5028e9
 @@ -0,0 +1,5 @@
 +# GitHub Actions Workflow Repair History
 +
-+- **Workflow:** `.github/workflows/mawda-5000-emulator-integration.yml` on branch `codex/mawda-full-platform-implementation`.
++- **Workflow:** `.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml` on branch `codex/X-MOOD PLATFORM-full-platform-implementation`.
 +- **Change:** Raised emulator execution timeout to `1500s` to prevent premature `exit code 124` / `SIGTERM` termination during full 5,000-persona runs.
 +- **Verified Outcome:** Run `#46055971553` completed with `CONCLUSION=success`.
 diff --git a/artifacts/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/COMMIT_AND_EVIDENCE_INDEX.md b/artifacts/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/COMMIT_AND_EVIDENCE_INDEX.md
@@ -348,12 +348,12 @@ index 0000000..44b9d5e
 +/data/data/com.termux/files/home/.cache/gh/run-log-46050254882-1795804358.zip
 +/data/data/com.termux/files/home/.cache/gh/run-log-46053231523-1795805852.zip
 +/data/data/com.termux/files/home/.cache/gh/run-log-46055971553-1795807214.zip
-+/data/data/com.termux/files/home/Mawdda-Workspace/mawda-platform/audit-reports
-+/data/data/com.termux/files/home/Mawdda-Workspace/mawda-platform/audit-reports/merged-pr-audit-20261126T173723Z
-+/data/data/com.termux/files/home/Mawdda-Workspace/mawda-platform/docs/audit
-+/data/data/com.termux/files/home/Mawdda-Workspace/mawda-platform/docs/audits
-+/data/data/com.termux/files/home/Mawdda-Workspace/mawda-platform/docs/mawdda-comprehensive-audit-20261121T042744Z
-+/data/data/com.termux/files/home/Mawdda-Workspace/mawda-platform/infra/audit-archive
++/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audit-reports
++/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audit-reports/merged-pr-audit-20261126T173723Z
++/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit
++/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits
++/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
++/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/infra/audit-archive
 +/data/data/com.termux/files/home/exec_step1.sh
 +/data/data/com.termux/files/home/exec_step10.sh
 +/data/data/com.termux/files/home/exec_step11.sh
@@ -406,16 +406,16 @@ index 0000000..44b9d5e
 +/data/data/com.termux/files/home/exec_step7.sh
 +/data/data/com.termux/files/home/exec_step8.sh
 +/data/data/com.termux/files/home/exec_step9.sh
-+/data/data/com.termux/files/home/mawda-platform/functions/lib/audit-archive.js
-+/data/data/com.termux/files/home/mawda-platform/functions/lib/owner-audit-chain.js
-+/data/data/com.termux/files/home/mawda-platform/functions/lib/owner-audit-export.js
-+/data/data/com.termux/files/home/mawda-platform/functions/src/audit-archive.ts
-+/data/data/com.termux/files/home/mawda-platform/functions/src/owner-audit-chain.ts
-+/data/data/com.termux/files/home/mawda-platform/functions/src/owner-audit-export.ts
-+/data/data/com.termux/files/home/mawda-platform/functions/test/audit-archive.test.js
-+/data/data/com.termux/files/home/mawda-platform/functions/test/owner-audit-chain.test.js
-+/data/data/com.termux/files/home/mawda-platform/functions/test/owner-audit-export.test.js
-+/data/data/com.termux/files/home/mawda-platform/infra/audit-archive
++/data/data/com.termux/files/home/x-mood-platform/functions/lib/audit-archive.js
++/data/data/com.termux/files/home/x-mood-platform/functions/lib/owner-audit-chain.js
++/data/data/com.termux/files/home/x-mood-platform/functions/lib/owner-audit-export.js
++/data/data/com.termux/files/home/x-mood-platform/functions/src/audit-archive.ts
++/data/data/com.termux/files/home/x-mood-platform/functions/src/owner-audit-chain.ts
++/data/data/com.termux/files/home/x-mood-platform/functions/src/owner-audit-export.ts
++/data/data/com.termux/files/home/x-mood-platform/functions/test/audit-archive.test.js
++/data/data/com.termux/files/home/x-mood-platform/functions/test/owner-audit-chain.test.js
++/data/data/com.termux/files/home/x-mood-platform/functions/test/owner-audit-export.test.js
++/data/data/com.termux/files/home/x-mood-platform/infra/audit-archive
 +/data/data/com.termux/files/home/mawda_audit_archives
 +/data/data/com.termux/files/home/mawda_audit_archives/mawda_audit_20261127T202803Z
 +/data/data/com.termux/files/home/mawda_audit_archives/mawda_full_audit_2h_20261127T203641Z
@@ -425,14 +425,14 @@ index 0000000..44b9d5e
 +/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/audit-reports/merged-pr-audit-20261126T173723Z
 +/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/docs/audit
 +/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/docs/audits
-+/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/docs/mawdda-comprehensive-audit-20261121T042744Z
++/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
 +/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/infra/audit-archive
 +/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/o/report.md
 +/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/audit-reports
 +/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/audit-reports/merged-pr-audit-20261126T173723Z
 +/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/docs/audit
 +/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/docs/audits
-+/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/docs/mawdda-comprehensive-audit-20261121T042744Z
++/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
 +/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/infra/audit-archive
 +/data/data/com.termux/files/home/mawda_comprehensive_audit_and_publish.sh
 +/data/data/com.termux/files/home/mawda_d_20261127T162859Z/o/report.md
@@ -441,11 +441,11 @@ index 0000000..44b9d5e
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/audit-reports/merged-pr-audit-20261126T173723Z
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/docs/audit
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/docs/audits
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/docs/mawdda-comprehensive-audit-20261121T042744Z
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/infra/audit-archive
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/mawda-5000-run-46055971553-detailed-report.md
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/audit
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/mawda-5000-run-46055971553-detailed-report.md
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46048630996_full.log
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46050254882_full.log
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46053231523_full.log
@@ -454,54 +454,54 @@ index 0000000..44b9d5e
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/audit-reports/merged-pr-audit-20261126T173723Z
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/docs/audit
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/docs/audits
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/docs/mawdda-comprehensive-audit-20261121T042744Z
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
 +/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/infra/audit-archive
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/mawda-5000-run-46055971553-detailed-report.md
++/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 +/data/data/com.termux/files/home/mawda_forensic_audit_20261121T115934Z
 +/data/data/com.termux/files/home/mawda_full_audit_work_mawda_full_audit_2h_20261127T203641Z
 +/data/data/com.termux/files/home/mawda_index_forensic_audit.sh
-+/data/data/com.termux/files/home/mawdda-audit-M7ey39
-+/data/data/com.termux/files/home/mawdda-audit-M7ey39/repo/docs/audit
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/audit
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive-full.txt
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive.txt
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-audit-profile-store.txt
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive-full.txt
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive.txt
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-audit-profile-store.txt
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/functions/src/audit-archive.ts
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/functions/src/owner-audit-chain.ts
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/functions/src/owner-audit-export.ts
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/functions/test/audit-archive.test.js
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/functions/test/owner-audit-chain.test.js
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/functions/test/owner-audit-export.test.js
-+/data/data/com.termux/files/home/mawdda-audit-publish-20261121T043933Z-9c2727cc/infra/audit-archive
-+/data/data/com.termux/files/home/mawdda-audit-reports
-+/data/data/com.termux/files/home/mawdda-audit-reports/20261121T043933Z-9c2727cc/09-previous-audit-discovery.txt
-+/data/data/com.termux/files/home/mawdda-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive
-+/data/data/com.termux/files/home/mawdda-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive-full
-+/data/data/com.termux/files/home/mawdda-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store
-+/data/data/com.termux/files/home/mawdda-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-governance-audit-2026-11-19
-+/data/data/com.termux/files/home/mawdda-audit-reports/20261121T043933Z-9c2727cc/branches/codex_phase1-branch-governance-audit-2026-11-20
-+/data/data/com.termux/files/home/mawdda-audit-v2-kWq439
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-audit-archive-full.txt
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-audit-archive.txt
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-deep-audit-profile-store.txt
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-audit-archive-full.txt
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-audit-archive.txt
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-deep-audit-profile-store.txt
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/report/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/repository/docs/mawdda-comprehensive-audit-20261121T042744Z
-+/data/data/com.termux/files/home/mawdda-audit-v3-20261121T042744Z/repository/infra/audit-archive
-+/data/data/com.termux/files/home/mawdda-pr-audit-20261126T170827Z
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-M7ey39
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-M7ey39/repo/docs/audit
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/audit
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive-full.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-audit-profile-store.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive-full.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-audit-profile-store.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/src/audit-archive.ts
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/src/owner-audit-chain.ts
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/src/owner-audit-export.ts
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/test/audit-archive.test.js
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/test/owner-audit-chain.test.js
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/test/owner-audit-export.test.js
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/infra/audit-archive
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/09-previous-audit-discovery.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive-full
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-governance-audit-2026-11-19
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_phase1-branch-governance-audit-2026-11-20
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v2-kWq439
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-audit-archive-full.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-audit-archive.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-deep-audit-profile-store.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-audit-archive-full.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-audit-archive.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-deep-audit-profile-store.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/repository/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
++/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/repository/infra/audit-archive
++/data/data/com.termux/files/home/X-MOOD PLATFORM-pr-audit-20261126T170827Z
 ```

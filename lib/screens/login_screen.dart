@@ -37,7 +37,7 @@ class _LoginScreenState extends State<LoginScreen> {
       context: context,
       builder: (dialogContext) => StatefulBuilder(
         builder: (context, setDialogState) => AlertDialog(
-          title: const Text('إشعار خصوصية مودة'),
+          title: const Text('إشعار خصوصية X-MOOD PLATFORM'),
           content: SizedBox(
             width: 520,
             height: MediaQuery.sizeOf(context).height * 0.58,
@@ -256,7 +256,7 @@ class _LoginScreenState extends State<LoginScreen> {
         // on the verification screen and reloads it when the user returns.
         if (mounted) setState(() {
           _register = false;
-          _message = 'تم إنشاء الحساب وحفظ إقرار الخصوصية. افتح رسالة التحقق ثم ارجع إلى مودة واضغط «لقد تحققت، تحديث الحالة».';
+          _message = 'تم إنشاء الحساب وحفظ إقرار الخصوصية. افتح رسالة التحقق ثم ارجع إلى X-MOOD PLATFORM واضغط «لقد تحققت، تحديث الحالة».';
         });
       } else {
         try {
@@ -346,7 +346,7 @@ class _LoginScreenState extends State<LoginScreen> {
             child: Form(key: _formKey, child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               const Icon(Icons.favorite, color: Color(0xFF56B4E9), size: 64),
               const SizedBox(height: 12),
-              const Text('مودة | Mawdda', textAlign: TextAlign.center,
+              const Text('X-MOOD PLATFORM | X-MOOD PLATFORM', textAlign: TextAlign.center,
                 style: TextStyle(color: Colors.white, fontSize: 28, fontWeight: FontWeight.bold)),
               const SizedBox(height: 8),
               Text(_register ? 'إنشاء حساب دخول' : 'تسجيل الدخول',

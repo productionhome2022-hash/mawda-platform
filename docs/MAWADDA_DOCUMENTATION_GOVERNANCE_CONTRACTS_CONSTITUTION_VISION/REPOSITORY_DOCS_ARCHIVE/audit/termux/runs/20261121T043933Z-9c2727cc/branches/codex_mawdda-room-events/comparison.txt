@@ -1,6 +1,6 @@
-Branch: codex/mawdda-room-events
+Branch: codex/X-MOOD PLATFORM-room-events
 Branch SHA: b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -26,7 +26,7 @@ M	infra/audit-archive/README.md
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-b0b5214a (origin/codex/mawdda-room-events) Document full approved audit collection archive coverage
+b0b5214a (origin/codex/X-MOOD PLATFORM-room-events) Document full approved audit collection archive coverage
 dc1127ca Archive verification privacy media profile deletion and room audit collections
 63d1816d Correct newline assertion for audit collection archive payload
 9e82df8f Test immutable archive manifests for audit collections

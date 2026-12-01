@@ -54,7 +54,7 @@ def patch_android_plugin_compile_sdk(pub_cache: Path) -> list[Path]:
 def main() -> None:
     pub_cache = Path(os.environ.get("PUB_CACHE", Path.home() / ".pub-cache")).expanduser()
     patched = patch_android_plugin_compile_sdk(pub_cache)
-    print(f"Mawdda: patched compileSdk=36 in {len(patched)} Flutter Android plugin module(s).")
+    print(f"X-MOOD PLATFORM: patched compileSdk=36 in {len(patched)} Flutter Android plugin module(s).")
     for path in patched:
         print(f"  - {path}")
 

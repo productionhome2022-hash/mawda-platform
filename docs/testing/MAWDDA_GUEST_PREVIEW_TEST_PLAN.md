@@ -1,7 +1,7 @@
-# Mawdda Guest Preview — Runtime and Acceptance Plan
+# X-MOOD PLATFORM Guest Preview — Runtime and Acceptance Plan
 
 Date: 14 November 2026  
-Branch: `codex/mawda-full-platform-implementation`  
+Branch: `codex/X-MOOD PLATFORM-full-platform-implementation`  
 Environment: Firebase Auth / Firestore Emulator only
 
 ## Guest entry contract

@@ -33,3 +33,6 @@ firestore-debug.log
 functions/.mawdda-test-credentials.local.json
 .mawdda-test-credentials.local.json
 functions/.emulator-data/
+.gcloud.env
+.cloudflare.env
+.storage.env

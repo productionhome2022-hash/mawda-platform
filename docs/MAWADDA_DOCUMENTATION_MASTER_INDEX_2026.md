@@ -2,18 +2,18 @@
 
 ---
 
-# فهرس الوثائق ومصالحة المصادر — Mawdda 2026
+# فهرس الوثائق ومصالحة المصادر — X-MOOD PLATFORM 2026
 
 **تاريخ الحصر:** 19 نوفمبر 2026  
 **الفترة المطلوبة:** 16–19 نوفمبر 2026 (UTC)  
-**الفرع المرجعي الأصلي:** `codex/mawda-full-platform-implementation`  
+**الفرع المرجعي الأصلي:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 **فرع توحيد خطة المرحلة الاقتصادية:** `codex/economic-phase-controlled-integration-2026-11-19`
 
 ## الملفات المركزية الجديدة
 - [سجل العقود والحوكمة الموحد](MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
 - [سجل المسميات القياسية والهوية الإدارية والعملة NOM-001](MAWADDA_CANONICAL_NOMENCLATURE_AND_ROLE_CATALOG_2026.md)
 - [اتفاقية سيادة Super Owner والتفويض](OWNER_SOVEREIGN_AUTHORITY_AND_DELEGATION_CONSTITUTION.md)
-- [دستور مودة الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md)
+- [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md)
 - [الرؤية الشاملة الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md)
 - [سجل القرارات والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
 
@@ -58,7 +58,7 @@
 4. تبقى سياسة اختيار الاحتفاظ وموافقة الطرفين معلقة.
 5. المكافأة البيومترية 1,500 بيتاكوينز كانت معطلة وفق حالة السياسة المسجلة في لقطة هذا الفهرس. **تحديث لاحق:** قرار BIO-002 بتاريخ 20 نوفمبر 2026 supersedes شرط الإثبات الخادمي التشفيري/إثبات الجهاز؛ يكفي اعتماد Super Owner الشخصي للأدلة، وتُمنح 1,500 BetaCoins بعد القبول عبر الدفتر المركزي، مع بقاء الضوابط الخادمية والذرية ومنع التكرار والاختبارات إلزامية.
 6. فوترة المكالمات المفتوحة ودفع العمولة والدفع الآلي تبقى معطلة حتى استكمال الشروط والاختبارات والموافقة.
-7. شعار الشركة الرسمي أصل مستقل؛ لا يُستبدل بشعار Mawdda، ولا تُنشأ نسخة مصطنعة. يلزم ربط ملف الأصل المصدق من المالك في سجل الأصول.
+7. شعار الشركة الرسمي أصل مستقل؛ لا يُستبدل بشعار X-MOOD PLATFORM، ولا تُنشأ نسخة مصطنعة. يلزم ربط ملف الأصل المصدق من المالك في سجل الأصول.
 8. لا دمج إلى main أو نشر أو إنتاج أو فوترة أو موارد مدفوعة دون موافقة مستقلة.
 
 ## بوابة مراجعة المالك
@@ -99,7 +99,7 @@
 
 ## سياسة الفرع المرجعي الموحد — قرار ملزم 20 نوفمبر 2026
 
-- [سياسة فرع التطوير الموحد الواحد وخطة المصالحة والتنفيذ](MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md) — GOV-DEV-001. المرجع الإلزامي لهيكل Git، وإدارة التطوير، ونقل الأعمال القديمة، والبناء والاختبار، وبوابات الانتقال إلى الإنتاج. الفرع الوحيد: `codex/mawda-full-platform-implementation`. `main` للإنتاج فقط.
+- [سياسة فرع التطوير الموحد الواحد وخطة المصالحة والتنفيذ](MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md) — GOV-DEV-001. المرجع الإلزامي لهيكل Git، وإدارة التطوير، ونقل الأعمال القديمة، والبناء والاختبار، وبوابات الانتقال إلى الإنتاج. الفرع الوحيد: `codex/X-MOOD PLATFORM-full-platform-implementation`. `main` للإنتاج فقط.
 - هذه السياسة تتقدم على أي خطة أو مستند أقدم يقترح فرع تكامل أو فرع تطوير موازياً. تبقى المستندات التاريخية محفوظة بوصفها سجلاً للحالة السابقة، ولا تنشئ سلطة تشغيلية منافسة.
 
 
@@ -115,8 +115,8 @@
 
 أصبحت النسخة المركزية المحدثة في [قسم التوثيق والحوكمة والعقود والدستور والرؤية الشاملة](MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md).
 
-- [دستور مودة الموحد الشامل — الإصدار 2.0](MAWADDA_UNIFIED_CONSTITUTION_2026.md): المرجع الموحد للسياسات والحوكمة والحدود.
-- [الرؤية الشاملة الموحدة لمودة — الإصدار 2.0](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md): المرجع الموحد لتجربة المنتج ونطاق المنصة.
+- [دستور X-MOOD PLATFORM الموحد الشامل — الإصدار 2.0](MAWADDA_UNIFIED_CONSTITUTION_2026.md): المرجع الموحد للسياسات والحوكمة والحدود.
+- [الرؤية الشاملة الموحدة لX-MOOD PLATFORM — الإصدار 2.0](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md): المرجع الموحد لتجربة المنتج ونطاق المنصة.
 - [سجل توحيد الدستور والرؤية والتعديلات](MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md): سجل زمني ومصفوفة مصادر وفجوات.
 - [سجل المصادر الكامل](MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/MASTER_SOURCE_INVENTORY.tsv): 1,133 مساراً في لقطة الجرد، مع تصنيف أولي وروابط أصلية.
 
@@ -153,7 +153,7 @@
 - [سجل النقل الزمني الكامل: التاريخ المستنتج من اسم/مسار الملف، SHA للمحتوى، المصدر والمسار الأصلي](governance/RECOVERY_DOCUMENT_MIGRATION_CHRONOLOGY_2026-11-24.csv).
 - قاعدة الترتيب: التواريخ الصريحة في أسماء/مسارات الملفات أولاً تصاعدياً؛ الملفات التي لا يظهر في مسارها تاريخ موثوق تأتي بعدها أبجدياً. لا يُدّعى أن ترتيب الاسم يعادل تاريخ الإنشاء إذا لم يتوفر دليل.
 - النسخ الوثائقية العشر التي اختلف محتواها بين Full Platform وRecovery محفوظة كما هي في docs/_archive/recovery-conflict-snapshots-2026-11-24/، مع إبقاء النسخ المرجعية الموجودة في Full دون استبدال صامت.
-- المصدر: codex/mawda-recovery-integration-2026-11-21 عند 990b419a81651c66a2c02ccb5e0af596c4cc8f4a. رأس Full Platform الأب قبل النقل: 5f7fc7bfafe0bcfbe339efb47cb1e6dd3ff05f7e.
+- المصدر: codex/X-MOOD PLATFORM-recovery-integration-2026-11-21 عند 990b419a81651c66a2c02ccb5e0af596c4cc8f4a. رأس Full Platform الأب قبل النقل: 5f7fc7bfafe0bcfbe339efb47cb1e6dd3ff05f7e.
 - لا يشمل هذا النقل اعتماد تغييرات Recovery البرمجية؛ اختلافات الكود تظل ضمن المصالحة البرمجية المنفصلة.
 
 ## مركزية الوثائق والسجلات في Full Platform — تحديث 2026-11-25
@@ -182,8 +182,8 @@ The older historical scope statements in this index (including restrictions on o
  
 ## توجيه حاكم لتوحيد المنصة ومصالحة ما بعد 18 نوفمبر — 2026-11-30
 
-- [MAWDDA — الوثيقة الحاكمة لتوحيد المنصة ومصالحة ما بعد 18 نوفمبر وبوابات الإطلاق التجريبي](governance/MAWDDA_UNIFIED_PLATFORM_INTEGRATION_AND_PILOT_GOVERNING_DIRECTIVE_2026-11-30.md).
-- معرّف الوثيقة: `MAWDDA-GOV-UNIFIED-PLATFORM-PILOT-2026-11-30`، الإصدار 1.0.
+- [X-MOOD PLATFORM — الوثيقة الحاكمة لتوحيد المنصة ومصالحة ما بعد 18 نوفمبر وبوابات الإطلاق التجريبي](governance/MAWDDA_UNIFIED_PLATFORM_INTEGRATION_AND_PILOT_GOVERNING_DIRECTIVE_2026-11-30.md).
+- معرّف الوثيقة: `X-MOOD PLATFORM-GOV-UNIFIED-PLATFORM-PILOT-2026-11-30`، الإصدار 1.0.
 - تضبط الوثيقة ترتيب المرجعيات الزمنية، وتوحيد F01–F33، ومسارات P02-A إلى P02-D، وسجل الفجوات، وأدلة الاختبار وبوابات الإطلاق التجريبي.
 - المستودع الرئيسي هو مصدر حقيقة كود المنتج؛ نسخة المختبر مرآة توثيقية لهذه الوثيقة ولا تنقل ملكية تنفيذ المنتج إلى المختبر.
 - لا تمثل الوثيقة إعلان جاهزية أو تفويضاً بالنشر أو تعديل الإنتاج؛ تظل حالة الجاهزية رهناً بأدلة exact SHA وموافقة المالك.
@@ -192,9 +192,9 @@ The older historical scope statements in this index (including restrictions on o
 
 ## تحديث حاكم — الإغلاق النهائي لمراجع الفروع الإضافية والحظر المطلق — 2026-11-30
 
-- تم تحديث [الوثيقة الحاكمة لتوحيد المنصة وبوابات الإطلاق التجريبي](governance/MAWDDA_UNIFIED_PLATFORM_INTEGRATION_AND_PILOT_GOVERNING_DIRECTIVE_2026-11-30.md)، وإضافة الملحق 1.2 بالمعرّف `MAWDDA-GOV-ABSOLUTE-SINGLE-BRANCH-2026-11-30`.
-- يفرض الملحق حظراً مطلقاً على إنشاء أو فتح أو إعادة إنشاء أو استخدام أي فرع آخر لأي عمل يخص Mawdda، بما في ذلك التطوير والبناء والإصلاح والاختبار والتكامل والمراجعة والتوثيق والأتمتة، ويلزم جميع الفرق والأشخاص والمساعدين والأدوات وCI.
-- جسم المنصة الوحيد ومكان جميع تغييرات المنتج هو `productionhome2022-hash/mawda-platform` على `codex/mawda-full-platform-implementation`. لا فروع ميزات أو إصلاح أو تجربة أو PR أو فروع مؤقتة أو آلية.
+- تم تحديث [الوثيقة الحاكمة لتوحيد المنصة وبوابات الإطلاق التجريبي](governance/MAWDDA_UNIFIED_PLATFORM_INTEGRATION_AND_PILOT_GOVERNING_DIRECTIVE_2026-11-30.md)، وإضافة الملحق 1.2 بالمعرّف `X-MOOD PLATFORM-GOV-ABSOLUTE-SINGLE-BRANCH-2026-11-30`.
+- يفرض الملحق حظراً مطلقاً على إنشاء أو فتح أو إعادة إنشاء أو استخدام أي فرع آخر لأي عمل يخص X-MOOD PLATFORM، بما في ذلك التطوير والبناء والإصلاح والاختبار والتكامل والمراجعة والتوثيق والأتمتة، ويلزم جميع الفرق والأشخاص والمساعدين والأدوات وCI.
+- جسم المنصة الوحيد ومكان جميع تغييرات المنتج هو `productionhome2022-hash/x-mood-platform` على `codex/X-MOOD PLATFORM-full-platform-implementation`. لا فروع ميزات أو إصلاح أو تجربة أو PR أو فروع مؤقتة أو آلية.
 - اكتملت عملية حذف مرجعي `audit/execution-report-20261127T104649Z` و`codex/repair-firebase-workflow-guard-20261127` بعد حفظ المحتوى الفريد والتحقق منه. أظهرت مخرجات Termux `SUCCESS: exactly one branch remains.` وأكد فحص GitHub اللاحق وجود الفرع المعتمد وحده.
 - [سجل مصالحة الفروع المحدث](governance/MAWDDA_SINGLE_PRODUCT_BRANCH_RECONCILIATION_2026-11-30.md) يوثق الفحص والنقل والحذف والتحقق وحدود العملية.
 - Commit تحديث الوثيقة الحاكمة: `9b7b6481b611a9435bbbed5c35119febce62749c`.

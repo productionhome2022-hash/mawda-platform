@@ -1,6 +1,6 @@
-Branch: codex/mawdda-store-entitlement-hardening-v2
+Branch: codex/X-MOOD PLATFORM-store-entitlement-hardening-v2
 Branch SHA: 7506f5d4034b58477fe0bfbc28ab90ead4f77eb0
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -20,7 +20,7 @@ M	functions/test/integration/wallet-store.integration.test.js
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-7506f5d4 (origin/codex/mawdda-store-entitlement-hardening-v2) test: cover every enabled store entitlement and idempotent purchase
+7506f5d4 (origin/codex/X-MOOD PLATFORM-store-entitlement-hardening-v2) test: cover every enabled store entitlement and idempotent purchase
 
 --- Merge-tree compatibility check ---
 MERGE_TREE: CONFLICT

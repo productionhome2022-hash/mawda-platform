@@ -1,11 +1,11 @@
-Compared branch: codex/mawdda-retention-approval-ci-repair-2026-11-19
-Target branch: codex/mawda-full-platform-implementation
+Compared branch: codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 === COMMIT RELATIONSHIP ===
 395	17
 
 === CHANGE SUMMARY ===
- .github/workflows/mawdda-domain-regression.yml     |  1 +
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |  1 +
  .github/workflows/validate.yml                     |  1 +
  docs/IMPLEMENTATION_TRACEABILITY.md                |  2 +-
  .../MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md | 10 ++++
@@ -18,7 +18,7 @@ Target branch: codex/mawda-full-platform-implementation
  10 files changed, 91 insertions(+), 20 deletions(-)
 
 === CHANGED PATHS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md

@@ -1,9 +1,9 @@
-# ملحق تفويض المالك — الاقتصاد التجريبي والتحصيل داخل Mawdda
+# ملحق تفويض المالك — الاقتصاد التجريبي والتحصيل داخل X-MOOD PLATFORM
 
 - التاريخ: 2026-11-26
 - الحالة: توجيه مالك صريح مسجل كملحق تنفيذي
-- المستودع: `productionhome2022-hash/mawda-platform`
-- فرع التنفيذ الوحيد: `codex/mawda-full-platform-implementation`
+- المستودع: `productionhome2022-hash/x-mood-platform`
+- فرع التنفيذ الوحيد: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - المرجعان الحاكمان للمكان والمنهج: `FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md` و`FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
 
 ## 1. توجيه المالك

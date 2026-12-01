@@ -1,9 +1,9 @@
-# توجيه تنفيذ توحيد Mawdda داخل Full Platform
+# توجيه تنفيذ توحيد X-MOOD PLATFORM داخل Full Platform
 
 **التاريخ:** 2026-11-25  
 **الحالة:** توجيه تنفيذي معتمد من مالك المشروع  
-**المستودع:** `productionhome2022-hash/mawda-platform`  
-**فرع العمل الوحيد المستهدف:** `codex/mawda-full-platform-implementation`
+**المستودع:** `productionhome2022-hash/x-mood-platform`  
+**فرع العمل الوحيد المستهدف:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 ## 1. مبدأ التنفيذ
 

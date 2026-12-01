@@ -1,7 +1,7 @@
 # Semantic review batch 017 — group-call settlement lifecycle candidates 205–216
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Target HEAD at report creation: 2f6f1224af0216da28e74cfee266b86d6f95cd83
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 205–216 from codex/economic-phase-completion-2026-11-18.

@@ -262,7 +262,7 @@ index 5e958699..24992f90 100644
  
    Future<void> _purchase(Map<String, dynamic> item) async {
      final itemId = item['itemId'] as String?;
-     final name = item['name'] as String? ?? 'عنصر مودة';
+     final name = item['name'] as String? ?? 'عنصر X-MOOD PLATFORM';
      final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
      if (itemId == null || itemId.isEmpty || price <= 0 || _purchasingItemId != null) return;
      final confirmed = await showDialog<bool>(
@@ -360,7 +360,7 @@ index 5e958699..24992f90 100644
    Widget build(BuildContext context) {
      return Scaffold(
        appBar: AppBar(
-         title: const Text('متجر مودة'),
+         title: const Text('متجر X-MOOD PLATFORM'),
          actions: [
            IconButton(
              tooltip: 'تحديث الكتالوج',
@@ -406,7 +406,7 @@ index 5e958699..24992f90 100644
                      Icon(Icons.shopping_bag_outlined, size: 56),
                      SizedBox(height: 16),
                      Text(
-                       'يجري تجهيز متجر مودة.',
+                       'يجري تجهيز متجر X-MOOD PLATFORM.',
                        style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
                      ),
                      SizedBox(height: 8),
@@ -469,7 +469,7 @@ index 5e958699..24992f90 100644
 +                  ),
 +                ),
 +              ...visibleItems.map((item) {
-                 final name = item['name'] as String? ?? 'عنصر من مودة';
+                 final name = item['name'] as String? ?? 'عنصر من X-MOOD PLATFORM';
                  final description = item['description'] as String? ?? '';
                  final category = item['category'] as String? ?? 'feature';
                  final price = (item['priceCoins'] as num?)?.toInt() ?? 0;

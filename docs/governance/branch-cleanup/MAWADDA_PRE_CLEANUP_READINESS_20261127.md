@@ -1,7 +1,7 @@
-# Mawdda Pre-Cleanup Readiness Audit — 2026-11-27
+# X-MOOD PLATFORM Pre-Cleanup Readiness Audit — 2026-11-27
 
-Repository: `productionhome2022-hash/mawda-platform`
-Canonical development branch: `codex/mawda-full-platform-implementation`
+Repository: `productionhome2022-hash/x-mood-platform`
+Canonical development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 Audited development HEAD: `c840e7953cbd6e588774d6ea4e7a618a53e2bb53`
 Scope: read-only GitHub refs, pull-request inventory, prior cleanup evidence, SHA-recovery ledger, and CI evidence. No refs, PRs, tags, production resources, or Firebase resources were modified.
 
@@ -10,7 +10,7 @@ Scope: read-only GitHub refs, pull-request inventory, prior cleanup evidence, SH
 Observed directly from GitHub on 2026-11-27:
 - Branch refs: 2.
   - `main` — `860b503af3aad8be3292917366b9274b67c5ff9e` — retain.
-  - `codex/mawda-full-platform-implementation` — `c840e7953cbd6e588774d6ea4e7a618a53e2bb53` — retain as canonical development body.
+  - `codex/X-MOOD PLATFORM-full-platform-implementation` — `c840e7953cbd6e588774d6ea4e7a618a53e2bb53` — retain as canonical development body.
 - Tags: 0.
 - Pull requests returned: 79; open: 0; closed: 79; merged: 33; closed without merge: 46.
 - No branch or tag is currently a deletion candidate: only the two required refs remain, and no tags exist.
@@ -48,9 +48,9 @@ No merge to `main` is authorized by this report.
 ## 5. CI evidence at audited HEAD
 
 At `c840e7953cbd6e588774d6ea4e7a618a53e2bb53`:
-- Mawdda Test Center: completed successfully (run 45968851912); backend/Firebase/emulator journey job passed; Flutter analysis/tests/web release build job passed.
+- X-MOOD PLATFORM Test Center: completed successfully (run 45968851912); backend/Firebase/emulator journey job passed; Flutter analysis/tests/web release build job passed.
 - Economic phase verification: completed successfully (run 45968852709).
-- The four-workflow set (Mawdda Test Center, Validate Mawda, Economic phase verification, Mawdda economy regression) completed successfully at the immediately prior SHA `d1746364b7894cf069da1475c7067d91ca1f4a4f`, not at the audited HEAD.
+- The four-workflow set (X-MOOD PLATFORM Test Center, Validate X-MOOD PLATFORM, Economic phase verification, X-MOOD PLATFORM economy regression) completed successfully at the immediately prior SHA `d1746364b7894cf069da1475c7067d91ca1f4a4f`, not at the audited HEAD.
 - Several runs on earlier superseded SHAs were cancelled; two older runs on `b2a770fa562c1bc0f86ec82bd441a1e867186694` failed. These are not current-HEAD failures, but the full four-workflow matrix has not been demonstrated on `c840e795...`.
 
 CI success does not establish full functional closure, production readiness, live SFU/TURN operation, or 5,000-persona acceptance.

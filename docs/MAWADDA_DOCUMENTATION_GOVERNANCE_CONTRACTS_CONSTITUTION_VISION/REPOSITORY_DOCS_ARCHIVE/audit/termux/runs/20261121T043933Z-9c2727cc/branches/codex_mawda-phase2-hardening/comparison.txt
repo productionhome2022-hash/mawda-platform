@@ -1,6 +1,6 @@
-Branch: codex/mawda-phase2-hardening
+Branch: codex/X-MOOD PLATFORM-phase2-hardening
 Branch SHA: f8abd722ececc988c555f0400cc7b558e762ae5a
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -64,7 +64,7 @@ A	scanner/test/server.test.mjs
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-f8abd722 (origin/codex/mawda-phase2-hardening) docs(media): record owner-only download gate after clean verdict
+f8abd722 (origin/codex/X-MOOD PLATFORM-phase2-hardening) docs(media): record owner-only download gate after clean verdict
 c08675a7 test(media): prevent owner access to unscanned originals
 9bbe8d12 security(media): block owner downloads of unscanned or rejected originals
 de61bd2a docs(scanner): document fail-closed signature freshness limit

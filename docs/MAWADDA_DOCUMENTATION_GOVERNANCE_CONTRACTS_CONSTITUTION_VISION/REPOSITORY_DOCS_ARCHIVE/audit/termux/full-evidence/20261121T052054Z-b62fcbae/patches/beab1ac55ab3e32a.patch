@@ -121,14 +121,14 @@ index 5f32a2e0..184ebf18 100644
          chatId,
          messageId,
          title: "رسالة جديدة",
-         body: "لديك رسالة جديدة. افتح مودة لقراءتها.",
+         body: "لديك رسالة جديدة. افتح X-MOOD PLATFORM لقراءتها.",
          isRead: false,
          createdAt,
        });
        return { chatId, messageId, replayed: false };
      });
      if (!result.replayed) {
-       await sendPushToMember(recipientUid, "رسالة جديدة في مودة", "لديك رسالة جديدة. افتح مودة لقراءتها.",
+       await sendPushToMember(recipientUid, "رسالة جديدة في X-MOOD PLATFORM", "لديك رسالة جديدة. افتح X-MOOD PLATFORM لقراءتها.",
          { type: "direct_message", chatId, messageId });
      }
      return result;
@@ -227,7 +227,7 @@ index 5f32a2e0..184ebf18 100644
          deletionPending: data.deletionPending === true,
          deletedForRequester: Array.isArray(data.deletedForUids) && data.deletedForUids.includes(uid),
          senderLabel: data.isPlatformOwnerMessage === true
-           ? (typeof data.senderLabel === "string" ? data.senderLabel : "إدارة منصة مودة")
+           ? (typeof data.senderLabel === "string" ? data.senderLabel : "إدارة منصة X-MOOD PLATFORM")
            : null,
          isPlatformOwnerMessage: data.isPlatformOwnerMessage === true,
          liveStream: data.liveStream ?? null,
@@ -309,7 +309,7 @@ index 5f32a2e0..184ebf18 100644
 +      peer.displayName,
 +      peer.fullName,
 +      peer.username,
-+    ].find((value) => typeof value === "string" && value.trim().length > 0) ?? "عضو مودة";
++    ].find((value) => typeof value === "string" && value.trim().length > 0) ?? "عضو X-MOOD PLATFORM";
 +    return [{
 +      chatId: chat.document.id,
 +      peerUid: chat.peerUid,
@@ -550,7 +550,7 @@ index 5f32a2e0..184ebf18 100644
      throw new HttpsError("invalid-argument", "بيانات مشاركة المالك أو تسمية الظهور غير صالحة.");
    }
    const labels = {
-     platform_admin: "إدارة منصة مودة",
+     platform_admin: "إدارة منصة X-MOOD PLATFORM",
      super_admin: "السوبر أدمن",
      anonymous: "مجهول",
    } as const;
@@ -591,7 +591,7 @@ index 06ba0004..d3d0185d 100644
        });
        tx.create(notificationRef, {
          notificationId: messageId, type: "direct_message", senderUid, chatId, messageId,
-         title: artifact.category === "document" ? "مستند من إدارة مودة" : "مرفق جديد", body: "لديك مرفق جديد في محادثة مودة.",
+         title: artifact.category === "document" ? "مستند من إدارة X-MOOD PLATFORM" : "مرفق جديد", body: "لديك مرفق جديد في محادثة X-MOOD PLATFORM.",
          isRead: false, createdAt: now,
        });
        tx.update(assetRef, {
@@ -763,7 +763,7 @@ index 06ba0004..d3d0185d 100644
    }
    const expiresAt = Date.now() + 2 * 60 * 1000;
    const disposition = artifact.category === "document"
-     ? "attachment; filename=mawadda-document.pdf" : "inline";
+     ? "attachment; filename=X-MOOD PLATFORM-document.pdf" : "inline";
    const [url] = await file.getSignedUrl({
      version: "v4", action: "read", expires: expiresAt,
      responseType: artifact.contentType, responseDisposition: disposition,
@@ -1066,7 +1066,7 @@ index 45560ed7..295526a5 100644
 @@ -725,160 +725,169 @@ async function createReadyTypedChatMedia({ uid, category, purpose = "chat", medi
        metadata: {
          mediaId, sourceGeneration, sourceSha256,
-         scannerProvider: "clamav-mawadda-gateway",
+         scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
          processing: spec.pipeline,
        },
      },
@@ -1078,7 +1078,7 @@ index 45560ed7..295526a5 100644
      detectedContentType: spec.source, status: "security_approved",
      processingStatus: spec.status, processingPipelineVersion: spec.pipeline,
      storageGeneration: sourceGeneration, scannerSha256: sourceSha256,
-     scannerProvider: "clamav-mawadda-gateway",
+     scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
      [spec.path]: objectPath, [spec.generation]: String(stored.generation), [spec.hash]: digest,
      retentionExpiresAt: Timestamp.fromMillis(Date.now() + 4 * 60 * 60 * 1000),
      legalHoldStatus: "none", deliveryState: "pending",
@@ -1290,7 +1290,7 @@ index 00000000..91e2e922
 +
 +  Future<void> _openConversation(Map<String, dynamic> item) async {
 +    final peerUid = item['peerUid'] as String? ?? '';
-+    final peerName = item['peerName'] as String? ?? 'عضو مودة';
++    final peerName = item['peerName'] as String? ?? 'عضو X-MOOD PLATFORM';
 +    final chatId = item['chatId'] as String? ?? '';
 +    if (peerUid.isEmpty || chatId.isEmpty) return;
 +    await Navigator.of(context).push(
@@ -1368,7 +1368,7 @@ index 00000000..91e2e922
 +                  ),
 +                  const SizedBox(height: 8),
 +                  const Text(
-+                    'اكتشف أعضاء مودة وابدأ محادثة جديدة. ستظهر محادثاتك هنا تلقائياً.',
++                    'اكتشف أعضاء X-MOOD PLATFORM وابدأ محادثة جديدة. ستظهر محادثاتك هنا تلقائياً.',
 +                    textAlign: TextAlign.center,
 +                  ),
 +                  const SizedBox(height: 20),
@@ -1398,7 +1398,7 @@ index 00000000..91e2e922
 +              separatorBuilder: (_, __) => const Divider(height: 1, indent: 76),
 +              itemBuilder: (context, index) {
 +                final item = items[index];
-+                final name = item['peerName'] as String? ?? 'عضو مودة';
++                final name = item['peerName'] as String? ?? 'عضو X-MOOD PLATFORM';
 +                final preview = item['lastMessagePreview'] as String? ?? '';
 +                final hasUnread = item['hasUnread'] == true;
 +                final time = _formatTimestamp(item['lastMessageAt']);
@@ -1414,7 +1414,7 @@ index 00000000..91e2e922
 +                    style: TextStyle(fontWeight: hasUnread ? FontWeight.bold : FontWeight.w500),
 +                  ),
 +                  subtitle: Text(
-+                    preview.isEmpty ? 'محادثة مودة' : preview,
++                    preview.isEmpty ? 'محادثة X-MOOD PLATFORM' : preview,
 +                    maxLines: 1,
 +                    overflow: TextOverflow.ellipsis,
 +                    style: TextStyle(
@@ -1491,7 +1491,7 @@ index 9e6422b4..a1ca1a03 100644
    Future<void> _initializePushNotifications() async {
      await _pushNotifications.initialize(onForegroundMessage: (message) {
        if (!mounted) return;
-       final title = message.notification?.title ?? 'إشعار جديد من مودة';
+       final title = message.notification?.title ?? 'إشعار جديد من X-MOOD PLATFORM';
        final body = message.notification?.body ?? 'لديك تحديث جديد.';
        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('$title — $body')));
      });
@@ -1540,7 +1540,7 @@ index 9e6422b4..a1ca1a03 100644
    Widget build(BuildContext context) {
      return Scaffold(
        appBar: AppBar(
-         title: const Text('مودة | MAWDA'),
+         title: const Text('X-MOOD PLATFORM | X-MOOD PLATFORM'),
          actions: [
            IconButton(
              tooltip: 'الإشعارات',
@@ -1604,7 +1604,7 @@ index 9e6422b4..a1ca1a03 100644
              children: [
                const Icon(Icons.favorite, size: 72, color: Color(0xFFE8A0B5)),
                const SizedBox(height: 16),
-               const Text('اكتملت عضويتك في مودة',
+               const Text('اكتملت عضويتك في X-MOOD PLATFORM',
                  textAlign: TextAlign.center,
                  style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
                const SizedBox(height: 12),

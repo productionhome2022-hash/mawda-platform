@@ -2,7 +2,7 @@
 
 ## Scope and pinned source
 
-- Repository: `productionhome2022-hash/mawda-platform`
+- Repository: `productionhome2022-hash/x-mood-platform`
 - Candidate CSV blob: `296134e6de35b04304413a090469e79c3fb13388`
 - CSV contains 12,227 appearances and 1,665 distinct SHAs classified `UNMATCHED`.
 - First branch-ordered unique candidates reviewed: 12 commits from `codex/biometric-server-lifecycle-2026-11-20`.

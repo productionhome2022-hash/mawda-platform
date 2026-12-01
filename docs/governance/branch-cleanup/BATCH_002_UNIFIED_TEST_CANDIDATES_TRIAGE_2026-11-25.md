@@ -2,7 +2,7 @@
 
 ## Scope and refs
 
-Limited review of the first ten distinct unmatched candidates from `codex/mawdda-unified-test-2026-11-18`. This is a sample tranche, not the full 1,665-SHA review.
+Limited review of the first ten distinct unmatched candidates from `codex/X-MOOD PLATFORM-unified-test-2026-11-18`. This is a sample tranche, not the full 1,665-SHA review.
 
 Refs observed:
 - Full Platform: `e3d47811d43148c0a35f62b7b916c86b421f5b72` before the batch-001 audit commits.

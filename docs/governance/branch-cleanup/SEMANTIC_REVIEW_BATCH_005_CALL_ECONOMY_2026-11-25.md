@@ -1,6 +1,6 @@
 # Semantic review batch 005 — call economy and rented-room policy
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 73–84 (12 commits).
 

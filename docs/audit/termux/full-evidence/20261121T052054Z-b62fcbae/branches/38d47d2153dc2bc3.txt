@@ -410,7 +410,7 @@ aa34b5c65368873789c82d9709985cca5dc11129 test: allow owner-configured repeat cou
 + b15b643f14bc6c1196bf914190778e053e2ac9b1 test(security): deny direct member access to featured ad state
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 A	docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md
 A	docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md
 M	docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
@@ -470,7 +470,7 @@ M	scanner/test/security.test.js
 M	test/featured_ads_screen_test.dart
 
 === NUMSTAT ===
-18	1	.github/workflows/mawdda-domain-regression.yml
+18	1	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 35	0	docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md
 130	0	docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md
 12	0	docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md

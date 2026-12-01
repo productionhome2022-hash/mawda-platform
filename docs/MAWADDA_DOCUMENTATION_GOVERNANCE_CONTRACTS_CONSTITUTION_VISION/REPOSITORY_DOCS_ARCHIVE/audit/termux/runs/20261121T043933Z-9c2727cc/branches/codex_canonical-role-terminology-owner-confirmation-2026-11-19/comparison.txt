@@ -1,6 +1,6 @@
 Branch: codex/canonical-role-terminology-owner-confirmation-2026-11-19
 Branch SHA: 64ccc7b20445e7be15d6ec4d0be0e329f0250f11
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---

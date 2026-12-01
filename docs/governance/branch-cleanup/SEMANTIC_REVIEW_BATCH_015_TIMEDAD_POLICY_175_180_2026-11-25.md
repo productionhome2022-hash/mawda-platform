@@ -1,6 +1,6 @@
 # Semantic review batch 015 — timed-ad quota governance and owner amendments
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Scope: unique UNMATCHED candidates 175–180 (6 commits).
 Current governing Full Platform decision: commit e0a0c7b8ce2db213828dc900b0ae910e38e17dea (`revert(economy): remove unapproved global timed-ad quotas`).
 

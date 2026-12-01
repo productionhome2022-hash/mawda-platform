@@ -1,10 +1,10 @@
 # PHASE_00_TERMUX_REPORTS_AND_WORK_RECOVERY
 
-- Assignment ID: MAWDDA-EXEC-GEMINI-TERMUX-2026-11-29
+- Assignment ID: X-MOOD PLATFORM-EXEC-GEMINI-TERMUX-2026-11-29
 - Phase: 00 (Read-Only Evidence & Report Recovery)
 - Generated UTC: 2026-11-28T22:58:16Z
-- Primary Repo: productionhome2022-hash/mawda-platform (branch: codex/mawda-full-platform-implementation, HEAD: 7e16f9b05eac2f90551ac488cbe852961bbfa81d)
-- Lab Repo: productionhome2022-hash/mawdda-5000-simulation-lab (branch: codex/mawda-full-platform-implementation, HEAD: b6eb67f8cf9b31beb352df68b479eb0aa0928762)
+- Primary Repo: productionhome2022-hash/x-mood-platform (branch: codex/X-MOOD PLATFORM-full-platform-implementation, HEAD: 7e16f9b05eac2f90551ac488cbe852961bbfa81d)
+- Lab Repo: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab (branch: codex/X-MOOD PLATFORM-full-platform-implementation, HEAD: b6eb67f8cf9b31beb352df68b479eb0aa0928762)
 - Production Touch: NONE (read-only audit; no main merge, no deploy, no production Firebase/Storage/billing changes)
 - Lab Execution: NONE (mirror report copy only; no lab workflows or 5000-persona engine triggered)
 
@@ -39,7 +39,7 @@ LAB:     e1a30e52f50a46ec558fd39c69a9f5b83f190d8f3be7caad709b38118cb0b58a
 | Retention & Deletion Policy | docs/policies/RETENTION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md & retention commits | FIXED_PENDING_VERIFICATION | Verify first-sender immutable mode, timers (4h/7d/30d), no manual text delete, and emulator regressions in Phase 05 | All policy invariants verified against HEAD with passing regression tests |
 | Media Deletion & Media Saver | docs/policies/CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md & media commits | FIXED_PENDING_VERIFICATION | Verify 4h server mediaSentAt blocking, idempotent worker deletion, and Media Saver entitlement in Phase 06 | All media deletion and Media Saver cases verified with passing tests |
 | Primary CI Workflows (46196566184, 46186452783, 46186452774, etc.) | GitHub Actions logs on primary repo | OPEN_CONFIRMED | Read full job logs, separate test failures from cancelled runs (e.g. 46186452774), fix confirmed failures in Phase 07 | Root causes documented, confirmed failures fixed with regression test, primary workflows green |
-| 5000-Persona Simulation Engine | mawdda-5000-simulation-lab | BLOCKED | Do NOT run simulation engine or lab workflows; copy matched stage reports only | Zero execution on lab simulation engine; exact SHA-256 match on mirrored reports |
+| 5000-Persona Simulation Engine | X-MOOD PLATFORM-5000-simulation-lab | BLOCKED | Do NOT run simulation engine or lab workflows; copy matched stage reports only | Zero execution on lab simulation engine; exact SHA-256 match on mirrored reports |
 
 ## 4. Remaining Risks & Next Step
 

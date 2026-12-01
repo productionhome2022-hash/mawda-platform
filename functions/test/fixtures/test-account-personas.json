@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "environmentPolicy": {
-    "allowedProjectIdPrefix": "demo-mawda-",
+    "allowedProjectIdPrefix": "demo-X-MOOD PLATFORM-",
     "requiredEmulators": [
       "FIREBASE_AUTH_EMULATOR_HOST",
       "FIRESTORE_EMULATOR_HOST"
@@ -11,7 +11,7 @@
   "personas": [
     {
       "id": "guest-preview",
-      "displayName": "زائر مودة التجريبي",
+      "displayName": "زائر X-MOOD PLATFORM التجريبي",
       "accountKind": "anonymous",
       "emailVerified": false,
       "biometricFixture": false,
@@ -110,7 +110,7 @@
     },
     {
       "id": "counterparty-member",
-      "displayName": "عضو مودة المقابل التجريبي",
+      "displayName": "عضو X-MOOD PLATFORM المقابل التجريبي",
       "accountKind": "emailPassword",
       "emailVerified": true,
       "biometricFixture": false,
@@ -139,7 +139,7 @@
     },
     {
       "id": "owner-operator",
-      "displayName": "مالك مودة التجريبي",
+      "displayName": "مالك X-MOOD PLATFORM التجريبي",
       "accountKind": "emailPassword",
       "emailVerified": true,
       "biometricFixture": false,

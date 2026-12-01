@@ -14,7 +14,7 @@ index 9fa6ff35..80fee732 100644
        - name: Upload resolved dependency lockfile for review
          uses: actions/upload-artifact@v5
          with:
-           name: mawda-pubspec-lock-${{ github.sha }}
+           name: X-MOOD PLATFORM-pubspec-lock-${{ github.sha }}
            path: pubspec.lock
            if-no-files-found: error
            retention-days: 7
@@ -29,7 +29,7 @@ index 9fa6ff35..80fee732 100644
        - name: Upload validated web build artifact
          uses: actions/upload-artifact@v5
          with:
-           name: mawda-web-build-${{ github.sha }}
+           name: X-MOOD PLATFORM-web-build-${{ github.sha }}
            path: build/web/
            if-no-files-found: error
            retention-days: 7
@@ -60,7 +60,7 @@ index 9fa6ff35..80fee732 100644
        - name: Upload compiled Cloud Functions artifact
          uses: actions/upload-artifact@v5
          with:
-           name: mawda-cloud-functions-${{ github.sha }}
+           name: X-MOOD PLATFORM-cloud-functions-${{ github.sha }}
            path: functions/lib/
            if-no-files-found: error
            retention-days: 7
@@ -117,12 +117,12 @@ index 9fa6ff35..80fee732 100644
            sh -n scanner/start.sh
            node --test scanner/test/security.test.js scanner/test/processors.test.js
        - name: Build isolated ClamAV scanner container
-         run: docker build --tag mawda-clamav-scanner:ci scanner
+         run: docker build --tag X-MOOD PLATFORM-clamav-scanner:ci scanner
        - name: Run real GIF, audio, video and PDF sanitization tests inside the scanner image
-         run: docker run --rm --entrypoint npm mawda-clamav-scanner:ci test
+         run: docker run --rm --entrypoint npm X-MOOD PLATFORM-clamav-scanner:ci test
        - name: Verify ClamAV detects the harmless EICAR test signature
          run: |
-           docker run --rm --entrypoint sh mawda-clamav-scanner:ci -c '
+           docker run --rm --entrypoint sh X-MOOD PLATFORM-clamav-scanner:ci -c '
              set -eu
              freshclam --stdout --log=/tmp/freshclam.log
              printf '%s' 'WDVPIVAlQEFQWzRcUFpYNTQoUF4pN0NDKTd9JEVJQ0FSLVNUQU5EQVJELUFOVElWSVJVUy1URVNULUZJTEUhJEgrSCo=' | base64 -d > /tmp/eicar.com
@@ -138,7 +138,7 @@ index 7d208daa..2f73a551 100644
 +++ b/functions/package.json
 @@ -1,42 +1,43 @@
  {
-   "name": "mawda-platform-functions",
+   "name": "x-mood-platform-functions",
    "private": true,
    "main": "lib/index.js",
    "engines": {
@@ -149,26 +149,26 @@ index 7d208daa..2f73a551 100644
      "build:watch": "tsc --watch",
      "test": "npm run build && node --check scripts/bootstrap-owner.cjs && node --check scripts/test-signed-urls-http.cjs && node --check scripts/test-retention-storage.cjs && node --test test/*.test.js",
      "bootstrap:owner": "node scripts/bootstrap-owner.cjs",
-     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-rules \"node --test test/rules/*.test.js\"",
-     "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-media \"node --test test/integration/media-callables.integration.test.js\"",
+     "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-rules \"node --test test/rules/*.test.js\"",
+     "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-media \"node --test test/integration/media-callables.integration.test.js\"",
      "test:media-signed-urls-http": "npm run build && node scripts/test-signed-urls-http.cjs",
      "test:signed-urls-http": "node scripts/test-signed-urls-http.cjs",
-     "test:retention-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-retention \"node --test test/integration/chat-retention.integration.test.js\"",
-     "test:message-deletion-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-message-deletion \"node --test test/integration/direct-message-deletion.integration.test.js\"",
+     "test:retention-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-retention \"node --test test/integration/chat-retention.integration.test.js\"",
+     "test:message-deletion-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-message-deletion \"node --test test/integration/direct-message-deletion.integration.test.js\"",
      "test:retention-gcs": "npm run build && node scripts/test-retention-storage.cjs",
-     "test:owner-audit-export-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-owner-audit \"node --test test/integration/owner-audit-export.integration.test.js\"",
-     "test:media-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-legal-hold \"node --test test/integration/media-legal-hold.integration.test.js\"",
+     "test:owner-audit-export-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-audit \"node --test test/integration/owner-audit-export.integration.test.js\"",
+     "test:media-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-legal-hold \"node --test test/integration/media-legal-hold.integration.test.js\"",
      "test:media-scanner-live-e2e": "npm run build && node scripts/test-live-media-scanner-e2e.cjs",
-     "test:profile-media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-mawda-profile-media \"node --test test/integration/member-profile-media.integration.test.js\"",
-     "test:message-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-message-hold \"node --test test/integration/message-legal-hold.integration.test.js\"",
-     "test:wallet-store-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-wallet-store \"node --test test/integration/wallet-store.integration.test.js\"",
-     "test:guest-privacy-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-guest-privacy \"node --test test/integration/guest-privacy.integration.test.js\"",
-     "test:safety-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-safety \"node --test test/integration/safety-cases.integration.test.js\"",
-     "test:push-token-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-push-tokens \"node --test test/integration/push-token.integration.test.js\"",
-     "test:room-rental-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-room-rental \"node --test test/integration/room-rental.integration.test.js\"",
--    "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-biometric \"node --test test/integration/biometric-verification.integration.test.js\""
-+    "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-mawda-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
-+    "test:email-renewal-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-mawda-email-renewal \"node --test test/integration/email-verification-renewal.integration.test.js\""
+     "test:profile-media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-profile-media \"node --test test/integration/member-profile-media.integration.test.js\"",
+     "test:message-legal-hold-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-message-hold \"node --test test/integration/message-legal-hold.integration.test.js\"",
+     "test:wallet-store-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-wallet-store \"node --test test/integration/wallet-store.integration.test.js\"",
+     "test:guest-privacy-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-guest-privacy \"node --test test/integration/guest-privacy.integration.test.js\"",
+     "test:safety-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-safety \"node --test test/integration/safety-cases.integration.test.js\"",
+     "test:push-token-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-push-tokens \"node --test test/integration/push-token.integration.test.js\"",
+     "test:room-rental-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-rental \"node --test test/integration/room-rental.integration.test.js\"",
+-    "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-biometric \"node --test test/integration/biometric-verification.integration.test.js\""
++    "test:biometric-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-biometric \"node --test test/integration/biometric-verification.integration.test.js\"",
++    "test:email-renewal-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-email-renewal \"node --test test/integration/email-verification-renewal.integration.test.js\""
    },
    "dependencies": {
      "firebase-admin": "^13.0.0",
@@ -310,7 +310,7 @@ index 86c79758..72270115 100644
        user.biometricVerificationSequence >= 0
        ? user.biometricVerificationSequence : 0) + 1;
      const ledgerId = "biometric_verification_" + createHash("sha256")
-       .update("mawdda-biometric-cycle-v1|" + uid + "|" + sequence)
+       .update("X-MOOD PLATFORM-biometric-cycle-v1|" + uid + "|" + sequence)
        .digest("hex");
      const ledgerRef = userRef.collection("walletLedger").doc(ledgerId);
      const ledgerSnapshot = await transaction.get(ledgerRef);
@@ -873,12 +873,12 @@ index bd69bfc1..f9394501 100644
        builder: (dialogContext) => AlertDialog(
          title: const Text('موافقة مستقلة على المصادقة البيومترية'),
          content: const Text(
--          'تستخدم مودة نافذة المصادقة المحلية في Android أو Apple. يتولى نظام التشغيل التحقق على الجهاز؛ '
+-          'تستخدم X-MOOD PLATFORM نافذة المصادقة المحلية في Android أو Apple. يتولى نظام التشغيل التحقق على الجهاز؛ '
 -          'لا نلتقط البصمة أو الوجه ولا نرسل بيانات بيومترية إلى الخادم. عند نجاح النافذة، يطلب التطبيق من الخادم '
 -          'اعتماد دورة مدتها 30 يوماً ومنح 1500 كوينز مرة واحدة في الدورة. هذه مكافأة على نجاح المصادقة المحلية '
 -          'وليست إثباتاً للهوية المدنية.',
 +          'سيطلب النظام تأكيد المصادقة على هذا الجهاز عبر Android BiometricPrompt أو Apple LocalAuthentication. '
-+          'تتم المطابقة محلياً ولا ترسل مودة بصمة أو صورة وجه أو قالباً بيومترياً إلى الخادم. '
++          'تتم المطابقة محلياً ولا ترسل X-MOOD PLATFORM بصمة أو صورة وجه أو قالباً بيومترياً إلى الخادم. '
 +          'تعتمد المكافأة على إتمام نافذة النظام بنجاح، ولا تمثل هذه الخطوة إثباتاً للهوية المدنية أو فحصاً مستقلاً للحيوية.',
          ),
          actions: [
@@ -1258,7 +1258,7 @@ index bd69bfc1..f9394501 100644
                  padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
                  child: OutlinedButton.icon(
                    icon: const Icon(Icons.auto_awesome),
-                   label: const Text('مشاهدة قصص مودة'),
+                   label: const Text('مشاهدة قصص X-MOOD PLATFORM'),
                    onPressed: () => Navigator.of(context).push(
                      MaterialPageRoute(
                        builder: (_) => StoriesScreen(currentUserId: widget.currentUserId),

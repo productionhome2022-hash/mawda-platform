@@ -1,5 +1,5 @@
-Compared branch: codex/mawdda-pr3-port
-Target branch: codex/mawda-full-platform-implementation
+Compared branch: codex/X-MOOD PLATFORM-pr3-port
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 === COMMIT RELATIONSHIP ===
 1624	0

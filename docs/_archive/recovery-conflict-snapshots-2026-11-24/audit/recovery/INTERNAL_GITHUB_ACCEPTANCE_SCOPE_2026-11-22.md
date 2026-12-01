@@ -2,7 +2,7 @@
 
 ## Owner-confirmed scope
 
-The current work is restricted to **internal tests executed by GitHub Actions in the Mawdda repository**.
+The current work is restricted to **internal tests executed by GitHub Actions in the X-MOOD PLATFORM repository**.
 
 Explicitly excluded from this work:
 - 5,000-persona simulation and all load simulation runs.
@@ -16,11 +16,11 @@ These exclusions are deliberate scope boundaries, not completed tests and not re
 
 ## Selected code baseline
 
-- Repository: `productionhome2022-hash/mawda-platform`
+- Repository: `productionhome2022-hash/x-mood-platform`
 - Sole canonical baseline and integration destination: E522, `e522acb5a47964b529b84f49bacd9db0167a6dc5`.
 - Historical integration anchor only: `e12897ad7dc5f383501d997117fb1211c67632e7`.
-- Sole existing mutable E522-descendant continuation ref: `codex/mawda-recovery-integration-2026-11-21` (12 commits ahead / 0 behind E522 at the time of this correction). This is a Git ref for descendants of E522, not an alternative baseline.
-- `codex/mawda-full-platform-implementation` and `main` are not integration destinations.
+- Sole existing mutable E522-descendant continuation ref: `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` (12 commits ahead / 0 behind E522 at the time of this correction). This is a Git ref for descendants of E522, not an alternative baseline.
+- `codex/X-MOOD PLATFORM-full-platform-implementation` and `main` are not integration destinations.
 - Recovery branch is 11 commits ahead / 0 behind the code baseline; its current compare shows documentation-only changes in:
   - `docs/RELEASE_READINESS_CHECKLIST.md`
   - `docs/audit/recovery/DOMAIN_BRANCH_INVENTORY_2026-11-22.md`
@@ -31,7 +31,7 @@ These exclusions are deliberate scope boundaries, not completed tests and not re
 ## Verified GitHub Actions evidence on the code baseline SHA
 
 ### Run 44944086740
-URL: https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44944086740
+URL: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44944086740
 
 Both jobs completed successfully:
 1. Backend, Firebase rules and complete emulator journeys.
@@ -45,7 +45,7 @@ Log-level evidence:
 - The Flutter Web release build artifact was produced by CI. This is an internal build artifact, not a deployment or external acceptance.
 
 ### Run 44944086768
-URL: https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44944086768
+URL: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44944086768
 
 The job completed successfully:
 - Functions build and unit tests: 452 tests, 451 passed, 0 failed, 1 skipped.
@@ -68,8 +68,8 @@ The matrix's older BIO-001 wording should not be interpreted as requiring device
 
 ## Draft PR and exact-head check status
 
-- PR #86: https://github.com/productionhome2022-hash/mawda-platform/pull/86.
-- PR #86 was merged on 2026-11-22 into `codex/mawda-full-platform-implementation` at merge commit `d4dc7399877f5aeafc2ca95422fc5a63324ab26f`, despite its own body saying “Draft only. Do not merge this PR”. This was an incorrect destination relative to the owner's now-explicit E522-only instruction. Its merge does not constitute integration into the E522 destination. Preserve the history; do not reset or rewrite the dev branch as part of this correction.
+- PR #86: https://github.com/productionhome2022-hash/x-mood-platform/pull/86.
+- PR #86 was merged on 2026-11-22 into `codex/X-MOOD PLATFORM-full-platform-implementation` at merge commit `d4dc7399877f5aeafc2ca95422fc5a63324ab26f`, despite its own body saying “Draft only. Do not merge this PR”. This was an incorrect destination relative to the owner's now-explicit E522-only instruction. Its merge does not constitute integration into the E522 destination. Preserve the history; do not reset or rewrite the dev branch as part of this correction.
 - PR #86 contains documentation/coverage-matrix changes and no application source changes. Its pre-merge PR-triggered workflow results are not proof of a post-merge run on the E522-descendant continuation ref.
 - The E522 integration line must independently carry only approved changes after exact-file review. Do not use PR #86 or its merge commit as a substitute for that work.
 

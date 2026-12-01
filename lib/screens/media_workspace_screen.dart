@@ -18,7 +18,7 @@ class MediaWorkspaceScreen extends StatelessWidget {
           padding: const EdgeInsets.all(16),
           children: [
             const Text(
-              'مساحة مستقلة للتعاون الإعلاني والإنتاجي والتواصل مع إدارة Mawdda.',
+              'مساحة مستقلة للتعاون الإعلاني والإنتاجي والتواصل مع إدارة X-MOOD PLATFORM.',
               style: TextStyle(fontSize: 16),
             ),
             const SizedBox(height: 16),
@@ -28,7 +28,7 @@ class MediaWorkspaceScreen extends StatelessWidget {
               enabled: kIsWeb,
               subtitle: kIsWeb
                   ? 'بوابة الويب: مراجعة العقود والاتفاقيات والتوقيع الإلكتروني حصراً'
-                  : 'متاح عبر موقع Mawdda فقط — لا تعرض العقود أو توقعها من التطبيق',
+                  : 'متاح عبر موقع X-MOOD PLATFORM فقط — لا تعرض العقود أو توقعها من التطبيق',
               onTap: kIsWeb ? () => Navigator.of(context).push(
                 MaterialPageRoute<void>(builder: (_) => const MyContractsScreen()),
               ) : null,
@@ -46,7 +46,7 @@ class MediaWorkspaceScreen extends StatelessWidget {
             ),
             _WorkspaceEntry(
               icon: Icons.movie_creation_outlined,
-              title: 'انضم إلى صُنّاع مودة',
+              title: 'انضم إلى صُنّاع X-MOOD PLATFORM',
               subtitle: 'تقديم ملف العضوية أو الترشيح للإشراف عبر موقع الويب حصراً',
               enabled: kIsWeb,
               onTap: kIsWeb ? () => Navigator.of(context).push(

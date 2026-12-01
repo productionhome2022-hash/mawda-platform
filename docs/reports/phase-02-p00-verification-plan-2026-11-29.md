@@ -1,12 +1,12 @@
-# Mawda Platform 2026 — Phase 02 (P02-00) Baseline & Technical Verification Plan
+# X-MOOD PLATFORM 2026 — Phase 02 (P02-00) Baseline & Technical Verification Plan
 
-- **Phase ID:** MAWDA-PHASE-02-TECHNICAL-VERIFICATION
+- **Phase ID:** X-MOOD PLATFORM-PHASE-02-TECHNICAL-VERIFICATION
 - **Execution Segment:** P02-00 — Repository Baseline and Feature Verification Planning
 - **Timestamp (UTC):** 2026-11-29T15:53:25Z
-- **Primary Repository:** productionhome2022-hash/mawda-platform
-- **Authorized Branch:** codex/mawda-full-platform-implementation
+- **Primary Repository:** productionhome2022-hash/x-mood-platform
+- **Authorized Branch:** codex/X-MOOD PLATFORM-full-platform-implementation
 - **Local HEAD SHA:** 10b64d2e (10b64d2e737fa35d40832cd033f699a2aa504a2e)
-- **Remote HEAD SHA (origin/codex/mawda-full-platform-implementation):** 10b64d2e (10b64d2e737fa35d40832cd033f699a2aa504a2e)
+- **Remote HEAD SHA (origin/codex/X-MOOD PLATFORM-full-platform-implementation):** 10b64d2e (10b64d2e737fa35d40832cd033f699a2aa504a2e)
 - **Working Tree Modified/Untracked Before P02-00:** 3
 - **Phase 01 Baseline Verified:** 33 feature directories, 297 feature dossier files
 
@@ -14,8 +14,8 @@
 - Policy `docs/policies/RETENTION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md`: PRESENT
 - Policy `docs/policies/CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md`: PRESENT
 - Protected Firebase Project: `mawda-app-2026` (Project Number: `697303475139`)
-- Protected iOS Bundle ID: `com.mawdda.platform.app`
-- Closed Historical Milestone Preserved: `MAWDA-HQ-2026-11-29-FINAL-GAP-CLOSURE` (Primary `abc32f77`, Lab copy `f417954`)
+- Protected iOS Bundle ID: `com.X-MOOD PLATFORM.platform.app`
+- Closed Historical Milestone Preserved: `X-MOOD PLATFORM-HQ-2026-11-29-FINAL-GAP-CLOSURE` (Primary `abc32f77`, Lab copy `f417954`)
 
 ## 2. Feature-to-Source-to-Test-to-Policy Mapping & Tracks
 - **P02-A — Shared Foundations & Security:** `F01`, `F02`, `F03`, `F04`, `F19`, `F20`, `F21`, `F26` (auth/session/authorization, rules coverage, input validation, dependency security, secret hygiene).
@@ -29,5 +29,5 @@
 - Client vs. server authority boundaries across Flutter/Dart, PWA, and Cloud Functions (`F20`) plus Firestore/Storage rules (`F21`).
 
 ## 4. Permitted vs. Prohibited / Blocked Tests in Phase 02
-- **Permitted (Isolated / Local Only):** `flutter analyze`, Dart/Flutter unit & widget tests, `functions` TypeScript build & unit tests, isolated Firestore/Storage emulator tests (e.g., `demo-mawda-capacity-media`), dependency audit inspection, and workflow YAML inspection.
+- **Permitted (Isolated / Local Only):** `flutter analyze`, Dart/Flutter unit & widget tests, `functions` TypeScript build & unit tests, isolated Firestore/Storage emulator tests (e.g., `demo-X-MOOD PLATFORM-capacity-media`), dependency audit inspection, and workflow YAML inspection.
 - **Prohibited / Blocked:** Merging to `main`; deploying or touching production Firebase (`mawda-app-2026` / `697303475139`); enabling billing/Blaze; activating live retention deletion; modifying iOS bundle/registration; running any simulation lab code/tests/workflows or the 5,000-persona simulation engine.

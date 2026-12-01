@@ -1,4 +1,4 @@
-BRANCH: codex/mawda-phase2-hardening
+BRANCH: codex/X-MOOD PLATFORM-phase2-hardening
 SHA: f8abd722ececc988c555f0400cc7b558e762ae5a
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 

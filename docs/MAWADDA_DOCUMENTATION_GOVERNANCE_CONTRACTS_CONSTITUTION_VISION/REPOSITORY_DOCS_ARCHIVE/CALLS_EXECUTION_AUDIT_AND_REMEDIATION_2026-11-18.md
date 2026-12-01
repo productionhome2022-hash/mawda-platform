@@ -1,7 +1,7 @@
 # تدقيق تنفيذي وخطة معالجة دورة المكالمات — 2026-11-18
 
 الحالة: **تدقيق مصدر موثق؛ إصلاح اختباري محدود؛ التنفيذ الوظيفي غير مكتمل**  
-المستودع: `productionhome2022-hash/mawda-platform`  
+المستودع: `productionhome2022-hash/x-mood-platform`  
 فرع العمل: `codex/economic-phase1-closeout-2026-11-18`  
 مرجع التدقيق: HEAD السابق `e75c15e913aec676930c279fbcbedf4f53016513`  
 Commit هذا التحديث الاختباري: `b0ddd12c4b7675e34fe7b69faa18bc533ac69e6d`
@@ -147,7 +147,7 @@ Confirmed implementation gaps (not fixed in this audit):
 
 Safety boundary: do not enable call charging or mark this path economically complete until invitation/approval, entitlement checks, explicit financial consent, trusted per-participant measurement, atomic settlement, and emulator tests are implemented together.
 
-Validation status: source review only. No local tests were run in this audit. The connected execution container does not contain a checked-out Mawdda repository; an attempted shallow clone could not resolve github.com. No CI/workflow was triggered, per the owner's local-only testing instruction.
+Validation status: source review only. No local tests were run in this audit. The connected execution container does not contain a checked-out X-MOOD PLATFORM repository; an attempted shallow clone could not resolve github.com. No CI/workflow was triggered, per the owner's local-only testing instruction.
 
 ## Owner clarification — group audio capacity (2026-11-18)
 
@@ -169,7 +169,7 @@ A second source-level pass checked whether the existing helper/catalog are actua
 - The current room admission code enforces 2–5 members for room calls and additionally rejects video groups above four. Preserve the 5-person audio cap and the 4-person video cap; do not broaden them.
 
 Execution and validation:
-- Local runtime inspection: Node.js v22.16.0 and npm are present; this execution container has no Mawdda checkout, no `.git` working tree for Mawdda, and no Flutter, Dart, or Firebase CLI.
+- Local runtime inspection: Node.js v22.16.0 and npm are present; this execution container has no X-MOOD PLATFORM checkout, no `.git` working tree for X-MOOD PLATFORM, and no Flutter, Dart, or Firebase CLI.
 - Therefore neither the Functions build nor Node unit tests nor Firestore Emulator integration tests could be executed locally in this session. No remote CI/workflow was started, in accordance with the owner's instruction.
 - No production Firebase resource, billing setting, deployment, or merge was touched.
 

@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "Mawdda Platform 2026",
-  "short_name": "Mawdda",
-  "description": "منصة مودة للتعارف والصداقة والزواج",
+  "name": "X-MOOD PLATFORM 2026",
+  "short_name": "X-MOOD PLATFORM",
+  "description": "منصة X-MOOD PLATFORM للتعارف والصداقة والزواج",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "/",
@@ -15,19 +15,19 @@
   "categories": ["social", "lifestyle"],
   "icons": [
     {
-      "src": "/icons/mawdda-192.svg",
+      "src": "/icons/X-MOOD PLATFORM-192.svg",
       "sizes": "192x192",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "/icons/mawdda-512.svg",
+      "src": "/icons/X-MOOD PLATFORM-512.svg",
       "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "/icons/mawdda-512.svg",
+      "src": "/icons/X-MOOD PLATFORM-512.svg",
       "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "maskable"

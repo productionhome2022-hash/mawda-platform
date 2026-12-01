@@ -129,7 +129,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       builder: (dialogContext) => AlertDialog(
         title: const Text('موافقة مستقلة على المصادقة البيومترية'),
         content: const Text(
-          'تفتح هذه الخطوة نافذة المصادقة المحلية في Android أو Apple فقط. لا تلتقط مودة البصمة أو الوجه '
+          'تفتح هذه الخطوة نافذة المصادقة المحلية في Android أو Apple فقط. لا تلتقط X-MOOD PLATFORM البصمة أو الوجه '
           'ولا ترسل بيانات بيومترية إلى الخادم. تنبيه: المصادقة المحلية وحدها ليست إثباتاً تشفيرياً موثوقاً لدى الخادم؛ '
           'لذلك فإن مكافأة 1500 بيتا بيتا كوينز وصلاحيات التوثيق البيومتري معلّقة حتى اكتمال التحقق الآمن المرتبط بالجهاز. '
           'لن يُخصم أو يُضاف أي رصيد بسبب هذا الاختبار المحلي.',
@@ -741,7 +741,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       if (!mounted) return;
       setState(() => _profileFuture = _loadProfile());
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('تمت إعادة الصورة إلى تصميم مودة الافتراضي.')),
+        const SnackBar(content: Text('تمت إعادة الصورة إلى تصميم X-MOOD PLATFORM الافتراضي.')),
       );
     } on FirebaseFunctionsException catch (error) {
       if (!mounted) return;
@@ -978,7 +978,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     separatorBuilder: (_, __) => const Divider(height: 1),
                     itemBuilder: (context, index) {
                       final item = items[index];
-                      final name = item['name'] as String? ?? 'ميزة من متجر مودة';
+                      final name = item['name'] as String? ?? 'ميزة من متجر X-MOOD PLATFORM';
                       final price = (item['priceCoins'] as num).toInt();
                       final duration = (item['durationDays'] as num?)?.toInt();
                       return ListTile(
@@ -1001,7 +1001,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       );
       if (selected == null || !mounted) return;
       final itemId = selected['itemId'] as String;
-      final name = selected['name'] as String? ?? 'ميزة من متجر مودة';
+      final name = selected['name'] as String? ?? 'ميزة من متجر X-MOOD PLATFORM';
       final price = (selected['priceCoins'] as num).toInt();
       final duration = (selected['durationDays'] as num?)?.toInt();
       final confirmed = await showDialog<bool>(
@@ -1150,7 +1150,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       context: context,
       builder: (dialogContext) => AlertDialog(
         title: const Text('تسجيل الخروج'),
-        content: const Text('هل تريد إنهاء جلسة الدخول والخروج من مودة؟'),
+        content: const Text('هل تريد إنهاء جلسة الدخول والخروج من X-MOOD PLATFORM؟'),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(dialogContext, false),
@@ -1181,7 +1181,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
     final isMyProfile = widget.currentUserId == widget.profileUserId;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('الملف الشخصي | مودة'),
+        title: const Text('الملف الشخصي | X-MOOD PLATFORM'),
         backgroundColor: Colors.black87,
         actions: [
           if (isMyProfile)
@@ -1223,7 +1223,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
           }
 
           final data = snapshot.data!;
-          final name = (data['displayName'] as String?) ?? 'Mawdda Member';
+          final name = (data['displayName'] as String?) ?? 'X-MOOD PLATFORM Member';
           final vipActive = data['vipActive'] == true;
           final activeTitle = (data['activeTitle'] as String?)?.trim() ?? '';
           final activeFeatures = (data['activeFeatures'] as List<dynamic>? ?? const [])
@@ -1723,7 +1723,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
                 child: OutlinedButton.icon(
                   icon: const Icon(Icons.auto_awesome),
-                  label: const Text('مشاهدة قصص مودة'),
+                  label: const Text('مشاهدة قصص X-MOOD PLATFORM'),
                   onPressed: () => Navigator.of(context).push(
                     MaterialPageRoute(
                       builder: (_) => StoriesScreen(currentUserId: widget.currentUserId),

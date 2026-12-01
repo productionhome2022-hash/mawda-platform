@@ -1,8 +1,8 @@
 # المرحلة الثامنة — مواءمة حد الصوت البيومتري في تحقق الماسح
 
 التاريخ: 2026-11-26
-المستودع: `productionhome2022-hash/mawda-platform`
-فرع التنفيذ: `codex/mawda-full-platform-implementation`
+المستودع: `productionhome2022-hash/x-mood-platform`
+فرع التنفيذ: `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 ## السبب الجذري
 أظهر التدقيق الدلالي السابق أن السياسة البيومترية المعتمدة في `functions/src/biometric-evidence.ts` تضع حد الصوت عند 20,000ms، بينما كان `validateScannerVerdict` في `functions/src/media-scanner.ts` يسمح للمشتقات الصوتية البيومترية بحد عام قدره 60,000ms. كان الخادم اللاحق يرفض ما يتجاوز سياسة الأدلة، لكن طبقة الماسح كانت تسمح بتمرير مشتق غير متوافق إلى المرحلة التالية.
@@ -28,10 +28,10 @@
 
 ## التحقق
 تم دفع التغيير إلى فرع Full Platform، وبدأت GitHub Actions تلقائياً على SHA أعلاه:
-- Mawdda economy regression: run `45836452494`
-- Mawdda Test Center: run `45836452365`
+- X-MOOD PLATFORM economy regression: run `45836452494`
+- X-MOOD PLATFORM Test Center: run `45836452365`
 - Economic phase verification: run `45836452355`
-- Validate Mawda: run `45836452433`
+- Validate X-MOOD PLATFORM: run `45836452433`
 
 حالة هذه التشغيلات عند إنشاء التقرير: قيد التنفيذ عند آخر قراءة مباشرة من GitHub؛ لا تسجل هذه الوثيقة نجاحاً قبل قراءة النتائج النهائية. لم يتم تشغيل اختبارات محلية أو مختبر 5000 شخصية.
 

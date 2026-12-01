@@ -1,13 +1,13 @@
-# Mawdda Platform 2026 — Zero-Cost-First Launch Economy Plan
+# X-MOOD PLATFORM 2026 — Zero-Cost-First Launch Economy Plan
 
 **Status:** Approved engineering direction; implementation and production activation are gated by tests and separate release approval.  
-**Applies to:** The primary Mawdda Platform repository and its production architecture. The 5,000-persona lab remains an isolated validation repository.
+**Applies to:** The primary X-MOOD PLATFORM repository and its production architecture. The 5,000-persona lab remains an isolated validation repository.
 
 ## 1. Mission and non-negotiable product promise
 
 The launch objective is **zero-cost-first**, not a false promise of unlimited free infrastructure.
 
-Mawdda must preserve the complete member experience: account access, profiles, discovery, direct and room messaging, media exchange within the approved policy, voice/video calling, wallet and store entitlements, safety, moderation, and privacy. A cost threshold must never silently disable or degrade these essential member journeys.
+X-MOOD PLATFORM must preserve the complete member experience: account access, profiles, discovery, direct and room messaging, media exchange within the approved policy, voice/video calling, wallet and store entitlements, safety, moderation, and privacy. A cost threshold must never silently disable or degrade these essential member journeys.
 
 The platform must not expose financial distress, internal quota warnings, or operator cost controls to members. Cost management is an internal operational responsibility.
 

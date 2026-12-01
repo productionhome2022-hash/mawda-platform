@@ -310,7 +310,7 @@
 ✔ accepts HTTPS owner stream links and classifies known official provider domains (45.325231ms)
 ✔ rejects unsafe schemes, credentials, local/IP hosts, nonstandard ports and shorteners (8.932308ms)
 ✔ rejects malformed, overlong and control-character URLs and unbounded text (3.19377ms)
-✔ Mawdda initial planning profile targets 1,000 MAU and a $10 monthly billable ceiling (11.108ms)
+✔ X-MOOD PLATFORM initial planning profile targets 1,000 MAU and a $10 monthly billable ceiling (11.108ms)
 ✔ planning profile is explicitly not represented as live billing enforcement (1.343385ms)
 ✔ Firebase no-cost planning baselines are project-level service allowances (1.735077ms)
 ✔ general Admin sequence is open-ended and monotonic (7.053923ms)

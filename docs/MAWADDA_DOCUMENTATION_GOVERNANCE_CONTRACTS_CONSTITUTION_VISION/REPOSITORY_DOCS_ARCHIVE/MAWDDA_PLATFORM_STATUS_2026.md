@@ -1,11 +1,11 @@
-# Mawdda Platform 2026 — Development and Release Readiness
+# X-MOOD PLATFORM 2026 — Development and Release Readiness
 
 This document distinguishes source-code implementation, automated test evidence, and production acceptance. A passing emulator/CI run is not proof of a deployed production service.
 
 ## Unified development line
 
-- Repository: `productionhome2022-hash/mawda-platform`
-- Development branch: `codex/mawda-full-platform-implementation`
+- Repository: `productionhome2022-hash/x-mood-platform`
+- Development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Release PR: #2 (Draft, not merged)
 - Superseded PR: #3 (closed without importing its divergent history)
 
@@ -78,7 +78,7 @@ PR #2 remains Draft and unmerged. No production deployment, production Firebase 
 ### Exact-head automated evidence
 
 - Application-code head: `d341ff04374f678cc4d06ea1b1459a27b0319619`.
-- GitHub Actions: [run 43713242606](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43713242606) — `completed / success`.
+- GitHub Actions: [run 43713242606](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43713242606) — `completed / success`.
 - All three jobs passed: Flutter analysis/tests/Web release build; Cloud Functions compile/unit/integration and Firestore/Storage emulator rules suites; isolated ClamAV scanner source, container and sanitization/EICAR tests.
 - The guest lifecycle integration suite passed after adding regression coverage for discovery beyond 200 ineligible rooms and cleanup across more than 200 memberships. The test verifies that a session is finalized only after membership cleanup completes.
 - Scanner-purpose binding passed the scanner and backend CI suites: the signed scan request and verdict carry the media purpose, the callback checks it against the stored asset, and the scanner rejects media types incompatible with the declared purpose.
@@ -87,7 +87,7 @@ PR #2 remains Draft and unmerged. No production deployment, production Firebase 
 
 The following later commits are workflow, test-matrix, ignore-file and documentation changes; they do not alter the application code tested at `d341ff0`:
 
-- Added a manual emulator-only Mawdda Test Center workflow and `npm run test:all` aggregator.
+- Added a manual emulator-only X-MOOD PLATFORM Test Center workflow and `npm run test:all` aggregator.
 - Added explicit ignore rules for local emulator test credentials and emulator data.
 - Added Test Center operator documentation and updated guest regression-coverage metadata.
 - Added branch-scoped validation concurrency to avoid duplicate push/PR workloads, and transient Maven Central retry handling for Android CI.
@@ -110,7 +110,7 @@ This section supersedes any conflicting statement above about the latest tested 
 
 - Current development branch head verified during the audit: `8891b45215e0c94cc622dcd823caf2363fe549db`.
 - The previous statement that changes after `d341ff04374f678cc4d06ea1b1459a27b0319619` were only workflow/documentation changes is incorrect. GitHub commit comparison shows the current branch is 192 commits ahead of `d341ff0`, and the intervening diff includes application code, Cloud Functions, Flutter UI, media/scanner logic, retention, economy, room flows and tests.
-- PR #2's description cites `f85888c549e77cdf904c14028f17c07e0b2b8e33` as a validated head. The current development branch is 219 commits ahead of that SHA. The successful runs `43705157128` (Validate Mawda) and `43705157163` (native Debug/unsigned iOS validation) therefore do not establish validation of the current branch head.
+- PR #2's description cites `f85888c549e77cdf904c14028f17c07e0b2b8e33` as a validated head. The current development branch is 219 commits ahead of that SHA. The successful runs `43705157128` (Validate X-MOOD PLATFORM) and `43705157163` (native Debug/unsigned iOS validation) therefore do not establish validation of the current branch head.
 - The older run `43713242606` validated `d341ff0`, not the current head. No PR-triggered workflow runs or combined commit statuses were returned for current head `8891b45` at the time of this audit.
 - Accordingly, the current development head is **not yet demonstrated green**. Run the complete validation workflow on the exact current SHA and record all job conclusions before changing this status.
 - The development branch remains 2,205 commits ahead of `main` and 7 commits behind it. Do not merge or rebase as part of this correction.
@@ -125,11 +125,11 @@ This correction is documentation-only. It does not claim new tests passed, does 
 
 The application-code baseline `040c8c383e58b7a41b3a3d88d9cfb88231881aae` was verified as the development branch head immediately after the audit-correction commit. GitHub Actions then completed the following runs on that exact SHA:
 
-- `43753092460` — **Validate Mawda**, conclusion `success`. All three jobs succeeded:
+- `43753092460` — **Validate X-MOOD PLATFORM**, conclusion `success`. All three jobs succeeded:
   - Flutter analysis, Flutter tests, PWA asset validation and Web release build.
   - Cloud Functions compilation/unit tests and the configured emulator integration suites, including retention, wallet/store, room rental/events, backup/restore, push-token, safety/privacy, seeded persona interaction, legal hold, premium profile, and Firestore/Storage rules.
   - Isolated ClamAV scanner source/security tests, Docker image build, media sanitization tests and EICAR detection.
-- `43753092482` — **Mawdda domain regression**, conclusion `success`.
+- `43753092482` — **X-MOOD PLATFORM domain regression**, conclusion `success`.
 - `43753093715` — CodeQL run associated with this SHA, conclusion `success`.
 
 These results establish successful CI for the exact SHA above. They do not establish physical-device acceptance, live Firebase readiness, release approval, or a successful 5,000-persona simulation.
@@ -157,16 +157,16 @@ The next acceptance evidence must be a successful manual lab run pinned to the i
 This section records the live GitHub state checked on 16 November 2026. Earlier audit entries remain historical evidence and must not be read as the current branch head.
 
 ### Current repository state
-- Primary repository: `productionhome2022-hash/mawda-platform`.
-- Development branch: `codex/mawda-full-platform-implementation`.
+- Primary repository: `productionhome2022-hash/x-mood-platform`.
+- Development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - Development HEAD at audit time: `46f1021c98701a42fb85a02757f35166edf7c866`.
 - Main HEAD: `460a79a7dc2e16f4ad146af22aab58e152ad1e8c`.
 - GitHub compare reports development `ahead_by=2210`, `behind_by=0`. PR #18 (main-history reconciliation) is closed and merged into the development branch only; it did not merge development into main.
 - PR #2 remains open, Draft, unmerged, with base `main` and head SHA `46f1021c98701a42fb85a02757f35166edf7c866`. It remains a release review container, not permission to merge.
 
 ### Exact-head CI evidence
-- Validate Mawda run `43759278023`: `completed / success` on exact HEAD `46f1021c98701a42fb85a02757f35166edf7c866`. Jobs passed: Flutter analysis/tests/Web release build; Cloud Functions compile/unit and configured emulator integration suites; Firestore/Storage emulator rules; isolated ClamAV scanner/container/media sanitization/EICAR tests.
-- Mawdda domain regression run `43759278052`: `completed / success` on the same exact HEAD. Jobs passed: retention/room reservation emulator regression and Flutter UI/widget tests.
+- Validate X-MOOD PLATFORM run `43759278023`: `completed / success` on exact HEAD `46f1021c98701a42fb85a02757f35166edf7c866`. Jobs passed: Flutter analysis/tests/Web release build; Cloud Functions compile/unit and configured emulator integration suites; Firestore/Storage emulator rules; isolated ClamAV scanner/container/media sanitization/EICAR tests.
+- X-MOOD PLATFORM domain regression run `43759278052`: `completed / success` on the same exact HEAD. Jobs passed: retention/room reservation emulator regression and Flutter UI/widget tests.
 - These runs establish the current development HEAD's configured CI gates. They do not establish live Firebase/GCS/Cloud Run behavior, native builds on this exact SHA, physical-device acceptance, production readiness, or deployment.
 
 ### Native platform boundary
@@ -176,7 +176,7 @@ This section records the live GitHub state checked on 16 November 2026. Earlier 
 - No physical-device acceptance is recorded.
 
 ### 5,000-persona simulation
-- Lab repository: `productionhome2022-hash/mawdda-5000-simulation-lab`.
+- Lab repository: `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab`.
 - Lab branches include `fix/room-join-retry-5000` (updated after the follow-up RSVP fix; see commit `f024ebda492add4028f0ffb2a6901953e9ece48b`) and `fix/room-join-contention-5000` at `3a61799757c493c5884da41e33f71bb3f5398d96`.
 - Lab PR #2 (bounded Firestore transient retry) and PR #3 (Node 22 / artifact action alignment) are both open, Draft, unmerged, and target lab `main`. Their harness validation runs passed; this does not prove the full simulation.
 - Workflow run `43769264292` was still `in_progress` at the latest poll. It was dispatched from lab `main` at SHA `c9a3a330c914e84a8e0a3bbb524028d79264cf30`; its checked-in workflow is the older Node 20 / upload-artifact v5 workflow, not the retry-fix PR workflow. Workflow logs later confirmed the exact checked-out platform SHA was `46f1021c98701a42fb85a02757f35166edf7c866`; the run used the older lab `main` harness (Node `20.20.2`, `actions/upload-artifact@v5`), not the Draft retry-fix PR branch.
@@ -207,15 +207,15 @@ This section records the live GitHub state checked on 16 November 2026. Earlier 
 This section supersedes the earlier statement that lab run `43769264292` was still in progress.
 
 ### 5,000-persona run result and root cause
-- Lab run [43769264292](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43769264292) completed with `failure`; it ran the lab default-branch workflow at lab SHA `c9a3a330c914e84a8e0a3bbb524028d79264cf30`.
+- Lab run [43769264292](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43769264292) completed with `failure`; it ran the lab default-branch workflow at lab SHA `c9a3a330c914e84a8e0a3bbb524028d79264cf30`.
 - Platform backend checkout and compile succeeded. The isolated emulator lifecycle then failed with Firestore `10 ABORTED: Transaction lock timeout` during event RSVP processing.
-- Artifact `14184542178` (`mawdda-5000-simulation-43769264292`) was downloaded and inspected. It records 5,000 provisioned personas, 5,000 lifecycle rows, all pre-event stages including room joins at 5,000/5,000, 950 events listed, 949 RSVP confirmations, and `lifecycleCompletedPersonaCount=949`. This is a failed partial simulation, not a 5,000/5,000 acceptance.
+- Artifact `14184542178` (`X-MOOD PLATFORM-5000-simulation-43769264292`) was downloaded and inspected. It records 5,000 provisioned personas, 5,000 lifecycle rows, all pre-event stages including room joins at 5,000/5,000, 950 events listed, 949 RSVP confirmations, and `lifecycleCompletedPersonaCount=949`. This is a failed partial simulation, not a 5,000/5,000 acceptance.
 - Root cause in the harness: up to 25 persona flows ran concurrently, while each RSVP transaction increments the same `roomEvents/{eventId}.attendeeCount` document for members of that room. This created a hot-document contention point. Server-side capacity/authorization logic was not weakened.
 
 ### Targeted lab fix
 - Updated existing Draft lab PR #2 branch `fix/room-join-retry-5000` with commit `f024ebda492add4028f0ffb2a6901953e9ece48b`.
 - RSVP processing now groups by room, serializes members within each event, limits independent event groups to two concurrent workers, and applies the existing bounded transient retry helper to RSVP only. Progress is emitted every 250 confirmed RSVPs.
-- Lab harness validation [43772590541](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43772590541) passed on that exact commit, including JavaScript/shell syntax, bounded retry unit tests, workflow YAML and no-production-command guard.
+- Lab harness validation [43772590541](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43772590541) passed on that exact commit, including JavaScript/shell syntax, bounded retry unit tests, workflow YAML and no-production-command guard.
 - This is harness validation only. No full 5,000-persona rerun has yet been completed against the retry/RSVP fix and a pinned current platform SHA. PR #2 remains Draft/open/unmerged; PR #3 remains Draft/open/unmerged. No lab `main` merge was performed.
 
 ### Retention policy documentation correction
@@ -226,14 +226,14 @@ This section supersedes the earlier statement that lab run `43769264292` was sti
 
 ### Current development revision after audit corrections
 - The documentation commits for the 16 November status and retention alignment advanced the development branch to `9715485b637998c53bdf0e592e24842255f20fb2`.
-- On this exact SHA at the time of this update: Validate Mawda run `43772655185` was pending; domain regression run `43772655227` was in progress; PR check run `43772656212` was queued. The domain regression for the preceding documentation-only SHA `7807cc257dfbaece7373a3a3e54d289c47b91400` was still running. Do not label `9715485` green until its own runs finish.
+- On this exact SHA at the time of this update: Validate X-MOOD PLATFORM run `43772655185` was pending; domain regression run `43772655227` was in progress; PR check run `43772656212` was queued. The domain regression for the preceding documentation-only SHA `7807cc257dfbaece7373a3a3e54d289c47b91400` was still running. Do not label `9715485` green until its own runs finish.
 - The lab retry/RSVP correction and retention documentation correction are recorded in existing GitHub PR/issue threads. No duplicate organizational documents were created.
 
 
 ## Final audit pointer — current development HEAD (16 November 2026)
 
 - The latest documentation-only follow-up commit is `01d7ecd6fdb541457aa4c7d5f26d7e0ffb051373`; it records the failed 5,000-persona run, its exact platform checkout SHA and the retention-policy correction.
-- Exact-head validation on `01d7ecd`: Validate Mawda run `43772695602` queued; domain regression run `43772695619` queued at the latest poll. The earlier exact-head checks on `46f1021` remain successful, but must not be substituted for the new SHA.
+- Exact-head validation on `01d7ecd`: Validate X-MOOD PLATFORM run `43772695602` queued; domain regression run `43772695619` queued at the latest poll. The earlier exact-head checks on `46f1021` remain successful, but must not be substituted for the new SHA.
 - Lab PR #2's updated harness commit `f024ebd` passed lab validation run `43772590541`. Full simulation after this change remains unrun; no dispatch action is exposed in the current GitHub connection.
 - The artifact from failed run `43769264292` proves the full 5,000-member room-join stage, not full lifecycle acceptance: 949/5,000 completed all event/RSVP stages.
 

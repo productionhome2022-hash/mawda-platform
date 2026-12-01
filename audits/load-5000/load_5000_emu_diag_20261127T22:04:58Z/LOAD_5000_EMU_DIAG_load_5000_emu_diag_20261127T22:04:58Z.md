@@ -4,7 +4,7 @@
 - START_UTC: 2026-11-27T22:04:58Z
 - END_UTC: 2026-11-27T22:10:03Z
 - DURATION_SEC: 305
-- BRANCH: codex/mawda-full-platform-implementation
+- BRANCH: codex/X-MOOD PLATFORM-full-platform-implementation
 - EMU_DIAG_STATUS: failed_auth_firestore_functions_see_log
 
 ## Diagnostic & Execution Log
@@ -17,7 +17,7 @@ drwx------. 3 u0_a253 u0_a253     3452 Nov 13 15:50 ..
 -rwxr-xr-x. 1 u0_a253 u0_a253 52892936 Nov 13 16:11 cloud-storage-rules-runtime-v1.1.3.jar
 --- firebase-debug.log tail ---
 [info] i  emulators: Starting emulators: auth, functions, firestore, hosting, storage, extensions {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: auth, functions, firestore, hosting, storage, extensions"}}
-[info] i  emulators: Detected demo project ID "demo-mawda-5000", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail. {"metadata":{"emulator":{"name":"hub"},"message":"Detected demo project ID \"demo-mawda-5000\", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail."}}
+[info] i  emulators: Detected demo project ID "demo-X-MOOD PLATFORM-5000", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail. {"metadata":{"emulator":{"name":"hub"},"message":"Detected demo project ID \"demo-X-MOOD PLATFORM-5000\", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail."}}
 [debug] [2026-11-27T21:59:52.856Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
 [debug] [2026-11-27T21:59:52.857Z] [auth] Authentication Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
 [debug] [2026-11-27T21:59:52.857Z] [firestore] Firestore Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
@@ -25,7 +25,7 @@ drwx------. 3 u0_a253 u0_a253     3452 Nov 13 15:50 ..
 [debug] [2026-11-27T21:59:52.858Z] [hosting] Hosting Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
 [debug] [2026-11-27T21:59:52.858Z] [storage] Storage Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
 [debug] [2026-11-27T21:59:52.859Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}],"hosting":[{"address":"127.0.0.1","family":"IPv4","port":5000}],"storage":[{"address":"127.0.0.1","family":"IPv4","port":9199}]},"metadata":{"message":"assigned listening specs for emulators"}}
-[debug] [2026-11-27T21:59:52.874Z] Write emulator hub locator at /data/data/com.termux/files/usr/tmp/hub-demo-mawda-5000.json
+[debug] [2026-11-27T21:59:52.874Z] Write emulator hub locator at /data/data/com.termux/files/usr/tmp/hub-demo-X-MOOD PLATFORM-5000.json
 [debug] [2026-11-27T21:59:52.892Z] [Extensions] Started Extensions emulator, this is a noop.
 [debug] [2026-11-27T21:59:52.898Z] [functions] Functions Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
 [debug] [2026-11-27T21:59:52.898Z] [eventarc] Eventarc Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
@@ -53,7 +53,7 @@ drwx------. 3 u0_a253 u0_a253     3452 Nov 13 15:50 ..
 [debug] [2026-11-27T22:02:09.702Z] Found emulator hub locator: {"version":"15.35.0","origins":["http://127.0.0.1:4400","http://[::1]:4400"],"pid":23451}
 === TRYING EMULATORS --only auth,firestore,functions ===
 i  emulators: Starting emulators: auth, functions, firestore
-i  emulators: Detected demo project ID "demo-mawda-5000", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail.
+i  emulators: Detected demo project ID "demo-X-MOOD PLATFORM-5000", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail.
 i  firestore: downloading cloud-firestore-emulator-v1.22.0.jar...
  
 i  emulators: Received SIGTERM for the first time. Starting a clean shutdown.

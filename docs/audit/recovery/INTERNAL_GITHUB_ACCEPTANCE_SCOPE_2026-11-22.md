@@ -2,7 +2,7 @@
 
 ## Owner-confirmed scope
 
-The current work is restricted to **internal tests executed by GitHub Actions in the Mawdda repository**.
+The current work is restricted to **internal tests executed by GitHub Actions in the X-MOOD PLATFORM repository**.
 
 Explicitly excluded from this work:
 - 5,000-persona simulation and all load simulation runs.
@@ -16,11 +16,11 @@ These exclusions are deliberate scope boundaries, not completed tests and not re
 
 ## Selected code baseline
 
-- Repository: `productionhome2022-hash/mawda-platform`
-- Official development branch: `codex/mawda-full-platform-implementation`
+- Repository: `productionhome2022-hash/x-mood-platform`
+- Official development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Code baseline SHA: `e522acb5a47964b529b84f49bacd9db0167a6dc5`
 - Historical integration anchor: `e12897ad7dc5f383501d997117fb1211c67632e7`
-- Recovery/documentation branch: `codex/mawda-recovery-integration-2026-11-21`
+- Recovery/documentation branch: `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`
 - Recovery branch is 11 commits ahead / 0 behind the code baseline; its current compare shows documentation-only changes in:
   - `docs/RELEASE_READINESS_CHECKLIST.md`
   - `docs/audit/recovery/DOMAIN_BRANCH_INVENTORY_2026-11-22.md`
@@ -31,7 +31,7 @@ These exclusions are deliberate scope boundaries, not completed tests and not re
 ## Verified GitHub Actions evidence on the code baseline SHA
 
 ### Run 44944086740
-URL: https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44944086740
+URL: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44944086740
 
 Both jobs completed successfully:
 1. Backend, Firebase rules and complete emulator journeys.
@@ -45,7 +45,7 @@ Log-level evidence:
 - The Flutter Web release build artifact was produced by CI. This is an internal build artifact, not a deployment or external acceptance.
 
 ### Run 44944086768
-URL: https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44944086768
+URL: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44944086768
 
 The job completed successfully:
 - Functions build and unit tests: 452 tests, 451 passed, 0 failed, 1 skipped.
@@ -68,8 +68,8 @@ The matrix's older BIO-001 wording should not be interpreted as requiring device
 
 ## Draft PR and exact-head check status
 
-- Draft PR: https://github.com/productionhome2022-hash/mawda-platform/pull/86
-- Target: `codex/mawda-full-platform-implementation`
+- Draft PR: https://github.com/productionhome2022-hash/x-mood-platform/pull/86
+- Target: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - PR head at the last test-triggering revision: `4cd3d3eb081949978a0d55fe2ba39df5ed754d4c`
 - PR remains open and draft; it has not been merged.
 - The first PR-triggered run exposed one test-fixture wording assertion: the guest journey's `releaseBlocker` text had to retain the literal phrase “release blockers”. This was corrected without changing application code.

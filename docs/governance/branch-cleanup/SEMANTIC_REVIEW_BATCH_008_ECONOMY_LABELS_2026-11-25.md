@@ -1,7 +1,7 @@
 # Semantic review batch 008 — economic policy and BetaCoins labels, candidates 97–108
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Target HEAD after this batch's source edits: c52e5738c428e9e0b84250023d4e00f802591c87
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates at zero-based indexes 96–107 (candidate numbers 97–108).

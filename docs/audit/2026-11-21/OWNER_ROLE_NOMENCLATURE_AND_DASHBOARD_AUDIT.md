@@ -2,8 +2,8 @@
 
 **المعرف:** AUD-ROLE-OWNER-2026-11-21-01  
 **التاريخ:** 2026-11-21  
-**المستودع:** productionhome2022-hash/mawda-platform  
-**الفرع:** codex/mawda-full-platform-implementation  
+**المستودع:** productionhome2022-hash/x-mood-platform  
+**الفرع:** codex/X-MOOD PLATFORM-full-platform-implementation  
 **النطاق:** فحص وثائق المسميات المركزية ومصادر الإعلانات/الإنتاج، وعينة مباشرة من لوحة Super Owner وخدمة الصلاحيات وCloud Functions وقواعد Firestore/Storage.  
 **الحالة:** تدقيق جزئي موثق؛ لا يمثل إغلاق المراجعة الشاملة ولا اعتماداً نهائياً.
 

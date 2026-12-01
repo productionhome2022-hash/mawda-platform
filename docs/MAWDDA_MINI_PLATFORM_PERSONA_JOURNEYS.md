@@ -1,9 +1,9 @@
 > **تنبيه حوكمي — 2026-11-21:** هذه الوثيقة تصف تصميماً تاريخياً لمحاكاة 5,000 شخصية، ولا تمثل إذناً بالتشغيل أو الجدولة. بموجب GOV-SIM-5000-001 يحظر تشغيل أو استدعاء هذه المحاكاة/أحمالها داخل مستودع المنصة، ولا يجوز تشغيل أو تعديل المختبر المستقل دون تكليف منفصل وصريح من المالك. لا تُستخدم هذه المصفوفة ضمن CI الأساسي أو Test Center.
 
-# Mawdda 5,000-persona mini-platform lifecycle and load matrix
+# X-MOOD PLATFORM 5,000-persona mini-platform lifecycle and load matrix
 
 ## Objective
-Extend the existing seeded persona lab into a miniature end-to-end Mawdda population. The target population is 5,000 synthetic personas, with staged load cohorts of 500, 1,000, 2,500 and 5,000. This is a behavioral and capacity test, not a claim that emulator results equal production capacity.
+Extend the existing seeded persona lab into a miniature end-to-end X-MOOD PLATFORM population. The target population is 5,000 synthetic personas, with staged load cohorts of 500, 1,000, 2,500 and 5,000. This is a behavioral and capacity test, not a claim that emulator results equal production capacity.
 
 ## Persona composition
 The generated population must deliberately mix:
@@ -70,8 +70,8 @@ Implemented in the 5,000-persona load scenario: emulator-only identity provision
 Still separate or incomplete for a per-persona full lifecycle: profile/discovery actions, store purchase and premium entitlement, public/private room participation and rental lifecycle, events/RSVP, media upload/scan/derivative/playback, notification delivery, reporting/appeals, guest session expiry/cooldown, and logout/session revocation. Dedicated emulator suites cover portions of these features, but they must not be described as having been completed by all 5,000 load personas.
 
 ## Isolation and limitations
-- Require Firebase Auth + Firestore Emulator and a `demo-mawda-*` project ID.
-- Use only reserved `test.mawdda.invalid` email identities and synthetic data.
+- Require Firebase Auth + Firestore Emulator and a `demo-X-MOOD PLATFORM-*` project ID.
+- Use only reserved `test.X-MOOD PLATFORM.invalid` email identities and synthetic data.
 - No production project, live payment, live FCM delivery, GCS bucket, or production user is touched.
 - A Firebase Emulator load result is not a production capacity certification. Real GCS/ClamAV/Cloud Run, Firestore quota headroom, geographical latency, device rendering and push delivery require separately approved non-production infrastructure and physical-device testing.
 - No merge to `main`, production deployment, billing enablement or Phase 3 transition is authorized by this test plan.

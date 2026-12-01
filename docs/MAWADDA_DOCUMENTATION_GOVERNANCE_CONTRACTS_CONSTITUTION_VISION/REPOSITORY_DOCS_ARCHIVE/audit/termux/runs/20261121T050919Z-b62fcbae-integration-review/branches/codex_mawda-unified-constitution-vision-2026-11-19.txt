@@ -1,5 +1,5 @@
-BRANCH: codex/mawda-unified-constitution-vision-2026-11-19
-REF: refs/remotes/origin/codex/mawda-unified-constitution-vision-2026-11-19
+BRANCH: codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
+REF: refs/remotes/origin/codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
 SHA: 53bf236076d617f625b1b4225eb014e5c90e17fb
 
 MERGE BASE: 8a1c8d0b93ed43570c523ab2d8c2598648ddac0e
@@ -8,7 +8,7 @@ MERGE BASE: 8a1c8d0b93ed43570c523ab2d8c2598648ddac0e
 397	142
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 A	docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md
@@ -74,7 +74,7 @@ M	lib/services/super_admin_security_service.dart
 M	storage.rules
 
 === CHANGE SUMMARY ===
- .github/workflows/mawdda-domain-regression.yml     |    3 +
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |    3 +
  .github/workflows/validate.yml                     |    5 +
  ...IC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md |   58 +
  docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md |   54 +

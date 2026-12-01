@@ -1,8 +1,8 @@
 # تقرير التكامل السلوكي — المرحلة الثالثة
 
 - التاريخ: 2026-11-26
-- المستودع: `productionhome2022-hash/mawda-platform`
-- الفرع الوحيد المستهدف: `codex/mawda-full-platform-implementation`
+- المستودع: `productionhome2022-hash/x-mood-platform`
+- الفرع الوحيد المستهدف: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - القاعدة الحاكمة: `docs/governance/FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md`
 - السياسة التنفيذية: `docs/governance/FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
 - النطاق: تتبع تسوية المكالمات الجماعية وربطها بالاقتصاد والمحفظة، والتحقق من أدلة اختبارات المتجر والوسائط ذات الصلة.

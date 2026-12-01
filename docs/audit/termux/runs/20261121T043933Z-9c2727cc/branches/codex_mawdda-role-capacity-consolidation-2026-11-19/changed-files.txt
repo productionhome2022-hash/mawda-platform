@@ -1,4 +1,4 @@
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	functions/src/index.ts
 A	functions/src/platform-role-identities.ts

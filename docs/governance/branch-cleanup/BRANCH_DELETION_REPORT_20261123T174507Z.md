@@ -1,10 +1,10 @@
 # Remote Branch Deletion Report
 
-Repository: productionhome2022-hash/mawda-platform
+Repository: productionhome2022-hash/x-mood-platform
 Execution UTC: 20261123T174507Z
 Requested branches: 18
 Protected branch: main
-Protected recovery branch: codex/mawda-recovery-integration-2026-11-21
+Protected recovery branch: codex/X-MOOD PLATFORM-recovery-integration-2026-11-21
 Simulation lab repository: NOT ACCESSED
 
 ## Branch results

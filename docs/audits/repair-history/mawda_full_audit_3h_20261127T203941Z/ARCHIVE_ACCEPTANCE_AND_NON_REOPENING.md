@@ -3,7 +3,7 @@
 - Bundle: `mawda_full_audit_3h_20261127T203941Z`
 - Generated: `2026-11-27T20:39:41Z`
 - Scope: historical evidence for the three-hour engineering window only
-- Branch: `codex/mawda-full-platform-implementation`
+- Branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - This record supplements, and does not rewrite, the original eleven-file bundle.
 
 ## 1. Archival status and non-reopening rule
@@ -29,12 +29,12 @@ Accordingly, the claim of 150/151 repairs or closed gaps is **not substantiated 
 ### B. 5,000-persona lifecycle timeout and batching
 - Root cause recorded: prior batch sizes and timeout limits caused exit 124 / SIGTERM.
 - Recorded changes: successive timeout increases (300s → 600s → 900s → 1500s) and batch-size adjustments; final relevant commit `896dd5ba40796b3ded04eac9c5d83de5938d6707`.
-- Direct GitHub Actions evidence: lab run `46055971553`, workflow `Mawdda 5000 Emulator & Flutter Integration`, completed with `conclusion=success`.
+- Direct GitHub Actions evidence: lab run `46055971553`, workflow `X-MOOD PLATFORM 5000 Emulator & Flutter Integration`, completed with `conclusion=success`.
 - The run log records all 5,000 personas reaching each listed lifecycle stage, including premium entitlements, store purchase and ledger verification, profile updates/views, analytics, discovery/boost, block/unblock, push-token lifecycle, room joining, event listing, and RSVP confirmation. The terminal lifecycle count reached 5,000.
 - The load/integration suite reports `pass 8`, `fail 0`.
 
 ### C. Emulator fixture and workflow isolation/alignment
-- Recorded changes include `testOnly: true`, synthetic addresses under `@test.mawdda.invalid`, fixture environment `firebase-emulator-only`, and correction of the platform repository checkout slug.
+- Recorded changes include `testOnly: true`, synthetic addresses under `@test.X-MOOD PLATFORM.invalid`, fixture environment `firebase-emulator-only`, and correction of the platform repository checkout slug.
 - These changes are present in the lab history leading into the successful run. Treat them as closed for the tested CI fixture/workflow path, not as proof of production Firebase behavior.
 
 ### D. Test suites actually evidenced by the bundle/run
@@ -42,7 +42,7 @@ Accordingly, the claim of 150/151 repairs or closed gaps is **not substantiated 
 - Firestore transient retry tests: 4 passed, 0 failed.
 - 5,000-persona load/integration tests: 8 passed, 0 failed.
 - Flutter/Dart suite: workflow step completed successfully; detailed report records `FLUTTER_STATUS=passed`.
-- All steps in the recorded workflow job completed successfully, and CI evidence artifact `mawda-5000-ci-evidence-46055971553` was uploaded.
+- All steps in the recorded workflow job completed successfully, and CI evidence artifact `X-MOOD PLATFORM-5000-ci-evidence-46055971553` was uploaded.
 
 ### E. Historical report publication
 - The audit/report commits and mirrored eleven-file bundle are present on the specified development branch.

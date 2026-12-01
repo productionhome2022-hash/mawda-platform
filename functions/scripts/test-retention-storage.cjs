@@ -59,7 +59,7 @@ async function main() {
   }
 
   try {
-    const firstBytes = Buffer.from("Mawda retention generation one");
+    const firstBytes = Buffer.from("X-MOOD PLATFORM retention generation one");
     await file.save(firstBytes, {
       resumable: false,
       metadata: { contentType: "text/plain" },
@@ -68,7 +68,7 @@ async function main() {
     const [firstMetadata] = await file.getMetadata();
     const firstGeneration = Number(firstMetadata.generation);
 
-    await file.save(Buffer.from("Mawda retention generation two"), {
+    await file.save(Buffer.from("X-MOOD PLATFORM retention generation two"), {
       resumable: false,
       metadata: { contentType: "text/plain" },
       preconditionOpts: { ifGenerationMatch: firstGeneration },

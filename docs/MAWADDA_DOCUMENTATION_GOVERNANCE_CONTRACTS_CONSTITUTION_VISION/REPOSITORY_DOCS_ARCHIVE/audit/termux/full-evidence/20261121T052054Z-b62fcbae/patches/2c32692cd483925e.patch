@@ -3,7 +3,7 @@ index a2d3769b..e133a9cf 100644
 --- a/functions/test/media-scanner.test.js
 +++ b/functions/test/media-scanner.test.js
 @@ -40,80 +40,133 @@ test("scanner verdict binds provider, object generation, hash and freshness", ()
-   assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseAgeMs: 37 * 60 * 60 * 1000 }, "clamav-mawadda-gateway", now), null);
+   assert.equal(validateScannerVerdict({ ...payload, signatureDatabaseAgeMs: 37 * 60 * 60 * 1000 }, "clamav-X-MOOD PLATFORM-gateway", now), null);
  });
  
  
@@ -12,7 +12,7 @@ index a2d3769b..e133a9cf 100644
    const base = {
      mediaId: "123e4567-e89b-12d3-a456-426614174000",
      purpose: "room",
-     provider: "clamav-mawadda-gateway",
+     provider: "clamav-X-MOOD PLATFORM-gateway",
      verdict: "clean",
      objectGeneration: "123456",
      sha256: "a".repeat(64),
@@ -39,7 +39,7 @@ index a2d3769b..e133a9cf 100644
    const base = {
      mediaId: "123e4567-e89b-12d3-a456-426614174000",
      purpose: "room",
-     provider: "clamav-mawadda-gateway",
+     provider: "clamav-X-MOOD PLATFORM-gateway",
      verdict: "clean",
      objectGeneration: "123456",
      sha256: "a".repeat(64),
@@ -90,7 +90,7 @@ index a2d3769b..e133a9cf 100644
 +  const base = {
 +    mediaId: "123e4567-e89b-12d3-a456-426614174000",
 +    purpose: "room",
-+    provider: "clamav-mawadda-gateway",
++    provider: "clamav-X-MOOD PLATFORM-gateway",
 +    objectGeneration: "123456",
 +    sha256: "a".repeat(64),
 +    scannedAtMs: now,

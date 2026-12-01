@@ -1,5 +1,5 @@
-Compared branch: codex/mawdda-super-owner-biometric-state-machine-2026-11-20
-Target branch: codex/mawda-full-platform-implementation
+Compared branch: codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 === COMMIT RELATIONSHIP ===
 176	6

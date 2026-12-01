@@ -1,9 +1,9 @@
-# Mawda Platform — Phase 1 + Phase 2 final acceptance ledger
+# X-MOOD PLATFORM — Phase 1 + Phase 2 final acceptance ledger
 
 Snapshot: 2026-11-13  
-Development branch: `codex/mawda-full-platform-implementation`  
+Development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`  
 Last code-tested commit: `5a3b01e175da153aed122e26527f1276a6215ee6`  
-Validation: [GitHub Actions run 43472163162](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43472163162) — completed successfully, 3/3 jobs on the exact tested commit.
+Validation: [GitHub Actions run 43472163162](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43472163162) — completed successfully, 3/3 jobs on the exact tested commit.
 
 > This is an acceptance ledger, not a release authorization. A green CI run proves only the automated checks listed below. It does not prove deployed infrastructure, real devices, backup/restore behavior, legal compliance, or production readiness.
 
@@ -64,7 +64,7 @@ Validation: [GitHub Actions run 43472163162](https://github.com/productionhome20
 - All direct, public and rented-private chat text: delete no later than 7 days after sending.
 - All direct, public and rented-private chat media: destroy within 4 hours of sending/upload.
 - Profile gallery: purge on the approved 7-day cycle.
-- Superseded avatar/cover: delete within 30 days; expired selected custom media falls back to Mawda defaults.
+- Superseded avatar/cover: delete within 30 days; expired selected custom media falls back to X-MOOD PLATFORM defaults.
 - Operational media logs: 90 days.
 - Sensitive owner/security audit evidence: 24 months, subject to immutable checkpoint/archive and legal-hold controls before any destructive expiry.
 - Legal holds must be narrowly scoped and audited. Release resumes the underlying expiry policy.
@@ -72,7 +72,7 @@ Validation: [GitHub Actions run 43472163162](https://github.com/productionhome20
 
 ## D. Final automated CI result
 
-Run [43449287825](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43449287825) on code commit `368c6ac0ab9db01c236a4f77a4bf66dadb80ade0` passed:
+Run [43449287825](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43449287825) on code commit `368c6ac0ab9db01c236a4f77a4bf66dadb80ade0` passed:
 
 1. Scanner job: source/security contract checks, Docker build, GIF/audio/video/PDF processing integration tests inside the image, EICAR detection.
 2. Cloud Functions job: TypeScript build/unit tests; media authorization/audit; seven-day retention; direct-message deletion; coin-transfer/store-purchase transactional integration (4/4 passed); owner audit export; expanded media legal hold/release; profile media lifecycle; message legal hold/resumed retention; Firestore and Storage rules.
@@ -112,7 +112,7 @@ See `docs/OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md` for the full requiremen
 
 Latest verified development head: `9f11b4796fab3c5cad64e003c4cc90d2ff83666d`.
 
-GitHub Actions run [43474826351](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43474826351) completed successfully on that exact head:
+GitHub Actions run [43474826351](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43474826351) completed successfully on that exact head:
 - Cloud Functions compile, unit tests and emulator integration suite: PASS.
 - Flutter analysis, tests and release web build: PASS.
 - Isolated ClamAV scanner security tests, Docker image build, media processing and EICAR detection: PASS.
@@ -159,8 +159,8 @@ This addendum supersedes older snapshot statements above wherever they conflict 
 
 ### Exact-head automated validation
 - Current reconciled code head: `570bfe410d33a8aa698dd1d2bcd2d8b76788743c`.
-- [Run 43607804675](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43607804675) passed all three validation jobs: Flutter analysis (no issues), 11 Flutter tests, Web release build; Cloud Functions build, 201 unit tests and configured emulator integration/rules suites; isolated scanner tests and image build.
-- [Run 43606228297](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43606228297) generated native Android/iOS runners, configured Android/iOS/Web Firebase options, built an Android debug APK, completed an unsigned iOS build, and committed the generated native scaffolding.
+- [Run 43607804675](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43607804675) passed all three validation jobs: Flutter analysis (no issues), 11 Flutter tests, Web release build; Cloud Functions build, 201 unit tests and configured emulator integration/rules suites; isolated scanner tests and image build.
+- [Run 43606228297](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43606228297) generated native Android/iOS runners, configured Android/iOS/Web Firebase options, built an Android debug APK, completed an unsigned iOS build, and committed the generated native scaffolding.
 - Shared member audio-controls and the duplicate guest-room approval predicate cleanup are included in the green exact-head validation run `43607804675`.
 
 ### Current product corrections
@@ -188,9 +188,9 @@ This addendum supersedes older snapshot statements above wherever they conflict 
 This section supersedes earlier "latest" references above when they identify an older development head. It does not change the release decision.
 
 ### Current development head and automated evidence
-- Development branch: `codex/mawda-full-platform-implementation`.
+- Development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - Exact head reviewed: `f4e69e166f6ad7651f63fdf5391f1844ee124c9e`.
-- [Validate Mawda run 43611868764](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43611868764) completed successfully; all three jobs passed:
+- [Validate X-MOOD PLATFORM run 43611868764](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43611868764) completed successfully; all three jobs passed:
   1. Flutter dependency installation from the committed lockfile, Dart analysis, Flutter tests, and Web release build; Web build artifact uploaded.
   2. Isolated ClamAV scanner source/security checks, container build, GIF/audio/video/PDF sanitization tests, and harmless EICAR detection.
   3. Cloud Functions dependency installation, TypeScript compile/unit tests, configured Firestore/Storage emulator integration suites, guest and seeded-persona interactions, wallet/store, media, retention/legal hold, FCM, audit, backup/restore emulator checks, and rules tests.
@@ -223,7 +223,7 @@ The next owner-side read-only verification is to reconcile the Storage bucket id
 Development head at this update: `efe01147cfdf4b5ee6fcd70a00b6e3d6d46894ee`. PR #2 remains Draft/open/unmerged.
 
 ### Verified baseline
-Run [43629814484](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43629814484) completed successfully on exact commit `3c4422e59d6bf9298d21a47465ca209e50b79b58`:
+Run [43629814484](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43629814484) completed successfully on exact commit `3c4422e59d6bf9298d21a47465ca209e50b79b58`:
 - Flutter analysis, tests and Web release build: success.
 - Cloud Functions compile/unit tests and all configured emulator integration/rules suites: success, including the newly added attendance/timed-ad integration suite.
 - Isolated ClamAV scanner tests and image build: success.
@@ -267,7 +267,7 @@ The latest branch head for this ledger update is `3ff3b67b097430320191bd4e897a43
 
 <badge>PASS — CI run 43632310117</badge>
 
-The exact code head `0ff7211559c30e3d7d009cbcdee42a533c21b149` completed [GitHub Actions run 43632310117](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43632310117) with `completed / success`.
+The exact code head `0ff7211559c30e3d7d009cbcdee42a533c21b149` completed [GitHub Actions run 43632310117](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43632310117) with `completed / success`.
 
 Passed jobs:
 - Flutter analysis, Flutter tests and Web Release build.

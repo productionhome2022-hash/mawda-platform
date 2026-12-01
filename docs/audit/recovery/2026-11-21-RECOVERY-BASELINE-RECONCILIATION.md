@@ -1,8 +1,8 @@
-# Mawdda Recovery Baseline and Current-Head Reconciliation
+# X-MOOD PLATFORM Recovery Baseline and Current-Head Reconciliation
 Date: 2026-11-21
 Scope: read-only evidence review; this document records findings only.
-Repository: `productionhome2022-hash/mawda-platform`
-Development branch: `codex/mawda-full-platform-implementation`
+Repository: `productionhome2022-hash/x-mood-platform`
+Development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 ## Executive result
 
@@ -16,7 +16,7 @@ No source files, workflows, Firebase resources, production data, or the `main` b
 
 - Commit: `c759083e04ffd98616691c2e736207095aaf2dbc`
 - Commit message: `docs: reconcile call readiness with current signaling code`
-- Workflow: [Validate Mawda #3647](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44183645018)
+- Workflow: [Validate X-MOOD PLATFORM #3647](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44183645018)
 - Run ID: `44183645018`
 - Conclusion: `success`
 - Created: `2026-11-17T21:48:32Z`; completed: `2026-11-17T21:55:10Z`
@@ -31,14 +31,14 @@ No source files, workflows, Firebase resources, production data, or the `main` b
 Current branch head observed: `83361365fa09f8c13be8dfef1c948e5bf96e86d9`
 Commit message: `Clarify landing and access folder as child of central visual identity section`
 
-- [Mawdda Test Center #337](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44914986827), run ID `44914986827`, SHA exactly matches current head, conclusion `success`.
+- [X-MOOD PLATFORM Test Center #337](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44914986827), run ID `44914986827`, SHA exactly matches current head, conclusion `success`.
   - Flutter job: `flutter pub get --enforce-lockfile`, `flutter analyze`, `flutter test`, and `flutter build web --release` all succeeded.
   - Flutter log explicitly reports **32 tests passed**.
   - Backend job: `npm ci` and `npm run test:all` succeeded against emulator-only test projects.
   - Backend logs contain 27 TAP test summaries: **592 tests total, 591 passed, 0 failed, 1 skipped**. The one skipped test is not a failure.
   - The suite command includes unit tests, test-account/persona interaction, Firestore rules, media authorization, retention, direct-message deletion, owner entitlement grants, wallet/store, featured-ad finance, room rental/events, call signaling/economy gifts, emulator backup/restore, push tokens, biometrics, engagement rewards, email renewal, safety, guest privacy/session, owner audit export, media/message legal holds, specialized role capacity and store gifting.
   - Unexpired artifacts: Web release build and synthetic persona catalogue (no credentials).
-- [Economic phase verification #193](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44914986720), run ID `44914986720`, same current SHA, conclusion `success`. Functions build/unit tests and call-signaling Firestore emulator integration passed.
+- [Economic phase verification #193](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44914986720), run ID `44914986720`, same current SHA, conclusion `success`. Functions build/unit tests and call-signaling Firestore emulator integration passed.
 
 Known count for the current-head Test Center run: 32 Flutter tests passed plus 592 backend TAP tests (591 passed, one skipped, zero failed). These are observed test-runner counts, not a claim that every conceivable test or device/platform acceptance test has run.
 

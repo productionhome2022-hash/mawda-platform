@@ -1,7 +1,7 @@
 # Semantic review batch 021 — call duration policy and explicit economic payment activation, candidates 253–264
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Full Platform HEAD inspected: d36fba9962b64e6a7af9eed6c658b7ec8c703b11
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates at zero-based indexes 252–263 (candidate numbers 253–264).

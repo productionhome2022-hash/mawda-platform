@@ -23,7 +23,7 @@ void main() {
     await tester.tap(find.text('iPhone / iPad — معلومات التوفر'));
     await tester.pumpAndSettle();
 
-    expect(find.text('تطبيق مودة لنظام iOS'), findsOneWidget);
+    expect(find.text('تطبيق X-MOOD PLATFORM لنظام iOS'), findsOneWidget);
     expect(find.textContaining('قيد التجهيز والتجربة'), findsOneWidget);
     expect(find.textContaining('إضافتها إلى الشاشة الرئيسية'), findsOneWidget);
     expect(find.text('متابعة إلى نسخة الويب'), findsOneWidget);
@@ -32,10 +32,10 @@ void main() {
   testWidgets('desktop install option explains native PWA prompt and fallback',
       (tester) async {
     await tester.pumpWidget(harness());
-    await tester.tap(find.text('تثبيت مودة كتطبيق مستقل على الجهاز'));
+    await tester.tap(find.text('تثبيت X-MOOD PLATFORM كتطبيق مستقل على الجهاز'));
     await tester.pumpAndSettle();
 
-    expect(find.text('ثبّت مودة كتطبيق مستقل'), findsOneWidget);
+    expect(find.text('ثبّت X-MOOD PLATFORM كتطبيق مستقل'), findsOneWidget);
     expect(find.textContaining('Install app'), findsOneWidget);
     expect(find.textContaining('Add to Dock'), findsOneWidget);
     expect(find.textContaining('إضافة إلى الشاشة الرئيسية'), findsOneWidget);

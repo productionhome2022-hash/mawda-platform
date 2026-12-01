@@ -1,8 +1,8 @@
-# Mawdda Engineering Work History & Merge Ledger — 2026
+# X-MOOD PLATFORM Engineering Work History & Merge Ledger — 2026
 
 **Status:** Active mandatory engineering control; historical backfill and full adoption are in progress.  
-**Repository:** `productionhome2022-hash/mawda-platform`  
-**Development branch:** `codex/mawda-full-platform-implementation`  
+**Repository:** `productionhome2022-hash/x-mood-platform`  
+**Development branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 **Purpose:** Preserve the complete, traceable engineering history of decisions, proposals, analysis, implementation, tests, integration, branch reconciliation and merge outcomes. This document defines the control system; it does not claim that historical records have already been reconstructed in full.
 
 ## 1. Mandatory rule

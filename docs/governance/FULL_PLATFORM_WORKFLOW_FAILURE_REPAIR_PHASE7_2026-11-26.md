@@ -1,8 +1,8 @@
 # المرحلة السابعة — تشخيص وإصلاح فشل GitHub Actions
 
 التاريخ: 2026-11-26  
-المستودع: `productionhome2022-hash/mawda-platform`  
-الفرع: `codex/mawda-full-platform-implementation`
+المستودع: `productionhome2022-hash/x-mood-platform`  
+الفرع: `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 ## 1. حالات Workflow التي تمت مراجعتها
 
@@ -10,10 +10,10 @@
 
 | Workflow run | SHA | النتيجة | السبب |
 |---|---|---|---|
-| 45831437451 — Mawdda Test Center | `95bfe512...` | failure | اختبار واحد فاشل في media scanner |
-| 45831430823 — Validate Mawda | `311f54a9...` | failure | مجموعة Cloud Functions unit نفسها |
-| 45831430801 — Mawdda economy regression | `311f54a9...` | failure | مجموعة regression نفسها |
-| 45831791043 — Mawdda Test Center | `d2849f10...` | failure | بقيت نسخة fixture القديمة في هذا SHA |
+| 45831437451 — X-MOOD PLATFORM Test Center | `95bfe512...` | failure | اختبار واحد فاشل في media scanner |
+| 45831430823 — Validate X-MOOD PLATFORM | `311f54a9...` | failure | مجموعة Cloud Functions unit نفسها |
+| 45831430801 — X-MOOD PLATFORM economy regression | `311f54a9...` | failure | مجموعة regression نفسها |
+| 45831791043 — X-MOOD PLATFORM Test Center | `d2849f10...` | failure | بقيت نسخة fixture القديمة في هذا SHA |
 | 45831437436 / 45831430913 وغيرها | SHA سابق | cancelled | إلغاءات نتيجة دفع commits متقاربة مع تفعيل concurrency/cancel-in-progress؛ ليست فشل اختبار بذاتها |
 
 ## 2. السبب الجذري المؤكد
@@ -41,7 +41,7 @@ Blob SHA:
 ## 4. إعادة التحقق عبر GitHub Actions
 
 أدى دفع الإصلاح إلى إنشاء تشغيلين جديدين على SHA الإصلاح:
-- Validate Mawda: run `45832086657`، بدأ التنفيذ.
+- Validate X-MOOD PLATFORM: run `45832086657`، بدأ التنفيذ.
 - Economic phase verification: run `45832086550`، في قائمة الانتظار عند إعداد التقرير.
 
 لم تكن نتائج التشغيل الجديد نهائية وقت إنشاء هذا التقرير. لذلك لا يعلن هذا التقرير نجاح إعادة الاختبار. يجب متابعة run `45832086657` حتى اكتماله وقراءة كل jobs، ثم متابعة الاقتصادي.
@@ -61,7 +61,7 @@ Blob SHA:
 
 ## 7. الإجراء التالي
 
-1. متابعة Validate Mawda على SHA الإصلاح وقراءة نتائج جميع الوظائف.
+1. متابعة Validate X-MOOD PLATFORM على SHA الإصلاح وقراءة نتائج جميع الوظائف.
 2. إذا ظهر فشل جديد، تحديد أول stack trace/ assertion فاشل وإصلاح السبب لا تعطيل الاختبار.
 3. متابعة Economic phase verification.
 4. إعادة توثيق النتائج النهائية في تقرير متابعة جديد بعد ظهورها.
@@ -93,16 +93,16 @@ Blob:
 ## 9. إعادة تشغيل التحقق بعد إصلاح جميع fixtures المكتشفة
 
 على SHA `8702a0743f386c3bb5669057103c77cd403f3e5e` بدأت التشغيلات التالية:
-- Mawdda Test Center: run `45833698179` — قيد التنفيذ عند آخر قراءة.
-- Validate Mawda: run `45833698032` — pending عند آخر قراءة.
-- Mawdda economy regression: run `45833698087` — قيد التنفيذ عند آخر قراءة.
+- X-MOOD PLATFORM Test Center: run `45833698179` — قيد التنفيذ عند آخر قراءة.
+- Validate X-MOOD PLATFORM: run `45833698032` — pending عند آخر قراءة.
+- X-MOOD PLATFORM economy regression: run `45833698087` — قيد التنفيذ عند آخر قراءة.
 - Economic phase verification: run `45833698342` — قيد التنفيذ عند آخر قراءة.
 
 على SHA السابق `2cb021555c6779c2b3c369c6ef9101affa8e4502`:
 - Economic phase verification run `45832363908` — success.
-- Mawdda economy regression run `45832363709` — success.
-- Mawdda Test Center run `45832363824` — failure بسبب fixture جلسة الزائر الموضح أعلاه.
-- Validate Mawda run `45832363874` — ظل قيد التنفيذ في آخر قراءة، ولا يعتمد كقبول نهائي.
+- X-MOOD PLATFORM economy regression run `45832363709` — success.
+- X-MOOD PLATFORM Test Center run `45832363824` — failure بسبب fixture جلسة الزائر الموضح أعلاه.
+- Validate X-MOOD PLATFORM run `45832363874` — ظل قيد التنفيذ في آخر قراءة، ولا يعتمد كقبول نهائي.
 
 نتائج التشغيلات الأربعة على SHA `8702a074` لم تكن نهائية وقت هذا التحديث؛ يجب عدم إعلان إغلاق Workflow حتى تكتمل ويفحص كل job فاشل وسجله.
 
@@ -117,17 +117,17 @@ Blob:
 | Workflow run | الاسم | النتيجة |
 |---|---|---|
 | 45833809265 | Economic phase verification | success |
-| 45833809400 | Mawdda Test Center | success |
+| 45833809400 | X-MOOD PLATFORM Test Center | success |
 
 تفاصيل الوظائف:
 - Economic phase verification: وظيفة `Functions build, unit tests, and call signaling emulator` — success.
-- Mawdda Test Center:
+- X-MOOD PLATFORM Test Center:
   - `Backend, Firebase rules and complete emulator journeys` — success.
   - `Flutter analysis, tests and web release build` — success.
 
 كما اكتمل على SHA الإصلاح البرمجي `8702a0743f386c3bb5669057103c77cd403f3e5e`:
-- Validate Mawda run `45833698032` — success، وجميع الوظائف الخمس ناجحة، بما فيها Cloud Functions compile/unit، server evidence/authorization/biometric reward integration، Flutter analysis/tests/web build، comprehensive backend emulator integration، وClamAV scanner gateway tests/image build.
-- Mawdda economy regression run `45833698087` — success، وكلتا الوظيفتين ناجحتان.
+- Validate X-MOOD PLATFORM run `45833698032` — success، وجميع الوظائف الخمس ناجحة، بما فيها Cloud Functions compile/unit، server evidence/authorization/biometric reward integration، Flutter analysis/tests/web build، comprehensive backend emulator integration، وClamAV scanner gateway tests/image build.
+- X-MOOD PLATFORM economy regression run `45833698087` — success، وكلتا الوظيفتين ناجحتان.
 
 التشغيلان `45833698179` و`45833698342` على SHA `8702a074` أُلْغيا بسبب استبدالهما بتشغيلات أحدث على SHA توثيق التقرير؛ لا يُحسبان نجاحاً ولا فشلاً. المرجع النهائي هو التشغيلان الناجحان أعلاه على SHA `0b6413a`.
 

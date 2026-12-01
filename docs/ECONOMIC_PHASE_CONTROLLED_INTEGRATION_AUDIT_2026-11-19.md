@@ -1,8 +1,8 @@
 # Economic phase — controlled integration and closure audit
 
 Date: 2026-11-19  
-Repository: `productionhome2022-hash/mawda-platform`  
-Official development branch: `codex/mawda-full-platform-implementation`  
+Repository: `productionhome2022-hash/x-mood-platform`  
+Official development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`  
 Official branch head inspected: `d561dc445ea352d94cd346a6b745e800a9114ee1`  
 Status: **OPEN — implementation and acceptance gates remain**
 

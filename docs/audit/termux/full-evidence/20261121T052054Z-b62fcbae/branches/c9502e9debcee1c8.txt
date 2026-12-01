@@ -1,4 +1,4 @@
-BRANCH: codex/mawdda-step1-role-reconcile-2026-11-19
+BRANCH: codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19
 SHA: ea6b05253ab702e773611ec48d31518a50943acd
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 
@@ -76,7 +76,7 @@ a8c0656b648bfbec3877c86f25838729904bf074 docs: record confirmed retention policy
 + ea6b05253ab702e773611ec48d31518a50943acd ci(step1): trigger exact-head validation for PR 42
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
@@ -96,7 +96,7 @@ M	functions/test/integration/wallet-store.integration.test.js
 A	functions/test/platform-role-identities.test.js
 
 === NUMSTAT ===
-4	0	.github/workflows/mawdda-domain-regression.yml
+4	0	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 2	0	.github/workflows/validate.yml
 16	1	docs/IMPLEMENTATION_TRACEABILITY.md
 20	0	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md

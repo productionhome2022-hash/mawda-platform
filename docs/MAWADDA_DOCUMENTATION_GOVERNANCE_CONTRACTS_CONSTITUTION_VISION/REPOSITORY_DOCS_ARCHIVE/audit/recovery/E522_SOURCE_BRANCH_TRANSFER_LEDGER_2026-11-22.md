@@ -3,7 +3,7 @@
 ## Governing decision
 
 - E522 baseline: e522acb5a47964b529b84f49bacd9db0167a6dc5.
-- Sole continuation: codex/mawda-recovery-integration-2026-11-21.
+- Sole continuation: codex/X-MOOD PLATFORM-recovery-integration-2026-11-21.
 - No parallel development branches are destinations.
 - All source branches with no remaining transfer value have been placed in the X section. The separate X safety review and any deletion happen later.
 - Branch refs remain intact; X classification is not deletion approval.
@@ -28,7 +28,7 @@ The 15 newly moved refs and all 61 existing X refs are enumerated in E522_X_BRAN
 
 1. codex/economy-recovery-2026-11-18
 2. codex/featured-ads-secure-lifecycle-20261118
-3. codex/mawdda-unified-test-2026-11-18
+3. codex/X-MOOD PLATFORM-unified-test-2026-11-18
 
 ## Selective transfer — coin package gifting
 
@@ -119,7 +119,7 @@ This audit records verified evidence and explicit coverage limits; it does not m
 
 ## Parallel gifting and sticker source audit — 2026-11-22 19:12 UTC+03
 
-Audit target: `codex/mawda-recovery-integration-2026-11-21`. The E522 head observed immediately before this audit was `ec37378b02f8e05b4d8d3fafd0e970b09801f81b`; after the test-only update below, the new head is `ec5328be3e4b529770e3172ff6f0cc00c7f7e5ce`.
+Audit target: `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`. The E522 head observed immediately before this audit was `ec37378b02f8e05b4d8d3fafd0e970b09801f81b`; after the test-only update below, the new head is `ec5328be3e4b529770e3172ff6f0cc00c7f7e5ce`.
 
 ### Coin-package gifting source comparison
 
@@ -131,7 +131,7 @@ Audit target: `codex/mawda-recovery-integration-2026-11-21`. The E522 head obser
 
 ### Sticker source comparison
 
-- Compared `codex/featured-ads-secure-lifecycle-20261118` and `codex/mawdda-unified-test-2026-11-18` with E522 for sticker policy, media security, media lifecycle, tests and chat integration.
+- Compared `codex/featured-ads-secure-lifecycle-20261118` and `codex/X-MOOD PLATFORM-unified-test-2026-11-18` with E522 for sticker policy, media security, media lifecycle, tests and chat integration.
 - E522 already has the sticker metadata/manifest checks, scanner metadata binding, safe-derivative checks, owner-only draft pack save and replay identity helper.
 - The alternate test branch contains additional useful unit coverage for pack-count boundaries, malformed pack identifiers/media metadata, and removal of private catalog metadata. Three corresponding test cases were added to `functions/test/sticker-policy.test.js` on E522 in commit `ec5328be3e4b529770e3172ff6f0cc00c7f7e5ce`.
 - The alternate chat UI includes a sticker picker/send path and the alternate media implementation includes enabled send/delivery behavior. E522 deliberately rejects sticker upload, signed URL delivery and member send pending the owner-approved retention/cleanup lifecycle. These enabled paths were not transferred.
@@ -185,51 +185,51 @@ This snapshot is generated from the repository branch-list API at the current au
 | `codex/featured-ads-secure-lifecycle-20261118` | `b15b643f14bc6c1196bf914190778e053e2ac9b1` | SOURCE-PENDING (selective review) |
 | `codex/featured-ads-serving-foundation` | `0fe15db693eb0a36a73c11a6e563e189069e74ba` | X-FROZEN (untouched) |
 | `codex/governance-biometric-integration-2026-11-19` | `619eab643e2d5849b3b2c055461d53ba2be01753` | X-FROZEN (untouched) |
-| `codex/mawda-full-platform-implementation` | `d4dc7399877f5aeafc2ca95422fc5a63324ab26f` | X-FROZEN (untouched) |
-| `codex/mawda-phase2-hardening` | `f8abd722ececc988c555f0400cc7b558e762ae5a` | X-FROZEN (untouched) |
-| `codex/mawda-recovery-integration-2026-11-21` | `724a8443ff95ebafb90f819afee90bf78f83c068` | PROTECTED / BASELINE / ARCHIVE |
-| `codex/mawda-unified-constitution-vision-2026-11-19` | `53bf236076d617f625b1b4225eb014e5c90e17fb` | X-FROZEN (untouched) |
-| `codex/mawdda-audit-archive` | `6a94a078695bd8d70884a843efb7cf9d3bfc740a` | X-FROZEN (untouched) |
-| `codex/mawdda-audit-archive-full` | `5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47` | X-FROZEN (untouched) |
-| `codex/mawdda-biometric-owner-review-policy-2026-11-20` | `693dc110a931107f2fcc1f829e08974932ab65db` | X-FROZEN (untouched) |
-| `codex/mawdda-biometric-proof-gate-2026-11-20` | `73b53918e2de76d97d9f9cf7dff1706cc9d124b5` | X-FROZEN (untouched) |
-| `codex/mawdda-deep-audit-profile-store` | `4ed7394235ea531e4b4abbb24431731da15eaf47` | X-FROZEN (untouched) |
-| `codex/mawdda-deep-governance-audit-2026-11-19` | `ae21101e7e76001b64b43b6bf515c85ea028f34e` | X-FROZEN (untouched) |
-| `codex/mawdda-economy-selective-port-2026-11-19` | `7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0` | X-FROZEN (untouched) |
-| `codex/mawdda-final-archive-v2` | `f79b112c628c8a1709f860a8d25c1f975eddcace` | X-FROZEN (untouched) |
-| `codex/mawdda-group-call-capacity-2026-11-20-r2` | `c0a14ef27b3c0442c969f872243214e637cdc188` | X-FROZEN (untouched) |
-| `codex/mawdda-group-call-capacity-2026-11-20` | `2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a` | X-FROZEN (untouched) |
-| `codex/mawdda-independent-verification-cycles-2026-11-20` | `615f9f974ea9e252772bee43339261288b7a2729` | X-FROZEN (untouched) |
-| `codex/mawdda-independent-verification-cycles-dev-2026-11-20` | `2064bbcc98aa360ac2d46d05d15cbf8f90561817` | X-FROZEN (untouched) |
-| `codex/mawdda-member-inbox` | `f55e1d15423abee81dc125315e95a9acea199fdf` | X-FROZEN (untouched) |
-| `codex/mawdda-member-inbox-rebased` | `4933e76a38501ac533c37fbac2fc9c7078f5c597` | X-FROZEN (untouched) |
-| `codex/mawdda-mfa-signin` | `607647ec0325eaf56bd58a4c2283aedaa47e7e68` | X-FROZEN (untouched) |
-| `codex/mawdda-native-platform-scaffold` | `d556a9990ffe4472fe86ab48acc696adc9c109f6` | X-FROZEN (untouched) |
-| `codex/mawdda-phase1-phase2-hardening` | `cacdc51f22f7146145a81c5e4d0729aee5f5063d` | X-FROZEN (untouched) |
-| `codex/mawdda-phase1-unified-2026-11-19` | `e12897ad7dc5f383501d997117fb1211c67632e7` | X-FROZEN (untouched) |
-| `codex/mawdda-pr3-port` | `6e11d5a631d61f9e92b37fd64c827f37ec8e9c11` | X-FROZEN (untouched) |
-| `codex/mawdda-premium-effects` | `5203d25ab38df8ae2a2bd700537e2f0d14bfbde3` | X-FROZEN (untouched) |
-| `codex/mawdda-premium-features` | `f3884061a5d7be3836adc6d6b94de10e534625ab` | X-FROZEN (untouched) |
-| `codex/mawdda-retention-approval-ci-repair-2026-11-19` | `179ba95fa582082c7ed32c3f3016b899b414b0ca` | X-FROZEN (untouched) |
-| `codex/mawdda-role-callable-deny-regressions-2026-11-20` | `ce899717f77ad3c76d676903aa0c026ba7596490` | X-FROZEN (untouched) |
-| `codex/mawdda-role-capacity-after-retention-2026-11-19` | `5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51` | X-FROZEN (untouched) |
-| `codex/mawdda-role-capacity-consolidation-2026-11-19` | `7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c` | X-FROZEN (untouched) |
-| `codex/mawdda-role-capacity-final-2026-11-19` | `138d9b5d6624d111d61b6b71bf0cb60a8b17050d` | X-FROZEN (untouched) |
-| `codex/mawdda-room-audio-duration-enforcement` | `dc1c1a43f6c8b4cfb198544ad21975612f89ca83` | X-FROZEN (untouched) |
-| `codex/mawdda-room-events` | `b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615` | X-FROZEN (untouched) |
-| `codex/mawdda-safety-ui` | `1e4c6aa97a679d0eaa88708571341e79e9e06c68` | X-FROZEN (untouched) |
-| `codex/mawdda-step1-role-reconcile-2026-11-19` | `ea6b05253ab702e773611ec48d31518a50943acd` | X-FROZEN (untouched) |
-| `codex/mawdda-store-entitlement-coverage` | `7b53ad8e3418d3e9494517862ade66a010871564` | X-FROZEN (untouched) |
-| `codex/mawdda-store-entitlement-hardening` | `bca089273f4c3652eeb01d27f5cc2788c386c060` | X-FROZEN (untouched) |
-| `codex/mawdda-store-entitlement-hardening-v2` | `7506f5d4034b58477fe0bfbc28ab90ead4f77eb0` | X-FROZEN (untouched) |
-| `codex/mawdda-store-wallet-entitlement-closure` | `201f5bfc8d73a982e9edab9be6858b085c2b2eb8` | X-FROZEN (untouched) |
-| `codex/mawdda-super-owner-biometric-state-machine-2026-11-20` | `40845f2de04106081640b9e83bb8d0fa983fbf49` | X-FROZEN (untouched) |
-| `codex/mawdda-test-account-system` | `d89d30a623369e5b687525297b97257192a27462` | X-FROZEN (untouched) |
-| `codex/mawdda-unified-final` | `ddf9594ea6029036512ace621f513d6edf58a068` | X-FROZEN (untouched) |
-| `codex/mawdda-unified-final-v2` | `e249c664f9a48dd8a198e274b38033a7cbba0a3d` | X-FROZEN (untouched) |
-| `codex/mawdda-unified-final-v3` | `ab5e37e6d7f437a491e85883b91e8bcde76d438e` | X-FROZEN (untouched) |
-| `codex/mawdda-unified-release` | `42e11d492584a556e018e70db2eed71de84616fa` | X-FROZEN (untouched) |
-| `codex/mawdda-unified-test-2026-11-18` | `b62fcbae7ea3cd0c2b473f730cb625b35335de67` | SOURCE-PENDING (selective review) |
+| `codex/X-MOOD PLATFORM-full-platform-implementation` | `d4dc7399877f5aeafc2ca95422fc5a63324ab26f` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-phase2-hardening` | `f8abd722ececc988c555f0400cc7b558e762ae5a` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` | `724a8443ff95ebafb90f819afee90bf78f83c068` | PROTECTED / BASELINE / ARCHIVE |
+| `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19` | `53bf236076d617f625b1b4225eb014e5c90e17fb` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-audit-archive` | `6a94a078695bd8d70884a843efb7cf9d3bfc740a` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-audit-archive-full` | `5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20` | `693dc110a931107f2fcc1f829e08974932ab65db` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20` | `73b53918e2de76d97d9f9cf7dff1706cc9d124b5` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-deep-audit-profile-store` | `4ed7394235ea531e4b4abbb24431731da15eaf47` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | `ae21101e7e76001b64b43b6bf515c85ea028f34e` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` | `7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-final-archive-v2` | `f79b112c628c8a1709f860a8d25c1f975eddcace` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2` | `c0a14ef27b3c0442c969f872243214e637cdc188` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20` | `2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20` | `615f9f974ea9e252772bee43339261288b7a2729` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20` | `2064bbcc98aa360ac2d46d05d15cbf8f90561817` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-member-inbox` | `f55e1d15423abee81dc125315e95a9acea199fdf` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-member-inbox-rebased` | `4933e76a38501ac533c37fbac2fc9c7078f5c597` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-mfa-signin` | `607647ec0325eaf56bd58a4c2283aedaa47e7e68` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-native-platform-scaffold` | `d556a9990ffe4472fe86ab48acc696adc9c109f6` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-phase1-phase2-hardening` | `cacdc51f22f7146145a81c5e4d0729aee5f5063d` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19` | `e12897ad7dc5f383501d997117fb1211c67632e7` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-pr3-port` | `6e11d5a631d61f9e92b37fd64c827f37ec8e9c11` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-premium-effects` | `5203d25ab38df8ae2a2bd700537e2f0d14bfbde3` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-premium-features` | `f3884061a5d7be3836adc6d6b94de10e534625ab` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` | `179ba95fa582082c7ed32c3f3016b899b414b0ca` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20` | `ce899717f77ad3c76d676903aa0c026ba7596490` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19` | `5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19` | `7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | `138d9b5d6624d111d61b6b71bf0cb60a8b17050d` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-room-audio-duration-enforcement` | `dc1c1a43f6c8b4cfb198544ad21975612f89ca83` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-room-events` | `b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-safety-ui` | `1e4c6aa97a679d0eaa88708571341e79e9e06c68` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19` | `ea6b05253ab702e773611ec48d31518a50943acd` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-store-entitlement-coverage` | `7b53ad8e3418d3e9494517862ade66a010871564` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-store-entitlement-hardening` | `bca089273f4c3652eeb01d27f5cc2788c386c060` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-store-entitlement-hardening-v2` | `7506f5d4034b58477fe0bfbc28ab90ead4f77eb0` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure` | `201f5bfc8d73a982e9edab9be6858b085c2b2eb8` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20` | `40845f2de04106081640b9e83bb8d0fa983fbf49` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-test-account-system` | `d89d30a623369e5b687525297b97257192a27462` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-unified-final` | `ddf9594ea6029036512ace621f513d6edf58a068` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-unified-final-v2` | `e249c664f9a48dd8a198e274b38033a7cbba0a3d` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-unified-final-v3` | `ab5e37e6d7f437a491e85883b91e8bcde76d438e` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-unified-release` | `42e11d492584a556e018e70db2eed71de84616fa` | X-FROZEN (untouched) |
+| `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | `b62fcbae7ea3cd0c2b473f730cb625b35335de67` | SOURCE-PENDING (selective review) |
 | `codex/phase1-advertising-callable-auth-2026-11-20` | `d857497c50eca8d7dcf105e938c8060402ae85e3` | X-FROZEN (untouched) |
 | `codex/phase1-branch-governance-audit-2026-11-20` | `a48e93aa04d024f27c8877df42555050b95f9f71` | X-FROZEN (untouched) |
 | `codex/phase1-ci-coverage-role-store-2026-11-20` | `d46cd7095915bf98480ef38574356c62d72e6a95` | X-FROZEN (untouched) |
@@ -261,7 +261,7 @@ The comparisons use the live E522 continuation head above. Because these source 
 |---|---|---|---:|---:|---|---|
 | `codex/economy-recovery-2026-11-18` | `67adbaeccc02128f5e5a86ea01b0c4f63c09106f` | diverged | 618 | 999 | `7fd1c6cd9b3810047bb0d87f1b6dd5d0dc8b4dd1` | Gift implementation reviewed selectively; no safe missing application-code delta identified; keep source ref pending until E522 transaction/read-back review and tests complete. |
 | `codex/featured-ads-secure-lifecycle-20261118` | `b15b643f14bc6c1196bf914190778e053e2ac9b1` | diverged | 199 | 1000 | `c759083e04ffd98616691c2e736207095aaf2dbc` | Sticker/security functionality compared; do not port enabled upload/send/delivery paths while retention lifecycle gate is unresolved. Keep source pending. |
-| `codex/mawdda-unified-test-2026-11-18` | `b62fcbae7ea3cd0c2b473f730cb625b35335de67` | diverged | 311 | 999 | `7fd1c6cd9b3810047bb0d87f1b6dd5d0dc8b4dd1` | Three additional sticker-policy boundary/privacy tests were already selectively ported in `ec5328be3e4b529770e3172ff6f0cc00c7f7e5ce`; alternate enabled sticker flows were rejected pending approved lifecycle. Tests remain unexecuted. |
+| `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | `b62fcbae7ea3cd0c2b473f730cb625b35335de67` | diverged | 311 | 999 | `7fd1c6cd9b3810047bb0d87f1b6dd5d0dc8b4dd1` | Three additional sticker-policy boundary/privacy tests were already selectively ported in `ec5328be3e4b529770e3172ff6f0cc00c7f7e5ce`; alternate enabled sticker flows were rejected pending approved lifecycle. Tests remain unexecuted. |
 
 ### Work completed in this reconciliation pass
 
@@ -281,13 +281,13 @@ The comparisons use the live E522 continuation head above. Because these source 
 ## Acceptance evidence refresh — 2026-11-22
 
 ### Current canonical target
-- E522 continuation: codex/mawda-recovery-integration-2026-11-21
+- E522 continuation: codex/X-MOOD PLATFORM-recovery-integration-2026-11-21
 - Exact tested head: d1abc69d2d501f98685f74e0340bdabd45e2f27a.
 - Live repository branch inventory returned 83 refs; X section inventory remains 76 refs. X was not opened for content review or modified.
 
 ### Internal GitHub Actions evidence on the exact E522 head
 - Economic phase verification: run 45059917379, conclusion SUCCESS, SHA d1abc69d2d501f98685f74e0340bdabd45e2f27a. Steps included Functions build/unit suite and call-signaling emulator integration.
-- Mawdda Test Center: run 45059917362, conclusion SUCCESS, same SHA. Steps included Flutter analyze, Flutter tests, release web build/artifact upload, and complete emulator-only backend suite via npm run test:all.
+- X-MOOD PLATFORM Test Center: run 45059917362, conclusion SUCCESS, same SHA. Steps included Flutter analyze, Flutter tests, release web build/artifact upload, and complete emulator-only backend suite via npm run test:all.
 - The test:all script explicitly includes test:coin-package-gifts-integration, test:store-gifting-integration, backend unit tests (including sticker-policy.test.js and retention.test.js), and Firebase rules/emulator suites. Internal GitHub Actions only; no external simulation or 5,000-persona run was requested or performed.
 
 ### Updated gift acceptance
@@ -318,7 +318,7 @@ The comparisons use the live E522 continuation head above. Because these source 
 
 ### Sticker retention implementation committed on E522
 
-- Branch: `codex/mawda-recovery-integration-2026-11-21`.
+- Branch: `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`.
 - Commits:
   - `4686263fc64ad7297e5e94ba5c6d486cd2aefe7c` — isolate sticker media from the general five-minute purpose list and add a separate hourly UTC scheduler.
   - `0ff3241e65afd0624e859344e7d1be1161cf5ebc` — export the dedicated trigger from Functions index.
@@ -327,20 +327,20 @@ The comparisons use the live E522 continuation head above. Because these source 
   - `d22a7319368596325676c52178649a79e319458f` — emulator integration test proving the general sweep preserves expired sticker assets and the dedicated sticker sweep removes them.
 - The five-minute general sweep remains unchanged for chat, room, gallery, story and avatar/cover purposes.
 - The sticker lifetime remains one hour. The existing jobsMayRun guard and exact production project allowlist are unchanged. No production Firebase configuration or resource was changed.
-- Acceptance status: implementation committed; no local test was run. GitHub Actions on exact head `d22a7319368596325676c52178649a79e319458f`: economy regression run `45074013554` SUCCESS; economic phase verification run `45074013537` SUCCESS; Mawdda Test Center run `45074013538` PENDING; Validate Mawda run `45074013683` PENDING at refresh. Do not mark sticker lifecycle tests passed until the pending emulator/Functions runs finish successfully.
+- Acceptance status: implementation committed; no local test was run. GitHub Actions on exact head `d22a7319368596325676c52178649a79e319458f`: economy regression run `45074013554` SUCCESS; economic phase verification run `45074013537` SUCCESS; X-MOOD PLATFORM Test Center run `45074013538` PENDING; Validate X-MOOD PLATFORM run `45074013683` PENDING at refresh. Do not mark sticker lifecycle tests passed until the pending emulator/Functions runs finish successfully.
 
 ### Three eligible source branches — semantic closeout
 
 - `codex/economy-recovery-2026-11-18` head `67adbaeccc02128f5e5a86ea01b0c4f63c09106f`: fixed-package gift workflow and associated server/UI/integration evidence are present on E522. Wallet reconciliation source file is byte-identical. Source payment-policy comments differ only; source featured-ad finance rejects repeated receipts and lacks E522's runtime event/snapshot validation, accumulated receipts and overflow checks. No missing safe source delta identified in the reviewed economy paths.
 - `codex/featured-ads-secure-lifecycle-20261118` head `b15b643f14bc6c1196bf914190778e053e2ac9b1`: sticker policy/catalog, owner pack UI, widgets, scanner and tests are represented on E522. E522's scanner/media security also preserves biometric-purpose support and stricter metadata allowlisting. The source featured-ad finance and scanner variants are older/weaker. Sticker lifecycle acceptance remains blocked separately until full CI and end-to-end lifecycle gates pass.
-- `codex/mawdda-unified-test-2026-11-18` head `b62fcbae7ea3cd0c2b473f730cb625b35335de67`: wallet reconciliation code and tests, sticker policy/catalog, scanner tests and relevant media integration coverage are represented by equal or broader E522 files in the reviewed paths. No additional source-only acceptance delta identified.
+- `codex/X-MOOD PLATFORM-unified-test-2026-11-18` head `b62fcbae7ea3cd0c2b473f730cb625b35335de67`: wallet reconciliation code and tests, sticker policy/catalog, scanner tests and relevant media integration coverage are represented by equal or broader E522 files in the reviewed paths. No additional source-only acceptance delta identified.
 - All three source refs are now classified X-FROZEN in the branch register only. No merge, cherry-pick, delete, rename, or force-update was performed.
 - Two archive refs remain preserved, not X: `archive/development-pre-unification-2026-11-15` (0 ahead / 1399 behind E522) and `archive/main-pre-unification-2026-11-15` (0 ahead / 3599 behind E522).
 - Live inventory: 83 refs = 79 X-FROZEN refs + 2 archive refs + E522 continuation + main. X deletion-safety review remains separate and has not started.
 
 ### Remaining acceptance gates
 
-1. Wait for and inspect exact-head Mawdda Test Center run `45074013538` and Validate Mawda run `45074013683`; repair failures before moving to another change batch.
+1. Wait for and inspect exact-head X-MOOD PLATFORM Test Center run `45074013538` and Validate X-MOOD PLATFORM run `45074013683`; repair failures before moving to another change batch.
 2. Verify the dedicated sticker integration test result in the Test Center emulator job. This test covers separation and expiry deletion, not the entire published-catalog/read/send/late-scanner/derivative lifecycle.
 3. Complete full sticker lifecycle acceptance, including expiry blocking access/send, catalog/published-pack behavior, all object generations and derivatives, late scanner/upload reconciliation, retry/idempotency, audit and legal-hold behavior. Keep upload/publication/delivery/member-send disabled until this passes.
 4. Keep X refs and archives intact; any deletion remains a separate owner-approved operation.
@@ -353,9 +353,9 @@ The comparisons use the live E522 continuation head above. Because these source 
 - Dedicated sticker lifecycle emulator test now checks: generic-sweep isolation; one-hour expiry deletion of original and safe preview; preservation under active legal hold; deletion after hold release; audit record creation; late original/preview replay removal through tombstone reconciliation; and no story side effects from the sticker-only runner.
 - GitHub Actions on exact code/test SHA:
   - Economic phase verification `45074441168`: SUCCESS. Functions build and complete unit test suite succeeded; call-signaling emulator integration succeeded.
-  - Mawdda Test Center `45074441169`: PENDING at refresh.
-  - Mawdda economy regression `45074441217`: PENDING at refresh.
-  - Validate Mawda `45074441149`: PENDING at refresh.
+  - X-MOOD PLATFORM Test Center `45074441169`: PENDING at refresh.
+  - X-MOOD PLATFORM economy regression `45074441217`: PENDING at refresh.
+  - Validate X-MOOD PLATFORM `45074441149`: PENDING at refresh.
 - Earlier runs `45074013538` and `45074013683` on intermediate SHA `d22a7319368596325676c52178649a79e319458f` were cancelled after newer commits superseded them.
 - The comprehensive retention emulator integration result is not yet available. Do not claim the sticker lifecycle is accepted until the Test Center run completes successfully and its retention integration step is verified.
 - Source branch comparison remains closed for the reviewed feature paths; 79 refs are X-FROZEN and retained, two archives are preserved, and no refs were deleted/rewritten.
@@ -402,7 +402,7 @@ The comparisons use the live E522 continuation head above. Because these source 
 
 ### Unique content transferred
 
-- Source: `codex/mawda-full-platform-implementation`, head `93d19a2cc35dafc5df3c1253d4cbef8cf8e11466`.
+- Source: `codex/X-MOOD PLATFORM-full-platform-implementation`, head `93d19a2cc35dafc5df3c1253d4cbef8cf8e11466`.
 - Two source-only forensic reports were absent from E522 and have now been transferred byte-for-byte into the E522 continuation:
   - `docs/audit/forensic/MAWDA_COMPLETE_FORENSIC_2026-11-22_20261123-001313.md` (289,526 characters; source blob SHA `681b4ee7b87c8bdcca612ec05b8046e39805d57c`).
   - `docs/audit/forensic/MAWDA_FORENSIC_2026-11-22_20261122-235817.md` (735,368 characters; source blob SHA `7ea11a3ab4d2ad0b06d19d9d336376f228bb183b`).
@@ -411,12 +411,12 @@ The comparisons use the live E522 continuation head above. Because these source 
 
 ### Representative file-level reconciliation evidence
 
-- `codex/mawdda-member-inbox-rebased`: `lib/screens/conversations_screen.dart` is byte-identical to E522.
-- `codex/mawdda-premium-effects`: `lib/widgets/premium_profile_effects.dart` is byte-identical to E522.
-- `codex/mawda-phase2-hardening`: `scanner/server.mjs`, `functions/src/media-controls.ts`, and `functions/test/media-cleanup.test.js` are byte-identical to E522.
-- `codex/mawdda-independent-verification-cycles-2026-11-20`: verification calendar implementation and its unit test are byte-identical to E522.
-- `codex/mawdda-super-owner-biometric-state-machine-2026-11-20`: biometric review state implementation is byte-identical to E522.
-- `codex/mawdda-unified-release`: biometric verification cycle implementation and unit test are byte-identical to E522.
+- `codex/X-MOOD PLATFORM-member-inbox-rebased`: `lib/screens/conversations_screen.dart` is byte-identical to E522.
+- `codex/X-MOOD PLATFORM-premium-effects`: `lib/widgets/premium_profile_effects.dart` is byte-identical to E522.
+- `codex/X-MOOD PLATFORM-phase2-hardening`: `scanner/server.mjs`, `functions/src/media-controls.ts`, and `functions/test/media-cleanup.test.js` are byte-identical to E522.
+- `codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20`: verification calendar implementation and its unit test are byte-identical to E522.
+- `codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20`: biometric review state implementation is byte-identical to E522.
+- `codex/X-MOOD PLATFORM-unified-release`: biometric verification cycle implementation and unit test are byte-identical to E522.
 - `codex/phase1-group-call-remainder-to-initiator-2026-11-20`: group-call economy implementation is byte-identical to E522.
 - Reviewed variants of `biometric-lifecycle.ts`, `biometric-review.ts`, `platform-role-identities.ts`, `audit-archive.ts`, and `featured-ad-finance.ts` are present on E522 with equal or larger implementation files; do not overwrite the E522 versions with older branch variants.
 - Audit archive Terraform/documentation differences were inspected: E522 uses a longer retention default and documents a broader collection export scope than the older source branch. The source variant is not a safe replacement.
@@ -522,7 +522,7 @@ Target E522 continuation before this update: `fa46b61f0dc719f7be5168dd6c7bcd34e1
 
 ### Economy recovery and unified-test branches
 
-- `codex/economy-recovery-2026-11-18` head `67adbaeccc02128f5e5a86ea01b0c4f63c09106f` and `codex/mawdda-unified-test-2026-11-18` head `b62fcbae7ea3cd0c2b473f730cb625b35335de67` remain highly divergent in ancestry and changed-path inventory. Their whole-branch diffs are not safe merge units.
+- `codex/economy-recovery-2026-11-18` head `67adbaeccc02128f5e5a86ea01b0c4f63c09106f` and `codex/X-MOOD PLATFORM-unified-test-2026-11-18` head `b62fcbae7ea3cd0c2b473f730cb625b35335de67` remain highly divergent in ancestry and changed-path inventory. Their whole-branch diffs are not safe merge units.
 - Focused checks recorded earlier remain applicable: wallet reconciliation is byte-identical; economy/store/sticker/featured-finance implementations in E522 contain later runtime validation or stronger integrated behavior; relevant source test subsets are represented by E522's larger integration coverage. No additional independently portable source-only behavior was established in the focused files.
 - No whole-branch merge, cherry-pick, source ref rewrite, deletion or rename was performed.
 
@@ -540,7 +540,7 @@ Target E522 continuation before this update: `fa46b61f0dc719f7be5168dd6c7bcd34e1
 - Featured secure-lifecycle branch: dedicated parallel stack rejected as superseded/incompatible; relevant behavior is in E522's shared timed-ad system.
 - Economy recovery branch: reviewed focused economy/featured-ad paths have no safe source-only replacement; E522 retained.
 - Unified-test branch: reviewed wallet/sticker/scanner/media coverage is represented by equal or broader E522 code/tests; E522 retained.
-- Two forensic-only reports from `codex/mawda-full-platform-implementation` remain the only byte-for-byte unique file transfer recorded in this reconciliation series.
+- Two forensic-only reports from `codex/X-MOOD PLATFORM-full-platform-implementation` remain the only byte-for-byte unique file transfer recorded in this reconciliation series.
 - All X-frozen source refs and archive refs remain preserved. Branch inventory comparison is not authorization to delete them.
 
 
@@ -588,6 +588,6 @@ Target E522 continuation before this update: `fa46b61f0dc719f7be5168dd6c7bcd34e1
 
 - Code/test SHA: `f3e95d8d6ba96655c2a660f4ed9353254ce601de`.
 - Economic phase verification run `45122460810`: **SUCCESS** — Functions build, complete backend unit suite and call-signaling emulator integration.
-- Mawdda economy regression run `45122460851`: **SUCCESS** — wallet/store atomicity; coin-package gift lifecycle; owner entitlement grant/replay; featured-ad reward policy; store catalog; room-rental; email verification reward cycle; engagement reward integration (including the new aggregate Arab feed assertions); call entitlements; owner audit chain; Firestore/Storage security rules; and full backend unit regressions.
+- X-MOOD PLATFORM economy regression run `45122460851`: **SUCCESS** — wallet/store atomicity; coin-package gift lifecycle; owner entitlement grant/replay; featured-ad reward policy; store catalog; room-rental; email verification reward cycle; engagement reward integration (including the new aggregate Arab feed assertions); call entitlements; owner audit chain; Firestore/Storage security rules; and full backend unit regressions.
 - The test result applies to the code/test SHA above. The later commits `57ded86c5613141e3439ef8f78fe6e8b2cc3ef0a` and `3c14eda2c8f68b2bc3e630e03a1c8b32682d05dd` update only this ledger document; they do not alter application code.
 - No 5,000-persona simulation was run. The separate Test Center workflow was automatically triggered by the GitHub push event and was cancelled by subsequent workflow supersession; it was not used as acceptance evidence for this transfer pass.

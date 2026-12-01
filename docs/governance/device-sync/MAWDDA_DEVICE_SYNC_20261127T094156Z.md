@@ -1,10 +1,10 @@
-# Mawdda Complete Device Synchronization Report
+# X-MOOD PLATFORM Complete Device Synchronization Report
 
 - Execution timestamp (UTC): 2026-11-27T09:41:56Z
-- Device workspace: /data/data/com.termux/files/home/Mawdda-Workspace
-- Main repository: productionhome2022-hash/mawda-platform
-- Simulation repository: productionhome2022-hash/mawdda-5000-simulation-lab
-- Active main repository branch: codex/mawda-full-platform-implementation
+- Device workspace: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace
+- Main repository: productionhome2022-hash/x-mood-platform
+- Simulation repository: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab
+- Active main repository branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 ## Main Repository Synchronization
 
@@ -13,17 +13,17 @@
 - Final report commit: c227e29612c640ef46e9e57e73c1f979b65ab43d
 - Local branches reported by Termux:
   - main
-  - codex/mawda-full-platform-implementation (active)
+  - codex/X-MOOD PLATFORM-full-platform-implementation (active)
 - Local tags reported by Termux: 0
 
 ## 5000-Persona Simulation Repository
 
-- Repository: productionhome2022-hash/mawdda-5000-simulation-lab
+- Repository: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab
 - Synchronized commit: c9a3a330c914e84a8e0a3bbb524028d79264cf30
 - Local branches reported by Termux:
   - main (active)
   - codex/fix-store-catalog-version-contract
-  - codex/mawdda-5000-rsvp-retry-validation-2026-11-19
+  - codex/X-MOOD PLATFORM-5000-rsvp-retry-validation-2026-11-19
   - fix/room-join-contention-5000
   - fix/room-join-retry-5000
   - fix/serialize-room-joins-per-room-2026-11-15
@@ -34,7 +34,7 @@
 
 - Older matching local clones discovered: 4
 - Older matching local clones removed: 4
-- Cleanup was limited to local Git clones whose origin matched one of the two specified Mawdda repositories.
+- Cleanup was limited to local Git clones whose origin matched one of the two specified X-MOOD PLATFORM repositories.
 - Other GitHub repositories were not targeted.
 - No GitHub branches, tags, pull requests, or repository history were deleted by this synchronization.
 - GitHub main was not modified by this synchronization.
@@ -54,7 +54,7 @@ GitHub-side verification performed after the device run:
 - The report file was retrieved from the Full Platform branch.
 - Commit c227e29612c640ef46e9e57e73c1f979b65ab43d was retrieved from the main repository.
 - Commit c9a3a330c914e84a8e0a3bbb524028d79264cf30 was retrieved from the simulation repository.
-- The main repository branch listing returned main and codex/mawda-full-platform-implementation.
+- The main repository branch listing returned main and codex/X-MOOD PLATFORM-full-platform-implementation.
 
 ## Scope and Limitations
 

@@ -1,7 +1,7 @@
 # Semantic review batch 017 — group-call billing dependencies and economic UI fixes, candidates 205–216
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Full Platform source snapshot inspected: 1a7884841a07d04ae543154f4fe72cf3b8317535
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates at zero-based indexes 204–215 (candidate numbers 205–216).

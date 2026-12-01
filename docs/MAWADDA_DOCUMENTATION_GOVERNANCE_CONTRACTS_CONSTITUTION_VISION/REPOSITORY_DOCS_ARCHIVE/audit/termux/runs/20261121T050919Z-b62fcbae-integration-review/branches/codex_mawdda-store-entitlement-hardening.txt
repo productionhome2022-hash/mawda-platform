@@ -1,5 +1,5 @@
-BRANCH: codex/mawdda-store-entitlement-hardening
-REF: refs/remotes/origin/codex/mawdda-store-entitlement-hardening
+BRANCH: codex/X-MOOD PLATFORM-store-entitlement-hardening
+REF: refs/remotes/origin/codex/X-MOOD PLATFORM-store-entitlement-hardening
 SHA: bca089273f4c3652eeb01d27f5cc2788c386c060
 
 MERGE BASE: 092cebb249c909d06c4fc35bbe1a21b3c90d20d1

@@ -1,4 +1,4 @@
-# Mawdda Media Economy — Operating Model
+# X-MOOD PLATFORM Media Economy — Operating Model
 
 Status: engineering policy and implementation traceability, development branch only.
 Owner-approved technical limits are normative. No production resources, billing settings, or commercial prices are changed by this document.

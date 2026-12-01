@@ -1,7 +1,7 @@
 # Semantic review batch 007 — rented-room security and group-call economy candidates 85–96
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Target HEAD at report creation: 8e17c80bdad6df155e6cb03c0b4f5f052ef646ce
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 85–96, continuing sequentially.

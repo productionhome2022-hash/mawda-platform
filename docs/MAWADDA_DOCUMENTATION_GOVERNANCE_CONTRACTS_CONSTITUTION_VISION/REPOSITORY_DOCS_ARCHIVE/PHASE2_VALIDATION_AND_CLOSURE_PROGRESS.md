@@ -7,12 +7,12 @@ Status: **NOT CLOSED — non-production end-to-end and governance gates remain**
 
 The current development line passed the complete validation workflow on code commit `45b707eee0f765af9ccf260753622fada47a753f`:
 
-- Workflow run: [43379943559](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43379943559)
+- Workflow run: [43379943559](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43379943559)
 - Flutter job: `flutter analyze`, `flutter test`, and `flutter build web --release` all succeeded; validated web artifact uploaded.
 - Functions job: TypeScript build/compilation and unit tests succeeded; media callable authorization/audit integration tests succeeded; Firestore and Storage rules emulator tests succeeded.
 - Scanner job: scanner source/security tests succeeded; isolated ClamAV image built; EICAR test signature was detected successfully.
 
-The preceding run [43379722894](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43379722894) failed on a test that sent a V4 signed HTTP PUT directly to the Storage Emulator. The emulator returned HTTP 501 because it does not implement that signed HTTP endpoint. The integration test was corrected to use the supported Admin Storage API for emulator object creation with a create-only generation precondition, then exercise callable finalization. The test no longer represents emulator traffic as real signed HTTP verification.
+The preceding run [43379722894](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43379722894) failed on a test that sent a V4 signed HTTP PUT directly to the Storage Emulator. The emulator returned HTTP 501 because it does not implement that signed HTTP endpoint. The integration test was corrected to use the supported Admin Storage API for emulator object creation with a create-only generation precondition, then exercise callable finalization. The test no longer represents emulator traffic as real signed HTTP verification.
 
 ## Implemented and verified foundations
 
@@ -33,9 +33,9 @@ The owner approved the following rules on 2026-11-13. These are binding product 
 - Stories: delete media immediately when the story expires; no ordinary post-expiry retention.
 - All chat text messages (direct one-to-one, public chats and rented private rooms): permanently delete each text message no later than 7 days after sending. Delete message bodies and platform-controlled text archives, backups, search/index copies, content caches and recoverable copies; after expiry, no original message text may remain recoverable in platform-controlled systems. Retain only minimal non-content audit metadata where required.
 - Chat media is a separate universal rule: all attachments in all three chat types are destroyed within 4 hours, never waiting for the 7-day text purge.
-- All chat media: self-destruct every image, animated image, video, audio/voice recording, document, file and attachment in direct, public and rented-private chats no later than 4 hours after send/upload. This is a separate, universal rule; no chat media is kept as a cloud archive or until the message purge. No platform-controlled backup, versioned generation, soft-delete/recovery copy, snapshot, replica, archive-tier object, CDN/cache payload or disaster-recovery copy may retain the media beyond the four-hour deadline; storage configuration must prevent recoverability of the payload after expiry. Delete originals and all platform-controlled derivatives, previews, thumbnails, transcodes, temporary objects and caches; revoke access and remove references, with exact-generation-safe retries. Copies independently downloaded or captured outside Mawda cannot be remotely erased.
+- All chat media: self-destruct every image, animated image, video, audio/voice recording, document, file and attachment in direct, public and rented-private chats no later than 4 hours after send/upload. This is a separate, universal rule; no chat media is kept as a cloud archive or until the message purge. No platform-controlled backup, versioned generation, soft-delete/recovery copy, snapshot, replica, archive-tier object, CDN/cache payload or disaster-recovery copy may retain the media beyond the four-hour deadline; storage configuration must prevent recoverability of the payload after expiry. Delete originals and all platform-controlled derivatives, previews, thumbnails, transcodes, temporary objects and caches; revoke access and remove references, with exact-generation-safe retries. Copies independently downloaded or captured outside X-MOOD PLATFORM cannot be remotely erased.
 - Profile gallery: run a 7-day purge of member-uploaded gallery media so it does not remain in the gallery; process valid deletion requests sooner where feasible.
-- Avatar/cover: only the currently selected asset is retained; delete superseded assets within 30 days. Each custom selected avatar/cover expires 30 days after selection/upload; if the member does not replace it, switch to the built-in Mawda default and delete the expired custom object.
+- Avatar/cover: only the currently selected asset is retained; delete superseded assets within 30 days. Each custom selected avatar/cover expires 30 days after selection/upload; if the member does not replace it, switch to the built-in X-MOOD PLATFORM default and delete the expired custom object.
 - Operational media logs: 3 months / 90 days.
 - Owner-review and sensitive security audit evidence: 24 months.
 - Legal holds: only documented, authorized and narrowly scoped holds may suspend deletion; record authority, basis/reference, scope, dates, reviews and access. Resume deletion immediately on release.
@@ -61,7 +61,7 @@ The implementation must distinguish media objects, metadata, operational logs, a
 
 ## Owner decision / infrastructure tracking
 
-See [issue #4](https://github.com/productionhome2022-hash/mawda-platform/issues/4) for the non-production provisioning checklist, real-GCS execution gate, audit export requirements and proposed purpose-based retention schedule awaiting owner/legal review.
+See [issue #4](https://github.com/productionhome2022-hash/x-mood-platform/issues/4) for the non-production provisioning checklist, real-GCS execution gate, audit export requirements and proposed purpose-based retention schedule awaiting owner/legal review.
 
 ## Current PR boundary
 
@@ -71,7 +71,7 @@ See [issue #4](https://github.com/productionhome2022-hash/mawda-platform/issues/
 
 ## Latest verification and follow-up audit — 13 November 2026
 
-- Rechecked the development-branch validation head `4ecf44d9aab2789a70955189e9cdf6933493d5c6`: workflow run [43383596399](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43383596399) completed successfully. Its three jobs all report success: Cloud Functions compile/unit tests; isolated ClamAV gateway tests and image build; Flutter analysis/tests/Web release build.
+- Rechecked the development-branch validation head `4ecf44d9aab2789a70955189e9cdf6933493d5c6`: workflow run [43383596399](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43383596399) completed successfully. Its three jobs all report success: Cloud Functions compile/unit tests; isolated ClamAV gateway tests and image build; Flutter analysis/tests/Web release build.
 - This CI result is source/build/emulator evidence only. It does not prove that Cloud Run or Firebase was deployed, that real GCS HTTP and generation deletion tests ran, or that retention workers were enabled.
 - Follow-up source audit found a concrete remaining gap: `avatar_cover` uploads receive a 30-day `retentionExpiresAt` during finalization, but the scheduled retention sweep currently iterates only `chat`, `room`, `profile_album`, and `story`. The avatar/cover lifecycle therefore is not yet enforced. The profile model stores URL fields but the current media intake path does not bind a selected avatar/cover slot or media ID to the profile, so deletion cannot safely switch a still-selected image to the built-in default. Implement the selection binding, superseded-asset marking, atomic default fallback and deletion tests before enabling this policy.
 - The retention unit-test description was also corrected to say the four-hour clock begins at validated upload finalization, matching the implementation and approved policy.
@@ -83,7 +83,7 @@ See [issue #4](https://github.com/productionhome2022-hash/mawda-platform/issues/
 - The seven-day job deletes direct-chat and room message documents, direct-message notification documents, and expired direct-chat `lastMessagePreview` copies. It does not delete unrelated `users/*/messages/*` documents.
 - Retention jobs are disabled by default (`MAWDA_RETENTION_JOBS_ENABLED=false`) and have a second non-production project-name guard. No production project or live data was changed.
 - Added exact-boundary unit tests and a Firestore-emulator integration test. Added an opt-in real-GCS retention script that checks soft-delete/retention policy, bucket access protections, and deletion of every visible object generation.
-- Full validation run [43383055516](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43383055516) passed on code/index commit `4f9d317291c3ecdab049256b32c8450f776aaaf5`: Functions build/unit tests; media callable authorization/audit integration; seven-day retention integration; Firestore/Storage rules; Flutter analyze/tests/Web release; ClamAV image build and EICAR detection.
+- Full validation run [43383055516](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43383055516) passed on code/index commit `4f9d317291c3ecdab049256b32c8450f776aaaf5`: Functions build/unit tests; media callable authorization/audit integration; seven-day retention integration; Firestore/Storage rules; Flutter analyze/tests/Web release; ClamAV image build and EICAR detection.
 - This is not phase closure. Still required: real non-production GCS retention and signed-URL HTTP runs, actual Firebase/Cloud Run scanner lifecycle, backup/PITR and soft-delete configuration proof, legal-hold behavior, 24-month audit export/checkpoint design, story/gallery/avatar/cover retention jobs, and final review on one candidate commit.
 
 
@@ -91,7 +91,7 @@ See [issue #4](https://github.com/productionhome2022-hash/mawda-platform/issues/
 - Added a member-authenticated callable that returns a 60-second signed read URL only for the selected avatar/cover's exact, scanner-approved WebP derivative. It checks profile visibility, owner, slot, media status, expiry, derivative generation and scanner metadata, and records an access audit event. No original quarantine URL is returned.
 - Added an uploader-scoped media-status callable. The Flutter upload client waits for a verified clean scan and safe WebP derivative before allowing profile selection; rejected, expired or timed-out assets are not displayed.
 - Added a cross-platform Flutter image upload client using image_picker and signed V4 Storage PUT with the exact required headers, followed by server finalization. Added avatar/cover selection controls and explicit reset-to-default actions.
-- Added resetMemberProfileMedia: transactionally clears the selected media ID, sets the built-in Mawda default flag, bounds the superseded asset's expiry, preserves active legal holds, and writes an operational audit record.
+- Added resetMemberProfileMedia: transactionally clears the selected media ID, sets the built-in X-MOOD PLATFORM default flag, bounds the superseded asset's expiry, preserves active legal holds, and writes an operational audit record.
 - Added story publish/feed callables. A story can be published only from the authenticated member's own story asset after security_approved, and its document expiry is copied from the server-validated upload intent. The feed excludes expired stories and private-profile stories for other viewers.
 - Added short-lived story safe-preview URLs that validate the story lifetime, profile visibility, approved status, exact preview generation and scanner metadata. Added a member-facing Stories screen with user-selected expiration date/time; no fixed story duration was assumed.
 - The retention sweep now removes expired story documents from the feed while media object erasure continues through the exact-generation, retryable asset cleanup path. Added the stories(status, expiresAt) index.
@@ -115,9 +115,9 @@ See [issue #4](https://github.com/productionhome2022-hash/mawda-platform/issues/
 
 ## Reconciliation against development head 6c3cb518 — 13 November 2026
 
-The earlier avatar/cover gap recorded above has since been addressed in the current development source and is covered by the green validation run [43434464095](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43434464095):
+The earlier avatar/cover gap recorded above has since been addressed in the current development source and is covered by the green validation run [43434464095](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43434464095):
 
-- The retention sweep now includes the `avatar_cover` purpose, applies the built-in Mawda default when the selected custom avatar/cover expires, and deletes the exact original and safe-preview object generations.
+- The retention sweep now includes the `avatar_cover` purpose, applies the built-in X-MOOD PLATFORM default when the selected custom avatar/cover expires, and deletes the exact original and safe-preview object generations.
 - Selection/reset flows bind the chosen media ID and slot to the member profile, bound superseded assets, preserve an active asset-scoped legal hold, and resume deletion after release.
 - The avatar/cover lifecycle emulator integration job passed, including expiry-to-default and legal-hold/release behavior.
 
@@ -172,9 +172,9 @@ The same current workflow also passed the seven-day chat text retention, four-ho
 
 The latest branch head has now been checked directly; this replaces the earlier “pending exact-head CI” status in historical entries above.
 
-- Branch: `codex/mawda-full-platform-implementation`.
+- Branch: `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - Tested commit: `5d89d4a3fb7deb607535afab41eae5c1f510fdfe`.
-- Run: [43446631493](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43446631493) — `completed / success`; all three jobs succeeded.
+- Run: [43446631493](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43446631493) — `completed / success`; all three jobs succeeded.
 - Scanner: source/security checks, container build, real GIF/audio/video/PDF processor tests in the built image, and EICAR detection passed.
 - Backend: compile/unit tests plus media authorization/audit, seven-day chat retention, message deletion, owner audit export, expanded media legal hold/release (including all derivative classes and late replay), profile media lifecycle, message legal hold/resumed retention, and Firestore/Storage rules emulator tests passed.
 - Flutter: strict lockfile dependency install, analysis, test suite, and Web release build passed.
@@ -202,12 +202,12 @@ The automated CI gate was green on the exact previously validated snapshot recor
 ### Verified exact-head CI before the latest room-audio change
 
 - Development commit: `b0554aaaab89b796176e5e1270fa3de299263673`.
-- Full validation run [43714367272](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43714367272) completed **success**. All three jobs passed:
+- Full validation run [43714367272](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43714367272) completed **success**. All three jobs passed:
   - Flutter analysis, tests and Web release build.
   - Isolated ClamAV scanner source/security checks, container build, GIF/audio/video/PDF processor integration tests and EICAR detection.
   - Cloud Functions compile/unit tests and all configured emulator integration/rules suites.
 - Cloud Functions job log reports 216 unit tests passed / 0 failed in its main test invocation. The guest-session integration invocation then passed 2 / 0, including `ending a guest session removes memberships across multiple query pages`. The other logged integration invocations also reported zero failures.
-- The preceding native-platform run [43714367271](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43714367271) was cancelled while the Android debug APK build was running; iOS was also cancelled. This is **not** an Android or iOS pass, and no native artifact is claimed.
+- The preceding native-platform run [43714367271](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43714367271) was cancelled while the Android debug APK build was running; iOS was also cancelled. This is **not** an Android or iOS pass, and no native artifact is claimed.
 - The guest cleanup chunk-size change on `b0554aaa` is a defensive test-cleanup bound (20 values); the green run proves the test passes on that commit, not that this specific bound was the historical root cause of the earlier failure.
 
 ### Room voice duration hardening — implementation committed, exact-head CI pending
@@ -246,7 +246,7 @@ Commits:
 - `b91ab9723425a10aaf1f090e7d699ad0e77c354b` — centralize derivative contracts.
 - `6e43c79e69f59f1150078479c176b3edabe37941` — add callback contract unit tests.
 
-**Exact-head CI status at the time of this note:** PR #2 head `6e43c79e69f59f1150078479c176b3edabe37941` started Validate Mawda run [43715453222](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43715453222) and native validation run [43715453402](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43715453402). The Validate run's Flutter and Cloud Functions jobs were cancelled before substantive tests; the scanner job was still building its image when last inspected. The native Android job was cancelled before Flutter setup and iOS was cancelled. These are **not passes**. A fresh exact-head run is required after this documentation update.
+**Exact-head CI status at the time of this note:** PR #2 head `6e43c79e69f59f1150078479c176b3edabe37941` started Validate X-MOOD PLATFORM run [43715453222](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43715453222) and native validation run [43715453402](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43715453402). The Validate run's Flutter and Cloud Functions jobs were cancelled before substantive tests; the scanner job was still building its image when last inspected. The native Android job was cancelled before Flutter setup and iOS was cancelled. These are **not passes**. A fresh exact-head run is required after this documentation update.
 
 The current development branch implements the guest public-room path in `guest-sessions.ts`, `index.ts`, `room-policy.ts`, `media.ts`, and `guest_room_chat_screen.dart`; the guest-session integration test covers public-room discovery, joining, text exchange, guest restrictions, and guest audio attachment authorization. The older PR #16 description that says the branch does not implement guest room runtime is stale relative to this development head; do not use that old description as the current implementation status. Its remaining Test Center changes still require a separate diff/rebase review.
 
@@ -257,7 +257,7 @@ No merge, deployment, live Firebase mutation, paid-resource activation, or produ
 The workflow files `.github/workflows/validate.yml` and `.github/workflows/bootstrap-native-platforms.yml` are newly introduced on the development branch and are not yet present on repository `main`. A `pull_request` event for PR #2 cannot reliably load these new workflow definitions from the base branch. Therefore the correct automatic trigger before merge is a push to the isolated development branch, not pull_request.
 
 An earlier attempt to use only `pull_request` resulted in no fresh workflow run on the new PR head. The final configuration now:
-- Triggers Validate Mawda on each push to `codex/mawda-full-platform-implementation`.
+- Triggers Validate X-MOOD PLATFORM on each push to `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - Triggers native Android/iOS validation on development-branch pushes only when native-related paths change.
 - Retains `workflow_dispatch` for manual use when available.
 - Uses one concurrency group per development branch so a later commit supersedes an earlier in-progress run without creating duplicate push/PR event races.
@@ -320,7 +320,7 @@ Commits:
 ### Exact-head validation
 
 - Development code/test head: `c18c4eb2d19c896ce322627fd50a2ce8db5af40e`.
-- GitHub Actions [run 43719444337](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43719444337): `completed / success` on that exact head.
+- GitHub Actions [run 43719444337](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43719444337): `completed / success` on that exact head.
 - All three jobs passed:
   - Flutter analysis, Flutter tests and Web release build.
   - Cloud Functions compilation, unit tests, Firebase Emulator integration journeys, and Firestore/Storage rules tests.
@@ -330,15 +330,15 @@ Commits:
 
 ### Native runner evidence
 
-- [Run 43715811490](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43715811490) passed Android debug APK generation and unsigned iOS build on `227312fa1c5a99e338e1b8cdcd45cd72455d5961`.
+- [Run 43715811490](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43715811490) passed Android debug APK generation and unsigned iOS build on `227312fa1c5a99e338e1b8cdcd45cd72455d5961`.
 - The changes between that native-build revision and the later guest-retry test head contain no Flutter application source changes under `lib/`; later differences are backend, tests and documentation.
 - These are CI build artifacts, not signed store-ready releases or physical-device acceptance.
 
 ### 5,000-persona lab — failure analysis and corrective PR
 
-- The last full simulation [run 43691324361](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43691324361) failed during room membership after 2,679 of 5,000 personas, with Firestore Emulator `ABORTED: Transaction lock timeout`. Wallet, direct messaging, profile/store, discovery, block/unblock and push-token lifecycle stages had completed.
-- Corrective draft PR [#2 in the simulation lab](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/pull/2) limits room-group concurrency to two, adds bounded exponential retry for transient transaction/transport contention only, emits room-join progress, and tests that permanent authorization/validation failures are not retried.
-- Lab validation [run 43719679728](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43719679728) passed, including the new retry unit tests and workflow safety checks.
+- The last full simulation [run 43691324361](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43691324361) failed during room membership after 2,679 of 5,000 personas, with Firestore Emulator `ABORTED: Transaction lock timeout`. Wallet, direct messaging, profile/store, discovery, block/unblock and push-token lifecycle stages had completed.
+- Corrective draft PR [#2 in the simulation lab](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/pull/2) limits room-group concurrency to two, adds bounded exponential retry for transient transaction/transport contention only, emits room-join progress, and tests that permanent authorization/validation failures are not retried.
+- Lab validation [run 43719679728](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43719679728) passed, including the new retry unit tests and workflow safety checks.
 - The full 5,000-persona simulation has **not yet been rerun** against the corrected harness and current platform head. PR #2 in the lab remains Draft/open/unmerged. Do not report a 5,000-persona pass until a new manual run completes with 5,000/5,000 lifecycle rows.
 
 ### Related implementation PR reconciliation
@@ -362,12 +362,12 @@ The separate Draft PRs #13, #15, #16 and #17 remain open and are not merged. The
 - Corrective commits:
   - `e23603dbdf5f53a3412cba6bdc3b1cd84bff2c60` — remove the unused Dart import.
   - `d66367d360749d5654032ed7c153cc6538a55d14` — make the economic-policy test import the compiled `lib/platform-economic-policy.js` module.
-- Exact-head GitHub Actions [run 43728234563](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43728234563) completed **success** on `d66367d360749d5654032ed7c153cc6538a55d14`. All three jobs passed:
+- Exact-head GitHub Actions [run 43728234563](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43728234563) completed **success** on `d66367d360749d5654032ed7c153cc6538a55d14`. All three jobs passed:
   - Flutter analysis, Flutter tests and Web release build.
   - Cloud Functions compilation, unit tests, Firebase Emulator integration journeys and Firestore/Storage rules tests.
   - Isolated ClamAV scanner gateway tests and container image build.
 - This is a verified CI repair on the exact development head. It does not clear live non-production cloud validation, physical-device acceptance, security/legal review, or release authorization.
-- Native runner workflow [run 43728230648](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43728230648) is running on `e23603dbdf5f53a3412cba6bdc3b1cd84bff2c60`. The only difference between that native-build SHA and the exact CI head is the backend test import correction in `functions/test/platform-economic-policy.test.js`; no Flutter application source changed between them. Do not treat the native run as complete until it reports success.
+- Native runner workflow [run 43728230648](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43728230648) is running on `e23603dbdf5f53a3412cba6bdc3b1cd84bff2c60`. The only difference between that native-build SHA and the exact CI head is the backend test import correction in `functions/test/platform-economic-policy.test.js`; no Flutter application source changed between them. Do not treat the native run as complete until it reports success.
 - The corrected 5,000-persona harness PR #2 remains Draft/open/unmerged; no full 5,000-persona rerun has yet been recorded against this exact platform head.
 - No merge to `main`, deployment, live Firebase mutation, billing upgrade, paid-resource activation, or irreversible retention/legal-hold operation was performed.
 
@@ -377,22 +377,22 @@ The separate Draft PRs #13, #15, #16 and #17 remain open and are not merged. The
   - `functions/package.json` and the root metadata in `functions/package-lock.json`: Functions engine `22`.
   - `scanner/package.json`: scanner engine `22`.
   - `scanner/Dockerfile`: `node:22-bookworm-slim`.
-  - `validate.yml` and `mawdda-test-center.yml`: pinned Node.js `22.23.4`.
+  - `validate.yml` and `X-MOOD PLATFORM-test-center.yml`: pinned Node.js `22.23.4`.
   - The 5,000-persona lab's validation and simulation workflows were also aligned to Node.js `22.23.4` on its isolated Draft PR branch.
 - GitHub artifact upload actions were upgraded from `actions/upload-artifact@v5` to `@v7.0.2` in the platform workflows and the simulation lab workflow, removing the observed Node.js 20 action-runtime deprecation warning.
-- Exact-head GitHub Actions [run 43728964878](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43728964878) completed **success** on `6e79f360f13c20ebec1f3214f78f822f554a290c` with all three jobs green:
+- Exact-head GitHub Actions [run 43728964878](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43728964878) completed **success** on `6e79f360f13c20ebec1f3214f78f822f554a290c` with all three jobs green:
   - Flutter analysis reported no issues, all 15 Flutter tests passed, and the Web release build succeeded.
   - Cloud Functions compile/unit tests and all configured Firebase Emulator integration journeys and Firestore/Storage rules tests passed (all reported test groups had zero failures).
   - Scanner source/security tests passed and the Node.js 22 ClamAV container built; the in-container media sanitization tests and EICAR detection passed.
-- Simulation-lab validation [run 43728976974](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43728976974) passed on lab PR branch head `2ce169e06733fc535b05699a9c757537965756da`, including four bounded Firestore retry unit tests and workflow safety checks. This is not the 5,000-persona run.
-- Native build [run 43728956968](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43728956968) completed **success** for both Android debug APK and unsigned iOS build; Android APK, unsigned iOS device build and generated native-project artifacts were uploaded. These are CI artifacts, not signed store releases or physical-device acceptance.
+- Simulation-lab validation [run 43728976974](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43728976974) passed on lab PR branch head `2ce169e06733fc535b05699a9c757537965756da`, including four bounded Firestore retry unit tests and workflow safety checks. This is not the 5,000-persona run.
+- Native build [run 43728956968](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43728956968) completed **success** for both Android debug APK and unsigned iOS build; Android APK, unsigned iOS device build and generated native-project artifacts were uploaded. These are CI artifacts, not signed store releases or physical-device acceptance.
 - The 5,000-persona full simulation remains unrun against the exact platform head. Lab PR #2 remains Draft/open/unmerged; no merge was performed.
 - Node 22 migration is CI-verified for Functions, scanner and the emulator integration suite. This does not authorize or perform a Functions deployment; the production project remains untouched.
 
 
 ## Exact native-build and policy reconciliation — 15 November 2026
 
-- Native workflow [run 43728956968](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43728956968) completed successfully on platform commit `82fedea62e09d5fc2a3c7472d3dd35f4cb40c917`: Android debug APK build and unsigned iOS build both succeeded. The workflow uploaded Android APK, unsigned iOS device build, and generated native-project artifacts. These are unsigned CI artifacts, not signed store releases or physical-device acceptance.
+- Native workflow [run 43728956968](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43728956968) completed successfully on platform commit `82fedea62e09d5fc2a3c7472d3dd35f4cb40c917`: Android debug APK build and unsigned iOS build both succeeded. The workflow uploaded Android APK, unsigned iOS device build, and generated native-project artifacts. These are unsigned CI artifacts, not signed store releases or physical-device acceptance.
 - The native commit is an ancestor of the exact code-validation commit `6e79f360f13c20ebec1f3214f78f822f554a290c`; the two commits after the native build changed only workflow runtime/action configuration, not Flutter application source. Exact-head Flutter/Functions/scanner validation passed on `6e79f36` in run 43728964878.
 - The current development-branch scanner source `scanner/processors.js` enforces a 60-second maximum for both `chat` and `room` audio purposes. This aligns with MEDIA-005. Draft PR #17 is based on an older commit and its patch contains a superseded 120-second direct-chat allowance; do not merge that stale patch. Reconcile only if a fresh diff shows changes not already present and preserves the universal 60-second rule.
 - The approved three chat-retention modes are **not implemented end-to-end**. Current `functions/src/retention.ts` still exposes a single seven-day text-retention constant and sweep based on `createdAt`; no mode-specific 30-day expiry or four-hour server-inactivity full-conversation deletion is wired into the direct-message lifecycle. RET-003 remains a release blocker.
@@ -402,13 +402,13 @@ The separate Draft PRs #13, #15, #16 and #17 remain open and are not merged. The
 
 ### Primary development branch
 - The approved PR #18 history reconciliation was merged into the development branch only. Current exact development SHA: `ffee64e354f59bccd7e721f7f237bfff9216ab71`.
-- Exact-head validation [run 43756795118](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43756795118) completed successfully: Flutter analysis/tests/Web release build; Cloud Functions compile/unit and configured Auth/Firestore/Storage emulator integration and rules suites; media, retention, wallet/store, room rental/events, owner grant, audit/legal-hold, safety/appeal, guest/privacy and FCM lifecycle suites; ClamAV scanner source/container, sanitization and EICAR checks.
-- Exact-head domain regression [run 43756795129](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43756795129) completed successfully: retention/room-reservation emulator regression and Flutter UI/widget tests.
+- Exact-head validation [run 43756795118](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43756795118) completed successfully: Flutter analysis/tests/Web release build; Cloud Functions compile/unit and configured Auth/Firestore/Storage emulator integration and rules suites; media, retention, wallet/store, room rental/events, owner grant, audit/legal-hold, safety/appeal, guest/privacy and FCM lifecycle suites; ClamAV scanner source/container, sanitization and EICAR checks.
+- Exact-head domain regression [run 43756795129](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43756795129) completed successfully: retention/room-reservation emulator regression and Flutter UI/widget tests.
 - The approved owner/super-admin Firestore rules were not changed by PR #18. The `firestore.rules` blob remains `baecf9f87f3c6328e3540ce692015bc2e10e4b8b`. No live Firebase project was modified.
 - These runs are CI/emulator evidence, not physical-device acceptance, production capacity certification, or proof that every product requirement is complete.
 
 ### Forensic result from the last full 5,000-persona run
-- Full run [43691324361](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43691324361) failed on the room-membership stage with Firestore Emulator `10 ABORTED: Transaction lock timeout`.
+- Full run [43691324361](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43691324361) failed on the room-membership stage with Firestore Emulator `10 ABORTED: Transaction lock timeout`.
 - The run used lab revision `3bc9fe1e86ef839693cb084dde0338d699de4f02` and checked out platform revision `7b6b4fa0a93ca972213bf012b91b559e801456a6`; it did **not** test the current development SHA.
 - The report artifact recorded 5,000 synthetic identities provisioned. The 5,000-persona wallet/direct-message tier passed: 2,500 transfers, 2,500 idempotent replays, 5,000 direct messages, 5,000 received-message checks, zero transfer/message errors, and 5,000/5,000 complete wallet/message coverage. Measured throughput was 191.57 operations/second; p95 transfer, message and receive latencies were 843.07 ms, 760.72 ms and 1,136.24 ms respectively (Firebase Emulator only).
 - The separate 5,000-persona lifecycle passed premium entitlement provisioning, store purchase/receipt/ledger reconciliation, premium profile updates and reads, analytics, discovery/boost verification, block/unblock and push-token register/deactivate for all 5,000 identities.
@@ -416,7 +416,7 @@ The separate Draft PRs #13, #15, #16 and #17 remain open and are not merged. The
 
 ### Corrective lab change and remaining execution
 - Lab PR #2 `fix/room-join-retry-5000` contains the corrective harness change: two concurrent room-group workers, sequential joins within each room, bounded exponential retry (eight attempts, maximum 5-second delay) only for transient Firestore/transport errors, and progress logging every 250 joins. Permanent authorization/validation errors are not retried.
-- Lab validation [run 43728976974](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43728976974) passed on lab PR head `2ce169e06733fc535b05699a9c757537965756da`, including retry unit tests and the workflow safety guard. This is harness CI only, not a new 5,000-persona simulation.
+- Lab validation [run 43728976974](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43728976974) passed on lab PR head `2ce169e06733fc535b05699a9c757537965756da`, including retry unit tests and the workflow safety guard. This is harness CI only, not a new 5,000-persona simulation.
 - The previous failed run log confirms the lab Actions secret `MAWDDA_PLATFORM_READ_TOKEN` was present and the private platform checkout succeeded. Do not expose its value; verify its least-privilege read-only scope before future use.
 - Lab PR #2 remains Draft/open/unmerged. The corrected full simulation has **not** been rerun against current platform SHA `ffee64e354f59bccd7e721f7f237bfff9216ab71`. Do not mark 5,000-persona acceptance complete until the new report proves 5,000/5,000 lifecycle coverage, including room joins, event listing and RSVP.
 - No production deployment, live Firebase mutation, paid-resource activation, destructive retention activation, merge to primary `main`, or change to owner Firestore rules is authorized or performed by this update.

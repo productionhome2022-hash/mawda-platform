@@ -1,6 +1,6 @@
 # Semantic review batch 014 — Hide Coins fail-closed and timed-ad cap candidates 163–174
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 163–174 (12 commits).
 

@@ -1,8 +1,8 @@
 # تقرير تقدم توحيد الفروع — المرحلة الأولى
 - التاريخ: 2026-11-26
 - السياسة المرجعية: `docs/governance/FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
-- المستودع: `productionhome2022-hash/mawda-platform`
-- الفرع المستهدف: `codex/mawda-full-platform-implementation`
+- المستودع: `productionhome2022-hash/x-mood-platform`
+- الفرع المستهدف: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - SHA Full Platform قبل هذا التقرير: `203c76611a4f077e905e26cefb4fd743e210af2d`
 - نطاق هذه الدفعة: ستة فروع ذات صلة بالبيومتري والاقتصاد والإعلانات والحوكمة.
 - القيود: لم يُلمس مختبر 5000 شخصية. لم تُشغّل اختبارات. لم تُحذف أو تُعدّل أي فروع تاريخية. لم يُجرَ دمج إلى main أو أي تغيير إنتاجي.

@@ -129,7 +129,7 @@ class _MemberGiftHistoryScreenState extends State<MemberGiftHistoryScreen> {
                 final entry = entries[index];
                 final isCoins = entry['giftKind'] == 'coin_package';
                 final title = entry['itemName'] as String? ??
-                    (isCoins ? 'باقة BetaCoins' : 'هدية من متجر مودة');
+                    (isCoins ? 'باقة BetaCoins' : 'هدية من متجر X-MOOD PLATFORM');
                 final senderUid = entry['senderUid'] as String?;
                 return Card(
                   child: ListTile(

@@ -1,7 +1,7 @@
-# تدقيق فهرسة أعمال Mawdda — 11 إلى 21 نوفمبر 2026
+# تدقيق فهرسة أعمال X-MOOD PLATFORM — 11 إلى 21 نوفمبر 2026
 
-- المستودع: `productionhome2022-hash/mawda-platform`
-- الفرع الموحد: `codex/mawda-full-platform-implementation`
+- المستودع: `productionhome2022-hash/x-mood-platform`
+- الفرع الموحد: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - رأس الفرع قبل إضافة هذا التدقيق: `90b6e45432d068455ee846dcf2ca0f1d13c85dd7`
 - النطاق: 2026-11-11 00:00 UTC إلى 2026-11-22 00:00 UTC (النهاية غير شاملة).
 - الالتزامات التي أعادها GitHub ضمن هذا النطاق: **3,104 التزاماً** (31 صفحة × 100، وصفحة أخيرة × 4)، على الفرع المحدد.
@@ -14,7 +14,7 @@
 2. `docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md` — سجل القرارات المعتمدة ومصادر الموافقة وحالة التتبع.
 3. `docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md` — الفهرس الرئيسي السابق، ونطاقه المعلن 16–19 نوفمبر؛ لا يغطي وحده الفترة الحالية.
 4. `docs/audit/termux/unified-integration/20261121T060105Z-termux/` — تقرير تكامل Termux المنشور، بما فيه نتائج الفروع والملفات المحجوبة ومراجعة الدستور وتقرير التنفيذ.
-5. `docs/mawdda-comprehensive-audit-20261121T042744Z/` — حزمة تدقيق شامل تتضمن manifests ومقارنات الفروع وملفات نتائج.
+5. `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/` — حزمة تدقيق شامل تتضمن manifests ومقارنات الفروع وملفات نتائج.
 
 ## نتيجة التحقق
 

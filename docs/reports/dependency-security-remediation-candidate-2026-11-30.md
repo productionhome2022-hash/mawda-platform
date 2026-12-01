@@ -1,14 +1,14 @@
 # Functions Dependency Security Remediation — 2026-11-30
 
-- Repository: `productionhome2022-hash/mawda-platform`
-- Authorized branch: `codex/mawda-full-platform-implementation`
+- Repository: `productionhome2022-hash/x-mood-platform`
+- Authorized branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Previous committed audit SHA: `8a635e8ded012362a24aee6322938651b92f3072`
 - Applied development SHA: `7723984ec31b199011a29a5f5125fb1c08d01f72`
 - Status: `HIGH_AND_CRITICAL_ADVISORIES_CLOSED_ON_DEVELOPMENT_SHA; MODERATE_ADVISORIES_REMAIN`
 
 ## 1. Original failure
 
-Dependency Security Audit run [46424310296](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46424310296), on SHA `8a635e8ded012362a24aee6322938651b92f3072`, failed its security gate:
+Dependency Security Audit run [46424310296](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46424310296), on SHA `8a635e8ded012362a24aee6322938651b92f3072`, failed its security gate:
 
 | Severity | Count |
 |---|---:|
@@ -22,7 +22,7 @@ The high-severity findings included the vulnerable root resolution `@grpc/grpc-j
 
 ## 2. Isolated candidate verification
 
-Candidate workflow run [46477499676](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46477499676) tested the resolver-generated `@grpc/grpc-js@1.14.7` override against baseline SHA `dd03551e79a36f6960b8e6d2f9b50ae03d47973b`.
+Candidate workflow run [46477499676](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46477499676) tested the resolver-generated `@grpc/grpc-js@1.14.7` override against baseline SHA `dd03551e79a36f6960b8e6d2f9b50ae03d47973b`.
 
 - Candidate artifact ID: `15405767269`.
 - Candidate root gRPC resolution: `1.14.7`.
@@ -35,7 +35,7 @@ The candidate was inspected before being applied. No force upgrade, advisory sup
 
 ## 3. Applied fix
 
-Commit [`7723984ec31b199011a29a5f5125fb1c08d01f72`](https://github.com/productionhome2022-hash/mawda-platform/commit/7723984ec31b199011a29a5f5125fb1c08d01f72) applied the verified override to the authorized development branch.
+Commit [`7723984ec31b199011a29a5f5125fb1c08d01f72`](https://github.com/productionhome2022-hash/x-mood-platform/commit/7723984ec31b199011a29a5f5125fb1c08d01f72) applied the verified override to the authorized development branch.
 
 Changed files:
 - `functions/package.json` — pins the npm override `@grpc/grpc-js: 1.14.7`.
@@ -43,7 +43,7 @@ Changed files:
 
 ## 4. Committed-tree security evidence
 
-Dependency Security Audit run [46478160944](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46478160944), on the exact applied SHA `7723984ec31b199011a29a5f5125fb1c08d01f72`, completed successfully.
+Dependency Security Audit run [46478160944](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46478160944), on the exact applied SHA `7723984ec31b199011a29a5f5125fb1c08d01f72`, completed successfully.
 
 - Audit artifact ID: `15406661636`.
 - Current committed-tree audit: 0 Critical, 0 High, 20 Moderate, 0 Low.
@@ -56,10 +56,10 @@ The non-breaking remediation preview artifact `15406451855` reports that its pre
 
 All listed runs below target the applied SHA `7723984ec31b199011a29a5f5125fb1c08d01f72`:
 
-- [Validate Mawda — 46478160885](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46478160885): success. Cloud Functions, Flutter analysis/tests/web build, server authorization/biometric integration, comprehensive backend emulator integration, and isolated scanner tests all passed.
-- [Economic phase verification — 46478161106](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46478161106): success.
-- [Mawdda economy regression — 46478160925](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46478160925): success.
-- [Push/code-scanning run — 46478161797](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46478161797): success.
+- [Validate X-MOOD PLATFORM — 46478160885](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46478160885): success. Cloud Functions, Flutter analysis/tests/web build, server authorization/biometric integration, comprehensive backend emulator integration, and isolated scanner tests all passed.
+- [Economic phase verification — 46478161106](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46478161106): success.
+- [X-MOOD PLATFORM economy regression — 46478160925](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46478160925): success.
+- [Push/code-scanning run — 46478161797](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46478161797): success.
 
 The Validate run uploaded the Functions build, Web build, production-configured Web candidate, and Flutter lockfile artifacts. The production-configured Web candidate was built only; no deployment occurred.
 

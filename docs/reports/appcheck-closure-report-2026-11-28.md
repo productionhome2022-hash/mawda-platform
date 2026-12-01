@@ -2,12 +2,12 @@
 
 - **Date:** 2026-11-28
 - **Audit Status:** `PARTIALLY_VERIFIED_PENDING_NONPROD_READ`
-- **Platform Repository:** `productionhome2022-hash/mawda-platform`
-- **Target Branch:** `codex/mawda-full-platform-implementation`
+- **Platform Repository:** `productionhome2022-hash/x-mood-platform`
+- **Target Branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 ## 1. Verification & CI Results
-- **Workflow `Validate Mawda` (Run ID: `46148785497`):** `completed` / `success`
-- **Workflow `Mawdda Test Center` (Run ID: `46148788773`):** `completed` / `success`
+- **Workflow `Validate X-MOOD PLATFORM` (Run ID: `46148785497`):** `completed` / `success`
+- **Workflow `X-MOOD PLATFORM Test Center` (Run ID: `46148788773`):** `completed` / `success`
 - **Production Environment (`mawda-app-2026`) — VERIFIED:**
   - Verified `recaptchaEnterpriseConfig` via Firebase App Check API (`HTTP 200`, `tokenTtl: 86400s`, `minValidScore: 0.5`).
   - Confirmed exact match (`EXACT_MATCH`, length `40`, prefix `6Ld7zT`, suffix `j7qM`) between GitHub variable `MAWDA_PRODUCTION_APP_CHECK_WEB_SITE_KEY` and the live Firebase App Check site key.

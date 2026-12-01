@@ -1,7 +1,7 @@
 # Semantic review batch 009 — BetaCoins UI consistency and purchase-request safety, candidates 109–120
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Target source snapshot after edits: 708f9330ca91649a62d1e3810f31332bd9bfd2b2
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates at zero-based indexes 108–119 (candidate numbers 109–120).

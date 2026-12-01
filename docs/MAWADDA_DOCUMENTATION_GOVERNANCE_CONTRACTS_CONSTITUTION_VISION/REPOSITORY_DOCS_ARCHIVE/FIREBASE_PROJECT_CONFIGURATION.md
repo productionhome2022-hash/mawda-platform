@@ -1,4 +1,4 @@
-# Firebase Project Configuration Record — Mawdda
+# Firebase Project Configuration Record — X-MOOD PLATFORM
 
 **Last reconciled:** 15 November 2026  
 **Purpose:** Separate historical owner-supplied Firebase Console facts from the current development/non-production configuration. This is an inventory, not authorization to change or deploy Firebase.
@@ -28,7 +28,7 @@ The owner supplied the Web SDK configuration and Console screenshots on 12 Novem
 | Android app ID | 1:12102454568:android:5f8907b71af845cfa2141d |
 | iOS app ID | 1:12102454568:ios:c03ae42bbcfca114a2141d |
 | Web app ID | 1:12102454568:web:e5b292ae20b9a55ca2141d |
-| Android package / iOS bundle ID | com.mawdda.platform.app |
+| Android package / iOS bundle ID | com.X-MOOD PLATFORM.platform.app |
 | Non-production Storage bucket in current client options | mawda-platform-nonprod-2026.firebasestorage.app |
 
 The committed android/app/google-services.json and ios/Runner/GoogleService-Info.plist point to the non-production project and branded application identifier. lib/firebase_options_nonprod.dart contains the corresponding Web, Android and iOS options.

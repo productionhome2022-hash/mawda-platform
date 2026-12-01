@@ -24,7 +24,7 @@ val releaseStoreFile = keystoreProperties.getProperty("storeFile")
     ?: rootProject.file("MISSING_RELEASE_KEYSTORE_CONFIG")
 
 android {
-    namespace = "com.mawdda.platform.app"
+    namespace = "com.X-MOOD PLATFORM.platform.app"
     compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
@@ -35,7 +35,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.mawdda.platform.app"
+        applicationId = "com.X-MOOD PLATFORM.platform.app"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

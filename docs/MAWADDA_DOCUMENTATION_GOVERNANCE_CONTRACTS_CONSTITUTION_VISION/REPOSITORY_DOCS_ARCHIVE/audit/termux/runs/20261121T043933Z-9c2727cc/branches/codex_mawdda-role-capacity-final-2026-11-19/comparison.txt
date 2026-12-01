@@ -1,6 +1,6 @@
-Branch: codex/mawdda-role-capacity-final-2026-11-19
+Branch: codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19
 Branch SHA: 138d9b5d6624d111d61b6b71bf0cb60a8b17050d
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -10,7 +10,7 @@ Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 8a1c8d0b93ed43570c523ab2d8c2598648ddac0e
 
 --- Changed files relative to common ancestor ---
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
@@ -28,7 +28,7 @@ M	functions/test/integration/wallet-store.integration.test.js
 A	functions/test/platform-role-identities.test.js
 
 --- Diff statistics ---
- .github/workflows/mawdda-domain-regression.yml     |   4 +
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |   4 +
  .github/workflows/validate.yml                     |   2 +
  docs/IMPLEMENTATION_TRACEABILITY.md                |  27 ++++-
  .../MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md |  20 ++++
@@ -50,7 +50,7 @@ A	functions/test/platform-role-identities.test.js
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-138d9b5d (origin/codex/mawdda-role-capacity-final-2026-11-19) fix(roles): preserve expired-grant capacity reconciliation
+138d9b5d (origin/codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19) fix(roles): preserve expired-grant capacity reconciliation
 a824a000 perf(roles): bound active seat-capacity transaction reads
 a5473791 test(security): exercise actual control character in resource scope
 9c86f412 fix(security): use control-character scope validation

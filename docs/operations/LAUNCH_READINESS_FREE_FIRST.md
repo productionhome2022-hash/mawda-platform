@@ -1,14 +1,14 @@
-# Mawdda launch readiness — free-first execution plan
+# X-MOOD PLATFORM launch readiness — free-first execution plan
 
-**Repository:** productionhome2022-hash/mawda-platform  
-**Development branch:** codex/mawda-full-platform-implementation  
+**Repository:** productionhome2022-hash/x-mood-platform  
+**Development branch:** codex/X-MOOD PLATFORM-full-platform-implementation  
 **Production Firebase project:** mawda-app-2026 (697303475139)  
 **Non-production Firebase project:** mawda-platform-nonprod-2026  
 **Status:** Execution baseline; not a launch approval or deployment record.
 
 ## Operating objective
 
-Launch the parts of Mawdda that can safely operate on currently available no-cost tiers. Complete and test the remaining implementation even where a provider requires billing, so billing activation is a final provider gate rather than a software-development dependency.
+Launch the parts of X-MOOD PLATFORM that can safely operate on currently available no-cost tiers. Complete and test the remaining implementation even where a provider requires billing, so billing activation is a final provider gate rather than a software-development dependency.
 
 Every capability must be reported in exactly one of these states:
 
@@ -34,7 +34,7 @@ Do not label a capability production-ready based only on source files, CI succes
 
 ### A. GitHub source of truth and delivery
 
-- Keep all implementation on codex/mawda-full-platform-implementation.
+- Keep all implementation on codex/X-MOOD PLATFORM-full-platform-implementation.
 - Require locked dependencies, Flutter analysis/tests, Functions compile/unit/integration tests, rules tests, scanner tests and artifact evidence.
 - Add deployment workflows only after identifying exact project targets, least-privilege identities, required secrets, protected environments and rollback behavior.
 - Build outputs and test reports must include the source SHA.
@@ -91,8 +91,8 @@ Do not create duplicate authoritative data stores or move wallet, entitlement, p
 
 ### F. Mobile and release
 
-- Preserve Android package com.mawdda.platform.app and the established signing certificate.
-- Preserve iOS bundle ID com.mawdda.platform.app and its Firebase registration.
+- Preserve Android package com.X-MOOD PLATFORM.platform.app and the established signing certificate.
+- Preserve iOS bundle ID com.X-MOOD PLATFORM.platform.app and its Firebase registration.
 - Build release APK/AAB only with owner-provisioned signing material in protected CI secrets.
 - Verify package identity, Firebase environment, signatures, checksums, malware scan and artifact metadata.
 - Distinguish successful build from installation, real-device acceptance and store approval.
@@ -120,7 +120,7 @@ A release candidate is not accepted until all applicable items have evidence:
 
 - No billing account activation, Blaze upgrade, paid resource, paid plan or purchase is performed by automation.
 - Prepare a cost estimate and service-specific budget/alert configuration before owner activation; budgets are alerts, not guaranteed spending caps.
-- Do not promise that a provider free allowance covers all Mawdda workloads.
+- Do not promise that a provider free allowance covers all X-MOOD PLATFORM workloads.
 - Do not enable destructive retention jobs in production until the owner has approved the unresolved retention-mode selection and consent policy.
 - Do not relax Firestore or Storage rules to bypass missing server functions.
 - All owner-only credentials, signing keys and API tokens remain outside Git and chat.
@@ -141,4 +141,4 @@ A release candidate is not accepted until all applicable items have evidence:
 
 | Date (UTC) | SHA | Change | Verification | Status |
 |---|---|---|---|---|
-| 2026-11-17 | 23d83ce42f15b6b201a2313011b061eca423c519 | Establish free-first Mawdda launch readiness gates and service ownership boundaries | Source inspection only; no CI status reported for this documentation commit | Baseline documented; implementation remains in progress |
+| 2026-11-17 | 23d83ce42f15b6b201a2313011b061eca423c519 | Establish free-first X-MOOD PLATFORM launch readiness gates and service ownership boundaries | Source inspection only; no CI status reported for this documentation commit | Baseline documented; implementation remains in progress |

@@ -121,7 +121,7 @@ function main() {
       appId: "1:697303475139:ios:7be58cfe1ac9c4c23ed376",
       messagingSenderId: "697303475139",
       storageBucket: "mawda-app-2026.firebasestorage.app",
-      iosBundleId: "com.mawdda.platform.app",
+      iosBundleId: "com.X-MOOD PLATFORM.platform.app",
     },
   };
   const expectedNonprodApps = {
@@ -139,7 +139,7 @@ function main() {
       appId: "1:12102454568:ios:c03ae42bbcfca114a2141d",
       messagingSenderId: "12102454568",
       storageBucket: "mawda-platform-nonprod-2026.firebasestorage.app",
-      iosBundleId: "com.mawdda.platform.app",
+      iosBundleId: "com.X-MOOD PLATFORM.platform.app",
     },
   };
   let alias, optionsSource, nonprodOptionsSource;

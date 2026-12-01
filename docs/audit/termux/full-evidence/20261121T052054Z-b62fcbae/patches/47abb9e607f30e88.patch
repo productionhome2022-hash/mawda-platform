@@ -9,7 +9,7 @@ index 07a8e88d..8719fd0b 100644
          if: ${{ always() && steps.build_production_web.outcome == 'success' }}
          uses: actions/upload-artifact@v7.0.2
          with:
-           name: mawda-web-production-candidate-${{ github.sha }}
+           name: X-MOOD PLATFORM-web-production-candidate-${{ github.sha }}
            path: build/web/
            if-no-files-found: error
            retention-days: 7
@@ -41,7 +41,7 @@ index 07a8e88d..8719fd0b 100644
        - name: Upload compiled Cloud Functions artifact
          uses: actions/upload-artifact@v7.0.2
          with:
-           name: mawda-cloud-functions-${{ github.sha }}
+           name: X-MOOD PLATFORM-cloud-functions-${{ github.sha }}
            path: functions/lib/
            if-no-files-found: error
            retention-days: 7
@@ -144,12 +144,12 @@ index 07a8e88d..8719fd0b 100644
            sh -n scanner/start.sh
            node --test scanner/test/security.test.js scanner/test/processors.test.js
        - name: Build isolated ClamAV scanner container
-         run: docker build --tag mawda-clamav-scanner:ci scanner
+         run: docker build --tag X-MOOD PLATFORM-clamav-scanner:ci scanner
        - name: Run real GIF, audio, video and PDF sanitization tests inside the scanner image
-         run: docker run --rm --entrypoint npm mawda-clamav-scanner:ci test
+         run: docker run --rm --entrypoint npm X-MOOD PLATFORM-clamav-scanner:ci test
        - name: Verify ClamAV detects the harmless EICAR test signature
          run: |
-           docker run --rm --entrypoint sh mawda-clamav-scanner:ci -c '
+           docker run --rm --entrypoint sh X-MOOD PLATFORM-clamav-scanner:ci -c '
              set -eu
              freshclam --stdout --log=/tmp/freshclam.log
              printf '%s' 'WDVPIVAlQEFQWzRcUFpYNTQoUF4pN0NDKTd9JEVJQ0FSLVNUQU5EQVJELUFOVElWSVJVUy1URVNULUZJTEUhJEgrSCo=' | base64 -d > /tmp/eicar.com
@@ -216,7 +216,7 @@ index f435e261..ead43c71 100644
      throw new Error("INVALID_CYCLE_CLOCK_OR_SEQUENCE");
    }
    const cycleId = createHash("sha256")
-     .update("mawda-email-verification-v1|" + uid + "|" + email + "|" + input.sequence)
+     .update("X-MOOD PLATFORM-email-verification-v1|" + uid + "|" + email + "|" + input.sequence)
      .digest("hex");
    return {
      cycleId, uid, email, sequence: input.sequence, status: "pending",

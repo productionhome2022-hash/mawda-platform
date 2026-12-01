@@ -356,7 +356,7 @@ class _RoomsScreenState extends State<RoomsScreen> {
       leading: CircleAvatar(
         child: Icon(joined ? Icons.forum_outlined : Icons.meeting_room_outlined),
       ),
-      title: Text(room['name'] as String? ?? 'غرفة مودة'),
+      title: Text(room['name'] as String? ?? 'غرفة X-MOOD PLATFORM'),
       subtitle: Text(
         '${room['kind'] == 'private' ? 'خاصة' : 'عامة'}'
         ' • الأعضاء: $count${capacity > 0 ? ' / $capacity' : ''}',

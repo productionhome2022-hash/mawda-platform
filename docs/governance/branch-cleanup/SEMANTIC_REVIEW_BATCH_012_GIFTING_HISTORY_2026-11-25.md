@@ -1,6 +1,6 @@
 # Semantic review batch 012 — store-gift recipient eligibility and history candidates 145–156
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Pinned target HEAD before report: 1af1fa5f57b83d03d820fe4a2b3be7fecfffe1ef
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Source branch: codex/economic-phase1-closeout-2026-11-18

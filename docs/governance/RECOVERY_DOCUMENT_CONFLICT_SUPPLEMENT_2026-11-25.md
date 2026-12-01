@@ -1,10 +1,10 @@
 # ملحق مصالحة وثائق Recovery داخل Full Platform — 2026-11-25
 
-**توجيه المالك:** جميع وثائق Mawdda والحوكمة والعقود والقرارات والسجلات والفهارس وتقارير التدقيق والأدلة الفريدة يجب أن تكون داخل جسم `codex/mawda-full-platform-implementation`. هذا التوجيه الأحدث يحسم أي صياغة سابقة جعلت Recovery الوجهة النهائية للوثائق.
+**توجيه المالك:** جميع وثائق X-MOOD PLATFORM والحوكمة والعقود والقرارات والسجلات والفهارس وتقارير التدقيق والأدلة الفريدة يجب أن تكون داخل جسم `codex/X-MOOD PLATFORM-full-platform-implementation`. هذا التوجيه الأحدث يحسم أي صياغة سابقة جعلت Recovery الوجهة النهائية للوثائق.
 
 ## نطاق المقارنة المثبتة
 
-- المستودع: `productionhome2022-hash/mawda-platform`.
+- المستودع: `productionhome2022-hash/x-mood-platform`.
 - Full Platform عند المقارنة: `cfaa74f834711d70ff985fbf8b5e9019e5a439dd`.
 - Recovery عند المقارنة: `49b502638718e4dbb29a9429f392b3a70c8d6d95`.
 - تمت مقارنة recursive Git trees كاملة، وكانت كلتا الشجرتين غير مبتورتين.

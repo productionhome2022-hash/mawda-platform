@@ -1,6 +1,6 @@
 # Economic phase verification register — 2026-11-18
 
-Target branch: `codex/mawdda-unified-test-2026-11-18`
+Target branch: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`
 
 This is a source-level review register, not a claim that local tests or Firebase emulators were executed. The connected GitHub session can inspect and commit repository files, but it does not provide a checked-out working tree, Node/TypeScript/Flutter runtimes, Firebase emulators, or the scanner container runtime. No production Firebase operation, billing activation, deployment, merge to `main`, or 5,000-persona lab change was performed.
 
@@ -56,7 +56,7 @@ The economic implementation remains on the unified test branch. Missing local ex
 
 ## Follow-up source recheck — 2026-11-18 15:53 (+03:00)
 
-The unified test branch head was re-read as `71cff419c917455cc2e1dbdec20770fc8f2e7cc6`; this register is present on that branch. The open PR #27 remains a draft from `codex/mawdda-unified-final` and is not part of this branch's head.
+The unified test branch head was re-read as `71cff419c917455cc2e1dbdec20770fc8f2e7cc6`; this register is present on that branch. The open PR #27 remains a draft from `codex/X-MOOD PLATFORM-unified-final` and is not part of this branch's head.
 
 The current `functions/src/index.ts` export inventory confirms:
 - Wallet transfer and store entitlement gifting callables exist.

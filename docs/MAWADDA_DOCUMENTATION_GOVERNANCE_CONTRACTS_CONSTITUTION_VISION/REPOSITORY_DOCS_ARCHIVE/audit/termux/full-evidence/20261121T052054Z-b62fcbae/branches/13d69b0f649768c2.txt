@@ -1,4 +1,4 @@
-BRANCH: codex/mawda-unified-constitution-vision-2026-11-19
+BRANCH: codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
 SHA: 53bf236076d617f625b1b4225eb014e5c90e17fb
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 
@@ -296,7 +296,7 @@ a70f75345bb2a5db617725e2bb8896d5a722ae2c docs: add unified governance and branch
 + 53bf236076d617f625b1b4225eb014e5c90e17fb test: assert featured-ad event stores immutable financial snapshot
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 A	docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md
@@ -362,7 +362,7 @@ M	lib/services/super_admin_security_service.dart
 M	storage.rules
 
 === NUMSTAT ===
-3	0	.github/workflows/mawdda-domain-regression.yml
+3	0	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 5	0	.github/workflows/validate.yml
 58	0	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 54	0	docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md
@@ -429,15 +429,15 @@ M	storage.rules
 
 === DIFF CHECK ===
 docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md:9: trailing whitespace.
-+**فرع التجميع:** `codex/mawda-unified-constitution-vision-2026-11-19`  
++**فرع التجميع:** `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`  
 docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:3: trailing whitespace.
 +**تاريخ اللقطة:** 19 نوفمبر 2026  
 docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:4: trailing whitespace.
 +**الفترة المطلوب حصرها:** 16–19 نوفمبر 2026  
 docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:5: trailing whitespace.
-+**فرع التجميع:** `codex/mawda-unified-constitution-vision-2026-11-19`  
++**فرع التجميع:** `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`  
 docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:6: trailing whitespace.
-+**الفرع الأم الذي بُنيت عليه اللقطة:** `codex/mawda-full-platform-implementation`  
++**الفرع الأم الذي بُنيت عليه اللقطة:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:7: trailing whitespace.
 +**SHA الأساس عند إنشاء فرع التجميع:** `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`  
 docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md:3: trailing whitespace.

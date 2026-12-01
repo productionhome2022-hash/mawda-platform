@@ -88,7 +88,7 @@ index 7fe6cc91..4b493304 100644
    @override
    Widget build(BuildContext context) => Scaffold(
          appBar: AppBar(
-           title: const Text('جلسة ضيف مودة'),
+           title: const Text('جلسة ضيف X-MOOD PLATFORM'),
            actions: [
              IconButton(
                tooltip: 'إنهاء جلسة الضيف',
@@ -103,7 +103,7 @@ index 7fe6cc91..4b493304 100644
            children: [
              const Icon(Icons.person_outline, size: 64),
              const SizedBox(height: 12),
-             Text('أنت تستخدم مودة كضيف', style: Theme.of(context).textTheme.headlineSmall),
+             Text('أنت تستخدم X-MOOD PLATFORM كضيف', style: Theme.of(context).textTheme.headlineSmall),
              const SizedBox(height: 8),
              const Text(
                'هذه جلسة ضيف مرتبطة بمعرف Firebase مجهول. لا تمنحك صلاحيات العضو أو الوصول إلى المحادثات الخاصة أو المحفظة أو المتجر. لا تُعد الجلسة عضوية مكتملة.',
@@ -248,7 +248,7 @@ index 44db46e6..b1aeca5e 100644
            }
  
            final data = snapshot.data!;
-           final name = (data['displayName'] as String?) ?? 'Mawda Member';
+           final name = (data['displayName'] as String?) ?? 'X-MOOD PLATFORM Member';
            final vipActive = data['vipActive'] == true;
            final activeTitle = (data['activeTitle'] as String?)?.trim() ?? '';
            final activeFeatures = (data['activeFeatures'] as List<dynamic>? ?? const [])

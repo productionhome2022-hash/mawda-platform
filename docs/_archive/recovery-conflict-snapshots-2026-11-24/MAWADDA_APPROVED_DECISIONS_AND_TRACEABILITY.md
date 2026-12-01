@@ -2,7 +2,7 @@
 
 ## GOV-E522-001 — E522 الوجهة الوحيدة للنقل والدمج (22 نوفمبر 2026)
 
-**توجيه المالك الصريح والأحدث:** اعتماد `e522acb5a47964b529b84f49bacd9db0167a6dc5` بوصفه جسم منصة Mawdda والقاعدة الوحيدة والوجهة الوحيدة لجميع عمليات نقل ودمج الفروع المؤهلة. لا يُستخدم فرع التطوير السابق أو `main` كوجهة. لأن Git commit SHA غير قابل للتعديل، فإن `codex/mawda-recovery-integration-2026-11-21` هو المؤشر المتحرك الموجود الذي يحمل التزامات descendants من E522، وليس فرع تطوير منافساً. لا تُنشأ فروع جديدة.
+**توجيه المالك الصريح والأحدث:** اعتماد `e522acb5a47964b529b84f49bacd9db0167a6dc5` بوصفه جسم منصة X-MOOD PLATFORM والقاعدة الوحيدة والوجهة الوحيدة لجميع عمليات نقل ودمج الفروع المؤهلة. لا يُستخدم فرع التطوير السابق أو `main` كوجهة. لأن Git commit SHA غير قابل للتعديل، فإن `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` هو المؤشر المتحرك الموجود الذي يحمل التزامات descendants من E522، وليس فرع تطوير منافساً. لا تُنشأ فروع جديدة.
 
 - تُراجع جميع الفروع خارج X مقابل E522، وتُنقل الوظائف الفريدة المتوافقة فقط إلى مسار E522 المتفرع. لا دمج بالجملة للفروع المتباعدة.
 - X مجمد ومستثنى من النقل والحذف الآن. بعد اكتمال نقل ودمج جميع الفروع الأخرى، يُراجع كل فرع X ويصدر تقرير يثبت سلامة الحذف أو يحدد ما يمنع الحذف. لا حذف دون التقرير وموافقة المالك.
@@ -10,7 +10,7 @@
 - لا تغيير في `main` أو Firebase الإنتاجي أو الفوترة أو البيانات الحية.
 
 **الحالة:** توجيه معتمد وملزم؛ أعمال النقل والمراجعة ما زالت جارية، ولا تعني الموافقة أن التنفيذ اكتمل.
-# سجل القرارات المعتمدة وتتبع التنفيذ — MAWADDA 2026
+# سجل القرارات المعتمدة وتتبع التنفيذ — X-MOOD PLATFORM 2026
 
 هذا السجل يربط قرارات المالك بالرؤية والدستور والتنفيذ والاختبارات. عند التعارض، تكون أحدث موافقة صريحة للمالك هي المرجع، ويجب تصحيح الوثائق والكود قبل التنفيذ. لا تعني حالة «معتمد» أن الميزة منفذة.
 
@@ -60,7 +60,7 @@
 | STORE-001 | متجر ديناميكي وأسعار ومدة واستحقاقات خادمية؛ لا تفعيل دون fulfillment فعلي | شاشة المتجر تتحقق من purchaseId وitemId وnewBalance قبل النجاح؛ اختبارات emulator تغطي الخصم الذري والسجل والاستحقاق وربطه بالملف الشخصي؛ قبول كل SKU والأجهزة ما زال مفتوحاً | كل SKU مع consumer واختبار end-to-end |
 | STORE-002 | الإطارات المتحركة، الأسماء الملونة/المتحركة، التحليلات، التصميم الاحترافي، الأقسام المثبتة، boosts، الثيمات، التحية، VIP والشارات والألقاب | أجزاء من وظائف الاستحقاق والملف الشخصي موثقة؛ لا تعني كل المزايا مكتملة في تجربة المنتج | تحقق كل entitlement عبر كل الشاشة/السيناريو |
 | REWARD-001 | 500 بيتاكوينز لكل دورة بريد 90 يوماً بعد إثبات خادمي | تجديد البريد/المكافأة له أساس backend واختبارات؛ قبول Auth حي مفتوح | اختبارات Auth/device والـ exactly-once |
-| REWARD-002 | 1,500 BetaCoins مرة واحدة لكل دورة توثيق بيومتري مقبولة؛ التجديد كل شهر تقويمي مستقل عن البريد | **منفذ خادمياً ومجتاز التحقق الآلي على SHA `d7b3f7fb`:** مسار القبول يستخدم `creditMemberWalletInTransaction` من `functions/src/wallet-ledger.ts` داخل معاملة قرار التوثيق، مع ذرية الرصيد وwalletLedger وidempotency. دليل الصوت البيومتري 20 ثانية/5 MiB موحد في الواجهة والخادم واستجابات callable، والفيديو 3–5 ثوانٍ. اختبارات التزامن والمكافأة مرة واحدة والحدود الصوتية اجتازت | `Validate Mawda #44844354033` أخضر بجميع الوظائف الخمس؛ `Biometric cross-platform smoke #44844354091` أخضر بوظائف Web/PWA وAndroid Debug وiOS no-codesign؛ Android Debug APK وAAB packaging في native workflow نجحا. قبول الأجهزة وnon-production ومختبر 5000 ما زالت مفتوحة؛ لا دمج أو نشر
+| REWARD-002 | 1,500 BetaCoins مرة واحدة لكل دورة توثيق بيومتري مقبولة؛ التجديد كل شهر تقويمي مستقل عن البريد | **منفذ خادمياً ومجتاز التحقق الآلي على SHA `d7b3f7fb`:** مسار القبول يستخدم `creditMemberWalletInTransaction` من `functions/src/wallet-ledger.ts` داخل معاملة قرار التوثيق، مع ذرية الرصيد وwalletLedger وidempotency. دليل الصوت البيومتري 20 ثانية/5 MiB موحد في الواجهة والخادم واستجابات callable، والفيديو 3–5 ثوانٍ. اختبارات التزامن والمكافأة مرة واحدة والحدود الصوتية اجتازت | `Validate X-MOOD PLATFORM #44844354033` أخضر بجميع الوظائف الخمس؛ `Biometric cross-platform smoke #44844354091` أخضر بوظائف Web/PWA وAndroid Debug وiOS no-codesign؛ Android Debug APK وAAB packaging في native workflow نجحا. قبول الأجهزة وnon-production ومختبر 5000 ما زالت مفتوحة؛ لا دمج أو نشر
 | AD-001 | الإعلانات المميزة وإعلانات المكافآت: اعتماد المالك، سلامة المادة، الاستهداف الجغرافي، المشغل، حدود المكافآت، وسجل المحفظة | **منفذ جزئياً:** دورة timed-ad المستقلة فيها إنشاء/تعديل حملات للمالك، نشر/إيقاف/أرشفة، تحقق من مادة المالك المعتمدة أمنياً، جلسات وheartbeats خادمية، حجز ميزانية، ومنح ذري مع claim وwallet ledger؛ واجتازت اختبارات emulator المحددة. وحدة featured showcase/reward تحتوي منطق اختيار وسياسة مكافأة واختبارات وحدات فقط، لكنها غير موصولة بواجهات Firestore/Cloud Functions أو شاشة عرض فعلية؛ `FeaturedAdsScreen` ما زالت تعرض حالة ثابتة، ولا يوجد سجل مكافآت متصل بها. لا يوجد تكامل مزود إعلانات خارجي. | API خادمي وملكية/موافقة واستهداف موثقة، ربط المشغل الآمن، policy owner-configured دون افتراض أسعار/حصص، منح ذري idempotent وسجل عضو، اختبارات emulator للحدود والتزامن والإلغاء/السحب، وربط واجهة فعلية واختبارات أجهزة؛ لا إعلان اكتمال قبلها |
 | OWNER-001 | لوحة المالك: الأعضاء والسلامة والمحادثات والاقتصاد والمتجر والغرف والوسائط والخلفيات والإعلانات والسحابة والتكلفة والنسخ والاستعادة والتدقيق | أجزاء متعددة موجودة؛ مركز العمليات السيادي الكامل غير مكتمل | اختبارات owner MFA، كل وحدة backend، audit، restore |
 | AI-001 | مساعد تقني وشخصيات اجتماعية AI مع وسم مرئي صغير، خصوصية، 18+ للرومانسي، ميزانيات وkill switches | رؤية معتمدة، غير منفذة كخدمة مكتملة | gateway، isolation، consent, moderation, safety, budget tests |
@@ -120,7 +120,7 @@ The following decisions are binding and are also specified in [the Master Develo
 | ID | Approved decision | Required implementation / acceptance gate | Status |
 |---|---|---|---|
 | STORE-003 | One central commercial engine for every current/future store, feature, title, badge, medal, membership and product; durations 24 hours, one week, one month; separate owner-set price for each; configurable quantities, limits, renewal and enable/disable; permanent items supported | Shared catalog schema, owner settings UI/API, price snapshots, entitlement fulfillment and expiry, future-SKU contract tests | Approved — implementation to be reconciled and extended |
-| MEDIA-003 | Mawdda Media Saver is one paid product across direct chats, public rooms and rented private rooms; saves images/GIF/video/audio locally; does not extend server retention | Backend entitlement check on every save; local save flow; expiry and retention tests; no server timer reset | Approved — implementation not yet evidenced as complete |
+| MEDIA-003 | X-MOOD PLATFORM Media Saver is one paid product across direct chats, public rooms and rented private rooms; saves images/GIF/video/audio locally; does not extend server retention | Backend entitlement check on every save; local save flow; expiry and retention tests; no server timer reset | Approved — implementation not yet evidenced as complete |
 | ECON-001 | Initial financial planning baseline: 1,000 monthly active members; target no more than USD 10/month in Google/Firebase billable charges after applicable no-cost usage. Operate to an estimated USD 7.50 ceiling and retain USD 2.50 contingency. This is not a provider-guaranteed hard cap. | Added `functions/src/platform-economic-policy.ts` with project-level no-cost planning baselines and thresholds; added tests; documented protect-mode design and provider billing limitations. | Planning policy and tests committed on development branch only; not connected to live billing or usage enforcement. | Must verify actual bucket region/SKUs, enable billing export only with owner approval, implement measured storage/egress/processing ledger and project-wide quotas, wire alerts/circuit-breakers, run 1,000-MAU profile in isolated 5,000-persona lab, and reconcile actual invoices. Preserve core text chat and safety flows during protect mode. |
 | MEDIA-004 | Owner-approved technical ceilings: images 3 MiB; GIF 3 MiB/20 seconds/50 frames (40MP aggregate frame-pixel ceiling); chat/room audio 5 MiB/60 seconds; video source 25 MiB and safe derivative 15 MiB/90 seconds; owner-verified PDF 20 MiB only. Live microphone recordings remain hard-capped at 60 seconds across direct/public/rented rooms. | Updated backend MIME ceilings for every supported image/audio type; client-side file-length preflight; scanner source-download cap 25 MiB; GIF/audio/video/PDF derivative contracts and delivery checks; scanner and backend test assertions aligned. | Partial implementation committed on development branch; exact-head validation is running and has not yet passed. | Still required: end-to-end picker/composer audit, exact-head CI success, versioned owner-configurable role/category/entitlement budgets, global system budget, verified storage byte-hours/egress/processing accounting, quota reconciliation and 5,000-persona cost/load evidence. Existing per-user reservations (5 concurrent, 150 MiB reserved active bytes, 500 MiB daily upload bytes, 100 uploads/day) are admission controls, not a storage/egress cost ledger. No prices or new entitlements are inferred. |
 | RET-003 | Temporary direct chat deletes all text/media after 4h server inactivity; normal chat media 4h/text 7d; important chat media 4h/text 30d | Server activity timestamps, immutable mode selection at conversation start, participant notice, mode-aware text expiry, scheduled full-conversation deletion with legal-hold protection, and integration tests for boundaries/retries/derivatives | Partial implementation on development branch: text worker now applies persisted `retentionMode` (legacy/default normal = 7d; important = 30d), scans the full 30-day window, preserves temporary-mode messages for the separate full-chat sweep, and fails closed on corrupt modes. Emulator coverage added; exact-head CI pending. Still open: trusted immutable mode assignment at conversation start, participant notices, server activity writes, consent/selection semantics, and full temporary-chat deletion of text + media + derivatives. No destructive lifecycle has been enabled. |
@@ -147,7 +147,7 @@ The following decisions are binding and are also specified in [the Master Develo
 
 ## GOV-004 — Cross-project owner-control agreement
 **Owner direction — 15 November 2026**
-- Establish `docs/OWNER_CONTROL_MASTER_AGREEMENT.md` (OCA-001) as the reusable governance baseline for Mawdda and future owner-controlled projects.
+- Establish `docs/OWNER_CONTROL_MASTER_AGREEMENT.md` (OCA-001) as the reusable governance baseline for X-MOOD PLATFORM and future owner-controlled projects.
 - Extend owner protections beyond coding and credentials to ownership/IP, account and asset control, data/privacy, finance, third parties, vendor lock-in, security, auditability, handover, and revocation of permissions.
 - New projects must copy and tailor OCA-001 before substantive development; each repository must record project-specific acceptance and implementation evidence.
 - This repository change is a governance document, not proof that external parties have signed it or that legal enforceability is guaranteed. Obtain appropriate signed IP/confidentiality/data-processing agreements and local legal review where needed.
@@ -157,7 +157,7 @@ The following decisions are binding and are also specified in [the Master Develo
 
 **Decision:** ChatGPT and Gemini are provider-operated AI services, not employees or contractors hired by the project owner merely through free or paid subscriptions. Subscription fees are payable to the service provider, not as wages to the assistants. The owner incurs no salary, wage, bonus, commission, profit-share, equity, or employment-benefit obligation to either assistant solely by using those services or receiving their technical outputs. Any human contractor or employee requires a separate agreement. This internal rule does not waive or determine the legal obligations of OpenAI, Google, or any other third party.
 
-**Authority and scope:** Owner-approved on 15 November 2026. Applies to Mawdda governance and is incorporated into OCA-001 section 26. It is an internal project rule, not a contract binding a third party.
+**Authority and scope:** Owner-approved on 15 November 2026. Applies to X-MOOD PLATFORM governance and is incorporated into OCA-001 section 26. It is an internal project rule, not a contract binding a third party.
 
 **Implementation evidence:** OCA-001 updated in the development branch; project constitution and master charter cross-reference this decision. No external provider terms or legal relationship has been modified.
 
@@ -177,8 +177,8 @@ The following decisions are binding and are also specified in [the Master Develo
 
 | ID | Approved decision | Required implementation / acceptance gate | Status |
 |---|---|---|---|
-| PLAT-001 | MAWADDA is one unified platform accessible across supported operating systems, browsers, device classes and screen sizes. One identity and shared backend govern web, installed web app and native clients; platform differences must not create separate wallets, entitlements, prices or authorization rules. | Responsive/adaptive layouts, RTL/LTR and breakpoint coverage; shared authenticated backend; documented per-platform capability matrix; security and accessibility review. | Approved — existing foundations require end-to-end reconciliation and platform acceptance. |
-| DIST-001 | The public landing experience, before registration/login, must clearly present three access choices: (1) Android APK download/install; (2) install MAWADDA as a desktop web app where supported; (3) iOS native app marked “coming soon / in preparation” until the owner funds and approves Apple distribution. Do not expose a fake or unavailable download link. | APK button is enabled only for a verified, release-signed artifact whose signing certificate matches the owner's established Android upload/release key; desktop button uses native browser install prompt where available and accurate browser-specific fallback guidance; iOS card is explicitly informational and has no download action. | Approved — UI and release artifact acceptance remain open. |
+| PLAT-001 | X-MOOD PLATFORM is one unified platform accessible across supported operating systems, browsers, device classes and screen sizes. One identity and shared backend govern web, installed web app and native clients; platform differences must not create separate wallets, entitlements, prices or authorization rules. | Responsive/adaptive layouts, RTL/LTR and breakpoint coverage; shared authenticated backend; documented per-platform capability matrix; security and accessibility review. | Approved — existing foundations require end-to-end reconciliation and platform acceptance. |
+| DIST-001 | The public landing experience, before registration/login, must clearly present three access choices: (1) Android APK download/install; (2) install X-MOOD PLATFORM as a desktop web app where supported; (3) iOS native app marked “coming soon / in preparation” until the owner funds and approves Apple distribution. Do not expose a fake or unavailable download link. | APK button is enabled only for a verified, release-signed artifact whose signing certificate matches the owner's established Android upload/release key; desktop button uses native browser install prompt where available and accurate browser-specific fallback guidance; iOS card is explicitly informational and has no download action. | Approved — UI and release artifact acceptance remain open. |
 | PWA-001 | Explain that browser menus may offer “Install app”, “Add to Home Screen”, or “Add to Dock”; on iOS, guide users through Share → Add to Home Screen. Distinguish an installed standalone PWA from a bookmark/shortcut that opens a browser tab. Never claim the prompt can be forced: browser/OS controls eligibility and presentation. | Test Chrome/Edge desktop install, Safari macOS Add to Dock where supported, iOS Safari home-screen installation, and fallback browsers; verify standalone display, app identity/icons, launch URL, updates, accessibility and offline behavior. | Approved — existing manifest and install guidance are partial foundations, not proof of acceptance. |
 | ANDROID-REL-001 | Launch Android distribution must use the owner's existing Android keystore identity; do not generate a replacement key or sign public release APKs with the debug key. Private key and passwords must never enter source control or chat. | Secure secret delivery, reproducible release signing, apksigner verification, certificate SHA-256 comparison to the owner's preserved certificate, version/build metadata, clean-device install/update test and archived artifact checksum. If key bytes or credentials are not securely available, block public APK release and request secure owner-side provisioning. | Approved — local keystore creation was previously verified, but secure GitHub secret provisioning and a matching signed release artifact are not yet evidenced. |
 
@@ -189,7 +189,7 @@ The following decisions are binding and are also specified in [the Master Develo
 - Desktop install must call the browser's install prompt only after the browser exposes it. If unavailable, show contextual instructions for the browser menu. Avoid falsely labeling a shortcut as a standalone app.
 - iPhone/iPad guidance must explain Share → Add to Home Screen; mention that some browser versions may offer “Add to Home Screen” or a shortcut rather than a native iOS app.
 - Keep the native iOS card visible but explicitly “قريباً — تطبيق iOS قيد التجهيز” until Apple signing/distribution is separately funded and approved.
-- Keep the landing experience responsive, keyboard accessible, screen-reader labelled, localized, and consistent with the approved MAWADDA brand.
+- Keep the landing experience responsive, keyboard accessible, screen-reader labelled, localized, and consistent with the approved X-MOOD PLATFORM brand.
 - The PWA cache must not expose private messages, wallet data, credentials, or account-specific sensitive content after logout/account switching. Test logout, account switching, stale cache, service-worker update and offline states.
 - Every requirement above must link to concrete source files, automated tests, platform/device acceptance evidence, and a release checklist entry. A manifest, install prompt, successful web build, or debug APK alone is not acceptance.
 - These decisions do not authorize deployment, Firebase/production changes, paid services, Apple enrollment, or merging to main.
@@ -197,7 +197,7 @@ The following decisions are binding and are also specified in [the Master Develo
 
 ## ANDROID-REL-002 — Android release signing custody and iOS deferral (owner clarification, 15 November 2026)
 
-- Android upload/signing identity remains the owner's existing keystore: `mawdda-identity-key.jks`, alias `mawdda-identity`, RSA-2048, certificate SHA-256 `21:F9:E6:01:80:E2:03:8D:DD:57:4E:DC:F1:2A:63:4B:C6:25:D9:BA:3F:65:53:B2:9D:61:70:62:C6:36:84:56`. The previously verified entry type was `PrivateKeyEntry`; do not generate a replacement key.
+- Android upload/signing identity remains the owner's existing keystore: `X-MOOD PLATFORM-identity-key.jks`, alias `X-MOOD PLATFORM-identity`, RSA-2048, certificate SHA-256 `21:F9:E6:01:80:E2:03:8D:DD:57:4E:DC:F1:2A:63:4B:C6:25:D9:BA:3F:65:53:B2:9D:61:70:62:C6:36:84:56`. The previously verified entry type was `PrivateKeyEntry`; do not generate a replacement key.
 - The owner reports having created and transferred the key material previously. Repository review does not establish that the JKS bytes and passwords were provisioned to GitHub Actions Secrets. The key must never be committed, pasted into chat, or placed in an ordinary workflow artifact.
 - Current Gradle configuration fails closed for Release when local `android/key.properties`/keystore configuration is absent. The current native workflow builds **Debug** only; it is not a signed Release APK workflow. No signed Release artifact or signature-match verification is evidenced.
 - Future signing gate: provision the existing keystore and its passwords through an approved encrypted secret channel (for example, repository Actions Secrets), build Release without exposing credentials, verify the resulting APK with `apksigner`, and compare its signer certificate SHA-256 with the fingerprint above. Then verify install/update compatibility on a physical Android device. Do not publish the APK until every check passes.
@@ -227,8 +227,8 @@ These tasks do not authorize merge, publication, deployment, production Firebase
 Known identity to preserve:
 - Firebase project: `mawda-app-2026` (project number `697303475139`).
 - iOS Firebase App ID: `1:697303475139:ios:7be58cfe1ac9c4c23ed376`.
-- iOS Bundle ID: `com.mawdda.platform.app`.
-- The iOS `GoogleService-Info.plist` was downloaded by the owner to the local Termux workspace at `~/mawdda-firebase-check/GoogleService-Info.plist` during the registration/configuration work.
+- iOS Bundle ID: `com.X-MOOD PLATFORM.platform.app`.
+- The iOS `GoogleService-Info.plist` was downloaded by the owner to the local Termux workspace at `~/X-MOOD PLATFORM-firebase-check/GoogleService-Info.plist` during the registration/configuration work.
 - The current committed `lib/firebase_options.dart` contains the matching iOS App ID, project ID and bundle ID. Preserve these values; do not replace them with placeholders or values from another Firebase project.
 
 Safeguards:
@@ -282,7 +282,7 @@ This amendment records policy approval only. It does not establish that code, te
 
 ## CREATOR-001 — Fifth Media Workspace route: Creator Content & Influencer Proposals (16 November 2026)
 
-**Authority:** Explicit owner approval in the Mawdda HQ conversation on 16 November 2026. This is a binding product-scope decision, not evidence of implementation or legal clearance.
+**Authority:** Explicit owner approval in the X-MOOD PLATFORM HQ conversation on 16 November 2026. This is a binding product-scope decision, not evidence of implementation or legal clearance.
 
 - Add a fifth peer-level Media Workspace destination named **Creator Content & Influencer Proposals** for influencers, YouTubers, public-page owners, video creators, photographers and advertising-content producers.
 - Creators may submit a public channel/account/post/portfolio URL, supported media uploaded through the secure media pipeline, or a written proposal with optional attachments. The platform/source name and a substantive proposal description are required.
@@ -327,12 +327,12 @@ This amendment records policy approval only. It does not establish that code, te
 | المعرّف | القرار المعتمد من المالك | حالة التنفيذ / بوابة القبول |
 |---|---|---|
 | LAUNCH-PAY-001 | المرحلة الأولى بلا بوابة دفع أو checkout أو تحصيل آلي؛ الاتفاق والدفع بالتواصل المباشر مع Super Owner فقط، والاعتماد اليدوي بعد تحقق خارجي موثق | مسار طلبات الشراء اليدوي موجود جزئياً؛ يلزم إثبات سجل التدقيق الكامل، حماية MFA، واختبارات عدم إصدار البيتابيتاكوينزز قبل اعتماد المالك |
-| LAUNCH-APK-001 | موقع Mawdda قناة APK الأساسية والموصى بها، وليست حصرية؛ يجوز التوزيع عبر قنوات موثوقة إضافية بموافقة المالك | أضيفت سياسة exact-host لروابط HTTPS وقائمة مضيفين معتمدة؛ يلزم ضبط النطاق الأساسي والمرايا، بناء Release موقّع، اختبار الأجهزة والنشر العام |
-| LAUNCH-SIGN-001 | كل القنوات توزع التطبيق الرسمي نفسه وبهوية توقيع Mawdda المتوافقة؛ لا APK غير موقع أو Debug | workflow توقيع يدوي موجود لكنه لم يثبت تشغيله؛ النسخ الاحتياطية المشفرة والأسرار والبناء والتحقق الفعلي ما زالت بوابات مفتوحة |
+| LAUNCH-APK-001 | موقع X-MOOD PLATFORM قناة APK الأساسية والموصى بها، وليست حصرية؛ يجوز التوزيع عبر قنوات موثوقة إضافية بموافقة المالك | أضيفت سياسة exact-host لروابط HTTPS وقائمة مضيفين معتمدة؛ يلزم ضبط النطاق الأساسي والمرايا، بناء Release موقّع، اختبار الأجهزة والنشر العام |
+| LAUNCH-SIGN-001 | كل القنوات توزع التطبيق الرسمي نفسه وبهوية توقيع X-MOOD PLATFORM المتوافقة؛ لا APK غير موقع أو Debug | workflow توقيع يدوي موجود لكنه لم يثبت تشغيله؛ النسخ الاحتياطية المشفرة والأسرار والبناء والتحقق الفعلي ما زالت بوابات مفتوحة |
 | LAUNCH-PWA-001 | تثبيت نسخة الويب كتطبيق PWA في المرحلة الأولى على Android وSafari iOS ومتصفحات سطح المكتب المدعومة | manifest وإرشادات التثبيت موجودة؛ يلزم اختبار installability فعلي لكل متصفح/جهاز وتوثيق القيود |
 | LAUNCH-IOS-001 | تأجيل التطبيق الأصلي ومتجر Apple ورسوم العضوية؛ لا يُخلط Safari PWA مع تطبيق iOS أصلي | قرار موثق؛ التسجيل الأصلي والتوقيع والاختبارات والنشر مؤجلة |
 | LAUNCH-PLAY-001 | تأجيل Google Play ورسوم Play Console إلى ما بعد نجاح التجربة وموافقة المالك | قرار موثق؛ عند الانتقال يجب إعداد حزمة المتجر المناسبة (AAB عادة للتطبيقات الجديدة) واختبار توافق التوقيع والتحديث |
-| ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع Mawdda؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
+| ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع X-MOOD PLATFORM؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
 | LAUNCH-CLOUD-001 | عدم تفعيل Blaze أو خدمات/اشتراكات مدفوعة أو إجراء نشر/تغيير إنتاجي دون موافقة منفصلة وتقدير تكلفة وأهلية | قرار موثق؛ لم يتم تفعيل فوترة أو نشر إنتاجي ضمن هذا التغيير |
 
 **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
@@ -409,7 +409,7 @@ The owner has explicitly clarified the following binding implementation requirem
 |---|---|---|---|
 | GOV-002 | The owner selects and assigns multiple explicit permissions to each staff member from options constrained to that member's approved job title and operational scope. The owner may edit or revoke grants. No staff role inherits owner/Super Owner authority, financial authority, or permissions outside its role/resource scope. | Define a reviewed permission catalogue per canonical role; validate role-to-permission compatibility server-side; bind grants to exact resource/team/campaign scopes; enforce permissions at every protected callable and data path; versioned grants, revocation, audit, expiry and deny-by-default tests. | Approved requirement — implementation incomplete; current generic permission list is not sufficient evidence of role-scoped enforcement. |
 | ROOM-002 | Rental cancellation and refunds are discretionary owner decisions. The owner decides case by case whether to issue a refund, its amount, and whether/when to reverse a previously issued refund. No automatic refund percentage or automatic eligibility rule is authorized. | Owner-only, MFA/step-up protected cancellation/refund/reversal workflow; exact amount and reason supplied by owner; atomic wallet + ledger + rental/room state + audit; idempotency and optimistic versioning; reversal must never silently create a negative balance or erase historical entries. | Approved requirement — implementation incomplete; no automatic refund policy is authorized. |
-| MEDIA-003A | Mawdda Media Saver is one paid product for local saving of eligible images, GIFs, video and audio from direct chats, public rooms and rented private rooms. The server must revalidate the active entitlement on every save. Local saving must not extend or reset server retention, and must preserve the member's access/privacy rights and the platform's economic limits. | Server-issued, short-lived, single-asset save authorization after checking authenticated member, active entitlement, source access/participation, media status and security approval, safe derivative, exact Storage generation, retention deadline and media-type limits; audit each decision; never expose raw bucket paths or quarantine originals; client performs local save only from the authorized safe artifact; enforce replay/rate/quota controls without inventing prices or quotas. | Approved requirement — implementation incomplete; upload/scanner/delivery infrastructure exists but does not establish a complete Media Saver entitlement/save lifecycle. |
+| MEDIA-003A | X-MOOD PLATFORM Media Saver is one paid product for local saving of eligible images, GIFs, video and audio from direct chats, public rooms and rented private rooms. The server must revalidate the active entitlement on every save. Local saving must not extend or reset server retention, and must preserve the member's access/privacy rights and the platform's economic limits. | Server-issued, short-lived, single-asset save authorization after checking authenticated member, active entitlement, source access/participation, media status and security approval, safe derivative, exact Storage generation, retention deadline and media-type limits; audit each decision; never expose raw bucket paths or quarantine originals; client performs local save only from the authorized safe artifact; enforce replay/rate/quota controls without inventing prices or quotas. | Approved requirement — implementation incomplete; upload/scanner/delivery infrastructure exists but does not establish a complete Media Saver entitlement/save lifecycle. |
 
 ## قرار LEGAL-DOCS-ACCESS-LIFECYCLE-2026-11-19
 
@@ -423,9 +423,9 @@ The owner has explicitly clarified the following binding implementation requirem
 
 ## GOV-DEV-001 — فرع تطوير موحد واحد فقط (20 نوفمبر 2026)
 
-**القرار المعتمد من المالك:** اعتماد `codex/mawda-full-platform-implementation` بوصفه الفرع الوحيد والنهائي لعمليات التطوير والبرمجة والنقل والدمج الداخلي والبناء والاختبارات والتوثيق في مستودع Mawdda Platform الرئيسي. يحظر إنشاء فروع تطوير موازية للميزات أو المراحل أو الإصلاحات أو الاختبارات. `main` مخصص للإنتاج ويبقى محمياً ولا يتلقى تغييرات إلا بموافقة مستقلة بعد اجتياز بوابات القبول.
+**القرار المعتمد من المالك:** اعتماد `codex/X-MOOD PLATFORM-full-platform-implementation` بوصفه الفرع الوحيد والنهائي لعمليات التطوير والبرمجة والنقل والدمج الداخلي والبناء والاختبارات والتوثيق في مستودع X-MOOD PLATFORM الرئيسي. يحظر إنشاء فروع تطوير موازية للميزات أو المراحل أو الإصلاحات أو الاختبارات. `main` مخصص للإنتاج ويبقى محمياً ولا يتلقى تغييرات إلا بموافقة مستقلة بعد اجتياز بوابات القبول.
 
-**الحالة:** معتمد وموثق؛ التطبيق الأولي تحقق بتوحيد فرع `codex/mawdda-phase1-unified-2026-11-19` على SHA `e12897ad7dc5f383501d997117fb1211c67632e7` وإغلاق PR #47 المكرر. لا تزال مصالحة بقية الفروع وطلبات الدمج عملاً مفتوحاً.
+**الحالة:** معتمد وموثق؛ التطبيق الأولي تحقق بتوحيد فرع `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19` على SHA `e12897ad7dc5f383501d997117fb1211c67632e7` وإغلاق PR #47 المكرر. لا تزال مصالحة بقية الفروع وطلبات الدمج عملاً مفتوحاً.
 
 **بوابة الإغلاق الإداري:** جرد كل refs وPRs، مراجعة الفروقات الفريدة، نقل التغييرات الصالحة فقط إلى الفرع الموحد، تشغيل الاختبارات على exact SHA، توثيق ما نُقل وما استُبعد، ثم إغلاق الطلبات المكررة دون حذف تاريخ المصدر أو force-push. لا يُعلن اكتمال المصالحة الشاملة قبل إنهاء هذا الجرد.
 
@@ -442,7 +442,7 @@ The owner has explicitly clarified the following binding implementation requirem
 
 **بوابة القبول:** لا قبول كامل عند وجود فشل أو اختبار إلزامي غير منفذ أو تحذير أمني جوهري غير محسوم. تُسجل قيود الحصص المجانية وتستخدم البدائل المجانية؛ لا تجاوز للحصص ولا تفعيل billing أو خدمات/runner مدفوعة أو موارد إنتاجية دون موافقة مستقلة. لا يُدّعى تنفيذ اختبار غير مشغّل فعلياً، ولا تحل CI محل اختبارات الأجهزة الحقيقية أو المراجعة البشرية المتخصصة.
 
-**الارتباط:** هذا القرار مكمل لـGOV-DEV-001، ويلزم الفرع الموحد الوحيد `codex/mawda-full-platform-implementation`. المرجع التفصيلي: `docs/MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md`، القسم 11.
+**الارتباط:** هذا القرار مكمل لـGOV-DEV-001، ويلزم الفرع الموحد الوحيد `codex/X-MOOD PLATFORM-full-platform-implementation`. المرجع التفصيلي: `docs/MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md`، القسم 11.
 
 **الحالة:** قاعدة حوكمة معتمدة وموثقة؛ لا تمثل بحد ذاتها شهادة أن جميع مكونات المنصة قد اجتازت هذه الاختبارات.
 
@@ -451,12 +451,12 @@ The owner has explicitly clarified the following binding implementation requirem
 
 - جرى حصر 82 ref ومقارنة 78 فرعاً مرشحاً مع فرع التطوير الموحد. أظهرت المقارنة 61 تاريخاً متشعباً و17 فرعاً متأخراً فقط دون commits أمام المرجع؛ هذه أرقام ancestry وليست تصنيفاً نهائياً لسلامة أو فرادة كل تغيير.
 - ثبت بتطابق SHA لملفات محددة أن عدة تغييرات في المكالمات والإعلانات والوسائط والهدايا والتحقق بالبريد وأداة حسابات الاختبار موجودة بالفعل في المرجع. لم تُكرر.
-- نُقل دليل CI الفريد لتوسعة Validate Mawda، وأُغلقت PRs #26 و#30 و#34 و#35 و#55 كطلبات مكررة/متجاوزة بعد توثيق سبب الإغلاق، مع إبقاء فروعها وتاريخها.
+- نُقل دليل CI الفريد لتوسعة Validate X-MOOD PLATFORM، وأُغلقت PRs #26 و#30 و#34 و#35 و#55 كطلبات مكررة/متجاوزة بعد توثيق سبب الإغلاق، مع إبقاء فروعها وتاريخها.
 - PR #85 أعيد إلى Draft بعد فشل الاختبارات على SHA المصدر؛ فشل scanner callback test وفشل biometric emulator test. لا دمج حتى إصلاح الفشل وإعادة التحقق.
 - PR #31 لتسعير المكالمات الجماعية، وPRs #32/#33 للحوكمة والبيومتري، وPR #39 للخطة الوثائقية، ومصادر الاقتصاد والإعلانات والملصقات، ما زالت تحتاج مصالحة دلالية واختبارات/قرارات محددة؛ لا تُعد مدمجة.
-- على SHA `3d4c3d7d0c2a239fa9fab47e8aadee26f349f154` نجح Validate Mawda run `44795349191` وMawdda domain regression run `44795349255`. هذا دليل exact-head لذلك SHA، لا شهادة اكتمال كل المنصة.
+- على SHA `3d4c3d7d0c2a239fa9fab47e8aadee26f349f154` نجح Validate X-MOOD PLATFORM run `44795349191` وMawdda domain regression run `44795349255`. هذا دليل exact-head لذلك SHA، لا شهادة اكتمال كل المنصة.
 - لا دمج إلى `main` أو نشر أو تعديل Firebase الإنتاجي أو تفعيل فوترة. لا حذف فروع أو force-push.
-- **الحالة العامة:** المصالحة الشاملة مستمرة وغير مكتملة؛ مرجع التنفيذ الوحيد يبقى `codex/mawda-full-platform-implementation`. التفاصيل وقوائم الفروع والموانع في القسم 12 من `MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md`.
+- **الحالة العامة:** المصالحة الشاملة مستمرة وغير مكتملة؛ مرجع التنفيذ الوحيد يبقى `codex/X-MOOD PLATFORM-full-platform-implementation`. التفاصيل وقوائم الفروع والموانع في القسم 12 من `MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md`.
 
 
 ### BIO-002 — Owner reaffirmation and supersession of biometric proof conflicts (2026-11-20)
@@ -470,7 +470,7 @@ The owner has explicitly clarified the following binding implementation requirem
 
 ## BUILD-001 — دفعات التطوير وترتيب التحقق وتقليل تشغيل Workflows (اعتماد المالك 2026-11-20)
 
-**قرار معتمد وملزم لجميع مراحل Mawdda وأعمالها اللاحقة:** تمنع التشغيلات العشوائية والمتكررة بسبب التحديثات الوسيطة، ويُعتمد الترتيب التالي:
+**قرار معتمد وملزم لجميع مراحل X-MOOD PLATFORM وأعمالها اللاحقة:** تمنع التشغيلات العشوائية والمتكررة بسبب التحديثات الوسيطة، ويُعتمد الترتيب التالي:
 
 1. **تجميع التغييرات:** فحص النطاق والتبعيات أولاً، ثم تجميع تغييرات المهمة/دورة العمل الواحدة (الكود والاختبارات والواجهات والوثائق وCI ذات الصلة) في دفعة متماسكة وcommit واحد متى أمكن. لا تُجمع مهام غير مترابطة لمجرد تقليل commits.
 2. **CLI السريع أولاً:** اختبارات الوحدات والتحليل والفحص النحوي/النوعي السريع عبر CLI قبل التكامل. تستخدم GitHub Actions runner إذا لم تتوفر بيئة CLI محلية موثوقة، ويجب التصريح بمكان التنفيذ.
@@ -484,7 +484,7 @@ The owner has explicitly clarified the following binding implementation requirem
 هذا القرار يسرّع العمل دون خفض الجودة أو الأمن أو تجاوز أي فحص مطلوب. يسري على التطبيق والخادم والاقتصاد والوسائط والبنية والمنصات والوثائق وCI، مع تخصيص الفحوص بحسب الأثر.
 
 
-- **متابعة منصة التوثيق 2026-11-21:** أضيف دعم اختيار ملفات الصوت/الفيديو للويب وسطح المكتب في SHA `b7565fcb818410de1ee6702c54e6d18a80303ea0`. يجري التحقق منه عبر `Validate Mawda #44843265892` و`Biometric cross-platform smoke #44843265818`. لا يغير ذلك BIO-003: دليل الصوت البيومتري 20 ثانية حصراً.
+- **متابعة منصة التوثيق 2026-11-21:** أضيف دعم اختيار ملفات الصوت/الفيديو للويب وسطح المكتب في SHA `b7565fcb818410de1ee6702c54e6d18a80303ea0`. يجري التحقق منه عبر `Validate X-MOOD PLATFORM #44843265892` و`Biometric cross-platform smoke #44843265818`. لا يغير ذلك BIO-003: دليل الصوت البيومتري 20 ثانية حصراً.
 
 
 - **التحقق العابر للمنصات:** `Biometric cross-platform smoke #44844354091` نجح على SHA `d7b3f7fb007f48c942159624be304e523ab13285` في Web/PWA وAndroid Debug وiOS no-codesign. لا يعد هذا قبول جهاز حقيقي أو Release موقّع.
@@ -492,7 +492,7 @@ The owner has explicitly clarified the following binding implementation requirem
 
 ## OPS-001 — قاعدة الاستجابة والتنفيذ السريع المنضبط (اعتماد المالك 2026-11-21)
 
-**قرار معتمد وملزم لجميع أعمال Mawdda التقنية والتنفيذية، ويُطبق في جميع المحادثات ومراحل التطوير والبناء والاختبار والتوثيق:**
+**قرار معتمد وملزم لجميع أعمال X-MOOD PLATFORM التقنية والتنفيذية، ويُطبق في جميع المحادثات ومراحل التطوير والبناء والاختبار والتوثيق:**
 
 1. **الاستجابة المباشرة:** تكون الإجابة الأولى مباشرة ومحددة، مع توضيح ما هو معلوم وما لم يثبت بعد. لا تؤخر الإجابة بسبب فحوصات إضافية إذا أمكن تقديم جزء صحيح ومفيد فوراً.
 2. **تقليل زمن الانتظار:** تجنب المقدمات الطويلة، والاستدعاءات المتكررة، وإعادة الفحوصات الناجحة بلا داعٍ. اجمع عمليات القراءة والفحص المستقلة في دفعات متوازية عندما يكون ذلك آمناً، ثم اعرض النتيجة بوضوح.
@@ -504,7 +504,7 @@ The owner has explicitly clarified the following binding implementation requirem
 8. **الإغلاق بالأدلة:** لا تُغلق أي مهمة قبل توثيق النتيجة، والاختبارات، والقيود، والموانع، والخطوة التالية. نجاح CI لا يساوي قبولاً على جهاز حقيقي ولا يجيز النشر.
 9. **حدود الصلاحيات:** لا يغير هذا القرار ضوابط المالك السيادية؛ لا دمج إلى main ولا نشر ولا تعديل Firebase الإنتاجي ولا تفعيل فوترة أو خدمات مدفوعة ولا حذف موارد إنتاجية دون موافقة صريحة مستقلة.
 
-**قاعدة تواصل ملزمة:** إجابة موجزة أولاً، ثم الأدلة والشرح اللازم. لا تكرر الأسئلة التي سبق حسمها، ولا تجعل المالك يعيد شرح القرار المعتمد. يسري هذا القرار على جميع المحادثات المتخصصة وأعمال Mawdda اللاحقة.
+**قاعدة تواصل ملزمة:** إجابة موجزة أولاً، ثم الأدلة والشرح اللازم. لا تكرر الأسئلة التي سبق حسمها، ولا تجعل المالك يعيد شرح القرار المعتمد. يسري هذا القرار على جميع المحادثات المتخصصة وأعمال X-MOOD PLATFORM اللاحقة.
 
 
 
@@ -512,7 +512,7 @@ The owner has explicitly clarified the following binding implementation requirem
 
 **نوع السجل:** إجراء توثيقي/تحريري على فرع التطوير؛ لا يغير بذاته حالة أي قرار منتج ولا يمنح موافقة قانونية أو تشغيلية جديدة.
 
-- نُقح [دستور مودة الموحد الشامل](MAWADDA_UNIFIED_CONSTITUTION_2026.md) إلى الإصدار 2.0، مع فصل السياسات عن وصف المنتج، وتوحيد المصطلحات، وإظهار المسائل المعلقة وحدود الصلاحيات.
+- نُقح [دستور X-MOOD PLATFORM الموحد الشامل](MAWADDA_UNIFIED_CONSTITUTION_2026.md) إلى الإصدار 2.0، مع فصل السياسات عن وصف المنتج، وتوحيد المصطلحات، وإظهار المسائل المعلقة وحدود الصلاحيات.
 - نُقحت [الرؤية الشاملة الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md) إلى الإصدار 2.0 لتكون مرجع نطاق المنتج وتجربة العضو وتكامل المجالات.
 - أُنشئ [سجل توحيد الدستور والرؤية والتعديلات](MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md) لربط التواريخ والمصادر والتعديلات وحالاتها.
 - حُدّث [قسم التوثيق المركزي](MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md) والفهرس الرئيسي وسجل المصادر.
@@ -533,7 +533,7 @@ The owner has explicitly clarified the following binding implementation requirem
 ## GOV-OWNER-001 — استكمال مادة السيادة والصلاحيات الشاملة لـSuper Owner (2026-11-21)
 
 - **المصدر:** توجيه المالك المباشر في محادثة المقر الرئيسي بتاريخ 2026-11-21.
-- **القرار الموثق:** يجب أن يقرر الدستور والرؤية بوضوح أن Super Owner هو المالك الأعلى وصاحب السيطرة والقرار النهائي على منصة Mawdda وتطبيقاتها وخدماتها وأنظمتها التابعة، وأن سلطته تشمل جميع مجالات المنتج والتشغيل والإدارة والتقنية والاقتصاد والبيانات والواجهات والعمليات والأدوار والالتزامات ضمن نطاق الملكية والحقوق القانونية والعقود النافذة.
+- **القرار الموثق:** يجب أن يقرر الدستور والرؤية بوضوح أن Super Owner هو المالك الأعلى وصاحب السيطرة والقرار النهائي على منصة X-MOOD PLATFORM وتطبيقاتها وخدماتها وأنظمتها التابعة، وأن سلطته تشمل جميع مجالات المنتج والتشغيل والإدارة والتقنية والاقتصاد والبيانات والواجهات والعمليات والأدوار والالتزامات ضمن نطاق الملكية والحقوق القانونية والعقود النافذة.
 - **نطاق الصلاحيات:** إنشاء وتعديل وإيقاف الميزات والواجهات والأزرار والسياسات والإعدادات؛ إدارة الأعضاء والأدوار والإداريين؛ اعتماد الاقتصاد والأسعار والحصص والميزانيات؛ التحكم في المحتوى والإعلانات والوسائط والغرف؛ اعتماد البنية والكود والتكاملات والإصدارات والتشغيل؛ طلب التدقيق؛ التفويض والتعديل والسحب.
 - **قاعدة التفويض:** لا يعلو أي دور إداري أو تقني على Super Owner، ولا يملك المفوض إلا ما منحه له المالك صراحة. لا يتحول التفويض إلى ملكية أو سلطة مستقلة.
 - **حدود التنفيذ:** لا تفسر السيادة على أنها تجاوز للقانون أو حقوق الأعضاء أو العقود أو حقوق الأطراف الثالثة. التحقق الخادمي وMFA وسجلات التدقيق والتأكيدات ضمانات لحماية قرار المالك. القيود المفروضة على المساعد/المنفذ قبل موافقة الإنتاج أو الفوترة هي قيود على تفويض المنفذ وليست انتقاصاً من سلطة المالك.
@@ -549,10 +549,10 @@ The owner has explicitly clarified the following binding implementation requirem
 
 أعاد المالك التأكيد اليوم أن هذا المنع تكرر أكثر من عشرين مرة منذ الساعة 00:00، وأنه سبق توثيقه ضمن قسم التوثيق والحوكمة. يسجل هذا السطر إفادة المالك ومصدر القرار، ولا يدّعي هذا التوثيق إجراء إحصاء مستقل لكل الرسائل.
 
-1. **حظر مطلق:** يُمنع تشغيل أو إدراج أو استدعاء محاكاة 5,000 شخصية واختبارات الحمل/الدورة الحياتية واسعة النطاق التابعة لها في مستودع المنتج productionhome2022-hash/mawda-platform.
+1. **حظر مطلق:** يُمنع تشغيل أو إدراج أو استدعاء محاكاة 5,000 شخصية واختبارات الحمل/الدورة الحياتية واسعة النطاق التابعة لها في مستودع المنتج productionhome2022-hash/x-mood-platform.
 2. يشمل الحظر كل Workflows وjobs وsteps وreusable workflows وcomposite actions والسكريبتات وpackage scripts والجدولة والمشغلات غير المباشرة وأي فحص أو اختبار أو بناء تلقائي يؤدي إلى تشغيل المحاكاة أو تحميلها أو استدعائها.
 3. لا يجوز تشغيل المحاكاة ضمن أي مجموعة اختبارات أو فحوصات للمنصة، حتى لو كان الاستدعاء موروثاً من Workflow قديم أو كان التشغيل ينجح.
-4. تبقى المحاكاة الكبيرة معزولة في المستودع المستقل productionhome2022-hash/mawdda-5000-simulation-lab. لا يُشغّل المختبر ولا تُعدّل Workflows أو موارده فيه بموجب هذا القرار؛ أي عمل عليه يحتاج تكليفاً مستقلاً وصريحاً من المالك.
+4. تبقى المحاكاة الكبيرة معزولة في المستودع المستقل productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab. لا يُشغّل المختبر ولا تُعدّل Workflows أو موارده فيه بموجب هذا القرار؛ أي عمل عليه يحتاج تكليفاً مستقلاً وصريحاً من المالك.
 5. لا يشمل هذا الحظر اختبارات المنتج العادية والحتمية الصغيرة التي لا تشغّل المحاكاة الكبيرة ولا تستدعي harness أو حمل 5,000 شخصية؛ تبقى اختبارات الوحدة والتكامل والأمان والبناء المعتادة في مستودع المنصة وفق ضوابط المشروع.
 6. يجب أن يكون التحقق من الالتزام قراءةً ساكنة لتعريفات Workflows ومراجع الاستدعاء والسكريبتات ذات الصلة، دون تشغيل المحاكاة أو بدء Workflow يستدعيها.
 7. عند اكتشاف استدعاء مخالف، يوثق مساره وملفه وSHA وWorkflow/Run المرتبط به، ثم تزال نقطة الاستدعاء من فرع التطوير بأقل تعديل آمن، وتراجع جميع مسارات الاستدعاء غير المباشرة. لا يُعاد تشغيل المحاكاة للتحقق من الإصلاح.
@@ -571,7 +571,7 @@ The owner has explicitly clarified the following binding implementation requirem
 - **معتمد:** العادية تتصفح جغرافياً وفق التصنيف المعتمد، وتعرض بطاقات كبيرة بتخطيطات 8/12/16، وتستخدم مشغلاً مستقلاً بتوزيع مستهدف 60% للمشغل و40% للمعلومات والخيارات.
 - **معتمد:** المميزة بلا مخطط جغرافي، وتعرض بطاقات بأسماء/عناوين يحددها المالك، وتستخدم مشغلاً مستقلاً بتوزيع مستهدف 60/40. يوجد اختصار عائم لها في الواجهات المسموح بها، مع استثناء المحادثات الثنائية الخاصة والواجهات المستثناة سابقاً. الاختصار يشغل تدفقاً متتابعاً وفق ترتيب خادمي بالأولوية والتنوع.
 - **معتمد:** كل مشاهدة مؤهلة مستقلة يمكن أن تكافأ؛ حد تكرار العادي يحدده المالك لكل إعلان/سياسة. المميز لا يتجاوز 10 مشاهدات مؤهلة يومياً لكل عضو ولكل إعلان، ويجوز للمالك وضع حد أقل.
-- **معتمد:** Super Owner صاحب السلطة السيادية على كل إعدادات اقتصاد Mawdda الحالية والمستقبلية، بما يشمل الأسعار والمكافآت والمدد والحصص والأنواع والميزانيات والمنتجات والاستحقاقات والمتاجر والإعلانات وMedia Workspace والنشر والإيقاف والاسترداد والمنح والتفويض. جميع التغييرات خادمية ومؤرشفة ومصدّرة بإصدارات، ولا تفوض السلطة الاقتصادية افتراضياً للمشرفين.
+- **معتمد:** Super Owner صاحب السلطة السيادية على كل إعدادات اقتصاد X-MOOD PLATFORM الحالية والمستقبلية، بما يشمل الأسعار والمكافآت والمدد والحصص والأنواع والميزانيات والمنتجات والاستحقاقات والمتاجر والإعلانات وMedia Workspace والنشر والإيقاف والاسترداد والمنح والتفويض. جميع التغييرات خادمية ومؤرشفة ومصدّرة بإصدارات، ولا تفوض السلطة الاقتصادية افتراضياً للمشرفين.
 - **ضابط ملزم:** القيم التجريبية تخص Emulator/الاختبارات فقط ولا تصبح أسعاراً إنتاجية. عند غياب إعداد مالك إنتاجي صريح، تفشل المطالبة/المعاملة بأمان ولا تُصرف مكافأة.
 - **ضابط ملزم:** المشغلان والسجلان وسياسات التكرار منفصلة؛ المحفظة والدفتر المالي مركزيان ولا ينشأ اقتصاد موازٍ. منح المكافأة ذري وidempotent ومربوط بالميزانية ونسخة السياسة.
 - **حالة التنفيذ:** القرار موثق في `docs/AD_VIEWING_AND_OWNER_SOVEREIGN_ECONOMY_POLICY_2026-11-22.md`. التوثيق لا يثبت نقل واجهات أو خدمات أو اكتمال اختبارات؛ يلزم تنفيذ ومقارنة الكود على E522 ثم GitHub Actions على الرأس المتراكم.
@@ -579,22 +579,22 @@ The owner has explicitly clarified the following binding implementation requirem
 
 ## GOV-DEV-002 — Full Platform becomes the sole active platform body (2026-11-24)
 
-- **Owner directive:** replace E522 as the active development body with `codex/mawda-full-platform-implementation`; all new development and useful unique integrations go directly to this branch.
+- **Owner directive:** replace E522 as the active development body with `codex/X-MOOD PLATFORM-full-platform-implementation`; all new development and useful unique integrations go directly to this branch.
 - **Evidence at decision time:** E522 tree had 1,794 entries; Full Platform had 1,807; no E522 path was missing; 1,743 blobs were identical; the Functions entry point retained all 156 E522 exports and added five. Latest inspected CI on SHA `5f7fc7bfafe0bcfbe339efb47cb1e6dd3ff05f7e` passed four workflows.
 - **E522 status:** historical provenance/ancestor only, not an active development target. Its Git commit remains in history and is not to be erased by rewriting history.
-- **Recovery status:** retain `codex/mawda-recovery-integration-2026-11-21` for governance, contracts, decisions, audit records, chronological evidence and SHA/Patch-ID ledgers only.
-- **Simulation status:** keep `productionhome2022-hash/mawdda-5000-simulation-lab` separate.
+- **Recovery status:** retain `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` for governance, contracts, decisions, audit records, chronological evidence and SHA/Patch-ID ledgers only.
+- **Simulation status:** keep `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` separate.
 - **Open gates:** full-history SHA/Patch-ID reconciliation, semantic review of all current branch-only changes, selective transfers to Full Platform, exact-head CI after each batch, and final branch cleanup. The 1,665 unmatched SHA candidates in the 17–21 November scoped report are not proof of missing work and must be adjudicated before deletion.
 - **Protected boundary:** `main` remains the release/production reference; no merge, deployment, production Firebase change, billing, or irreversible operation is authorized.
 - **Status:** canonical body selected; repository cleanup and branch deletion remain in progress/not yet complete.
 
 
-## GOV-OWNER-003 — Full Platform هو جسم Mawdda الوحيد والوجهة الحصرية للمصالحة (2026-11-24)
+## GOV-OWNER-003 — Full Platform هو جسم X-MOOD PLATFORM الوحيد والوجهة الحصرية للمصالحة (2026-11-24)
 
-**صاحب القرار:** مالك Mawdda Platform 2026.  
+**صاحب القرار:** مالك X-MOOD PLATFORM 2026.  
 **الحالة:** قرار معتمد وملزم، ويُلغي صراحةً أي قرار أقدم يجعل E522 جسم المنصة أو وجهة النقل.
 
-1. الفرع الوحيد الذي يحمل جسم المنصة ويُبنى ويُطوّر ويُختبر وتُقاس عليه المقارنات هو `codex/mawda-full-platform-implementation`.
+1. الفرع الوحيد الذي يحمل جسم المنصة ويُبنى ويُطوّر ويُختبر وتُقاس عليه المقارنات هو `codex/X-MOOD PLATFORM-full-platform-implementation`.
 2. يُعتمد رأس Full Platform الحالي مرجعاً وحيداً لمقارنة جميع الفروع والالتزامات والتغييرات. كل فرع آخر هو مصدر تدقيق/اختبار/مصالحة وليس جسم تطوير.
 3. كل ميزة أو تغيير فريد ومفيد ومتوافق مع قرارات المالك يُنقل مباشرة إلى Full Platform، مع مراجعة أثره على النظام والاختبارات والتوثيق. يمنع الدمج بالجملة، واستبدال الملفات دون مراجعة، وإنشاء فروع أو أجسام تكامل وسيطة.
 4. لا يُعد التغيير منقولاً لمجرد وجود اسم ملف أو commit مشابه؛ يلزم إثبات المحتوى والسلوك والاختبارات وتسجيل SHA المصدر وSHA الناتج وقرار المعالجة.

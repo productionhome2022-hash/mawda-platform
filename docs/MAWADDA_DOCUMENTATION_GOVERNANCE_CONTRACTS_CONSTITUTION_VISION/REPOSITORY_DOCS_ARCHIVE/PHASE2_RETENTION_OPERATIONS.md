@@ -1,4 +1,4 @@
-# Mawda chat retention — implementation and infrastructure gate
+# X-MOOD PLATFORM chat retention — implementation and infrastructure gate
 
 Status: mode-aware code and emulator coverage exist on the development branch; **no production worker is deployed or enabled**. This document is subordinate to the binding constitution, especially sections 19.1–19.3.
 
@@ -41,7 +41,7 @@ Status: mode-aware code and emulator coverage exist on the development branch; *
 
 ## Validation evidence
 
-- Current development-head CI run [43759278023](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43759278023) passed on SHA `46f1021c98701a42fb85a02757f35166edf7c866`; its backend job includes mode-aware chat-retention integration and Firestore/Storage emulator rules. The documentation-only successor SHA is being revalidated separately.
-- Domain regression run [43759278052](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/43759278052) passed on the same application HEAD and includes retention/room reservation emulator regression.
+- Current development-head CI run [43759278023](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43759278023) passed on SHA `46f1021c98701a42fb85a02757f35166edf7c866`; its backend job includes mode-aware chat-retention integration and Firestore/Storage emulator rules. The documentation-only successor SHA is being revalidated separately.
+- Domain regression run [43759278052](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43759278052) passed on the same application HEAD and includes retention/room reservation emulator regression.
 - These are emulator/CI results, not proof of real GCS generation/soft-delete behavior, backup/PITR semantics, deployed schedulers or production deletion.
 - Exact candidate CI, non-production live GCS tests, legal-hold/recovery tests and explicit owner policy approval remain required before any closure or activation.

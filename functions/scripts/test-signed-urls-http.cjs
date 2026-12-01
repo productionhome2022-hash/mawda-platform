@@ -17,7 +17,7 @@ const bucket = getStorage().bucket(bucketName);
 const file = bucket.file(`quarantine-http-tests/${randomUUID()}.txt`);
 const expiredUploadFile = bucket.file(`quarantine-http-tests/${randomUUID()}-expired.txt`);
 const oversizedFile = bucket.file(`quarantine-http-tests/${randomUUID()}-oversized.txt`);
-const bytes = Buffer.from("Mawadda signed URL HTTP integration test");
+const bytes = Buffer.from("X-MOOD PLATFORM signed URL HTTP integration test");
 const contentType = "text/plain";
 
 async function main() {

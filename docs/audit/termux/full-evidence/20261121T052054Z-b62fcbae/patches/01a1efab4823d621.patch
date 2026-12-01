@@ -65,7 +65,7 @@ index caa75543..45dff6fa 100644
      const request = {
        method: "POST",
        rawBody,
-       get: (name) => name.toLowerCase() === "x-mawadda-scanner-signature" ? signature : undefined,
+       get: (name) => name.toLowerCase() === "x-X-MOOD PLATFORM-scanner-signature" ? signature : undefined,
      };
      const response = new EventEmitter();
      Object.assign(response, {
@@ -152,7 +152,7 @@ index caa75543..45dff6fa 100644
      const request = {
        method: "POST",
        rawBody,
-       get: (name) => name.toLowerCase() === "x-mawadda-scanner-signature" ? signature : undefined,
+       get: (name) => name.toLowerCase() === "x-X-MOOD PLATFORM-scanner-signature" ? signature : undefined,
      };
      const response = new EventEmitter();
      Object.assign(response, {

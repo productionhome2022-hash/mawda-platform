@@ -27,10 +27,10 @@
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox-rebased.txt`
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox.txt`
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/README.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox-rebased.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox-rebased.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox-rebased.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox-rebased.txt`
+- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox.txt`
 - `docs/_archive/recovery-conflict-snapshots-2026-11-24/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md`
 - `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/changed-files.txt`
 - `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/comparison.txt`
@@ -48,15 +48,15 @@
 - `docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/README.md`
 - `docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_015_TIMEDAD_AND_ECONOMY_AMENDMENTS_175_180_2026-11-25.md`
 - `docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_026_ROOM_CALL_ADMISSION_CATALOG_241_252_2026-11-25.md`
-- `docs/governance/history/2026-11-14/codex/mawdda-audit-archive/infra/audit-archive/README.md`
+- `docs/governance/history/2026-11-14/codex/X-MOOD PLATFORM-audit-archive/infra/audit-archive/README.md`
 - `docs/governance/history/2026-11-18/codex/structural-governance-biometric-roles-2026-11-19/README.md`
 - `docs/governance/history/2026-11-18/codex/structural-governance-biometric-roles-2026-11-19/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md`
 - `docs/governance/history/2026-11-19/codex/governance-biometric-integration-2026-11-19/README.md`
 - `docs/governance/history/2026-11-19/codex/governance-biometric-integration-2026-11-19/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md`
-- `docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox-rebased.txt`
-- `docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox.txt`
-- `docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox-rebased.txt`
-- `docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox.txt`
+- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox-rebased.txt`
+- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox.txt`
+- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox-rebased.txt`
+- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox.txt`
 - `functions/README.md`
 - `functions/src/direct-message-receipts.ts`
 - `functions/src/direct-message.ts`

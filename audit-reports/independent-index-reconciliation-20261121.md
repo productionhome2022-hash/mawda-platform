@@ -2,8 +2,8 @@
 
 ## Scope and evidence baseline
 
-- Repository: `productionhome2022-hash/mawda-platform`
-- Branch: `codex/mawda-full-platform-implementation`
+- Repository: `productionhome2022-hash/x-mood-platform`
+- Branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Exact inspected HEAD / tree SHA: `4416ab336357c1bf95514d187ee205cd738a0abb`
 - Inspection method: read-only GitHub repository tree and file reads.
 - Exclusion: the separate 5,000-person simulation laboratory was not accessed. No simulation, load test, workflow, deployment, production resource, or Firebase resource was run or changed.

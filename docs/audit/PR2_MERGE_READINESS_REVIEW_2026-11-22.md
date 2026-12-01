@@ -1,7 +1,7 @@
 # PR #2 Merge Readiness Review — 2026-11-22
 
-**Repository:** `productionhome2022-hash/mawda-platform`  
-**PR:** [#2 — Draft: Mawdda Platform 2026 consolidated vision, constitution and implementation](https://github.com/productionhome2022-hash/mawda-platform/pull/2)  
+**Repository:** `productionhome2022-hash/x-mood-platform`  
+**PR:** [#2 — Draft: X-MOOD PLATFORM 2026 consolidated vision, constitution and implementation](https://github.com/productionhome2022-hash/x-mood-platform/pull/2)  
 **Review head at inspection:** `721f25523fa28f8a2b2c3ae497d979e6a0beb878`  
 **Last code-bearing commit in this review:** `21dd24c19998c310b1a668534df677ba208222c7`  
 **Base:** `main` at `460a79a7dc2e16f4ad146af22aab58e152ad1e8c`
@@ -29,16 +29,16 @@ At inspection:
 
 | Workflow | Run | SHA | Observed state |
 |---|---:|---|---|
-| Validate Mawda | [45026580608](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/45026580608) | `0be47684a5fde5d04628de5c81d69391e41c3036` | **Success**, all five jobs passed. Includes the comprehensive backend emulator integration job. This is the last completed full validation observed before the owner-screen compatibility changes. |
-| Economic phase verification | [45026580686](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/45026580686) | `0be47684a5fde5d04628de5c81d69391e41c3036` | Success. |
-| Mawdda Test Center | [45026580658](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/45026580658) | `0be47684a5fde5d04628de5c81d69391e41c3036` | Success. |
-| Validate Mawda | [45028694828](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/45028694828) | `21dd24c19998c310b1a668534df677ba208222c7` | Pending at inspection; no jobs had been returned yet. No pass/fail claim. |
-| Economic phase verification | [45028694770](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/45028694770) | `21dd24c19998c310b1a668534df677ba208222c7` | Success. |
-| PR #2 checks | [45028890306](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/45028890306) | `721f25523fa28f8a2b2c3ae497d979e6a0beb878` | Success: Analyze (actions) and Analyze (javascript-typescript). This is not the full Flutter/Functions/emulator validation. |
-| Economic phase verification | [45028889044](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/45028889044) | `721f25523fa28f8a2b2c3ae497d979e6a0beb878` | Success. |
-| Mawdda Test Center | [45028888991](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/45028888991) | `721f25523fa28f8a2b2c3ae497d979e6a0beb878` | Pending at inspection. |
+| Validate X-MOOD PLATFORM | [45026580608](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/45026580608) | `0be47684a5fde5d04628de5c81d69391e41c3036` | **Success**, all five jobs passed. Includes the comprehensive backend emulator integration job. This is the last completed full validation observed before the owner-screen compatibility changes. |
+| Economic phase verification | [45026580686](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/45026580686) | `0be47684a5fde5d04628de5c81d69391e41c3036` | Success. |
+| X-MOOD PLATFORM Test Center | [45026580658](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/45026580658) | `0be47684a5fde5d04628de5c81d69391e41c3036` | Success. |
+| Validate X-MOOD PLATFORM | [45028694828](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/45028694828) | `21dd24c19998c310b1a668534df677ba208222c7` | Pending at inspection; no jobs had been returned yet. No pass/fail claim. |
+| Economic phase verification | [45028694770](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/45028694770) | `21dd24c19998c310b1a668534df677ba208222c7` | Success. |
+| PR #2 checks | [45028890306](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/45028890306) | `721f25523fa28f8a2b2c3ae497d979e6a0beb878` | Success: Analyze (actions) and Analyze (javascript-typescript). This is not the full Flutter/Functions/emulator validation. |
+| Economic phase verification | [45028889044](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/45028889044) | `721f25523fa28f8a2b2c3ae497d979e6a0beb878` | Success. |
+| X-MOOD PLATFORM Test Center | [45028888991](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/45028888991) | `721f25523fa28f8a2b2c3ae497d979e6a0beb878` | Pending at inspection. |
 
-Cancelled runs on earlier intermediate SHAs are not failures of the current SHA. The latest completed full emulator evidence remains the successful `Validate Mawda` run on `0be47684`; the compatibility-wrapper code change at `21dd24c` still needs its own completed full validation result.
+Cancelled runs on earlier intermediate SHAs are not failures of the current SHA. The latest completed full emulator evidence remains the successful `Validate X-MOOD PLATFORM` run on `0be47684`; the compatibility-wrapper code change at `21dd24c` still needs its own completed full validation result.
 
 ## 3. Firebase identity and deployment safety review
 
@@ -50,7 +50,7 @@ Source inspection confirms the intended environment split:
 - Production options are selected only when a build explicitly passes `--dart-define=MAWDDA_FIREBASE_ENV=production`.
 - `lib/firebase_options.dart` contains production options for project `mawda-app-2026`, sender ID `697303475139`, including the production Android/iOS app option entries.
 - `lib/firebase_options_nonprod.dart`, Android `google-services.json`, and iOS `GoogleService-Info.plist` are the non-production build configuration for `mawda-platform-nonprod-2026`.
-- Android application ID and iOS bundle ID remain `com.mawdda.platform.app`.
+- Android application ID and iOS bundle ID remain `com.X-MOOD PLATFORM.platform.app`.
 - `.firebaserc` uses `mawda-platform-nonprod-2026` as the CLI default and retains `mawda-app-2026` under the explicit `production` alias.
 
 This is an intentional source-level separation between non-production default builds and an explicitly selected production build. No Firebase project resource, app registration, live data or production configuration was mutated during this review.
@@ -72,7 +72,7 @@ The non-production scanner deployment and live validation workflows are also man
 
 ## 4. Outstanding merge gates
 
-1. Obtain a completed `Validate Mawda` result for the code-bearing SHA `21dd24c19998c310b1a668534df677ba208222c7` (or a later code SHA) and tie every job to that exact SHA.
+1. Obtain a completed `Validate X-MOOD PLATFORM` result for the code-bearing SHA `21dd24c19998c310b1a668534df677ba208222c7` (or a later code SHA) and tie every job to that exact SHA.
 2. Confirm the latest Test Center run has completed and is tied to the final PR head.
 3. Review the full PR diff rather than relying on the 300-file compare response. The 1,596-file size warrants an explicit inventory of high-risk paths, generated artifacts, workflows, Firebase configuration, security rules, indexes and dependency changes.
 4. Reconcile the PR body with the actual manual-only Hosting deployment workflow and the current development/audit evidence.

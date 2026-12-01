@@ -16,7 +16,7 @@
 
 ## عائق CI المثبت على SHA c234122edabf84b512d6ffcba87b5222aa857857
 
-تشغيل `Validate Mawda` رقم `44805052951` فشل في وظيفة `Server evidence, authorization and biometric reward integration` قبل أن يصل إلى اختبار التوثيق البيومتري. السبب الجذري الظاهر في السجل: اختبار تكامل الوسائط حاول تحميل `functions/lib/media` في runner مستقل دون بناء TypeScript في ذلك الـrunner (`MODULE_NOT_FOUND`). لذلك لم يُنفذ اختبار `test:biometric-integration` في ذلك التشغيل، وتخطت وظائف Flutter والتكامل الشامل والماسح اعتماداً على بوابة الفشل.
+تشغيل `Validate X-MOOD PLATFORM` رقم `44805052951` فشل في وظيفة `Server evidence, authorization and biometric reward integration` قبل أن يصل إلى اختبار التوثيق البيومتري. السبب الجذري الظاهر في السجل: اختبار تكامل الوسائط حاول تحميل `functions/lib/media` في runner مستقل دون بناء TypeScript في ذلك الـrunner (`MODULE_NOT_FOUND`). لذلك لم يُنفذ اختبار `test:biometric-integration` في ذلك التشغيل، وتخطت وظائف Flutter والتكامل الشامل والماسح اعتماداً على بوابة الفشل.
 
 ## إجراء الإصلاح
 
@@ -38,12 +38,12 @@
 - SHA الأساسي الذي اجتاز التحقق الشامل: `8ee105ab4d72e4ce0a47fd0db69939a9cb9eb80a`؛ وأحدث متابعة عابرة للمنصات على الفرع: `b7565fcb818410de1ee6702c54e6d18a80303ea0`، ورسالة التغيير `refactor(economy): route biometric reward through shared wallet ledger`.
 - تمت مراجعة `functions/src/biometric-lifecycle.ts`: مسار القبول يستدعي `creditMemberWalletInTransaction` من `functions/src/wallet-ledger.ts` بعد قراءة العضو وسجل المحفظة داخل معاملة Firestore نفسها. الـprimitive المشترك يتحقق من سلامة الرصيد والمبلغ ومفتاح الطلب، ثم يكتب الرصيد وwalletLedger معاً. سجل قرار التوثيق والتدقيق يبقيان في المعاملة نفسها. اختبار التكامل الحالي يثبت مكافأة 1,500 مرة واحدة مع قرارين متزامنين.
 - حد الصوت مطبق بالفعل في `biometric-evidence.ts` و`biometric-media.ts` وواجهة Flutter وخدمة عبارة التوثيق: 20 ثانية. اختبار التكامل يغطي 20,000ms و20,001ms.
-- كشف تشغيل `Validate Mawda` رقم `44840631959` fixture وحدة قديم 60,000ms في `functions/test/biometric-media.test.js`. بعد إصلاحه، كشف التشغيل `44840941680` عيبين إضافيين: استجابة `startBiometricVerificationRequest` كانت لا تزال تعلن `maxDurationSeconds: 60` رغم ثبات الخادم 20 ثانية، واختبار الرفض المتتابع كان يرفع ملفاً مدته 30 ثانية. تم الآن ربط استجابة البدء وعبارة التوثيق بالثابت المركزي `BIOMETRIC_AUDIO_MAX_DURATION_MS` وضبط fixture التكامل إلى 20,000ms. في التشغيل النهائي `44841562365` على SHA `8ee105ab` نجحت اختبارات Flutter والتكامل الشامل لاحقاً بعد إصلاحات المدة التالية.
-- الإجراء المنفذ: توحيد fixture إلى 20,000ms مقبول و20,001ms مرفوض، وربط استجابة البدء بالثابت المركزي. تشغيل `Validate Mawda #44841562365` نجح بجميع الوظائف الخمس على SHA `8ee105ab`، بما فيها التكامل الشامل وClamAV. ثم أضيف دعم اختيار الأدلة عبر المتصفح/سطح المكتب في commit `b7565fcb`; اختبارا `Validate Mawda #44843265892` و`Biometric cross-platform smoke #44843265818` على هذا التغيير كانا بانتظار الاكتمال وقت تحرير هذا التحديث، لذلك لا يُعلن اجتياز SHA `b7565fcb` قبل اكتمالهما.
+- كشف تشغيل `Validate X-MOOD PLATFORM` رقم `44840631959` fixture وحدة قديم 60,000ms في `functions/test/biometric-media.test.js`. بعد إصلاحه، كشف التشغيل `44840941680` عيبين إضافيين: استجابة `startBiometricVerificationRequest` كانت لا تزال تعلن `maxDurationSeconds: 60` رغم ثبات الخادم 20 ثانية، واختبار الرفض المتتابع كان يرفع ملفاً مدته 30 ثانية. تم الآن ربط استجابة البدء وعبارة التوثيق بالثابت المركزي `BIOMETRIC_AUDIO_MAX_DURATION_MS` وضبط fixture التكامل إلى 20,000ms. في التشغيل النهائي `44841562365` على SHA `8ee105ab` نجحت اختبارات Flutter والتكامل الشامل لاحقاً بعد إصلاحات المدة التالية.
+- الإجراء المنفذ: توحيد fixture إلى 20,000ms مقبول و20,001ms مرفوض، وربط استجابة البدء بالثابت المركزي. تشغيل `Validate X-MOOD PLATFORM #44841562365` نجح بجميع الوظائف الخمس على SHA `8ee105ab`، بما فيها التكامل الشامل وClamAV. ثم أضيف دعم اختيار الأدلة عبر المتصفح/سطح المكتب في commit `b7565fcb`; اختبارا `Validate X-MOOD PLATFORM #44843265892` و`Biometric cross-platform smoke #44843265818` على هذا التغيير كانا بانتظار الاكتمال وقت تحرير هذا التحديث، لذلك لا يُعلن اجتياز SHA `b7565fcb` قبل اكتمالهما.
 - عُرّبت مسميات المالك الأعلى وقيم الجنس في واجهتي العضو والمراجعة (ذكر/أنثى)، وأُبقي اسم الدور الإنجليزي بين قوسين عند أول تعريف توضيحي. لا يزال التدقيق الشامل للتعريب/RTL وإمكانية الوصول وتجربة Android حقيقية واختبار non-production مطلوباً قبل الإغلاق التشغيلي. لا نشر ولا تعديل Firebase الإنتاجي.
 
 
-## تنبيه إلزامي: إتاحة التوثيق البيومتري عبر جميع منصات Mawdda — 2026-11-21
+## تنبيه إلزامي: إتاحة التوثيق البيومتري عبر جميع منصات X-MOOD PLATFORM — 2026-11-21
 
 - التوثيق ليس ميزة هاتفية حصراً. يجب أن يستطيع العضو بدء الطلب ورفع الأدلة واستكماله ومتابعة حالته عبر موقع الويب من متصفح الهاتف/الحاسوب، وPWA المثبتة (بما فيها نافذة سطح المكتب المستقلة)، وAndroid، وiOS عند الجاهزية.
 - يجب أن تتشارك جميع المنصات دورة الخادم نفسها وطلب العضو ومحاولاته والأدلة وقرار Super Owner ودفتر الاقتصاد المركزي؛ لا تكرار للمنطق ولا اختلاف في الشروط أو المكافأة.
@@ -58,9 +58,9 @@
 
 - يحتوي الفرع الآن على تحسين التقاط/اختيار الأدلة في المتصفح وPWA وسطح المكتب عبر commit `b7565fcb818410de1ee6702c54e6d18a80303ea0`، مع بقاء حد الصوت 20 ثانية مفروضاً خادمياً.
 - أضيف workflow مستقل `Biometric cross-platform smoke` لبناء Web/PWA وAndroid Debug وiOS بلا توقيع، مع فحوص عدم تخزين الأدلة الحساسة في service-worker cache.
-- تم اجتياز `Validate Mawda #44844354033` على SHA `d7b3f7fb007f48c942159624be304e523ab13285` بجميع الوظائف الخمس، بما فيها Functions/unit، تكامل التوثيق والمكافأة والتزامن، Flutter Analyze/Tests/Web، تكامل Firebase Emulator/Firestore/Storage والنسخ/الاستعادة، وبناء/اختبار ClamAV/EICAR.
+- تم اجتياز `Validate X-MOOD PLATFORM #44844354033` على SHA `d7b3f7fb007f48c942159624be304e523ab13285` بجميع الوظائف الخمس، بما فيها Functions/unit، تكامل التوثيق والمكافأة والتزامن، Flutter Analyze/Tests/Web، تكامل Firebase Emulator/Firestore/Storage والنسخ/الاستعادة، وبناء/اختبار ClamAV/EICAR.
 - تم اجتياز `Biometric cross-platform smoke #44844354091` على SHA نفسه بجميع الوظائف الثلاث: Web/PWA، Android Debug APK، وiOS no-codesign.
-- نجح `Bootstrap and validate Mawdda native platforms #44844354085` في Android Debug APK وDebug AAB (اختبار تغليف غير موقّع/غير إنتاجي). بناء iOS no-code-sign في هذا الـworkflow الإضافي كان ما يزال جارياً وقت تحرير هذا التحديث؛ نجاح iOS no-codesign في smoke workflow مثبت بالفعل.
+- نجح `Bootstrap and validate X-MOOD PLATFORM native platforms #44844354085` في Android Debug APK وDebug AAB (اختبار تغليف غير موقّع/غير إنتاجي). بناء iOS no-code-sign في هذا الـworkflow الإضافي كان ما يزال جارياً وقت تحرير هذا التحديث؛ نجاح iOS no-codesign في smoke workflow مثبت بالفعل.
 - هذه النتائج تثبت بناء CI فقط؛ لا تثبت قبول Android أو iOS على جهاز حقيقي، ولا Release موقّع أو نشر. لا تزال تجربة الأجهزة وnon-production ومختبر 5000 بوابات قبول مستقلة.
 
 
@@ -76,7 +76,7 @@
 
 - حد التسجيل الصوتي المرفوع كدليل للتوثيق البيومتري حصراً هو **20 ثانية كحد أقصى**، 5 MiB كحد حجم. استجابات callable وواجهة Flutter وفحص الملف من البايتات واختبارات 20,000ms/20,001ms متوافقة. لا يمس ذلك حد التسجيل الحي 60 ثانية للمحادثات والغرف.
 - يستخدم مسار مكافأة 1,500 BetaCoins primitive الاقتصاد المركزي المشترك `creditMemberWalletInTransaction` في `functions/src/wallet-ledger.ts` داخل معاملة قرار التوثيق نفسها؛ الرصيد وسجل walletLedger وidempotency تُكتب ذرياً.
-- التحقق النهائي على SHA `d7b3f7fb007f48c942159624be304e523ab13285`: Validate Mawda #44844354033 أخضر بالكامل، وBiometric cross-platform smoke #44844354091 أخضر بالكامل.
+- التحقق النهائي على SHA `d7b3f7fb007f48c942159624be304e523ab13285`: Validate X-MOOD PLATFORM #44844354033 أخضر بالكامل، وBiometric cross-platform smoke #44844354091 أخضر بالكامل.
 - أُصلح سبب فشل Android السابق بإضافة `tool/patch_android_plugin_compile_sdk.py` إلى workflow smoke؛ بقي `file_picker 8.3.7` دون ترقية غير لازمة، ونجح Android Debug بعد تطبيق patch على جميع إضافات Flutter.
 
 

@@ -2,7 +2,7 @@
 
 **Status:** approved requirements; implementation and acceptance remain open  
 **Applies to:** Phase 1 communication/economy and Phase 2 secure message delivery  
-**Authority:** owner-approved Mawda product decisions
+**Authority:** owner-approved X-MOOD PLATFORM product decisions
 
 ## 1. Owner-originated live-stream links
 
@@ -56,7 +56,7 @@ The purchase experience must be designed for future owner-controlled channel sel
 
 The owner can configure channel availability and package availability independently. If automated checkout is unavailable or disabled, the UI must not show a dead payment button; it offers the manual owner-contact route instead. A member's custom quantity request is always manually negotiated unless the owner approves a separate future product amendment.
 
-Before enabling any automated provider, require owner-supplied provider/contract details, secure secret provisioning, webhook signature and replay tests, refund/chargeback handling, reconciliation, fraud/risk controls, tax and legal review, and explicit owner activation. Never store card or bank login credentials in Mawda. Never issue coins from an unverified client event.
+Before enabling any automated provider, require owner-supplied provider/contract details, secure secret provisioning, webhook signature and replay tests, refund/chargeback handling, reconciliation, fraud/risk controls, tax and legal review, and explicit owner activation. Never store card or bank login credentials in X-MOOD PLATFORM. Never issue coins from an unverified client event.
 
 
 
@@ -96,7 +96,7 @@ The repository already has an owner link allowance in text-message policy and a 
 
 ## 8. Official development branch follow-up — 2026-11-18
 
-The separate port branch `codex/economy-official-port-2026-11-18` is based on `codex/mawda-full-platform-implementation`, not the unified test branch. The following source changes have been ported independently against that branch's current code:
+The separate port branch `codex/economy-official-port-2026-11-18` is based on `codex/X-MOOD PLATFORM-full-platform-implementation`, not the unified test branch. The following source changes have been ported independently against that branch's current code:
 
 - Coin purchase requests snapshot the manual channel and policy version; the manual path is not disabled solely because a future automated path may be enabled independently.
 - Owner instruction issuance is version-checked and terms are immutable after first issuance.
@@ -114,9 +114,9 @@ The separate port branch `codex/economy-official-port-2026-11-18` is based on `c
 - Automated checkout is disabled for every service. Enabling it requires a verified payment provider, signed webhook validation, amount/currency/order matching, idempotent fulfilment, refund/reversal and reconciliation coverage, plus separate owner approval.
 - Owner pricing has no implicit commercial defaults. The owner must configure coin packages, advertising prices, supported currency codes and custom coin-request bounds. The server derives the currency minor-unit exponent; client input cannot choose it.
 - Coin purchase requests capture immutable pricing/payment-policy versions. Payment instructions are versioned and cannot be silently edited after issue. A member payment report is only a claim and never credits coins. The owner must verify the external payment and approve the request; approval atomically updates the wallet, ledger and audit records.
-- Featured-ad finance events record external receipts, refunds, settlement and review only. They do not activate or publish a campaign, and they do not represent movement of external funds by Mawdda.
+- Featured-ad finance events record external receipts, refunds, settlement and review only. They do not activate or publish a campaign, and they do not represent movement of external funds by X-MOOD PLATFORM.
 
 
 ## NOM-001 terminology clarification — 21 November 2026
 
-All user-facing references in this historical requirements document to “coin/coins” or «كوينز» must be rendered as **بيتاكوينز / BetaCoins** in current Mawdda interfaces, notifications and user-facing copy. This does not rename technical identifiers, API fields, ledger keys or historical records. The owner-controlled pricing and manual verification rules remain unchanged; no price or package amount is inferred by this terminology correction.
+All user-facing references in this historical requirements document to “coin/coins” or «كوينز» must be rendered as **بيتاكوينز / BetaCoins** in current X-MOOD PLATFORM interfaces, notifications and user-facing copy. This does not rename technical identifiers, API fields, ledger keys or historical records. The owner-controlled pricing and manual verification rules remain unchanged; no price or package amount is inferred by this terminology correction.

@@ -25,7 +25,7 @@ class _OwnerChatParticipationScreenState
   bool _sending = false;
 
   static const _labels = <String, String>{
-    'platform_admin': 'إدارة منصة مودة',
+    'platform_admin': 'إدارة منصة X-MOOD PLATFORM',
     'super_admin': 'السوبر أدمن',
     'anonymous': 'مجهول',
   };
@@ -225,7 +225,7 @@ class _OwnerChatParticipationScreenState
                     final message = messages[index];
                     final mine = message['senderUid'] == ownerUid;
                     final label = mine
-                        ? 'أنت — ${_labels[message['ownerParticipationMode']] ?? message['senderLabel'] ?? 'إدارة منصة مودة'}'
+                        ? 'أنت — ${_labels[message['ownerParticipationMode']] ?? message['senderLabel'] ?? 'إدارة منصة X-MOOD PLATFORM'}'
                         : (message['senderLabel'] as String? ?? 'عضو المحادثة');
                     final deleted = message['isDeleted'] == true;
                     return Align(

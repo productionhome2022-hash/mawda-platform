@@ -1,6 +1,6 @@
-Mawdda merge rehearsal v2
+X-MOOD PLATFORM merge rehearsal v2
 Run: 20261121T054052Z-ac201c9a
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Target base SHA: 58eef7f66d686fb3939276dd89950fdfff326b0c
 
 This run performs independent merge simulations against the same target base.

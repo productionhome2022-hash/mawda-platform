@@ -190,7 +190,7 @@ cde71c69b4993db91802ebd25bd9ea4a46c048e0 Add reviewed biometric and canonical ro
 + 619eab643e2d5849b3b2c055461d53ba2be01753 test: keep fixed five-seat ordinal policy unresolved
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	README.md
 M	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
@@ -231,7 +231,7 @@ M	lib/screens/super_admin_screen.dart
 M	storage.rules
 
 === NUMSTAT ===
-2	0	.github/workflows/mawdda-domain-regression.yml
+2	0	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 2	0	.github/workflows/validate.yml
 6	2	README.md
 8	8	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
@@ -275,7 +275,7 @@ M	storage.rules
 docs/IMPLEMENTATION_TRACEABILITY.md:663: trailing whitespace.
 +**Current integration branch:** `codex/governance-biometric-integration-2026-11-19`  
 docs/IMPLEMENTATION_TRACEABILITY.md:664: trailing whitespace.
-+**Draft PR:** [#33](https://github.com/productionhome2022-hash/mawda-platform/pull/33)  
++**Draft PR:** [#33](https://github.com/productionhome2022-hash/x-mood-platform/pull/33)  
 docs/IMPLEMENTATION_TRACEABILITY.md:665: trailing whitespace.
 +**Current inspected PR head at last update:** `bdbd0ac42e45ffcd5e1f5089f8485bb5b22ea1ef`  
 docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md:3: trailing whitespace.

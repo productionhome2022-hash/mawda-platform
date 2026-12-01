@@ -1,5 +1,5 @@
-Compared branch: codex/mawdda-unified-final-v3
-Target branch: codex/mawda-full-platform-implementation
+Compared branch: codex/X-MOOD PLATFORM-unified-final-v3
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 === COMMIT RELATIONSHIP ===
 1589	0

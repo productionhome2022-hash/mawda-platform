@@ -1,9 +1,9 @@
-# توجيه المالك — مركزية جميع وثائق Mawdda داخل Full Platform
+# توجيه المالك — مركزية جميع وثائق X-MOOD PLATFORM داخل Full Platform
 
 **التاريخ:** 2026-11-25  
 **الحالة:** توجيه مالك نافذ لهذه المرحلة  
-**المستودع:** `productionhome2022-hash/mawda-platform`  
-**الجسم الوحيد:** `codex/mawda-full-platform-implementation`
+**المستودع:** `productionhome2022-hash/x-mood-platform`  
+**الجسم الوحيد:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 ## القرار
 

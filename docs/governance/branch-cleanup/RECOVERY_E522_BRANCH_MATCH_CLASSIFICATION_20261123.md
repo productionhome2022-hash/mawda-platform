@@ -2,7 +2,7 @@
 
 ## Purpose and scope
 
-Classify the 46 branches outside `main` and `codex/mawda-recovery-integration-2026-11-21` after the two reported deletion batches. The review scope requested by the owner is work dated 2026-11-18 through 2026-11-21 inclusive.
+Classify the 46 branches outside `main` and `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` after the two reported deletion batches. The review scope requested by the owner is work dated 2026-11-18 through 2026-11-21 inclusive.
 
 Reference Recovery head checked: `f701ffe68e01d9a90f46017e64040e7d02ac47a4`.
 
@@ -21,7 +21,7 @@ These branches have narrowly scoped net differences and their changed artifact(s
 
 | Branch | Recovery comparison | Evidence |
 |---|---:|---|
-| `codex/mawdda-role-callable-deny-regressions-2026-11-20` | 1 ahead / 856 behind; 1 file | `functions/test/integration/specialized-role-capacity.integration.test.js` has identical blob SHA in branch and Recovery. Head commit 2026-11-20 12:50Z. |
+| `codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20` | 1 ahead / 856 behind; 1 file | `functions/test/integration/specialized-role-capacity.integration.test.js` has identical blob SHA in branch and Recovery. Head commit 2026-11-20 12:50Z. |
 | `codex/phase1-branch-governance-audit-2026-11-20` | 1 / 873; 1 file | `docs/phase1/GITHUB_BRANCH_GOVERNANCE_AUDIT_2026-11-20.md` has identical blob SHA. Head commit 2026-11-20 09:17Z. |
 | `codex/phase1-ci-evidence-2026-11-20` | 1 / 897; 1 file | All non-empty lines in `docs/PHASE1_UNIFIED_INTEGRATION_STATUS_2026-11-19.md` are present in the longer Recovery version. Head commit 2026-11-19 21:40Z. |
 | `codex/phase1-media-scanner-replay-regression-2026-11-20` | 1 / 866; 1 file | All non-empty lines in `functions/test/integration/media-callables.integration.test.js` are present in the longer Recovery version. Head commit 2026-11-20 09:43Z. |
@@ -31,7 +31,7 @@ These branches have narrowly scoped net differences and their changed artifact(s
 | `codex/phase1-group-call-remainder-to-initiator-2026-11-20` | 2 / 871; 2 files | Both `functions/src/group-call-economy.ts` and `functions/test/group-call-economy.test.js` have identical blob SHAs in branch and Recovery. Head commit 2026-11-20 09:26Z. |
 | `codex/phase1-store-gift-permanent-entitlement-2026-11-20` | 2 / 869; 1 file | `functions/test/integration/store-gifting.integration.test.js` has identical blob SHA. Head commit 2026-11-20 09:31Z. |
 | `codex/phase1-store-gifting-catalog-version-regressions-2026-11-20` | 1 / 871; 1 file | All non-empty lines in `functions/test/integration/store-gifting.integration.test.js` are present in the longer Recovery version. Head commit 2026-11-20 09:24Z. |
-| `codex/mawdda-biometric-owner-review-policy-2026-11-20` | 2 / 854; 1 file | The changed manual-review policy document differs only in its heading; all remaining non-empty content is present in Recovery. Head commit 2026-11-20 13:50Z. |
+| `codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20` | 2 / 854; 1 file | The changed manual-review policy document differs only in its heading; all remaining non-empty content is present in Recovery. Head commit 2026-11-20 13:50Z. |
 
 **Important:** List A means the branch's net changed artifact is represented in Recovery. It does not delete the branch and does not waive the separate owner-controlled deletion step.
 
@@ -51,22 +51,22 @@ These branches are not approved for deletion. The comparison shows branch-exclus
 | `codex/featured-ads-secure-lifecycle-20261118` | 199 / 1165 | 58 |
 | `codex/featured-ads-serving-foundation` | 139 / 1164 | 31 |
 | `codex/governance-biometric-integration-2026-11-19` | 89 / 1161 | 39 |
-| `codex/mawda-full-platform-implementation` | 2 / 264 | 2 |
-| `codex/mawda-unified-constitution-vision-2026-11-19` | 142 / 1072 | 64 |
-| `codex/mawdda-biometric-proof-gate-2026-11-20` | 12 / 856 | 9 |
-| `codex/mawdda-deep-governance-audit-2026-11-19` | 10 / 1072 | 1 |
-| `codex/mawdda-economy-selective-port-2026-11-19` | 10 / 988 | 9 |
-| `codex/mawdda-group-call-capacity-2026-11-20-r2` | 5 / 854 | 4 |
-| `codex/mawdda-group-call-capacity-2026-11-20` | 6 / 856 | 4 |
-| `codex/mawdda-independent-verification-cycles-2026-11-20` | 12 / 854 | 9 |
-| `codex/mawdda-independent-verification-cycles-dev-2026-11-20` | 11 / 932 | 9 |
-| `codex/mawdda-retention-approval-ci-repair-2026-11-19` | 17 / 1072 | 10 |
-| `codex/mawdda-role-capacity-after-retention-2026-11-19` | 22 / 1072 | 12 |
-| `codex/mawdda-role-capacity-consolidation-2026-11-19` | 6 / 1072 | 6 |
-| `codex/mawdda-role-capacity-final-2026-11-19` | 40 / 1072 | 16 |
-| `codex/mawdda-step1-role-reconcile-2026-11-19` | 32 / 1072 | 18 |
-| `codex/mawdda-super-owner-biometric-state-machine-2026-11-20` | 6 / 853 | 4 |
-| `codex/mawdda-unified-test-2026-11-18` | 311 / 1164 | 77 |
+| `codex/X-MOOD PLATFORM-full-platform-implementation` | 2 / 264 | 2 |
+| `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19` | 142 / 1072 | 64 |
+| `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20` | 12 / 856 | 9 |
+| `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | 10 / 1072 | 1 |
+| `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` | 10 / 988 | 9 |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2` | 5 / 854 | 4 |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20` | 6 / 856 | 4 |
+| `codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20` | 12 / 854 | 9 |
+| `codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20` | 11 / 932 | 9 |
+| `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` | 17 / 1072 | 10 |
+| `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19` | 22 / 1072 | 12 |
+| `codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19` | 6 / 1072 | 6 |
+| `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | 40 / 1072 | 16 |
+| `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19` | 32 / 1072 | 18 |
+| `codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20` | 6 / 853 | 4 |
+| `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | 311 / 1164 | 77 |
 | `codex/phase1-ci-coverage-role-store-2026-11-20` | 1 / 897 | 1 |
 | `codex/phase1-direct-call-transaction-revalidation-2026-11-20` | 5 / 881 | 3 |
 | `codex/phase1-featured-ad-geography-all-arab-2026-11-20` | 2 / 874 | 2 |

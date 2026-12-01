@@ -254,7 +254,7 @@ M	test/featured_ads_screen_test.dart
 M	test/media_workspace_screen_test.dart
 
 ### codex/featured-ads-secure-lifecycle-20261118 (b15b643f14bc6c1196bf914190778e053e2ac9b1)
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 A	docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md
 A	docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md
 M	docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
@@ -347,7 +347,7 @@ M	pubspec.yaml
 M	test/featured_ads_screen_test.dart
 
 ### codex/governance-biometric-integration-2026-11-19 (619eab643e2d5849b3b2c055461d53ba2be01753)
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	README.md
 M	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
@@ -387,7 +387,7 @@ M	lib/screens/owner_chat_participation_screen.dart
 M	lib/screens/super_admin_screen.dart
 M	storage.rules
 
-### codex/mawda-phase2-hardening (f8abd722ececc988c555f0400cc7b558e762ae5a)
+### codex/X-MOOD PLATFORM-phase2-hardening (f8abd722ececc988c555f0400cc7b558e762ae5a)
 M	.github/workflows/validate.yml
 M	docs/SECURE_MEDIA_INTAKE.md
 M	firestore.indexes.json
@@ -412,8 +412,8 @@ A	scanner/package.json
 A	scanner/server.mjs
 A	scanner/test/server.test.mjs
 
-### codex/mawda-unified-constitution-vision-2026-11-19 (53bf236076d617f625b1b4225eb014e5c90e17fb)
-M	.github/workflows/mawdda-domain-regression.yml
+### codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19 (53bf236076d617f625b1b4225eb014e5c90e17fb)
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 A	docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md
@@ -478,7 +478,7 @@ M	lib/screens/super_admin_screen.dart
 M	lib/services/super_admin_security_service.dart
 M	storage.rules
 
-### codex/mawdda-audit-archive (6a94a078695bd8d70884a843efb7cf9d3bfc740a)
+### codex/X-MOOD PLATFORM-audit-archive (6a94a078695bd8d70884a843efb7cf9d3bfc740a)
 A	functions/src/audit-archive.ts
 M	functions/src/index.ts
 A	functions/test/audit-archive.test.js
@@ -486,12 +486,12 @@ A	infra/audit-archive/README.md
 A	infra/audit-archive/main.tf
 A	infra/audit-archive/variables.tf
 
-### codex/mawdda-audit-archive-full (5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47)
+### codex/X-MOOD PLATFORM-audit-archive-full (5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47)
 
-### codex/mawdda-biometric-owner-review-policy-2026-11-20 (693dc110a931107f2fcc1f829e08974932ab65db)
+### codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20 (693dc110a931107f2fcc1f829e08974932ab65db)
 A	docs/phase1/BIOMETRIC_SUPER_OWNER_MANUAL_REVIEW_POLICY_2026-11-20.md
 
-### codex/mawdda-biometric-proof-gate-2026-11-20 (73b53918e2de76d97d9f9cf7dff1706cc9d124b5)
+### codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20 (73b53918e2de76d97d9f9cf7dff1706cc9d124b5)
 M	docs/PHASE1_BRANCH_RECONCILIATION_AND_GAP_REGISTER_2026-11-20.md
 A	docs/phase1/BIOMETRIC_PROOF_GATE_SCHEMA_2026-11-20.md
 M	functions/src/biometric-verification.ts
@@ -502,13 +502,13 @@ M	functions/test/biometric-verification.test.js
 M	functions/test/member-social-links-access.test.js
 M	functions/test/member-social-links.test.js
 
-### codex/mawdda-deep-audit-profile-store (4ed7394235ea531e4b4abbb24431731da15eaf47)
+### codex/X-MOOD PLATFORM-deep-audit-profile-store (4ed7394235ea531e4b4abbb24431731da15eaf47)
 
-### codex/mawdda-deep-governance-audit-2026-11-19 (ae21101e7e76001b64b43b6bf515c85ea028f34e)
+### codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19 (ae21101e7e76001b64b43b6bf515c85ea028f34e)
 A	docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md
 
-### codex/mawdda-economy-selective-port-2026-11-19 (7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0)
-M	.github/workflows/mawdda-domain-regression.yml
+### codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19 (7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0)
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/STEP1_ECONOMY_PR43_VALIDATION_TRIGGER_2026-11-19.md
 M	functions/package.json
@@ -518,21 +518,21 @@ A	functions/test/integration/store-gifting.integration.test.js
 A	functions/test/store-gifting.test.js
 M	lib/screens/shop_screen.dart
 
-### codex/mawdda-final-archive-v2 (f79b112c628c8a1709f860a8d25c1f975eddcace)
+### codex/X-MOOD PLATFORM-final-archive-v2 (f79b112c628c8a1709f860a8d25c1f975eddcace)
 
-### codex/mawdda-group-call-capacity-2026-11-20 (2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a)
+### codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20 (2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a)
 M	functions/src/index.ts
 M	functions/src/room-call-policy.ts
 M	functions/test/integration/call-signaling.integration.test.js
 M	functions/test/room-call-policy.test.js
 
-### codex/mawdda-group-call-capacity-2026-11-20-r2 (c0a14ef27b3c0442c969f872243214e637cdc188)
+### codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2 (c0a14ef27b3c0442c969f872243214e637cdc188)
 M	functions/src/index.ts
 M	functions/src/room-call-policy.ts
 M	functions/test/integration/call-signaling.integration.test.js
 M	functions/test/room-call-policy.test.js
 
-### codex/mawdda-independent-verification-cycles-2026-11-20 (615f9f974ea9e252772bee43339261288b7a2729)
+### codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20 (615f9f974ea9e252772bee43339261288b7a2729)
 M	.github/workflows/validate.yml
 M	docs/PHASE1_BRANCH_RECONCILIATION_AND_GAP_REGISTER_2026-11-20.md
 M	functions/src/email-verification-cycle.ts
@@ -543,7 +543,7 @@ M	functions/test/email-verification-cycle.test.js
 M	functions/test/integration/email-verification-renewal.integration.test.js
 A	functions/test/verification-calendar.test.js
 
-### codex/mawdda-independent-verification-cycles-dev-2026-11-20 (2064bbcc98aa360ac2d46d05d15cbf8f90561817)
+### codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20 (2064bbcc98aa360ac2d46d05d15cbf8f90561817)
 M	.github/workflows/validate.yml
 A	docs/phase1/INDEPENDENT_VERIFICATION_CYCLE_PROGRESS_2026-11-20.md
 M	functions/src/email-verification-cycle.ts
@@ -554,14 +554,14 @@ M	functions/test/email-verification-cycle.test.js
 M	functions/test/integration/email-verification-renewal.integration.test.js
 A	functions/test/verification-calendar.test.js
 
-### codex/mawdda-member-inbox (f55e1d15423abee81dc125315e95a9acea199fdf)
+### codex/X-MOOD PLATFORM-member-inbox (f55e1d15423abee81dc125315e95a9acea199fdf)
 M	firestore.indexes.json
 M	functions/src/index.ts
 M	functions/test/integration/direct-message-deletion.integration.test.js
 A	lib/screens/conversations_screen.dart
 M	lib/screens/main_user_screen.dart
 
-### codex/mawdda-member-inbox-rebased (4933e76a38501ac533c37fbac2fc9c7078f5c597)
+### codex/X-MOOD PLATFORM-member-inbox-rebased (4933e76a38501ac533c37fbac2fc9c7078f5c597)
 M	firestore.indexes.json
 M	functions/src/index.ts
 M	functions/src/media.ts
@@ -570,27 +570,27 @@ M	functions/test/integration/media-callables.integration.test.js
 A	lib/screens/conversations_screen.dart
 M	lib/screens/main_user_screen.dart
 
-### codex/mawdda-mfa-signin (607647ec0325eaf56bd58a4c2283aedaa47e7e68)
+### codex/X-MOOD PLATFORM-mfa-signin (607647ec0325eaf56bd58a4c2283aedaa47e7e68)
 
-### codex/mawdda-native-platform-scaffold (d556a9990ffe4472fe86ab48acc696adc9c109f6)
+### codex/X-MOOD PLATFORM-native-platform-scaffold (d556a9990ffe4472fe86ab48acc696adc9c109f6)
 
-### codex/mawdda-phase1-phase2-hardening (cacdc51f22f7146145a81c5e4d0729aee5f5063d)
+### codex/X-MOOD PLATFORM-phase1-phase2-hardening (cacdc51f22f7146145a81c5e4d0729aee5f5063d)
 A	docs/PHASE1_PHASE2_CLOSURE_MATRIX.md
 
-### codex/mawdda-phase1-unified-2026-11-19 (e12897ad7dc5f383501d997117fb1211c67632e7)
+### codex/X-MOOD PLATFORM-phase1-unified-2026-11-19 (e12897ad7dc5f383501d997117fb1211c67632e7)
 
-### codex/mawdda-pr3-port (6e11d5a631d61f9e92b37fd64c827f37ec8e9c11)
+### codex/X-MOOD PLATFORM-pr3-port (6e11d5a631d61f9e92b37fd64c827f37ec8e9c11)
 
-### codex/mawdda-premium-effects (5203d25ab38df8ae2a2bd700537e2f0d14bfbde3)
+### codex/X-MOOD PLATFORM-premium-effects (5203d25ab38df8ae2a2bd700537e2f0d14bfbde3)
 M	lib/screens/guest_session_screen.dart
 M	lib/screens/profile_screen.dart
 M	lib/services/auth_service.dart
 A	lib/widgets/premium_profile_effects.dart
 
-### codex/mawdda-premium-features (f3884061a5d7be3836adc6d6b94de10e534625ab)
+### codex/X-MOOD PLATFORM-premium-features (f3884061a5d7be3836adc6d6b94de10e534625ab)
 
-### codex/mawdda-retention-approval-ci-repair-2026-11-19 (179ba95fa582082c7ed32c3f3016b899b414b0ca)
-M	.github/workflows/mawdda-domain-regression.yml
+### codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19 (179ba95fa582082c7ed32c3f3016b899b414b0ca)
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
@@ -601,11 +601,11 @@ M	functions/test/integration/owner-entitlement-grants.integration.test.js
 M	functions/test/integration/premium-profile.integration.test.js
 M	functions/test/integration/wallet-store.integration.test.js
 
-### codex/mawdda-role-callable-deny-regressions-2026-11-20 (ce899717f77ad3c76d676903aa0c026ba7596490)
+### codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20 (ce899717f77ad3c76d676903aa0c026ba7596490)
 M	functions/test/integration/specialized-role-capacity.integration.test.js
 
-### codex/mawdda-role-capacity-after-retention-2026-11-19 (5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51)
-M	.github/workflows/mawdda-domain-regression.yml
+### codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19 (5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51)
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
@@ -618,16 +618,16 @@ A	functions/test/integration/specialized-role-capacity.integration.test.js
 M	functions/test/integration/wallet-store.integration.test.js
 A	functions/test/platform-role-identities.test.js
 
-### codex/mawdda-role-capacity-consolidation-2026-11-19 (7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c)
-M	.github/workflows/mawdda-domain-regression.yml
+### codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19 (7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c)
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	functions/src/index.ts
 A	functions/src/platform-role-identities.ts
 A	functions/test/integration/specialized-role-capacity.integration.test.js
 A	functions/test/platform-role-identities.test.js
 
-### codex/mawdda-role-capacity-final-2026-11-19 (138d9b5d6624d111d61b6b71bf0cb60a8b17050d)
-M	.github/workflows/mawdda-domain-regression.yml
+### codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19 (138d9b5d6624d111d61b6b71bf0cb60a8b17050d)
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
@@ -644,7 +644,7 @@ A	functions/test/integration/specialized-role-capacity.integration.test.js
 M	functions/test/integration/wallet-store.integration.test.js
 A	functions/test/platform-role-identities.test.js
 
-### codex/mawdda-room-audio-duration-enforcement (dc1c1a43f6c8b4cfb198544ad21975612f89ca83)
+### codex/X-MOOD PLATFORM-room-audio-duration-enforcement (dc1c1a43f6c8b4cfb198544ad21975612f89ca83)
 M	functions/src/media-scanner.ts
 M	functions/src/media.ts
 M	functions/test/media-scanner.test.js
@@ -658,16 +658,16 @@ M	scanner/test/processors.integration.test.js
 M	scanner/test/processors.test.js
 M	scanner/test/security.test.js
 
-### codex/mawdda-room-events (b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615)
+### codex/X-MOOD PLATFORM-room-events (b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615)
 M	functions/src/audit-archive.ts
 M	functions/src/index.ts
 M	functions/test/audit-archive.test.js
 M	infra/audit-archive/README.md
 
-### codex/mawdda-safety-ui (1e4c6aa97a679d0eaa88708571341e79e9e06c68)
+### codex/X-MOOD PLATFORM-safety-ui (1e4c6aa97a679d0eaa88708571341e79e9e06c68)
 
-### codex/mawdda-step1-role-reconcile-2026-11-19 (ea6b05253ab702e773611ec48d31518a50943acd)
-M	.github/workflows/mawdda-domain-regression.yml
+### codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19 (ea6b05253ab702e773611ec48d31518a50943acd)
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
@@ -686,30 +686,30 @@ A	functions/test/integration/specialized-role-capacity.integration.test.js
 M	functions/test/integration/wallet-store.integration.test.js
 A	functions/test/platform-role-identities.test.js
 
-### codex/mawdda-store-entitlement-coverage (7b53ad8e3418d3e9494517862ade66a010871564)
+### codex/X-MOOD PLATFORM-store-entitlement-coverage (7b53ad8e3418d3e9494517862ade66a010871564)
 M	functions/test/integration/wallet-store.integration.test.js
 M	lib/screens/shop_screen.dart
 
-### codex/mawdda-store-entitlement-hardening (bca089273f4c3652eeb01d27f5cc2788c386c060)
+### codex/X-MOOD PLATFORM-store-entitlement-hardening (bca089273f4c3652eeb01d27f5cc2788c386c060)
 M	functions/test/integration/room-events.integration.test.js
 M	functions/test/integration/wallet-store.integration.test.js
 
-### codex/mawdda-store-entitlement-hardening-v2 (7506f5d4034b58477fe0bfbc28ab90ead4f77eb0)
+### codex/X-MOOD PLATFORM-store-entitlement-hardening-v2 (7506f5d4034b58477fe0bfbc28ab90ead4f77eb0)
 M	functions/test/integration/wallet-store.integration.test.js
 
-### codex/mawdda-store-wallet-entitlement-closure (201f5bfc8d73a982e9edab9be6858b085c2b2eb8)
+### codex/X-MOOD PLATFORM-store-wallet-entitlement-closure (201f5bfc8d73a982e9edab9be6858b085c2b2eb8)
 M	functions/test/integration/premium-profile.integration.test.js
 M	lib/screens/shop_screen.dart
 M	lib/screens/user_profile_screen.dart
 
-### codex/mawdda-super-owner-biometric-state-machine-2026-11-20 (40845f2de04106081640b9e83bb8d0fa983fbf49)
+### codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20 (40845f2de04106081640b9e83bb8d0fa983fbf49)
 A	docs/phase1/BIOMETRIC_SUPER_OWNER_IMPLEMENTATION_GAPS_2026-11-20.md
 A	functions/src/biometric-review-state.ts
 A	functions/test/biometric-review-state.test.js
 M	functions/test/integration/email-verification-renewal.integration.test.js
 
-### codex/mawdda-test-account-system (d89d30a623369e5b687525297b97257192a27462)
-A	.github/workflows/mawdda-test-center.yml
+### codex/X-MOOD PLATFORM-test-account-system (d89d30a623369e5b687525297b97257192a27462)
+A	.github/workflows/X-MOOD PLATFORM-test-center.yml
 M	.gitignore
 A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
 A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
@@ -721,24 +721,24 @@ A	functions/test/fixtures/test-account-personas.json
 A	functions/test/integration/test-persona-interaction.integration.test.js
 A	functions/test/test-account-personas.test.js
 
-### codex/mawdda-unified-final (ddf9594ea6029036512ace621f513d6edf58a068)
+### codex/X-MOOD PLATFORM-unified-final (ddf9594ea6029036512ace621f513d6edf58a068)
 M	.github/workflows/validate.yml
 M	functions/package.json
 M	functions/src/index.ts
 A	functions/test/integration/email-verification-renewal.integration.test.js
 M	lib/screens/profile_screen.dart
 
-### codex/mawdda-unified-final-v2 (e249c664f9a48dd8a198e274b38033a7cbba0a3d)
+### codex/X-MOOD PLATFORM-unified-final-v2 (e249c664f9a48dd8a198e274b38033a7cbba0a3d)
 
-### codex/mawdda-unified-final-v3 (ab5e37e6d7f437a491e85883b91e8bcde76d438e)
+### codex/X-MOOD PLATFORM-unified-final-v3 (ab5e37e6d7f437a491e85883b91e8bcde76d438e)
 
-### codex/mawdda-unified-release (42e11d492584a556e018e70db2eed71de84616fa)
+### codex/X-MOOD PLATFORM-unified-release (42e11d492584a556e018e70db2eed71de84616fa)
 A	functions/src/biometric-verification-cycle.ts
 M	functions/src/index.ts
 A	functions/test/biometric-verification-cycle.test.js
 M	lib/screens/profile_screen.dart
 
-### codex/mawdda-unified-test-2026-11-18 (b62fcbae7ea3cd0c2b473f730cb625b35335de67)
+### codex/X-MOOD PLATFORM-unified-test-2026-11-18 (b62fcbae7ea3cd0c2b473f730cb625b35335de67)
 M	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
 A	docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
 A	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
@@ -887,7 +887,7 @@ M	functions/test/integration/store-gifting.integration.test.js
 ### codex/production-readiness-tests (424599a34acc9ec33b4e759ba166dc6d0a9df04d)
 
 ### codex/structural-governance-biometric-roles-2026-11-19 (e71f3eb559e7f86edecd97fb366ad9c69b5817c5)
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	README.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md

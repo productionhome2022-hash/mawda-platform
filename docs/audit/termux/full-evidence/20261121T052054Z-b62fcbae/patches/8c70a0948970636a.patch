@@ -115,7 +115,7 @@ index 19e67209..649a4093 100644
 +  const secret = getSecret();
 +  const provider = getProvider();
    if (!rawBody || rawBody.length > 16 * 1024 || !secret || !provider ||
-       !verifyScannerWebhook(rawBody, request.get("x-mawadda-scanner-signature"), secret)) {
+       !verifyScannerWebhook(rawBody, request.get("x-X-MOOD PLATFORM-scanner-signature"), secret)) {
      response.status(401).send("Unauthorized scanner callback");
      return;
    }
@@ -380,7 +380,7 @@ index bd45e8fc..102fdd7e 100644
  const storageEmulatorHost = rawStorageEmulatorHost.replace("https://", "").replace("http://", "");
  process.env.STORAGE_EMULATOR_HOST = `http://${storageEmulatorHost}`;
 +const testScannerSecret = "scanner-callback-test-secret-".padEnd(48, "x");
-+const testScannerProvider = "clamav-mawadda-gateway";
++const testScannerProvider = "clamav-X-MOOD PLATFORM-gateway";
 +// defineString defaults are deployment configuration; explicitly seed the
 +// emulator test process so the callback exercises the same provider identity.
 +process.env.MAWDA_MEDIA_SCANNER_HMAC_SECRET = testScannerSecret;
@@ -424,18 +424,18 @@ index bd45e8fc..102fdd7e 100644
  // Generate an ephemeral, test-only service account key; never use production credentials.
  const testKey = generateKeyPairSync("rsa", { modulusLength: 2048 }).privateKey
    .export({ type: "pkcs8", format: "pem" });
- const testCredentialsPath = path.join(os.tmpdir(), `mawda-media-test-${process.pid}.json`);
+ const testCredentialsPath = path.join(os.tmpdir(), `X-MOOD PLATFORM-media-test-${process.pid}.json`);
  fs.writeFileSync(testCredentialsPath, JSON.stringify({
-   type: "service_account", project_id: "demo-mawda-media", private_key_id: "test-only",
+   type: "service_account", project_id: "demo-X-MOOD PLATFORM-media", private_key_id: "test-only",
    private_key: testKey,
-   client_email: "firebase-adminsdk@demo-mawda-media.iam.gserviceaccount.com",
+   client_email: "firebase-adminsdk@demo-X-MOOD PLATFORM-media.iam.gserviceaccount.com",
    client_id: "123456789012345678901", token_uri: "https://oauth2.googleapis.com/token",
  }), { mode: 0o600 });
  process.env.GOOGLE_APPLICATION_CREDENTIALS = testCredentialsPath;
  after(() => { try { fs.unlinkSync(testCredentialsPath); } catch {} });
  
  if (getApps().length === 0) {
-   initializeApp({ projectId: "demo-mawda-media", storageBucket: "demo-mawda-media.appspot.com" });
+   initializeApp({ projectId: "demo-X-MOOD PLATFORM-media", storageBucket: "demo-X-MOOD PLATFORM-media.appspot.com" });
  }
  const db = getFirestore();
  
@@ -626,7 +626,7 @@ index bd45e8fc..102fdd7e 100644
 +    const request = {
 +      method: "POST",
 +      rawBody,
-+      get: (name) => name.toLowerCase() === "x-mawadda-scanner-signature" ? signature : undefined,
++      get: (name) => name.toLowerCase() === "x-X-MOOD PLATFORM-scanner-signature" ? signature : undefined,
 +    };
 +    const response = new EventEmitter();
 +    Object.assign(response, {
@@ -704,7 +704,7 @@ index bd45e8fc..102fdd7e 100644
 +    const request = {
 +      method: "POST",
 +      rawBody,
-+      get: (name) => name.toLowerCase() === "x-mawadda-scanner-signature" ? signature : undefined,
++      get: (name) => name.toLowerCase() === "x-X-MOOD PLATFORM-scanner-signature" ? signature : undefined,
 +    };
 +    const response = new EventEmitter();
 +    Object.assign(response, {

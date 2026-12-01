@@ -20,7 +20,7 @@ class NativeWorkflowFirebaseConfigurationTests(unittest.TestCase):
         self.assertEqual(android["project_info"]["project_id"], "mawda-platform-nonprod-2026")
         self.assertEqual(
             android["client"][0]["client_info"]["android_client_info"]["package_name"],
-            "com.mawdda.platform.app",
+            "com.X-MOOD PLATFORM.platform.app",
         )
 
     def test_native_validation_does_not_mutate_firebase_projects_or_deploy(self):
@@ -72,7 +72,7 @@ class NativeWorkflowFirebaseConfigurationTests(unittest.TestCase):
         build = workflow.index("flutter build ios --no-codesign")
         self.assertLess(verification, build)
         self.assertIn("projectId: 'mawda-platform-nonprod-2026'", workflow)
-        self.assertIn("iosBundleId: 'com.mawdda.platform.app'", workflow)
+        self.assertIn("iosBundleId: 'com.X-MOOD PLATFORM.platform.app'", workflow)
 
 
 if __name__ == "__main__":

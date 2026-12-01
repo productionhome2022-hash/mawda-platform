@@ -291,7 +291,7 @@ test("Media Saver is a server-fulfilled owner-priced catalog category with fixed
   for (const [itemId, durationDays] of plans) {
     const item = validateStoreCatalogItemInput({
       itemId,
-      name: "Mawdda Media Saver",
+      name: "X-MOOD PLATFORM Media Saver",
       description: "حفظ محلي للوسائط المدعومة دون تمديد الاحتفاظ على الخادم.",
       category: "media_saver",
       version: 1,
@@ -304,7 +304,7 @@ test("Media Saver is a server-fulfilled owner-priced catalog category with fixed
     assert.equal(isStoreItemPurchasable(item), true, itemId);
     assert.throws(() => validateStoreCatalogItemInput({
       itemId,
-      name: "Mawdda Media Saver",
+      name: "X-MOOD PLATFORM Media Saver",
       description: "مدة غير مطابقة.",
       category: "media_saver",
       priceCoins: 77,

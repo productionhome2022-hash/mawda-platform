@@ -1,5 +1,5 @@
-BRANCH: codex/mawdda-unified-test-2026-11-18
-REF: refs/remotes/origin/codex/mawdda-unified-test-2026-11-18
+BRANCH: codex/X-MOOD PLATFORM-unified-test-2026-11-18
+REF: refs/remotes/origin/codex/X-MOOD PLATFORM-unified-test-2026-11-18
 SHA: b62fcbae7ea3cd0c2b473f730cb625b35335de67
 
 MERGE BASE: 7fd1c6cd9b3810047bb0d87f1b6dd5d0dc8b4dd1

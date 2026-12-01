@@ -1,6 +1,6 @@
 # Semantic review batch 014 — store gifting domain, Hide Coins and timed-ad cap prerequisites
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Scope: unique UNMATCHED candidates 157–162 (6 commits). Candidates 163–174 are covered by the separate Hide Coins/timed-ad cap review.
 Inspected Full Platform evidence: store-gifting.ts 9bc8e4aaf16701e65a1dd238bc03e5fc241e7904; store-gifting.test.js 4a6b07c8da0ec7e293902acd0d275c07874567ee; store-catalog.ts b31aaefa0ad331f3c431a6f2bc27ba951658d2dc; store-catalog.test.js c97c16afff5a1ed8017a6982652f288754bcf384; engagement-rewards.ts a3d420db0de09bf1841bf70acd70eada639f8c4a; engagement-rewards.test.js 261844b2680b0c006665ffc74b399de0736ebc3b; index.ts 35b161a004a9c8b84c7b6b4f9c8b85bda917fbeb; economic audit 0e58764259e5bc28200e8ddafbe377ee31ba95f8.
 

@@ -2,7 +2,7 @@
 
 ## Owner directive
 
-E522 (`e522acb5a47964b529b84f49bacd9db0167a6dc5`) is the sole canonical baseline. All accepted work continues only on its existing descendant pointer `codex/mawda-recovery-integration-2026-11-21`. The prior development branch is not a destination. No new branch was created. No X ref was inspected, changed, renamed or deleted.
+E522 (`e522acb5a47964b529b84f49bacd9db0167a6dc5`) is the sole canonical baseline. All accepted work continues only on its existing descendant pointer `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`. The prior development branch is not a destination. No new branch was created. No X ref was inspected, changed, renamed or deleted.
 
 ## Repository inventory
 
@@ -28,7 +28,7 @@ This report covers the 18 source branches source branches only. The E522 continu
 
 ## A. Already transferred
 
-1. `codex/mawda-full-platform-implementation`
+1. `codex/X-MOOD PLATFORM-full-platform-implementation`
    - It is now behind the E522 continuation by 20 commits and has no unique changed files relative to that continuation at the compare snapshot.
    - Its prior 129-commit E522-descendant history was transferred by PR #88.
    - PR #88 merge: `18289a83fb67b92f3bf9aeaa29d0f1c70cafb1bb`.
@@ -48,16 +48,16 @@ These branches were compared against the original E522 baseline in the previous 
 | `codex/canonical-role-terminology-owner-confirmation-2026-11-19` | 5 ahead / 828 behind; 4 paths | Canonical terminology is byte-identical; remaining charter/decision/release snapshots are historical or older. |
 | `codex/economic-phase-controlled-integration-2026-11-19` | 21 ahead / 828 behind; 8 paths | Execution plan, closure checklist and legal audit are identical; constitution and vision are older drafts than E522. |
 | `codex/economic-phase1-closeout-2026-11-18` | 124 ahead / 920 behind; 34 paths | Inspected call, room, gifting and integration files are older/smaller than current E522. E522 has stronger transaction and membership revalidation. No missing safe behavior established. |
-| `codex/mawdda-independent-verification-cycles-dev-2026-11-20` | 11 ahead / 688 behind; 9 paths | Core verification-cycle file and unit test are identical; E522's calendar and renewal integration coverage are broader. |
-| `codex/mawdda-member-inbox-rebased` | 7 ahead / 1954 behind; 7 paths | Conversation screen is identical; candidate screen/index/deletion/media test snapshots are older or smaller than E522. |
-| `codex/mawdda-premium-effects` | 5 ahead / 2034 behind; 4 paths | Premium effects widget is identical and already wired in E522 profile; other candidate screens are older snapshots. |
-| `codex/mawdda-store-wallet-entitlement-closure` | 4 ahead / 1952 behind; 3 paths | Shop and premium integration test are older/smaller. Candidate badge UI lacks evidence of a server-backed source and active route. |
-| `codex/mawdda-audit-archive` | 14 ahead / 2036 behind; 6 paths | E522 audit archive source/tests cover more collections. Candidate retention is 63,115,200 seconds versus E522's locked 64,281,600 seconds; do not weaken retention. |
-| `codex/mawda-unified-constitution-vision-2026-11-19` | 142 ahead / 828 behind; 64 paths | Candidate source snapshots are older/smaller. Candidate Firestore rules permit direct member reads of uploading biometric requests; E522 keeps server-only/default-deny access. Reject the weaker rule. |
-| `codex/mawdda-phase1-phase2-hardening` | 1 ahead / 2036 behind; 1 path | Historical closure matrix only; no current implementation delta. |
+| `codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20` | 11 ahead / 688 behind; 9 paths | Core verification-cycle file and unit test are identical; E522's calendar and renewal integration coverage are broader. |
+| `codex/X-MOOD PLATFORM-member-inbox-rebased` | 7 ahead / 1954 behind; 7 paths | Conversation screen is identical; candidate screen/index/deletion/media test snapshots are older or smaller than E522. |
+| `codex/X-MOOD PLATFORM-premium-effects` | 5 ahead / 2034 behind; 4 paths | Premium effects widget is identical and already wired in E522 profile; other candidate screens are older snapshots. |
+| `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure` | 4 ahead / 1952 behind; 3 paths | Shop and premium integration test are older/smaller. Candidate badge UI lacks evidence of a server-backed source and active route. |
+| `codex/X-MOOD PLATFORM-audit-archive` | 14 ahead / 2036 behind; 6 paths | E522 audit archive source/tests cover more collections. Candidate retention is 63,115,200 seconds versus E522's locked 64,281,600 seconds; do not weaken retention. |
+| `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19` | 142 ahead / 828 behind; 64 paths | Candidate source snapshots are older/smaller. Candidate Firestore rules permit direct member reads of uploading biometric requests; E522 keeps server-only/default-deny access. Reject the weaker rule. |
+| `codex/X-MOOD PLATFORM-phase1-phase2-hardening` | 1 ahead / 2036 behind; 1 path | Historical closure matrix only; no current implementation delta. |
 | `codex/phase1-branch-governance-audit-2026-11-20` | 1 ahead / 629 behind; 1 path | Historical branch audit tied to an old parent SHA, not an E522 acceptance record. |
 | `codex/phase1-ci-evidence-2026-11-20` | 1 ahead / 653 behind; 1 path | Historical CI tracker tied to the former integration line; not current E522 evidence. |
-| `codex/mawdda-deep-governance-audit-2026-11-19` | 10 ahead / 828 behind; 1 path | Dated audit explicitly remains OPEN and references the old development line. Retain only as historical context. |
+| `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | 10 ahead / 828 behind; 1 path | Dated audit explicitly remains OPEN and references the old development line. Retain only as historical context. |
 
 ## C. Unique work requiring selective transfer and completion on E522
 
@@ -86,7 +86,7 @@ These branches were compared against the original E522 baseline in the previous 
 - The implementation record states that a complete Emulator path is not yet demonstrated for owner upload → scan → publish → catalog → URL → direct/room send, and sticker asset retention/cleanup still lacks an approved lifecycle decision.
 - Disposition: **selectively transfer the safe, disabled-until-complete sticker capability to E522 and finish its server lifecycle/tests there. Do not enable publishing/member sending until retention and cleanup behavior is explicitly grounded in existing approved media policy or separately approved.**
 
-### 3. `codex/mawdda-unified-test-2026-11-18`
+### 3. `codex/X-MOOD PLATFORM-unified-test-2026-11-18`
 
 - Compare to original E522: 311 ahead / 771 behind; 77 changed paths.
 - Compare to current E522 continuation: 311 ahead / 920 behind; 77 changed paths.
@@ -127,11 +127,11 @@ GitHub returned 83 refs: 79 codex refs now listed as X-FROZEN, two preserved arc
 
 - `codex/economy-recovery-2026-11-18`: the fixed-package gifting path is present on E522, including `giftRecipientUid` request validation, recipient eligibility, immutable package terms, atomic recipient credit, ledger/history/notification/audit and replay/read-back integration test. `wallet-reconciliation.ts` is byte-identical. Source featured-ad finance is weaker than E522 and must not overwrite it; the payment-policy delta is explanatory comments only.
 - `codex/featured-ads-secure-lifecycle-20261118`: E522 contains sticker metadata/policy/catalog, owner pack UI, widgets, scanner validation and relevant tests. Compared source files are older/weaker where they differ: E522 adds biometric-purpose support and stricter media metadata validation; E522's featured-ad finance also includes runtime event/snapshot validation, accumulated receipts and overflow protection. No safer source-only code was identified in these reviewed feature paths.
-- `codex/mawdda-unified-test-2026-11-18`: the wallet reconciliation code/tests and relevant sticker/scanner/media test coverage are present on E522 in equal or broader form. The source branch does not provide a missing accepted implementation delta in the reviewed paths.
+- `codex/X-MOOD PLATFORM-unified-test-2026-11-18`: the wallet reconciliation code/tests and relevant sticker/scanner/media test coverage are present on E522 in equal or broader form. The source branch does not provide a missing accepted implementation delta in the reviewed paths.
 
 ### Sticker retention work and verification
 
-E522 now has an isolated hourly UTC sticker sweep, while the general chat/media sweep remains every five minutes without the sticker purpose. A unit assertion and an emulator integration test cover this split and expiry deletion. Commits are recorded in the transfer ledger. Exact-head CI state: economy regression and economic phase verification SUCCESS; Test Center and Validate Mawda PENDING on `d22a7319368596325676c52178649a79e319458f`.
+E522 now has an isolated hourly UTC sticker sweep, while the general chat/media sweep remains every five minutes without the sticker purpose. A unit assertion and an emulator integration test cover this split and expiry deletion. Commits are recorded in the transfer ledger. Exact-head CI state: economy regression and economic phase verification SUCCESS; Test Center and Validate X-MOOD PLATFORM PENDING on `d22a7319368596325676c52178649a79e319458f`.
 
 The implementation is committed but not yet accepted. The dedicated test does not by itself prove the complete sticker lifecycle (catalog/read/send expiry enforcement, late scanner/upload callbacks, all derivatives/generations, audit and legal-hold interactions). Keep all sticker activation paths disabled until those gates pass.
 
@@ -144,7 +144,7 @@ The three source branches are semantically closed for the reviewed feature paths
 
 - Latest code/test SHA: `a63bd1ad0f8f6f833b03e41d004a23f7587eb1cc`.
 - Functions build and complete backend unit suite passed in Economic phase verification run `45074441168`; its call-signaling emulator integration also passed.
-- Mawdda Test Center `45074441169`, economy regression `45074441217`, and Validate Mawda `45074441149` were pending. The Test Center retention integration has therefore not yet been accepted.
+- X-MOOD PLATFORM Test Center `45074441169`, economy regression `45074441217`, and Validate X-MOOD PLATFORM `45074441149` were pending. The Test Center retention integration has therefore not yet been accepted.
 - Sticker-specific test coverage now includes isolated purpose scheduling, legal hold and release, original/preview deletion, audit event, late replay reconciliation and protection of story documents from the sticker-only sweep.
 - The three eligible source branches are X-FROZEN, refs retained. The two archive refs remain preserved; no main merge, deployment, production Firebase mutation or branch deletion occurred.
 - Full sticker publication/catalog/read/send expiry enforcement remains blocked. Keep those activation paths fail-closed until their full lifecycle integration proof is complete.

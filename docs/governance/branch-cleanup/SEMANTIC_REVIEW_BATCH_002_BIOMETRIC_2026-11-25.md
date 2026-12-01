@@ -1,8 +1,8 @@
 # Semantic review batch 002 — biometric lifecycle candidates
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Pinned Full Platform HEAD before this report: a1b622c0a31bf605faea26b178c35f029c2d6039
-Recovery branch inspected: codex/mawda-recovery-integration-2026-11-21
+Recovery branch inspected: codex/X-MOOD PLATFORM-recovery-integration-2026-11-21
 Recovery HEAD: 49b502638718e4dbb29a9429f392b3a70c8d6d95
 Candidate source: CSV blob 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 13–24 (12 commits), following batch 001.

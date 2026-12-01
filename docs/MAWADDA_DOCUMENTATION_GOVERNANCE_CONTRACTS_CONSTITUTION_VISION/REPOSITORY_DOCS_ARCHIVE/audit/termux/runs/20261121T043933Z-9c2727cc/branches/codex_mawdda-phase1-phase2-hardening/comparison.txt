@@ -1,6 +1,6 @@
-Branch: codex/mawdda-phase1-phase2-hardening
+Branch: codex/X-MOOD PLATFORM-phase1-phase2-hardening
 Branch SHA: cacdc51f22f7146145a81c5e4d0729aee5f5063d
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -20,7 +20,7 @@ A	docs/PHASE1_PHASE2_CLOSURE_MATRIX.md
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-cacdc51f (origin/codex/mawdda-phase1-phase2-hardening) docs: add phase 1 and phase 2 closure matrix
+cacdc51f (origin/codex/X-MOOD PLATFORM-phase1-phase2-hardening) docs: add phase 1 and phase 2 closure matrix
 
 --- Merge-tree compatibility check ---
 MERGE_TREE: CLEAN

@@ -1,9 +1,9 @@
 # E522 / Recovery Branch Reconciliation Ledger — 2026-11-23
 
-**Repository:** `productionhome2022-hash/mawda-platform`  
+**Repository:** `productionhome2022-hash/x-mood-platform`  
 **Canonical baseline:** `e522acb5a47964b529b84f49bacd9db0167a6dc5`  
-**Only integration destination:** `codex/mawda-recovery-integration-2026-11-21`  
-**Final retained refs:** `main` and `codex/mawda-recovery-integration-2026-11-21`  
+**Only integration destination:** `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`  
+**Final retained refs:** `main` and `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`  
 **Status:** initial complete branch-ref inventory and compare pass; feature-level review and porting remain in progress.
 
 ## 1. Scope and exact inventory
@@ -41,50 +41,50 @@ Each of the 79 source branch refs was compared with the current Recovery ref usi
 | 12 | `codex/featured-ads-secure-lifecycle-20261118` | `b15b643f14bc6c1196bf914190778e053e2ac9b1` | DIVERGED / feature-level disposition pending |
 | 13 | `codex/featured-ads-serving-foundation` | `0fe15db693eb0a36a73c11a6e563e189069e74ba` | DIVERGED / feature-level disposition pending |
 | 14 | `codex/governance-biometric-integration-2026-11-19` | `619eab643e2d5849b3b2c055461d53ba2be01753` | DIVERGED / feature-level disposition pending |
-| 15 | `codex/mawda-full-platform-implementation` | `93d19a2cc35dafc5df3c1253d4cbef8cf8e11466` | DIVERGED / feature-level disposition pending |
-| 16 | `codex/mawda-phase2-hardening` | `f8abd722ececc988c555f0400cc7b558e762ae5a` | DIVERGED / feature-level disposition pending |
-| 17 | `codex/mawda-unified-constitution-vision-2026-11-19` | `53bf236076d617f625b1b4225eb014e5c90e17fb` | DIVERGED / feature-level disposition pending |
-| 18 | `codex/mawdda-audit-archive` | `6a94a078695bd8d70884a843efb7cf9d3bfc740a` | DIVERGED / feature-level disposition pending |
-| 19 | `codex/mawdda-audit-archive-full` | `5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47` | BEHIND / 0 unique tree delta against Recovery |
-| 20 | `codex/mawdda-biometric-owner-review-policy-2026-11-20` | `693dc110a931107f2fcc1f829e08974932ab65db` | DIVERGED / feature-level disposition pending |
-| 21 | `codex/mawdda-biometric-proof-gate-2026-11-20` | `73b53918e2de76d97d9f9cf7dff1706cc9d124b5` | DIVERGED / feature-level disposition pending |
-| 22 | `codex/mawdda-deep-audit-profile-store` | `4ed7394235ea531e4b4abbb24431731da15eaf47` | BEHIND / 0 unique tree delta against Recovery |
-| 23 | `codex/mawdda-deep-governance-audit-2026-11-19` | `ae21101e7e76001b64b43b6bf515c85ea028f34e` | DIVERGED / feature-level disposition pending |
-| 24 | `codex/mawdda-economy-selective-port-2026-11-19` | `7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0` | DIVERGED / feature-level disposition pending |
-| 25 | `codex/mawdda-final-archive-v2` | `f79b112c628c8a1709f860a8d25c1f975eddcace` | DIVERGED / feature-level disposition pending |
-| 26 | `codex/mawdda-group-call-capacity-2026-11-20` | `2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a` | DIVERGED / feature-level disposition pending |
-| 27 | `codex/mawdda-group-call-capacity-2026-11-20-r2` | `c0a14ef27b3c0442c969f872243214e637cdc188` | DIVERGED / feature-level disposition pending |
-| 28 | `codex/mawdda-independent-verification-cycles-2026-11-20` | `615f9f974ea9e252772bee43339261288b7a2729` | DIVERGED / feature-level disposition pending |
-| 29 | `codex/mawdda-independent-verification-cycles-dev-2026-11-20` | `2064bbcc98aa360ac2d46d05d15cbf8f90561817` | DIVERGED / feature-level disposition pending |
-| 30 | `codex/mawdda-member-inbox` | `f55e1d15423abee81dc125315e95a9acea199fdf` | DIVERGED / feature-level disposition pending |
-| 31 | `codex/mawdda-member-inbox-rebased` | `4933e76a38501ac533c37fbac2fc9c7078f5c597` | DIVERGED / feature-level disposition pending |
-| 32 | `codex/mawdda-mfa-signin` | `607647ec0325eaf56bd58a4c2283aedaa47e7e68` | BEHIND / 0 unique tree delta against Recovery |
-| 33 | `codex/mawdda-native-platform-scaffold` | `d556a9990ffe4472fe86ab48acc696adc9c109f6` | BEHIND / 0 unique tree delta against Recovery |
-| 34 | `codex/mawdda-phase1-phase2-hardening` | `cacdc51f22f7146145a81c5e4d0729aee5f5063d` | DIVERGED / feature-level disposition pending |
-| 35 | `codex/mawdda-phase1-unified-2026-11-19` | `e12897ad7dc5f383501d997117fb1211c67632e7` | BEHIND / 0 unique tree delta against Recovery |
-| 36 | `codex/mawdda-pr3-port` | `6e11d5a631d61f9e92b37fd64c827f37ec8e9c11` | BEHIND / 0 unique tree delta against Recovery |
-| 37 | `codex/mawdda-premium-effects` | `5203d25ab38df8ae2a2bd700537e2f0d14bfbde3` | DIVERGED / feature-level disposition pending |
-| 38 | `codex/mawdda-premium-features` | `f3884061a5d7be3836adc6d6b94de10e534625ab` | BEHIND / 0 unique tree delta against Recovery |
-| 39 | `codex/mawdda-retention-approval-ci-repair-2026-11-19` | `179ba95fa582082c7ed32c3f3016b899b414b0ca` | DIVERGED / feature-level disposition pending |
-| 40 | `codex/mawdda-role-callable-deny-regressions-2026-11-20` | `ce899717f77ad3c76d676903aa0c026ba7596490` | DIVERGED / feature-level disposition pending |
-| 41 | `codex/mawdda-role-capacity-after-retention-2026-11-19` | `5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51` | DIVERGED / feature-level disposition pending |
-| 42 | `codex/mawdda-role-capacity-consolidation-2026-11-19` | `7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c` | DIVERGED / feature-level disposition pending |
-| 43 | `codex/mawdda-role-capacity-final-2026-11-19` | `138d9b5d6624d111d61b6b71bf0cb60a8b17050d` | DIVERGED / feature-level disposition pending |
-| 44 | `codex/mawdda-room-audio-duration-enforcement` | `dc1c1a43f6c8b4cfb198544ad21975612f89ca83` | DIVERGED / feature-level disposition pending |
-| 45 | `codex/mawdda-room-events` | `b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615` | DIVERGED / feature-level disposition pending |
-| 46 | `codex/mawdda-safety-ui` | `1e4c6aa97a679d0eaa88708571341e79e9e06c68` | BEHIND / 0 unique tree delta against Recovery |
-| 47 | `codex/mawdda-step1-role-reconcile-2026-11-19` | `ea6b05253ab702e773611ec48d31518a50943acd` | DIVERGED / feature-level disposition pending |
-| 48 | `codex/mawdda-store-entitlement-coverage` | `7b53ad8e3418d3e9494517862ade66a010871564` | DIVERGED / feature-level disposition pending |
-| 49 | `codex/mawdda-store-entitlement-hardening` | `bca089273f4c3652eeb01d27f5cc2788c386c060` | DIVERGED / feature-level disposition pending |
-| 50 | `codex/mawdda-store-entitlement-hardening-v2` | `7506f5d4034b58477fe0bfbc28ab90ead4f77eb0` | DIVERGED / feature-level disposition pending |
-| 51 | `codex/mawdda-store-wallet-entitlement-closure` | `201f5bfc8d73a982e9edab9be6858b085c2b2eb8` | DIVERGED / feature-level disposition pending |
-| 52 | `codex/mawdda-super-owner-biometric-state-machine-2026-11-20` | `40845f2de04106081640b9e83bb8d0fa983fbf49` | DIVERGED / feature-level disposition pending |
-| 53 | `codex/mawdda-test-account-system` | `d89d30a623369e5b687525297b97257192a27462` | DIVERGED / feature-level disposition pending |
-| 54 | `codex/mawdda-unified-final` | `ddf9594ea6029036512ace621f513d6edf58a068` | DIVERGED / feature-level disposition pending |
-| 55 | `codex/mawdda-unified-final-v2` | `e249c664f9a48dd8a198e274b38033a7cbba0a3d` | BEHIND / 0 unique tree delta against Recovery |
-| 56 | `codex/mawdda-unified-final-v3` | `ab5e37e6d7f437a491e85883b91e8bcde76d438e` | BEHIND / 0 unique tree delta against Recovery |
-| 57 | `codex/mawdda-unified-release` | `42e11d492584a556e018e70db2eed71de84616fa` | DIVERGED / feature-level disposition pending |
-| 58 | `codex/mawdda-unified-test-2026-11-18` | `b62fcbae7ea3cd0c2b473f730cb625b35335de67` | DIVERGED / feature-level disposition pending |
+| 15 | `codex/X-MOOD PLATFORM-full-platform-implementation` | `93d19a2cc35dafc5df3c1253d4cbef8cf8e11466` | DIVERGED / feature-level disposition pending |
+| 16 | `codex/X-MOOD PLATFORM-phase2-hardening` | `f8abd722ececc988c555f0400cc7b558e762ae5a` | DIVERGED / feature-level disposition pending |
+| 17 | `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19` | `53bf236076d617f625b1b4225eb014e5c90e17fb` | DIVERGED / feature-level disposition pending |
+| 18 | `codex/X-MOOD PLATFORM-audit-archive` | `6a94a078695bd8d70884a843efb7cf9d3bfc740a` | DIVERGED / feature-level disposition pending |
+| 19 | `codex/X-MOOD PLATFORM-audit-archive-full` | `5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47` | BEHIND / 0 unique tree delta against Recovery |
+| 20 | `codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20` | `693dc110a931107f2fcc1f829e08974932ab65db` | DIVERGED / feature-level disposition pending |
+| 21 | `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20` | `73b53918e2de76d97d9f9cf7dff1706cc9d124b5` | DIVERGED / feature-level disposition pending |
+| 22 | `codex/X-MOOD PLATFORM-deep-audit-profile-store` | `4ed7394235ea531e4b4abbb24431731da15eaf47` | BEHIND / 0 unique tree delta against Recovery |
+| 23 | `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | `ae21101e7e76001b64b43b6bf515c85ea028f34e` | DIVERGED / feature-level disposition pending |
+| 24 | `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` | `7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0` | DIVERGED / feature-level disposition pending |
+| 25 | `codex/X-MOOD PLATFORM-final-archive-v2` | `f79b112c628c8a1709f860a8d25c1f975eddcace` | DIVERGED / feature-level disposition pending |
+| 26 | `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20` | `2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a` | DIVERGED / feature-level disposition pending |
+| 27 | `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2` | `c0a14ef27b3c0442c969f872243214e637cdc188` | DIVERGED / feature-level disposition pending |
+| 28 | `codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20` | `615f9f974ea9e252772bee43339261288b7a2729` | DIVERGED / feature-level disposition pending |
+| 29 | `codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20` | `2064bbcc98aa360ac2d46d05d15cbf8f90561817` | DIVERGED / feature-level disposition pending |
+| 30 | `codex/X-MOOD PLATFORM-member-inbox` | `f55e1d15423abee81dc125315e95a9acea199fdf` | DIVERGED / feature-level disposition pending |
+| 31 | `codex/X-MOOD PLATFORM-member-inbox-rebased` | `4933e76a38501ac533c37fbac2fc9c7078f5c597` | DIVERGED / feature-level disposition pending |
+| 32 | `codex/X-MOOD PLATFORM-mfa-signin` | `607647ec0325eaf56bd58a4c2283aedaa47e7e68` | BEHIND / 0 unique tree delta against Recovery |
+| 33 | `codex/X-MOOD PLATFORM-native-platform-scaffold` | `d556a9990ffe4472fe86ab48acc696adc9c109f6` | BEHIND / 0 unique tree delta against Recovery |
+| 34 | `codex/X-MOOD PLATFORM-phase1-phase2-hardening` | `cacdc51f22f7146145a81c5e4d0729aee5f5063d` | DIVERGED / feature-level disposition pending |
+| 35 | `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19` | `e12897ad7dc5f383501d997117fb1211c67632e7` | BEHIND / 0 unique tree delta against Recovery |
+| 36 | `codex/X-MOOD PLATFORM-pr3-port` | `6e11d5a631d61f9e92b37fd64c827f37ec8e9c11` | BEHIND / 0 unique tree delta against Recovery |
+| 37 | `codex/X-MOOD PLATFORM-premium-effects` | `5203d25ab38df8ae2a2bd700537e2f0d14bfbde3` | DIVERGED / feature-level disposition pending |
+| 38 | `codex/X-MOOD PLATFORM-premium-features` | `f3884061a5d7be3836adc6d6b94de10e534625ab` | BEHIND / 0 unique tree delta against Recovery |
+| 39 | `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` | `179ba95fa582082c7ed32c3f3016b899b414b0ca` | DIVERGED / feature-level disposition pending |
+| 40 | `codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20` | `ce899717f77ad3c76d676903aa0c026ba7596490` | DIVERGED / feature-level disposition pending |
+| 41 | `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19` | `5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51` | DIVERGED / feature-level disposition pending |
+| 42 | `codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19` | `7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c` | DIVERGED / feature-level disposition pending |
+| 43 | `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | `138d9b5d6624d111d61b6b71bf0cb60a8b17050d` | DIVERGED / feature-level disposition pending |
+| 44 | `codex/X-MOOD PLATFORM-room-audio-duration-enforcement` | `dc1c1a43f6c8b4cfb198544ad21975612f89ca83` | DIVERGED / feature-level disposition pending |
+| 45 | `codex/X-MOOD PLATFORM-room-events` | `b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615` | DIVERGED / feature-level disposition pending |
+| 46 | `codex/X-MOOD PLATFORM-safety-ui` | `1e4c6aa97a679d0eaa88708571341e79e9e06c68` | BEHIND / 0 unique tree delta against Recovery |
+| 47 | `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19` | `ea6b05253ab702e773611ec48d31518a50943acd` | DIVERGED / feature-level disposition pending |
+| 48 | `codex/X-MOOD PLATFORM-store-entitlement-coverage` | `7b53ad8e3418d3e9494517862ade66a010871564` | DIVERGED / feature-level disposition pending |
+| 49 | `codex/X-MOOD PLATFORM-store-entitlement-hardening` | `bca089273f4c3652eeb01d27f5cc2788c386c060` | DIVERGED / feature-level disposition pending |
+| 50 | `codex/X-MOOD PLATFORM-store-entitlement-hardening-v2` | `7506f5d4034b58477fe0bfbc28ab90ead4f77eb0` | DIVERGED / feature-level disposition pending |
+| 51 | `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure` | `201f5bfc8d73a982e9edab9be6858b085c2b2eb8` | DIVERGED / feature-level disposition pending |
+| 52 | `codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20` | `40845f2de04106081640b9e83bb8d0fa983fbf49` | DIVERGED / feature-level disposition pending |
+| 53 | `codex/X-MOOD PLATFORM-test-account-system` | `d89d30a623369e5b687525297b97257192a27462` | DIVERGED / feature-level disposition pending |
+| 54 | `codex/X-MOOD PLATFORM-unified-final` | `ddf9594ea6029036512ace621f513d6edf58a068` | DIVERGED / feature-level disposition pending |
+| 55 | `codex/X-MOOD PLATFORM-unified-final-v2` | `e249c664f9a48dd8a198e274b38033a7cbba0a3d` | BEHIND / 0 unique tree delta against Recovery |
+| 56 | `codex/X-MOOD PLATFORM-unified-final-v3` | `ab5e37e6d7f437a491e85883b91e8bcde76d438e` | BEHIND / 0 unique tree delta against Recovery |
+| 57 | `codex/X-MOOD PLATFORM-unified-release` | `42e11d492584a556e018e70db2eed71de84616fa` | DIVERGED / feature-level disposition pending |
+| 58 | `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | `b62fcbae7ea3cd0c2b473f730cb625b35335de67` | DIVERGED / feature-level disposition pending |
 | 59 | `codex/phase1-advertising-callable-auth-2026-11-20` | `d857497c50eca8d7dcf105e938c8060402ae85e3` | BEHIND / 0 unique tree delta against Recovery |
 | 60 | `codex/phase1-branch-governance-audit-2026-11-20` | `a48e93aa04d024f27c8877df42555050b95f9f71` | DIVERGED / feature-level disposition pending |
 | 61 | `codex/phase1-ci-coverage-role-store-2026-11-20` | `d46cd7095915bf98480ef38574356c62d72e6a95` | DIVERGED / feature-level disposition pending |
@@ -119,7 +119,7 @@ For each DIVERGED row: inspect the exact source commit/tree and every changed pa
 
 For each BEHIND row: retain the exact SHA and ancestry evidence, compare its full source tree with Recovery, inspect any source-only or differing blobs (including files later removed from Recovery), verify there is no open review or unique required evidence only on that ref, then mark it eligible for deletion. Deletion is owner-authorized after the per-branch gate, but no delete-ref capability has yet been confirmed in the connected GitHub tools.
 
-Protected refs: never delete or update `main` or Recovery. Do not merge to main, deploy, mutate production Firebase, enable billing, change live retention, or touch the separate `productionhome2022-hash/mawdda-5000-simulation-lab` repository.
+Protected refs: never delete or update `main` or Recovery. Do not merge to main, deploy, mutate production Firebase, enable billing, change live retention, or touch the separate `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` repository.
 
 ## 6. Execution evidence
 
@@ -157,8 +157,8 @@ The source trees are substantially older/smaller than Recovery. Direct tree comp
 
 ### Disposition of the recurring source-only paths
 
-- `featured-ad-rewards.ts` and its unit/integration tests are **NOT PORTED / ARCHITECTURE AND POLICY REVIEW REQUIRED**. The older `codex/biometric-server-lifecycle-2026-11-20` version enables defaults of 2 coins/view, 10 views/day, 20 coins/day, and 3 rewards/campaign/24h; the later `codex/economy-recovery-2026-11-18` and `codex/mawdda-unified-test-2026-11-18` versions correctly change defaults to disabled/zero pending owner configuration. Do not port the older enabled defaults. More importantly, the associated session/reward lifecycle uses a separate `featuredAdCampaigns` model alongside `timedAdCampaigns`, directly increments `user.coins` instead of using the central wallet transaction service, and has no connected trusted visibility/playback attestation provider (`serverValidatedVisibility` starts false). Its settlement path is fail-closed without that provider. It must be redesigned against the central campaign/economy model and wallet ledger before integration; no rewards are activated.
-- The persona fixture generator and 5,000-persona integration harness are **NOT PORTED / SEPARATE-LAB BOUNDARY**. They generate and provision synthetic personas and exercise broad load scenarios. The owner-approved repository shape keeps `productionhome2022-hash/mawdda-5000-simulation-lab` independent; do not copy these files into the platform branch as a shortcut or treat them as proof of a 5,000-persona run. Their value and any future use must be handled within the separate simulation-lab workflow.
+- `featured-ad-rewards.ts` and its unit/integration tests are **NOT PORTED / ARCHITECTURE AND POLICY REVIEW REQUIRED**. The older `codex/biometric-server-lifecycle-2026-11-20` version enables defaults of 2 coins/view, 10 views/day, 20 coins/day, and 3 rewards/campaign/24h; the later `codex/economy-recovery-2026-11-18` and `codex/X-MOOD PLATFORM-unified-test-2026-11-18` versions correctly change defaults to disabled/zero pending owner configuration. Do not port the older enabled defaults. More importantly, the associated session/reward lifecycle uses a separate `featuredAdCampaigns` model alongside `timedAdCampaigns`, directly increments `user.coins` instead of using the central wallet transaction service, and has no connected trusted visibility/playback attestation provider (`serverValidatedVisibility` starts false). Its settlement path is fail-closed without that provider. It must be redesigned against the central campaign/economy model and wallet ledger before integration; no rewards are activated.
+- The persona fixture generator and 5,000-persona integration harness are **NOT PORTED / SEPARATE-LAB BOUNDARY**. They generate and provision synthetic personas and exercise broad load scenarios. The owner-approved repository shape keeps `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` independent; do not copy these files into the platform branch as a shortcut or treat them as proof of a 5,000-persona run. Their value and any future use must be handled within the separate simulation-lab workflow.
 - The additional reward-policy integration test in `codex/economy-recovery-2026-11-18` remains subject to the same unapproved reward-policy restriction.
 
 No source-only file from this recurring set has been ported. These are explicit dispositions for the identified paths, not a final deletion clearance for any source branch. Branch-by-branch review of differing existing files and all remaining source-specific deltas is still required.
@@ -171,15 +171,15 @@ The following source deltas were inspected against the current Recovery implemen
 | Source ref / feature | Evidence in Recovery | Disposition |
 |---|---|---|
 | `codex/biometric-server-lifecycle-2026-11-20` — fresh Super Owner evidence playback grant before acceptance | Recovery `functions/src/biometric-lifecycle.ts` writes `biometricOwnerPlaybackGrants`, binds audio/video hashes and expiry, and consumes the grant transactionally. Recovery additionally requires versioned consent, a 20-second biometric-audio maximum, and atomic wallet-ledger credit. | **ALREADY PRESENT / SOURCE VERSION SUPERSEDED** |
-| `codex/mawdda-room-audio-duration-enforcement` — live audio cap | Recovery `lib/policies/chat_audio_policy.dart` sets `maxLiveChatAudioRecordingSeconds = 60`; Recovery media upload enforces 5 MiB audio. Source branch used a 25 MiB audio ceiling and an 8 MiB raw recording cap, which conflict with the owner-approved 5 MiB audio maximum. | **ALREADY PRESENT / SOURCE LIMITS REJECTED** |
-| `codex/mawdda-group-call-capacity-2026-11-20` — revalidate room capacity inside call-creation transaction | Recovery `functions/src/index.ts` re-reads `roomCallParticipantLimit` inside the transaction and fails closed if participant count exceeds the current limit. | **ALREADY PRESENT** |
+| `codex/X-MOOD PLATFORM-room-audio-duration-enforcement` — live audio cap | Recovery `lib/policies/chat_audio_policy.dart` sets `maxLiveChatAudioRecordingSeconds = 60`; Recovery media upload enforces 5 MiB audio. Source branch used a 25 MiB audio ceiling and an 8 MiB raw recording cap, which conflict with the owner-approved 5 MiB audio maximum. | **ALREADY PRESENT / SOURCE LIMITS REJECTED** |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20` — revalidate room capacity inside call-creation transaction | Recovery `functions/src/index.ts` re-reads `roomCallParticipantLimit` inside the transaction and fails closed if participant count exceeds the current limit. | **ALREADY PRESENT** |
 | `codex/phase1-direct-call-transaction-revalidation-2026-11-20` — malformed/missing direct-call identity snapshots | Recovery `functions/test/room-call-policy.test.js` includes the malformed and missing snapshot regression cases. | **ALREADY PRESENT** |
-| `codex/phase1-media-direct-delivery-denials-2026-11-20` and `codex/mawdda-member-inbox-rebased` — block/suspension/account-standing checks for direct media | Recovery `functions/test/integration/media-callables.integration.test.js` covers suspended/banned/unknown states, blocked participants and account standing on both sides. | **ALREADY PRESENT** |
+| `codex/phase1-media-direct-delivery-denials-2026-11-20` and `codex/X-MOOD PLATFORM-member-inbox-rebased` — block/suspension/account-standing checks for direct media | Recovery `functions/test/integration/media-callables.integration.test.js` covers suspended/banned/unknown states, blocked participants and account standing on both sides. | **ALREADY PRESENT** |
 | `codex/phase1-media-hold-delete-race-2026-11-20` — suspended member cannot read room messages despite retained membership | Recovery has the same `getRoomMessages` account-standing check in `functions/src/index.ts` and a dedicated regression test in `functions/test/integration/media-callables.integration.test.js`. | **ALREADY PRESENT** |
 | `codex/phase1-group-call-remainder-to-initiator-2026-11-20` — remainder coin allocation | Recovery `functions/test/group-call-economy.test.js` asserts that every integer remainder coin is assigned to the initiator. | **ALREADY PRESENT** |
 | `codex/phase1-media-scanner-replay-regression-2026-11-20` — idempotent scanner callback replay | Recovery `functions/test/integration/media-callables.integration.test.js` covers idempotent replay; the server handler exposes `idempotentReplay`. | **ALREADY PRESENT** |
 | `codex/phase1-store-gift-concurrency-2026-11-20` — concurrent idempotent gift replay | Recovery contains the store-gifting integration test and the validation workflow invokes `test:store-gifting-integration`. | **ALREADY PRESENT** |
-| `codex/mawdda-member-inbox` — home dashboard shortcuts to messages and stories | Recovery `lib/screens/main_user_screen.dart` imports and navigates to both `ConversationsScreen` and `StoriesScreen`. | **ALREADY PRESENT** |
+| `codex/X-MOOD PLATFORM-member-inbox` — home dashboard shortcuts to messages and stories | Recovery `lib/screens/main_user_screen.dart` imports and navigates to both `ConversationsScreen` and `StoriesScreen`. | **ALREADY PRESENT** |
 | `codex/phase1-featured-ad-geography-all-arab-2026-11-20` — `all_arab_countries` targeting | Source code treats `all_arab_countries` as a wildcard for any `audienceGeography`; it does not enforce an allowlist of Arab countries. Recovery's selector explicitly remains non-geographic. The all-Arab grouping is not ported until a supported-country taxonomy and owner-approved targeting contract are established. | **PENDING POLICY / NOT PORTED** |
 
 ### New selective security-test port
@@ -191,17 +191,17 @@ A focused server-only Firestore rules regression test was ported from the featur
 - Recovery commit: `9521d8789382811dac73e40a46030285078821d9`.
 - GitHub Actions runs created for this exact commit:
   - `45170757407` — Economic phase verification: **success**.
-  - `45170757335` — Validate Mawda: **in progress** at last observation.
-  - `45170757416` — Mawdda economy regression: **in progress** at last observation.
-  - `45170757337` — Mawdda Test Center: **pending** at last observation.
+  - `45170757335` — Validate X-MOOD PLATFORM: **in progress** at last observation.
+  - `45170757416` — X-MOOD PLATFORM economy regression: **in progress** at last observation.
+  - `45170757337` — X-MOOD PLATFORM Test Center: **pending** at last observation.
 - No test is claimed passed except the workflow explicitly marked success. The remaining run statuses must be checked again.
 
 These examples are representative evidence, not a claim that every differing blob in all 79 source trees has been semantically reviewed.
 
 
 Additional spot findings:
-- `codex/mawdda-audit-archive`: its head commit adds external GCS checkpoint reconciliation (object name, archive SHA-256, last sequence and final hash). Recovery `functions/src/index.ts` already performs the same external checkpoint verification and releases the lease on mismatch. **ALREADY PRESENT**.
-- `codex/mawdda-premium-effects`: its head commit proposes deleting the anonymous Firebase Auth account when a guest session ends. Recovery `lib/services/auth_service.dart` intentionally calls the server `endGuestSession` while preserving the anonymous UID, and the Recovery screen asks for confirmation. This preserves the server-side 24-hour guest cooldown and prevents recreating anonymous UIDs to reset it. **SOURCE BEHAVIOR SUPERSEDED / NOT PORTED**.
+- `codex/X-MOOD PLATFORM-audit-archive`: its head commit adds external GCS checkpoint reconciliation (object name, archive SHA-256, last sequence and final hash). Recovery `functions/src/index.ts` already performs the same external checkpoint verification and releases the lease on mismatch. **ALREADY PRESENT**.
+- `codex/X-MOOD PLATFORM-premium-effects`: its head commit proposes deleting the anonymous Firebase Auth account when a guest session ends. Recovery `lib/services/auth_service.dart` intentionally calls the server `endGuestSession` while preserving the anonymous UID, and the Recovery screen asks for confirmation. This preserves the server-side 24-hour guest cooldown and prevents recreating anonymous UIDs to reset it. **SOURCE BEHAVIOR SUPERSEDED / NOT PORTED**.
 
 
 ## 10. Non-X archive refs — initial comparison and tree evidence
@@ -233,18 +233,18 @@ The live GitHub branches API was re-read after the inventory. It returned 84 ref
 
 | Source feature | Recovery evidence | Disposition |
 |---|---|---|
-| `codex/mawdda-mfa-signin` — owner MFA enrollment gate | `lib/screens/auth_gate.dart` contains `_OwnerMfaGate` and routes through `owner_mfa_enrollment_screen.dart`. | **ALREADY PRESENT** |
-| `codex/mawdda-role-capacity-final-2026-11-19` — do not cap active-grant reconciliation query at six | Recovery role-grant transaction queries active specialized grants without the old `.limit(6)`; the sovereign-callable denial regression is also present in `functions/test/integration/specialized-role-capacity.integration.test.js`. | **ALREADY PRESENT** |
-| `codex/mawdda-retention-approval-ci-repair-2026-11-19` — store catalog version overflow | Recovery `functions/test/integration/wallet-store.integration.test.js` already tests `Number.MAX_SAFE_INTEGER` version overflow. | **ALREADY PRESENT** |
-| `codex/mawdda-pr3-port` — abandoned media upload cleanup grace period | Recovery `functions/test/media-cleanup.test.js` covers `MEDIA_UPLOAD_CLEANUP_GRACE_MS`. | **ALREADY PRESENT** |
-| `codex/mawdda-deep-audit-profile-store` — inbox/spam guidance for verification email | Recovery `lib/screens/auth_gate.dart` already contains the Inbox and Spam/Junk instructions. | **ALREADY PRESENT** |
-| `codex/mawdda-final-archive-v2` / `codex/mawdda-audit-archive-full` — audit archive collection coverage and tests | Recovery `functions/src/audit-archive.ts`, `functions/src/index.ts`, and `functions/test/audit-archive.test.js` include the additional audit collections and the same archive test cases. | **ALREADY PRESENT** |
-| `codex/mawdda-room-audio-duration-enforcement` — processor duration/size policy | Recovery `scanner/processors.js` and `scanner/test/processors.test.js` enforce 60 seconds for chat, room and biometric audio and 5 MiB audio output. Source branch allowed 120 seconds for chat and 25 MiB audio. | **RECOVERY VERSION RETAINED; SOURCE LIMITS REJECTED** |
-| `codex/mawdda-native-platform-scaffold` — generate Android/iOS runners in CI | The source workflow runs `flutter create` with a generated native identity and writes to the former development branch. It is not ported: native/iOS registration and bundle identity are protected owner-controlled state. | **PROHIBITED / NOT PORTED** |
+| `codex/X-MOOD PLATFORM-mfa-signin` — owner MFA enrollment gate | `lib/screens/auth_gate.dart` contains `_OwnerMfaGate` and routes through `owner_mfa_enrollment_screen.dart`. | **ALREADY PRESENT** |
+| `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` — do not cap active-grant reconciliation query at six | Recovery role-grant transaction queries active specialized grants without the old `.limit(6)`; the sovereign-callable denial regression is also present in `functions/test/integration/specialized-role-capacity.integration.test.js`. | **ALREADY PRESENT** |
+| `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` — store catalog version overflow | Recovery `functions/test/integration/wallet-store.integration.test.js` already tests `Number.MAX_SAFE_INTEGER` version overflow. | **ALREADY PRESENT** |
+| `codex/X-MOOD PLATFORM-pr3-port` — abandoned media upload cleanup grace period | Recovery `functions/test/media-cleanup.test.js` covers `MEDIA_UPLOAD_CLEANUP_GRACE_MS`. | **ALREADY PRESENT** |
+| `codex/X-MOOD PLATFORM-deep-audit-profile-store` — inbox/spam guidance for verification email | Recovery `lib/screens/auth_gate.dart` already contains the Inbox and Spam/Junk instructions. | **ALREADY PRESENT** |
+| `codex/X-MOOD PLATFORM-final-archive-v2` / `codex/X-MOOD PLATFORM-audit-archive-full` — audit archive collection coverage and tests | Recovery `functions/src/audit-archive.ts`, `functions/src/index.ts`, and `functions/test/audit-archive.test.js` include the additional audit collections and the same archive test cases. | **ALREADY PRESENT** |
+| `codex/X-MOOD PLATFORM-room-audio-duration-enforcement` — processor duration/size policy | Recovery `scanner/processors.js` and `scanner/test/processors.test.js` enforce 60 seconds for chat, room and biometric audio and 5 MiB audio output. Source branch allowed 120 seconds for chat and 25 MiB audio. | **RECOVERY VERSION RETAINED; SOURCE LIMITS REJECTED** |
+| `codex/X-MOOD PLATFORM-native-platform-scaffold` — generate Android/iOS runners in CI | The source workflow runs `flutter create` with a generated native identity and writes to the former development branch. It is not ported: native/iOS registration and bundle identity are protected owner-controlled state. | **PROHIBITED / NOT PORTED** |
 
 ## 12. Selective port: immutable featured-ad financial provenance
 
-Source: `codex/mawda-unified-constitution-vision-2026-11-19`.
+Source: `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`.
 
 The source branch had a useful audit feature missing from Recovery: bind each owner-recorded financial event to the exact immutable campaign-version snapshot and persist a nested `financialSnapshot` in the event. Recovery's newer pause-on-unreconciled-payment behavior was preserved.
 
@@ -262,10 +262,10 @@ The source test asserted campaign version 1 despite updating the campaign to ver
 
 ### Exact-head CI status for `7d6ca5201fd4aebe02bdaa5217b77dde804e1f6a`
 
-- Run `45172429649` — Mawdda economy regression: **success** (Cloud Functions compile/unit regressions and wallet/entitlement/featured-ad/store emulator regressions).
+- Run `45172429649` — X-MOOD PLATFORM economy regression: **success** (Cloud Functions compile/unit regressions and wallet/entitlement/featured-ad/store emulator regressions).
 - Run `45172429656` — Economic phase verification: **success**.
-- Run `45172429815` — Validate Mawda: Cloud Functions compile/unit tests **success**; server evidence/authorization/biometric integration **success**; Flutter analysis/tests/web build **success**; comprehensive backend emulator integration **in progress** at last observation.
-- Run `45172429731` — Mawdda Test Center: backend complete emulator-only suite and Flutter web release build **in progress** at last observation.
+- Run `45172429815` — Validate X-MOOD PLATFORM: Cloud Functions compile/unit tests **success**; server evidence/authorization/biometric integration **success**; Flutter analysis/tests/web build **success**; comprehensive backend emulator integration **in progress** at last observation.
+- Run `45172429731` — X-MOOD PLATFORM Test Center: backend complete emulator-only suite and Flutter web release build **in progress** at last observation.
 
 These CI suites are not the separate full 5,000-persona simulation and do not establish device acceptance, signed Android/iOS release readiness, production readiness, or deployment.
 
@@ -300,14 +300,14 @@ The corrected server-only Firestore path test commit `f35191128af4d51d47277a535a
 - Wallet/store atomicity, fixed coin-package gifts, owner entitlement grants/replay, featured-ad finance integration, store gifting, room-rental wallet/replay, email renewal, engagement rewards, call lifecycle, owner audit export, and Firestore/Storage rules regressions: all success.
 - The new server-only featured-ad path assertions ran in the Firestore/Storage rules step and passed.
 
-The broader acceptance workflows have now completed successfully on code head `7d6ca5201fd4aebe02bdaa5217b77dde804e1f6a`: `45172429815` Validate Mawda **success** (Cloud Functions compile/unit, server evidence/authorization/biometric integration, Flutter analysis/tests/web build, comprehensive backend emulator integration, isolated ClamAV scanner gateway tests/image build); `45172429731` Mawdda Test Center **success** (backend, Firebase rules, complete emulator journeys, Flutter analysis/tests and web release build). The corrected actual-path security test was committed later at `f35191128af4d51d47277a535ab11e2a9e4fece6` and its targeted economy regression run `45173852293` also **success**. The full Test Center suite was not rerun on `f351` itself; that later commit changes the Firestore test path list only, and the targeted workflow covering the corrected test passed.
+The broader acceptance workflows have now completed successfully on code head `7d6ca5201fd4aebe02bdaa5217b77dde804e1f6a`: `45172429815` Validate X-MOOD PLATFORM **success** (Cloud Functions compile/unit, server evidence/authorization/biometric integration, Flutter analysis/tests/web build, comprehensive backend emulator integration, isolated ClamAV scanner gateway tests/image build); `45172429731` X-MOOD PLATFORM Test Center **success** (backend, Firebase rules, complete emulator journeys, Flutter analysis/tests and web release build). The corrected actual-path security test was committed later at `f35191128af4d51d47277a535ab11e2a9e4fece6` and its targeted economy regression run `45173852293` also **success**. The full Test Center suite was not rerun on `f351` itself; that later commit changes the Firestore test path list only, and the targeted workflow covering the corrected test passed.
 
 
 ### Completed CI acceptance snapshot
 
-- `45172429815` — Validate Mawda, code head `7d6ca5201fd4aebe02bdaa5217b77dde804e1f6a`: **success**, all five jobs.
-- `45172429731` — Mawdda Test Center, same code head: **success**, both jobs (backend/Firebase/emulator journeys and Flutter analysis/tests/web release build).
-- `45173852293` — Mawdda economy regression, corrected security-test commit `f35191128af4d51d47277a535ab11e2a9e4fece6`: **success**, both jobs and every step including featured-ad finance integration and Firestore/Storage rules.
+- `45172429815` — Validate X-MOOD PLATFORM, code head `7d6ca5201fd4aebe02bdaa5217b77dde804e1f6a`: **success**, all five jobs.
+- `45172429731` — X-MOOD PLATFORM Test Center, same code head: **success**, both jobs (backend/Firebase/emulator journeys and Flutter analysis/tests/web release build).
+- `45173852293` — X-MOOD PLATFORM economy regression, corrected security-test commit `f35191128af4d51d47277a535ab11e2a9e4fece6`: **success**, both jobs and every step including featured-ad finance integration and Firestore/Storage rules.
 - The final 5,000-persona simulation in the separate lab, physical Android/iOS acceptance, signed release artifacts, production readiness, and deployment have not been run or claimed.
 
 
@@ -332,7 +332,7 @@ The owner has explicitly clarified the acceptance scope for this repository reco
 
 The following are **out of scope** and must not be treated as blockers to closing branch-by-branch reconciliation and repository cleanup:
 
-1. Full 5,000-persona simulation at every scale or scenario. The separate `productionhome2022-hash/mawdda-5000-simulation-lab` remains independent and untouched.
+1. Full 5,000-persona simulation at every scale or scenario. The separate `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` remains independent and untouched.
 2. Physical-device acceptance on actual Android or iOS devices.
 3. Field, external, or live-environment tests that are not provided by GitHub Actions or the currently authorized test tooling.
 4. Tests of external services/environments that cannot be exercised within the currently available authorized GitHub environment.
@@ -369,7 +369,7 @@ The following source paths were fetched independently from the named source ref 
 |---|---|---|---|
 | `codex/economic-phase-completion-2026-11-18` | `functions/src/call-usage-policy.ts` | `787bdbc29e82467a3357a5972f304d0c36c28f4e` | ALREADY PRESENT — exact blob |
 | `codex/economic-phase-completion-2026-11-18` | `functions/src/wallet-reconciliation.ts` | `5fb125fc9f92961270ef6497458f141288101576` | ALREADY PRESENT — exact blob |
-| `codex/mawdda-room-events` | `functions/src/audit-archive.ts` | `0d40e490616e9de08b5f1be0ec5e5e34dd9bbca0` | ALREADY PRESENT — exact blob |
+| `codex/X-MOOD PLATFORM-room-events` | `functions/src/audit-archive.ts` | `0d40e490616e9de08b5f1be0ec5e5e34dd9bbca0` | ALREADY PRESENT — exact blob |
 
 ### Differing paths requiring semantic review; no wholesale replacement
 
@@ -377,18 +377,18 @@ The following source paths were fetched independently from the named source ref 
 |---|---|---|---|---|
 | `codex/economic-phase-completion-2026-11-18` | `functions/src/economy-payment-policy.ts` | `aee317788b27c4fbec47111fc94cc035498c9768` | `15393a0c6595d7f3925d39e63132c429e6f6e0e5` | DIFFERENT VERSION — retain Recovery pending full semantic diff; no source overwrite |
 | `codex/economic-phase-completion-2026-11-18` | `functions/src/group-call-economy.ts` | `e50738b2a6e3b2dac345057ffb4aed6e97cde837` | `f5dcefcd6e65029dbc197baf718c82dfb04fc5fe` | DIFFERENT VERSION — retain Recovery pending full semantic diff; no source overwrite |
-| `codex/mawdda-group-call-capacity-2026-11-20` | `functions/src/room-call-policy.ts` | `74a506437afe868d6eb4ff87fee81406a5eb5ed8` | `7941f63dca354599f8a4d88f0f2092d1d674e795` | DIFFERENT VERSION — Recovery has its current rented-private-room and expiry checks; inspect exact behavioral delta before disposition |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20` | `functions/src/room-call-policy.ts` | `74a506437afe868d6eb4ff87fee81406a5eb5ed8` | `7941f63dca354599f8a4d88f0f2092d1d674e795` | DIFFERENT VERSION — Recovery has its current rented-private-room and expiry checks; inspect exact behavioral delta before disposition |
 | `codex/phase1-media-scanner-replay-regression-2026-11-20` | `functions/test/integration/media-callables.integration.test.js` | `45dff6fa96114bf6f9371cf31030e8c86b0ca3bd` | `4e7be2b963cfd83d06b416f3c2e9a76f3424f112` | DIFFERENT TEST FILE — Recovery file is larger and includes additional media-saver/sticker coverage; source delta still requires targeted test-by-test diff |
 
 ### Compare observations from this pass
 
-- `codex/mawda-full-platform-implementation` has two commits ahead of the current Recovery ancestry comparison, but the compare file list consists of two forensic audit documents. This is not evidence of a unique platform-code feature; inspect and disposition those records separately before cleanup.
+- `codex/X-MOOD PLATFORM-full-platform-implementation` has two commits ahead of the current Recovery ancestry comparison, but the compare file list consists of two forensic audit documents. This is not evidence of a unique platform-code feature; inspect and disposition those records separately before cleanup.
 - `codex/economic-phase-completion-2026-11-18` has 181 commits ahead of the merge base and exposes a broad set of economy, wallet, group-call, and UI paths in the merge-base compare. Several core paths are already present in Recovery; the remaining differences require semantic review, not wholesale merge.
 - `codex/economy-official-port-2026-11-18` exposes a smaller set of payment, owner-grant, room-rental, and wallet integration changes. Those paths remain subject to direct content and test comparison.
-- `codex/mawdda-group-call-capacity-2026-11-20` exposes targeted call-policy and signaling-test changes. Recovery already contains a more explicit active rented-private-room predicate with both room and rental expiry checks; source behavior must not replace it without proving compatibility.
-- `codex/mawdda-retention-approval-ci-repair-2026-11-19` exposes workflow, traceability, index, callable, and integration-test changes. No retention policy or live deletion behavior is changed by this audit; inspect each diff against the current owner-approved retention rules.
+- `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20` exposes targeted call-policy and signaling-test changes. Recovery already contains a more explicit active rented-private-room predicate with both room and rental expiry checks; source behavior must not replace it without proving compatibility.
+- `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` exposes workflow, traceability, index, callable, and integration-test changes. No retention policy or live deletion behavior is changed by this audit; inspect each diff against the current owner-approved retention rules.
 - `codex/phase1-media-scanner-replay-regression-2026-11-20` exposes a small integration-test delta. The full Recovery test file contains additional media functionality, so retain Recovery and compare the specific scanner replay assertions before deciding whether any test-only addition is missing.
-- `codex/mawdda-room-events` exposes audit-archive, callable-entry, and audit test changes; the audit-archive implementation file checked above is already an exact blob match. Other paths remain pending direct review.
+- `codex/X-MOOD PLATFORM-room-events` exposes audit-archive, callable-entry, and audit test changes; the audit-archive implementation file checked above is already an exact blob match. Other paths remain pending direct review.
 
 No code was copied in this focused pass. No branch was deleted. No tests were run by these read-only fetch/compare operations. This section records evidence and safe dispositions only; all unreviewed paths and branch gates remain open.
 
@@ -427,9 +427,9 @@ Eight branch tips were independently checked with complete, non-truncated recurs
 | `codex/economy-recovery-2026-11-18` | `67adbaeccc02128f5e5a86ea01b0c4f63c09106f` | 413 | Candidate financial audit implementation is already present in Recovery in a corrected form; advertising intake and sticker policy also exist with differing Recovery versions. The reward-policy integration test is excluded with the unapproved reward activation path. | OPEN |
 | `codex/featured-ads-secure-lifecycle-20261118` | `b15b643f14bc6c1196bf914190778e053e2ac9b1` | 397 | Serving/finance and owner advertising code is an overlapping snapshot; no independent code is accepted without validating campaign serving, trusted visibility, and central-wallet settlement. | OPEN |
 | `codex/featured-ads-serving-foundation` | `0fe15db693eb0a36a73c11a6e563e189069e74ba` | 382 | Serving foundation paths are already represented in Recovery; source reward harness remains excluded. Preserve Recovery's stricter financial and security contracts. | OPEN |
-| `codex/mawdda-economy-selective-port-2026-11-19` | `7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0` | 403 | Selective-port snapshot overlaps Recovery. No unique source-only feature identified outside the shared exclusions; inspect all changed economy and UI blobs before closure. | OPEN |
-| `codex/mawda-unified-constitution-vision-2026-11-19` | `53bf236076d617f625b1b4225eb014e5c90e17fb` | 422 | Broad product/governance snapshot with differing Firestore/Storage rules, role identity, call, and UI files. Do not wholesale merge: it risks replacing newer Recovery security/role/call contracts and protected platform identity. Review each candidate separately. | OPEN |
-| `codex/mawdda-store-entitlement-hardening` | `bca089273f4c3652eeb01d27f5cc2788c386c060` | 204 | Older, smaller platform snapshot; no source-only paths. Store-purchase and room-events modules exist in Recovery in longer, differing versions. Its Firebase configuration validator is older/narrower than Recovery's validator. Do not copy old Firebase options, .firebaserc, or iOS identity/configuration. | OPEN |
+| `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` | `7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0` | 403 | Selective-port snapshot overlaps Recovery. No unique source-only feature identified outside the shared exclusions; inspect all changed economy and UI blobs before closure. | OPEN |
+| `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19` | `53bf236076d617f625b1b4225eb014e5c90e17fb` | 422 | Broad product/governance snapshot with differing Firestore/Storage rules, role identity, call, and UI files. Do not wholesale merge: it risks replacing newer Recovery security/role/call contracts and protected platform identity. Review each candidate separately. | OPEN |
+| `codex/X-MOOD PLATFORM-store-entitlement-hardening` | `bca089273f4c3652eeb01d27f5cc2788c386c060` | 204 | Older, smaller platform snapshot; no source-only paths. Store-purchase and room-events modules exist in Recovery in longer, differing versions. Its Firebase configuration validator is older/narrower than Recovery's validator. Do not copy old Firebase options, .firebaserc, or iOS identity/configuration. | OPEN |
 
 ### Direct source-to-Recovery file checks in this family
 
@@ -457,13 +457,13 @@ Eight branch tips were checked using complete, non-truncated recursive trees aga
 
 | Branch | Tip SHA | Blobs | Feature-level decision | Gate |
 |---|---|---:|---|---|
-| `codex/mawdda-group-call-capacity-2026-11-20-r2` | `c0a14ef27b3c0442c969f872243214e637cdc188` | 423 | Group-call capacity/revalidation overlaps the already integrated Recovery policy. Keep Recovery's current transactional membership and rented-private-room eligibility checks. | OPEN — remaining changed files and CI evidence |
-| `codex/mawdda-group-call-capacity-2026-11-20` | `2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a` | 422 | Exact source blob for `room-call-policy.test.js` matches Recovery; inspected source implementation is functionally aligned with Recovery's active rented-private-room and dual-expiry checks. No copy needed. | OPEN — other changed files still need review |
-| `codex/mawdda-role-capacity-after-retention-2026-11-19` | `5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51` | 396 | Role-capacity snapshot overlaps Recovery's expanded role model and owner-configurable capacity controls. Retain Recovery; inspect only any unrepresented assertions before closure. | OPEN |
-| `codex/mawdda-role-capacity-consolidation-2026-11-19` | `7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c` | 396 | Same role-capacity consolidation family; no source-only feature beyond shared exclusions. Recovery's expanded role identity set is retained. | OPEN |
-| `codex/mawdda-role-capacity-final-2026-11-19` | `138d9b5d6624d111d61b6b71bf0cb60a8b17050d` | 396 | Source `platform-role-identities.ts` is an older/smaller role set than Recovery. Recovery adds production quality reviewer and legal administrative supervisor roles, explicit configurable capacity behavior, and a larger specialized-role integration test. Do not replace Recovery with the older source file/test. | OPEN — review remaining changed paths |
-| `codex/mawdda-room-audio-duration-enforcement` | `dc1c1a43f6c8b4cfb198544ad21975612f89ca83` | 289 | Older platform snapshot with no source-only paths. It differs across Firebase project config, Android `google-services.json`, `lib/firebase_options.dart`, audio widgets, and room/media code. Preserve current Recovery Firebase/iOS identity and media caps; no wholesale merge. | OPEN |
-| `codex/mawdda-room-events` | `b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615` | 205 | Older, smaller room-events platform snapshot; no source-only paths. The audit archive implementation checked previously is an exact Recovery blob match; room event modules and tests are present in Recovery in differing, longer versions. | OPEN |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2` | `c0a14ef27b3c0442c969f872243214e637cdc188` | 423 | Group-call capacity/revalidation overlaps the already integrated Recovery policy. Keep Recovery's current transactional membership and rented-private-room eligibility checks. | OPEN — remaining changed files and CI evidence |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20` | `2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a` | 422 | Exact source blob for `room-call-policy.test.js` matches Recovery; inspected source implementation is functionally aligned with Recovery's active rented-private-room and dual-expiry checks. No copy needed. | OPEN — other changed files still need review |
+| `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19` | `5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51` | 396 | Role-capacity snapshot overlaps Recovery's expanded role model and owner-configurable capacity controls. Retain Recovery; inspect only any unrepresented assertions before closure. | OPEN |
+| `codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19` | `7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c` | 396 | Same role-capacity consolidation family; no source-only feature beyond shared exclusions. Recovery's expanded role identity set is retained. | OPEN |
+| `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | `138d9b5d6624d111d61b6b71bf0cb60a8b17050d` | 396 | Source `platform-role-identities.ts` is an older/smaller role set than Recovery. Recovery adds production quality reviewer and legal administrative supervisor roles, explicit configurable capacity behavior, and a larger specialized-role integration test. Do not replace Recovery with the older source file/test. | OPEN — review remaining changed paths |
+| `codex/X-MOOD PLATFORM-room-audio-duration-enforcement` | `dc1c1a43f6c8b4cfb198544ad21975612f89ca83` | 289 | Older platform snapshot with no source-only paths. It differs across Firebase project config, Android `google-services.json`, `lib/firebase_options.dart`, audio widgets, and room/media code. Preserve current Recovery Firebase/iOS identity and media caps; no wholesale merge. | OPEN |
+| `codex/X-MOOD PLATFORM-room-events` | `b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615` | 205 | Older, smaller room-events platform snapshot; no source-only paths. The audit archive implementation checked previously is an exact Recovery blob match; room event modules and tests are present in Recovery in differing, longer versions. | OPEN |
 | `codex/phase1-group-call-remainder-to-initiator-2026-11-20` | `99639a6c7adf25c32eca6b93c0cc393d130f8e8f` | 420 | `group-call-economy.ts` and `group-call-economy.test.js` are exact blob matches in Recovery. Remainder-to-initiator settlement feature is already integrated; no copy needed. | OPEN — other changed files still need review |
 
 ### Exact evidence checked
@@ -483,11 +483,11 @@ Eight additional branch tips were checked with complete, non-truncated recursive
 
 | Branch | Tip SHA | Blobs | Feature-level decision | Gate |
 |---|---|---:|---|---|
-| `codex/mawdda-member-inbox` | `f55e1d15423abee81dc125315e95a9acea199fdf` | 211 | Source `main_user_screen.dart` and `functions/src/index.ts` are smaller than Recovery versions. Recovery already includes the inbox/story shortcuts and a substantially broader server entrypoint. No wholesale replacement. | OPEN — inspect any specific inbox-only assertions before closure |
-| `codex/mawdda-member-inbox-rebased` | `4933e76a38501ac533c37fbac2fc9c7078f5c597` | 211 | Same older inbox snapshot family; no source-only paths. Recovery remains authoritative. | OPEN — verify rebased tree differences and tests |
-| `codex/mawdda-mfa-signin` | `607647ec0325eaf56bd58a4c2283aedaa47e7e68` | 210 | Older snapshot; owner MFA gate is already present in Recovery. Keep Recovery's owner-session and fresh-MFA enforcement. | OPEN — full auth-flow/test comparison |
-| `codex/mawdda-premium-effects` | `5203d25ab38df8ae2a2bd700537e2f0d14bfbde3` | 195 | `lib/widgets/premium_profile_effects.dart` is an exact blob match in Recovery (`28453d922ff1dec430ca848158f3a0a1e81a82f5`). `guest-privacy.integration.test.js` is also an exact match (`538a293830cd80565b5817a409567927b7dad3b7`). Do not accept anonymous-UID deletion behavior that weakens guest cooldown/privacy controls. | OPEN — remaining premium paths and lifecycle diff |
-| `codex/mawdda-premium-features` | `f3884061a5d7be3836adc6d6b94de10e534625ab` | 194 | Same older premium profile snapshot family; no source-only paths. Retain Recovery's entitlement-backed profile features and tests. | OPEN |
+| `codex/X-MOOD PLATFORM-member-inbox` | `f55e1d15423abee81dc125315e95a9acea199fdf` | 211 | Source `main_user_screen.dart` and `functions/src/index.ts` are smaller than Recovery versions. Recovery already includes the inbox/story shortcuts and a substantially broader server entrypoint. No wholesale replacement. | OPEN — inspect any specific inbox-only assertions before closure |
+| `codex/X-MOOD PLATFORM-member-inbox-rebased` | `4933e76a38501ac533c37fbac2fc9c7078f5c597` | 211 | Same older inbox snapshot family; no source-only paths. Recovery remains authoritative. | OPEN — verify rebased tree differences and tests |
+| `codex/X-MOOD PLATFORM-mfa-signin` | `607647ec0325eaf56bd58a4c2283aedaa47e7e68` | 210 | Older snapshot; owner MFA gate is already present in Recovery. Keep Recovery's owner-session and fresh-MFA enforcement. | OPEN — full auth-flow/test comparison |
+| `codex/X-MOOD PLATFORM-premium-effects` | `5203d25ab38df8ae2a2bd700537e2f0d14bfbde3` | 195 | `lib/widgets/premium_profile_effects.dart` is an exact blob match in Recovery (`28453d922ff1dec430ca848158f3a0a1e81a82f5`). `guest-privacy.integration.test.js` is also an exact match (`538a293830cd80565b5817a409567927b7dad3b7`). Do not accept anonymous-UID deletion behavior that weakens guest cooldown/privacy controls. | OPEN — remaining premium paths and lifecycle diff |
+| `codex/X-MOOD PLATFORM-premium-features` | `f3884061a5d7be3836adc6d6b94de10e534625ab` | 194 | Same older premium profile snapshot family; no source-only paths. Retain Recovery's entitlement-backed profile features and tests. | OPEN |
 | `codex/phase1-direct-call-transaction-revalidation-2026-11-20` | `b78817d0e6d7a73398fcce1d54c7df4f6707d045` | 418 | Source `call-signaling.ts` differs from Recovery (source SHA `11cc5f50621c8f2aab0735c3e97b583f5fc41421`, Recovery SHA `acb649f68db9a14ed76423f780f324f8c1a34c46`); Recovery is longer and retains the transactional revalidation implementation. No source overwrite. | OPEN — inspect source-only assertions and call transaction tests |
 | `codex/phase1-media-direct-delivery-denials-2026-11-20` | `b72522af9c3eaf7e4c3585514c23c53e5cfa9f7e` | 420 | Source `media.ts` SHA `1cc1b46343e0a332c4c81f4f35b4fdc87cfb97d3` differs from Recovery SHA `67f8cd8d64212647afff8b162847ecb8018d8b2f`; Recovery file is longer and has the later consolidated media policy. Retain Recovery; compare denial assertions separately. | OPEN |
 | `codex/phase1-media-hold-delete-race-2026-11-20` | `43471705e469f09e55658660b8b9f921401a00d4` | 418 | Source `media.ts` SHA `5308f631d1c734ebb0cf29fe5b9d467499cbb8cf` differs from Recovery SHA `67f8cd8d64212647afff8b162847ecb8018d8b2f`; Recovery implementation is longer and contains the integrated media hold/delete lifecycle. No wholesale replacement. | OPEN |
@@ -509,14 +509,14 @@ Eight branch tips were compared by complete, non-truncated recursive tree agains
 
 | Branch | Tip SHA | Blobs | Feature-level decision | Gate |
 |---|---|---:|---|---|
-| `codex/mawda-phase2-hardening` | `f8abd722ececc988c555f0400cc7b558e762ae5a` | 121 | Older hardening snapshot with no source-only paths. Its Firebase configuration, media, privacy, direct-message, and store code are superseded by Recovery's later integrated implementations. Do not copy its old project options/configuration. | OPEN — inspect only candidate tests not yet matched |
-| `codex/mawdda-audit-archive` | `6a94a078695bd8d70884a843efb7cf9d3bfc740a` | 199 | Audit archive implementation exists in Recovery in a longer version with checkpoint/reconciliation protections. Source archive retention constant is lower than Recovery's current value; no source overwrite. | OPEN — compare archive tests and infra contract |
-| `codex/mawdda-audit-archive-full` | `5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47` | 206 | Older archive-focused platform snapshot; no source-only paths. Retain Recovery audit archive and current infrastructure documentation. | OPEN |
-| `codex/mawdda-deep-audit-profile-store` | `4ed7394235ea531e4b4abbb24431731da15eaf47` | 207 | Older profile/store platform snapshot; no source-only paths. Recovery contains the later profile, entitlement, and wallet integration. | OPEN |
-| `codex/mawdda-deep-governance-audit-2026-11-19` | `ae21101e7e76001b64b43b6bf515c85ea028f34e` | 394 | Broad governance snapshot; four common source-only paths remain excluded/held. Differing docs and implementation paths are not safe to copy wholesale over the current owner-approved governance and Recovery code. | OPEN |
-| `codex/mawdda-independent-verification-cycles-2026-11-20` | `615f9f974ea9e252772bee43339261288b7a2729` | 425 | Verification workflow/documentation snapshot. No unique source-only code beyond common exclusions; current Recovery contains the verification-calendar implementation and related tests. | OPEN — compare workflow semantics and run evidence |
-| `codex/mawdda-independent-verification-cycles-dev-2026-11-20` | `2064bbcc98aa360ac2d46d05d15cbf8f90561817` | 418 | Dev verification snapshot contains a different verification-calendar implementation and test. Recovery versions are more fully formatted and retain independent biometric/email renewal clocks. Keep Recovery; no wholesale replacement. | OPEN — test semantic delta before closure |
-| `codex/mawdda-native-platform-scaffold` | `d556a9990ffe4472fe86ab48acc696adc9c109f6` | 209 | Older native-platform/Firebase scaffold with no source-only paths. Preserve current Android signing identity, iOS bundle/App ID, Firebase project registration and platform options; do not import the scaffold's Firebase options or native registration changes. | OPEN — identity-sensitive branch; full config comparison required |
+| `codex/X-MOOD PLATFORM-phase2-hardening` | `f8abd722ececc988c555f0400cc7b558e762ae5a` | 121 | Older hardening snapshot with no source-only paths. Its Firebase configuration, media, privacy, direct-message, and store code are superseded by Recovery's later integrated implementations. Do not copy its old project options/configuration. | OPEN — inspect only candidate tests not yet matched |
+| `codex/X-MOOD PLATFORM-audit-archive` | `6a94a078695bd8d70884a843efb7cf9d3bfc740a` | 199 | Audit archive implementation exists in Recovery in a longer version with checkpoint/reconciliation protections. Source archive retention constant is lower than Recovery's current value; no source overwrite. | OPEN — compare archive tests and infra contract |
+| `codex/X-MOOD PLATFORM-audit-archive-full` | `5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47` | 206 | Older archive-focused platform snapshot; no source-only paths. Retain Recovery audit archive and current infrastructure documentation. | OPEN |
+| `codex/X-MOOD PLATFORM-deep-audit-profile-store` | `4ed7394235ea531e4b4abbb24431731da15eaf47` | 207 | Older profile/store platform snapshot; no source-only paths. Recovery contains the later profile, entitlement, and wallet integration. | OPEN |
+| `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | `ae21101e7e76001b64b43b6bf515c85ea028f34e` | 394 | Broad governance snapshot; four common source-only paths remain excluded/held. Differing docs and implementation paths are not safe to copy wholesale over the current owner-approved governance and Recovery code. | OPEN |
+| `codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20` | `615f9f974ea9e252772bee43339261288b7a2729` | 425 | Verification workflow/documentation snapshot. No unique source-only code beyond common exclusions; current Recovery contains the verification-calendar implementation and related tests. | OPEN — compare workflow semantics and run evidence |
+| `codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20` | `2064bbcc98aa360ac2d46d05d15cbf8f90561817` | 418 | Dev verification snapshot contains a different verification-calendar implementation and test. Recovery versions are more fully formatted and retain independent biometric/email renewal clocks. Keep Recovery; no wholesale replacement. | OPEN — test semantic delta before closure |
+| `codex/X-MOOD PLATFORM-native-platform-scaffold` | `d556a9990ffe4472fe86ab48acc696adc9c109f6` | 209 | Older native-platform/Firebase scaffold with no source-only paths. Preserve current Android signing identity, iOS bundle/App ID, Firebase project registration and platform options; do not import the scaffold's Firebase options or native registration changes. | OPEN — identity-sensitive branch; full config comparison required |
 
 ### Direct file evidence
 
@@ -534,14 +534,14 @@ Eight branch tips were checked with complete, non-truncated recursive trees agai
 
 | Branch | Tip SHA | Blobs | Feature-level decision | Gate |
 |---|---|---:|---|---|
-| `codex/mawdda-biometric-owner-review-policy-2026-11-20` | `693dc110a931107f2fcc1f829e08974932ab65db` | 424 | Contains the server-device-attestation biometric predicate; it conflicts with Recovery's accepted Super Owner manual-review + fresh-MFA trust path. Do not port absent a new explicit owner policy decision. | OPEN — branch-wide changed files |
-| `codex/mawdda-biometric-proof-gate-2026-11-20` | `73b53918e2de76d97d9f9cf7dff1706cc9d124b5` | 423 | Same attestation-only trust model; source verification predicate/test are not compatible with the currently retained manual-review policy. Record as policy conflict, not a missing feature. | OPEN |
-| `codex/mawdda-super-owner-biometric-state-machine-2026-11-20` | `40845f2de04106081640b9e83bb8d0fa983fbf49` | 428 | State-machine snapshot overlaps the Recovery biometric lifecycle; no source-only path beyond shared exclusions. Keep Recovery's central wallet credit and manual-review lifecycle. | OPEN — inspect state transitions/tests individually |
-| `codex/mawdda-phase1-phase2-hardening` | `cacdc51f22f7146145a81c5e4d0729aee5f5063d` | 195 | Older hardening snapshot, no source-only paths; current Recovery contains the later integrated media, privacy, retention, and economy controls. | OPEN |
-| `codex/mawdda-phase1-unified-2026-11-19` | `e12897ad7dc5f383501d997117fb1211c67632e7` | 432 | Broad unified snapshot with the four shared source-only paths. It contains a biometric attestation policy conflict and overlapping current modules; no wholesale merge. | OPEN |
-| `codex/mawdda-pr3-port` | `6e11d5a631d61f9e92b37fd64c827f37ec8e9c11` | 192 | Older port snapshot, no source-only paths. Its safety, auth, media, and Firebase paths are represented by later Recovery code. | OPEN |
-| `codex/mawdda-step1-role-reconcile-2026-11-19` | `ea6b05253ab702e773611ec48d31518a50943acd` | 397 | Role reconciliation snapshot overlaps Recovery's expanded role identities/capacity controls; no source-only path beyond shared exclusions. Retain Recovery's broader role model and tests. | OPEN |
-| `codex/mawdda-test-account-system` | `d89d30a623369e5b687525297b97257192a27462` | 220 | Test-account persona catalogue and feature-coverage matrix are present in Recovery; Recovery's interaction integration test is broader and includes direct-message/block coverage in addition to coin transfer. No copy needed. | OPEN — verify fixture semantics and test workflows |
+| `codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20` | `693dc110a931107f2fcc1f829e08974932ab65db` | 424 | Contains the server-device-attestation biometric predicate; it conflicts with Recovery's accepted Super Owner manual-review + fresh-MFA trust path. Do not port absent a new explicit owner policy decision. | OPEN — branch-wide changed files |
+| `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20` | `73b53918e2de76d97d9f9cf7dff1706cc9d124b5` | 423 | Same attestation-only trust model; source verification predicate/test are not compatible with the currently retained manual-review policy. Record as policy conflict, not a missing feature. | OPEN |
+| `codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20` | `40845f2de04106081640b9e83bb8d0fa983fbf49` | 428 | State-machine snapshot overlaps the Recovery biometric lifecycle; no source-only path beyond shared exclusions. Keep Recovery's central wallet credit and manual-review lifecycle. | OPEN — inspect state transitions/tests individually |
+| `codex/X-MOOD PLATFORM-phase1-phase2-hardening` | `cacdc51f22f7146145a81c5e4d0729aee5f5063d` | 195 | Older hardening snapshot, no source-only paths; current Recovery contains the later integrated media, privacy, retention, and economy controls. | OPEN |
+| `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19` | `e12897ad7dc5f383501d997117fb1211c67632e7` | 432 | Broad unified snapshot with the four shared source-only paths. It contains a biometric attestation policy conflict and overlapping current modules; no wholesale merge. | OPEN |
+| `codex/X-MOOD PLATFORM-pr3-port` | `6e11d5a631d61f9e92b37fd64c827f37ec8e9c11` | 192 | Older port snapshot, no source-only paths. Its safety, auth, media, and Firebase paths are represented by later Recovery code. | OPEN |
+| `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19` | `ea6b05253ab702e773611ec48d31518a50943acd` | 397 | Role reconciliation snapshot overlaps Recovery's expanded role identities/capacity controls; no source-only path beyond shared exclusions. Retain Recovery's broader role model and tests. | OPEN |
+| `codex/X-MOOD PLATFORM-test-account-system` | `d89d30a623369e5b687525297b97257192a27462` | 220 | Test-account persona catalogue and feature-coverage matrix are present in Recovery; Recovery's interaction integration test is broader and includes direct-message/block coverage in addition to coin transfer. No copy needed. | OPEN — verify fixture semantics and test workflows |
 
 ### Exact evidence checked
 
@@ -588,13 +588,13 @@ Eight branch tips were checked with complete, non-truncated recursive trees agai
 
 | Branch | Tip SHA | Blobs | Feature-level decision | Gate |
 |---|---|---:|---|---|
-| `codex/mawdda-store-entitlement-coverage` | `7b53ad8e3418d3e9494517862ade66a010871564` | 206 | Older store-entitlement platform snapshot with no source-only paths. Current Recovery store/catalog/wallet implementation is broader; no wholesale merge. | OPEN |
-| `codex/mawdda-store-entitlement-hardening-v2` | `7506f5d4034b58477fe0bfbc28ab90ead4f77eb0` | 205 | Same older hardening family; no source-only paths. Retain Recovery's central entitlement and wallet integration. | OPEN |
-| `codex/mawdda-store-wallet-entitlement-closure` | `201f5bfc8d73a982e9edab9be6858b085c2b2eb8` | 211 | Older store-wallet closure snapshot; no source-only paths. Preserve Recovery's later central wallet/entitlement flows. | OPEN |
+| `codex/X-MOOD PLATFORM-store-entitlement-coverage` | `7b53ad8e3418d3e9494517862ade66a010871564` | 206 | Older store-entitlement platform snapshot with no source-only paths. Current Recovery store/catalog/wallet implementation is broader; no wholesale merge. | OPEN |
+| `codex/X-MOOD PLATFORM-store-entitlement-hardening-v2` | `7506f5d4034b58477fe0bfbc28ab90ead4f77eb0` | 205 | Same older hardening family; no source-only paths. Retain Recovery's central entitlement and wallet integration. | OPEN |
+| `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure` | `201f5bfc8d73a982e9edab9be6858b085c2b2eb8` | 211 | Older store-wallet closure snapshot; no source-only paths. Preserve Recovery's later central wallet/entitlement flows. | OPEN |
 | `codex/phase1-store-gift-concurrency-2026-11-20` | `2f175165ed17a1a02b47439bacfbb187b1e00d6e` | 416 | Store gift replay implementation and unit test are exact blob matches in Recovery. Already integrated; no copy. | OPEN — inspect rest of branch |
 | `codex/phase1-store-gift-permanent-entitlement-2026-11-20` | `b4546e69543b70a08b4e50c678316ac848c70c06` | 420 | Same gift replay implementation/test blobs as Recovery. Permanent-entitlement behavior is already represented in current store entitlement model; no copy. | OPEN |
 | `codex/phase1-store-gifting-catalog-version-regressions-2026-11-20` | `3c8ab48d320e3a4b827d4c3eca558691d6c01c75` | 420 | Catalog-version regression suite is present in Recovery in a larger test file. Keep Recovery; no source overwrite. | OPEN — inspect the exact new assertions |
-| `codex/mawdda-role-callable-deny-regressions-2026-11-20` | `ce899717f77ad3c76d676903aa0c026ba7596490` | 422 | Specialized role integration test is an exact Recovery blob match; the callable-denial regression work is already present. | OPEN — inspect any additional role-denial test files |
+| `codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20` | `ce899717f77ad3c76d676903aa0c026ba7596490` | 422 | Specialized role integration test is an exact Recovery blob match; the callable-denial regression work is already present. | OPEN — inspect any additional role-denial test files |
 | `codex/phase1-specialist-callable-auth-2026-11-20` | `c1edba1432b5ef783c7eb5fb4493128c7a595cb1` | 421 | Firestore rules regression test differs; Recovery version is larger and covers the current rules contract. Retain Recovery, no wholesale replacement. | OPEN |
 
 ### Exact evidence checked
@@ -615,9 +615,9 @@ The final seven source branch tips were checked with complete, non-truncated rec
 | Branch | Tip SHA | Blobs | Feature-level decision | Gate |
 |---|---|---:|---|---|
 | `codex/governance-biometric-integration-2026-11-19` | `619eab643e2d5849b3b2c055461d53ba2be01753` | 392 | Biometric review state machine and unit test exist in Recovery in differing versions. Retain Recovery's manual-review lifecycle and current server-side wallet integration; no source wholesale replacement. | OPEN — compare state-transition edge cases |
-| `codex/mawdda-final-archive-v2` | `f79b112c628c8a1709f860a8d25c1f975eddcace` | 206 | Older archive platform snapshot with no source-only paths. Recovery has later integrated archive, store, room, media, and security implementations. | OPEN |
-| `codex/mawdda-retention-approval-ci-repair-2026-11-19` | `179ba95fa582082c7ed32c3f3016b899b414b0ca` | 393 | Retention implementation differs; Recovery is longer and includes additional retention handling. Both retain the 4-hour media and 7-day ordinary text constants inspected at file start. Do not copy or activate a deletion lifecycle from this branch; current owner-approved retention-mode selection remains unresolved and live deletion remains prohibited. | OPEN — compare all policy-mode paths and tests |
-| `codex/mawdda-safety-ui` | `1e4c6aa97a679d0eaa88708571341e79e9e06c68` | 192 | `lib/screens/safety_center_screen.dart` is an exact blob match in Recovery (`6d6dc3470923c681123f393196203dec22aad7b9`). Safety UI already present; no copy. | OPEN — remaining branch files |
+| `codex/X-MOOD PLATFORM-final-archive-v2` | `f79b112c628c8a1709f860a8d25c1f975eddcace` | 206 | Older archive platform snapshot with no source-only paths. Recovery has later integrated archive, store, room, media, and security implementations. | OPEN |
+| `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` | `179ba95fa582082c7ed32c3f3016b899b414b0ca` | 393 | Retention implementation differs; Recovery is longer and includes additional retention handling. Both retain the 4-hour media and 7-day ordinary text constants inspected at file start. Do not copy or activate a deletion lifecycle from this branch; current owner-approved retention-mode selection remains unresolved and live deletion remains prohibited. | OPEN — compare all policy-mode paths and tests |
+| `codex/X-MOOD PLATFORM-safety-ui` | `1e4c6aa97a679d0eaa88708571341e79e9e06c68` | 192 | `lib/screens/safety_center_screen.dart` is an exact blob match in Recovery (`6d6dc3470923c681123f393196203dec22aad7b9`). Safety UI already present; no copy. | OPEN — remaining branch files |
 | `codex/phase1-rented-room-call-gate-2026-11-20` | `41dc2c2fd679f736d48f912c1e248f8615554649` | 418 | Source `room-call-policy.ts` is a shorter variant of Recovery. Recovery retains the exact active private rented-room + rental identity + dual-expiry checks and additional participant/membership policy. No source overwrite. | OPEN — remaining call-creation transaction paths |
 | `codex/phase1-scanner-error-callback-test-2026-11-20` | `20519494a898b19f08bcaf4f22e4af64acff622b` | 416 | Source media-callables integration test is 51,658 characters; Recovery version is 68,169 characters and contains the broader scanner callback, media saver, and sticker integration coverage. Keep Recovery and inspect any error-verdict-specific assertion before closure. | OPEN |
 | `codex/phase1-specialized-callable-auth-inventory-2026-11-20` | `315c8d53dc4b7e6df0af1803191df7bf5786adcc` | 419 | Inventory document exists in Recovery in a longer version, SHA `46d97b157d8d37d6da1f0a1a5c01697a7fd7bb08`, versus source `d68862cd3fedb794243d29f3d1b79e16030c8baf`. Retain Recovery's updated inventory; do not infer delegated authorization is implemented merely from the inventory. | OPEN — reconcile remaining inventory claims with current callable code |
@@ -646,7 +646,7 @@ Live GitHub API verification after the preceding audit commits:
 - No branch ref has been deleted.
 
 GitHub Actions triggered on the exact Recovery head above:
-- Mawdda Test Center run `45178758393`: pending at checkpoint.
+- X-MOOD PLATFORM Test Center run `45178758393`: pending at checkpoint.
 - Economic phase verification run `45178758795`: in progress at checkpoint.
 - Combined commit status endpoint returned no status entries at checkpoint. No pass is claimed from an empty status response.
 
@@ -669,19 +669,19 @@ A fresh compare was performed for the 17 branches below against the current Reco
 | `codex/biometric-final-policy-drift-closure-2026-11-20` | `0089c556a7e241454cfbfb3223fff500cc8763bb` | 734 | REVIEW_CLOSED / DELETE_ELIGIBLE |
 | `codex/biometric-manual-review-gate-2026-11-20` | `a82a0614f7526bfb56c6bcc93764a5b907406e95` | 742 | REVIEW_CLOSED / DELETE_ELIGIBLE |
 | `codex/biometric-video-duration-validation-2026-11-20` | `be9b8109c8ae4b62a0b17e9b70a851307a3294f6` | 734 | REVIEW_CLOSED / DELETE_ELIGIBLE |
-| `codex/mawdda-audit-archive-full` | `5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47` | 2149 | REVIEW_CLOSED / DELETE_ELIGIBLE |
-| `codex/mawdda-deep-audit-profile-store` | `4ed7394235ea531e4b4abbb24431731da15eaf47` | 2135 | REVIEW_CLOSED / DELETE_ELIGIBLE |
-| `codex/mawdda-mfa-signin` | `607647ec0325eaf56bd58a4c2283aedaa47e7e68` | 2121 | REVIEW_CLOSED / DELETE_ELIGIBLE |
-| `codex/mawdda-native-platform-scaffold` | `d556a9990ffe4472fe86ab48acc696adc9c109f6` | 2132 | REVIEW_CLOSED / DELETE_ELIGIBLE |
-| `codex/mawdda-phase1-unified-2026-11-19` | `e12897ad7dc5f383501d997117fb1211c67632e7` | 728 | REVIEW_CLOSED / DELETE_ELIGIBLE |
-| `codex/mawdda-pr3-port` | `6e11d5a631d61f9e92b37fd64c827f37ec8e9c11` | 2215 | REVIEW_CLOSED / DELETE_ELIGIBLE |
-| `codex/mawdda-premium-features` | `f3884061a5d7be3836adc6d6b94de10e534625ab` | 2191 | REVIEW_CLOSED / DELETE_ELIGIBLE |
-| `codex/mawdda-safety-ui` | `1e4c6aa97a679d0eaa88708571341e79e9e06c68` | 2213 | REVIEW_CLOSED / DELETE_ELIGIBLE |
+| `codex/X-MOOD PLATFORM-audit-archive-full` | `5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47` | 2149 | REVIEW_CLOSED / DELETE_ELIGIBLE |
+| `codex/X-MOOD PLATFORM-deep-audit-profile-store` | `4ed7394235ea531e4b4abbb24431731da15eaf47` | 2135 | REVIEW_CLOSED / DELETE_ELIGIBLE |
+| `codex/X-MOOD PLATFORM-mfa-signin` | `607647ec0325eaf56bd58a4c2283aedaa47e7e68` | 2121 | REVIEW_CLOSED / DELETE_ELIGIBLE |
+| `codex/X-MOOD PLATFORM-native-platform-scaffold` | `d556a9990ffe4472fe86ab48acc696adc9c109f6` | 2132 | REVIEW_CLOSED / DELETE_ELIGIBLE |
+| `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19` | `e12897ad7dc5f383501d997117fb1211c67632e7` | 728 | REVIEW_CLOSED / DELETE_ELIGIBLE |
+| `codex/X-MOOD PLATFORM-pr3-port` | `6e11d5a631d61f9e92b37fd64c827f37ec8e9c11` | 2215 | REVIEW_CLOSED / DELETE_ELIGIBLE |
+| `codex/X-MOOD PLATFORM-premium-features` | `f3884061a5d7be3836adc6d6b94de10e534625ab` | 2191 | REVIEW_CLOSED / DELETE_ELIGIBLE |
+| `codex/X-MOOD PLATFORM-safety-ui` | `1e4c6aa97a679d0eaa88708571341e79e9e06c68` | 2213 | REVIEW_CLOSED / DELETE_ELIGIBLE |
 | `codex/phase1-advertising-callable-auth-2026-11-20` | `d857497c50eca8d7dcf105e938c8060402ae85e3` | 811 | REVIEW_CLOSED / DELETE_ELIGIBLE |
 | `codex/phase1-integration-batch-01-inventory-2026-11-19` | `2fff6276055de44bc488cc123cec16491421a8e6` | 897 | REVIEW_CLOSED / DELETE_ELIGIBLE |
 | `codex/production-readiness-tests` | `424599a34acc9ec33b4e759ba166dc6d0a9df04d` | 3677 | REVIEW_CLOSED / DELETE_ELIGIBLE |
-| `codex/mawdda-unified-final-v2` | `e249c664f9a48dd8a198e274b38033a7cbba0a3d` | 2220 | REVIEW_CLOSED / DELETE_ELIGIBLE |
-| `codex/mawdda-unified-final-v3` | `ab5e37e6d7f437a491e85883b91e8bcde76d438e` | 2180 | REVIEW_CLOSED / DELETE_ELIGIBLE |
+| `codex/X-MOOD PLATFORM-unified-final-v2` | `e249c664f9a48dd8a198e274b38033a7cbba0a3d` | 2220 | REVIEW_CLOSED / DELETE_ELIGIBLE |
+| `codex/X-MOOD PLATFORM-unified-final-v3` | `ab5e37e6d7f437a491e85883b91e8bcde76d438e` | 2180 | REVIEW_CLOSED / DELETE_ELIGIBLE |
 
 ### Gate rationale
 
@@ -720,7 +720,7 @@ Focused source-to-Recovery content checks confirmed:
 - The source `functions/src/economy-pricing.ts` contains a broader currency set than the owner-approved Recovery currency allowlist and must not replace it. Recovery's owner-approved currency set remains authoritative; no price or currency expansion is inferred.
 - `infra/audit-archive/main.tf` is an exact blob match in Recovery. The source README is older and incomplete relative to Recovery's multi-collection archive description. The source variable default/validation is lower than Recovery's current value; retain Recovery. No Terraform apply, bucket creation, retention lock, or paid-resource operation was performed.
 
-### Exact forensic evidence transfer from `codex/mawda-full-platform-implementation`
+### Exact forensic evidence transfer from `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 The source branch's fresh compare against Recovery head `5e8d0958fc8fc6caaa5f99bcceae8d9df6083c66` reports exactly two source-unique changed paths and two commits ahead:
 1. `docs/audit/forensic/MAWDA_COMPLETE_FORENSIC_2026-11-22_20261123-001313.md`
@@ -734,16 +734,16 @@ A pattern scan of both complete source documents found no GitHub token, Firebase
 
 The branch's live head was re-read as `93d19a2cc35dafc5df3c1253d4cbef8cf8e11466`. Its compare reports `ahead_by=2` and exactly the two paths above. No open PR was returned for this branch. The common source-only files recorded in section 8 remain governed by their existing exclusions and are retained by the frozen X archive ancestry pending archive closure.
 
-**Disposition:** `codex/mawda-full-platform-implementation` is marked `REVIEW_CLOSED / DELETE_ELIGIBLE` for the branch-ref cleanup gate only. No deletion has been performed. The branch must still be re-read for exact SHA immediately before any delete operation, and the delete operation must verify the expected SHA and report its result.
+**Disposition:** `codex/X-MOOD PLATFORM-full-platform-implementation` is marked `REVIEW_CLOSED / DELETE_ELIGIBLE` for the branch-ref cleanup gate only. No deletion has been performed. The branch must still be re-read for exact SHA immediately before any delete operation, and the delete operation must verify the expected SHA and report its result.
 
 ### Test-account fixture review
 
-The source `codex/mawdda-test-account-system` seeder `functions/scripts/seed-test-accounts.cjs` is an exact blob match in Recovery (`39d5184a219bdd427f5982cef1a54407beb40d8a`). The source test-center workflow targets the former development branch and is superseded by Recovery's workflow, which targets Recovery and uses explicit timeouts and artifact naming. The source guest persona fixture grants public member discovery, public shop catalog and public ads capabilities that are absent from the Recovery fixture; do not restore those broader guest capabilities without a separately approved guest-access contract. Recovery's fixture and feature matrix are larger and include additional server-session and denied-capability cases. No test seeding was executed.
+The source `codex/X-MOOD PLATFORM-test-account-system` seeder `functions/scripts/seed-test-accounts.cjs` is an exact blob match in Recovery (`39d5184a219bdd427f5982cef1a54407beb40d8a`). The source test-center workflow targets the former development branch and is superseded by Recovery's workflow, which targets Recovery and uses explicit timeouts and artifact naming. The source guest persona fixture grants public member discovery, public shop catalog and public ads capabilities that are absent from the Recovery fixture; do not restore those broader guest capabilities without a separately approved guest-access contract. Recovery's fixture and feature matrix are larger and include additional server-session and denied-capability cases. No test seeding was executed.
 
 ### Current gate state and next work
 
 - First deletion batch: 17 refs deleted and independently verified absent.
-- Additional branch marked deletion-eligible in this pass: 1 (`codex/mawda-full-platform-implementation`), pending a fresh expected-SHA check at execution.
+- Additional branch marked deletion-eligible in this pass: 1 (`codex/X-MOOD PLATFORM-full-platform-implementation`), pending a fresh expected-SHA check at execution.
 - All other remaining source branch gates stay OPEN. A named feature disposition or an ancestor/compare result is not a substitute for reviewing all changed files, tests, workflows, configuration, and source-only content.
 - No feature code was ported in this pass because the inspected candidates were already present in Recovery, superseded by stricter Recovery behavior, or incompatible with owner-approved policy.
 - No tests were run by these read-only inspections or document copies. Existing CI results remain tied only to their recorded exact commit SHAs.
@@ -758,7 +758,7 @@ The following four branches have only one source-specific compare-path each; the
 |---|---|---|---|---|
 | `codex/phase1-specialist-callable-auth-2026-11-20` | `c1edba1432b5ef783c7eb5fb4493128c7a595cb1` | `docs/PHASE1_SPECIALIZED_CALLABLE_AUTH_AUDIT_2026-11-20.md` | Source and Recovery blob SHA both `2c7187d39d7b11a8e7620759700a6c98b434888e` | REVIEW_CLOSED / DELETE_ELIGIBLE |
 | `codex/phase1-branch-governance-audit-2026-11-20` | `a48e93aa04d024f27c8877df42555050b95f9f71` | `docs/phase1/GITHUB_BRANCH_GOVERNANCE_AUDIT_2026-11-20.md` | Source and Recovery blob SHA both `4e32d4588de228c4c46529f3f5b018ccad9177df` | REVIEW_CLOSED / DELETE_ELIGIBLE |
-| `codex/mawdda-phase1-phase2-hardening` | `cacdc51f22f7146145a81c5e4d0729aee5f5063d` | `docs/PHASE1_PHASE2_CLOSURE_MATRIX.md` | Source and Recovery blob SHA both `f339685dddf79cd5ba52b8edb95cb331b2648580` | REVIEW_CLOSED / DELETE_ELIGIBLE |
+| `codex/X-MOOD PLATFORM-phase1-phase2-hardening` | `cacdc51f22f7146145a81c5e4d0729aee5f5063d` | `docs/PHASE1_PHASE2_CLOSURE_MATRIX.md` | Source and Recovery blob SHA both `f339685dddf79cd5ba52b8edb95cb331b2648580` | REVIEW_CLOSED / DELETE_ELIGIBLE |
 | `codex/phase1-specialized-callable-auth-inventory-2026-11-20` | `315c8d53dc4b7e6df0af1803191df7bf5786adcc` | `docs/phase1/SPECIALIZED_CALLABLE_AUTHORIZATION_INVENTORY_2026-11-20.md` | Recovery blob SHA `46d97b157d8d37d6da1f0a1a5c01697a7fd7bb08` is longer; every nonblank source line is present in Recovery, with additional current inventory detail | REVIEW_CLOSED / DELETE_ELIGIBLE |
 
 These four branch dispositions are based on exact content preservation and the complete compare-path list for each branch, not on ancestry alone. Their common source-only files, where present, remain governed by section 8 and are preserved through the retained X archive ancestry. No code, workflow, or policy was imported from these branches. No branch deletion was performed.
@@ -782,7 +782,7 @@ A further 11 branches have now passed their individual source-to-Recovery dispos
 | `codex/phase1-store-gift-concurrency-2026-11-20` | `2f175165ed17a1a02b47439bacfbb187b1e00d6e` | All source integration-test lines are present in Recovery's larger suite. Recovery `functions/package.json` `test:all` includes `test:store-gifting-integration`; its Recovery workflow is authoritative rather than the source workflow's former development triggers. | REVIEW_CLOSED / DELETE_ELIGIBLE |
 | `codex/phase1-store-gift-permanent-entitlement-2026-11-20` | `b4546e69543b70a08b4e50c678316ac848c70c06` | Source integration-test blob exactly matches Recovery (`d144907961664cccc371501de73f82a6babecf73`); no port needed. | REVIEW_CLOSED / DELETE_ELIGIBLE |
 | `codex/phase1-store-gifting-catalog-version-regressions-2026-11-20` | `3c8ab48d320e3a4b827d4c3eca558691d6c01c75` | Every nonblank source integration-test line is present in Recovery's larger suite, including stale/missing catalog-version regressions. | REVIEW_CLOSED / DELETE_ELIGIBLE |
-| `codex/mawdda-role-callable-deny-regressions-2026-11-20` | `ce899717f77ad3c76d676903aa0c026ba7596490` | Specialized-role capacity integration test is an exact blob match in source and Recovery (`e6756a8be26f5ec4e84a1e740c222726d4b3b735`). | REVIEW_CLOSED / DELETE_ELIGIBLE |
+| `codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20` | `ce899717f77ad3c76d676903aa0c026ba7596490` | Specialized-role capacity integration test is an exact blob match in source and Recovery (`e6756a8be26f5ec4e84a1e740c222726d4b3b735`). | REVIEW_CLOSED / DELETE_ELIGIBLE |
 
 No code was copied from these branches because the eligible test assertions are already present and the source implementation variants are older or conflict with the approved initiator-remainder rule. The common source-only files remain governed by section 8 and are preserved through the frozen X archive ancestry. No tests were run during this read-only reconciliation pass.
 
@@ -801,7 +801,7 @@ No code was copied from these branches because the eligible test assertions are 
 - Script allowlist: exactly 16 reviewed refs and their exact expected SHAs.
 - Preflight verifies the live `main` SHA, Recovery ancestry, exact X archive SHA `e2883ca4d73285ccc7428a57e4624f923c637865`, that all 16 source tips remain X archive parents, and all six destination evidence blob SHAs.
 - It verifies all 17 live branch heads before deleting the first ref, then uses per-ref force-with-lease and independently checks each ref is absent.
-- It writes a detailed report and publishes it to Recovery through a temporary Git worktree, including when preflight aborts. If GitHub upload fails, it preserves a local report at `$HOME/mawda-batch-02-report-2026-11-23.md`.
+- It writes a detailed report and publishes it to Recovery through a temporary Git worktree, including when preflight aborts. If GitHub upload fails, it preserves a local report at `$HOME/X-MOOD PLATFORM-batch-02-report-2026-11-23.md`.
 - The script has not been executed. No branch in batch 02 has been deleted.
 
 
@@ -809,7 +809,7 @@ No code was copied from these branches because the eligible test assertions are 
 
 ### Source-branch finding
 
-The source UI in `codex/mawdda-unified-test-2026-11-18` displayed UTC month, finalized upload count, and monthly uploaded bytes. The initial inspection of `functions/src/index.ts` alone did not reveal the meter writer. A subsequent targeted inspection of Recovery `functions/src/media.ts` found the producer at the upload-finalization path: it increments `monthlyUploadBytes` and `finalizedUploadCount` in the same Firestore transaction as the `upload_authorized -> pending_security_scan` transition, guarded by the current asset state. The transaction records no member UID in the aggregate meter. This supports exactly-once counting of validated finalized source objects and makes the two displayed metrics factual when the meter document exists. The UTC month is computed server-side.
+The source UI in `codex/X-MOOD PLATFORM-unified-test-2026-11-18` displayed UTC month, finalized upload count, and monthly uploaded bytes. The initial inspection of `functions/src/index.ts` alone did not reveal the meter writer. A subsequent targeted inspection of Recovery `functions/src/media.ts` found the producer at the upload-finalization path: it increments `monthlyUploadBytes` and `finalizedUploadCount` in the same Firestore transaction as the `upload_authorized -> pending_security_scan` transition, guarded by the current asset state. The transaction records no member UID in the aggregate meter. This supports exactly-once counting of validated finalized source objects and makes the two displayed metrics factual when the meter document exists. The UTC month is computed server-side.
 
 The actual defect was that the Recovery getter converted a missing meter document into numeric zero. Absence of a meter is not evidence of zero usage. The UI formatter already renders null values as “غير متاح — لم يُوصل القياس بعد”. The source UI's two real metrics and UTC month were therefore ported into Recovery with an explicit warning that these are upload-finalization measurements only—not network traffic, retained storage, or cost—and that all other measurements and billing remain disconnected.
 
@@ -842,7 +842,7 @@ The final module, test and callable blobs were re-read from Recovery after these
 
 ### Additional historical governance-audit branch closed
 
-- Branch: `codex/mawdda-deep-governance-audit-2026-11-19`
+- Branch: `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`
 - Exact live tip: `ae21101e7e76001b64b43b6bf515c85ea028f34e`
 - Compare against Recovery reports one source-specific changed path: `docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md`.
 - Recovery already contains the complete historical audit with an owner-decision addendum. Of 306 nonblank source lines, only two are not retained verbatim: the original status banner (replaced with a historical/open-gates banner) and the superseded 90-day retention conflict (replaced with the explicit RET-005 resolution). All other source lines are present in the Recovery document.
@@ -868,10 +868,10 @@ The earlier REVIEW_CLOSED / DELETE_ELIGIBLE labels for the 17 proposed batch-02 
 
 | Branch | Source tree blobs | Source-only paths | Same-path blob differences | Recovery-only paths |
 |---|---:|---:|---:|---:|
-| `codex/mawda-full-platform-implementation` | 1,613 | 0 | 44 | 1,213 |
+| `codex/X-MOOD PLATFORM-full-platform-implementation` | 1,613 | 0 | 44 | 1,213 |
 | `codex/phase1-specialist-callable-auth-2026-11-20` | 421 | 4 | 100+ | 2,409 |
 | `codex/phase1-branch-governance-audit-2026-11-20` | 420 | 4 | 100+ | 2,410 |
-| `codex/mawdda-phase1-phase2-hardening` | 195 | 0 | 80+ | 2,631 |
+| `codex/X-MOOD PLATFORM-phase1-phase2-hardening` | 195 | 0 | 80+ | 2,631 |
 | `codex/phase1-specialized-callable-auth-inventory-2026-11-20` | 419 | 4 | 100+ | 2,411 |
 
 The four source-only paths are the already recorded common files from section 8 and remain excluded/preserved by the frozen X archive ancestry. The many same-path differences are the critical unresolved area: some are older snapshots, some are later Recovery behavior, and each needs a semantic disposition before its source ref can be closed. A file's presence in Recovery or a source-line inclusion check for one selected file does not close the remaining file-level differences.
@@ -880,10 +880,10 @@ The four source-only paths are the already recorded common files from section 8 
 
 All 17 refs below remain present on GitHub and are reopened:
 
-1. `codex/mawda-full-platform-implementation`
+1. `codex/X-MOOD PLATFORM-full-platform-implementation`
 2. `codex/phase1-specialist-callable-auth-2026-11-20`
 3. `codex/phase1-branch-governance-audit-2026-11-20`
-4. `codex/mawdda-phase1-phase2-hardening`
+4. `codex/X-MOOD PLATFORM-phase1-phase2-hardening`
 5. `codex/phase1-specialized-callable-auth-inventory-2026-11-20`
 6. `codex/phase1-group-call-remainder-to-initiator-2026-11-20`
 7. `codex/phase1-media-direct-delivery-denials-2026-11-20`
@@ -895,8 +895,8 @@ All 17 refs below remain present on GitHub and are reopened:
 13. `codex/phase1-store-gift-concurrency-2026-11-20`
 14. `codex/phase1-store-gift-permanent-entitlement-2026-11-20`
 15. `codex/phase1-store-gifting-catalog-version-regressions-2026-11-20`
-16. `codex/mawdda-role-callable-deny-regressions-2026-11-20`
-17. `codex/mawdda-deep-governance-audit-2026-11-19`
+16. `codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20`
+17. `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`
 
 ### Script safety state
 
@@ -925,8 +925,8 @@ The following additional 12 source trees were compared against the same complete
 | `codex/phase1-store-gift-concurrency-2026-11-20` | 416 | 4 | 94 | 2,410 |
 | `codex/phase1-store-gift-permanent-entitlement-2026-11-20` | 420 | 4 | 96 | 2,406 |
 | `codex/phase1-store-gifting-catalog-version-regressions-2026-11-20` | 420 | 4 | 97 | 2,406 |
-| `codex/mawdda-role-callable-deny-regressions-2026-11-20` | 422 | 4 | 93 | 2,404 |
-| `codex/mawdda-deep-governance-audit-2026-11-19` | 394 | 4 | 100 | 2,432 |
+| `codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20` | 422 | 4 | 93 | 2,404 |
+| `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | 394 | 4 | 100 | 2,432 |
 
 The five previously listed trees were also rechecked against this same Recovery tree: full-platform implementation 1,613 blobs / 0 source-only / 45 differing; specialist-callable-auth 421 / 4 / 93; branch-governance-audit 420 / 4 / 97; phase1-phase2-hardening 195 / 0 / 95; specialized-callable-auth-inventory 419 / 4 / 97.
 
@@ -939,10 +939,10 @@ The safety correction above remains in force for the other 12 batch-02 candidate
 
 | Branch | Live tip SHA | Ahead commits | Complete branch-specific changed paths | Preserved content |
 |---|---|---:|---|---|
-| `codex/mawda-full-platform-implementation` | `93d19a2cc35dafc5df3c1253d4cbef8cf8e11466` | 2 | Two forensic audit reports | Both reports copied byte-for-byte to Recovery; destination blobs match source blobs |
+| `codex/X-MOOD PLATFORM-full-platform-implementation` | `93d19a2cc35dafc5df3c1253d4cbef8cf8e11466` | 2 | Two forensic audit reports | Both reports copied byte-for-byte to Recovery; destination blobs match source blobs |
 | `codex/phase1-specialist-callable-auth-2026-11-20` | `c1edba1432b5ef783c7eb5fb4493128c7a595cb1` | 1 | `docs/PHASE1_SPECIALIZED_CALLABLE_AUTH_AUDIT_2026-11-20.md` | Exact source/Recovery blob match `2c7187d39d7b11a8e7620759700a6c98b434888e` |
 | `codex/phase1-branch-governance-audit-2026-11-20` | `a48e93aa04d024f27c8877df42555050b95f9f71` | 1 | `docs/phase1/GITHUB_BRANCH_GOVERNANCE_AUDIT_2026-11-20.md` | Exact source/Recovery blob match `4e32d4588de228c4c46529f3f5b018ccad9177df` |
-| `codex/mawdda-phase1-phase2-hardening` | `cacdc51f22f7146145a81c5e4d0729aee5f5063d` | 1 | `docs/PHASE1_PHASE2_CLOSURE_MATRIX.md` | Exact source/Recovery blob match `f339685dddf79cd5ba52b8edb95cb331b2648580` |
+| `codex/X-MOOD PLATFORM-phase1-phase2-hardening` | `cacdc51f22f7146145a81c5e4d0729aee5f5063d` | 1 | `docs/PHASE1_PHASE2_CLOSURE_MATRIX.md` | Exact source/Recovery blob match `f339685dddf79cd5ba52b8edb95cb331b2648580` |
 | `codex/phase1-specialized-callable-auth-inventory-2026-11-20` | `315c8d53dc4b7e6df0af1803191df7bf5786adcc` | 1 | `docs/phase1/SPECIALIZED_CALLABLE_AUTHORIZATION_INVENTORY_2026-11-20.md` | Recovery blob `46d97b157d8d37d6da1f0a1a5c01697a7fd7bb08` is longer; every nonblank source line is present in Recovery |
 
 For these five refs, the direct-tree comparison showed many same-path blob differences because the source branches retain older common-snapshot versions of files subsequently advanced on Recovery. The branch-specific compare confirms that those old versions were not introduced by unique commits on these five tips; the feature-level disposition of the newer Recovery versions is recorded in sections 18–26. The four recurring source-only files, where present, remain excluded and are preserved by the frozen X archive ancestry. The archive commit `e2883ca4d73285ccc7428a57e4624f923c637865` has 80 parents and directly includes all five exact source tip SHAs above.
@@ -978,11 +978,11 @@ The following eleven branches have now had their complete branch-specific compar
 | `codex/phase1-store-gift-concurrency-2026-11-20` | `2f175165ed17a1a02b47439bacfbb187b1e00d6e` | 2 | `functions/test/integration/store-gifting.integration.test.js`, `.github/workflows/validate.yml` | All source integration assertions are in Recovery; Recovery `test:all` runs store-gifting integration and the Recovery domain-regression workflow executes `test:all`. Source workflow's additional biometric/email/store test steps are already represented by Recovery's scripts/workflow. |
 | `codex/phase1-store-gift-permanent-entitlement-2026-11-20` | `b4546e69543b70a08b4e50c678316ac848c70c06` | 1 | `functions/test/integration/store-gifting.integration.test.js` | Exact source/Recovery test blob match `d144907961664cccc371501de73f82a6babecf73`. |
 | `codex/phase1-store-gifting-catalog-version-regressions-2026-11-20` | `3c8ab48d320e3a4b827d4c3eca558691d6c01c75` | 1 | `functions/test/integration/store-gifting.integration.test.js` | All source stale/missing catalog-version assertions are present in Recovery's larger integration suite. |
-| `codex/mawdda-role-callable-deny-regressions-2026-11-20` | `ce899717f77ad3c76d676903aa0c026ba7596490` | 1 | `functions/test/integration/specialized-role-capacity.integration.test.js` | Exact source/Recovery test blob match `e6756a8be26f5ec4e84a1e740c222726d4b3b735`. |
+| `codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20` | `ce899717f77ad3c76d676903aa0c026ba7596490` | 1 | `functions/test/integration/specialized-role-capacity.integration.test.js` | Exact source/Recovery test blob match `e6756a8be26f5ec4e84a1e740c222726d4b3b735`. |
 
 These eleven branch-specific commit deltas are now fully dispositioned. The many same-path differences in their complete source trees are older common-snapshot versions; the newer Recovery implementations are the intended canonical versions, and the branch-specific tests above are already present. Their four shared source-only files remain excluded and preserved by the frozen X archive.
 
-**Updated state:** 16 refs are REVIEW_CLOSED / DELETE_ELIGIBLE (the five document-only branches in 31.1 plus these eleven). The only one of the 17 suspended candidates still OPEN is `codex/mawdda-deep-governance-audit-2026-11-19`, whose broader advertising/governance code and documents still need full feature-level reconciliation. The 16-ref batch-02A script is being expanded to these 16 exact refs. No deletion has been performed.
+**Updated state:** 16 refs are REVIEW_CLOSED / DELETE_ELIGIBLE (the five document-only branches in 31.1 plus these eleven). The only one of the 17 suspended candidates still OPEN is `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`, whose broader advertising/governance code and documents still need full feature-level reconciliation. The 16-ref batch-02A script is being expanded to these 16 exact refs. No deletion has been performed.
 
 
 ### Batch 02A script final allowlist update
@@ -991,14 +991,14 @@ The earlier five-ref version of `delete-reviewed-batch-02a-docs-only.sh` is supe
 
 - Current script commit: `07af7f3f9edcdea143ffffc93e86d1bd943b1851`.
 - Current allowlist size: 16.
-- The sole excluded candidate from the original 17-ref group is `codex/mawdda-deep-governance-audit-2026-11-19`; it remains OPEN pending review of its advertising/governance changes.
+- The sole excluded candidate from the original 17-ref group is `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`; it remains OPEN pending review of its advertising/governance changes.
 - The original 17-ref batch-02 script remains fail-closed and must not be run.
 - No batch-02A deletion has occurred yet.
 
 
 ### 31.3 Deep governance audit branch closed after unique-delta confirmation
 
-- Branch: `codex/mawdda-deep-governance-audit-2026-11-19`
+- Branch: `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`
 - Exact live tip: `ae21101e7e76001b64b43b6bf515c85ea028f34e`.
 - Fresh compare against Recovery shows 10 commits ahead but only one branch-specific changed path: `docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md`.
 - The Recovery copy preserves all substantive source lines; the two non-verbatim lines are the superseded status banner and the old 90-day retention conflict, both replaced by explicit historical/resolution notes.
@@ -1047,7 +1047,7 @@ Three additional branch gates were closed in section 31.4. The current executabl
 
 ### 31.5 Room audio duration enforcement branch re-closed
 
-- Branch: `codex/mawdda-room-audio-duration-enforcement`
+- Branch: `codex/X-MOOD PLATFORM-room-audio-duration-enforcement`
 - Exact live tip: `dc1c1a43f6c8b4cfb198544ad21975612f89ca83`; compare reports 5 commits ahead.
 - Changed paths reviewed: Functions media/scanner policy, Flutter chat and guest-room audio controls, scanner processors/security/server, and scanner processor/security integration tests.
 - Recovery enforces the approved 60-second audio ceiling for chat, room and biometric purposes, with a 5 MiB audio limit. The source branch's 120-second chat and 25 MiB audio values conflict with the approved platform limits and were not copied.
@@ -1070,7 +1070,7 @@ Three additional branch gates were closed in section 31.4. The current executabl
 
 ### 31.6 Room-events / audit-archive branch re-closed
 
-- Branch: `codex/mawdda-room-events`
+- Branch: `codex/X-MOOD PLATFORM-room-events`
 - Exact live tip: `b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615`; compare reports 5 commits ahead.
 - Changed paths reviewed: `functions/src/audit-archive.ts`, `functions/src/index.ts`, `functions/test/audit-archive.test.js`, and `infra/audit-archive/README.md`.
 - The archive implementation module, archive unit tests, and infrastructure README are exact blob matches in Recovery.
@@ -1090,7 +1090,7 @@ Three additional branch gates were closed in section 31.4. The current executabl
 
 ### 31.7 Member inbox rebased branch re-closed
 
-- Branch: `codex/mawdda-member-inbox-rebased`
+- Branch: `codex/X-MOOD PLATFORM-member-inbox-rebased`
 - Exact live tip: `4933e76a38501ac533c37fbac2fc9c7078f5c597`.
 - Changed paths reviewed: Firestore indexes, direct-message callables and media deletion, direct-message deletion integration test, conversations UI, and main-user navigation.
 - The complete source direct-message deletion integration test is present in Recovery with additional coverage for legal holds, multi-media deletion, media tombstones, and late Storage replay cleanup.
@@ -1110,7 +1110,7 @@ Three additional branch gates were closed in section 31.4. The current executabl
 
 ### 31.8 Original member-inbox branch re-closed
 
-- Branch: `codex/mawdda-member-inbox`
+- Branch: `codex/X-MOOD PLATFORM-member-inbox`
 - Exact live tip: `f55e1d15423abee81dc125315e95a9acea199fdf`; compare reports 5 commits ahead.
 - Its five branch-specific paths are the same member-inbox/direct-message feature family already reconciled in 31.7: Firestore indexes, direct-message deletion integration tests, conversations UI, main-user navigation, and server callables.
 - The source Firestore indexes and all source integration-test lines are present in Recovery; conversations UI is an exact blob match; main-user navigation is superseded by Recovery's more complete push-notification lifecycle and retains the messages/story shortcuts. Recovery callables add stronger media/legal-hold deletion handling and idempotent replay.
@@ -1152,7 +1152,7 @@ No batch-02 ref has been deleted. The earlier phrase “16 refs marked eligible�
 - All 62 live source refs were individually resolved to their exact commit/tree and compared directly with the Recovery tree above using GitHub's Git Trees API.
 - All 62 source recursive-tree responses and the Recovery recursive-tree response were complete and non-truncated.
 - The comparison recorded source-only paths, Recovery-only paths, and same-path blob differences. These are structural counts only; none independently proves feature completeness, semantic equivalence, transfer eligibility, or branch deletion eligibility.
-- The largest inspected source tree was `codex/mawda-full-platform-implementation` (1,613 blobs); its tree still lacks 1,218 Recovery paths and has 45 differing same-path blobs. It is not a substitute platform tree and must not be merged wholesale.
+- The largest inspected source tree was `codex/X-MOOD PLATFORM-full-platform-implementation` (1,613 blobs); its tree still lacks 1,218 Recovery paths and has 45 differing same-path blobs. It is not a substitute platform tree and must not be merged wholesale.
 - The four recurring source-only paths remain subject to the existing decisions in sections 8 and 17–27. In particular, persona-load harness files remain outside this repository's platform body, and featured-ad reward code remains excluded unless it is redesigned against the approved central economy and trusted-visibility contracts.
 - Result: direct tree inventory refreshed for 62/62 remaining source refs. All 62 branch gates remain open unless separately closed by a complete semantic, dependency, security/policy, test, and evidence review.
 
@@ -1221,7 +1221,7 @@ The complete source tree contains only the four recurring source-only paths alre
 
 ## 34. Premium profile effects branch — final feature disposition — 2026-11-23
 
-Source ref: `codex/mawdda-premium-effects`  
+Source ref: `codex/X-MOOD PLATFORM-premium-effects`  
 Exact live tip: `5203d25ab38df8ae2a2bd700537e2f0d14bfbde3`
 
 ### Complete branch-specific delta
@@ -1251,12 +1251,12 @@ The source tree has no unique source-only paths beyond the four recurring paths 
 - This is a non-final source ref, not main, Recovery, or an archive ref.
 - No source code needs copying; the unique premium widget and all accepted behavior are already present in Recovery. The source's direct anonymous-Auth deletion is superseded and rejected in favor of the server-owned cooldown-preserving cleanup.
 
-**Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE.** No code was copied or changed. No tests were run by this review pass. Existing Recovery CI evidence on code head `bcb72a0fcf41f87ff9c74183824624df901fd4da`: Mawdda Test Center run `45201330607` succeeded and Economic phase verification run `45201330657` succeeded. The later Recovery changes through `cc501e3293236424e1483232ed7bcfb42bc50fd0` changed only this governance ledger; the code tree was unchanged. The source branch ref has not been deleted because the connected GitHub tools expose no branch-ref deletion action.
+**Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE.** No code was copied or changed. No tests were run by this review pass. Existing Recovery CI evidence on code head `bcb72a0fcf41f87ff9c74183824624df901fd4da`: X-MOOD PLATFORM Test Center run `45201330607` succeeded and Economic phase verification run `45201330657` succeeded. The later Recovery changes through `cc501e3293236424e1483232ed7bcfb42bc50fd0` changed only this governance ledger; the code tree was unchanged. The source branch ref has not been deleted because the connected GitHub tools expose no branch-ref deletion action.
 
 
 ## 35. Final archive-v2 source snapshot — final tree/commit disposition — 2026-11-23
 
-Source ref: `codex/mawdda-final-archive-v2`  
+Source ref: `codex/X-MOOD PLATFORM-final-archive-v2`  
 Exact live tip: `f79b112c628c8a1709f860a8d25c1f975eddcace`
 
 ### Tree and commit evidence
@@ -1278,7 +1278,7 @@ Exact live tip: `f79b112c628c8a1709f860a8d25c1f975eddcace`
 
 ## 36. Audit archive source branch — final code/test/infrastructure disposition — 2026-11-23
 
-Source ref: `codex/mawdda-audit-archive`  
+Source ref: `codex/X-MOOD PLATFORM-audit-archive`  
 Exact live tip: `6a94a078695bd8d70884a843efb7cf9d3bfc740a`
 
 ### Complete branch-specific delta
@@ -1315,7 +1315,7 @@ Review findings:
 
 ## 37. Store entitlement coverage branch — final UI/test disposition — 2026-11-23
 
-Source ref: `codex/mawdda-store-entitlement-coverage`  
+Source ref: `codex/X-MOOD PLATFORM-store-entitlement-coverage`  
 Exact live tip: `7b53ad8e3418d3e9494517862ade66a010871564`
 
 ### Complete branch-specific delta
@@ -1340,12 +1340,12 @@ Review findings:
 - This is a non-final source ref, not main, Recovery, or an archive ref.
 - Both branch-specific paths and their accepted test/UI behavior are already represented in Recovery; no source code or tests need copying.
 
-**Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE.** No code was copied or changed, and no tests were run by this review pass. Existing Recovery CI evidence on code head `bcb72a0fcf41f87ff9c74183824624df901fd4da` remains: Mawdda Test Center run `45201330607` succeeded and Economic phase verification run `45201330657` succeeded. The source branch ref has not been deleted because the connected GitHub tools expose no branch-ref deletion action.
+**Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE.** No code was copied or changed, and no tests were run by this review pass. Existing Recovery CI evidence on code head `bcb72a0fcf41f87ff9c74183824624df901fd4da` remains: X-MOOD PLATFORM Test Center run `45201330607` succeeded and Economic phase verification run `45201330657` succeeded. The source branch ref has not been deleted because the connected GitHub tools expose no branch-ref deletion action.
 
 
 ## 38. Store-wallet entitlement closure branch — partial UI/test review — 2026-11-23
 
-Source ref: `codex/mawdda-store-wallet-entitlement-closure`  
+Source ref: `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure`  
 Source tip under review: `201f5bfc8d73a982e9edab9be6858b085c2b2eb8`
 
 ### Findings so far
@@ -1358,7 +1358,7 @@ The current Recovery compare identified exactly three changed paths:
 
 1. Recovery's premium-profile integration test retains both source scenarios: real store purchases flowing into profile entitlements and disappearing after expiry; and concurrent retries of the same store purchase debiting the wallet only once. The Recovery test file is larger and includes further assertions.
 2. Recovery's `shop_screen.dart` already validates the returned `purchaseId`, confirms the returned `itemId` matches the requested item, requires a numeric new balance, and only then shows a successful purchase receipt. The source's receipt-confirmation behavior is already present.
-3. The source changes `UserProfileScreen` from a hard-coded “Mawda VIP Member” label to dynamic `userBadges`. Recovery's active `ProfileScreen` already renders server-projected `vipActive`, `activeTitle`, and active entitlement features including badges. The active navigation path in `MainUserScreen` imports and opens `ProfileScreen`, not `UserProfileScreen`.
+3. The source changes `UserProfileScreen` from a hard-coded “X-MOOD PLATFORM VIP Member” label to dynamic `userBadges`. Recovery's active `ProfileScreen` already renders server-projected `vipActive`, `activeTitle`, and active entitlement features including badges. The active navigation path in `MainUserScreen` imports and opens `ProfileScreen`, not `UserProfileScreen`.
 4. The standalone `UserProfileScreen` file still differs between source and Recovery. Its full repository call-site inventory has not yet been completed, so it is not yet safe to classify that file as obsolete or to copy it.
 
 **Feature disposition so far:** purchase receipt validation, store-to-profile entitlement integration, expiry behavior, and concurrent idempotency are already present in Recovery. The remaining standalone user-profile widget delta is unresolved pending a complete call-site check.
@@ -1381,7 +1381,7 @@ This is an execution directive; it does not authorize changes to main, productio
 
 ## 40. Store-wallet entitlement closure — completed remaining call-site check — 2026-11-23
 
-Source ref: `codex/mawdda-store-wallet-entitlement-closure`  
+Source ref: `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure`  
 Reviewed source tip: `201f5bfc8d73a982e9edab9be6858b085c2b2eb8`  
 Recovery head at review: `5fdd50a2a8b01e1de092563ca8227364dd034fd9`
 
@@ -1403,7 +1403,7 @@ Recovery head at review: `5fdd50a2a8b01e1de092563ca8227364dd034fd9`
 
 ## 41. Complete workflow inventory and operational-risk review — 2026-11-23
 
-Review target: Recovery `codex/mawda-recovery-integration-2026-11-21` at pre-review HEAD `22dd89336630b23d0a009d8e157965e3c65b79e8`. All 15 workflow files in `.github/workflows/` were fetched and inspected. No workflow was dispatched, no secrets/variables/environments were read, and no external cloud resource was changed.
+Review target: Recovery `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` at pre-review HEAD `22dd89336630b23d0a009d8e157965e3c65b79e8`. All 15 workflow files in `.github/workflows/` were fetched and inspected. No workflow was dispatched, no secrets/variables/environments were read, and no external cloud resource was changed.
 
 | Workflow | Blob SHA | Finding / disposition |
 |---|---|---|
@@ -1415,9 +1415,9 @@ Review target: Recovery `codex/mawda-recovery-integration-2026-11-21` at pre-rev
 | `economy-regression.yml` | `103b1eb5edd68bdbdc65670e7c61eb28a6a3434a` | Push/PR on Recovery; read-only; backend unit plus wallet/store/gifting/entitlement/room-rental/reward/call/audit/rules emulator coverage. Useful targeted CI; overlaps portions of Validate/Test Center. |
 | `firebase-hosting-merge.yml` | `da2cc96d5a6934e75c4e7a60901c829ef27e3dd1` | Manual only; guarded to `main`, explicit boolean confirmation, and repository owner actor; runs tests then `firebase deploy --only hosting` using Firebase token. Production deployment workflow; DO NOT dispatch. It does not run on Recovery pushes. |
 | `flutter-ci.yml` | `731c813aee196e074df5d8af8f7da0a5bffa810b` | Manual only; Flutter analyze/test/web build, read-only. Functionally overlaps Flutter jobs in Validate and Test Center; candidate for consolidation/removal after full workflow-call/reference review, not deleted in this pass. |
-| `live-nonproduction-validation.yml` | `70f7e1df5ef6f6f10611f8bab2d1cdf450f8334b` | Manual, protected `mawda-nonproduction` environment, OIDC, explicit destructive-fixture confirmation; verifies GCS exact-generation deletion and live scanner E2E. It performs live non-production destructive tests. DO NOT dispatch; not a retention-policy authorization. |
-| `mawdda-domain-regression.yml` | `24dcbb2ba4e0bdfc249aa33a4c9b219516c41e33` | Manual only; backend retention/room/entitlement/call/reward emulator tests and Flutter tests. Explicitly notes overlap with Validate; duplicate coverage candidate, but manual targeted convenience may be intentional. |
-| `mawdda-test-center.yml` | `a4d52bfdd1708aab97f613e0ce2bf3e1447128f8` | Push/manual on Recovery; read-only; Flutter analysis/test/web build and complete emulator suite; uploads synthetic persona fixture. Main broad validation path. |
+| `live-nonproduction-validation.yml` | `70f7e1df5ef6f6f10611f8bab2d1cdf450f8334b` | Manual, protected `X-MOOD PLATFORM-nonproduction` environment, OIDC, explicit destructive-fixture confirmation; verifies GCS exact-generation deletion and live scanner E2E. It performs live non-production destructive tests. DO NOT dispatch; not a retention-policy authorization. |
+| `X-MOOD PLATFORM-domain-regression.yml` | `24dcbb2ba4e0bdfc249aa33a4c9b219516c41e33` | Manual only; backend retention/room/entitlement/call/reward emulator tests and Flutter tests. Explicitly notes overlap with Validate; duplicate coverage candidate, but manual targeted convenience may be intentional. |
+| `X-MOOD PLATFORM-test-center.yml` | `a4d52bfdd1708aab97f613e0ce2bf3e1447128f8` | Push/manual on Recovery; read-only; Flutter analysis/test/web build and complete emulator suite; uploads synthetic persona fixture. Main broad validation path. |
 | `nonproduction-media-verification.yml` | `5f390ae3b2d03fd4d29cdd5a21ef3b3ac1c9d636` | Manual, OIDC; live signed-URL and exact-generation deletion tests against supplied non-production project/bucket. Destructive purge verification is selectable and defaults true. DO NOT dispatch; requires separately authorized non-production fixture and explicit retention-scope confirmation. |
 | `refresh-flutter-lock.yml` | `99911e5e5cf1f500408f2792f60167aa4c836451` | Push/manual on legacy full-platform branch; `contents: write`; resolves and pushes pubspec.lock to that branch, then analyzes/tests/builds web. Mutating automation with stale branch pin; do not dispatch or transplant unchanged. |
 | `resolve-flutter-lock.yml` | `6168a7256c70986fe57a10aea2ad64a10da3b946` | Push/manual on legacy full-platform branch; `contents: write`; retries lockfile commits/pushes to triggering branch. Mutating automation with stale branch pin and overlap with refresh workflow; requires consolidation decision before enabling on Recovery. |
@@ -1426,12 +1426,12 @@ Review target: Recovery `codex/mawda-recovery-integration-2026-11-21` at pre-rev
 ### Cross-workflow conclusions
 
 1. The inventory count is exactly 15 workflow YAML files at this Recovery snapshot. All 15 were fetched by exact path; the blob SHAs above identify the reviewed contents.
-2. The active Recovery validation paths are `validate.yml`, `mawdda-test-center.yml`, `economic-phase-verification.yml`, and `economy-regression.yml`. Some domain suites overlap by design; avoid deleting coverage solely because test names repeat.
-3. Three workflows retain event/checkout pins to `codex/mawda-full-platform-implementation`: biometric smoke, native bootstrap, and Android signed release. Two additional lockfile writers also target that legacy branch. These are not evidence that Recovery receives those checks. Their migration or retirement requires a workflow-specific decision and dependency/branch-protection review.
+2. The active Recovery validation paths are `validate.yml`, `X-MOOD PLATFORM-test-center.yml`, `economic-phase-verification.yml`, and `economy-regression.yml`. Some domain suites overlap by design; avoid deleting coverage solely because test names repeat.
+3. Three workflows retain event/checkout pins to `codex/X-MOOD PLATFORM-full-platform-implementation`: biometric smoke, native bootstrap, and Android signed release. Two additional lockfile writers also target that legacy branch. These are not evidence that Recovery receives those checks. Their migration or retirement requires a workflow-specific decision and dependency/branch-protection review.
 4. Production deploy workflow is explicitly gated but remains capable of deploying Hosting to production; non-production scanner deployment provisions paid cloud resources/IAM and deploys Functions; live non-production validation and media verification perform real GCS deletion fixtures. None was executed.
 5. Two lockfile workflows grant `contents: write` and push commits. Do not enable both on Recovery: duplicate writers can race and mutate the branch. Select one canonical lockfile process only after examining workflow history, dependency lock policy, and repository rules.
 6. `android-signed-release.yml` consumes owner signing secrets and production Firebase configuration. The workflow itself checks the certificate identity, but no secrets were accessed and no signed artifact was built in this review.
-7. No workflow file was changed or removed in this pass. Candidate consolidation/removal list: `flutter-ci.yml` (overlaps active Flutter CI), `mawdda-domain-regression.yml` (overlaps Validate/Test Center), and one of `refresh-flutter-lock.yml` / `resolve-flutter-lock.yml` after selecting a single lockfile writer. These are candidates only, not approved deletions.
+7. No workflow file was changed or removed in this pass. Candidate consolidation/removal list: `flutter-ci.yml` (overlaps active Flutter CI), `X-MOOD PLATFORM-domain-regression.yml` (overlaps Validate/Test Center), and one of `refresh-flutter-lock.yml` / `resolve-flutter-lock.yml` after selecting a single lockfile writer. These are candidates only, not approved deletions.
 8. No branch refs were deleted. This workflow review does not by itself establish any source branch as deletion-eligible. Existing per-branch gates and exact archived-tip checks remain mandatory.
 
 **Disposition:** workflow inventory/review completed for this Recovery snapshot; no code port required from these workflow files in this pass. Operational workflows requiring credentials, deployment, IAM, paid resources, or live destructive fixtures were not run. No CI result is claimed from this static review.
@@ -1446,7 +1446,7 @@ Review base: Recovery `05b7b3635591f484e18a5fde91dfe34ec480ff68`. Exact source r
 - Exact live source tip: `d46cd7095915bf98480ef38574356c62d72e6a95`.
 - Compare: 1 source-ahead commit; exactly one changed path, `.github/workflows/validate.yml`; 883 behind.
 - Source commit diff adds two test invocations: `test:specialized-role-capacity-integration` and `test:store-gifting-integration`.
-- Current Recovery `validate.yml` already runs both suites in its comprehensive emulator-integration job. The separate `mawdda-test-center.yml` and `economy-regression.yml` also contain relevant broader coverage.
+- Current Recovery `validate.yml` already runs both suites in its comprehensive emulator-integration job. The separate `X-MOOD PLATFORM-test-center.yml` and `economy-regression.yml` also contain relevant broader coverage.
 - No missing workflow assertion or implementation was identified; no old workflow was copied over Recovery.
 - Exact source tip is a direct parent of frozen archive commit `e2883ca4d73285ccc7428a57e4624f923c637865` (80-parent manifest).
 - **Disposition: REVIEW_CLOSED / DELETE_QUEUE.** No tests run in this static review. No branch ref deleted; connected GitHub action set still exposes no branch-ref deletion action.
@@ -1620,7 +1620,7 @@ Source: `codex/governance-biometric-integration-2026-11-19`, tip `619eab643e2d58
 
 ## 47. Retention approval / CI repair branch — initial focused reconciliation — 2026-11-23
 
-Source: `codex/mawdda-retention-approval-ci-repair-2026-11-19`, tip `179ba95fa582082c7ed32c3f3016b899b414b0ca`. Compare against Recovery at `05df918151960a807a749b80774983fc35b774f3`: 17 source-ahead commits, 1,062 behind, 10 changed paths.
+Source: `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19`, tip `179ba95fa582082c7ed32c3f3016b899b414b0ca`. Compare against Recovery at `05df918151960a807a749b80774983fc35b774f3`: 17 source-ahead commits, 1,062 behind, 10 changed paths.
 
 ### Findings from changed paths fetched in this pass
 

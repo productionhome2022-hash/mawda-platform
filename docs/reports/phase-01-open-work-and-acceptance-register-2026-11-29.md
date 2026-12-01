@@ -1,4 +1,4 @@
-# Mawda Platform 2026 — Open Work & Acceptance Register
+# X-MOOD PLATFORM 2026 — Open Work & Acceptance Register
 
 - **Baseline SHA:** abc32f77
 - **Audit Timestamp (UTC):** 2026-11-29T15:33:14Z

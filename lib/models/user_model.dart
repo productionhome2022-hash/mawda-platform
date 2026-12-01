@@ -1,5 +1,5 @@
 // File: lib/models/user_model.dart
-// Production Home 2022 - Mawda Platform User Model
+// Production Home 2022 - X-MOOD PLATFORM User Model
 class UserModel {
   final String uid;
   final String email;
@@ -17,7 +17,7 @@ class UserModel {
     return UserModel(
       uid: documentId,
       email: map['email'] ?? '',
-      displayName: map['displayName'] ?? 'مستخدم مودة',
+      displayName: map['displayName'] ?? 'مستخدم X-MOOD PLATFORM',
       coins: map['coins'] ?? map['coinsBalance'] ?? 0,
     );
   }

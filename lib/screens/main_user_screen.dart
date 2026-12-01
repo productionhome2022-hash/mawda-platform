@@ -52,7 +52,7 @@ class _MainUserScreenState extends State<MainUserScreen> {
           _openIncomingCallTarget(message.data);
           return;
         }
-        final title = message.notification?.title ?? 'إشعار جديد من مودة';
+        final title = message.notification?.title ?? 'إشعار جديد من X-MOOD PLATFORM';
         final body = message.notification?.body ?? 'لديك تحديث جديد.';
         ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('$title — $body')));
       },
@@ -134,7 +134,7 @@ class _MainUserScreenState extends State<MainUserScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('مودة | Mawdda Platform 2026'),
+        title: const Text('X-MOOD PLATFORM | X-MOOD PLATFORM 2026'),
         actions: [
           IconButton(
             tooltip: 'الإشعارات',
@@ -340,7 +340,7 @@ class _MemberProfileFormState extends State<_MemberProfileForm> {
               children: [
                 const Icon(Icons.favorite, size: 58, color: Color(0xFFE8A0B5)),
                 const SizedBox(height: 12),
-                const Text('أهلاً بك في مودة', textAlign: TextAlign.center,
+                const Text('أهلاً بك في X-MOOD PLATFORM', textAlign: TextAlign.center,
                   style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold)),
                 const SizedBox(height: 8),
                 const Text('أكمل بيانات عضويتك للانتقال إلى المنصة. اسم المستخدم فريد ولا يمكن مشاركته مع عضو آخر.',
@@ -492,7 +492,7 @@ class _CompletedProfilePanel extends StatelessWidget {
             children: [
               const Icon(Icons.favorite, size: 72, color: Color(0xFFE8A0B5)),
               const SizedBox(height: 16),
-              const Text('اكتملت عضويتك في مودة',
+              const Text('اكتملت عضويتك في X-MOOD PLATFORM',
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
               const SizedBox(height: 12),

@@ -1,6 +1,6 @@
-Branch: codex/mawdda-member-inbox
+Branch: codex/X-MOOD PLATFORM-member-inbox
 Branch SHA: f55e1d15423abee81dc125315e95a9acea199fdf
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -28,7 +28,7 @@ M	lib/screens/main_user_screen.dart
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-f55e1d15 (origin/codex/mawdda-member-inbox) feat: expose member inbox and stories from the home dashboard
+f55e1d15 (origin/codex/X-MOOD PLATFORM-member-inbox) feat: expose member inbox and stories from the home dashboard
 841ac54d feat: add member conversations inbox screen
 3bb36a64 test: cover member inbox unread state and block privacy
 2f3a88ce db: add index for member direct-message inbox

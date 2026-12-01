@@ -1,8 +1,8 @@
 # Commit and Evidence Index
 
 - **Bundle ID:** `mawda_audit_20261127T202803Z`
-- **Simulation Lab (`mawdda-5000-simulation-lab`):** Start `d256671abe6275ca0c4dda3bf8e791597c261328` -> Pre-Audit HEAD `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`
-- **Main Platform (`mawda-platform`):** Start `fefd4cd6264f447ab1affa45a46b617f2ef9077b` -> Pre-Audit HEAD `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`
+- **Simulation Lab (`X-MOOD PLATFORM-5000-simulation-lab`):** Start `d256671abe6275ca0c4dda3bf8e791597c261328` -> Pre-Audit HEAD `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`
+- **Main Platform (`x-mood-platform`):** Start `fefd4cd6264f447ab1affa45a46b617f2ef9077b` -> Pre-Audit HEAD `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`
 - **Successful Run:** Run `#46055971553` (`CONCLUSION=success`)
 
 ## Local Evidence Summary
@@ -66,13 +66,13 @@
 /data/data/com.termux/files/home/exec_step9.sh
 /data/data/com.termux/files/home/mawda_ci_20261127T163816Z/o/report.md
 /data/data/com.termux/files/home/mawda_d_20261127T162859Z/o/report.md
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/mawda-5000-run-46055971553-detailed-report.md
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/mawda-5000-run-46055971553-detailed-report.md
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46048630996_full.log
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46050254882_full.log
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46053231523_full.log
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46055971553_full.log
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/mawda-5000-run-46055971553-detailed-report.md
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 
 === Lab Workflows ===
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/android-signed-release.yml
@@ -82,9 +82,9 @@
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economic-phase-verification.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economy-regression.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/flutter-ci.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/mawda-5000-emulator-integration.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/mawdda-domain-regression.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/mawdda-test-center.yml
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-test-center.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/nonproduction-media-verification.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/refresh-flutter-lock.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/resolve-flutter-lock.yml
@@ -102,8 +102,8 @@
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/firebase-hosting-merge.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/flutter-ci.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/live-nonproduction-validation.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/mawdda-domain-regression.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/mawdda-test-center.yml
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-test-center.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/nonproduction-media-verification.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/refresh-flutter-lock.yml
 /data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/resolve-flutter-lock.yml
@@ -112,5 +112,5 @@
 
 ## GitHub Actions Runs Snapshot
 ```text
-[{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886137,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T19:55:12Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886289,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T20:01:37Z","workflowName":"Mawdda Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:14Z","databaseId":46055971553,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:47:35Z","workflowName":"Mawdda 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968725,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:35:12Z","workflowName":"Validate Mawda"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968826,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:25:50Z","workflowName":"Mawdda Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968624,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:20:30Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968513,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:21:09Z","workflowName":"Economic phase verification"},{"conclusion":"failure","createdAt":"2026-11-27T18:57:32Z","databaseId":46053231523,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:14:50Z","workflowName":"Mawdda 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230508,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:57:50Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230153,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:58:47Z","workflowName":"Economic phase verification"}]
+[{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886137,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T19:55:12Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886289,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T20:01:37Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:14Z","databaseId":46055971553,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:47:35Z","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968725,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:35:12Z","workflowName":"Validate X-MOOD PLATFORM"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968826,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:25:50Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968624,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:20:30Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968513,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:21:09Z","workflowName":"Economic phase verification"},{"conclusion":"failure","createdAt":"2026-11-27T18:57:32Z","databaseId":46053231523,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:14:50Z","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230508,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:57:50Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230153,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:58:47Z","workflowName":"Economic phase verification"}]
 ```

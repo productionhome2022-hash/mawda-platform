@@ -19,4 +19,4 @@
 - [CURRENT_STATUS_AND_ACCEPTANCE.md](./CURRENT_STATUS_AND_ACCEPTANCE.md)
 
 ## Functional Purpose & Scope
-Documented under Phase 01 (`MAWDA-HQ-PHASE-01-2026-11-29`) based on repository inspection of `productionhome2022-hash/mawda-platform` on branch `codex/mawda-full-platform-implementation`.
+Documented under Phase 01 (`X-MOOD PLATFORM-HQ-PHASE-01-2026-11-29`) based on repository inspection of `productionhome2022-hash/x-mood-platform` on branch `codex/X-MOOD PLATFORM-full-platform-implementation`.

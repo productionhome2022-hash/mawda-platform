@@ -1,6 +1,6 @@
-Branch: codex/mawdda-store-wallet-entitlement-closure
+Branch: codex/X-MOOD PLATFORM-store-wallet-entitlement-closure
 Branch SHA: 201f5bfc8d73a982e9edab9be6858b085c2b2eb8
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -24,7 +24,7 @@ M	lib/screens/user_profile_screen.dart
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-201f5bfc (origin/codex/mawdda-store-wallet-entitlement-closure) test: fix premium entitlement category assertion
+201f5bfc (origin/codex/X-MOOD PLATFORM-store-wallet-entitlement-closure) test: fix premium entitlement category assertion
 7118cdb8 fix: remove hardcoded VIP status from legacy profile
 f1d3f892 fix: show verified store purchase receipt
 c9bb1998 test: verify store purchase profile fulfillment and concurrency

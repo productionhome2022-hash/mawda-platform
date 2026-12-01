@@ -1,4 +1,4 @@
-BRANCH: codex/mawdda-unified-release
+BRANCH: codex/X-MOOD PLATFORM-unified-release
 SHA: 42e11d492584a556e018e70db2eed71de84616fa
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 

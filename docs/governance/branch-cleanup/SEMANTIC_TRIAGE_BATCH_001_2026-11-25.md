@@ -2,7 +2,7 @@
 
 ## Baseline and scope
 
-- Repository: `productionhome2022-hash/mawda-platform`
+- Repository: `productionhome2022-hash/x-mood-platform`
 - Full Platform branch head at start of this batch: `99e565ff4dad054fb907dd006a268036d1b9a813`
 - Recovery branch head pinned in the prior branch audit: `49b502638718e4dbb29a9429f392b3a70c8d6d95`
 - CSV source blob: `296134e6de35b04304413a090469e79c3fb13388`

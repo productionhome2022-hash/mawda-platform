@@ -1,5 +1,5 @@
 # اتفاقية الملكية والسيادة والتحكم الشامل بالمشاريع والأصول الرقمية
-## MAWADDA / OWNER-CONTROL MASTER AGREEMENT — OCA-001
+## X-MOOD PLATFORM / OWNER-CONTROL MASTER AGREEMENT — OCA-001
 
 **الحالة:** مسودة حوكمة معتمدة من المالك لإدراجها في مستودع التطوير، وتحتاج مراجعة قانونية محلية قبل الاعتماد كعقد ملزم مع أطراف ثالثة.  
 **تاريخ الإصدار:** 15 نوفمبر 2026  
@@ -199,7 +199,7 @@
 - The applicable provider, not the owner, is responsible for its own employment, compensation, payroll, benefits, taxes, and other obligations toward its employees and contractors, subject to applicable law and the provider's actual contracts.
 - The owner does not owe either AI assistant a salary, wage, bonus, commission, profit share, equity interest, employment benefit, severance, or other compensation merely because the owner uses the relevant AI service or subscription.
 - Subscription fees and other charges paid by the owner are fees payable to the relevant service provider under that provider's terms; they are not wages or direct compensation paid by the owner to an AI assistant.
-- No AI assistant acquires any ownership, equity, revenue participation, or financial claim in Mawdda or any other owner project by contributing suggestions, code, analysis, tests, documentation, or other outputs.
+- No AI assistant acquires any ownership, equity, revenue participation, or financial claim in X-MOOD PLATFORM or any other owner project by contributing suggestions, code, analysis, tests, documentation, or other outputs.
 - Any separate human employee, contractor, consultant, or supplier engaged by the owner must have a separate agreement defining scope, fees, ownership, confidentiality, and applicable legal obligations. This clause does not waive or extinguish rights that a third party may have against its own provider, nor does it purport to release OpenAI, Google, or any other entity from obligations imposed on it by law or contract.
 - This is an internal owner-control and project-governance statement. It is not a representation that the owner can bind OpenAI, Google, or their personnel, and it does not replace provider terms or local legal advice.
 

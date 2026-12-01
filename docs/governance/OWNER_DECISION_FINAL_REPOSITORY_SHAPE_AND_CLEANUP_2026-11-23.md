@@ -1,22 +1,22 @@
 # Owner Decision: Final Repository Shape and E522 Cleanup
 **Decision date:** 2026-11-23  
 **Status:** OWNER-APPROVED GOVERNANCE BASELINE — EXECUTION IN PROGRESS  
-**Repository:** `productionhome2022-hash/mawda-platform`  
-**Canonical recovery ref:** `codex/mawda-recovery-integration-2026-11-21`  
+**Repository:** `productionhome2022-hash/x-mood-platform`  
+**Canonical recovery ref:** `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`  
 **Immutable E522 baseline:** `e522acb5a47964b529b84f49bacd9db0167a6dc5`
 
 ## 1. Binding owner decision
 
 The owner approves this vision and this document as the controlling starting point for repository organization, reconciliation, selective transfer, cleanup planning, and continued platform construction.
 
-The objective is not to preserve a collection of competing development branches. The objective is one coherent Mawdda platform body, anchored in E522, with a clean and auditable repository structure.
+The objective is not to preserve a collection of competing development branches. The objective is one coherent X-MOOD PLATFORM body, anchored in E522, with a clean and auditable repository structure.
 
 ## 2. Required final repository shape
 
 After reconciliation, validation, and cleanup, the repository must expose **exactly two branches and no others**:
 
 1. `main` — the existing primary/default branch, retained as the repository's official entry point. No merge or update to it is authorized by this decision.
-2. `codex/mawda-recovery-integration-2026-11-21` — the only development branch and the sole evolving platform implementation line. It must contain E522 plus every eligible, unique, compatible, verified feature, fix, test, configuration, integration, document, contract, governance record, audit trail, and policy selected from the existing sources.
+2. `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` — the only development branch and the sole evolving platform implementation line. It must contain E522 plus every eligible, unique, compatible, verified feature, fix, test, configuration, integration, document, contract, governance record, audit trail, and policy selected from the existing sources.
 
 **There is no third documentation branch.** All documentation, contracts, governance, organization records, decisions, and audit evidence belong inside the Recovery branch's directory tree. No additional branch, archive branch, temporary branch, or historical development branch is to remain in this repository after the cleanup gate.
 
@@ -40,7 +40,7 @@ X is a historical source set, not part of the platform body and never a destinat
 The owner has explicitly authorized deletion of each non-final X branch ref only after that specific branch completes the same inventory, comparison, disposition, transfer-or-rejection, evidence-preservation, and verification gates required for every other non-final branch. No separate deletion approval is required after those gates. Do not delete unreviewed refs. The fresh 2026-11-23 live branch inventory and X archive manifest identify 79 source refs, superseding the earlier owner-reported 76 and historical 61-entry register as counts. See `docs/governance/E522_PLATFORM_BRANCH_RECONCILIATION_LEDGER_2026-11-23.md` for the exact 79 tip SHAs and per-ref initial comparison. The manifest's declared E522 base SHA `19f133e8e89a4d6f3d45383f5782b51cb9d75eeb` conflicts with the owner-approved canonical E522 SHA `e522acb5a47964b529b84f49bacd9db0167a6dc5`; treat the manifest's base declaration as stale/unverified and do not use it to redefine the canonical baseline.
 
 ### 5,000-persona simulation lab
-Keep `productionhome2022-hash/mawdda-5000-simulation-lab` as a separate repository. Do not import its files or branches into `mawda-platform`. Its existence or smaller test fixtures do not prove that a full 5,000-persona simulation passed.
+Keep `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` as a separate repository. Do not import its files or branches into `x-mood-platform`. Its existence or smaller test fixtures do not prove that a full 5,000-persona simulation passed.
 
 ## 5. Repository cleanup rules
 
@@ -113,7 +113,7 @@ A fresh branch search on 2026-11-23 returned **84 branch refs** on the first pag
 - **Final branch cleanup/deletion:** authorized after each branch's comparison, disposition, transfer, and verification gates; not yet performed.
 - **Final exact-head acceptance:** not yet established by this document.
 
-This document is the controlling target-state decision from 2026-11-23. Where an older document conflicts with this owner decision on the desired final repository shape or cleanup authorization, preserve the older document as history and follow this decision. The only retained branches at closure are `main` and `codex/mawda-recovery-integration-2026-11-21`; all documentation and governance are stored in Recovery.
+This document is the controlling target-state decision from 2026-11-23. Where an older document conflicts with this owner decision on the desired final repository shape or cleanup authorization, preserve the older document as history and follow this decision. The only retained branches at closure are `main` and `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`; all documentation and governance are stored in Recovery.
 
 
 ## 11. Owner confirmation and controlling interpretation — 2026-11-23
@@ -122,7 +122,7 @@ The owner has expressly reconfirmed: adopt this documentation and this exact vis
 
 Operational sequence is mandatory for each source branch: capture exact head and inventory → compare actual content and behavior with E522/Recovery → inspect tests, contracts, dependencies, and policy/security effects → record a feature-level disposition → selectively port eligible work to Recovery → run and record relevant verification → preserve evidence in Recovery → delete that source branch ref only after its individual gate is complete.
 
-At final closure, only `main` and `codex/mawda-recovery-integration-2026-11-21` remain in `mawda-platform`. All records and governance stay inside Recovery. The separate 5,000-persona simulation repository remains independent and untouched. This approval does not authorize merging to `main`, deployment, production/Firebase changes, billing, live retention changes, or deletion of the protected final refs or repositories.
+At final closure, only `main` and `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` remain in `x-mood-platform`. All records and governance stay inside Recovery. The separate 5,000-persona simulation repository remains independent and untouched. This approval does not authorize merging to `main`, deployment, production/Firebase changes, billing, live retention changes, or deletion of the protected final refs or repositories.
 
 
 ## 12. Execution update — 2026-11-23
@@ -135,7 +135,7 @@ The branch-by-branch evidence is maintained in `docs/governance/E522_PLATFORM_BR
 - Direct recursive tree comparison was completed for all 79 X source refs. Unique source-only test/harness and featured-ad reward paths have explicit dispositions; other differing implementations are being reviewed against current Recovery behavior.
 - Selective Recovery work has been committed: immutable featured-ad financial snapshots are bound to campaign-version provenance while preserving Recovery's newer pause-on-unreconciled-payment logic; server-only Firestore rules coverage was added for the actual featured-ad state paths.
 - GitHub Actions run `45173852293` passed Cloud Functions compilation/unit tests, featured-ad finance integration, wallet/store/entitlement/call/email/engagement regressions, owner-audit export, and Firestore/Storage rules regressions.
-- Validate Mawda (`45172429815`) and Mawdda Test Center (`45172429731`) both completed successfully on code head `7d6ca5201fd4aebe02bdaa5217b77dde804e1f6a`, including backend emulator journeys, Firebase rules, Flutter analysis/tests and web release build. The corrected featured-ad Firestore path test passed in the later economy regression run `45173852293` on `f35191128af4d51d47277a535ab11e2a9e4fece6`. The full Test Center suite was not rerun on that later test-only path correction. No full 5,000-persona simulation, physical device acceptance, signed Android/iOS release, production readiness, or deployment is claimed.
+- Validate X-MOOD PLATFORM (`45172429815`) and X-MOOD PLATFORM Test Center (`45172429731`) both completed successfully on code head `7d6ca5201fd4aebe02bdaa5217b77dde804e1f6a`, including backend emulator journeys, Firebase rules, Flutter analysis/tests and web release build. The corrected featured-ad Firestore path test passed in the later economy regression run `45173852293` on `f35191128af4d51d47277a535ab11e2a9e4fece6`. The full Test Center suite was not rerun on that later test-only path correction. No full 5,000-persona simulation, physical device acceptance, signed Android/iOS release, production readiness, or deployment is claimed.
 - No source/archive refs have been deleted. The connected GitHub toolset currently exposes no branch-ref deletion action, so cleanup deletion is blocked by tool capability despite the owner's conditional authorization.
 - Protected refs at this update: Recovery `77350564d3b80535d2cc269920edce42590293de` at the time of this update; main `a2dfa7e75352eeb6b8d5029a8e5838fb271b924f`. Main remains unchanged.
 

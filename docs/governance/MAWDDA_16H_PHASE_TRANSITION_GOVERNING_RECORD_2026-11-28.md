@@ -1,10 +1,10 @@
-# Mawdda — 16-Hour Consolidated Governance, Evidence & Phase-Transition Record
+# X-MOOD PLATFORM — 16-Hour Consolidated Governance, Evidence & Phase-Transition Record
 
-- Record ID: `MAWDDA-16H-GOVERNANCE-20261128`
+- Record ID: `X-MOOD PLATFORM-16H-GOVERNANCE-20261128`
 - Review window: **2026-11-27T15:22:06Z to 2026-11-28T07:22:06Z** (exactly 16 hours)
-- Canonical development branch: `codex/mawda-full-platform-implementation`
-- Main repository: `productionhome2022-hash/mawda-platform`
-- Simulation repository: `productionhome2022-hash/mawdda-5000-simulation-lab`
+- Canonical development branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
+- Main repository: `productionhome2022-hash/x-mood-platform`
+- Simulation repository: `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab`
 - Reviewed main head: `a3d7756a2fb59255e217f0530ef204bf05c1e27f`
 - Reviewed lab head: `6cb1b6cb08efe756b346073df711325a5176d95b`
 - Status: **Documentation and CI reconciliation completed; retention bilateral-consent decision closed; independent security audit started and remains in progress.**
@@ -32,7 +32,7 @@ This record does not authorize merge to `main`, deployment, production Firebase 
 | 2026-11-27 20:39:50 | `37338bb73309709520a2637f130a750a92822bb5` | docs(audit): full 3-hour repair and simulation engine history (mawda_full_audit_3h_20261127T203941Z) |
 | 2026-11-27 20:47:21 | `73530a4c76e6003f08a7a8caabbb27ec00c83d08` | docs(audit): freeze historical audit bundle and record acceptance scope |
 | 2026-11-27 21:26:09 | `30b55af5a1da7add503e3390321c09cc7d389a09` | docs(verify): deposit platform and 5000-persona verification reports (verify_suite_20261127T212550Z) |
-| 2026-11-27 21:28:50 | `adc2f1a347c60d6ed201763e92f5f6f95a37f4a6` | Merge branch 'codex/mawda-full-platform-implementation' of https://github.com/productionhome2022-hash/mawda-platform into codex/mawda-full-platform-implementation |
+| 2026-11-27 21:28:50 | `adc2f1a347c60d6ed201763e92f5f6f95a37f4a6` | Merge branch 'codex/X-MOOD PLATFORM-full-platform-implementation' of https://github.com/productionhome2022-hash/x-mood-platform into codex/X-MOOD PLATFORM-full-platform-implementation |
 | 2026-11-27 21:35:39 | `842185c734c1a9161b69fe38aa941e460efd3759` | docs(verify): full verification report bundle full_exec_20261127T213518Z |
 | 2026-11-27 21:41:19 | `4970c7dd9c0a59da86e73cf9d4d6502c58ce5575` | docs(verify): deposit mandate verification bundle mandate_verify_20261127T214059Z |
 | 2026-11-27 21:46:24 | `185328f4fdf8435244e9ec20dea8fe7b9da41198` | docs(verify): deposit practical execution report practical_exec_20261127T214527Z |
@@ -57,8 +57,8 @@ This record does not authorize merge to `main`, deployment, production Firebase 
 | 2026-11-27 17:06:57 | `52baeb0cb76a64e34341d5d1de27a15fd06b421e` | ci(test): run persona suite from lab cwd with isolated 5000-persona fixture under emulators |
 | 2026-11-27 17:13:17 | `6fdf995d85bdbe8eaaf7422d64d0809e8344ab0c` | ci(test): match exact persona schema fields in 5000-persona emulator fixture |
 | 2026-11-27 17:40:35 | `973ebcd022ff96c104cbce54ccb2709d1c831250` | ci(test): include environment firebase-emulator-only in 5000-persona fixture |
-| 2026-11-27 17:43:46 | `93dbc2bdb3086156138df741887f404c0f6fd34a` | ci(test): fix mawda-platform repository slug in checkout step |
-| 2026-11-27 17:56:35 | `7bfb849582b010c615a16b64be8abb98f596d769` | ci(test): add testOnly true and @test.mawdda.invalid email to 5000 personas |
+| 2026-11-27 17:43:46 | `93dbc2bdb3086156138df741887f404c0f6fd34a` | ci(test): fix x-mood-platform repository slug in checkout step |
+| 2026-11-27 17:56:35 | `7bfb849582b010c615a16b64be8abb98f596d769` | ci(test): add testOnly true and @test.X-MOOD PLATFORM.invalid email to 5000 personas |
 | 2026-11-27 18:19:07 | `779b831d2a9cdcf4a47efc4b1cf25db2e8e0fd96` | test(load): pass expectedVersion 0 in setStoreCatalogItem lifecycle setup |
 | 2026-11-27 18:31:39 | `703090b9ceed2338ba40578bbc60c8500169a049` | ci(test): increase emulator exec timeout from 300s to 600s for 5000-persona lifecycle |
 | 2026-11-27 18:57:22 | `d256671abe6275ca0c4dda3bf8e791597c261328` | ci(test): increase emulator exec timeout to 900s (15 minutes) |
@@ -105,7 +105,7 @@ This clarification supersedes the bilateral-consent portion of RET-004 and the s
 
 - The recipient may save eligible received media locally when they choose, subject to entitlement, authenticated server-side authorization, source access and media-security checks.
 - The sender cannot veto or require separate approval for the recipient's local save.
-- Mawdda Media Saver remains the unified entitlement-controlled save service; the server revalidates entitlement on every save request.
+- X-MOOD PLATFORM Media Saver remains the unified entitlement-controlled save service; the server revalidates entitlement on every save request.
 - Local saving does not extend or reset the server-side retention deadline.
 - A copy already saved locally by the recipient is outside the sender's later server-side deletion control.
 
@@ -114,7 +114,7 @@ This clarification supersedes the bilateral-consent portion of RET-004 and the s
 - **Delete for me:** hides the sender's message/media only for the requesting sender; it does not remove the other participant's copy.
 - **Delete for everyone:** the authenticated original sender may request server-side removal/revocation of their own sent message/media for both participants, subject to authorization, audit, legal holds and safe deletion.
 - A recipient cannot use the sender's delete-for-everyone control to delete another member's message.
-- Server-side deletion must not be represented as erasing a recipient's previously saved local copy or another independent copy outside Mawdda's control.
+- Server-side deletion must not be represented as erasing a recipient's previously saved local copy or another independent copy outside X-MOOD PLATFORM's control.
 - The two controls must remain distinct in UI, backend, authorization and tests.
 
 ### 3.4 Existing retention durations — unchanged
@@ -174,17 +174,17 @@ Simulation lab — 23 cancelled:
 ### 4.3 Latest successful post-documentation evidence
 
 Main platform:
-- [Validate Mawda — 46118810293](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46118810293): all five jobs succeeded, including Cloud Functions compile/unit tests, server-evidence and authorization integration, Flutter analysis/tests/Web builds, comprehensive backend emulator integration, Firestore/Storage rules tests, retention and direct-message deletion tests, legal-hold tests, backup/restore and media scanner validation.
-- [Mawdda Test Center — 46118810329](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46118810329): backend/Firebase emulator journeys and Flutter analysis/tests/Web release artifact succeeded.
-- [Economic phase verification — 46118810286](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46118810286): Functions build/unit tests and call-signaling emulator tests succeeded.
-- [CodeQL — 46118810962](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46118810962): both analysis jobs succeeded.
+- [Validate X-MOOD PLATFORM — 46118810293](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46118810293): all five jobs succeeded, including Cloud Functions compile/unit tests, server-evidence and authorization integration, Flutter analysis/tests/Web builds, comprehensive backend emulator integration, Firestore/Storage rules tests, retention and direct-message deletion tests, legal-hold tests, backup/restore and media scanner validation.
+- [X-MOOD PLATFORM Test Center — 46118810329](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46118810329): backend/Firebase emulator journeys and Flutter analysis/tests/Web release artifact succeeded.
+- [Economic phase verification — 46118810286](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46118810286): Functions build/unit tests and call-signaling emulator tests succeeded.
+- [CodeQL — 46118810962](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46118810962): both analysis jobs succeeded.
 
 Simulation lab:
-- [Mawdda Test Center — 46118773564](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46118773564): backend emulator and Flutter/Web jobs succeeded.
-- [Economic phase verification — 46118773554](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46118773554): Functions build/unit tests and call-signaling emulator tests succeeded.
-- [5,000-persona lifecycle — 46115183044](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46115183044): successful.
-- [Domain regression — 46115185748](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46115185748): successful.
-- [Offline media scanner validation — 46115190369](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46115190369): successful.
+- [X-MOOD PLATFORM Test Center — 46118773564](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46118773564): backend emulator and Flutter/Web jobs succeeded.
+- [Economic phase verification — 46118773554](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46118773554): Functions build/unit tests and call-signaling emulator tests succeeded.
+- [5,000-persona lifecycle — 46115183044](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46115183044): successful.
+- [Domain regression — 46115185748](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46115185748): successful.
+- [Offline media scanner validation — 46115190369](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46115190369): successful.
 
 The latest full integration job reported 476 Cloud Functions tests passing with zero failures. The scanner validation reported 10 source/security tests and 21 sanitization/EICAR tests passing with zero failures. Web artifact creation is not deployment; CodeQL success is not a platform-wide security certification.
 
@@ -294,7 +294,7 @@ These must not be repeatedly demanded during current code-completion work.
 
 ## 8. Non-negotiable boundaries
 
-- Development and documentation only on `codex/mawda-full-platform-implementation`.
+- Development and documentation only on `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - No merge to `main`, deployment or release.
 - No production Firebase mutation or rules publication.
 - No Blaze/billing/paid resource activation.
@@ -321,18 +321,18 @@ This is a development-phase transition checkpoint, not final product acceptance,
 
 ## 10. Primary evidence links
 
-- Main validation: https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46118810293
-- Main Test Center: https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46118810329
-- Main economic verification: https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46118810286
-- Main CodeQL: https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46118810962
-- Lab Test Center: https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46118773564
-- Lab economic verification: https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46118773554
-- Lab 5,000-persona lifecycle: https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46115183044
-- Lab domain regression: https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46115185748
-- Lab offline media scanner: https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46115190369
-- Historical timeout example: https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46053231523
-- Historical catalog fixture failure: https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46045795625
-- Historical checkout slug failure: https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46043790479
+- Main validation: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46118810293
+- Main Test Center: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46118810329
+- Main economic verification: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46118810286
+- Main CodeQL: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46118810962
+- Lab Test Center: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46118773564
+- Lab economic verification: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46118773554
+- Lab 5,000-persona lifecycle: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46115183044
+- Lab domain regression: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46115185748
+- Lab offline media scanner: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46115190369
+- Historical timeout example: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46053231523
+- Historical catalog fixture failure: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46045795625
+- Historical checkout slug failure: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46043790479
 
 ---
 
@@ -353,19 +353,19 @@ This section records the CI and source-review evidence obtained after the exact 
 ### 11.2 Final-head CI evidence
 
 Main platform:
-- [Validate Mawda — 46121760296](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46121760296): all 5 jobs succeeded.
+- [Validate X-MOOD PLATFORM — 46121760296](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46121760296): all 5 jobs succeeded.
   - Cloud Functions compile/unit suite: 477 tests, 476 passed, 0 failed, 1 skipped (the external GCS signed-URL test described in 11.3).
   - Server evidence, authorization and biometric integration: 55 tests passed, 0 failed.
   - Flutter: 32 tests passed; Dart analysis reported `No issues found`; Web release artifact built successfully.
   - Comprehensive backend emulator integration: 148 tests passed, 0 failed, including retention, direct-message deletion, legal holds, wallet/store transactions, call signaling, Firestore/Storage rules and backup/restore checks.
   - Isolated ClamAV scanner: 31 tests passed, 0 failed; 10 source/security contract tests and 21 GIF/audio/video/PDF sanitization tests. ClamAV detected the harmless EICAR test signature as expected.
-- [Mawdda Test Center — 46121760340](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46121760340): success. Across its grouped suites, 624 tests, 623 passed, 0 failed, 1 skipped for the same external GCS test. Dart analysis and Web artifact build succeeded.
-- [Economic phase verification — 46121760306](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46121760306): success.
-- [CodeQL — 46121760535](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46121760535): both analysis jobs succeeded.
+- [X-MOOD PLATFORM Test Center — 46121760340](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46121760340): success. Across its grouped suites, 624 tests, 623 passed, 0 failed, 1 skipped for the same external GCS test. Dart analysis and Web artifact build succeeded.
+- [Economic phase verification — 46121760306](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46121760306): success.
+- [CodeQL — 46121760535](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46121760535): both analysis jobs succeeded.
 
 Simulation lab:
-- [Mawdda Test Center — 46122099069](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46122099069): success. Across grouped suites, 624 tests, 623 passed, 0 failed, 1 skipped for the same external GCS test. Dart analysis and Web artifact build succeeded.
-- [Economic phase verification — 46122099018](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46122099018): success.
+- [X-MOOD PLATFORM Test Center — 46122099069](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46122099069): success. Across grouped suites, 624 tests, 623 passed, 0 failed, 1 skipped for the same external GCS test. Dart analysis and Web artifact build succeeded.
+- [Economic phase verification — 46122099018](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46122099018): success.
 
 The 624-test Test Center total is an aggregate of grouped test commands; it is not added to the Validate job totals because some suites overlap. No production deployment occurred; Web outputs are CI artifacts only.
 
@@ -417,7 +417,7 @@ This addendum records implementation work after the governance review above. It 
 - Integration tests now route profile/story/avatar/cover fixtures through the independent worker and include a regression that checks the chat/room worker does not mutate independent purposes. The media-callables test asserts the four-hour clock is not started at upload finalization and is started on message send.
 
 ### 12.3 Current validation and remaining gates
-- These edits were committed to `codex/mawda-full-platform-implementation` in the main repository and mirrored into the lab repository as platform code/docs only.
+- These edits were committed to `codex/X-MOOD PLATFORM-full-platform-implementation` in the main repository and mirrored into the lab repository as platform code/docs only.
 - No GitHub Actions run, Functions build, or Emulator suite result for the exact updated head has been retrieved in this session. The source changes are therefore **implemented / not yet test-verified**, not accepted as closed.
 - The available GitHub connector exposes PR-triggered workflow-run retrieval and commit status checks, but no push-run listing or workflow-dispatch action. Combined commit-status queries for the new commits returned no legacy status contexts; this is not evidence of a passing or failing Actions run.
 - The 5,000-persona simulation engine was not invoked, and no simulation-lab workflow was dispatched.

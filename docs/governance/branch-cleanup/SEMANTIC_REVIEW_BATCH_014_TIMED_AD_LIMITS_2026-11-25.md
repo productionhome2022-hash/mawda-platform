@@ -1,6 +1,6 @@
 # Semantic review batch 014 — timed-ad reward limits and economic owner amendments, candidates 169–180
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Current Full Platform HEAD read back: d8e3e38d35ee550194a07e6cbd56fb1352d6defc
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 169–180 (12 commits).

@@ -1,8 +1,8 @@
-# Mawdda Development and Simulation Boundary
+# X-MOOD PLATFORM Development and Simulation Boundary
 
-## Primary repository: Mawdda Platform 2026
+## Primary repository: X-MOOD PLATFORM 2026
 
-Repository: productionhome2022-hash/mawda-platform
+Repository: productionhome2022-hash/x-mood-platform
 
 The primary repository is the sole source of truth for the product. It contains the Flutter application, backend and Cloud Functions, Firebase rules and configuration, owner controls, economy, store, wallet, rooms, messaging, media, calls, security, product documentation, and all ordinary engineering tests.
 
@@ -15,9 +15,9 @@ The primary CI pipeline is build-and-test only:
 
 No workflow in the primary repository may deploy Firebase Hosting, Cloud Functions, a scanner, or modify live infrastructure. Production deployment is not authorized. Any future change to this boundary requires a separate explicit owner decision.
 
-## Separate repository: Mawdda 5000 Simulation Lab
+## Separate repository: X-MOOD PLATFORM 5000 Simulation Lab
 
-Repository: productionhome2022-hash/mawdda-5000-simulation-lab (private)
+Repository: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab (private)
 
 The separate repository contains only the large-scale synthetic-persona harness:
 - 5,000 synthetic persona fixture generator.
@@ -80,8 +80,8 @@ Do not merge the primary development branch into main until:
 
 The owner reconfirmed this prohibition repeatedly today (owner-reported: more than twenty repetitions since 00:00) and stated that it had already been documented in the documentation/governance section. This explicit owner decision overrides any older workflow definition or inherited CI behavior:
 
-- The 5,000-persona simulation and its large-scale lifecycle/load scenarios MUST NOT run, be invoked, scheduled, or be included in any workflow, job, step, reusable workflow, composite action, script, package command, test suite, build, or automated check in productionhome2022-hash/mawda-platform.
-- The only repository boundary for the large-scale harness remains productionhome2022-hash/mawdda-5000-simulation-lab. This decision does not authorize running or modifying that lab; separate explicit owner instruction is required.
+- The 5,000-persona simulation and its large-scale lifecycle/load scenarios MUST NOT run, be invoked, scheduled, or be included in any workflow, job, step, reusable workflow, composite action, script, package command, test suite, build, or automated check in productionhome2022-hash/x-mood-platform.
+- The only repository boundary for the large-scale harness remains productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab. This decision does not authorize running or modifying that lab; separate explicit owner instruction is required.
 - Ordinary deterministic product unit, integration, security, and build tests remain in the primary repository only when they do not invoke the 5,000-persona harness or large-scale simulation.
 - Compliance must be checked by static inspection only. Never run the simulation to verify compliance. A historical successful run does not authorize future runs.
 - Any exception or amendment requires a separate explicit owner approval.
@@ -95,7 +95,7 @@ Static inspection at platform HEAD `81a0ade1086fddbcb11490d5348b6eadb428587d` fo
 
 ## Owner authorization amendment — 2026-11-27
 
-The owner has now explicitly authorized GitHub-hosted internal validation and large-scale simulation in the separate `productionhome2022-hash/mawdda-5000-simulation-lab`. This supersedes the earlier requirement for another separate commission to run the lab. The primary repository remains the sole source of product code and ordinary CI; it must not invoke the 5,000-persona harness. The lab must track and test the exact Full Platform branch commit SHA, preserve its own scenarios/fixtures/reports, use synthetic identities and emulator-only services, and never deploy to or mutate Firebase, Google Cloud, Cloudflare, production data or paid resources. Every run records both repository SHAs, scenario, cohort, duration, result and artifact. A simulation run does not establish production capacity or release readiness.
+The owner has now explicitly authorized GitHub-hosted internal validation and large-scale simulation in the separate `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab`. This supersedes the earlier requirement for another separate commission to run the lab. The primary repository remains the sole source of product code and ordinary CI; it must not invoke the 5,000-persona harness. The lab must track and test the exact Full Platform branch commit SHA, preserve its own scenarios/fixtures/reports, use synthetic identities and emulator-only services, and never deploy to or mutate Firebase, Google Cloud, Cloudflare, production data or paid resources. Every run records both repository SHAs, scenario, cohort, duration, result and artifact. A simulation run does not establish production capacity or release readiness.
 
 
 ## Current owner restriction — 2026-11-30 (latest; supersedes 2026-11-27)
@@ -103,7 +103,7 @@ The owner has now explicitly authorized GitHub-hosted internal validation and la
 The latest explicit owner instruction for operational monitoring supersedes the 2026-11-27 authorization above. Until a separate, later, explicit owner authorization is issued:
 
 - Do not run, dispatch, schedule, or invoke any 5,000-persona simulation, persona-load scenario, or other load/expensive test in the simulation lab.
-- Do not dispatch `.github/workflows/run-persona-simulation.yml` or `.github/workflows/mawda-5000-emulator-integration.yml`.
+- Do not dispatch `.github/workflows/run-persona-simulation.yml` or `.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml`.
 - Do not invoke `scripts/run-load-test.sh`, `npm run test:persona-load`, the persona-load integration test, or any 5,000-persona fixture-generation command.
 - Limit lab work to static code, documentation and CI review, plus safe non-load checks that do not enter the simulation engine.
 - Do not alter simulation settings or live resources. Keep lab results separate from primary-platform results.

@@ -1,7 +1,7 @@
 # Semantic review batch 007 — room-call security and integer allocation candidates 85–96
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Full Platform source snapshot inspected: 0c044e465bcbd0b76581596603c7cf7fe78f3458
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates at zero-based indexes 84–95 (candidate numbers 85–96).

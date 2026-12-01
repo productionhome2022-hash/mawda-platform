@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Mawdda E522 branch audit — read-only inventory/tree comparison + sanitized report upload.
+# X-MOOD PLATFORM E522 branch audit — read-only inventory/tree comparison + sanitized report upload.
 # This script NEVER deletes refs, merges branches, changes files in the platform tree,
 # deploys, or touches Firebase/production. It only publishes an audit report to Recovery.
 set -Eeuo pipefail
 umask 077
 
-REPO_SLUG="productionhome2022-hash/mawda-platform"
-RECOVERY="codex/mawda-recovery-integration-2026-11-21"
+REPO_SLUG="productionhome2022-hash/x-mood-platform"
+RECOVERY="codex/X-MOOD PLATFORM-recovery-integration-2026-11-21"
 REPORT_REL="docs/audit/termux/runs/$(date -u +%Y%m%dT%H%M%SZ)-e522-branch-tree-audit/BRANCH-TREE-AUDIT.md"
 TMP_DIR="$(mktemp -d)"
 REPORT="$TMP_DIR/BRANCH-TREE-AUDIT.md"
@@ -21,7 +21,7 @@ trap cleanup EXIT
 abort() { printf 'ABORTED: %s\n' "$1" >&2; exit 1; }
 command -v git >/dev/null 2>&1 || abort "Git is required."
 ROOT="$(git rev-parse --show-toplevel 2>/dev/null || true)"
-[[ -n "$ROOT" ]] || abort "Run this from inside the existing mawda-platform Git working copy."
+[[ -n "$ROOT" ]] || abort "Run this from inside the existing x-mood-platform Git working copy."
 cd "$ROOT"
 [[ -z "$(git status --porcelain 2>/dev/null)" ]] || abort "Working tree is not clean; no audit or ref changes were made."
 ORIGIN_URL="$(git remote get-url origin 2>/dev/null || true)"
@@ -123,7 +123,7 @@ git worktree add --detach "$WORKTREE" "$RECOVERY_REF" >/dev/null 2>&1 || abort "
 mkdir -p "$WORKTREE/$(dirname "$REPORT_REL")"
 cp "$REPORT" "$WORKTREE/$REPORT_REL"
 git -C "$WORKTREE" add "$REPORT_REL" >/dev/null 2>&1 || abort "Could not stage the sanitized report."
-git -C "$WORKTREE" -c user.name="Mawdda Audit Reporter" -c user.email="mawdda-audit-reporter@users.noreply.github.com" commit -m "docs(audit): record E522 branch tree inventory" >/dev/null 2>&1 || abort "Could not commit the audit report."
+git -C "$WORKTREE" -c user.name="X-MOOD PLATFORM Audit Reporter" -c user.email="X-MOOD PLATFORM-audit-reporter@users.noreply.github.com" commit -m "docs(audit): record E522 branch tree inventory" >/dev/null 2>&1 || abort "Could not commit the audit report."
 git -C "$WORKTREE" push --porcelain origin "HEAD:refs/heads/$RECOVERY" >/dev/null 2>&1 || abort "Report upload failed safely. No source branch was deleted; report remains in the temporary local session only."
 printf 'AUDIT_REPORT_UPLOADED\n'
 printf 'REPORT_PATH=%s:%s\n' "$RECOVERY" "$REPORT_REL"

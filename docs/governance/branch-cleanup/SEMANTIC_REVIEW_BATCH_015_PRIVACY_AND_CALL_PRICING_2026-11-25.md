@@ -1,7 +1,7 @@
 # Semantic review batch 015 — economic audit, balance privacy and group-call pricing, candidates 181–192
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Full Platform HEAD inspected: 9490ebefe49bdaa43ed98108a2c3627954be181a
 Candidate source CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 181–192.

@@ -3,12 +3,12 @@ const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
 
-const projectId = "demo-mawda-backup-restore";
+const projectId = "demo-X-MOOD PLATFORM-backup-restore";
 const bucket = `${projectId}.appspot.com`;
-const marker = `mawdda-restore-${Date.now()}`;
+const marker = `X-MOOD PLATFORM-restore-${Date.now()}`;
 const documentId = `restore_${Date.now()}`;
 const objectName = `restore-smoke/${documentId}.txt`;
-const exportDir = fs.mkdtempSync(path.join(os.tmpdir(), "mawdda-emulator-export-"));
+const exportDir = fs.mkdtempSync(path.join(os.tmpdir(), "X-MOOD PLATFORM-emulator-export-"));
 
 function delay(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));

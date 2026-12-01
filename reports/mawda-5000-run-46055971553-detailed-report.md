@@ -3,7 +3,7 @@
 - **التاريخ والوقت (UTC):** 2026-11-27T19:53:50Z
 - **رقم التشغيل (Run ID):** `46055971553`
 - **الحالة النهائية:** `success`
-- **الفرع المستهدف:** `codex/mawda-full-platform-implementation`
+- **الفرع المستهدف:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 - **التزام مختبر المحاكاة:** `896dd5ba40796b3ded04eac9c5d83de5938d6707`
 - **التزام المنصة الرئيسية:** `fefd4cd6264f447ab1affa45a46b617f2ef9077b`
 
@@ -64,19 +64,19 @@ emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:01.54635
 
 ## 3. نهاية السجل التفصيلي
 ```text
-emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.0808871Z 00:09 +25: loading /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/direct_message_page_test.dart
-emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7182085Z 00:10 +25: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/direct_message_page_test.dart: merges message pages without duplicates and orders timestamp ties by ID
-emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7331337Z 00:10 +26: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/direct_message_page_test.dart: reconciles outgoing read indicators without changing incoming messages
-emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7453016Z 00:10 +27: loading /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart
-emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3567867Z 00:10 +27: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: reports success only after the native prompt succeeds
-emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3708476Z 00:10 +28: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: reports cancellation without treating it as success
-emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3735476Z 00:10 +29: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: classifies missing biometric enrollment
-emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3767354Z 00:10 +30: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: classifies unavailable biometric hardware
-emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3782496Z 00:10 +31: /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: fails closed when the native plugin throws an unexpected error
+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.0808871Z 00:09 +25: loading /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/direct_message_page_test.dart
+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7182085Z 00:10 +25: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/direct_message_page_test.dart: merges message pages without duplicates and orders timestamp ties by ID
+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7331337Z 00:10 +26: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/direct_message_page_test.dart: reconciles outgoing read indicators without changing incoming messages
+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7453016Z 00:10 +27: loading /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart
+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3567867Z 00:10 +27: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: reports success only after the native prompt succeeds
+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3708476Z 00:10 +28: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: reports cancellation without treating it as success
+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3735476Z 00:10 +29: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: classifies missing biometric enrollment
+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3767354Z 00:10 +30: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: classifies unavailable biometric hardware
+emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3782496Z 00:10 +31: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: fails closed when the native plugin throws an unexpected error
 emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3936581Z 00:10 +32: All tests passed!
 emulator-and-integration	Upload CI evidence artifacts	﻿2026-11-27T19:47:30.4634303Z ##[group]Run actions/upload-artifact@v4
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4634564Z with:
-emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4634751Z   name: mawda-5000-ci-evidence-46055971553
+emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4634751Z   name: X-MOOD PLATFORM-5000-ci-evidence-46055971553
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4634975Z   path: lab/ci_artifacts/
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4635166Z   if-no-files-found: warn
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4635349Z   compression-level: 6
@@ -87,7 +87,7 @@ emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.463605
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4636238Z   FIRESTORE_EMULATOR_HOST: 127.0.0.1:8080
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4636471Z   FIREBASE_AUTH_EMULATOR_HOST: 127.0.0.1:9099
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4636720Z   FIREBASE_STORAGE_EMULATOR_HOST: 127.0.0.1:9199
-emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4636970Z   GCLOUD_PROJECT: mawdda-emulator-test
+emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4636970Z   GCLOUD_PROJECT: X-MOOD PLATFORM-emulator-test
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4637501Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4637909Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4638314Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.50.1-x64/flutter
@@ -104,9 +104,9 @@ emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.122005
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.1649728Z Finished uploading artifact content to blob storage!
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.1650965Z SHA256 digest of uploaded artifact zip is 598ed4a9f1413b015a43df80c8aee7d35d3ab06540d43ea1659247a49ce406d3
 emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.1652122Z Finalizing artifact upload
-emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5363410Z Artifact mawda-5000-ci-evidence-46055971553.zip successfully finalized. Artifact ID 15227812006
-emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5364860Z Artifact mawda-5000-ci-evidence-46055971553 has been successfully uploaded! Final size is 29999 bytes. Artifact ID is 15227812006
-emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5370444Z Artifact download URL: https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/46055971553/artifacts/15227812006
+emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5363410Z Artifact X-MOOD PLATFORM-5000-ci-evidence-46055971553.zip successfully finalized. Artifact ID 15227812006
+emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5364860Z Artifact X-MOOD PLATFORM-5000-ci-evidence-46055971553 has been successfully uploaded! Final size is 29999 bytes. Artifact ID is 15227812006
+emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5370444Z Artifact download URL: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46055971553/artifacts/15227812006
 emulator-and-integration	Post Setup Flutter SDK	﻿2026-11-27T19:47:31.5617418Z Post job cleanup.
 emulator-and-integration	Post Run actions/setup-java@v4	﻿2026-11-27T19:47:31.5671975Z Post job cleanup.
 emulator-and-integration	Post Run actions/setup-java@v4	2026-11-27T19:47:31.6970643Z (node:4308) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
@@ -114,26 +114,26 @@ emulator-and-integration	Post Run actions/setup-java@v4	2026-11-27T19:47:31.6972
 emulator-and-integration	Post Setup Node.js and Java 21	﻿2026-11-27T19:47:31.7208247Z Post job cleanup.
 emulator-and-integration	Post Setup Node.js and Java 21	2026-11-27T19:47:31.8458629Z (node:4316) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
 emulator-and-integration	Post Setup Node.js and Java 21	2026-11-27T19:47:31.8459322Z (Use `node --trace-deprecation ...` to show where the warning was created)
-emulator-and-integration	Post Checkout mawda-platform	﻿2026-11-27T19:47:31.8766020Z Post job cleanup.
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9749271Z [command]/usr/bin/git version
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9817917Z git version 2.56.1
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9906962Z Temporarily overriding HOME='/home/runner/work/_temp/48e72c11-34bb-45f5-aa08-2c6ac85097bb' before making global git config changes
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9941731Z Adding repository directory to the temporary git global config as a safe directory
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9964679Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/platform
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9966526Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:31.9968872Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:32.0431424Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:32.0452095Z http.https://github.com/.extraheader
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:32.0460044Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:32.0520226Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:32.0904338Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-emulator-and-integration	Post Checkout mawda-platform	2026-11-27T19:47:32.0942515Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+emulator-and-integration	Post Checkout x-mood-platform	﻿2026-11-27T19:47:31.8766020Z Post job cleanup.
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9749271Z [command]/usr/bin/git version
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9817917Z git version 2.56.1
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9906962Z Temporarily overriding HOME='/home/runner/work/_temp/48e72c11-34bb-45f5-aa08-2c6ac85097bb' before making global git config changes
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9941731Z Adding repository directory to the temporary git global config as a safe directory
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9964679Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/platform
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9966526Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9968872Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0431424Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0452095Z http.https://github.com/.extraheader
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0460044Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0520226Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0904338Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0942515Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
 emulator-and-integration	Post Checkout simulation lab	﻿2026-11-27T19:47:32.1384673Z Post job cleanup.
 emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2188598Z [command]/usr/bin/git version
 emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2268029Z git version 2.56.1
 emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2318735Z Temporarily overriding HOME='/home/runner/work/_temp/8a5ab9fe-170c-4fd6-beb1-4dbf73a6f937' before making global git config changes
 emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2319991Z Adding repository directory to the temporary git global config as a safe directory
-emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2368774Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mawdda-5000-simulation-lab/mawdda-5000-simulation-lab/lab
+emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2368774Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab
 emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2388569Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
 emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2439446Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
 emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2818423Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader

@@ -1,6 +1,6 @@
 Branch: codex/phase1-direct-call-transaction-revalidation-2026-11-20
 Branch SHA: b78817d0e6d7a73398fcce1d54c7df4f6707d045
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---

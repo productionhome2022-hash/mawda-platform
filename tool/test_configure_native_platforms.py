@@ -17,9 +17,9 @@ android {
 }
 """
         configured = configure_android_gradle(source, kotlin_dsl=True)
-        self.assertIn('namespace = "com.mawdda.platform.app"', configured)
+        self.assertIn('namespace = "com.X-MOOD PLATFORM.platform.app"', configured)
         self.assertIn("compileSdk = 36", configured)
-        self.assertIn('applicationId = "com.mawdda.platform.app"', configured)
+        self.assertIn('applicationId = "com.X-MOOD PLATFORM.platform.app"', configured)
         self.assertIn("minSdk = 23", configured)
         self.assertEqual(configure_android_gradle(configured, kotlin_dsl=True), configured)
 
@@ -50,9 +50,9 @@ android {
 }
 """
         configured = configure_android_gradle(source, kotlin_dsl=False)
-        self.assertIn('namespace "com.mawdda.platform.app"', configured)
+        self.assertIn('namespace "com.X-MOOD PLATFORM.platform.app"', configured)
         self.assertIn("compileSdkVersion 36", configured)
-        self.assertIn('applicationId "com.mawdda.platform.app"', configured)
+        self.assertIn('applicationId "com.X-MOOD PLATFORM.platform.app"', configured)
         self.assertIn("minSdkVersion 23", configured)
         self.assertEqual(configure_android_gradle(configured, kotlin_dsl=False), configured)
 

@@ -4,8 +4,8 @@
 
 ## مرجعية التنفيذ
 
-- المستودع: `productionhome2022-hash/mawda-platform`
-- فرع العمل الوحيد: `codex/mawda-full-platform-implementation`
+- المستودع: `productionhome2022-hash/x-mood-platform`
+- فرع العمل الوحيد: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - المرجعان الحاكمان:
   - `docs/governance/FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md`
   - `docs/governance/FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
@@ -233,10 +233,10 @@ Commits:
 
 ## المسار K — الهوية البصرية والاسم
 
-وجدت أن الاسم في Flutter كان `MAWADDA` بصياغة غير مطابقة، وأن شريط التطبيق استخدم `MAWDA` بحرف D واحد، كما كانت ألوان التطبيق وPWA والأيقونات تعتمد الوردي/العنابي بدلاً من درجات الأزرق السماوي المحددة في رؤية المنتج.
+وجدت أن الاسم في Flutter كان `X-MOOD PLATFORM` بصياغة غير مطابقة، وأن شريط التطبيق استخدم `X-MOOD PLATFORM` بحرف D واحد، كما كانت ألوان التطبيق وPWA والأيقونات تعتمد الوردي/العنابي بدلاً من درجات الأزرق السماوي المحددة في رؤية المنتج.
 
 تم تحديث:
-- عنوان Flutter إلى `مودة | Mawdda Platform 2026`.
+- عنوان Flutter إلى `X-MOOD PLATFORM | X-MOOD PLATFORM 2026`.
 - عنوان الشريط الرئيسي إلى الاسم نفسه.
 - لون الثيم الأساسي إلى `#56B4E9` وخلفية التطبيق إلى `#071A2B`.
 - ألوان PWA في `web/manifest.json` و`web/index.html` ولوحة التثبيت.
@@ -253,7 +253,7 @@ Commits:
 
 
 استُكملت مطابقة الاسم في شاشتي الدخول والملف الشخصي:
-- `9e958aaee51a51966472b44dfd4260793c7f66bc` — اسم Mawdda الصحيح وعلامة زرقاء في شاشة الدخول.
+- `9e958aaee51a51966472b44dfd4260793c7f66bc` — اسم X-MOOD PLATFORM الصحيح وعلامة زرقاء في شاشة الدخول.
 - `6b9ba87fde7d8c9139b3656c6731d9d0f309756c` — تصحيح اسم العلامة في قيمة العرض الاحتياطية للملف الشخصي.
 
 
@@ -270,8 +270,8 @@ Commits:
 ## المسار M — حزم Android/iOS والتوقيع
 
 ### ما تم التحقق منه
-- Android `applicationId` وnamespace: `com.mawdda.platform.app`.
-- iOS `PRODUCT_BUNDLE_IDENTIFIER`: `com.mawdda.platform.app`.
+- Android `applicationId` وnamespace: `com.X-MOOD PLATFORM.platform.app`.
+- iOS `PRODUCT_BUNDLE_IDENTIFIER`: `com.X-MOOD PLATFORM.platform.app`.
 - ملف Firebase Android وملف Firebase iOS يحملان Bundle/Application ID المطابق.
 - إعداد Android Release لا يستخدم مفتاح Debug؛ يقرأ `android/key.properties` وملف keystore محلياً، ويُفشل بناء Release عمداً عند غياب إعداد التوقيع بدلاً من إصدار APK غير آمن.
 

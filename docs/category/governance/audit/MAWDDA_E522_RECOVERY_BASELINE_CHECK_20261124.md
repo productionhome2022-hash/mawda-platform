@@ -3,8 +3,8 @@
 ## حالة هذا السجل
 - النوع: سجل تدقيق أولي، وليس قراراً جديداً.
 - النطاق: قراءة فقط؛ لم يحدث دمج كود أو حذف فروع أو تغيير إنتاج.
-- المستودع: `productionhome2022-hash/mawda-platform`
-- فرع حفظ سجل التدقيق: `codex/mawda-recovery-integration-2026-11-21`
+- المستودع: `productionhome2022-hash/x-mood-platform`
+- فرع حفظ سجل التدقيق: `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`
 
 ## 1. مرجع E522 الذي حدده المالك
 - SHA: `e522acb5a47964b529b84f49bacd9db0167a6dc5`
@@ -16,7 +16,7 @@
 ## 2. علاقة Recovery ومرجع E522
 نتيجة مقارنة GitHub:
 - Base: `e522acb5a47964b529b84f49bacd9db0167a6dc5`
-- Head: `codex/mawda-recovery-integration-2026-11-21`
+- Head: `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`
 - Status: `ahead`
 - Ahead: **399 commits**
 - Behind: **0 commits**
@@ -26,7 +26,7 @@
 
 ## 3. علاقة فرع التنفيذ الكامل ومرجع E522
 نتيجة مقارنة GitHub:
-- Head: `codex/mawda-full-platform-implementation`
+- Head: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Status: `ahead`
 - Ahead: **131 commits**
 - Behind: **0 commits**
@@ -52,7 +52,7 @@
 ### أُنجز
 - التحقق من وجود SHA الخاص بـE522 وقراءة عنوانه وملفه المتغير.
 - مقارنة E522 مع Recovery.
-- مقارنة E522 مع `codex/mawda-full-platform-implementation`.
+- مقارنة E522 مع `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - مقارنة E522 مع `main`.
 - قراءة وثيقة قرارات المالك المثبتة داخل Recovery.
 - جرد أسماء الفروع التي أعادها GitHub.

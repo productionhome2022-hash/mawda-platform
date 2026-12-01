@@ -1,4 +1,4 @@
-# Mawdda Platform 2026 — Economy Phase 1 Execution Closeout
+# X-MOOD PLATFORM 2026 — Economy Phase 1 Execution Closeout
 
 **Status:** قيد التنفيذ — hardening pass; لم يُعلن الإغلاق النهائي.
 **Branch:** `codex/featured-ads-serving-foundation`
@@ -67,7 +67,7 @@
 
 ## المرحلة الاقتصادية الشاملة — نطاق الإغلاق الموحد
 
-اعتمدت هذه المرحلة كحزمة واحدة تشمل كل المسارات الاقتصادية المشتركة في Mawdda وتطبيقاتها:
+اعتمدت هذه المرحلة كحزمة واحدة تشمل كل المسارات الاقتصادية المشتركة في X-MOOD PLATFORM وتطبيقاتها:
 
 1. **Beta Coins والمحفظة:** الرصيد، الدفاتر، التحويلات، عمولات التحويل، طلبات شراء Beta Coins، المنح المجانية، الخصوصية، وسجل العمليات.
 2. **المتاجر:** متجر Beta Coins، متجر المميزات، الأوسمة والألقاب والإطارات والثيمات والمزايا الخاصة وبقية الـSKU، مع server-side fulfillment وعدم تفعيل SKU بلا consumer خادمي.

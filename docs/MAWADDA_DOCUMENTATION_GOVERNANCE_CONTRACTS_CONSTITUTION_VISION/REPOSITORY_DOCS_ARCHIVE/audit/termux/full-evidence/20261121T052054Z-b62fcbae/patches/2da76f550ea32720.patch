@@ -5,7 +5,7 @@ index 6a6b989a..98ddd94a 100644
 @@ -314,212 +314,212 @@ This route is distinct from **Advertise Directly**. Direct advertising is for an
  
  The intake must support:
- - Creator identity and professional/display name, linked Mawdda account, preferred verified contact channel and creator category (influencer, YouTuber, public-page owner, video creator, photographer, advertising producer or extensible Owner-controlled category).
+ - Creator identity and professional/display name, linked X-MOOD PLATFORM account, preferred verified contact channel and creator category (influencer, YouTuber, public-page owner, video creator, photographer, advertising producer or extensible Owner-controlled category).
  - Platform name and exact public channel/account/post/portfolio URL, with an optional description of the creator's audience and content focus.
  - One or more presentation methods: external public URL with source platform/name; secure upload of supported image/video/design media; or a written proposal with title, description and optional attachments.
  - Mandatory explanation of the proposed content/collaboration and confirmation that the submitter has the rights or permissions needed to submit the material and authorize the proposed use. A submitted URL is not proof of ownership or usage rights.
@@ -20,11 +20,11 @@ index 6a6b989a..98ddd94a 100644
  
  The direct advertising form must support structured categories, including but not limited to: image creative, video creative, product promotion, service promotion, company/brand, retail/store, food and beverages, real estate/land, construction/contracting, digital marketing/technology, education/training, travel/hospitality, vehicles, health/beauty/personal care, events, applications/websites/digital services, and Other with a free-text category. The taxonomy is extensible and Owner-controlled; multiple applicable categories may be selected.
  
- The form collects advertiser identity/business name, Mawdda account identity, contact preference, mandatory detailed advertisement description, creative format and secure upload or external URL (including source platform/site name), requested target geography, requested display duration, and proposed/expected budget. The proposed budget may be omitted through an explicit “request an administration quote” choice. The requested duration and budget are proposals only, not accepted price, availability, booking or publication commitments.
+ The form collects advertiser identity/business name, X-MOOD PLATFORM account identity, contact preference, mandatory detailed advertisement description, creative format and secure upload or external URL (including source platform/site name), requested target geography, requested display duration, and proposed/expected budget. The proposed budget may be omitted through an explicit “request an administration quote” choice. The requested duration and budget are proposals only, not accepted price, availability, booking or publication commitments.
  
  On submission, the server creates a unique inquiry/request ID and a private conversation bound to that request. The inquiry enters an administrative review queue and is visible only to the advertiser, Owner and explicitly authorized assignees. The Owner may handle it directly, assign a named General Supervisor with suitable permissions, or route it to an Advertising Representative when appropriate. Assignment does not itself authorize the representative to act outside their own role and agreement.
  
- Administration responds through the advertiser's Mawdda account-bound private inbox/conversation. Offers must state the proposed final price, duration, placement/geographic scope and relevant terms. Preserve versioned offers, advertiser acceptance/rejection, assignment history and audit events. No direct inquiry may publish or reserve inventory automatically. Publication requires the existing Owner-controlled approval and actual-payment-confirmation gates. Any later handoff into the representative campaign workflow must preserve the original inquiry ID and audit linkage.
+ Administration responds through the advertiser's X-MOOD PLATFORM account-bound private inbox/conversation. Offers must state the proposed final price, duration, placement/geographic scope and relevant terms. Preserve versioned offers, advertiser acceptance/rejection, assignment history and audit events. No direct inquiry may publish or reserve inventory automatically. Publication requires the existing Owner-controlled approval and actual-payment-confirmation gates. Any later handoff into the representative campaign workflow must preserve the original inquiry ID and audit linkage.
  
  ### 16.5 Watch Ads is a separate member-facing system
  
@@ -86,10 +86,10 @@ index 6a6b989a..98ddd94a 100644
 -### 17.2 Selected-ad viewing surface — 75% player / 25% persistent app area
 +### 17.2 Selected-ad viewing surface — 60% player / 40% persistent app area
  
--When a member explicitly selects an ad card, open a focused viewing surface sized to approximately **75% of the usable application viewport** on mobile and desktop. Preserve approximately **25% of the usable application viewport** as an available lower/context area for the member's other Mawdda activity, such as a conversation, public room or other permitted application content.
-+When a member explicitly selects an ad card, open a focused viewing surface sized to approximately **60% of the usable application viewport** on mobile and desktop. Preserve approximately **40% of the usable application viewport** as an available lower/context area for the member's other Mawdda activity, such as a conversation, public room or other permitted application content.
+-When a member explicitly selects an ad card, open a focused viewing surface sized to approximately **75% of the usable application viewport** on mobile and desktop. Preserve approximately **25% of the usable application viewport** as an available lower/context area for the member's other X-MOOD PLATFORM activity, such as a conversation, public room or other permitted application content.
++When a member explicitly selects an ad card, open a focused viewing surface sized to approximately **60% of the usable application viewport** on mobile and desktop. Preserve approximately **40% of the usable application viewport** as an available lower/context area for the member's other X-MOOD PLATFORM activity, such as a conversation, public room or other permitted application content.
  
- This ratio refers to the usable Mawdda application viewport, not the physical display including operating-system status/navigation bars, browser chrome, safe areas or the on-screen keyboard. Respect safe areas, orientation, accessibility scaling and responsive constraints. Do not cover OS controls or trap the member in an unescapable player.
+ This ratio refers to the usable X-MOOD PLATFORM application viewport, not the physical display including operating-system status/navigation bars, browser chrome, safe areas or the on-screen keyboard. Respect safe areas, orientation, accessibility scaling and responsive constraints. Do not cover OS controls or trap the member in an unescapable player.
  
 -- The selected ad player occupies the upper approximately 75% viewing region.
 -- The lower approximately 25% remains available for the member's permitted in-app context/activity. It must not be consumed by a full-screen ad overlay.
@@ -214,8 +214,8 @@ index 6a6b989a..98ddd94a 100644
 -Featured-ad reward credits must have a distinct ledger transaction type/source marker (for example, `featured_ad_reward`) while using the canonical wallet and the already-approved experimental baseline: 2 coins per qualified view, no more than 10 eligible views / 20 coins per member per UTC day, and no more than one reward for the same member/campaign in a rolling 24-hour window. These values remain Owner-editable server configuration; this route does not create an additional bonus on top of the existing ad-view reward.
 +Featured-ad reward credits must have a distinct ledger transaction type/source marker (for example, `featured_ad_reward`) while using the canonical wallet and the already-approved experimental baseline: 2 coins per qualified view, no more than 10 eligible views / 20 coins per member per UTC day, and no more than 3 rewards for the same member/campaign in a rolling 24-hour window. These values remain Owner-editable server configuration; this route does not create an additional bonus on top of the existing ad-view reward.
  
--The 75% player / 25% persistent Mawdda activity split applies to the selected full-ad player, not to the discovery screen or the home button. The discovery screen must remain responsive and provide honest empty/error/loading states. The lower context area must preserve any existing chat/room state and remain accessible. Commercial featured placement and member reward funding/accounting are separate: an advertiser's commercial payment does not itself mint member coins, and the reward budget must be explicitly reserved by the platform's approved campaign/reward configuration.
-+The 60% player / 40% persistent Mawdda activity split applies to the selected full-ad player, not to the discovery screen or the home button. The discovery screen must remain responsive and provide honest empty/error/loading states. The lower context area must preserve any existing chat/room state and remain accessible. Commercial featured placement and member reward funding/accounting are separate: an advertiser's commercial payment does not itself mint member coins, and the reward budget must be explicitly reserved by the platform's approved campaign/reward configuration.
+-The 75% player / 25% persistent X-MOOD PLATFORM activity split applies to the selected full-ad player, not to the discovery screen or the home button. The discovery screen must remain responsive and provide honest empty/error/loading states. The lower context area must preserve any existing chat/room state and remain accessible. Commercial featured placement and member reward funding/accounting are separate: an advertiser's commercial payment does not itself mint member coins, and the reward budget must be explicitly reserved by the platform's approved campaign/reward configuration.
++The 60% player / 40% persistent X-MOOD PLATFORM activity split applies to the selected full-ad player, not to the discovery screen or the home button. The discovery screen must remain responsive and provide honest empty/error/loading states. The lower context area must preserve any existing chat/room state and remain accessible. Commercial featured placement and member reward funding/accounting are separate: an advertiser's commercial payment does not itself mint member coins, and the reward budget must be explicitly reserved by the platform's approved campaign/reward configuration.
  
  Acceptance:
  - The homepage button routes directly to the featured-ad discovery route.
@@ -231,7 +231,7 @@ index 00000000..0e124b1c
 --- /dev/null
 +++ b/docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 @@ -0,0 +1,116 @@
-+# Mawdda Platform 2026 — Economy Phase 1 Execution Closeout
++# X-MOOD PLATFORM 2026 — Economy Phase 1 Execution Closeout
 +
 +**Status:** قيد التنفيذ — hardening pass; لم يُعلن الإغلاق النهائي.
 +**Branch:** `codex/featured-ads-serving-foundation`
@@ -300,7 +300,7 @@ index 00000000..0e124b1c
 +
 +## المرحلة الاقتصادية الشاملة — نطاق الإغلاق الموحد
 +
-+اعتمدت هذه المرحلة كحزمة واحدة تشمل كل المسارات الاقتصادية المشتركة في Mawdda وتطبيقاتها:
++اعتمدت هذه المرحلة كحزمة واحدة تشمل كل المسارات الاقتصادية المشتركة في X-MOOD PLATFORM وتطبيقاتها:
 +
 +1. **Beta Coins والمحفظة:** الرصيد، الدفاتر، التحويلات، عمولات التحويل، طلبات شراء Beta Coins، المنح المجانية، الخصوصية، وسجل العمليات.
 +2. **المتاجر:** متجر Beta Coins، متجر المميزات، الأوسمة والألقاب والإطارات والثيمات والمزايا الخاصة وبقية الـSKU، مع server-side fulfillment وعدم تفعيل SKU بلا consumer خادمي.
@@ -450,10 +450,10 @@ index 72758426..064bf45e 100644
  **Latest advertising implementation note — 16 November 2026:** The homepage featured-ad entry and sixth Media Workspace reward-guidance route are present as UI scaffolding. The dedicated featured campaign serving and wallet-credit path remain intentionally unavailable until their server-side eligibility, daily caps, rolling cooldown, payment/approval gates, audit and member-history integration are complete and tested.
  
  
- ## تحديث تنفيذ — بوابة صُنّاع مودة وقرار الويب الحصري (2026-11-16)
+ ## تحديث تنفيذ — بوابة صُنّاع X-MOOD PLATFORM وقرار الويب الحصري (2026-11-16)
  
  أضيفت في فرع التطوير، دون تشغيل اختبارات أو محاكاة في هذه الدفعة:
- - نموذج تقديم طلب عضوية صُنّاع مودة مع مسار عضو إنتاج/مرشح إشراف، التخصصات العشرة، الخبرة والأدوات والمشاريع والشركات والإنجازات وروابط السيرة وملف الأعمال ووصف الدور وإجابات المقابلة وموافقة مستقلة على تجربة إبداعية وتأكيد الحقوق.
+ - نموذج تقديم طلب عضوية صُنّاع X-MOOD PLATFORM مع مسار عضو إنتاج/مرشح إشراف، التخصصات العشرة، الخبرة والأدوات والمشاريع والشركات والإنجازات وروابط السيرة وملف الأعمال ووصف الدور وإجابات المقابلة وموافقة مستقلة على تجربة إبداعية وتأكيد الحقوق.
  - Callable خادمي باسم submitProductionApplication مع App Check وهوية موثقة وبوابة الويب الحصرية، تحقق مركزي للمدخلات، idempotency، تخزين طلب غير مفعل، وسجل تدقيق.
  - Callable للمالك لعرض الطلبات ومراجعتها مع optimistic version checks وانتقالات حالات محددة وسجل تدقيق.
  - شاشة مراجعة للمالك مرتبطة بلوحة Super Admin وتظهر على الويب فقط.
@@ -488,7 +488,7 @@ index 72758426..064bf45e 100644
  - Static review confirmed that 13 web-only callable paths enforce Firebase App Check and the server-side approved-app allowlist.
  - The current client does not initialize App Check: no `firebase_app_check` entry exists in `pubspec.yaml` or `pubspec.lock`; `lib/main.dart` initializes Firebase Core only; `web/index.html` contains no App Check bootstrap.
  - `MAWDDA_LEGAL_PORTAL_APP_IDS` defaults to an empty string. This is correctly fail-closed, but it means no web App ID is currently authorized.
- - Tracked as [Issue #19](https://github.com/productionhome2022-hash/mawda-platform/issues/19). The portal callables are not yet proven operational. Do not weaken App Check or add Android/iOS IDs to the allowlist.
+ - Tracked as [Issue #19](https://github.com/productionhome2022-hash/x-mood-platform/issues/19). The portal callables are not yet proven operational. Do not weaken App Check or add Android/iOS IDs to the allowlist.
  - Next safe work: add a compatible FlutterFire App Check dependency and web initialization using an owner-provided Firebase-registered site key; update the lockfile with the pinned Flutter toolchain; then validate in a dedicated non-production Firebase app after explicit authorization. No production Firebase change is authorized.
  
  
@@ -553,7 +553,7 @@ index 72758426..064bf45e 100644
  - Static review found that `markCallConnected` returned the previously stored connected state before independently checking whether the five-minute server deadline had elapsed. Other call operations and the scheduled cleanup already expired overdue sessions, but a stale/replayed connection-confirmation request could still receive a successful idempotent response until another expiry path ran.
  - The callable now invokes the existing server-side expiry transaction before accepting a connection confirmation and rejects an expired session with `deadline-exceeded`. It also checks the persisted deadline again inside the confirmation transaction to guard the boundary race. The existing expiry helper closes the session and releases only matching participant locks.
  - Extended `call-signaling.integration.test.js` to set an expired server deadline and verify that a connection-confirmation replay is rejected before a separate active-call lookup occurs.
- - Added the call-signaling emulator integration suite to `.github/workflows/mawdda-domain-regression.yml`, so this critical lifecycle test runs on future pushes to the development branch.
+ - Added the call-signaling emulator integration suite to `.github/workflows/X-MOOD PLATFORM-domain-regression.yml`, so this critical lifecycle test runs on future pushes to the development branch.
  - Commits: backend fix `cc7a7c73db63e87dc29ef31e2ef93711ac809b9e`; integration regression `c67a11c2e94993eb4cf707c1c262c710e97d8acc`; CI workflow `7c8e6985ddf11ef32417e7b61c1bce9fe373cf9a`.
  - Validation status: code and test changes are committed; exact-head CI/emulator results are pending. This is a narrow signaling lifecycle hardening, not completion of paid call entitlements, metered billing, quota display, or real-device WebRTC acceptance.
  - No Firebase production resources, billing, TURN secrets, production data, merge, or deployment were changed.
@@ -567,7 +567,7 @@ index 72758426..064bf45e 100644
  - Added an emulator integration regression with 101 expired campaigns and one eligible campaign, asserting the eligible campaign remains discoverable despite the expired prefix.
  - Added the engagement-rewards integration suite to the domain-regression workflow.
  - Commit: `084c79b2a278429873c3b29c68ef9118a7166e04`.
- - Exact-head CI evidence: GitHub Actions run `44179510781` completed successfully on this SHA. Both Flutter UI analysis/widget tests and the retention/room reservation emulator regression job (which also runs call signaling and timed-ad reward integration tests) succeeded. The standalone `Validate Mawda` workflow was still running at the time of this traceability update; its outcome must be checked separately.
+ - Exact-head CI evidence: GitHub Actions run `44179510781` completed successfully on this SHA. Both Flutter UI analysis/widget tests and the retention/room reservation emulator regression job (which also runs call signaling and timed-ad reward integration tests) succeeded. The standalone `Validate X-MOOD PLATFORM` workflow was still running at the time of this traceability update; its outcome must be checked separately.
  - Scope boundary: this fixes campaign discovery ordering only. It does not complete geographic featured-ad campaign serving, the separate featured showcase UI, advertising intake/review/payment workflows, or release acceptance. No production Firebase resources, billing, deployment, merge to `main`, or production data were changed.
  
  
@@ -586,9 +586,9 @@ index 72758426..064bf45e 100644
  
  ### Exact development-head validation
  - Development branch HEAD verified through Git refs: `c759083e04ffd98616691c2e736207095aaf2dbc`.
- - Validate Mawda run [44183645018](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44183645018) completed successfully on that exact SHA. All three jobs passed: Flutter analysis/tests/Web build; Cloud Functions compile/unit tests; isolated ClamAV scanner tests/image build.
- - Mawdda domain regression run [44183645008](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44183645008) completed successfully on the same SHA; both Flutter UI/widget and backend emulator regression jobs passed.
- - CodeQL run [44183648075](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44183648075) completed successfully, including JavaScript/TypeScript and Actions analysis.
+ - Validate X-MOOD PLATFORM run [44183645018](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44183645018) completed successfully on that exact SHA. All three jobs passed: Flutter analysis/tests/Web build; Cloud Functions compile/unit tests; isolated ClamAV scanner tests/image build.
+ - X-MOOD PLATFORM domain regression run [44183645008](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44183645008) completed successfully on the same SHA; both Flutter UI/widget and backend emulator regression jobs passed.
+ - CodeQL run [44183648075](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44183648075) completed successfully, including JavaScript/TypeScript and Actions analysis.
  - This is exact-head automated CI evidence only. It does not prove live Firebase/GCS/Cloud Run behavior, physical-device acceptance, 5,000-persona completion, or release readiness.
  
  ### Featured advertising — AD-001 remains the first implementation priority
@@ -605,9 +605,9 @@ index 72758426..064bf45e 100644
  - CALL-002 remains unimplemented: no connected-time metering, atomic per-party billing allocation, balance debit or call wallet ledger. The approved 120/400 per-minute allocation rules are not sufficient to infer a rounding/billing unit; owner decision is still required before enabling paid continuation.
  
  ### 5,000-persona lab
- - Lab PR #2 retry branch is at `f024ebda492add4028f0ffb2a6901953e9ece48b`; its harness validation run [43772590541](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43772590541) passed.
- - Lab PR #3 contention/runtime branch validation run [43783308441](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43783308441) passed on `f148e25f5bd6579c3f5f301db3b0b0f588817557).
- - The latest full simulation available in the audit, run [43773980276](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/43773980276), failed at RSVP contention (851/5,000 lifecycle completions). Harness validation is not a full simulation. No 5,000/5,000 acceptance is claimed.
+ - Lab PR #2 retry branch is at `f024ebda492add4028f0ffb2a6901953e9ece48b`; its harness validation run [43772590541](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43772590541) passed.
+ - Lab PR #3 contention/runtime branch validation run [43783308441](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43783308441) passed on `f148e25f5bd6579c3f5f301db3b0b0f588817557).
+ - The latest full simulation available in the audit, run [43773980276](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/43773980276), failed at RSVP contention (851/5,000 lifecycle completions). Harness validation is not a full simulation. No 5,000/5,000 acceptance is claimed.
  - The connected GitHub actions interface exposes run/job reads and reruns, but no workflow-dispatch operation; a new full simulation has not been dispatched.
  
  ### Execution order
@@ -626,7 +626,7 @@ index 72758426..064bf45e 100644
 +- The callable uses the existing featured placement/rotation selector. It returns only campaign display metadata and explicitly reports `rewardEligible: false`; it does not create sessions, expose media URLs, charge advertisers or award coins.
 +- Connected `FeaturedAdsScreen` to the callable with loading, retry/error, empty and campaign-card states. Region changes reload the server feed. No client-side Firestore access was introduced.
 +- Added a Firestore composite index for the active featured campaign query and emulator integration coverage for geographic filtering, priority order, excluded/unpaid/withdrawn/unapproved campaigns, invalid geography, inactive membership and the invariant that discovery never changes coins or wallet ledger.
-+- Draft PR: https://github.com/productionhome2022-hash/mawda-platform/pull/21
++- Draft PR: https://github.com/productionhome2022-hash/x-mood-platform/pull/21
 +- **Status: implemented, not yet tested.** No Actions check runs or jobs had been created for the feature branch/PR at the time of this record. Do not treat static review as TypeScript/Flutter/emulator test success.
 +- **AD-001 remains open.** Still required: owner-only campaign create/edit/review/withdrawal workflow and audit, trusted creative serving from security-approved owner media, full-ad player and server sessions/heartbeats, UTC daily and rolling campaign caps, atomic distinct `featured_ad_reward` wallet ledger with replay/concurrency tests, member reward-history endpoint/UI, responsive 60/40 selected-player layout, and exact-head CI/emulator/widget/security acceptance.
 +- No production Firebase data/configuration, billing, live payment, deployment, `main`, or member wallet was changed.
@@ -636,12 +636,12 @@ index 72758426..064bf45e 100644
 +
 +- Owner control plane added for featured campaign list/create/update/approval/publication/pause/withdrawal with hash-linked owner audit events.
 +- Campaign publication fails closed unless an owner-approved, payment-confirmed campaign has a security-approved advertisement creative; withdrawn campaigns cannot serve.
-+- Security-approved owner media is delivered through the existing Mawdda secure media bucket and exact processed-derivative/generation/hash metadata checks, with short-lived signed URLs. Quarantined originals are not exposed.
++- Security-approved owner media is delivered through the existing X-MOOD PLATFORM secure media bucket and exact processed-derivative/generation/hash metadata checks, with short-lived signed URLs. Quarantined originals are not exposed.
 +- Dedicated featured viewing sessions, server heartbeats and completion verification were added. Featured previews remain non-rewardable.
 +- Experimental reward policy remains server-authoritative and versioned: 2 coins/qualified view, 10 rewarded views and 20 coins per UTC day, maximum 3 rewards for the same member/campaign in a rolling 24-hour window. Policy can be owner-edited; invalid configuration fails closed.
 +- Reward completion uses a single canonical member wallet balance plus a distinct `featured_ad_reward` ledger entry and transaction ID derived from the viewing session. Daily counters, rolling campaign timestamps, campaign budget and session state are updated atomically to protect against replay/concurrency.
 +- Member reward history is exposed through `getMyFeaturedAdRewardHistory`; no other member's history is returned.
-+- Selected-ad player UI is implemented as an explicit responsive **60% player / 40% remaining Mawdda context** split using flex 6:4. This supersedes the stale 75/25 wording previously present in the advertising workspace specification; the specification has been corrected on this branch.
++- Selected-ad player UI is implemented as an explicit responsive **60% player / 40% remaining X-MOOD PLATFORM context** split using flex 6:4. This supersedes the stale 75/25 wording previously present in the advertising workspace specification; the specification has been corrected on this branch.
 +- Owner dashboard UI added at `lib/screens/owner_featured_ads_dashboard_screen.dart`.
 +- Integration coverage added for owner lifecycle, security-approved creative gate, reward replay/concurrency and withdrawal. Exact-head CI still required before this work is considered tested/complete.
 +
@@ -668,13 +668,13 @@ index 72758426..064bf45e 100644
 +- Added emulator integration coverage for independent creative rejection/approval, owner payment confirmation, campaign pause/resume/terminal withdrawal, concurrent reward claims, replay, reward ledger/history/policy summary, withdrawal heartbeat revocation, abandoned-session close, invalid derivative session-orphan prevention and owner-only advertisement upload intake.
 +- **Current branch head for this pass:** `933d2299c5ea9dc66806946e4e0a00bcd9bd25d6`.
 +- **Verification:** GitHub currently reports commit status `pending`, with zero check runs and zero workflow runs for this exact head. No Flutter analysis, TypeScript build, Firestore emulator integration, Storage emulator integration or widget test has been observed running for this head. The code is therefore implemented but unverified.
-+- PR #21 remains Draft, open, targeting `codex/mawda-full-platform-implementation`. No merge to `main`, deployment, production Firebase mutation, paid-resource activation or live wallet mutation occurred.
++- PR #21 remains Draft, open, targeting `codex/X-MOOD PLATFORM-full-platform-implementation`. No merge to `main`, deployment, production Firebase mutation, paid-resource activation or live wallet mutation occurred.
 diff --git a/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md b/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
 index a36bd583..755d9b03 100644
 --- a/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
 +++ b/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
 @@ -1,158 +1,159 @@
- # سجل القرارات المعتمدة وتتبع التنفيذ — MAWADDA 2026
+ # سجل القرارات المعتمدة وتتبع التنفيذ — X-MOOD PLATFORM 2026
  
  هذا السجل يربط قرارات المالك بالرؤية والدستور والتنفيذ والاختبارات. عند التعارض، تكون أحدث موافقة صريحة للمالك هي المرجع، ويجب تصحيح الوثائق والكود قبل التنفيذ. لا تعني حالة «معتمد» أن الميزة منفذة.
  
@@ -745,9 +745,9 @@ index a36bd583..755d9b03 100644
  | ID | Approved decision | Required implementation / acceptance gate | Status |
  |---|---|---|---|
 -| STORE-003 | One central commercial engine for every current/future store, feature, title, badge, medal, membership and product; durations 24 hours, one week, one month; separate owner-set price for each; configurable quantities, limits, renewal and enable/disable; permanent items supported | Shared catalog schema, owner settings UI/API, price snapshots, entitlement fulfillment and expiry, future-SKU contract tests | Approved — implementation to be reconciled and extended |
--| MEDIA-003 | Mawdda Media Saver is one paid product across direct chats, public rooms and rented private rooms; saves images/GIF/video/audio locally; does not extend server retention | Backend entitlement check on every save; local save flow; expiry and retention tests; no server timer reset | Approved — implementation not yet evidenced as complete |
+-| MEDIA-003 | X-MOOD PLATFORM Media Saver is one paid product across direct chats, public rooms and rented private rooms; saves images/GIF/video/audio locally; does not extend server retention | Backend entitlement check on every save; local save flow; expiry and retention tests; no server timer reset | Approved — implementation not yet evidenced as complete |
 +| STORE-003 | One central commercial engine for every current/future store, feature, title, badge, medal, membership and product; durations 24 hours, one week, one month; separate owner-set price for each; configurable quantities, limits, renewal and enable/disable; permanent items supported | Shared catalog schema, owner settings UI/API, price snapshots, entitlement fulfillment and expiry, future-SKU contract tests | **قيد الإغلاق:** central catalog/purchase/ledger/entitlement path موجود، وتم ربط مكالمات 24h/7d/30d ووضع التخفي؛ exact-head E2E/Flutter validation وبقية SKU gates ما زالت مطلوبة. |
-+| MEDIA-003 | Mawdda Media Saver is one paid product across direct chats, public rooms and rented private rooms; saves images/GIF/video/audio locally; does not extend server retention | Backend entitlement check on every save; local save flow; expiry and retention tests; no server timer reset | **قيد الإغلاق:** server entitlement gate + safe-derivative delivery capability added and client service exposed; local device save adapter and full direct/public/rented-room end-to-end evidence remain open. |
++| MEDIA-003 | X-MOOD PLATFORM Media Saver is one paid product across direct chats, public rooms and rented private rooms; saves images/GIF/video/audio locally; does not extend server retention | Backend entitlement check on every save; local save flow; expiry and retention tests; no server timer reset | **قيد الإغلاق:** server entitlement gate + safe-derivative delivery capability added and client service exposed; local device save adapter and full direct/public/rented-room end-to-end evidence remain open. |
 +| ECON-PRIV-001 | `hide_coins_30d` hides the member's coin balance from profile visitors, including friends and moderators; the profile owner and the single platform owner/Super Admin retain visibility | Server projection omits `coins` for unauthorized viewers and returns a locked indicator; owner/self visibility tests; moderators are not treated as management | **Implemented on development branch; exact-head integration/Flutter evidence pending** |
  | ECON-001 | Initial financial planning baseline: 1,000 monthly active members; target no more than USD 10/month in Google/Firebase billable charges after applicable no-cost usage. Operate to an estimated USD 7.50 ceiling and retain USD 2.50 contingency. This is not a provider-guaranteed hard cap. | Added `functions/src/platform-economic-policy.ts` with project-level no-cost planning baselines and thresholds; added tests; documented protect-mode design and provider billing limitations. | Planning policy and tests committed on development branch only; not connected to live billing or usage enforcement. | Must verify actual bucket region/SKUs, enable billing export only with owner approval, implement measured storage/egress/processing ledger and project-wide quotas, wire alerts/circuit-breakers, run 1,000-MAU profile in isolated 5,000-persona lab, and reconcile actual invoices. Preserve core text chat and safety flows during protect mode. |
  | MEDIA-004 | Owner-approved technical ceilings: images 3 MiB; GIF 3 MiB/20 seconds/50 frames (40MP aggregate frame-pixel ceiling); chat/room audio 5 MiB/60 seconds; video source 25 MiB and safe derivative 15 MiB/90 seconds; owner-verified PDF 20 MiB only. Live microphone recordings remain hard-capped at 60 seconds across direct/public/rented rooms. | Updated backend MIME ceilings for every supported image/audio type; client-side file-length preflight; scanner source-download cap 25 MiB; GIF/audio/video/PDF derivative contracts and delivery checks; scanner and backend test assertions aligned. | Partial implementation committed on development branch; exact-head validation is running and has not yet passed. | Still required: end-to-end picker/composer audit, exact-head CI success, versioned owner-configurable role/category/entitlement budgets, global system budget, verified storage byte-hours/egress/processing accounting, quota reconciliation and 5,000-persona cost/load evidence. Existing per-user reservations (5 concurrent, 150 MiB reserved active bytes, 500 MiB daily upload bytes, 100 uploads/day) are admission controls, not a storage/egress cost ledger. No prices or new entitlements are inferred. |
@@ -776,7 +776,7 @@ index a36bd583..755d9b03 100644
  
  ## GOV-004 — Cross-project owner-control agreement
  **Owner direction — 15 November 2026**
- - Establish `docs/OWNER_CONTROL_MASTER_AGREEMENT.md` (OCA-001) as the reusable governance baseline for Mawdda and future owner-controlled projects.
+ - Establish `docs/OWNER_CONTROL_MASTER_AGREEMENT.md` (OCA-001) as the reusable governance baseline for X-MOOD PLATFORM and future owner-controlled projects.
  - Extend owner protections beyond coding and credentials to ownership/IP, account and asset control, data/privacy, finance, third parties, vendor lock-in, security, auditability, handover, and revocation of permissions.
  - New projects must copy and tailor OCA-001 before substantive development; each repository must record project-specific acceptance and implementation evidence.
  - This repository change is a governance document, not proof that external parties have signed it or that legal enforceability is guaranteed. Obtain appropriate signed IP/confidentiality/data-processing agreements and local legal review where needed.
@@ -786,7 +786,7 @@ index a36bd583..755d9b03 100644
  
  **Decision:** ChatGPT and Gemini are provider-operated AI services, not employees or contractors hired by the project owner merely through free or paid subscriptions. Subscription fees are payable to the service provider, not as wages to the assistants. The owner incurs no salary, wage, bonus, commission, profit-share, equity, or employment-benefit obligation to either assistant solely by using those services or receiving their technical outputs. Any human contractor or employee requires a separate agreement. This internal rule does not waive or determine the legal obligations of OpenAI, Google, or any other third party.
  
- **Authority and scope:** Owner-approved on 15 November 2026. Applies to Mawdda governance and is incorporated into OCA-001 section 26. It is an internal project rule, not a contract binding a third party.
+ **Authority and scope:** Owner-approved on 15 November 2026. Applies to X-MOOD PLATFORM governance and is incorporated into OCA-001 section 26. It is an internal project rule, not a contract binding a third party.
  
  **Implementation evidence:** OCA-001 updated in the development branch; project constitution and master charter cross-reference this decision. No external provider terms or legal relationship has been modified.
  
@@ -806,8 +806,8 @@ index a36bd583..755d9b03 100644
  
  | ID | Approved decision | Required implementation / acceptance gate | Status |
  |---|---|---|---|
- | PLAT-001 | MAWADDA is one unified platform accessible across supported operating systems, browsers, device classes and screen sizes. One identity and shared backend govern web, installed web app and native clients; platform differences must not create separate wallets, entitlements, prices or authorization rules. | Responsive/adaptive layouts, RTL/LTR and breakpoint coverage; shared authenticated backend; documented per-platform capability matrix; security and accessibility review. | Approved — existing foundations require end-to-end reconciliation and platform acceptance. |
- | DIST-001 | The public landing experience, before registration/login, must clearly present three access choices: (1) Android APK download/install; (2) install MAWADDA as a desktop web app where supported; (3) iOS native app marked “coming soon / in preparation” until the owner funds and approves Apple distribution. Do not expose a fake or unavailable download link. | APK button is enabled only for a verified, release-signed artifact whose signing certificate matches the owner's established Android upload/release key; desktop button uses native browser install prompt where available and accurate browser-specific fallback guidance; iOS card is explicitly informational and has no download action. | Approved — UI and release artifact acceptance remain open. |
+ | PLAT-001 | X-MOOD PLATFORM is one unified platform accessible across supported operating systems, browsers, device classes and screen sizes. One identity and shared backend govern web, installed web app and native clients; platform differences must not create separate wallets, entitlements, prices or authorization rules. | Responsive/adaptive layouts, RTL/LTR and breakpoint coverage; shared authenticated backend; documented per-platform capability matrix; security and accessibility review. | Approved — existing foundations require end-to-end reconciliation and platform acceptance. |
+ | DIST-001 | The public landing experience, before registration/login, must clearly present three access choices: (1) Android APK download/install; (2) install X-MOOD PLATFORM as a desktop web app where supported; (3) iOS native app marked “coming soon / in preparation” until the owner funds and approves Apple distribution. Do not expose a fake or unavailable download link. | APK button is enabled only for a verified, release-signed artifact whose signing certificate matches the owner's established Android upload/release key; desktop button uses native browser install prompt where available and accurate browser-specific fallback guidance; iOS card is explicitly informational and has no download action. | Approved — UI and release artifact acceptance remain open. |
  | PWA-001 | Explain that browser menus may offer “Install app”, “Add to Home Screen”, or “Add to Dock”; on iOS, guide users through Share → Add to Home Screen. Distinguish an installed standalone PWA from a bookmark/shortcut that opens a browser tab. Never claim the prompt can be forced: browser/OS controls eligibility and presentation. | Test Chrome/Edge desktop install, Safari macOS Add to Dock where supported, iOS Safari home-screen installation, and fallback browsers; verify standalone display, app identity/icons, launch URL, updates, accessibility and offline behavior. | Approved — existing manifest and install guidance are partial foundations, not proof of acceptance. |
  | ANDROID-REL-001 | Launch Android distribution must use the owner's existing Android keystore identity; do not generate a replacement key or sign public release APKs with the debug key. Private key and passwords must never enter source control or chat. | Secure secret delivery, reproducible release signing, apksigner verification, certificate SHA-256 comparison to the owner's preserved certificate, version/build metadata, clean-device install/update test and archived artifact checksum. If key bytes or credentials are not securely available, block public APK release and request secure owner-side provisioning. | Approved — local keystore creation was previously verified, but secure GitHub secret provisioning and a matching signed release artifact are not yet evidenced. |
  
@@ -818,7 +818,7 @@ index a36bd583..755d9b03 100644
  - Desktop install must call the browser's install prompt only after the browser exposes it. If unavailable, show contextual instructions for the browser menu. Avoid falsely labeling a shortcut as a standalone app.
  - iPhone/iPad guidance must explain Share → Add to Home Screen; mention that some browser versions may offer “Add to Home Screen” or a shortcut rather than a native iOS app.
  - Keep the native iOS card visible but explicitly “قريباً — تطبيق iOS قيد التجهيز” until Apple signing/distribution is separately funded and approved.
- - Keep the landing experience responsive, keyboard accessible, screen-reader labelled, localized, and consistent with the approved MAWADDA brand.
+ - Keep the landing experience responsive, keyboard accessible, screen-reader labelled, localized, and consistent with the approved X-MOOD PLATFORM brand.
  - The PWA cache must not expose private messages, wallet data, credentials, or account-specific sensitive content after logout/account switching. Test logout, account switching, stale cache, service-worker update and offline states.
  - Every requirement above must link to concrete source files, automated tests, platform/device acceptance evidence, and a release checklist entry. A manifest, install prompt, successful web build, or debug APK alone is not acceptance.
  - These decisions do not authorize deployment, Firebase/production changes, paid services, Apple enrollment, or merging to main.
@@ -826,7 +826,7 @@ index a36bd583..755d9b03 100644
  
  ## ANDROID-REL-002 — Android release signing custody and iOS deferral (owner clarification, 15 November 2026)
  
- - Android upload/signing identity remains the owner's existing keystore: `mawdda-identity-key.jks`, alias `mawdda-identity`, RSA-2048, certificate SHA-256 `21:F9:E6:01:80:E2:03:8D:DD:57:4E:DC:F1:2A:63:4B:C6:25:D9:BA:3F:65:53:B2:9D:61:70:62:C6:36:84:56`. The previously verified entry type was `PrivateKeyEntry`; do not generate a replacement key.
+ - Android upload/signing identity remains the owner's existing keystore: `X-MOOD PLATFORM-identity-key.jks`, alias `X-MOOD PLATFORM-identity`, RSA-2048, certificate SHA-256 `21:F9:E6:01:80:E2:03:8D:DD:57:4E:DC:F1:2A:63:4B:C6:25:D9:BA:3F:65:53:B2:9D:61:70:62:C6:36:84:56`. The previously verified entry type was `PrivateKeyEntry`; do not generate a replacement key.
  - The owner reports having created and transferred the key material previously. Repository review does not establish that the JKS bytes and passwords were provisioned to GitHub Actions Secrets. The key must never be committed, pasted into chat, or placed in an ordinary workflow artifact.
  - Current Gradle configuration fails closed for Release when local `android/key.properties`/keystore configuration is absent. The current native workflow builds **Debug** only; it is not a signed Release APK workflow. No signed Release artifact or signature-match verification is evidenced.
  - Future signing gate: provision the existing keystore and its passwords through an approved encrypted secret channel (for example, repository Actions Secrets), build Release without exposing credentials, verify the resulting APK with `apksigner`, and compare its signer certificate SHA-256 with the fingerprint above. Then verify install/update compatibility on a physical Android device. Do not publish the APK until every check passes.
@@ -854,7 +854,7 @@ index a36bd583..755d9b03 100644
  
  ## CREATOR-001 — Fifth Media Workspace route: Creator Content & Influencer Proposals (16 November 2026)
  
- **Authority:** Explicit owner approval in the Mawdda HQ conversation on 16 November 2026. This is a binding product-scope decision, not evidence of implementation or legal clearance.
+ **Authority:** Explicit owner approval in the X-MOOD PLATFORM HQ conversation on 16 November 2026. This is a binding product-scope decision, not evidence of implementation or legal clearance.
  
  - Add a fifth peer-level Media Workspace destination named **Creator Content & Influencer Proposals** for influencers, YouTubers, public-page owners, video creators, photographers and advertising-content producers.
  - Creators may submit a public channel/account/post/portfolio URL, supported media uploaded through the secure media pipeline, or a written proposal with optional attachments. The platform/source name and a substantive proposal description are required.
@@ -899,12 +899,12 @@ index a36bd583..755d9b03 100644
  | المعرّف | القرار المعتمد من المالك | حالة التنفيذ / بوابة القبول |
  |---|---|---|
  | LAUNCH-PAY-001 | المرحلة الأولى بلا بوابة دفع أو checkout أو تحصيل آلي؛ الاتفاق والدفع بالتواصل المباشر مع Owner/Super Admin فقط، والاعتماد اليدوي بعد تحقق خارجي موثق | مسار طلبات الشراء اليدوي موجود جزئياً؛ يلزم إثبات سجل التدقيق الكامل، حماية MFA، واختبارات عدم إصدار الكوينز قبل اعتماد المالك |
- | LAUNCH-APK-001 | موقع Mawdda قناة APK الأساسية والموصى بها، وليست حصرية؛ يجوز التوزيع عبر قنوات موثوقة إضافية بموافقة المالك | أضيفت سياسة exact-host لروابط HTTPS وقائمة مضيفين معتمدة؛ يلزم ضبط النطاق الأساسي والمرايا، بناء Release موقّع، اختبار الأجهزة والنشر العام |
- | LAUNCH-SIGN-001 | كل القنوات توزع التطبيق الرسمي نفسه وبهوية توقيع Mawdda المتوافقة؛ لا APK غير موقع أو Debug | workflow توقيع يدوي موجود لكنه لم يثبت تشغيله؛ النسخ الاحتياطية المشفرة والأسرار والبناء والتحقق الفعلي ما زالت بوابات مفتوحة |
+ | LAUNCH-APK-001 | موقع X-MOOD PLATFORM قناة APK الأساسية والموصى بها، وليست حصرية؛ يجوز التوزيع عبر قنوات موثوقة إضافية بموافقة المالك | أضيفت سياسة exact-host لروابط HTTPS وقائمة مضيفين معتمدة؛ يلزم ضبط النطاق الأساسي والمرايا، بناء Release موقّع، اختبار الأجهزة والنشر العام |
+ | LAUNCH-SIGN-001 | كل القنوات توزع التطبيق الرسمي نفسه وبهوية توقيع X-MOOD PLATFORM المتوافقة؛ لا APK غير موقع أو Debug | workflow توقيع يدوي موجود لكنه لم يثبت تشغيله؛ النسخ الاحتياطية المشفرة والأسرار والبناء والتحقق الفعلي ما زالت بوابات مفتوحة |
  | LAUNCH-PWA-001 | تثبيت نسخة الويب كتطبيق PWA في المرحلة الأولى على Android وSafari iOS ومتصفحات سطح المكتب المدعومة | manifest وإرشادات التثبيت موجودة؛ يلزم اختبار installability فعلي لكل متصفح/جهاز وتوثيق القيود |
  | LAUNCH-IOS-001 | تأجيل التطبيق الأصلي ومتجر Apple ورسوم العضوية؛ لا يُخلط Safari PWA مع تطبيق iOS أصلي | قرار موثق؛ التسجيل الأصلي والتوقيع والاختبارات والنشر مؤجلة |
  | LAUNCH-PLAY-001 | تأجيل Google Play ورسوم Play Console إلى ما بعد نجاح التجربة وموافقة المالك | قرار موثق؛ عند الانتقال يجب إعداد حزمة المتجر المناسبة (AAB عادة للتطبيقات الجديدة) واختبار توافق التوقيع والتحديث |
- | ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع Mawdda؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
+ | ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع X-MOOD PLATFORM؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
  | LAUNCH-CLOUD-001 | عدم تفعيل Blaze أو خدمات/اشتراكات مدفوعة أو إجراء نشر/تغيير إنتاجي دون موافقة منفصلة وتقدير تكلفة وأهلية | قرار موثق؛ لم يتم تفعيل فوترة أو نشر إنتاجي ضمن هذا التغيير |
  
  **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
@@ -918,7 +918,7 @@ index a36bd583..755d9b03 100644
  - أُضيف تحقق آلي لهويات Android وiOS الإنتاجية في `functions/scripts/validate-firebase-config.cjs` واختبارات لها. غياب ملف Google Services الإنتاجي أو عدم التطابق يمنع بناء الإصدار.
  - لم يُقدّم المالك بعد سر ملف Google Services الإنتاجي في هذه المراجعة، ولذلك لم يُشغّل workflow الموقّع ولم تُنتج حزم Release.
 +
-+| ECON-NAMING-001 | الاسم التجاري الرسمي للعملة الافتراضية في Mawdda هو **Beta Coins / بيتا كوينز**، ويُستخدم في واجهات المستخدم والمتاجر والمكافآت والإشعارات بدلاً من Coins منفردة. المعرفات التقنية الحالية مثل `coins` وواجهات البيانات لا تُعاد تسميتها لمجرد التغيير التجاري. | واجهات Flutter والنصوص المرئية، مع الحفاظ على schema/API identifiers الحالية حتى تنفيذ migration تقنية مستقلة عند الحاجة. | **معتمد للتنفيذ على فرع التطوير** |
++| ECON-NAMING-001 | الاسم التجاري الرسمي للعملة الافتراضية في X-MOOD PLATFORM هو **Beta Coins / بيتا كوينز**، ويُستخدم في واجهات المستخدم والمتاجر والمكافآت والإشعارات بدلاً من Coins منفردة. المعرفات التقنية الحالية مثل `coins` وواجهات البيانات لا تُعاد تسميتها لمجرد التغيير التجاري. | واجهات Flutter والنصوص المرئية، مع الحفاظ على schema/API identifiers الحالية حتى تنفيذ migration تقنية مستقلة عند الحاجة. | **معتمد للتنفيذ على فرع التطوير** |
 diff --git a/firestore.indexes.json b/firestore.indexes.json
 index e5a12eae..57091377 100644
 --- a/firestore.indexes.json
@@ -1083,7 +1083,7 @@ index ead41e0a..21dbb757 100644
 -  { itemId: "hide_coins_30d", name: "إخفاء رصيد الكوينز", description: "إخفاء رصيد الكوينز في الملف لمدة 30 يوماً", category: "privacy", priceCoins: 1000, durationDays: 30, sortOrder: 130 },
 +  { itemId: "hide_coins_30d", name: "إخفاء رصيد بيتا كوينز", description: "إخفاء رصيد بيتا كوينز في الملف لمدة 30 يوماً", category: "privacy", priceCoins: 1000, durationDays: 30, sortOrder: 130 },
    { itemId: "ghost_mode_7d", name: "وضع التخفي", description: "إعداد خصوصية التخفي لمدة 7 أيام", category: "privacy", priceCoins: 1800, durationDays: 7, sortOrder: 140 },
-+  { itemId: "media_saver_7d", name: "Mawdda Media Saver — أسبوع", description: "حفظ الوسائط المدعومة محلياً لمدة أسبوع؛ لا يمدد الاحتفاظ على الخادم", category: "media_saver", priceCoins: 200, durationDays: 7, sortOrder: 170 },
++  { itemId: "media_saver_7d", name: "X-MOOD PLATFORM Media Saver — أسبوع", description: "حفظ الوسائط المدعومة محلياً لمدة أسبوع؛ لا يمدد الاحتفاظ على الخادم", category: "media_saver", priceCoins: 200, durationDays: 7, sortOrder: 170 },
  ];
 diff --git a/functions/src/index.ts b/functions/src/index.ts
 index f996aee7..53fce04e 100644
@@ -1776,7 +1776,7 @@ index f996aee7..53fce04e 100644
 +  const giverRef = db.collection("users").doc(giverUid);
 +  const recipientRef = db.collection("users").doc(recipientUid);
 +  const itemRef = db.collection("storeCatalog").doc(itemId);
-+  const giftId = createHash("sha256").update(`mawdda-store-gift-v1:${giverUid}:${recipientUid}:${requestId}`).digest("hex");
++  const giftId = createHash("sha256").update(`X-MOOD PLATFORM-store-gift-v1:${giverUid}:${recipientUid}:${requestId}`).digest("hex");
 +  const giftRef = db.collection("storeGifts").doc(giftId);
 +  const giverLedgerRef = giverRef.collection("walletLedger").doc(`gift_${giftId}`);
 +  const recipientLedgerRef = recipientRef.collection("entitlementGiftLedger").doc(giftId);
@@ -1894,7 +1894,7 @@ index f996aee7..53fce04e 100644
    requestId: string,
    reason: string,
  ): Promise<Record<string, unknown>> {
-   const grantId = createHash("sha256").update(`mawdda-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
+   const grantId = createHash("sha256").update(`X-MOOD PLATFORM-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
    const memberRef = db.collection("users").doc(targetUid);
    const itemRef = db.collection("storeCatalog").doc(itemId);
    const entitlementRef = memberRef.collection("entitlements").doc(itemId);
@@ -2987,7 +2987,7 @@ index f996aee7..53fce04e 100644
    if (!result.idempotentReplay) {
      await Promise.all(recipientUids.map((uid) => sendPushToMember(
        uid, input.mode === "video" ? "مكالمة مرئية واردة" : "مكالمة صوتية واردة",
-       "لديك مكالمة واردة في مودة.",
+       "لديك مكالمة واردة في X-MOOD PLATFORM.",
        { type: "incoming_call", callId: input.callId, scope: input.scope, targetId: input.targetId },
      )));
    }
@@ -3227,7 +3227,7 @@ index 19e67209..290e716e 100644
  const mediaBucketName = defineString("MAWDA_MEDIA_BUCKET_NAME", { default: "" });
  const mediaScannerUrl = defineString("MAWDA_MEDIA_SCANNER_URL", { default: "" });
  const mediaScannerCallbackUrl = defineString("MAWDA_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
- const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-mawadda-gateway" });
+ const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
  
  /**
   * Permanently removes one message-linked chat media asset and every exact-name
@@ -3314,7 +3314,7 @@ index 19e67209..290e716e 100644
        });
        tx.create(notificationRef, {
          notificationId: messageId, type: "direct_message", senderUid, chatId, messageId,
-         title: artifact.category === "document" ? "مستند من إدارة مودة" : "مرفق جديد", body: "لديك مرفق جديد في محادثة مودة.",
+         title: artifact.category === "document" ? "مستند من إدارة X-MOOD PLATFORM" : "مرفق جديد", body: "لديك مرفق جديد في محادثة X-MOOD PLATFORM.",
          isRead: false, createdAt: now,
        });
        tx.update(assetRef, {
@@ -3400,7 +3400,7 @@ index 19e67209..290e716e 100644
 +    const entitlement = await mediaDb().collection("users").doc(viewerUid)
 +      .collection("entitlements").doc("media_saver_7d").get();
 +    if (!entitlement.exists || !isStoreEntitlementActive(entitlement.data())) {
-+      throw new HttpsError("failed-precondition", "استحقاق Mawdda Media Saver غير نشط.");
++      throw new HttpsError("failed-precondition", "استحقاق X-MOOD PLATFORM Media Saver غير نشط.");
 +    }
 +  }
 +
@@ -3503,7 +3503,7 @@ index 19e67209..290e716e 100644
      throw new HttpsError("permission-denied", "لا يستطيع الزائر قراءة إلا الرسائل الصوتية في الغرف العامة.");
    }
 +  if (mediaSaver && !["image", "gif", "video", "audio"].includes(String(artifact?.category))) {
-+    throw new HttpsError("failed-precondition", "Mawdda Media Saver لا يدعم هذا النوع من الملفات.");
++    throw new HttpsError("failed-precondition", "X-MOOD PLATFORM Media Saver لا يدعم هذا النوع من الملفات.");
 +  }
    const maxBytes = artifact?.category === "video" ? 15 * 1024 * 1024 :
      artifact?.category === "audio" ? 5 * 1024 * 1024 :
@@ -3531,7 +3531,7 @@ index 19e67209..290e716e 100644
    }
    const expiresAt = Date.now() + 2 * 60 * 1000;
    const disposition = artifact.category === "document"
-     ? "attachment; filename=mawadda-document.pdf" : "inline";
+     ? "attachment; filename=X-MOOD PLATFORM-document.pdf" : "inline";
    const [url] = await file.getSignedUrl({
      version: "v4", action: "read", expires: expiresAt,
      responseType: artifact.contentType, responseDisposition: disposition,
@@ -4936,18 +4936,18 @@ index 295526a5..9926c3ea 100644
  // Generate an ephemeral, test-only service account key; never use production credentials.
  const testKey = generateKeyPairSync("rsa", { modulusLength: 2048 }).privateKey
    .export({ type: "pkcs8", format: "pem" });
- const testCredentialsPath = path.join(os.tmpdir(), `mawda-media-test-${process.pid}.json`);
+ const testCredentialsPath = path.join(os.tmpdir(), `X-MOOD PLATFORM-media-test-${process.pid}.json`);
  fs.writeFileSync(testCredentialsPath, JSON.stringify({
-   type: "service_account", project_id: "demo-mawda-media", private_key_id: "test-only",
+   type: "service_account", project_id: "demo-X-MOOD PLATFORM-media", private_key_id: "test-only",
    private_key: testKey,
-   client_email: "firebase-adminsdk@demo-mawda-media.iam.gserviceaccount.com",
+   client_email: "firebase-adminsdk@demo-X-MOOD PLATFORM-media.iam.gserviceaccount.com",
    client_id: "123456789012345678901", token_uri: "https://oauth2.googleapis.com/token",
  }), { mode: 0o600 });
  process.env.GOOGLE_APPLICATION_CREDENTIALS = testCredentialsPath;
  after(() => { try { fs.unlinkSync(testCredentialsPath); } catch {} });
  
  if (getApps().length === 0) {
-   initializeApp({ projectId: "demo-mawda-media", storageBucket: "demo-mawda-media.appspot.com" });
+   initializeApp({ projectId: "demo-X-MOOD PLATFORM-media", storageBucket: "demo-X-MOOD PLATFORM-media.appspot.com" });
  }
  const db = getFirestore();
  
@@ -5155,7 +5155,7 @@ index 800f66fb..49505c93 100644
  const { getFirestore, Timestamp } = require("firebase-admin/firestore");
  const { getStorage } = require("firebase-admin/storage");
  
- const projectId = process.env.GCLOUD_PROJECT || "demo-mawda-profile-media";
+ const projectId = process.env.GCLOUD_PROJECT || "demo-X-MOOD PLATFORM-profile-media";
  const rawStorageEmulatorHost = process.env.FIREBASE_STORAGE_EMULATOR_HOST ?? "127.0.0.1:9199";
  process.env.STORAGE_EMULATOR_HOST = `http://${rawStorageEmulatorHost.replace("https://", "").replace("http://", "")}`;
  process.env.GCLOUD_PROJECT = projectId;
@@ -5226,7 +5226,7 @@ index 800f66fb..49505c93 100644
    }
  });
  
- test("expired current avatar falls back to Mawda default before exact media deletion", async () => {
+ test("expired current avatar falls back to X-MOOD PLATFORM default before exact media deletion", async () => {
    assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
    assert.ok(process.env.FIREBASE_STORAGE_EMULATOR_HOST, "Storage emulator is required");
    const suffix = Date.now().toString();
@@ -5275,7 +5275,7 @@ index 800f66fb..49505c93 100644
  });
  
  
- test("avatar expiry applies Mawda default during a legal hold but delays object erasure until release", async () => {
+ test("avatar expiry applies X-MOOD PLATFORM default during a legal hold but delays object erasure until release", async () => {
    assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
    assert.ok(process.env.FIREBASE_STORAGE_EMULATOR_HOST, "Storage emulator is required");
    const suffix = Date.now().toString();
@@ -5623,7 +5623,7 @@ index 1985df93..edc53d08 100644
 +  const itemId = "vip_monthly";
 +  const requestId = `gift_${tag}`;
 +  const giftId = require("node:crypto").createHash("sha256")
-+    .update(`mawdda-store-gift-v1:${giverUid}:${recipientUid}:${requestId}`).digest("hex");
++    .update(`X-MOOD PLATFORM-store-gift-v1:${giverUid}:${recipientUid}:${requestId}`).digest("hex");
 +  const giverRef = db.collection("users").doc(giverUid);
 +  const recipientRef = db.collection("users").doc(recipientUid);
 +  const itemRef = db.collection("storeCatalog").doc(itemId);
@@ -6163,7 +6163,7 @@ index 565c395e..5e48f06c 100644
 +      );
 +      if (!mounted) return;
 +      ScaffoldMessenger.of(context).showSnackBar(
-+        const SnackBar(content: Text('تم حفظ الوسيط محلياً عبر Mawdda Media Saver.')),
++        const SnackBar(content: Text('تم حفظ الوسيط محلياً عبر X-MOOD PLATFORM Media Saver.')),
 +      );
 +    } on FirebaseFunctionsException catch (error) {
 +      if (!mounted) return;
@@ -6312,7 +6312,7 @@ index 565c395e..5e48f06c 100644
                                crossAxisAlignment: CrossAxisAlignment.start,
                                children: [
                                  Text(
-                                   isMe ? 'أنت' : (message['isPlatformOwnerMessage'] == true ? 'إدارة منصة مودة' : senderUid),
+                                   isMe ? 'أنت' : (message['isPlatformOwnerMessage'] == true ? 'إدارة منصة X-MOOD PLATFORM' : senderUid),
                                    style: Theme.of(context).textTheme.labelSmall,
                                  ),
                                  const SizedBox(height: 4),
@@ -6395,7 +6395,7 @@ index 565c395e..5e48f06c 100644
                                          }
                                          final isDocument = category == 'document';
                                          final label = category == 'audio' ? 'ملف صوتي آمن' :
-                                             category == 'video' ? 'مقطع فيديو آمن' : 'مستند PDF من إدارة مودة';
+                                             category == 'video' ? 'مقطع فيديو آمن' : 'مستند PDF من إدارة X-MOOD PLATFORM';
                                          final icon = category == 'audio' ? Icons.audio_file_outlined :
                                              category == 'video' ? Icons.video_file_outlined : Icons.picture_as_pdf_outlined;
                                          return SizedBox(
@@ -6606,7 +6606,7 @@ index 153ebbf5..a94ff036 100644
 +      );
 +      if (!mounted) return;
 +      ScaffoldMessenger.of(context).showSnackBar(
-+        const SnackBar(content: Text('تم حفظ الوسيط محلياً عبر Mawdda Media Saver.')),
++        const SnackBar(content: Text('تم حفظ الوسيط محلياً عبر X-MOOD PLATFORM Media Saver.')),
 +      );
 +    } on FirebaseFunctionsException catch (error) {
 +      if (!mounted) return;
@@ -6727,7 +6727,7 @@ index 153ebbf5..a94ff036 100644
                      child: Padding(
                        padding: const EdgeInsets.only(bottom: 6),
                        child: Text(
-                         message['senderLabel'] as String? ?? 'إدارة منصة مودة',
+                         message['senderLabel'] as String? ?? 'إدارة منصة X-MOOD PLATFORM',
                          style: Theme.of(context).textTheme.labelLarge?.copyWith(
                            fontWeight: FontWeight.w700,
                          ),
@@ -6838,7 +6838,7 @@ index 153ebbf5..a94ff036 100644
                          }
                          final isDocument = category == 'document';
                          final label = category == 'audio' ? 'ملف صوتي آمن' :
-                             category == 'video' ? 'مقطع فيديو آمن' : 'مستند PDF من إدارة مودة';
+                             category == 'video' ? 'مقطع فيديو آمن' : 'مستند PDF من إدارة X-MOOD PLATFORM';
                          final icon = category == 'audio' ? Icons.audio_file_outlined :
                              category == 'video' ? Icons.video_file_outlined : Icons.picture_as_pdf_outlined;
                          return SizedBox(
@@ -7618,7 +7618,7 @@ index 1498aa91..dc001b0e 100644
 +            ),
 +            const SizedBox(height: 8),
 +            const Text(
-+              'هذه المساحة تبقى متاحة لمحتوى Mawdda والسياق النشط. تكامل تضمين المحادثة أو الغرفة الحالية داخلها يتطلب تمرير سياق الشاشة المضيفة، ولا يتم استبداله بواجهة وهمية.',
++              'هذه المساحة تبقى متاحة لمحتوى X-MOOD PLATFORM والسياق النشط. تكامل تضمين المحادثة أو الغرفة الحالية داخلها يتطلب تمرير سياق الشاشة المضيفة، ولا يتم استبداله بواجهة وهمية.',
 +              style: TextStyle(fontSize: 12),
 +            ),
 +          ],
@@ -8367,7 +8367,7 @@ index 60c0f412..c50bd48d 100644
            padding: const EdgeInsets.all(16),
            children: [
              const Text(
-               'مساحة مستقلة للتعاون الإعلاني والإنتاجي والتواصل مع إدارة Mawdda.',
+               'مساحة مستقلة للتعاون الإعلاني والإنتاجي والتواصل مع إدارة X-MOOD PLATFORM.',
                style: TextStyle(fontSize: 16),
              ),
              const SizedBox(height: 16),
@@ -8377,7 +8377,7 @@ index 60c0f412..c50bd48d 100644
                enabled: kIsWeb,
                subtitle: kIsWeb
                    ? 'بوابة الويب: مراجعة العقود والاتفاقيات والتوقيع الإلكتروني حصراً'
-                   : 'متاح عبر موقع Mawdda فقط — لا تعرض العقود أو توقعها من التطبيق',
+                   : 'متاح عبر موقع X-MOOD PLATFORM فقط — لا تعرض العقود أو توقعها من التطبيق',
                onTap: kIsWeb ? () => Navigator.of(context).push(
                  MaterialPageRoute<void>(builder: (_) => const MyContractsScreen()),
                ) : null,
@@ -8395,7 +8395,7 @@ index 60c0f412..c50bd48d 100644
              ),
              _WorkspaceEntry(
                icon: Icons.movie_creation_outlined,
-               title: 'انضم إلى صُنّاع مودة',
+               title: 'انضم إلى صُنّاع X-MOOD PLATFORM',
                subtitle: 'تقديم ملف العضوية أو الترشيح للإشراف عبر موقع الويب حصراً',
                enabled: kIsWeb,
                onTap: kIsWeb ? () => Navigator.of(context).push(
@@ -9053,7 +9053,7 @@ index d2bf0515..f8694ee7 100644
    @override
    Widget build(BuildContext context) => Scaffold(
      appBar: AppBar(
-       title: const Text('إعلانات مودة ومكافآت الأعضاء'),
+       title: const Text('إعلانات X-MOOD PLATFORM ومكافآت الأعضاء'),
        actions: [IconButton(onPressed: _loading ? null : _load, icon: const Icon(Icons.refresh))],
      ),
      body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
@@ -9355,8 +9355,8 @@ index 5de33c59..cadf0fc8 100644
      body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
        padding: const EdgeInsets.all(16), children: [
          const Card(child: Padding(padding: EdgeInsets.all(12), child: Text(
--          'المسار يدوي فقط. لا تستخدم الاعتماد إلا بعد فحص وصول الدفعة خارج مودة. كل اعتماد يضيف الكوينز وسجل المحفظة وسجل التدقيق في معاملة خادمية واحدة.',
-+          'المسار يدوي فقط. لا تستخدم الاعتماد إلا بعد فحص وصول الدفعة خارج مودة. كل اعتماد يضيف البيتا بيتا كوينزز وسجل المحفظة وسجل التدقيق في معاملة خادمية واحدة.',
+-          'المسار يدوي فقط. لا تستخدم الاعتماد إلا بعد فحص وصول الدفعة خارج X-MOOD PLATFORM. كل اعتماد يضيف الكوينز وسجل المحفظة وسجل التدقيق في معاملة خادمية واحدة.',
++          'المسار يدوي فقط. لا تستخدم الاعتماد إلا بعد فحص وصول الدفعة خارج X-MOOD PLATFORM. كل اعتماد يضيف البيتا بيتا كوينزز وسجل المحفظة وسجل التدقيق في معاملة خادمية واحدة.',
          ))),
          if (_error != null) Text(_error!, style: TextStyle(color: Theme.of(context).colorScheme.error)),
          if (_requests.isEmpty) const Text('لا توجد طلبات شراء حالياً.'),
@@ -9789,7 +9789,7 @@ index 00000000..c63307ed
 +                onChanged: _saving ? null : (v) => setState(() => _mediaId = v),
 +              ),
 +              const SizedBox(height: 8),
-+              const Text('المادة تُرفع إلى مخزن Mawdda الآمن، وتبقى غير قابلة للنشر حتى اجتياز الفحص واعتماد المشتق الآمن.'),
++              const Text('المادة تُرفع إلى مخزن X-MOOD PLATFORM الآمن، وتبقى غير قابلة للنشر حتى اجتياز الفحص واعتماد المشتق الآمن.'),
 +              const SizedBox(height: 12),
 +              Row(children: [
 +                Expanded(child: FilledButton(onPressed: _saving ? null : _save, child: const Text('حفظ كمسودة'))),
@@ -9950,7 +9950,7 @@ index 9469dbf5..829ac84c 100644
        builder: (dialogContext) => AlertDialog(
          title: const Text('موافقة مستقلة على المصادقة البيومترية'),
          content: const Text(
-           'تفتح هذه الخطوة نافذة المصادقة المحلية في Android أو Apple فقط. لا تلتقط مودة البصمة أو الوجه '
+           'تفتح هذه الخطوة نافذة المصادقة المحلية في Android أو Apple فقط. لا تلتقط X-MOOD PLATFORM البصمة أو الوجه '
            'ولا ترسل بيانات بيومترية إلى الخادم. تنبيه: المصادقة المحلية وحدها ليست إثباتاً تشفيرياً موثوقاً لدى الخادم؛ '
 -          'لذلك فإن مكافأة 1500 كوين وصلاحيات التوثيق البيومتري معلّقة حتى اكتمال التحقق الآمن المرتبط بالجهاز. '
 +          'لذلك فإن مكافأة 1500 بيتا بيتا كوينز وصلاحيات التوثيق البيومتري معلّقة حتى اكتمال التحقق الآمن المرتبط بالجهاز. '
@@ -10330,7 +10330,7 @@ index 9469dbf5..829ac84c 100644
        if (!mounted) return;
        setState(() => _profileFuture = _loadProfile());
        ScaffoldMessenger.of(context).showSnackBar(
-         const SnackBar(content: Text('تمت إعادة الصورة إلى تصميم مودة الافتراضي.')),
+         const SnackBar(content: Text('تمت إعادة الصورة إلى تصميم X-MOOD PLATFORM الافتراضي.')),
        );
      } on FirebaseFunctionsException catch (error) {
        if (!mounted) return;
@@ -10496,7 +10496,7 @@ index 9469dbf5..829ac84c 100644
        context: context,
        builder: (dialogContext) => AlertDialog(
          title: const Text('تسجيل الخروج'),
-         content: const Text('هل تريد إنهاء جلسة الدخول والخروج من مودة؟'),
+         content: const Text('هل تريد إنهاء جلسة الدخول والخروج من X-MOOD PLATFORM؟'),
          actions: [
            TextButton(
              onPressed: () => Navigator.pop(dialogContext, false),
@@ -10527,7 +10527,7 @@ index 9469dbf5..829ac84c 100644
      final isMyProfile = widget.currentUserId == widget.profileUserId;
      return Scaffold(
        appBar: AppBar(
-         title: const Text('الملف الشخصي | مودة'),
+         title: const Text('الملف الشخصي | X-MOOD PLATFORM'),
          backgroundColor: Colors.black87,
          actions: [
            if (isMyProfile)
@@ -10569,7 +10569,7 @@ index 9469dbf5..829ac84c 100644
            }
  
            final data = snapshot.data!;
-           final name = (data['displayName'] as String?) ?? 'Mawda Member';
+           final name = (data['displayName'] as String?) ?? 'X-MOOD PLATFORM Member';
            final vipActive = data['vipActive'] == true;
            final activeTitle = (data['activeTitle'] as String?)?.trim() ?? '';
            final activeFeatures = (data['activeFeatures'] as List<dynamic>? ?? const [])
@@ -10968,7 +10968,7 @@ index 9469dbf5..829ac84c 100644
                  padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
                  child: OutlinedButton.icon(
                    icon: const Icon(Icons.auto_awesome),
-                   label: const Text('مشاهدة قصص مودة'),
+                   label: const Text('مشاهدة قصص X-MOOD PLATFORM'),
                    onPressed: () => Navigator.of(context).push(
                      MaterialPageRoute(
                        builder: (_) => StoriesScreen(currentUserId: widget.currentUserId),
@@ -11296,7 +11296,7 @@ index b1e05df9..edd1c469 100644
              children: [
                const Icon(Icons.campaign_outlined, size: 56),
                const SizedBox(height: 16),
-               Text(session['title'] as String? ?? 'إعلان مودة',
+               Text(session['title'] as String? ?? 'إعلان X-MOOD PLATFORM',
                  textAlign: TextAlign.center,
                  style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
                Text(session['sponsorLabel'] as String? ?? '', textAlign: TextAlign.center),
@@ -11433,7 +11433,7 @@ index 0838c057..a958c008 100644
  
    Future<void> _purchase(Map<String, dynamic> item) async {
      final itemId = item['itemId'] as String?;
-     final name = item['name'] as String? ?? 'عنصر مودة';
+     final name = item['name'] as String? ?? 'عنصر X-MOOD PLATFORM';
      final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
      if (itemId == null || itemId.isEmpty || price <= 0 || _purchasingItemId != null) return;
      final category = item['category'] as String? ?? '';
@@ -11528,7 +11528,7 @@ index 0838c057..a958c008 100644
      'video_call' => 'المكالمات المرئية',
 -    'privacy' => 'الخصوصية - قيد التجهيز',
 +    'privacy' => 'الخصوصية',
-+    'media_saver' => 'Mawdda Media Saver',
++    'media_saver' => 'X-MOOD PLATFORM Media Saver',
      _ => 'ميزات خاصة',
    };
  
@@ -11559,7 +11559,7 @@ index 0838c057..a958c008 100644
    Widget build(BuildContext context) {
      return Scaffold(
        appBar: AppBar(
-         title: const Text('متجر مودة'),
+         title: const Text('متجر X-MOOD PLATFORM'),
          actions: [
            IconButton(
              tooltip: 'سجل الاستحقاقات المجانية',
@@ -11612,7 +11612,7 @@ index 0838c057..a958c008 100644
                      Icon(Icons.shopping_bag_outlined, size: 56),
                      SizedBox(height: 16),
                      Text(
-                       'يجري تجهيز متجر مودة.',
+                       'يجري تجهيز متجر X-MOOD PLATFORM.',
                        style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
                      ),
                      SizedBox(height: 8),
@@ -11693,7 +11693,7 @@ index 0838c057..a958c008 100644
                    ),
                  ),
                ...visibleItems.map((item) {
-                 final name = item['name'] as String? ?? 'عنصر من مودة';
+                 final name = item['name'] as String? ?? 'عنصر من X-MOOD PLATFORM';
                  final description = item['description'] as String? ?? '';
                  final category = item['category'] as String? ?? 'feature';
                  final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
@@ -11897,7 +11897,7 @@ index 66fbeb47..574cee75 100644
    }
  
 +  /// Uploads a platform-owner advertisement through the same quarantined,
-+  /// scanned and derivative-only media pipeline used by the rest of Mawdda.
++  /// scanned and derivative-only media pipeline used by the rest of X-MOOD PLATFORM.
 +  Future<String> uploadAdvertisementCreative({required XFile file}) async {
 +    final contentType = _chatAttachmentContentType(file);
 +    if (!contentType.startsWith('image/') && contentType != 'video/mp4') {
@@ -12202,7 +12202,7 @@ index e83824a8..3d53c613 100644
 @@ -1,37 +1,39 @@
  name: mawda_app
  # CI refreshes pubspec.lock with the pinned Flutter SDK before strict validation.
- description: تطبيق مودة للتعارف والصداقة والزواج
+ description: تطبيق X-MOOD PLATFORM للتعارف والصداقة والزواج
  publish_to: 'none'
  version: 1.0.0+1
  

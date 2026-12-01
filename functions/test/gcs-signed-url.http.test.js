@@ -13,9 +13,9 @@ test("real Cloud Storage signed URLs enforce HTTP upload, generation preconditio
   const { getStorage } = require("firebase-admin/storage");
   if (getApps().length === 0) initializeApp({ storageBucket: bucketName });
   const bucket = getStorage().bucket(bucketName);
-  const objectPath = `mawda-signed-url-http-tests/${randomUUID()}.bin`;
+  const objectPath = `X-MOOD PLATFORM-signed-url-http-tests/${randomUUID()}.bin`;
   const file = bucket.file(objectPath);
-  const bytes = Buffer.from("MAWDA-HTTP-SIGNED-URL-TEST");
+  const bytes = Buffer.from("X-MOOD PLATFORM-HTTP-SIGNED-URL-TEST");
 
   try {
     const [uploadUrl] = await file.getSignedUrl({

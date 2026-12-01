@@ -1,4 +1,4 @@
-# سجل الإغلاق التنفيذي المرحلي — Mawdda Platform 2026
+# سجل الإغلاق التنفيذي المرحلي — X-MOOD PLATFORM 2026
 
 **البرنامج:** ECON-PHASE-001  
 **الإصدار:** 1.0  
@@ -81,7 +81,7 @@
 - الفروع: 46 فرعاً ظاهراً في الصفحة الأولى (100 عنصر كحد أقصى)، بما فيها `main` وفروع `archive/*` وفروع `codex/*`.
 - طلبات الدمج: 34 طلباً ظاهراً في الصفحة الأولى (100 عنصر كحد أقصى): 15 مفتوحاً و19 مغلقاً؛ من المغلق 7 مدمج و12 مغلق دون دمج.
 - تمت قراءة قائمة الملفات المتغيرة لكل طلب دمج مفتوح ذي صلة: #39، #38، #35، #34، #33، #32، #31، #30، #28، #27، #26، #25، #24، #22، #2. تبيّن وجود تداخلات فعلية في ملفات محورية مثل `functions/src/index.ts` وملفات المحفظة/الشراء/المتجر/الإعلانات/المكالمات والحوكمة؛ لذلك لا يجوز الدمج التلقائي.
-- workflows الموجودة في فرع التكامل: `android-signed-release.yml`، `bootstrap-native-platforms.yml`، `flutter-ci.yml`، `mawdda-domain-regression.yml`، `mawdda-test-center.yml`، `resolve-flutter-lock.yml`، `validate.yml`.
+- workflows الموجودة في فرع التكامل: `android-signed-release.yml`، `bootstrap-native-platforms.yml`، `flutter-ci.yml`، `X-MOOD PLATFORM-domain-regression.yml`، `X-MOOD PLATFORM-test-center.yml`، `resolve-flutter-lock.yml`، `validate.yml`.
 - قراءة GitHub rulesets أعادت قائمة فارغة. فحص حماية `main` تعذر بسبب صلاحية API غير متاحة للتكامل (403)، لذلك لا يمكن تأكيد إعدادات Branch Protection من هذا الاتصال.
 - نقاط جرد مفتوحة: استكمال صفحات الفروع/طلبات الدمج إن تجاوزت الصفحة الأولى، مراجعة جميع الفروع غير المرتبطة بطلب مفتوح، مراجعة commits والملفات المتغيرة كاملة لكل PR، تدقيق workflows والـ security features المتاحة، وتصنيف كل تغيير إلى port/duplicate/stale/archive/block.
 

@@ -1,4 +1,4 @@
-# Mawdda Sticker System — Approved Compact Media Policy
+# X-MOOD PLATFORM Sticker System — Approved Compact Media Policy
 
 Status: owner-confirmed sticker byte ceilings recorded in the development source.
 

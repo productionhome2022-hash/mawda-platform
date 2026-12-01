@@ -2,7 +2,7 @@
 
 ## Owner directive — binding execution rule
 
-This document records the owner's explicit and controlling instruction for all subsequent Mawdda repository integration work.
+This document records the owner's explicit and controlling instruction for all subsequent X-MOOD PLATFORM repository integration work.
 
 ### 1. Immutable reference baseline
 - Preserve `e522acb5a47964b529b84f49bacd9db0167a6dc5` as the canonical reference baseline.
@@ -11,11 +11,11 @@ This document records the owner's explicit and controlling instruction for all s
 
 ### 2. Stop branch proliferation
 - Do not create any new branch for any reason during this integration program.
-- Use the existing official development branch `codex/mawda-full-platform-implementation` as the sole integration destination.
+- Use the existing official development branch `codex/X-MOOD PLATFORM-full-platform-implementation` as the sole integration destination.
 - Do not merge to `main`, deploy, or modify production Firebase, billing, paid resources, live retention, or production data.
 
 ### 3. Exhaustive existing-branch inventory
-For every existing branch in `productionhome2022-hash/mawda-platform`:
+For every existing branch in `productionhome2022-hash/x-mood-platform`:
 - Record branch name and exact head SHA.
 - Compare ancestry and changed paths against the canonical baseline.
 - Identify each file and feature already present in the baseline, each genuinely unique change, and each overlap or conflict.
@@ -48,7 +48,7 @@ Maintain a traceable integration ledger that records:
 - Conflicts, defects, remediation commits, and retest outcomes.
 - Features complete in the accumulated official branch and remaining open items.
 
-The final outcome must be one internally validated candidate on `codex/mawda-full-platform-implementation`, demonstrably descended from the preserved `e522acb5` baseline, with all eligible existing-branch work either integrated or explicitly dispositioned. Do not call it complete until the branch inventory, integration ledger, required GitHub Actions checks, and internal coverage gaps are reconciled.
+The final outcome must be one internally validated candidate on `codex/X-MOOD PLATFORM-full-platform-implementation`, demonstrably descended from the preserved `e522acb5` baseline, with all eligible existing-branch work either integrated or explicitly dispositioned. Do not call it complete until the branch inventory, integration ledger, required GitHub Actions checks, and internal coverage gaps are reconciled.
 
 ### 7. Authority and reporting
 - This mandate does not authorize merge to `main`, production deployment, production Firebase mutation, billing, paid resources, or irreversible operations.
@@ -57,7 +57,7 @@ The final outcome must be one internally validated candidate on `codex/mawda-ful
 
 ## Initial recorded state
 - Canonical baseline: `e522acb5a47964b529b84f49bacd9db0167a6dc5`.
-- Official integration destination: `codex/mawda-full-platform-implementation`.
+- Official integration destination: `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - The existing recovery documentation branch and its PR are not the integration destination.
 - Initial branch discovery returned 80 existing branches on the first page and no additional branches on the next page. This is a discovery snapshot; every listed branch still requires exact-head and file-level review.
 - No application source changes are included in this mandate document.
@@ -71,7 +71,7 @@ The owner clarified that each branch is a self-contained work item: inspect it, 
 
 | Branch | Reviewed head | Evidence inspected | Decision | Source changes |
 |---|---|---|---|---|
-| `codex/mawdda-group-call-capacity-2026-11-20-r2` | `c0a14ef27b3c0442c969f872243214e637cdc188` | Compared against e522; fetched `functions/src/room-call-policy.ts` and `functions/test/room-call-policy.test.js` at both refs. Both files have identical blob SHAs at baseline and candidate. | **X — no port required.** The candidate's policy and test files are already exactly represented in e522. | None. |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2` | `c0a14ef27b3c0442c969f872243214e637cdc188` | Compared against e522; fetched `functions/src/room-call-policy.ts` and `functions/test/room-call-policy.test.js` at both refs. Both files have identical blob SHAs at baseline and candidate. | **X — no port required.** The candidate's policy and test files are already exactly represented in e522. | None. |
 | `codex/phase1-direct-call-transaction-revalidation-2026-11-20` | `b78817d0e6d7a73398fcce1d54c7df4f6707d045` | Compared against e522; inspected `functions/src/index.ts` and `functions/test/room-call-policy.test.js`. Candidate is behind/diverged; its call transaction snapshot set omits baseline's newer group-call pricing and entitlement reads. The direct-call eligibility revalidation is already present in the baseline implementation. | **X — no port required.** Candidate does not provide a missing stronger implementation; importing it would risk regressing the newer baseline transaction. | None. |
 
 No new branch was created. No source integration was performed in these dispositions, so no source-change test run is claimed. Continue the same immediate inspect → compare → decide/port-and-complete → GitHub Actions gate → next-branch sequence for every remaining branch.
@@ -103,7 +103,7 @@ Owner instruction (2026-11-22): all branches adjudicated **X** are grouped here 
 
 | Branch | Reviewed head | X disposition evidence |
 |---|---|---|
-| `codex/mawdda-group-call-capacity-2026-11-20-r2` | `c0a14ef27b3c0442c969f872243214e637cdc188` | Policy and test blobs are identical to e522. |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2` | `c0a14ef27b3c0442c969f872243214e637cdc188` | Policy and test blobs are identical to e522. |
 | `codex/phase1-direct-call-transaction-revalidation-2026-11-20` | `b78817d0e6d7a73398fcce1d54c7df4f6707d045` | Direct-call revalidation exists in e522; candidate transaction omits newer group-call pricing and entitlement reads. |
 | `codex/phase1-media-scanner-verdict-tests-2026-11-20` | `6da140cbcd359c17805477e81401bfacef7268f0` | No unique non-empty test coverage; e522 source has stronger purpose validation and delivery authorization. |
 | `codex/phase1-media-scanner-replay-regression-2026-11-20` | `87ff3963868a4431948274695c83dce255aaa350` | e522 already tests replay idempotency and exactly one malicious-verdict audit event. |
@@ -113,12 +113,12 @@ Owner instruction (2026-11-22): all branches adjudicated **X** are grouped here 
 | `codex/phase1-scanner-error-callback-test-2026-11-20` | `20519494a898b19f08bcaf4f22e4af64acff622b` | Error callback test already exists; e522 malicious replay/audit assertions are stronger. |
 | `codex/phase1-featured-ad-geography-all-arab-2026-11-20` | `ac22ff635c41e4a36603c8864af53942e22e3fcb` | Source and test blobs are identical to e522. |
 | `codex/phase1-group-call-remainder-to-initiator-2026-11-20` | `99639a6c7adf25c32eca1d1b539b24bf7b84cd1019` | Group-call economy source and test blobs are identical to e522. |
-| `codex/mawdda-mfa-signin` | `607647ec0325eaf56bd58a4c2283aedaa47e7e68` | Authentication screens are represented in e522, whose owner-identity matching is newer. |
+| `codex/X-MOOD PLATFORM-mfa-signin` | `607647ec0325eaf56bd58a4c2283aedaa47e7e68` | Authentication screens are represented in e522, whose owner-identity matching is newer. |
 | `codex/phase1-store-gift-concurrency-2026-11-20` | `2f175165ed17a1a02b47439bacfbb187b1e00d6e` | e522 has broader store-gifting coverage, including price/version, permanent entitlements, and recipient eligibility. |
-| `codex/mawdda-member-inbox` | `f55e1d15423abee81dc125315e95a9acea199fdf` | Inbox/navigation behavior is already in e522; branch index is an older monolithic snapshot and tests add no unique non-empty coverage. |
-| `codex/mawdda-room-audio-duration-enforcement` | `dc1c1a43f6c8b4cfb198544ad21975612f89ca83` | Compared branch files with the official branch. Candidate raises chat audio to 120 seconds and raises audio/video/GIF byte/frame limits beyond the approved caps. Official policy enforces 60-second live audio, 5 MiB audio, 15 MiB safe video derivative, and stricter GIF limits; official tests include exact 60-second and over-limit processor cases. Candidate also carries older media-purpose and delivery code. No safe unique port. |
+| `codex/X-MOOD PLATFORM-member-inbox` | `f55e1d15423abee81dc125315e95a9acea199fdf` | Inbox/navigation behavior is already in e522; branch index is an older monolithic snapshot and tests add no unique non-empty coverage. |
+| `codex/X-MOOD PLATFORM-room-audio-duration-enforcement` | `dc1c1a43f6c8b4cfb198544ad21975612f89ca83` | Compared branch files with the official branch. Candidate raises chat audio to 120 seconds and raises audio/video/GIF byte/frame limits beyond the approved caps. Official policy enforces 60-second live audio, 5 MiB audio, 15 MiB safe video derivative, and stricter GIF limits; official tests include exact 60-second and over-limit processor cases. Candidate also carries older media-purpose and delivery code. No safe unique port. |
 
-| `codex/mawdda-role-callable-deny-regressions-2026-11-20` | `ce899717f77ad3c76d676903aa0c026ba7596490` | Its only candidate test-file change is already byte-for-byte identical to the official branch; no unique regression coverage. |
+| `codex/X-MOOD PLATFORM-role-callable-deny-regressions-2026-11-20` | `ce899717f77ad3c76d676903aa0c026ba7596490` | Its only candidate test-file change is already byte-for-byte identical to the official branch; no unique regression coverage. |
 | `codex/phase1-ci-coverage-role-store-2026-11-20` | `d46cd7095915bf98480ef38574356c62d72e6a95` | Candidate workflow additions are superseded by the official workflow's broader path filters, non-cancelling concurrency, dedicated server security job, and more comprehensive final-SHA emulator integration. No workflow rollback/port. |
 | `codex/biometric-server-lifecycle-2026-11-20` | `f79f146e96b9a4ae1210a1fcc37a861ebebcd294` | Inspected lifecycle, evidence, media, and integration-test files at candidate and official refs. The official lifecycle is the newer implementation: it adds explicit versioned privacy consent, uses the central wallet-ledger credit helper, exposes status/reusable evidence details, and enforces the stricter 20-second biometric audio limit. Both versions require a reviewer playback grant; candidate-only direct wallet balance mutation and 60-second evidence allowance are not safe to port. Official integration tests cover the stronger consent/MFA/calendar-cycle path. |
 | `codex/phase1-specialist-callable-auth-2026-11-20` | `c1edba1432b5ef783c7eb5fb4493128c7a595cb1` | Candidate audit document is byte-for-byte identical to the official document. No source change; the official implementation remains fail-closed pending an Owner-approved assignment/scope model. |
@@ -128,52 +128,52 @@ Owner instruction (2026-11-22): all branches adjudicated **X** are grouped here 
 | `codex/biometric-manual-review-gate-2026-11-20` | `a82a0614f7526bfb56c6bcc93764a5b907406e95` | Compare against the current official branch reports zero candidate-ahead commits and no changed files; no unique work remains. |
 | `codex/biometric-video-duration-validation-2026-11-20` | `be9b8109c8ae4b62a0b17e9b70a851307a3294f6` | Compare against the current official branch reports zero candidate-ahead commits and no changed files; current biometric media validation is already in the official line. |
 | `codex/phase1-advertising-callable-auth-2026-11-20` | `d857497c50eca8d7dcf105e938c8060402ae85e3` | Compare against the current official branch reports zero candidate-ahead commits and no changed files; no unique implementation or test changes to port. |
-| `codex/mawda-phase2-hardening` | `f8abd722ececc988c555f0400cc7b558e762ae5a` | Scanner server and tests are byte-identical to E522/current official. Candidate media.ts and integration suite are an older, smaller implementation than the official source and its broader validation; no safe unique media behavior to port. |
-| `codex/mawdda-room-events` | `b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615` | Audit archive source, tests, and infrastructure README are byte-identical to E522/current official. Its monolithic index is an older snapshot; do not replace modular current exports. |
-| `codex/mawdda-economy-selective-port-2026-11-19` | `7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0` | Store-gifting source, unit tests, and shop screen are byte-identical to E522/current official. Candidate integration test is a strict subset; official tests add concurrent replay, catalog-version and stale-price rejection, and permanent entitlement coverage. |
-| `codex/mawdda-test-account-system` | `d89d30a623369e5b687525297b97257192a27462` | Emulator-only seed script is byte-identical. Official Test Center workflow is stricter and targets only the unified branch; official persona fixture and integration tests are newer and add direct-message replay/block checks. No unique test harness function to port. |
+| `codex/X-MOOD PLATFORM-phase2-hardening` | `f8abd722ececc988c555f0400cc7b558e762ae5a` | Scanner server and tests are byte-identical to E522/current official. Candidate media.ts and integration suite are an older, smaller implementation than the official source and its broader validation; no safe unique media behavior to port. |
+| `codex/X-MOOD PLATFORM-room-events` | `b0b5214ab3b3b31f2c4ff494ce6ffe3536ae1615` | Audit archive source, tests, and infrastructure README are byte-identical to E522/current official. Its monolithic index is an older snapshot; do not replace modular current exports. |
+| `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` | `7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0` | Store-gifting source, unit tests, and shop screen are byte-identical to E522/current official. Candidate integration test is a strict subset; official tests add concurrent replay, catalog-version and stale-price rejection, and permanent entitlement coverage. |
+| `codex/X-MOOD PLATFORM-test-account-system` | `d89d30a623369e5b687525297b97257192a27462` | Emulator-only seed script is byte-identical. Official Test Center workflow is stricter and targets only the unified branch; official persona fixture and integration tests are newer and add direct-message replay/block checks. No unique test harness function to port. |
 | `codex/structural-governance-biometric-roles-2026-11-19` | `e71f3eb559e7f86edecd97fb366ad9c69b5817c5` | Candidate biometric media/review and role identity modules are older than E522/current official. Candidate storage rules allow a direct member evidence-upload path while official rules deliberately default-deny pending server-authorized media flow; do not weaken that boundary. |
 | `codex/phase1-store-gift-permanent-entitlement-2026-11-20` | `b4546e69543b70a08b4e50c678316ac848c70c06` | Candidate integration test blob is byte-identical to E522/current official; no unique coverage remains. |
 | `codex/phase1-store-gifting-catalog-version-regressions-2026-11-20` | `3c8ab48d320e3a4b827d4c3eca558691d6c01c75` | Candidate test contains no non-empty lines absent from official. Official store-gifting integration suite has broader concurrency, permanent-entitlement, stale-price/version, and recipient-eligibility assertions. |
-| `codex/mawdda-independent-verification-cycles-2026-11-20` | `615f9f974ea9e252772bee43339261288b7a2729` | Calendar module and unit tests are byte-identical to official. Candidate index retains an obsolete client-local biometric reward path and five-member call assumptions; official implementation requires Super Owner manual review and applies current participant-capacity/entitlement rules. Official workflow and renewal integration coverage are broader. |
+| `codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20` | `615f9f974ea9e252772bee43339261288b7a2729` | Calendar module and unit tests are byte-identical to official. Candidate index retains an obsolete client-local biometric reward path and five-member call assumptions; official implementation requires Super Owner manual review and applies current participant-capacity/entitlement rules. Official workflow and renewal integration coverage are broader. |
 
 | `codex/economy-official-port-2026-11-18` | `d5db16e3700abafa95ea5f114bfbe3c0be8c3b7c` | Candidate owner coin-instruction flow is EUR-only; official implementation supports ISO currency codes and currency exponents with broader tests. Room-rental integration test is byte-identical; official wallet/store integration tests add catalog versioning, reconciliation, and corrupt-version fail-closed coverage. No safe candidate-only behavior to port. |
-| `codex/mawdda-biometric-proof-gate-2026-11-20` | `73b53918e2de76d97d9f9cf7dff1706cc9d124b5` | Candidate requires Android Play Integrity/iOS App Attest device attestation, while the current Owner-approved policy is Super Owner manual review of private evidence with fresh MFA; provider attestation is explicitly not an approval prerequisite. Official biometric lease and tests enforce the manual-review model. Social-link access helper itself is identical; candidate tests encode the superseded attestation trust model. |
-| `codex/mawdda-super-owner-biometric-state-machine-2026-11-20` | `40845f2de04106081640b9e83bb8d0fa983fbf49` | Biometric review state module, unit tests, and email-renewal integration test are byte-identical to the official branch. Candidate's short implementation-gap note is superseded by the official comprehensive biometric lifecycle/gap register. |
-| `codex/mawdda-biometric-owner-review-policy-2026-11-20` | `693dc110a931107f2fcc1f829e08974932ab65db` | Candidate contributes only the earlier manual-review amendment document. The official branch preserves its full historical policy text with an explicit SUPERSEDED banner and points to the final owner-approved biometric policy; no unique source/test behavior remains. |
-| `codex/mawdda-role-capacity-after-retention-2026-11-19` | `5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51` | Candidate role identity module and capacity integration tests are superseded by the official role model, which includes additional fixed specialist teams, Owner-configurable general-production capacity, version checks, and broader seat lifecycle tests. |
-| `codex/mawdda-role-capacity-consolidation-2026-11-19` | `7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c` | Candidate role identity source and capacity test are older subsets of the official module and integration suite; no unique behavior remains. |
-| `codex/mawdda-role-capacity-final-2026-11-19` | `138d9b5d6624d111d61b6b71bf0cb60a8b17050d` | Official role identity module/test and specialized-role capacity integration suite are broader: additional fixed teams, capacity override policy, sequence-policy boundaries, grant version overflow, expired reactivation and suspended/revoked seat accounting. |
-| `codex/mawdda-step1-role-reconcile-2026-11-19` | `ea6b05253ab702e773611ec48d31518a50943acd` | Candidate role identity and specialized-role tests are superseded by the official role model and broader integration suite; candidate adds no safe unique authorization mapping. |
-| `codex/mawdda-store-entitlement-coverage` | `7b53ad8e3418d3e9494517862ade66a010871564` | Candidate wallet/store integration additions are superseded by official tests for immutable catalog versions, corrupt-version fail-closed behavior, wallet reconciliation and stricter payment policy. Candidate shop screen is older and lacks official gift receipts, entitlement history, call-package conditions and owner-controlled display rules. |
-| `codex/mawdda-store-entitlement-hardening` | `bca089273f4c3652eeb01d27f5cc2788c386c060` | Candidate wallet-store test cases are covered by broader official wallet/store tests; candidate room-event RSVP test is superseded by official cancellation, idempotent replay and concurrent last-seat reservation coverage. |
-| `codex/mawdda-store-entitlement-hardening-v2` | `7506f5d4034b58477fe0bfbc28ab90ead4f77eb0` | Candidate wallet-store additions are superseded by the official broader wallet/store integration suite; no unique test behavior to port. |
+| `codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20` | `73b53918e2de76d97d9f9cf7dff1706cc9d124b5` | Candidate requires Android Play Integrity/iOS App Attest device attestation, while the current Owner-approved policy is Super Owner manual review of private evidence with fresh MFA; provider attestation is explicitly not an approval prerequisite. Official biometric lease and tests enforce the manual-review model. Social-link access helper itself is identical; candidate tests encode the superseded attestation trust model. |
+| `codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20` | `40845f2de04106081640b9e83bb8d0fa983fbf49` | Biometric review state module, unit tests, and email-renewal integration test are byte-identical to the official branch. Candidate's short implementation-gap note is superseded by the official comprehensive biometric lifecycle/gap register. |
+| `codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20` | `693dc110a931107f2fcc1f829e08974932ab65db` | Candidate contributes only the earlier manual-review amendment document. The official branch preserves its full historical policy text with an explicit SUPERSEDED banner and points to the final owner-approved biometric policy; no unique source/test behavior remains. |
+| `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19` | `5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51` | Candidate role identity module and capacity integration tests are superseded by the official role model, which includes additional fixed specialist teams, Owner-configurable general-production capacity, version checks, and broader seat lifecycle tests. |
+| `codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19` | `7a134c6d5adf02f8e2bbd3b931deb5ef592fbf1c` | Candidate role identity source and capacity test are older subsets of the official module and integration suite; no unique behavior remains. |
+| `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | `138d9b5d6624d111d61b6b71bf0cb60a8b17050d` | Official role identity module/test and specialized-role capacity integration suite are broader: additional fixed teams, capacity override policy, sequence-policy boundaries, grant version overflow, expired reactivation and suspended/revoked seat accounting. |
+| `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19` | `ea6b05253ab702e773611ec48d31518a50943acd` | Candidate role identity and specialized-role tests are superseded by the official role model and broader integration suite; candidate adds no safe unique authorization mapping. |
+| `codex/X-MOOD PLATFORM-store-entitlement-coverage` | `7b53ad8e3418d3e9494517862ade66a010871564` | Candidate wallet/store integration additions are superseded by official tests for immutable catalog versions, corrupt-version fail-closed behavior, wallet reconciliation and stricter payment policy. Candidate shop screen is older and lacks official gift receipts, entitlement history, call-package conditions and owner-controlled display rules. |
+| `codex/X-MOOD PLATFORM-store-entitlement-hardening` | `bca089273f4c3652eeb01d27f5cc2788c386c060` | Candidate wallet-store test cases are covered by broader official wallet/store tests; candidate room-event RSVP test is superseded by official cancellation, idempotent replay and concurrent last-seat reservation coverage. |
+| `codex/X-MOOD PLATFORM-store-entitlement-hardening-v2` | `7506f5d4034b58477fe0bfbc28ab90ead4f77eb0` | Candidate wallet-store additions are superseded by the official broader wallet/store integration suite; no unique test behavior to port. |
 
-| `codex/mawdda-unified-release` | `42e11d492584a556e018e70db2eed71de84616fa` | Biometric verification cycle module and unit tests are byte-identical to official, but the candidate's index and profile screen use the superseded client-local biometric reward flow. Official code requires the current Super Owner manual-review lifecycle and central wallet ledger; no unique safe source behavior remains. |
-| `codex/mawdda-group-call-capacity-2026-11-20` | `2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a` | Candidate group-capacity policy and tests are present in the official branch, but the official call-signaling integration adds transactional membership/direct-call revalidation and mandatory per-member call entitlements. Candidate integration tests do not cover those newer gates. |
-| `codex/mawdda-retention-approval-ci-repair-2026-11-19` | `179ba95fa582082c7ed32c3f3016b899b414b0ca` | Candidate index is an older monolithic snapshot retaining local-prompt biometric reward and fixed five-member call assumptions. Official line uses Super Owner manual review, current room-call entitlements, store gifting, and broader wallet/catalog version protections; candidate integration tests are narrower. |
+| `codex/X-MOOD PLATFORM-unified-release` | `42e11d492584a556e018e70db2eed71de84616fa` | Biometric verification cycle module and unit tests are byte-identical to official, but the candidate's index and profile screen use the superseded client-local biometric reward flow. Official code requires the current Super Owner manual-review lifecycle and central wallet ledger; no unique safe source behavior remains. |
+| `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20` | `2f67e4a6cdaeedf5190cbd2e3acdb0ece4747c0a` | Candidate group-capacity policy and tests are present in the official branch, but the official call-signaling integration adds transactional membership/direct-call revalidation and mandatory per-member call entitlements. Candidate integration tests do not cover those newer gates. |
+| `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` | `179ba95fa582082c7ed32c3f3016b899b414b0ca` | Candidate index is an older monolithic snapshot retaining local-prompt biometric reward and fixed five-member call assumptions. Official line uses Super Owner manual review, current room-call entitlements, store gifting, and broader wallet/catalog version protections; candidate integration tests are narrower. |
 | `codex/economic-phase-completion-2026-11-18` | `0914885232ff8bcfb64536c6655e7bff01b78361` | Call-usage policy, wallet reconciliation, featured-ad finance and store-gifting modules/tests are byte-identical to official. Candidate group-call remainder allocation conflicts with the approved initiator-remainder rule; candidate room-call policy lacks current transactional membership/direct-call checks; candidate currency/reward policy is broader/less constrained than the official owner-approved currency list and bounded reward policy. Official tests are broader. |
 | `codex/governance-biometric-integration-2026-11-19` | `619eab643e2d5849b3b2c055461d53ba2be01753` | Candidate member biometric screen and media/review modules are older than official cross-platform upload and Super Owner review implementations. Owner review screen is identical; official media parser validates all video tracks and stricter evidence rules. Candidate Storage rules permit direct member object creation, while official rules deliberately default-deny. No safe unique behavior. |
-| `codex/mawdda-unified-final` | `ddf9594ea6029036512ace621f513d6edf58a068` | Candidate index/profile screen use the superseded local-prompt biometric reward flow and fixed 30-day cycle. Official branch has the manual Super Owner review, independent calendar renewal, cross-track isolation, blocking and safety UI, and stronger email-renewal integration assertions. |
-| `codex/mawdda-unified-final-v2` | `e249c664f9a48dd8a198e274b38033a7cbba0a3d` | Compare against official reports zero candidate-ahead commits and no changed files; the branch is fully ancestral to the official line. |
-| `codex/mawdda-final-archive-v2` | `f79b112c628c8a1709f860a8d25c1f975eddcace` | Compare reports three candidate-ahead commits but no changed files; no unique source or test file is present in the candidate delta. |
-| `codex/mawdda-audit-archive-full` | `5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47` | Compare against official reports zero candidate-ahead commits and no changed files; the branch is fully ancestral to the official line. |
-| `codex/mawdda-native-platform-scaffold` | `d556a9990ffe4472fe86ab48acc696adc9c109f6` | Compare against official reports zero candidate-ahead commits and no changed files; no unique platform scaffold remains. |
-| `codex/mawdda-safety-ui` | `1e4c6aa97a679d0eaa88708571341e79e9e06c68` | Compare against official reports zero candidate-ahead commits and no changed files; current safety UI and workflows are already in the official line. |
-| `codex/mawdda-premium-features` | `f3884061a5d7be3836adc6d6b94de10e534625ab` | Compare against official reports zero candidate-ahead commits and no changed files; no unique premium implementation remains. |
-| `codex/mawdda-deep-audit-profile-store` | `4ed7394235ea531e4b4abbb24431731da15eaf47` | Compare against official reports zero candidate-ahead commits and no changed files; no unique source/test changes remain. |
+| `codex/X-MOOD PLATFORM-unified-final` | `ddf9594ea6029036512ace621f513d6edf58a068` | Candidate index/profile screen use the superseded local-prompt biometric reward flow and fixed 30-day cycle. Official branch has the manual Super Owner review, independent calendar renewal, cross-track isolation, blocking and safety UI, and stronger email-renewal integration assertions. |
+| `codex/X-MOOD PLATFORM-unified-final-v2` | `e249c664f9a48dd8a198e274b38033a7cbba0a3d` | Compare against official reports zero candidate-ahead commits and no changed files; the branch is fully ancestral to the official line. |
+| `codex/X-MOOD PLATFORM-final-archive-v2` | `f79b112c628c8a1709f860a8d25c1f975eddcace` | Compare reports three candidate-ahead commits but no changed files; no unique source or test file is present in the candidate delta. |
+| `codex/X-MOOD PLATFORM-audit-archive-full` | `5fb2b28dd8e37c933fc0be722d7f6b5bfa276a47` | Compare against official reports zero candidate-ahead commits and no changed files; the branch is fully ancestral to the official line. |
+| `codex/X-MOOD PLATFORM-native-platform-scaffold` | `d556a9990ffe4472fe86ab48acc696adc9c109f6` | Compare against official reports zero candidate-ahead commits and no changed files; no unique platform scaffold remains. |
+| `codex/X-MOOD PLATFORM-safety-ui` | `1e4c6aa97a679d0eaa88708571341e79e9e06c68` | Compare against official reports zero candidate-ahead commits and no changed files; current safety UI and workflows are already in the official line. |
+| `codex/X-MOOD PLATFORM-premium-features` | `f3884061a5d7be3836adc6d6b94de10e534625ab` | Compare against official reports zero candidate-ahead commits and no changed files; no unique premium implementation remains. |
+| `codex/X-MOOD PLATFORM-deep-audit-profile-store` | `4ed7394235ea531e4b4abbb24431731da15eaf47` | Compare against official reports zero candidate-ahead commits and no changed files; no unique source/test changes remain. |
 | `codex/phase1-integration-batch-01-inventory-2026-11-19` | `2fff6276055de44bc488cc123cec16491421a8e6` | Compare against official reports zero candidate-ahead commits and no changed files; the candidate inventory has no unique implementation delta. |
 | `codex/production-readiness-tests` | `424599a34acc9ec33b4e759ba166dc6d0a9df04d` | Compare against official reports zero candidate-ahead commits and no changed files; all candidate commits are already in the official history. |
-| `codex/mawdda-phase1-unified-2026-11-19` | `e12897ad7dc5f383501d997117fb1211c67632e7` | Compare against official reports zero candidate-ahead commits and no changed files; superseded by the unified development history. |
-| `codex/mawdda-pr3-port` | `6e11d5a631d61f9e92b37fd64c827f37ec8e9c11` | Compare against official reports zero candidate-ahead commits and no changed files; no unique port remains. |
-| `codex/mawdda-unified-final-v3` | `ab5e37e6d7f437a491e85883b91e8bcde76d438e` | Compare against official reports zero candidate-ahead commits and no changed files; fully superseded by official history. |
+| `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19` | `e12897ad7dc5f383501d997117fb1211c67632e7` | Compare against official reports zero candidate-ahead commits and no changed files; superseded by the unified development history. |
+| `codex/X-MOOD PLATFORM-pr3-port` | `6e11d5a631d61f9e92b37fd64c827f37ec8e9c11` | Compare against official reports zero candidate-ahead commits and no changed files; no unique port remains. |
+| `codex/X-MOOD PLATFORM-unified-final-v3` | `ab5e37e6d7f437a491e85883b91e8bcde76d438e` | Compare against official reports zero candidate-ahead commits and no changed files; fully superseded by official history. |
 
 **Current X count: 61 branches.** These refs are retained, not deleted. Branches not listed here remain pending review or have another explicit disposition; do not infer X from this register.
 
 
 ## P0 unified advertising execution — 2026-11-22
 
-Tracking issue: [#87 — unified standard/featured ad lifecycle](https://github.com/productionhome2022-hash/mawda-platform/issues/87).
+Tracking issue: [#87 — unified standard/featured ad lifecycle](https://github.com/productionhome2022-hash/x-mood-platform/issues/87).
 
 The owner requested simultaneous execution of the interdependent campaign-schema, serving, player, rewards/budget, owner-policy UI, archive/report, branch-port, and CI-repair tracks. Work remains confined to the existing official development branch and the preserved E522 ancestry.
 
@@ -197,7 +197,7 @@ No wholesale branch merge was performed. No new branch was created. These two br
 
 ### Verification state at ledger update
 
-The previous SHA `728c3a9acbe01458978d29a4ad8d6cdb73dbd393` had all four advertising-related GitHub Actions runs completed successfully (Economic phase verification, Validate Mawda, Mawdda economy regression, and Mawdda Test Center). The new P0 source changes listed above were committed after that SHA; they are **not accepted as tested until the new head's GitHub Actions runs complete successfully**. No local/Termux/device/Firebase-production tests were run.
+The previous SHA `728c3a9acbe01458978d29a4ad8d6cdb73dbd393` had all four advertising-related GitHub Actions runs completed successfully (Economic phase verification, Validate X-MOOD PLATFORM, X-MOOD PLATFORM economy regression, and X-MOOD PLATFORM Test Center). The new P0 source changes listed above were committed after that SHA; they are **not accepted as tested until the new head's GitHub Actions runs complete successfully**. No local/Termux/device/Firebase-production tests were run.
 
 
 ### Additional advertising-related branch inventory
@@ -221,10 +221,10 @@ All four required GitHub Actions workflows completed successfully on this exact 
 
 | Workflow | Run | Result |
 |---|---:|---|
-| Mawdda Test Center | 45022454771 | success |
-| Mawdda economy regression | 45022454773 | success |
+| X-MOOD PLATFORM Test Center | 45022454771 | success |
+| X-MOOD PLATFORM economy regression | 45022454773 | success |
 | Economic phase verification | 45022454813 | success |
-| Validate Mawda | 45022454827 | success |
+| Validate X-MOOD PLATFORM | 45022454827 | success |
 
 This includes Functions compilation/unit tests, the unified timed-ad and featured-finance integration path, full emulator test journeys, Firestore/Storage rules, Flutter analyze/tests, Web release build, the production-configured Web build candidate, server evidence/authorization/biometric integration, the five-persona test fixture, and isolated ClamAV media sanitization/EICAR detection. The five-persona fixture is not the separate 5,000-person simulation.
 
@@ -232,7 +232,7 @@ No local/Termux test, signed Android/iOS device acceptance, real-device playback
 
 ### Merge review — not executed
 
-- Development branch remains `codex/mawda-full-platform-implementation`, at the verified SHA above; comparison to E522 is **86 ahead / 0 behind**, with 16 changed files.
+- Development branch remains `codex/X-MOOD PLATFORM-full-platform-implementation`, at the verified SHA above; comparison to E522 is **86 ahead / 0 behind**, with 16 changed files.
 - Existing PR #2 remains Draft, targets `main`, has 0 reviews, reports `mergeable=true` but `mergeable_state=unstable`, and currently spans 1,599 files (+414,793 / -910; 3,449 commits).
 - `main` is 3,363 commits behind E522. The branch-protection endpoint returned 403, so required protection rules could not be independently inspected.
 - Therefore PR #2 was not merged. The project constitution requires separate explicit authorization for a merge to `main`; the current PR base/diff is also not a safe merge surface. Recommendation: do not merge PR #2 as currently based. Establish a clean, reviewable merge path from the E522 baseline and obtain the required owner authorization first.

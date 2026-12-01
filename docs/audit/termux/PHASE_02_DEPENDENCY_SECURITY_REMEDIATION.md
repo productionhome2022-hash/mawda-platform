@@ -1,12 +1,12 @@
 # PHASE_02_DEPENDENCY_SECURITY_REMEDIATION
 
-- Assignment ID: MAWDDA-EXEC-GEMINI-TERMUX-2026-11-29
+- Assignment ID: X-MOOD PLATFORM-EXEC-GEMINI-TERMUX-2026-11-29
 - Phase: 02 (Dependency Security Audit & Remediation Assessment)
 - Generated UTC: 2026-11-28T23:05:45Z
-- Primary Repo: productionhome2022-hash/mawda-platform (branch: codex/mawda-full-platform-implementation, HEAD: ae148e9e33c2815824e8acd812c1a424ca093441)
-- Lab Repo: productionhome2022-hash/mawdda-5000-simulation-lab (branch: codex/mawda-full-platform-implementation, HEAD: 92b5a79fe2ce520e659179889d729fe52aeb5a84)
+- Primary Repo: productionhome2022-hash/x-mood-platform (branch: codex/X-MOOD PLATFORM-full-platform-implementation, HEAD: ae148e9e33c2815824e8acd812c1a424ca093441)
+- Lab Repo: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab (branch: codex/X-MOOD PLATFORM-full-platform-implementation, HEAD: 92b5a79fe2ce520e659179889d729fe52aeb5a84)
 - Governing Audit Report: docs/reports/dependency-security-audit-2026-11-28.md (SHA-256: 640fb5aaefa1efc524f7b628b17e663fe66e1dd94ff2a65674bf6a681a33600c)
-- CI Failure Reference: Run 46196566184 (https://github.com/productionhome2022-hash/mawda-platform/actions/runs/46196566184)
+- CI Failure Reference: Run 46196566184 (https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46196566184)
 - Production Touch: NONE
 - Lab Execution: NONE
 

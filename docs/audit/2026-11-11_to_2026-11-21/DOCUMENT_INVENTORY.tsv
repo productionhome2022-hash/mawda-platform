@@ -883,176 +883,176 @@ docs/MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md	5efbfae86d021c8d79cf657732
 docs/MAWDDA_MINI_PLATFORM_PERSONA_JOURNEYS.md	09ef29d86d336de89d9661fd93d1a70f59b1b5c9	7162
 docs/MAWDDA_PLATFORM_STATUS_2026.md	7832aced80946dbc06ed071b658961f0915750a8	26765
 docs/MAWDDA_ZERO_COST_FIRST_LAUNCH_ECONOMY_PLAN.md	1b0dbd669aa7bded9b8f71a106acee52f84b1dc5	16282
-docs/mawdda-comprehensive-audit-20261121T042744Z/00-local-state.txt	15103305b72461f1dd14a4157912b18b32a192c3	13753
-docs/mawdda-comprehensive-audit-20261121T042744Z/01-all-branches.txt	99bbb597e7e85996b4f1c8e3fd64212e6f096dad	20493
-docs/mawdda-comprehensive-audit-20261121T042744Z/02-project-inventory.txt	8d3a6f25012dd1147629a59651cf3a63ec463354	19934
-docs/mawdda-comprehensive-audit-20261121T042744Z/03-scope-and-safety.txt	5574b37821c781cb97ed7e31a054877ae3504e72	363
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-archive_development-pre-unification-2026-11-15.txt	c99e9509511cb1148269e89eb8acc9bc35f16bc3	202
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-archive_main-pre-unification-2026-11-15.txt	c396f7d57ec8b0fe4a58d04b7f372666f7546fe9	196
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-owner-policy-2026-11-20.txt	a8498d3d542a8a1242cd653d49a0853e117ff12e	201
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-policy-drift-closure-2026-11-20.txt	03543e1b44569b3d860c085adbe7d2f23a93a19f	209
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-manual-review-gate-2026-11-20.txt	3bc8f788671b33494ac689b9e8195f2caab6010f	201
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-server-lifecycle-2026-11-20.txt	fee2fd822de1cf05b90c9e9bbb726d0e83e631c0	2617
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-video-duration-validation-2026-11-20.txt	8fdf9c6ae8f99c38775019b1fde15c6ebe690c86	208
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_canonical-role-terminology-owner-confirmation-2026-11-19.txt	8ebc85d41e9d4e4c2ebe113aa0d110ef74359be7	745
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase-completion-2026-11-18.txt	856c2a9460ff51ce30091fad7a60226577434be7	4966
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase-controlled-integration-2026-11-19.txt	8e10ebc998e53aef0c14694942605fbde71a9e06	1211
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase1-closeout-2026-11-18.txt	b744014fcc86f6928fd1938c2f315e476e4df255	3827
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economy-official-port-2026-11-18.txt	9a1203c62272743867fd06c35429dfdd9ef0ba96	1269
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economy-recovery-2026-11-18.txt	4275ebb6a57bc584fc359ffec418840e06b1260e	11270
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_featured-ads-secure-lifecycle-20261118.txt	f7fe415b34022d6e6f3f9d7278757dca34e43193	6260
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_featured-ads-serving-foundation.txt	f5676541a3c0d491ff6c94e219010b9e06de61bd	3550
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_governance-biometric-integration-2026-11-19.txt	c6236a4f7f61e43c0dbd8a3e4b4b244c826bf3ed	4347
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-phase2-hardening.txt	b53c201fc5455672fcf17fd6c965a8e33007c408	2410
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt	4e376a71d7667fc1ccfba75e6ee5c28a503c7b93	7247
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive-full.txt	c7871eac7af6966b920cdd9aed86cdf11ceeebda	188
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive.txt	58ec4957fe6039cdba9c0a1a67e63100742f6e0b	784
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-biometric-owner-review-policy-2026-11-20.txt	6da135bbd9fd823dc57f4ade8976f37433b9d376	395
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-biometric-proof-gate-2026-11-20.txt	d04b6a3e5dcf3aaad21e43a2e165ea0efefcbeeb	1300
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-audit-profile-store.txt	092b90d2fcd7490ec2f303760086493d4474d9f9	194
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt	79c0b68968ce8c845a33cda1deb6d1b7f9805e38	379
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-economy-selective-port-2026-11-19.txt	206aefb3e1b8932bae6f7e15985bc0ccab1007c6	1205
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-final-archive-v2.txt	70564bb8f1a907362074b6bcd8c423d4d60bfbd8	186
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-group-call-capacity-2026-11-20-r2.txt	38831931e165dd814f8c3785e1604405337093e8	690
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-group-call-capacity-2026-11-20.txt	0971b75d7b2ef8b35daa329fadf24eaa59ac0fd4	687
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-independent-verification-cycles-2026-11-20.txt	c39a0b801386cf1c884e2accf1007e54f7c93923	1313
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-independent-verification-cycles-dev-2026-11-20.txt	5009320c4370b50eb86eb40fa7f2e8a13961b679	1360
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox-rebased.txt	cda74b9f5a0a0b3226fac14cec39afd2d3853a75	993
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox.txt	c897d191f3965130a57b9f6d233aef2141f8a83c	757
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-mfa-signin.txt	a6247bae3e62725cdb26afd50b2bcc84ca734281	180
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-native-platform-scaffold.txt	442543c5d792530440ae2f28ed6d5e3a1dcd7262	194
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-phase1-phase2-hardening.txt	4330b62deb2eaded650333f33c944a06dc73f0a0	346
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-phase1-unified-2026-11-19.txt	a90c0005cadf77a8e2d1892f0edc9126f455a526	194
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-pr3-port.txt	eca4674c67a8e192819459c4d2da77f74a69e69b	178
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-premium-effects.txt	aaa108939dff8bc910d25b3940912fc42b7fb920	650
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-premium-features.txt	166c6ab4ca5ccb62a083f6731ed9af3ba911c908	186
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt	b9b5911f167e6de99701cbe53d46a46730f26c17	1409
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-callable-deny-regressions-2026-11-20.txt	a4c969d6da539931100c1c1c8665f9bdf3da08df	399
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-after-retention-2026-11-19.txt	d25c98acc8fdc8b45a3dc0fd6c4be6a7b6536290	1649
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-consolidation-2026-11-19.txt	0c912a509004d363d04245fb11d35c15a49f1235	928
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-final-2026-11-19.txt	49308e5f226b6b3eea2043f62c2d3054ce8a265a	2118
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-room-audio-duration-enforcement.txt	d6d092238209d100b5851275e6244bff9faa6748	1322
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-room-events.txt	e88e067fff8c36120f9b4175224ccc3fcd674c8b	599
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-safety-ui.txt	fe1c19e11a4f997eeb182317fb7eb88d00d93410	179
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-step1-role-reconcile-2026-11-19.txt	05edf2d3a90e27f57876e09e67ad795df2faa535	2313
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-entitlement-coverage.txt	c6efc7997e93a35fe25bf6d76c20a6c163cd807f	491
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-entitlement-hardening-v2.txt	58e18b6109c7d5d2eeacb749de10c8c4feb43608	377
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-entitlement-hardening.txt	83b552f7f0c63354e0578e9d1788354cdde68bf8	496
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-wallet-entitlement-closure.txt	a2009d74f571a359ed883c6189aa5094205e8915	594
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-super-owner-biometric-state-machine-2026-11-20.txt	0497eefa620ff5de85a98f863e20e8488d240a97	752
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-test-account-system.txt	564258874bb5cd8c0e2dbf44d2ef09d52a76dbca	1463
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-final-v2.txt	40030d4f241129b8bfc5e277089dd92b80934802	186
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-final-v3.txt	49dba7c446623ef1563174bbe0d1e09c0ee4d6e9	186
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-final.txt	16094f67b9d86d93f69bb944273a889a50f98972	772
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-release.txt	b62b58b2956386cf8b284080a8af54e1a07f7730	685
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-test-2026-11-18.txt	1696e9c160edc3f7a0e01063557cf9358ea82aee	8275
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-advertising-callable-auth-2026-11-20.txt	22f650c3b96216309aa32b9b2ab8ab85decc4edc	205
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt	78a4995493e4f4f04b48032f1f302eac7285c7a0	376
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-ci-coverage-role-store-2026-11-20.txt	1b8b0648b5e0fa8f1857e082a40f12e2c1ebf4f6	311
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-ci-evidence-2026-11-20.txt	94a2ecca96a0d1882e9cbfb94b641e11f3d9fd43	354
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-direct-call-transaction-revalidation-2026-11-20.txt	2acac0a45d4fe9ef547e2c92d2dc7afe57f15655	596
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-featured-ad-geography-all-arab-2026-11-20.txt	8bdb873eb0b1fbb48dedc6136e7a06c4b6e5b208	480
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-group-call-remainder-to-initiator-2026-11-20.txt	a756cb3c374270387f13476f85ada15efa984fa3	469
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-integration-batch-01-inventory-2026-11-19.txt	0f7eb416fb2533a91ad3e295bafc323fdc1b3105	210
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-direct-delivery-denials-2026-11-20.txt	29eb53cbd78c06ee80e48f0676403149b00b0332	492
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-hold-delete-race-2026-11-20.txt	3a66d1aa6066520f5beb651c19b7ac3ea3e42106	572
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-scanner-replay-regression-2026-11-20.txt	266974bca47dc0aa92b9106ed0cc02cf82ee55ba	405
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-scanner-verdict-tests-2026-11-20.txt	fed7d20868a7d232cea20f0fc8ad3a7dc93fab44	360
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-rented-room-call-gate-2026-11-20.txt	e7b4c4be1469079a0191548266ee2b7e6351bd09	704
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-scanner-error-callback-test-2026-11-20.txt	eff7666042170c257c60370697f578f71efc8b1c	494
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-specialist-callable-auth-2026-11-20.txt	c688ae448585c3dd44b7123bcfe16db241fb2936	378
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-specialized-callable-auth-inventory-2026-11-20.txt	e5b33861ea6d474fb7647298540c44d0a8a7e7f7	402
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-store-gift-concurrency-2026-11-20.txt	46ed8902b84e93eeff597442d14dcc5540e4b085	499
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-store-gift-permanent-entitlement-2026-11-20.txt	b558f4fe3309c4168056d96ed77b88efa6f9b0cb	389
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-store-gifting-catalog-version-regressions-2026-11-20.txt	b4c7f4e3b63666b3567df866f5966229b290e241	398
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_production-readiness-tests.txt	fb8e8c52cba77ea9cef25e49a934048dc3927aa5	189
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_structural-governance-biometric-roles-2026-11-19.txt	37f7c7dbcd6ec3a56d104bb98d2150eaa92b354a	3934
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-HEAD.txt	d238256782c847100f131f3fdc7b46aa33432633	8243
-docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-main.txt	cfb1742236f212baa01c7330280000f30ee02b30	161
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-archive_development-pre-unification-2026-11-15.txt	db1c1777e0300cbc36e472fe647499d0e20d257b	13679
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-archive_main-pre-unification-2026-11-15.txt	dfca23286471008ad9c6e493be1b9f63f2f68efe	935
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-owner-policy-2026-11-20.txt	3cf854f2930756b47f510e55c467300ef7dbb7fd	18367
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-policy-drift-closure-2026-11-20.txt	2044557b26c22ed19d32e3e7c3c0fae910ba336e	18375
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-manual-review-gate-2026-11-20.txt	ced4b29125775253e295400581a86ef11dce58cd	18312
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-server-lifecycle-2026-11-20.txt	40fdbfca193528d7b5b2e6f9f6cf7e05abfc4e7c	18552
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-video-duration-validation-2026-11-20.txt	b4fbd25eb489cb96cf9f9ee69177a307da6709e8	18446
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_canonical-role-terminology-owner-confirmation-2026-11-19.txt	dc5559d59f89b4d58be0eb17eacc61989658ef49	16401
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase-completion-2026-11-18.txt	f26571c670b8c55369bc1603c972f301281e4eda	16643
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase-controlled-integration-2026-11-19.txt	d8b234aa8cf96120e0765f86f92bf80473cb5cb8	16589
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase1-closeout-2026-11-18.txt	749e2d070a11dc0c82fb968078172d8b8154d560	16195
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economy-official-port-2026-11-18.txt	1d3f751a78119b651ffdd4e82fa4374c74542014	15763
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economy-recovery-2026-11-18.txt	4efa0c6ca5a50fe1799e719744e8d18acb3ceaa8	17192
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_featured-ads-secure-lifecycle-20261118.txt	c8c9160fbb1e51c56efae090b7f585fbf3fe6040	16507
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_featured-ads-serving-foundation.txt	d616bb9995146d1b53f76f039bc095b0a77cbacd	15857
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_governance-biometric-integration-2026-11-19.txt	6e8d3a2b06380d6e1657000004cee1b96e8b3a8c	16352
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-full-platform-implementation.txt	37d5348dc0a504af41f591e91ddfac20f4805d94	19314
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt	fa6f318c582e4345547de12d85c0ee1a056c900c	4055
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt	b4dc7d3bfb62f0f6401f9a31ba17e42b8123e10b	17700
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive-full.txt	0a59f31bba1d1f7b730e5bf96c46c68810f457e9	7744
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive.txt	1931debf718e81f7406de391977e3740598260f9	7452
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-biometric-owner-review-policy-2026-11-20.txt	fdff0885dad59b7cdd4194605a59012d6eadc05a	18082
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-biometric-proof-gate-2026-11-20.txt	beaccca8c3ac18db3dfb1342700218e92ee28470	18004
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-audit-profile-store.txt	99b6f0a054babd5d36f64d5342e2d8d1850e5f12	7794
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt	b676f7be11876bcbeb5e8e4189dace927adb8d05	16444
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-economy-selective-port-2026-11-19.txt	5398aa245dde0e9dd8104923a6bbce76f25d2a0b	16935
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-final-archive-v2.txt	24d03c07e0a61669c68e4b5f911a5d6aafa79f75	7742
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-group-call-capacity-2026-11-20-r2.txt	205834050026908dbde923f551c105fadc28c945	18006
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-group-call-capacity-2026-11-20.txt	93c52b031f309fa452192507c0ab87304db36683	17949
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-independent-verification-cycles-2026-11-20.txt	951acda2240b5a70d8da8bc8015cde8e182b09a2	18099
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-independent-verification-cycles-dev-2026-11-20.txt	330e60f850203ae151dc72bdb3dd76e95fa3d516	17737
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox-rebased.txt	c0d483bbea40e8a9068323e2d5eef344e6a2dd53	7957
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox.txt	00e10ce0e7fc52b8e843ecd069461a7adfdfa777	7949
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-mfa-signin.txt	df773270d3e1cf4bf7a720965c776c08c5f4c8a4	7909
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-native-platform-scaffold.txt	93a5c0a4496545efe5156e59deeac8fe01413923	7878
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-phase1-phase2-hardening.txt	68b3694e51739df95ec26bcaa80e5aac70c8fb7e	7340
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-phase1-unified-2026-11-19.txt	bf57cc38fc075743d9eece3ff0aa4208733230fe	18432
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-pr3-port.txt	71e506acbe8d385861b236a8fdc955c98cdb8652	7191
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-premium-effects.txt	2d616ec6f645833b35c13384b9b1fb5833fcb96c	7336
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-premium-features.txt	e0544c40807017b5364c104ed8d713f31de1d95b	7296
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt	017d8bcf9d7382acb44496679e39ae25508a8067	16391
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-callable-deny-regressions-2026-11-20.txt	367f83078dcb2ca2132b23978f3f42d634260279	17960
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-after-retention-2026-11-19.txt	39a7aef8729eb2966a09bc2662b41b379e67563c	16555
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-consolidation-2026-11-19.txt	8f350a2520b83e9ecf36f701afdddf5ddf45f0f3	16553
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-final-2026-11-19.txt	06a99dfc7dddd6e488ea0faa87dd0695444092d0	16545
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-room-audio-duration-enforcement.txt	22a6a639330178ef1bcd12046e6914ddf3df85aa	11907
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-room-events.txt	559835df44b5b8af4bb8c8b9dd60770d18498510	7701
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-safety-ui.txt	ae7bb9fcb93ea8fcf5e817cf0d0437661c833e24	7192
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-step1-role-reconcile-2026-11-19.txt	6a4ca4f4e93daf38df03cf8404c36ef3d6a78399	16600
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-entitlement-coverage.txt	a8c37f4063cdf8b1fbe0ef3f27d84a752d408f30	7752
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-entitlement-hardening-v2.txt	926a95832777842348adbffec8169da1a54559e8	7720
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-entitlement-hardening.txt	b862f4e391f29e5c962f095c49860c27869165d7	7666
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-wallet-entitlement-closure.txt	966fa99edc0cdeada3c02c9a74be606c0726494b	7969
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-super-owner-biometric-state-machine-2026-11-20.txt	0b3536ba4aac5326818ccd37f1ea730655e1dd22	18257
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-test-account-system.txt	b6053075ca6d9725238845873c7800afb2355db5	8392
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-final-v2.txt	b4a3436200191fd1880cec97f8446967d7b93f52	7162
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-final-v3.txt	7031bffa81cad83ddd679f2a2785f56cb15d5381	7496
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-final.txt	0bc1fb673e08bd8f934dc59cc43fc1be1967b3f7	7159
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-release.txt	94d70623f6f9a5f601b18b428121a60f48d95067	7115
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-test-2026-11-18.txt	b92c815a97def35e5a82cda0426cb86477b1a4b4	16808
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-advertising-callable-auth-2026-11-20.txt	e349a1bed7899d57507f55756602f7ee4ae704f7	17630
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt	1993cc34bd409fd56e920b59ce7819de27618c43	17830
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-ci-coverage-role-store-2026-11-20.txt	596d93dea488458b420aa696f58b8263a012993b	17627
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-ci-evidence-2026-11-20.txt	9762efcdd3fb89cc6170ccf4b5ce379c60a1e9a1	17616
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-direct-call-transaction-revalidation-2026-11-20.txt	7d0ccadb0a8b817ed20779fc35941165332a51f8	17715
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-featured-ad-geography-all-arab-2026-11-20.txt	757b648b0ec43c2b289ac60c596640777c5ad6b1	17709
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-group-call-remainder-to-initiator-2026-11-20.txt	25240436aa708ee724f00b3add1aaa9986209b52	17840
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-integration-batch-01-inventory-2026-11-19.txt	660a1f771333aa4c3db999149bd49b01db952681	16829
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-direct-delivery-denials-2026-11-20.txt	53a4018494e98fac5a530337ed0c4327e6ed8f28	17836
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-hold-delete-race-2026-11-20.txt	4919ecb8f210e100f8d1dc9b6fe1761297976594	17701
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-scanner-replay-regression-2026-11-20.txt	36ab676f256fc6991f998190e0fe6298af4f3b77	17838
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-scanner-verdict-tests-2026-11-20.txt	a0a19e5cdddce202c530f4acb3f527da275fe058	17632
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-rented-room-call-gate-2026-11-20.txt	8294d3409ec1db462230611cc643c95e0b958588	17700
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-scanner-error-callback-test-2026-11-20.txt	71864ba12ae7e4e984c95f906be14a4b37666893	17632
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-specialist-callable-auth-2026-11-20.txt	bef91fd1fd5009f62ca8f29394adbc67033fba2a	17889
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-specialized-callable-auth-inventory-2026-11-20.txt	b6c091d2a3e235124b790dd18c4dec559a92df18	17785
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-store-gift-concurrency-2026-11-20.txt	3daf02d6517e187ff8ff9c017ba26ae394b4f1a4	17627
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-store-gift-permanent-entitlement-2026-11-20.txt	6dcbbf2924f8b838b8fa73cf0949796d69934b39	17839
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-store-gifting-catalog-version-regressions-2026-11-20.txt	71484581b8630fba5e90fe643d4ed01059c1c20a	17848
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_production-readiness-tests.txt	9877802e288dfd5bec9ba2dd7d762db9c9b08326	973
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_structural-governance-biometric-roles-2026-11-19.txt	7f40c2b78f47b2a8b0541f6cd52ee56a58735abf	16249
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-HEAD.txt	971d4d94d62ca252bafe13473c85c36f33529a24	16776
-docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-main.txt	725700a37823cb1c7846bc640f4471073cbf84d1	900
-docs/mawdda-comprehensive-audit-20261121T042744Z/SHA256SUMS.txt	79afbe397e7863f67fad89263fc99d9b0cc90a17	20992
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/00-local-state.txt	15103305b72461f1dd14a4157912b18b32a192c3	13753
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/01-all-branches.txt	99bbb597e7e85996b4f1c8e3fd64212e6f096dad	20493
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/02-project-inventory.txt	8d3a6f25012dd1147629a59651cf3a63ec463354	19934
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/03-scope-and-safety.txt	5574b37821c781cb97ed7e31a054877ae3504e72	363
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-archive_development-pre-unification-2026-11-15.txt	c99e9509511cb1148269e89eb8acc9bc35f16bc3	202
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-archive_main-pre-unification-2026-11-15.txt	c396f7d57ec8b0fe4a58d04b7f372666f7546fe9	196
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-owner-policy-2026-11-20.txt	a8498d3d542a8a1242cd653d49a0853e117ff12e	201
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-policy-drift-closure-2026-11-20.txt	03543e1b44569b3d860c085adbe7d2f23a93a19f	209
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-manual-review-gate-2026-11-20.txt	3bc8f788671b33494ac689b9e8195f2caab6010f	201
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-server-lifecycle-2026-11-20.txt	fee2fd822de1cf05b90c9e9bbb726d0e83e631c0	2617
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-video-duration-validation-2026-11-20.txt	8fdf9c6ae8f99c38775019b1fde15c6ebe690c86	208
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_canonical-role-terminology-owner-confirmation-2026-11-19.txt	8ebc85d41e9d4e4c2ebe113aa0d110ef74359be7	745
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase-completion-2026-11-18.txt	856c2a9460ff51ce30091fad7a60226577434be7	4966
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase-controlled-integration-2026-11-19.txt	8e10ebc998e53aef0c14694942605fbde71a9e06	1211
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase1-closeout-2026-11-18.txt	b744014fcc86f6928fd1938c2f315e476e4df255	3827
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economy-official-port-2026-11-18.txt	9a1203c62272743867fd06c35429dfdd9ef0ba96	1269
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economy-recovery-2026-11-18.txt	4275ebb6a57bc584fc359ffec418840e06b1260e	11270
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_featured-ads-secure-lifecycle-20261118.txt	f7fe415b34022d6e6f3f9d7278757dca34e43193	6260
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_featured-ads-serving-foundation.txt	f5676541a3c0d491ff6c94e219010b9e06de61bd	3550
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_governance-biometric-integration-2026-11-19.txt	c6236a4f7f61e43c0dbd8a3e4b4b244c826bf3ed	4347
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-phase2-hardening.txt	b53c201fc5455672fcf17fd6c965a8e33007c408	2410
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt	4e376a71d7667fc1ccfba75e6ee5c28a503c7b93	7247
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive-full.txt	c7871eac7af6966b920cdd9aed86cdf11ceeebda	188
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive.txt	58ec4957fe6039cdba9c0a1a67e63100742f6e0b	784
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-biometric-owner-review-policy-2026-11-20.txt	6da135bbd9fd823dc57f4ade8976f37433b9d376	395
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-biometric-proof-gate-2026-11-20.txt	d04b6a3e5dcf3aaad21e43a2e165ea0efefcbeeb	1300
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-audit-profile-store.txt	092b90d2fcd7490ec2f303760086493d4474d9f9	194
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt	79c0b68968ce8c845a33cda1deb6d1b7f9805e38	379
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-economy-selective-port-2026-11-19.txt	206aefb3e1b8932bae6f7e15985bc0ccab1007c6	1205
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-final-archive-v2.txt	70564bb8f1a907362074b6bcd8c423d4d60bfbd8	186
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-group-call-capacity-2026-11-20-r2.txt	38831931e165dd814f8c3785e1604405337093e8	690
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-group-call-capacity-2026-11-20.txt	0971b75d7b2ef8b35daa329fadf24eaa59ac0fd4	687
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-independent-verification-cycles-2026-11-20.txt	c39a0b801386cf1c884e2accf1007e54f7c93923	1313
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-independent-verification-cycles-dev-2026-11-20.txt	5009320c4370b50eb86eb40fa7f2e8a13961b679	1360
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox-rebased.txt	cda74b9f5a0a0b3226fac14cec39afd2d3853a75	993
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox.txt	c897d191f3965130a57b9f6d233aef2141f8a83c	757
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-mfa-signin.txt	a6247bae3e62725cdb26afd50b2bcc84ca734281	180
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-native-platform-scaffold.txt	442543c5d792530440ae2f28ed6d5e3a1dcd7262	194
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-phase1-phase2-hardening.txt	4330b62deb2eaded650333f33c944a06dc73f0a0	346
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-phase1-unified-2026-11-19.txt	a90c0005cadf77a8e2d1892f0edc9126f455a526	194
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-pr3-port.txt	eca4674c67a8e192819459c4d2da77f74a69e69b	178
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-premium-effects.txt	aaa108939dff8bc910d25b3940912fc42b7fb920	650
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-premium-features.txt	166c6ab4ca5ccb62a083f6731ed9af3ba911c908	186
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt	b9b5911f167e6de99701cbe53d46a46730f26c17	1409
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-callable-deny-regressions-2026-11-20.txt	a4c969d6da539931100c1c1c8665f9bdf3da08df	399
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-after-retention-2026-11-19.txt	d25c98acc8fdc8b45a3dc0fd6c4be6a7b6536290	1649
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-consolidation-2026-11-19.txt	0c912a509004d363d04245fb11d35c15a49f1235	928
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-final-2026-11-19.txt	49308e5f226b6b3eea2043f62c2d3054ce8a265a	2118
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-room-audio-duration-enforcement.txt	d6d092238209d100b5851275e6244bff9faa6748	1322
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-room-events.txt	e88e067fff8c36120f9b4175224ccc3fcd674c8b	599
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-safety-ui.txt	fe1c19e11a4f997eeb182317fb7eb88d00d93410	179
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-step1-role-reconcile-2026-11-19.txt	05edf2d3a90e27f57876e09e67ad795df2faa535	2313
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-entitlement-coverage.txt	c6efc7997e93a35fe25bf6d76c20a6c163cd807f	491
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-entitlement-hardening-v2.txt	58e18b6109c7d5d2eeacb749de10c8c4feb43608	377
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-entitlement-hardening.txt	83b552f7f0c63354e0578e9d1788354cdde68bf8	496
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-wallet-entitlement-closure.txt	a2009d74f571a359ed883c6189aa5094205e8915	594
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-super-owner-biometric-state-machine-2026-11-20.txt	0497eefa620ff5de85a98f863e20e8488d240a97	752
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-test-account-system.txt	564258874bb5cd8c0e2dbf44d2ef09d52a76dbca	1463
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-final-v2.txt	40030d4f241129b8bfc5e277089dd92b80934802	186
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-final-v3.txt	49dba7c446623ef1563174bbe0d1e09c0ee4d6e9	186
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-final.txt	16094f67b9d86d93f69bb944273a889a50f98972	772
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-release.txt	b62b58b2956386cf8b284080a8af54e1a07f7730	685
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-test-2026-11-18.txt	1696e9c160edc3f7a0e01063557cf9358ea82aee	8275
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-advertising-callable-auth-2026-11-20.txt	22f650c3b96216309aa32b9b2ab8ab85decc4edc	205
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt	78a4995493e4f4f04b48032f1f302eac7285c7a0	376
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-ci-coverage-role-store-2026-11-20.txt	1b8b0648b5e0fa8f1857e082a40f12e2c1ebf4f6	311
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-ci-evidence-2026-11-20.txt	94a2ecca96a0d1882e9cbfb94b641e11f3d9fd43	354
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-direct-call-transaction-revalidation-2026-11-20.txt	2acac0a45d4fe9ef547e2c92d2dc7afe57f15655	596
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-featured-ad-geography-all-arab-2026-11-20.txt	8bdb873eb0b1fbb48dedc6136e7a06c4b6e5b208	480
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-group-call-remainder-to-initiator-2026-11-20.txt	a756cb3c374270387f13476f85ada15efa984fa3	469
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-integration-batch-01-inventory-2026-11-19.txt	0f7eb416fb2533a91ad3e295bafc323fdc1b3105	210
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-direct-delivery-denials-2026-11-20.txt	29eb53cbd78c06ee80e48f0676403149b00b0332	492
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-hold-delete-race-2026-11-20.txt	3a66d1aa6066520f5beb651c19b7ac3ea3e42106	572
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-scanner-replay-regression-2026-11-20.txt	266974bca47dc0aa92b9106ed0cc02cf82ee55ba	405
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-scanner-verdict-tests-2026-11-20.txt	fed7d20868a7d232cea20f0fc8ad3a7dc93fab44	360
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-rented-room-call-gate-2026-11-20.txt	e7b4c4be1469079a0191548266ee2b7e6351bd09	704
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-scanner-error-callback-test-2026-11-20.txt	eff7666042170c257c60370697f578f71efc8b1c	494
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-specialist-callable-auth-2026-11-20.txt	c688ae448585c3dd44b7123bcfe16db241fb2936	378
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-specialized-callable-auth-inventory-2026-11-20.txt	e5b33861ea6d474fb7647298540c44d0a8a7e7f7	402
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-store-gift-concurrency-2026-11-20.txt	46ed8902b84e93eeff597442d14dcc5540e4b085	499
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-store-gift-permanent-entitlement-2026-11-20.txt	b558f4fe3309c4168056d96ed77b88efa6f9b0cb	389
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-store-gifting-catalog-version-regressions-2026-11-20.txt	b4c7f4e3b63666b3567df866f5966229b290e241	398
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_production-readiness-tests.txt	fb8e8c52cba77ea9cef25e49a934048dc3927aa5	189
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_structural-governance-biometric-roles-2026-11-19.txt	37f7c7dbcd6ec3a56d104bb98d2150eaa92b354a	3934
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-HEAD.txt	d238256782c847100f131f3fdc7b46aa33432633	8243
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-main.txt	cfb1742236f212baa01c7330280000f30ee02b30	161
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-archive_development-pre-unification-2026-11-15.txt	db1c1777e0300cbc36e472fe647499d0e20d257b	13679
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-archive_main-pre-unification-2026-11-15.txt	dfca23286471008ad9c6e493be1b9f63f2f68efe	935
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-owner-policy-2026-11-20.txt	3cf854f2930756b47f510e55c467300ef7dbb7fd	18367
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-policy-drift-closure-2026-11-20.txt	2044557b26c22ed19d32e3e7c3c0fae910ba336e	18375
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-manual-review-gate-2026-11-20.txt	ced4b29125775253e295400581a86ef11dce58cd	18312
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-server-lifecycle-2026-11-20.txt	40fdbfca193528d7b5b2e6f9f6cf7e05abfc4e7c	18552
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-video-duration-validation-2026-11-20.txt	b4fbd25eb489cb96cf9f9ee69177a307da6709e8	18446
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_canonical-role-terminology-owner-confirmation-2026-11-19.txt	dc5559d59f89b4d58be0eb17eacc61989658ef49	16401
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase-completion-2026-11-18.txt	f26571c670b8c55369bc1603c972f301281e4eda	16643
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase-controlled-integration-2026-11-19.txt	d8b234aa8cf96120e0765f86f92bf80473cb5cb8	16589
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase1-closeout-2026-11-18.txt	749e2d070a11dc0c82fb968078172d8b8154d560	16195
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy-official-port-2026-11-18.txt	1d3f751a78119b651ffdd4e82fa4374c74542014	15763
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy-recovery-2026-11-18.txt	4efa0c6ca5a50fe1799e719744e8d18acb3ceaa8	17192
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_featured-ads-secure-lifecycle-20261118.txt	c8c9160fbb1e51c56efae090b7f585fbf3fe6040	16507
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_featured-ads-serving-foundation.txt	d616bb9995146d1b53f76f039bc095b0a77cbacd	15857
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_governance-biometric-integration-2026-11-19.txt	6e8d3a2b06380d6e1657000004cee1b96e8b3a8c	16352
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-full-platform-implementation.txt	37d5348dc0a504af41f591e91ddfac20f4805d94	19314
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt	fa6f318c582e4345547de12d85c0ee1a056c900c	4055
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt	b4dc7d3bfb62f0f6401f9a31ba17e42b8123e10b	17700
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive-full.txt	0a59f31bba1d1f7b730e5bf96c46c68810f457e9	7744
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive.txt	1931debf718e81f7406de391977e3740598260f9	7452
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-biometric-owner-review-policy-2026-11-20.txt	fdff0885dad59b7cdd4194605a59012d6eadc05a	18082
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-biometric-proof-gate-2026-11-20.txt	beaccca8c3ac18db3dfb1342700218e92ee28470	18004
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-audit-profile-store.txt	99b6f0a054babd5d36f64d5342e2d8d1850e5f12	7794
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt	b676f7be11876bcbeb5e8e4189dace927adb8d05	16444
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-economy-selective-port-2026-11-19.txt	5398aa245dde0e9dd8104923a6bbce76f25d2a0b	16935
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-final-archive-v2.txt	24d03c07e0a61669c68e4b5f911a5d6aafa79f75	7742
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-group-call-capacity-2026-11-20-r2.txt	205834050026908dbde923f551c105fadc28c945	18006
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-group-call-capacity-2026-11-20.txt	93c52b031f309fa452192507c0ab87304db36683	17949
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-independent-verification-cycles-2026-11-20.txt	951acda2240b5a70d8da8bc8015cde8e182b09a2	18099
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-independent-verification-cycles-dev-2026-11-20.txt	330e60f850203ae151dc72bdb3dd76e95fa3d516	17737
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox-rebased.txt	c0d483bbea40e8a9068323e2d5eef344e6a2dd53	7957
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox.txt	00e10ce0e7fc52b8e843ecd069461a7adfdfa777	7949
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-mfa-signin.txt	df773270d3e1cf4bf7a720965c776c08c5f4c8a4	7909
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-native-platform-scaffold.txt	93a5c0a4496545efe5156e59deeac8fe01413923	7878
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-phase1-phase2-hardening.txt	68b3694e51739df95ec26bcaa80e5aac70c8fb7e	7340
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-phase1-unified-2026-11-19.txt	bf57cc38fc075743d9eece3ff0aa4208733230fe	18432
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-pr3-port.txt	71e506acbe8d385861b236a8fdc955c98cdb8652	7191
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-premium-effects.txt	2d616ec6f645833b35c13384b9b1fb5833fcb96c	7336
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-premium-features.txt	e0544c40807017b5364c104ed8d713f31de1d95b	7296
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt	017d8bcf9d7382acb44496679e39ae25508a8067	16391
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-callable-deny-regressions-2026-11-20.txt	367f83078dcb2ca2132b23978f3f42d634260279	17960
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-after-retention-2026-11-19.txt	39a7aef8729eb2966a09bc2662b41b379e67563c	16555
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-consolidation-2026-11-19.txt	8f350a2520b83e9ecf36f701afdddf5ddf45f0f3	16553
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-final-2026-11-19.txt	06a99dfc7dddd6e488ea0faa87dd0695444092d0	16545
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-room-audio-duration-enforcement.txt	22a6a639330178ef1bcd12046e6914ddf3df85aa	11907
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-room-events.txt	559835df44b5b8af4bb8c8b9dd60770d18498510	7701
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-safety-ui.txt	ae7bb9fcb93ea8fcf5e817cf0d0437661c833e24	7192
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-step1-role-reconcile-2026-11-19.txt	6a4ca4f4e93daf38df03cf8404c36ef3d6a78399	16600
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-entitlement-coverage.txt	a8c37f4063cdf8b1fbe0ef3f27d84a752d408f30	7752
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-entitlement-hardening-v2.txt	926a95832777842348adbffec8169da1a54559e8	7720
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-entitlement-hardening.txt	b862f4e391f29e5c962f095c49860c27869165d7	7666
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-wallet-entitlement-closure.txt	966fa99edc0cdeada3c02c9a74be606c0726494b	7969
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-super-owner-biometric-state-machine-2026-11-20.txt	0b3536ba4aac5326818ccd37f1ea730655e1dd22	18257
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-test-account-system.txt	b6053075ca6d9725238845873c7800afb2355db5	8392
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-final-v2.txt	b4a3436200191fd1880cec97f8446967d7b93f52	7162
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-final-v3.txt	7031bffa81cad83ddd679f2a2785f56cb15d5381	7496
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-final.txt	0bc1fb673e08bd8f934dc59cc43fc1be1967b3f7	7159
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-release.txt	94d70623f6f9a5f601b18b428121a60f48d95067	7115
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-test-2026-11-18.txt	b92c815a97def35e5a82cda0426cb86477b1a4b4	16808
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-advertising-callable-auth-2026-11-20.txt	e349a1bed7899d57507f55756602f7ee4ae704f7	17630
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt	1993cc34bd409fd56e920b59ce7819de27618c43	17830
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-ci-coverage-role-store-2026-11-20.txt	596d93dea488458b420aa696f58b8263a012993b	17627
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-ci-evidence-2026-11-20.txt	9762efcdd3fb89cc6170ccf4b5ce379c60a1e9a1	17616
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-direct-call-transaction-revalidation-2026-11-20.txt	7d0ccadb0a8b817ed20779fc35941165332a51f8	17715
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-featured-ad-geography-all-arab-2026-11-20.txt	757b648b0ec43c2b289ac60c596640777c5ad6b1	17709
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-group-call-remainder-to-initiator-2026-11-20.txt	25240436aa708ee724f00b3add1aaa9986209b52	17840
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-integration-batch-01-inventory-2026-11-19.txt	660a1f771333aa4c3db999149bd49b01db952681	16829
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-direct-delivery-denials-2026-11-20.txt	53a4018494e98fac5a530337ed0c4327e6ed8f28	17836
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-hold-delete-race-2026-11-20.txt	4919ecb8f210e100f8d1dc9b6fe1761297976594	17701
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-scanner-replay-regression-2026-11-20.txt	36ab676f256fc6991f998190e0fe6298af4f3b77	17838
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-scanner-verdict-tests-2026-11-20.txt	a0a19e5cdddce202c530f4acb3f527da275fe058	17632
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-rented-room-call-gate-2026-11-20.txt	8294d3409ec1db462230611cc643c95e0b958588	17700
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-scanner-error-callback-test-2026-11-20.txt	71864ba12ae7e4e984c95f906be14a4b37666893	17632
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-specialist-callable-auth-2026-11-20.txt	bef91fd1fd5009f62ca8f29394adbc67033fba2a	17889
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-specialized-callable-auth-inventory-2026-11-20.txt	b6c091d2a3e235124b790dd18c4dec559a92df18	17785
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-store-gift-concurrency-2026-11-20.txt	3daf02d6517e187ff8ff9c017ba26ae394b4f1a4	17627
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-store-gift-permanent-entitlement-2026-11-20.txt	6dcbbf2924f8b838b8fa73cf0949796d69934b39	17839
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-store-gifting-catalog-version-regressions-2026-11-20.txt	71484581b8630fba5e90fe643d4ed01059c1c20a	17848
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_production-readiness-tests.txt	9877802e288dfd5bec9ba2dd7d762db9c9b08326	973
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_structural-governance-biometric-roles-2026-11-19.txt	7f40c2b78f47b2a8b0541f6cd52ee56a58735abf	16249
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-HEAD.txt	971d4d94d62ca252bafe13473c85c36f33529a24	16776
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-main.txt	725700a37823cb1c7846bc640f4471073cbf84d1	900
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/SHA256SUMS.txt	79afbe397e7863f67fad89263fc99d9b0cc90a17	20992
 docs/MEDIA_ECONOMY_OPERATING_MODEL.md	c2ce356b70b49a5f91d3f75426d59c104f669369	10435
 docs/operations/LAUNCH_READINESS_FREE_FIRST.md	8a2ece8cee279311d50946628ed875a85c82509c	10180
 docs/ORGANIC_GROWTH_AND_LAUNCH_PLAYBOOK.md	a400af290ab5ce575e919f75567d030f19c69267	6713

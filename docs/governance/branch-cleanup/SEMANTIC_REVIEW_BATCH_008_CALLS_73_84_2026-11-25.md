@@ -1,6 +1,6 @@
 # Semantic review batch 008 — group-call economy documentation and fixtures
 Date: 2026-11-25
-Target branch: codex/mawda-full-platform-implementation
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Scope: unique UNMATCHED candidates 73–84 (12 commits). This range is documented after the already-existing batch 007 report for candidates 85–96; candidate numbering is retained to avoid overwriting that report.
 Inspected Full Platform files: docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md blob 7c6f2486ad0b56694b577e929e97466e378d5c0e; docs/ECONOMIC_PHASE_REMAINING_WORK_REGISTER_2026-11-18.md blob 03a82d04d8101508bfff47627547020b11ff35dc; functions/test/integration/call-signaling.integration.test.js blob 2e35bd8b7b027e1a39d4e056dd7a8b834b7a5ca9; lib/screens/profile_screen.dart blob 94adac45754d7027c9f288497348d90069b76c44; functions/src/room-call-policy.ts blob 7941f63dca354599f8a4d88f0f2092d1d674e795; functions/src/group-call-economy.ts blob 55d2df84872fc1f295aed802a094c9eb234b42b4.
 

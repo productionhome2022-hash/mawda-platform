@@ -1,6 +1,6 @@
-Branch: codex/mawdda-member-inbox-rebased
+Branch: codex/X-MOOD PLATFORM-member-inbox-rebased
 Branch SHA: 4933e76a38501ac533c37fbac2fc9c7078f5c597
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -32,7 +32,7 @@ M	lib/screens/main_user_screen.dart
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-4933e76a (origin/codex/mawdda-member-inbox-rebased) test: deny direct media downloads after participant block
+4933e76a (origin/codex/X-MOOD PLATFORM-member-inbox-rebased) test: deny direct media downloads after participant block
 dd5273d7 fix: enforce block and account standing before direct chat media delivery
 3666f16f feat: add member conversations inbox screen
 8a5ae1fd feat: rebase member inbox changes (lib/screens/main_user_screen.dart)

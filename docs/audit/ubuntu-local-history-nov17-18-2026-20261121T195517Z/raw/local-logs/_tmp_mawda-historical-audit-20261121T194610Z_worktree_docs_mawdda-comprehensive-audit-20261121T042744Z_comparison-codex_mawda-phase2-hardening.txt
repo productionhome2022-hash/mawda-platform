@@ -1,7 +1,7 @@
-SOURCE: /tmp/mawda-historical-audit-20261121T194610Z/worktree/docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-phase2-hardening.txt
+SOURCE: /tmp/X-MOOD PLATFORM-historical-audit-20261121T194610Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-phase2-hardening.txt
 MODIFIED: 2026-11-21 22:46:26.530225453 +0300
-Compared branch: codex/mawda-phase2-hardening
-Target branch: codex/mawda-full-platform-implementation
+Compared branch: codex/X-MOOD PLATFORM-phase2-hardening
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 
 === COMMIT RELATIONSHIP ===
 2515	78

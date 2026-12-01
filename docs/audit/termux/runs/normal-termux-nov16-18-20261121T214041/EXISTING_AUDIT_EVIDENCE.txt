@@ -146,16 +146,16 @@ HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:734:docs/audit/t
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:780:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-test-2026-11-18.txt	a35bfc33b2818845f60ba8add5498b3e37c2cd3a	31406
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:849:docs/CI_REGRESSION_REMEDIATION_2026-11-16.md	05c3ae00abae02b5f867bef167f955dc159fa951	5131
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:858:docs/EXECUTION_BASELINE_2026-11-16.md	9e12b1a722bb7554adaa798aa65d0f4cc245cbb0	45595
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:898:docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase-completion-2026-11-18.txt	856c2a9460ff51ce30091fad7a60226577434be7	4966
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:900:docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase1-closeout-2026-11-18.txt	b744014fcc86f6928fd1938c2f315e476e4df255	3827
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:901:docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economy-official-port-2026-11-18.txt	9a1203c62272743867fd06c35429dfdd9ef0ba96	1269
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:902:docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economy-recovery-2026-11-18.txt	4275ebb6a57bc584fc359ffec418840e06b1260e	11270
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:948:docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-test-2026-11-18.txt	1696e9c160edc3f7a0e01063557cf9358ea82aee	8275
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:980:docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase-completion-2026-11-18.txt	f26571c670b8c55369bc1603c972f301281e4eda	16643
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:982:docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase1-closeout-2026-11-18.txt	749e2d070a11dc0c82fb968078172d8b8154d560	16195
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:983:docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economy-official-port-2026-11-18.txt	1d3f751a78119b651ffdd4e82fa4374c74542014	15763
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:984:docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economy-recovery-2026-11-18.txt	4efa0c6ca5a50fe1799e719744e8d18acb3ceaa8	17192
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:1031:docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-test-2026-11-18.txt	b92c815a97def35e5a82cda0426cb86477b1a4b4	16808
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:898:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase-completion-2026-11-18.txt	856c2a9460ff51ce30091fad7a60226577434be7	4966
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:900:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase1-closeout-2026-11-18.txt	b744014fcc86f6928fd1938c2f315e476e4df255	3827
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:901:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economy-official-port-2026-11-18.txt	9a1203c62272743867fd06c35429dfdd9ef0ba96	1269
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:902:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economy-recovery-2026-11-18.txt	4275ebb6a57bc584fc359ffec418840e06b1260e	11270
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:948:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-test-2026-11-18.txt	1696e9c160edc3f7a0e01063557cf9358ea82aee	8275
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:980:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase-completion-2026-11-18.txt	f26571c670b8c55369bc1603c972f301281e4eda	16643
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:982:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase1-closeout-2026-11-18.txt	749e2d070a11dc0c82fb968078172d8b8154d560	16195
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:983:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy-official-port-2026-11-18.txt	1d3f751a78119b651ffdd4e82fa4374c74542014	15763
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:984:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy-recovery-2026-11-18.txt	4efa0c6ca5a50fe1799e719744e8d18acb3ceaa8	17192
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:1031:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-test-2026-11-18.txt	b92c815a97def35e5a82cda0426cb86477b1a4b4	16808
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:354:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_economic-phase-completion-2026-11-18/changed-files.txt	24a976d72a126060c5c63725570ef12bfdc4c991	1910
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:355:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_economic-phase-completion-2026-11-18/comparison.txt	d543b1c38f529811b762902f99af2e35838f7362	18524
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:356:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_economic-phase-completion-2026-11-18/merge-tree.txt	8e0a27ef277e2324f87514573ca828eaa38a0613	6406
@@ -188,16 +188,16 @@ HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:736:docs
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:782:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-test-2026-11-18.txt	a35bfc33b2818845f60ba8add5498b3e37c2cd3a	31406
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:851:docs/CI_REGRESSION_REMEDIATION_2026-11-16.md	05c3ae00abae02b5f867bef167f955dc159fa951	5131
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:860:docs/EXECUTION_BASELINE_2026-11-16.md	9e12b1a722bb7554adaa798aa65d0f4cc245cbb0	45595
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:900:docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase-completion-2026-11-18.txt	856c2a9460ff51ce30091fad7a60226577434be7	4966
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:902:docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase1-closeout-2026-11-18.txt	b744014fcc86f6928fd1938c2f315e476e4df255	3827
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:903:docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economy-official-port-2026-11-18.txt	9a1203c62272743867fd06c35429dfdd9ef0ba96	1269
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:904:docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_economy-recovery-2026-11-18.txt	4275ebb6a57bc584fc359ffec418840e06b1260e	11270
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:950:docs/mawdda-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-test-2026-11-18.txt	1696e9c160edc3f7a0e01063557cf9358ea82aee	8275
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:982:docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase-completion-2026-11-18.txt	f26571c670b8c55369bc1603c972f301281e4eda	16643
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:984:docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase1-closeout-2026-11-18.txt	749e2d070a11dc0c82fb968078172d8b8154d560	16195
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:985:docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economy-official-port-2026-11-18.txt	1d3f751a78119b651ffdd4e82fa4374c74542014	15763
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:986:docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_economy-recovery-2026-11-18.txt	4efa0c6ca5a50fe1799e719744e8d18acb3ceaa8	17192
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:1033:docs/mawdda-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-test-2026-11-18.txt	b92c815a97def35e5a82cda0426cb86477b1a4b4	16808
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:900:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase-completion-2026-11-18.txt	856c2a9460ff51ce30091fad7a60226577434be7	4966
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:902:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase1-closeout-2026-11-18.txt	b744014fcc86f6928fd1938c2f315e476e4df255	3827
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:903:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economy-official-port-2026-11-18.txt	9a1203c62272743867fd06c35429dfdd9ef0ba96	1269
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:904:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economy-recovery-2026-11-18.txt	4275ebb6a57bc584fc359ffec418840e06b1260e	11270
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:950:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-test-2026-11-18.txt	1696e9c160edc3f7a0e01063557cf9358ea82aee	8275
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:982:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase-completion-2026-11-18.txt	f26571c670b8c55369bc1603c972f301281e4eda	16643
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:984:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase1-closeout-2026-11-18.txt	749e2d070a11dc0c82fb968078172d8b8154d560	16195
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:985:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy-official-port-2026-11-18.txt	1d3f751a78119b651ffdd4e82fa4374c74542014	15763
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:986:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy-recovery-2026-11-18.txt	4efa0c6ca5a50fe1799e719744e8d18acb3ceaa8	17192
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:1033:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-test-2026-11-18.txt	b92c815a97def35e5a82cda0426cb86477b1a4b4	16808
 HEAD:docs/audit/2026-11-21/CHRONOLOGICAL_DOCUMENTATION_RECONCILIATION_AUDIT_2026-11-21.md:29:- `docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md`
 HEAD:docs/audit/2026-11-21/CHRONOLOGICAL_DOCUMENTATION_RECONCILIATION_AUDIT_2026-11-21.md:30:- `docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md`
 HEAD:docs/audit/2026-11-21/CHRONOLOGICAL_DOCUMENTATION_RECONCILIATION_AUDIT_2026-11-21.md:32:- `docs/ECONOMIC_PHASE_COMPLETE_AUDIT_2026-11-18.md`
@@ -214,14 +214,14 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/01-BRANCH-INVENTO
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/01-BRANCH-INVENTORY.txt:57:REF=refs/remotes/origin/codex/economy-official-port-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/01-BRANCH-INVENTORY.txt:61:BRANCH=codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/01-BRANCH-INVENTORY.txt:62:REF=refs/remotes/origin/codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/01-BRANCH-INVENTORY.txt:291:BRANCH=codex/mawdda-unified-test-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/01-BRANCH-INVENTORY.txt:292:REF=refs/remotes/origin/codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/01-BRANCH-INVENTORY.txt:291:BRANCH=codex/X-MOOD PLATFORM-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/01-BRANCH-INVENTORY.txt:292:REF=refs/remotes/origin/codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/02-UNIQUE-COMMITS.txt:96:### codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/02-UNIQUE-COMMITS.txt:302:### codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/02-UNIQUE-COMMITS.txt:428:### codex/economy-official-port-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/02-UNIQUE-COMMITS.txt:450:### codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/02-UNIQUE-COMMITS.txt:1689:a2e0288599e074c6eccdbf734524d31697a2de8e docs/test: port economic audit evidence docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/02-UNIQUE-COMMITS.txt:2111:### codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/02-UNIQUE-COMMITS.txt:2111:### codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/03-CHANGED-FILES.txt:45:### codex/economic-phase-completion-2026-11-18 (0914885232ff8bcfb64536c6655e7bff01b78361)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/03-CHANGED-FILES.txt:48:A	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/03-CHANGED-FILES.txt:102:### codex/economic-phase1-closeout-2026-11-18 (10564784494310761bb4249d703d646020209e35)
@@ -235,7 +235,7 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/03-CHANGED-FILES.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/03-CHANGED-FILES.txt:160:A	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/03-CHANGED-FILES.txt:261:A	docs/MEDIA_OWNER_EXEMPTION_AND_CAPACITY_UI_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/03-CHANGED-FILES.txt:418:A	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/03-CHANGED-FILES.txt:741:### codex/mawdda-unified-test-2026-11-18 (b62fcbae7ea3cd0c2b473f730cb625b35335de67)
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/03-CHANGED-FILES.txt:741:### codex/X-MOOD PLATFORM-unified-test-2026-11-18 (b62fcbae7ea3cd0c2b473f730cb625b35335de67)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/03-CHANGED-FILES.txt:743:A	docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/03-CHANGED-FILES.txt:744:A	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/03-CHANGED-FILES.txt:748:A	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
@@ -243,147 +243,147 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/04-BRANCH-SUMMARY
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/04-BRANCH-SUMMARY.txt:11:codex/economic-phase1-closeout-2026-11-18 | 10564784494310761bb4249d703d646020209e35 | 587124 bytes | e688734419c9e515.patch
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/04-BRANCH-SUMMARY.txt:12:codex/economy-official-port-2026-11-18 | d5db16e3700abafa95ea5f114bfbe3c0be8c3b7c | 177574 bytes | f96504a400a216d0.patch
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/04-BRANCH-SUMMARY.txt:13:codex/economy-recovery-2026-11-18 | 67adbaeccc02128f5e5a86ea01b0c4f63c09106f | 1849460 bytes | d0ab40c911417826.patch
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/04-BRANCH-SUMMARY.txt:59:codex/mawdda-unified-test-2026-11-18 | b62fcbae7ea3cd0c2b473f730cb625b35335de67 | 1351859 bytes | abec293f610fc2cf.patch
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/04-BRANCH-SUMMARY.txt:59:codex/X-MOOD PLATFORM-unified-test-2026-11-18 | b62fcbae7ea3cd0c2b473f730cb625b35335de67 | 1351859 bytes | abec293f610fc2cf.patch
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:4:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:5:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:41:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:44:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:44:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:46:docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:47:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:48:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:48:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:50:docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:51:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:54:docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:55:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:56:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:56:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:59:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:61:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:61:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:64:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:69:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:70:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:77:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:77:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:82:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:83:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:91:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:91:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:136:  - codex/economy-official-port-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:137:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:156:docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:157:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:158:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:158:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:165:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:168:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:168:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:171:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:174:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:174:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:177:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:178:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:184:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:184:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:193:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:202:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:202:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:238:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:242:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:244:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:244:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:247:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:248:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:249:  - codex/economy-official-port-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:250:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:251:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:251:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:254:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:255:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:257:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:257:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:260:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:261:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:264:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:265:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:266:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:266:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:269:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:274:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:275:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:279:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:280:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:282:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:282:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:285:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:287:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:287:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:290:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:292:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:292:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:296:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:297:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:298:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:300:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:300:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:305:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:306:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:307:  - codex/economy-official-port-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:308:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:331:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:331:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:339:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:341:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:341:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:349:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:353:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:353:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:357:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:359:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:359:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:363:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:369:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:369:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:384:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:385:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:386:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:390:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:390:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:395:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:396:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:400:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:402:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:402:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:405:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:407:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:407:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:410:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:411:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:414:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:414:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:417:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:418:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:419:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:422:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:422:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:425:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:433:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:434:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:459:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:477:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:481:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:483:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:483:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:486:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:487:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:488:  - codex/economy-official-port-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:489:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:490:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:490:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:493:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:494:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:497:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:498:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:499:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:499:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:502:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:507:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:508:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:512:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:513:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:515:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:515:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:518:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:520:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:520:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:523:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:525:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:525:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:529:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:532:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:532:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:535:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:536:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:537:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:539:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:539:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:549:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:550:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:551:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:557:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:557:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:565:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:572:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:575:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:575:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:578:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:586:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:591:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:591:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:598:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:600:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:600:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:603:  - codex/economy-official-port-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:604:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:619:  - codex/economy-official-port-2026-11-18
@@ -392,109 +392,109 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.t
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:641:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:642:  - codex/economy-official-port-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:643:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:653:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:653:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:657:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:659:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:659:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:667:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:671:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:671:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:676:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:678:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:678:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:702:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:703:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:704:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:708:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:708:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:722:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:724:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:724:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:727:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:728:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:729:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:732:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:732:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:735:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:736:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:737:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:740:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:740:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:743:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:751:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:752:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:763:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:765:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:765:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:768:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:769:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:773:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:773:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:776:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:777:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:778:  - codex/economy-official-port-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:779:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:786:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:789:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:789:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:792:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:793:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:794:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:795:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:795:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:798:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:799:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:802:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:802:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:805:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:806:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:806:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:815:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:816:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:818:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:818:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:821:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:823:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:823:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:826:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:827:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:827:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:830:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:832:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:832:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:835:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:838:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:838:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:850:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:851:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:852:  - codex/economy-official-port-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:853:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:855:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:855:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:858:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:860:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:860:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:863:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:865:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:865:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:868:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:869:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:874:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:874:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:877:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:879:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:879:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:882:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:883:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:884:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:887:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:888:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:889:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:895:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:895:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:898:  - codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:899:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:900:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:904:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:904:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:908:  - codex/economic-phase1-closeout-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:909:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:910:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:910:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:914:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:917:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:917:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:920:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:924:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:926:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:926:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:929:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:931:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:931:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:934:  - codex/economy-recovery-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:939:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:942:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:942:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:946:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:949:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:949:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:952:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:955:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:955:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:958:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:961:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:961:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:969:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:972:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:972:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:980:  - codex/economy-recovery-2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:983:  - codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/05-FILE-OVERLAP.txt:983:  - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/branches/13d69b0f649768c2.txt:116:a2e0288599e074c6eccdbf734524d31697a2de8e docs/test: port economic audit evidence docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/branches/13d69b0f649768c2.txt:191:+ a2e0288599e074c6eccdbf734524d31697a2de8e docs/test: port economic audit evidence docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/branches/13d69b0f649768c2.txt:301:A	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
@@ -504,7 +504,7 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/branches/38d47d21
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/branches/a7e06836f4333b0b.txt:1:BRANCH: codex/economic-phase-completion-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/branches/a7e06836f4333b0b.txt:379:A	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/branches/a7e06836f4333b0b.txt:426:58	0	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/branches/abec293f610fc2cf.txt:1:BRANCH: codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/branches/abec293f610fc2cf.txt:1:BRANCH: codex/X-MOOD PLATFORM-unified-test-2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/branches/abec293f610fc2cf.txt:637:A	docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/branches/abec293f610fc2cf.txt:638:A	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/branches/abec293f610fc2cf.txt:642:A	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
@@ -539,9 +539,9 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f6
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f649768c2.patch:331:+++ b/docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f649768c2.patch:334:+Date: 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f649768c2.patch:336:+Working branch: `codex/economic-phase-completion-2026-11-18`
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f649768c2.patch:348:+| #22 | `codex/economic-phase1-closeout-2026-11-18` | `codex/mawdda-unified-test-2026-11-18` | 124 commits ahead of official development; 34 changed files | Do not merge wholesale. Select compatible, independently reviewed files/hunks only. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f649768c2.patch:349:+| #28 | `codex/economy-recovery-2026-11-18` | `codex/mawdda-unified-test-2026-11-18` | 618 commits ahead of official development; 53 changed files | Do not merge wholesale. It contains broad overlapping changes to Functions, Flutter, scanner, dependencies and workflow files; requires selective port and conflict review. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f649768c2.patch:350:+| #30 | `codex/economy-official-port-2026-11-18` | `codex/mawda-full-platform-implementation` | 20 commits ahead of official development; 9 changed files | Correctly targets the official development line. Keep as a separate reviewed draft until its wallet/payment changes are integrated in a controlled sequence. |
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f649768c2.patch:348:+| #22 | `codex/economic-phase1-closeout-2026-11-18` | `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | 124 commits ahead of official development; 34 changed files | Do not merge wholesale. Select compatible, independently reviewed files/hunks only. |
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f649768c2.patch:349:+| #28 | `codex/economy-recovery-2026-11-18` | `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | 618 commits ahead of official development; 53 changed files | Do not merge wholesale. It contains broad overlapping changes to Functions, Flutter, scanner, dependencies and workflow files; requires selective port and conflict review. |
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f649768c2.patch:350:+| #30 | `codex/economy-official-port-2026-11-18` | `codex/X-MOOD PLATFORM-full-platform-implementation` | 20 commits ahead of official development; 9 changed files | Correctly targets the official development line. Keep as a separate reviewed draft until its wallet/payment changes are integrated in a controlled sequence. |
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f649768c2.patch:401:+This audit applies only to development branch `codex/economic-phase-completion-2026-11-18`. It does not authorize merge to `main`, deployment, production Firebase changes, paid infrastructure, billing activation, or any production data mutation.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f649768c2.patch:988:-- `codex/economy-official-port-2026-11-18`: متقدم بـ20 commit على فرع التطوير الرسمي ومتأخر عنه بـ88 commit وقت المقارنة؛ الفروقات تشمل طلبات شراء الكوينز اليدوية وواجهات المالك والعضو واختبارات المنح/الغرف/المتجر. لم يُدمج هذا الفرع.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/13d69b0f649768c2.patch:990:+- `codex/economy-official-port-2026-11-18`: متقدم بـ20 commit فريداً على فرع التطوير الرسمي ومتأخر عنه بـ92 commit وقت المقارنة؛ لا يدمج wholesale، وبعض ملفاته أقدم من النسخ الموجودة في الخط الأساسي.
@@ -552,7 +552,7 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/2da76f550
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/2da76f550ea32720.patch:428: ## Advertising, Media Workspace and member collaboration — owner approval 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/2da76f550ea32720.patch:435:-| ADS-FEATURED-ENTRY-001 | Prominent homepage Featured Ads + Rewards entry opens featured discovery directly; sixth Media Workspace route provides featured reward guidance/history; distinct featured reward ledger source | No reward on tap/open/preview/category/card; only server-validated full selected-ad completion; existing 2-coin / 10 views / 20 coins UTC daily / 24h per-campaign baseline; no duplicate credit; member-only history; 75/25 split only in full player; advertiser payment separated from reward budget | Owner-approved 2026-11-16 and documented in `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` section 15.5. Homepage button, discovery UI skeleton, sixth Media Workspace guidance/history route and widget-test source added; discovery currently shows a truthful empty state. Current timed-ad reward center is not a featured-ad serving path. Backend serving, distinct ledger classification, Owner controls, real history and exact-head test evidence remain open. |
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/2da76f550ea32720.patch:436:+| ADS-FEATURED-ENTRY-001 | Prominent homepage Featured Ads + Rewards entry opens featured discovery directly; sixth Media Workspace route provides featured reward guidance/history; distinct featured reward ledger source | No reward on tap/open/preview/category/card; only server-validated full selected-ad completion; existing 2-coin / 10 views / 20 coins UTC daily / 24h per-campaign baseline; no duplicate credit; member-only history; 60/40 split only in full player; advertiser payment separated from reward budget | Owner-approved 2026-11-16 and documented in `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` section 15.5. Homepage button, discovery UI skeleton, sixth Media Workspace guidance/history route and widget-test source added; discovery currently shows a truthful empty state. Current timed-ad reward center is not a featured-ad serving path. Backend serving, distinct ledger classification, Owner controls, real history and exact-head test evidence remain open. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/2da76f550ea32720.patch:453: ## تحديث تنفيذ — بوابة صُنّاع مودة وقرار الويب الحصري (2026-11-16)
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/2da76f550ea32720.patch:453: ## تحديث تنفيذ — بوابة صُنّاع X-MOOD PLATFORM وقرار الويب الحصري (2026-11-16)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/2da76f550ea32720.patch:469: ## 2026-11-16 — Production application review audit atomicity
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/2da76f550ea32720.patch:478: ## 2026-11-16 — Voluntary creative-trial consent
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/2da76f550ea32720.patch:486: ## 2026-11-16 — App Check client integration blocker (Issue #19)
@@ -584,7 +584,7 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/38d47d215
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/54970500c9920f1e.patch:277: ## Owner-directed three-stage execution order — 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/54970500c9920f1e.patch:287: ## Advertising, Media Workspace and member collaboration — owner approval 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/54970500c9920f1e.patch:294: | ADS-FEATURED-ENTRY-001 | Prominent homepage Featured Ads + Rewards entry opens featured discovery directly; sixth Media Workspace route provides featured reward guidance/history; distinct featured reward ledger source | No reward on tap/open/preview/category/card; only server-validated full selected-ad completion; existing 2-coin / 10 views / 20 coins UTC daily / 24h per-campaign baseline; no duplicate credit; member-only history; 75/25 split only in full player; advertiser payment separated from reward budget | Owner-approved 2026-11-16 and documented in `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` section 15.5. Homepage button, discovery UI skeleton, sixth Media Workspace guidance/history route and widget-test source added; discovery currently shows a truthful empty state. Current timed-ad reward center is not a featured-ad serving path. Backend serving, distinct ledger classification, Owner controls, real history and exact-head test evidence remain open. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/54970500c9920f1e.patch:311: ## تحديث تنفيذ — بوابة صُنّاع مودة وقرار الويب الحصري (2026-11-16)
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/54970500c9920f1e.patch:311: ## تحديث تنفيذ — بوابة صُنّاع X-MOOD PLATFORM وقرار الويب الحصري (2026-11-16)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/54970500c9920f1e.patch:327: ## 2026-11-16 — Production application review audit atomicity
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/54970500c9920f1e.patch:336: ## 2026-11-16 — Voluntary creative-trial consent
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/54970500c9920f1e.patch:619: - `codex/economy-official-port-2026-11-18`: متقدم بـ20 commit على فرع التطوير الرسمي ومتأخر عنه بـ88 commit وقت المقارنة؛ الفروقات تشمل طلبات شراء الكوينز اليدوية وواجهات المالك والعضو واختبارات المنح/الغرف/المتجر. لم يُدمج هذا الفرع.
@@ -597,7 +597,7 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/76f72b810
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/85914d84940eb21d.patch:277: ## Owner-directed three-stage execution order — 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/85914d84940eb21d.patch:287: ## Advertising, Media Workspace and member collaboration — owner approval 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/85914d84940eb21d.patch:294: | ADS-FEATURED-ENTRY-001 | Prominent homepage Featured Ads + Rewards entry opens featured discovery directly; sixth Media Workspace route provides featured reward guidance/history; distinct featured reward ledger source | No reward on tap/open/preview/category/card; only server-validated full selected-ad completion; existing 2-coin / 10 views / 20 coins UTC daily / 24h per-campaign baseline; no duplicate credit; member-only history; 75/25 split only in full player; advertiser payment separated from reward budget | Owner-approved 2026-11-16 and documented in `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` section 15.5. Homepage button, discovery UI skeleton, sixth Media Workspace guidance/history route and widget-test source added; discovery currently shows a truthful empty state. Current timed-ad reward center is not a featured-ad serving path. Backend serving, distinct ledger classification, Owner controls, real history and exact-head test evidence remain open. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/85914d84940eb21d.patch:311: ## تحديث تنفيذ — بوابة صُنّاع مودة وقرار الويب الحصري (2026-11-16)
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/85914d84940eb21d.patch:311: ## تحديث تنفيذ — بوابة صُنّاع X-MOOD PLATFORM وقرار الويب الحصري (2026-11-16)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/85914d84940eb21d.patch:327: ## 2026-11-16 — Production application review audit atomicity
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/85914d84940eb21d.patch:336: ## 2026-11-16 — Voluntary creative-trial consent
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/85914d84940eb21d.patch:602: - `codex/economy-official-port-2026-11-18`: متقدم بـ20 commit على فرع التطوير الرسمي ومتأخر عنه بـ88 commit وقت المقارنة؛ الفروقات تشمل طلبات شراء الكوينز اليدوية وواجهات المالك والعضو واختبارات المنح/الغرف/المتجر. لم يُدمج هذا الفرع.
@@ -607,25 +607,25 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/a7e06836f
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/a7e06836f4333b0b.patch:126:+++ b/docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/a7e06836f4333b0b.patch:129:+Date: 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/a7e06836f4333b0b.patch:131:+Working branch: `codex/economic-phase-completion-2026-11-18`
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/a7e06836f4333b0b.patch:143:+| #22 | `codex/economic-phase1-closeout-2026-11-18` | `codex/mawdda-unified-test-2026-11-18` | 124 commits ahead of official development; 34 changed files | Do not merge wholesale. Select compatible, independently reviewed files/hunks only. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/a7e06836f4333b0b.patch:144:+| #28 | `codex/economy-recovery-2026-11-18` | `codex/mawdda-unified-test-2026-11-18` | 618 commits ahead of official development; 53 changed files | Do not merge wholesale. It contains broad overlapping changes to Functions, Flutter, scanner, dependencies and workflow files; requires selective port and conflict review. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/a7e06836f4333b0b.patch:145:+| #30 | `codex/economy-official-port-2026-11-18` | `codex/mawda-full-platform-implementation` | 20 commits ahead of official development; 9 changed files | Correctly targets the official development line. Keep as a separate reviewed draft until its wallet/payment changes are integrated in a controlled sequence. |
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/a7e06836f4333b0b.patch:143:+| #22 | `codex/economic-phase1-closeout-2026-11-18` | `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | 124 commits ahead of official development; 34 changed files | Do not merge wholesale. Select compatible, independently reviewed files/hunks only. |
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/a7e06836f4333b0b.patch:144:+| #28 | `codex/economy-recovery-2026-11-18` | `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | 618 commits ahead of official development; 53 changed files | Do not merge wholesale. It contains broad overlapping changes to Functions, Flutter, scanner, dependencies and workflow files; requires selective port and conflict review. |
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/a7e06836f4333b0b.patch:145:+| #30 | `codex/economy-official-port-2026-11-18` | `codex/X-MOOD PLATFORM-full-platform-implementation` | 20 commits ahead of official development; 9 changed files | Correctly targets the official development line. Keep as a separate reviewed draft until its wallet/payment changes are integrated in a controlled sequence. |
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/a7e06836f4333b0b.patch:196:+This audit applies only to development branch `codex/economic-phase-completion-2026-11-18`. It does not authorize merge to `main`, deployment, production Firebase changes, paid infrastructure, billing activation, or any production data mutation.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:228:diff --git a/docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md b/docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:232:+++ b/docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:235:+Date: 2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:236:+Target integration branch: `codex/mawdda-unified-test-2026-11-18`
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:236:+Target integration branch: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:252:+| `codex/economic-phase1-closeout-2026-11-18` | 124 | Wallet, gifting, call economy, profile privacy, audit docs, tests | PR #22 retargeted to unified branch; currently conflicts after PR #21 integration; do not merge until reconciled |
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:290:diff --git a/docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md b/docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:294:+++ b/docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:296:+# Economic phase verification register — 2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:298:+Target branch: `codex/mawdda-unified-test-2026-11-18`
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:298:+Target branch: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:352:+## Follow-up source recheck — 2026-11-18 15:53 (+03:00)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:554: ## Owner-directed three-stage execution order — 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:564: ## Advertising, Media Workspace and member collaboration — owner approval 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:571:-| ADS-FEATURED-ENTRY-001 | Prominent homepage Featured Ads + Rewards entry opens featured discovery directly; sixth Media Workspace route provides featured reward guidance/history; distinct featured reward ledger source | No reward on tap/open/preview/category/card; only server-validated full selected-ad completion; existing 2-coin / 10 views / 20 coins UTC daily / 24h per-campaign baseline; no duplicate credit; member-only history; 75/25 split only in full player; advertiser payment separated from reward budget | Owner-approved 2026-11-16 and documented in `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` section 15.5. Homepage button, discovery UI skeleton, sixth Media Workspace guidance/history route and widget-test source added; discovery currently shows a truthful empty state. Current timed-ad reward center is not a featured-ad serving path. Backend serving, distinct ledger classification, Owner controls, real history and exact-head test evidence remain open. |
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:572:+| ADS-FEATURED-ENTRY-001 | Prominent homepage Featured Ads + Rewards entry opens featured discovery directly; sixth Media Workspace route provides featured reward guidance/history; distinct featured reward ledger source | No reward on tap/open/preview/category/card; only server-validated full selected-ad completion; existing 2-coin / 10 views / 20 coins UTC daily / 24h per-campaign baseline; no duplicate credit; member-only history; 60/40 split only in full player; advertiser payment separated from reward budget | Owner-approved 2026-11-16 and documented in `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` section 15.5. Homepage button, discovery UI skeleton, sixth Media Workspace guidance/history route and widget-test source added; discovery currently shows a truthful empty state. Current timed-ad reward center is not a featured-ad serving path. Backend serving, distinct ledger classification, Owner controls, real history and exact-head test evidence remain open. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:589: ## تحديث تنفيذ — بوابة صُنّاع مودة وقرار الويب الحصري (2026-11-16)
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:589: ## تحديث تنفيذ — بوابة صُنّاع X-MOOD PLATFORM وقرار الويب الحصري (2026-11-16)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:605: ## 2026-11-16 — Production application review audit atomicity
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:614: ## 2026-11-16 — Voluntary creative-trial consent
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:622: ## 2026-11-16 — App Check client integration blocker (Issue #19)
@@ -644,21 +644,21 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f6
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1058:diff --git a/docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md b/docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1062:+++ b/docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1064:+# سجل توحيد الفروع — 2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1068:+- فرع التجميع الوحيد: `codex/mawdda-unified-test-2026-11-18`.
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1068:+- فرع التجميع الوحيد: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1132:+## تدقيق شامل إضافي للملفات المتداخلة — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1235:+## مراجعة تقنية تكميلية وترتيب التنفيذ — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1274:+## تنفيذ مسار الملصقات الآمن — تحديث 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1382:+### Financial policy boundary hardening — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1392:+## Reconciliation checkpoint — 2026-11-18 14:50 (+03:00)
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1396:+- Unified test branch: `codex/mawdda-unified-test-2026-11-18`.
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1396:+- Unified test branch: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1426:+## Selective integration audit — PR #26, #27, #25 and #24 — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1463:+## متابعة تنفيذية انتقائية — PR #22 و#24 و#25 — 2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1466:+- فرع التجميع: `codex/mawdda-unified-test-2026-11-18`.
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1466:+- فرع التجميع: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/abec293f610fc2cf.patch:1504:+## متابعة الرؤية الاقتصادية الشاملة — دفعة التنفيذ التالية (2026-11-18)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/c9502e9debcee1c8.patch:277: ## Owner-directed three-stage execution order — 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/c9502e9debcee1c8.patch:287: ## Advertising, Media Workspace and member collaboration — owner approval 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/c9502e9debcee1c8.patch:294: | ADS-FEATURED-ENTRY-001 | Prominent homepage Featured Ads + Rewards entry opens featured discovery directly; sixth Media Workspace route provides featured reward guidance/history; distinct featured reward ledger source | No reward on tap/open/preview/category/card; only server-validated full selected-ad completion; existing 2-coin / 10 views / 20 coins UTC daily / 24h per-campaign baseline; no duplicate credit; member-only history; 75/25 split only in full player; advertiser payment separated from reward budget | Owner-approved 2026-11-16 and documented in `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` section 15.5. Homepage button, discovery UI skeleton, sixth Media Workspace guidance/history route and widget-test source added; discovery currently shows a truthful empty state. Current timed-ad reward center is not a featured-ad serving path. Backend serving, distinct ledger classification, Owner controls, real history and exact-head test evidence remain open. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/c9502e9debcee1c8.patch:311: ## تحديث تنفيذ — بوابة صُنّاع مودة وقرار الويب الحصري (2026-11-16)
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/c9502e9debcee1c8.patch:311: ## تحديث تنفيذ — بوابة صُنّاع X-MOOD PLATFORM وقرار الويب الحصري (2026-11-16)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/c9502e9debcee1c8.patch:327: ## 2026-11-16 — Production application review audit atomicity
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/c9502e9debcee1c8.patch:336: ## 2026-11-16 — Voluntary creative-trial consent
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/c9502e9debcee1c8.patch:609: - `codex/economy-official-port-2026-11-18`: متقدم بـ20 commit على فرع التطوير الرسمي ومتأخر عنه بـ88 commit وقت المقارنة؛ الفروقات تشمل طلبات شراء الكوينز اليدوية وواجهات المالك والعضو واختبارات المنح/الغرف/المتجر. لم يُدمج هذا الفرع.
@@ -670,12 +670,12 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c91
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:445:diff --git a/docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md b/docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:449:+++ b/docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:452:+Date: 2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:453:+Target integration branch: `codex/mawdda-unified-test-2026-11-18`
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:453:+Target integration branch: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:469:+| `codex/economic-phase1-closeout-2026-11-18` | 124 | Wallet, gifting, call economy, profile privacy, audit docs, tests | PR #22 retargeted to unified branch; currently conflicts after PR #21 integration; do not merge until reconciled |
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:507:diff --git a/docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md b/docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:511:+++ b/docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:513:+# Economic phase verification register — 2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:515:+Target branch: `codex/economy-recovery-2026-11-18` (PR #28; base `codex/mawdda-unified-test-2026-11-18`).
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:515:+Target branch: `codex/economy-recovery-2026-11-18` (PR #28; base `codex/X-MOOD PLATFORM-unified-test-2026-11-18`).
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:569:+## Follow-up source recheck — 2026-11-18 15:53 (+03:00)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:580:+## Follow-up implementation — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:589:+- GitHub writes completed on branch `codex/economy-recovery-2026-11-18`. The integration test and TypeScript build have **not** been executed in this session because the GitHub connector provides repository operations but no checked-out Node/Firebase Emulator runtime.
@@ -700,7 +700,7 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c91
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1023: ## Advertising, Media Workspace and member collaboration — owner approval 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1030:-| ADS-FEATURED-ENTRY-001 | Prominent homepage Featured Ads + Rewards entry opens featured discovery directly; sixth Media Workspace route provides featured reward guidance/history; distinct featured reward ledger source | No reward on tap/open/preview/category/card; only server-validated full selected-ad completion; existing 2-coin / 10 views / 20 coins UTC daily / 24h per-campaign baseline; no duplicate credit; member-only history; 75/25 split only in full player; advertiser payment separated from reward budget | Owner-approved 2026-11-16 and documented in `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` section 15.5. Homepage button, discovery UI skeleton, sixth Media Workspace guidance/history route and widget-test source added; discovery currently shows a truthful empty state. Current timed-ad reward center is not a featured-ad serving path. Backend serving, distinct ledger classification, Owner controls, real history and exact-head test evidence remain open. |
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1031:+| ADS-FEATURED-ENTRY-001 | Prominent homepage Featured Ads + Rewards entry opens featured discovery directly; sixth Media Workspace route provides featured reward guidance/history; distinct featured reward ledger source | No reward on tap/open/preview/category/card; only server-validated full selected-ad completion; existing 2-coin / 10 views / 20 coins UTC daily / 24h per-campaign baseline; no duplicate credit; member-only history; 60/40 split only in full player; advertiser payment separated from reward budget | Owner-approved 2026-11-16 and documented in `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` section 15.5. Homepage button, discovery UI skeleton, sixth Media Workspace guidance/history route and widget-test source added; discovery currently shows a truthful empty state. Current timed-ad reward center is not a featured-ad serving path. Backend serving, distinct ledger classification, Owner controls, real history and exact-head test evidence remain open. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1048: ## تحديث تنفيذ — بوابة صُنّاع مودة وقرار الويب الحصري (2026-11-16)
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1048: ## تحديث تنفيذ — بوابة صُنّاع X-MOOD PLATFORM وقرار الويب الحصري (2026-11-16)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1064: ## 2026-11-16 — Production application review audit atomicity
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1073: ## 2026-11-16 — Voluntary creative-trial consent
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1081: ## 2026-11-16 — App Check client integration blocker (Issue #19)
@@ -716,7 +716,7 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c91
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1217:+## 2026-11-18 — AD-001 featured-ad discovery serving foundation (draft PR #21)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1230:+## 2026-11-18 — AD-001 serving/reward implementation update
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1251:+## 2026-11-18 — AD-001 hardening and owner workflow completion pass
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1575:+**Owner decision (2026-11-18):** Mawdda must support two distinct payment modes, controlled by the canonical platform owner from the Super Admin console. This is the target product architecture for every economic area that requires payment, not a permanent manual-only restriction.
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1575:+**Owner decision (2026-11-18):** X-MOOD PLATFORM must support two distinct payment modes, controlled by the canonical platform owner from the Super Admin console. This is the target product architecture for every economic area that requires payment, not a permanent manual-only restriction.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1648:+## Owner clarification — one total bilateral call tariff, automatically split 50/50 — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1657:+## Platform-wide economic authority — experimental values are test fixtures only — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1695:+## Owner rule — bilateral prices must split into whole coins — 2026-11-18
@@ -724,16 +724,16 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c91
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1723:diff --git a/docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md b/docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1727:+++ b/docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1729:+# سجل توحيد الفروع — 2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1733:+- فرع التجميع الوحيد: `codex/mawdda-unified-test-2026-11-18`.
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1733:+- فرع التجميع الوحيد: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1797:+## تدقيق شامل إضافي للملفات المتداخلة — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1900:+## مراجعة تقنية تكميلية وترتيب التنفيذ — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:1939:+## تنفيذ مسار الملصقات الآمن — تحديث 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:2047:+### Financial policy boundary hardening — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:2057:+## Reconciliation checkpoint — 2026-11-18 14:50 (+03:00)
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:2061:+- Unified test branch: `codex/mawdda-unified-test-2026-11-18`.
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:2061:+- Unified test branch: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:2091:+## Selective integration audit — PR #26, #27, #25 and #24 — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:2128:+## متابعة تنفيذية انتقائية — PR #22 و#24 و#25 — 2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:2131:+- فرع التجميع: `codex/mawdda-unified-test-2026-11-18`.
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:2131:+- فرع التجميع: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/d0ab40c911417826.patch:2169:+## متابعة الرؤية الاقتصادية الشاملة — دفعة التنفيذ التالية (2026-11-18)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e0bf7c699769daa5.patch:1957: ## خطة التسريع التنفيذية — نافذة 48 ساعة (اعتماد توجيه المالك 2026-11-16)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e0bf7c699769daa5.patch:2023: ## ملحق توجيه المالك — جودة تجربة المستخدم والبنية السحابية ضمن هدف 48 ساعة (2026-11-16)
@@ -771,12 +771,12 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e68873441
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:622:+## متابعة تنفيذ — تدقيق تقني لدورة المكالمات وإصلاح fixture — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:629:+- أضيف تدقيق تقني مفصل وخطة معالجة وترتيب بوابات القبول في: `docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md`.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:635:+## توجيه المالك التنفيذي — ترتيب التنفيذ ونطاق الاختبارات — 2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:641:+- مراجعة GitHub الحالية: PR #22 ما زال Draft ومفتوحاً وغير مدمج؛ فرعه `codex/economic-phase1-closeout-2026-11-18` ورأسه الذي أعادته قائمة الفروع `24fb901684d851108d47c476b7030695cd01194c`. قاعدة PR هي فرع التطوير `codex/mawda-full-platform-implementation`، وليس `main`. لا تُجرى عملية دمج أو نشر.
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:641:+- مراجعة GitHub الحالية: PR #22 ما زال Draft ومفتوحاً وغير مدمج؛ فرعه `codex/economic-phase1-closeout-2026-11-18` ورأسه الذي أعادته قائمة الفروع `24fb901684d851108d47c476b7030695cd01194c`. قاعدة PR هي فرع التطوير `codex/X-MOOD PLATFORM-full-platform-implementation`، وليس `main`. لا تُجرى عملية دمج أو نشر.
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:732:+### Owner-approved economic naming and UI corrections — 2026-11-18
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:752: ## Owner-directed three-stage execution order — 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:762: ## Advertising, Media Workspace and member collaboration — owner approval 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:769: | ADS-FEATURED-ENTRY-001 | Prominent homepage Featured Ads + Rewards entry opens featured discovery directly; sixth Media Workspace route provides featured reward guidance/history; distinct featured reward ledger source | No reward on tap/open/preview/category/card; only server-validated full selected-ad completion; existing 2-coin / 10 views / 20 coins UTC daily / 24h per-campaign baseline; no duplicate credit; member-only history; 75/25 split only in full player; advertiser payment separated from reward budget | Owner-approved 2026-11-16 and documented in `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` section 15.5. Homepage button, discovery UI skeleton, sixth Media Workspace guidance/history route and widget-test source added; discovery currently shows a truthful empty state. Current timed-ad reward center is not a featured-ad serving path. Backend serving, distinct ledger classification, Owner controls, real history and exact-head test evidence remain open. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:786: ## تحديث تنفيذ — بوابة صُنّاع مودة وقرار الويب الحصري (2026-11-16)
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:786: ## تحديث تنفيذ — بوابة صُنّاع X-MOOD PLATFORM وقرار الويب الحصري (2026-11-16)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:802: ## 2026-11-16 — Production application review audit atomicity
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:811: ## 2026-11-16 — Voluntary creative-trial consent
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e688734419c9e515.patch:819: ## 2026-11-16 — App Check client integration blocker (Issue #19)
@@ -796,16 +796,16 @@ HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/e68873441
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/f293bdffcc2ee1f7.patch:273: ## Owner-directed three-stage execution order — 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/f293bdffcc2ee1f7.patch:283: ## Advertising, Media Workspace and member collaboration — owner approval 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/f293bdffcc2ee1f7.patch:290: | ADS-FEATURED-ENTRY-001 | Prominent homepage Featured Ads + Rewards entry opens featured discovery directly; sixth Media Workspace route provides featured reward guidance/history; distinct featured reward ledger source | No reward on tap/open/preview/category/card; only server-validated full selected-ad completion; existing 2-coin / 10 views / 20 coins UTC daily / 24h per-campaign baseline; no duplicate credit; member-only history; 75/25 split only in full player; advertiser payment separated from reward budget | Owner-approved 2026-11-16 and documented in `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` section 15.5. Homepage button, discovery UI skeleton, sixth Media Workspace guidance/history route and widget-test source added; discovery currently shows a truthful empty state. Current timed-ad reward center is not a featured-ad serving path. Backend serving, distinct ledger classification, Owner controls, real history and exact-head test evidence remain open. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/f293bdffcc2ee1f7.patch:307: ## تحديث تنفيذ — بوابة صُنّاع مودة وقرار الويب الحصري (2026-11-16)
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/f293bdffcc2ee1f7.patch:307: ## تحديث تنفيذ — بوابة صُنّاع X-MOOD PLATFORM وقرار الويب الحصري (2026-11-16)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/f293bdffcc2ee1f7.patch:323: ## 2026-11-16 — Production application review audit atomicity
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/f293bdffcc2ee1f7.patch:332: ## 2026-11-16 — Voluntary creative-trial consent
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/f96504a400a216d0.patch:104:+## 8. Official development branch follow-up — 2026-11-18
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/f96504a400a216d0.patch:106:+The separate port branch `codex/economy-official-port-2026-11-18` is based on `codex/mawda-full-platform-implementation`, not the unified test branch. The following source changes have been ported independently against that branch's current code:
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/f96504a400a216d0.patch:106:+The separate port branch `codex/economy-official-port-2026-11-18` is based on `codex/X-MOOD PLATFORM-full-platform-implementation`, not the unified test branch. The following source changes have been ported independently against that branch's current code:
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/fb0954b60e7130a3.patch:476: ## Engineering progress note — 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/fb0954b60e7130a3.patch:1039: ## Owner-directed three-stage execution order — 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/fb0954b60e7130a3.patch:1050: ## Advertising, Media Workspace and member collaboration — owner approval 2026-11-16
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/fb0954b60e7130a3.patch:1057: | ADS-FEATURED-ENTRY-001 | Prominent homepage Featured Ads + Rewards entry opens featured discovery directly; sixth Media Workspace route provides featured reward guidance/history; distinct featured reward ledger source | No reward on tap/open/preview/category/card; only server-validated full selected-ad completion; existing 2-coin / 10 views / 20 coins UTC daily / 24h per-campaign baseline; no duplicate credit; member-only history; 75/25 split only in full player; advertiser payment separated from reward budget | Owner-approved 2026-11-16 and documented in `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` section 15.5. Homepage button, discovery UI skeleton, sixth Media Workspace guidance/history route and widget-test source added; discovery currently shows a truthful empty state. Current timed-ad reward center is not a featured-ad serving path. Backend serving, distinct ledger classification, Owner controls, real history and exact-head test evidence remain open. |
-HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/fb0954b60e7130a3.patch:1075: ## تحديث تنفيذ — بوابة صُنّاع مودة وقرار الويب الحصري (2026-11-16)
+HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/fb0954b60e7130a3.patch:1075: ## تحديث تنفيذ — بوابة صُنّاع X-MOOD PLATFORM وقرار الويب الحصري (2026-11-16)
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/fb0954b60e7130a3.patch:1092: ## 2026-11-16 — Production application review audit atomicity
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/fb0954b60e7130a3.patch:1101: ## 2026-11-16 — Voluntary creative-trial consent
 HEAD:docs/audit/termux/full-evidence/20261121T052054Z-b62fcbae/patches/fb0954b60e7130a3.patch:1109: ## 2026-11-16 — App Check client integration blocker (Issue #19)
@@ -827,7 +827,7 @@ HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/BRANCH-RESULTS.
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/BRANCH-RESULTS.tsv:12:codex/economic-phase1-closeout-2026-11-18	10564784494310761bb4249d703d646020209e35	491	124	CONFLICTS	ISSUES	0
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/BRANCH-RESULTS.tsv:13:codex/economy-official-port-2026-11-18	d5db16e3700abafa95ea5f114bfbe3c0be8c3b7c	491	20	CONFLICTS	PASS	0
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/BRANCH-RESULTS.tsv:14:codex/economy-recovery-2026-11-18	67adbaeccc02128f5e5a86ea01b0c4f63c09106f	491	618	CONFLICTS	ISSUES	0
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/BRANCH-RESULTS.tsv:61:codex/mawdda-unified-test-2026-11-18	b62fcbae7ea3cd0c2b473f730cb625b35335de67	491	311	CONFLICTS	ISSUES	0
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/BRANCH-RESULTS.tsv:61:codex/X-MOOD PLATFORM-unified-test-2026-11-18	b62fcbae7ea3cd0c2b473f730cb625b35335de67	491	311	CONFLICTS	ISSUES	0
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:29:codex/economic-phase-completion-2026-11-18	.github/workflows/economic-phase-verification.yml
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:30:codex/economic-phase-completion-2026-11-18	.github/workflows/flutter-ci.yml
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:31:codex/economic-phase-completion-2026-11-18	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
@@ -1022,95 +1022,95 @@ HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.t
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:228:codex/economy-recovery-2026-11-18	test/featured_ads_screen_test.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:229:codex/economy-recovery-2026-11-18	test/media_workspace_screen_test.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:234:codex/featured-ads-secure-lifecycle-20261118	docs/MEDIA_OWNER_EXEMPTION_AND_CAPACITY_UI_2026-11-18.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:383:codex/mawda-unified-constitution-vision-2026-11-19	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:625:codex/mawdda-unified-test-2026-11-18	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:626:codex/mawdda-unified-test-2026-11-18	docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:627:codex/mawdda-unified-test-2026-11-18	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:628:codex/mawdda-unified-test-2026-11-18	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:629:codex/mawdda-unified-test-2026-11-18	docs/IMPLEMENTATION_TRACEABILITY.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:630:codex/mawdda-unified-test-2026-11-18	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:631:codex/mawdda-unified-test-2026-11-18	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:632:codex/mawdda-unified-test-2026-11-18	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:633:codex/mawdda-unified-test-2026-11-18	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:634:codex/mawdda-unified-test-2026-11-18	firestore.indexes.json
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:635:codex/mawdda-unified-test-2026-11-18	functions/package.json
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:636:codex/mawdda-unified-test-2026-11-18	functions/src/capacity-media-management.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:637:codex/mawdda-unified-test-2026-11-18	functions/src/coin-purchase-requests.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:638:codex/mawdda-unified-test-2026-11-18	functions/src/default-store-catalog.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:639:codex/mawdda-unified-test-2026-11-18	functions/src/economy-pricing.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:640:codex/mawdda-unified-test-2026-11-18	functions/src/featured-ad-finance.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:641:codex/mawdda-unified-test-2026-11-18	functions/src/featured-ad-rewards.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:642:codex/mawdda-unified-test-2026-11-18	functions/src/featured-advertising.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:643:codex/mawdda-unified-test-2026-11-18	functions/src/group-call-economy.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:644:codex/mawdda-unified-test-2026-11-18	functions/src/index.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:645:codex/mawdda-unified-test-2026-11-18	functions/src/media-derivative-contract.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:646:codex/mawdda-unified-test-2026-11-18	functions/src/media-scanner.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:647:codex/mawdda-unified-test-2026-11-18	functions/src/media-security.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:648:codex/mawdda-unified-test-2026-11-18	functions/src/media.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:649:codex/mawdda-unified-test-2026-11-18	functions/src/room-call-policy.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:650:codex/mawdda-unified-test-2026-11-18	functions/src/sticker-catalog.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:651:codex/mawdda-unified-test-2026-11-18	functions/src/sticker-policy.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:652:codex/mawdda-unified-test-2026-11-18	functions/src/store-catalog.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:653:codex/mawdda-unified-test-2026-11-18	functions/src/store-gifting.ts
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:654:codex/mawdda-unified-test-2026-11-18	functions/test/capacity-media-management.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:655:codex/mawdda-unified-test-2026-11-18	functions/test/coin-purchase-requests.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:656:codex/mawdda-unified-test-2026-11-18	functions/test/economy-pricing.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:657:codex/mawdda-unified-test-2026-11-18	functions/test/featured-ad-finance.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:658:codex/mawdda-unified-test-2026-11-18	functions/test/featured-ad-rewards.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:659:codex/mawdda-unified-test-2026-11-18	functions/test/featured-advertising.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:660:codex/mawdda-unified-test-2026-11-18	functions/test/fixtures/feature-coverage-matrix.json
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:661:codex/mawdda-unified-test-2026-11-18	functions/test/group-call-economy.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:662:codex/mawdda-unified-test-2026-11-18	functions/test/integration/call-signaling.integration.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:663:codex/mawdda-unified-test-2026-11-18	functions/test/integration/engagement-rewards.integration.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:664:codex/mawdda-unified-test-2026-11-18	functions/test/integration/media-callables.integration.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:665:codex/mawdda-unified-test-2026-11-18	functions/test/integration/member-profile-media.integration.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:666:codex/mawdda-unified-test-2026-11-18	functions/test/integration/wallet-store.integration.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:667:codex/mawdda-unified-test-2026-11-18	functions/test/media-derivative-contract.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:668:codex/mawdda-unified-test-2026-11-18	functions/test/media-scanner.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:669:codex/mawdda-unified-test-2026-11-18	functions/test/media-security.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:670:codex/mawdda-unified-test-2026-11-18	functions/test/room-call-policy.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:671:codex/mawdda-unified-test-2026-11-18	functions/test/sticker-policy.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:672:codex/mawdda-unified-test-2026-11-18	functions/test/store-catalog.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:673:codex/mawdda-unified-test-2026-11-18	functions/test/store-gifting.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:674:codex/mawdda-unified-test-2026-11-18	lib/screens/capacity_media_management_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:675:codex/mawdda-unified-test-2026-11-18	lib/screens/chat_room_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:676:codex/mawdda-unified-test-2026-11-18	lib/screens/direct_chat_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:677:codex/mawdda-unified-test-2026-11-18	lib/screens/economy_pricing_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:678:codex/mawdda-unified-test-2026-11-18	lib/screens/featured_ads_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:679:codex/mawdda-unified-test-2026-11-18	lib/screens/gift_coins_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:680:codex/mawdda-unified-test-2026-11-18	lib/screens/mawdda_call_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:681:codex/mawdda-unified-test-2026-11-18	lib/screens/media_workspace_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:682:codex/mawdda-unified-test-2026-11-18	lib/screens/member_gift_history_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:683:codex/mawdda-unified-test-2026-11-18	lib/screens/owner_advertising_intake_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:684:codex/mawdda-unified-test-2026-11-18	lib/screens/owner_advertising_rewards_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:685:codex/mawdda-unified-test-2026-11-18	lib/screens/owner_coin_purchase_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:686:codex/mawdda-unified-test-2026-11-18	lib/screens/owner_featured_ads_dashboard_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:687:codex/mawdda-unified-test-2026-11-18	lib/screens/owner_sticker_packs_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:688:codex/mawdda-unified-test-2026-11-18	lib/screens/profile_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:689:codex/mawdda-unified-test-2026-11-18	lib/screens/reward_center_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:690:codex/mawdda-unified-test-2026-11-18	lib/screens/shop_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:691:codex/mawdda-unified-test-2026-11-18	lib/screens/super_admin_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:692:codex/mawdda-unified-test-2026-11-18	lib/screens/wallet_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:693:codex/mawdda-unified-test-2026-11-18	lib/services/member_media_upload_service.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:694:codex/mawdda-unified-test-2026-11-18	lib/widgets/mawdda_sticker_widgets.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:695:codex/mawdda-unified-test-2026-11-18	pubspec.yaml
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:696:codex/mawdda-unified-test-2026-11-18	scanner/processors.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:697:codex/mawdda-unified-test-2026-11-18	scanner/security.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:698:codex/mawdda-unified-test-2026-11-18	scanner/server.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:699:codex/mawdda-unified-test-2026-11-18	scanner/test/processors.integration.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:700:codex/mawdda-unified-test-2026-11-18	scanner/test/security.test.js
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:701:codex/mawdda-unified-test-2026-11-18	test/featured_ads_screen_test.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:3:functions/package.json	12	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/governance-biometric-integration-2026-11-19,codex/mawda-phase2-hardening,codex/mawda-unified-constitution-vision-2026-11-19,codex/mawdda-economy-selective-port-2026-11-19,codex/mawdda-step1-role-reconcile-2026-11-19,codex/mawdda-test-account-system,codex/mawdda-unified-final,codex/mawdda-unified-test-2026-11-18,codex/structural-governance-biometric-roles-2026-11-19
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:5:functions/src/index.ts	32	codex/biometric-server-lifecycle-2026-11-20,codex/economic-phase-completion-2026-11-18,codex/economic-phase1-closeout-2026-11-18,codex/economy-official-port-2026-11-18,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/featured-ads-serving-foundation,codex/governance-biometric-integration-2026-11-19,codex/mawda-phase2-hardening,codex/mawda-unified-constitution-vision-2026-11-19,codex/mawdda-audit-archive,codex/mawdda-biometric-proof-gate-2026-11-20,codex/mawdda-economy-selective-port-2026-11-19,codex/mawdda-group-call-capacity-2026-11-20,codex/mawdda-group-call-capacity-2026-11-20-r2,codex/mawdda-independent-verification-cycles-2026-11-20,codex/mawdda-independent-verification-cycles-dev-2026-11-20,codex/mawdda-member-inbox,codex/mawdda-member-inbox-rebased,codex/mawdda-retention-approval-ci-repair-2026-11-19,codex/mawdda-role-capacity-after-retention-2026-11-19,codex/mawdda-role-capacity-consolidation-2026-11-19,codex/mawdda-role-capacity-final-2026-11-19,codex/mawdda-room-events,codex/mawdda-step1-role-reconcile-2026-11-19,codex/mawdda-unified-final,codex/mawdda-unified-release,codex/mawdda-unified-test-2026-11-18,codex/phase1-direct-call-transaction-revalidation-2026-11-20,codex/phase1-media-hold-delete-race-2026-11-20,codex/phase1-rented-room-call-gate-2026-11-20,codex/structural-governance-biometric-roles-2026-11-19
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:6:functions/src/media-derivative-contract.ts	4	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/mawdda-unified-test-2026-11-18
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:7:functions/src/media-scanner.ts	6	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/mawda-phase2-hardening,codex/mawdda-room-audio-duration-enforcement,codex/mawdda-unified-test-2026-11-18
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:8:functions/src/media-security.ts	4	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/mawdda-unified-test-2026-11-18
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:9:functions/src/media.ts	11	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/featured-ads-serving-foundation,codex/mawda-phase2-hardening,codex/mawdda-member-inbox-rebased,codex/mawdda-room-audio-duration-enforcement,codex/mawdda-unified-test-2026-11-18,codex/phase1-media-direct-delivery-denials-2026-11-20,codex/phase1-media-hold-delete-race-2026-11-20,codex/phase1-scanner-error-callback-test-2026-11-20
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:12:functions/test/integration/media-callables.integration.test.js	11	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/featured-ads-serving-foundation,codex/mawda-phase2-hardening,codex/mawdda-member-inbox-rebased,codex/mawdda-unified-test-2026-11-18,codex/phase1-media-direct-delivery-denials-2026-11-20,codex/phase1-media-hold-delete-race-2026-11-20,codex/phase1-media-scanner-replay-regression-2026-11-20,codex/phase1-scanner-error-callback-test-2026-11-20
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:13:functions/test/media-derivative-contract.test.js	4	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/mawdda-unified-test-2026-11-18
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:14:functions/test/media-scanner.test.js	7	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/mawda-phase2-hardening,codex/mawdda-room-audio-duration-enforcement,codex/mawdda-unified-test-2026-11-18,codex/phase1-media-scanner-verdict-tests-2026-11-20
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:15:functions/test/media-security.test.js	4	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/mawdda-unified-test-2026-11-18
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:16:lib/services/member_media_upload_service.dart	5	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/featured-ads-serving-foundation,codex/mawdda-unified-test-2026-11-18
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:17:scanner/processors.js	5	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/mawdda-room-audio-duration-enforcement,codex/mawdda-unified-test-2026-11-18
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:18:scanner/security.js	5	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/mawdda-room-audio-duration-enforcement,codex/mawdda-unified-test-2026-11-18
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:20:scanner/test/security.test.js	5	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/mawdda-room-audio-duration-enforcement,codex/mawdda-unified-test-2026-11-18
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:383:codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:625:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:626:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:627:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:628:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:629:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/IMPLEMENTATION_TRACEABILITY.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:630:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:631:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:632:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:633:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:634:codex/X-MOOD PLATFORM-unified-test-2026-11-18	firestore.indexes.json
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:635:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/package.json
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:636:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/capacity-media-management.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:637:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/coin-purchase-requests.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:638:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/default-store-catalog.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:639:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/economy-pricing.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:640:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/featured-ad-finance.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:641:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/featured-ad-rewards.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:642:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/featured-advertising.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:643:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/group-call-economy.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:644:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/index.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:645:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/media-derivative-contract.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:646:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/media-scanner.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:647:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/media-security.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:648:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/media.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:649:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/room-call-policy.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:650:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/sticker-catalog.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:651:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/sticker-policy.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:652:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/store-catalog.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:653:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/store-gifting.ts
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:654:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/capacity-media-management.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:655:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/coin-purchase-requests.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:656:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/economy-pricing.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:657:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/featured-ad-finance.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:658:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/featured-ad-rewards.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:659:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/featured-advertising.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:660:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/fixtures/feature-coverage-matrix.json
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:661:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/group-call-economy.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:662:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/call-signaling.integration.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:663:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/engagement-rewards.integration.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:664:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/media-callables.integration.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:665:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/member-profile-media.integration.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:666:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/integration/wallet-store.integration.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:667:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/media-derivative-contract.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:668:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/media-scanner.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:669:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/media-security.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:670:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/room-call-policy.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:671:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/sticker-policy.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:672:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/store-catalog.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:673:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/test/store-gifting.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:674:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/capacity_media_management_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:675:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/chat_room_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:676:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/direct_chat_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:677:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/economy_pricing_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:678:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/featured_ads_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:679:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/gift_coins_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:680:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/mawdda_call_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:681:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/media_workspace_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:682:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/member_gift_history_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:683:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_advertising_intake_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:684:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_advertising_rewards_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:685:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_coin_purchase_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:686:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_featured_ads_dashboard_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:687:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_sticker_packs_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:688:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/profile_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:689:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/reward_center_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:690:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/shop_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:691:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/super_admin_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:692:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/wallet_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:693:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/services/member_media_upload_service.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:694:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/widgets/mawdda_sticker_widgets.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:695:codex/X-MOOD PLATFORM-unified-test-2026-11-18	pubspec.yaml
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:696:codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/processors.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:697:codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/security.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:698:codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/server.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:699:codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/test/processors.integration.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:700:codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/test/security.test.js
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:701:codex/X-MOOD PLATFORM-unified-test-2026-11-18	test/featured_ads_screen_test.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:3:functions/package.json	12	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/governance-biometric-integration-2026-11-19,codex/X-MOOD PLATFORM-phase2-hardening,codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19,codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19,codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19,codex/X-MOOD PLATFORM-test-account-system,codex/X-MOOD PLATFORM-unified-final,codex/X-MOOD PLATFORM-unified-test-2026-11-18,codex/structural-governance-biometric-roles-2026-11-19
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:5:functions/src/index.ts	32	codex/biometric-server-lifecycle-2026-11-20,codex/economic-phase-completion-2026-11-18,codex/economic-phase1-closeout-2026-11-18,codex/economy-official-port-2026-11-18,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/featured-ads-serving-foundation,codex/governance-biometric-integration-2026-11-19,codex/X-MOOD PLATFORM-phase2-hardening,codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19,codex/X-MOOD PLATFORM-audit-archive,codex/X-MOOD PLATFORM-biometric-proof-gate-2026-11-20,codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19,codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20,codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2,codex/X-MOOD PLATFORM-independent-verification-cycles-2026-11-20,codex/X-MOOD PLATFORM-independent-verification-cycles-dev-2026-11-20,codex/X-MOOD PLATFORM-member-inbox,codex/X-MOOD PLATFORM-member-inbox-rebased,codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19,codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19,codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19,codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19,codex/X-MOOD PLATFORM-room-events,codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19,codex/X-MOOD PLATFORM-unified-final,codex/X-MOOD PLATFORM-unified-release,codex/X-MOOD PLATFORM-unified-test-2026-11-18,codex/phase1-direct-call-transaction-revalidation-2026-11-20,codex/phase1-media-hold-delete-race-2026-11-20,codex/phase1-rented-room-call-gate-2026-11-20,codex/structural-governance-biometric-roles-2026-11-19
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:6:functions/src/media-derivative-contract.ts	4	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/X-MOOD PLATFORM-unified-test-2026-11-18
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:7:functions/src/media-scanner.ts	6	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/X-MOOD PLATFORM-phase2-hardening,codex/X-MOOD PLATFORM-room-audio-duration-enforcement,codex/X-MOOD PLATFORM-unified-test-2026-11-18
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:8:functions/src/media-security.ts	4	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/X-MOOD PLATFORM-unified-test-2026-11-18
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:9:functions/src/media.ts	11	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/featured-ads-serving-foundation,codex/X-MOOD PLATFORM-phase2-hardening,codex/X-MOOD PLATFORM-member-inbox-rebased,codex/X-MOOD PLATFORM-room-audio-duration-enforcement,codex/X-MOOD PLATFORM-unified-test-2026-11-18,codex/phase1-media-direct-delivery-denials-2026-11-20,codex/phase1-media-hold-delete-race-2026-11-20,codex/phase1-scanner-error-callback-test-2026-11-20
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:12:functions/test/integration/media-callables.integration.test.js	11	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/featured-ads-serving-foundation,codex/X-MOOD PLATFORM-phase2-hardening,codex/X-MOOD PLATFORM-member-inbox-rebased,codex/X-MOOD PLATFORM-unified-test-2026-11-18,codex/phase1-media-direct-delivery-denials-2026-11-20,codex/phase1-media-hold-delete-race-2026-11-20,codex/phase1-media-scanner-replay-regression-2026-11-20,codex/phase1-scanner-error-callback-test-2026-11-20
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:13:functions/test/media-derivative-contract.test.js	4	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/X-MOOD PLATFORM-unified-test-2026-11-18
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:14:functions/test/media-scanner.test.js	7	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/X-MOOD PLATFORM-phase2-hardening,codex/X-MOOD PLATFORM-room-audio-duration-enforcement,codex/X-MOOD PLATFORM-unified-test-2026-11-18,codex/phase1-media-scanner-verdict-tests-2026-11-20
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:15:functions/test/media-security.test.js	4	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/X-MOOD PLATFORM-unified-test-2026-11-18
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:16:lib/services/member_media_upload_service.dart	5	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/featured-ads-serving-foundation,codex/X-MOOD PLATFORM-unified-test-2026-11-18
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:17:scanner/processors.js	5	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/X-MOOD PLATFORM-room-audio-duration-enforcement,codex/X-MOOD PLATFORM-unified-test-2026-11-18
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:18:scanner/security.js	5	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/X-MOOD PLATFORM-room-audio-duration-enforcement,codex/X-MOOD PLATFORM-unified-test-2026-11-18
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/OVERLAPPING-FILES.tsv:20:scanner/test/security.test.js	5	codex/biometric-server-lifecycle-2026-11-20,codex/economy-recovery-2026-11-18,codex/featured-ads-secure-lifecycle-20261118,codex/X-MOOD PLATFORM-room-audio-duration-enforcement,codex/X-MOOD PLATFORM-unified-test-2026-11-18

@@ -1,4 +1,4 @@
-Branch: codex/mawdda-store-entitlement-hardening-v2
+Branch: codex/X-MOOD PLATFORM-store-entitlement-hardening-v2
 Commit: 7506f5d4034b58477fe0bfbc28ab90ead4f77eb0
 
 .firebaserc

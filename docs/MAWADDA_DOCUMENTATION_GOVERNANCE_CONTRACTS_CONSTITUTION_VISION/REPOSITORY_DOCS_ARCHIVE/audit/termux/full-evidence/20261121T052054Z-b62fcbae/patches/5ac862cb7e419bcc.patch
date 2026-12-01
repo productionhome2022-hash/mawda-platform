@@ -1,22 +1,22 @@
-diff --git a/.github/workflows/mawdda-domain-regression.yml b/.github/workflows/mawdda-domain-regression.yml
+diff --git a/.github/workflows/X-MOOD PLATFORM-domain-regression.yml b/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 index 643b25f5..efd6e56c 100644
---- a/.github/workflows/mawdda-domain-regression.yml
-+++ b/.github/workflows/mawdda-domain-regression.yml
+--- a/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
++++ b/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 @@ -1,66 +1,69 @@
- name: Mawdda domain regression
+ name: X-MOOD PLATFORM domain regression
  
  on:
    push:
      branches:
-       - codex/mawda-full-platform-implementation
+       - codex/X-MOOD PLATFORM-full-platform-implementation
        - codex/governance-biometric-integration-2026-11-19
-+      - codex/mawdda-role-capacity-consolidation-2026-11-19
++      - codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19
  
  permissions:
    contents: read
  
  concurrency:
-   group: mawdda-domain-regression-${{ github.ref_name }}
+   group: X-MOOD PLATFORM-domain-regression-${{ github.ref_name }}
    cancel-in-progress: true
  
  jobs:
@@ -77,7 +77,7 @@ index 5b1ebc0a..5f23662b 100644
 --- a/.github/workflows/validate.yml
 +++ b/.github/workflows/validate.yml
 @@ -1,90 +1,91 @@
- name: Validate Mawda
+ name: Validate X-MOOD PLATFORM
  
  on:
    # This workflow is new on the development branch and is not yet present on
@@ -85,14 +85,14 @@ index 5b1ebc0a..5f23662b 100644
    # every development-branch push directly; keep manual dispatch available.
    push:
      branches:
-       - codex/mawda-full-platform-implementation
+       - codex/X-MOOD PLATFORM-full-platform-implementation
        - codex/governance-biometric-integration-2026-11-19
-+      - codex/mawdda-role-capacity-consolidation-2026-11-19
++      - codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19
    workflow_dispatch:
  
  concurrency:
    # Keep only the newest validation for the development branch.
-   group: mawda-validation-${{ github.ref_name }}
+   group: X-MOOD PLATFORM-validation-${{ github.ref_name }}
    cancel-in-progress: true
  
  permissions:
@@ -116,7 +116,7 @@ index 5b1ebc0a..5f23662b 100644
        - name: Upload resolved dependency lockfile for review
          uses: actions/upload-artifact@v7.0.2
          with:
-           name: mawda-pubspec-lock-${{ github.sha }}
+           name: X-MOOD PLATFORM-pubspec-lock-${{ github.sha }}
            path: pubspec.lock
            if-no-files-found: error
            retention-days: 7
@@ -135,13 +135,13 @@ index 5b1ebc0a..5f23662b 100644
            node <<'NODE'
            const fs = require('node:fs');
            const manifest = JSON.parse(fs.readFileSync('web/manifest.json', 'utf8'));
-           if (manifest.name !== 'Mawdda Platform 2026' || manifest.display !== 'standalone' || !manifest.icons?.length) {
+           if (manifest.name !== 'X-MOOD PLATFORM 2026' || manifest.display !== 'standalone' || !manifest.icons?.length) {
              throw new Error('PWA manifest identity, standalone display, or icons are invalid');
            }
            for (const file of [
-             'web/mawdda-app-icon.svg',
-             'web/icons/mawdda-192.svg',
-             'web/icons/mawdda-512.svg',
+             'web/X-MOOD PLATFORM-app-icon.svg',
+             'web/icons/X-MOOD PLATFORM-192.svg',
+             'web/icons/X-MOOD PLATFORM-512.svg',
              'web/install-prompt.js',
              'web/firebase-messaging-sw.js',
            ]) {
@@ -164,7 +164,7 @@ index 5b1ebc0a..5f23662b 100644
          if: ${{ always() && steps.build_web.outcome == 'success' }}
          uses: actions/upload-artifact@v7.0.2
          with:
-           name: mawda-web-build-${{ github.sha }}
+           name: X-MOOD PLATFORM-web-build-${{ github.sha }}
            path: build/web/
            if-no-files-found: error
            retention-days: 7

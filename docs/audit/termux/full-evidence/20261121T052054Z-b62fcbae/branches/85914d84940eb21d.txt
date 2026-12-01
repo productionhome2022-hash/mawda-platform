@@ -1,4 +1,4 @@
-BRANCH: codex/mawdda-role-capacity-after-retention-2026-11-19
+BRANCH: codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19
 SHA: 5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 
@@ -56,7 +56,7 @@ a8c0656b648bfbec3877c86f25838729904bf074 docs: record confirmed retention policy
 + 5110cb59f9d9a6edae4bbc7bc8418043f0a1eb51 ci: invoke Firebase CLI from locked local dependencies
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
@@ -70,7 +70,7 @@ M	functions/test/integration/wallet-store.integration.test.js
 A	functions/test/platform-role-identities.test.js
 
 === NUMSTAT ===
-4	0	.github/workflows/mawdda-domain-regression.yml
+4	0	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 2	0	.github/workflows/validate.yml
 9	1	docs/IMPLEMENTATION_TRACEABILITY.md
 20	0	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md

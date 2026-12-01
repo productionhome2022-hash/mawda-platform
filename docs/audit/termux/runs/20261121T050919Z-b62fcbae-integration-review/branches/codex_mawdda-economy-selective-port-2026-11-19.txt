@@ -1,5 +1,5 @@
-BRANCH: codex/mawdda-economy-selective-port-2026-11-19
-REF: refs/remotes/origin/codex/mawdda-economy-selective-port-2026-11-19
+BRANCH: codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19
+REF: refs/remotes/origin/codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19
 SHA: 7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0
 
 MERGE BASE: 946ead61208f5007299802c5293f31c329b7c2d2
@@ -8,7 +8,7 @@ MERGE BASE: 946ead61208f5007299802c5293f31c329b7c2d2
 313	10
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/STEP1_ECONOMY_PR43_VALIDATION_TRIGGER_2026-11-19.md
 M	functions/package.json
@@ -19,7 +19,7 @@ A	functions/test/store-gifting.test.js
 M	lib/screens/shop_screen.dart
 
 === CHANGE SUMMARY ===
- .github/workflows/mawdda-domain-regression.yml     |   3 +
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |   3 +
  .github/workflows/validate.yml                     |   1 +
  ...1_ECONOMY_PR43_VALIDATION_TRIGGER_2026-11-19.md |   7 +
  functions/package.json                             |   3 +-

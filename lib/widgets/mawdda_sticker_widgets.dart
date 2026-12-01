@@ -54,7 +54,7 @@ class _MawddaStickerPickerState extends State<_MawddaStickerPicker> {
             Row(
               children: [
                 const Expanded(
-                  child: Text('ملصقات مودة', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
+                  child: Text('ملصقات X-MOOD PLATFORM', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
                 ),
                 IconButton(
                   tooltip: 'إغلاق',

@@ -1,7 +1,7 @@
 # Semantic review batch 004 — biometric lifecycle candidates 49–60
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Target HEAD before this report: d8ba22a425ccdbff44a7ea16301727b52b69fefa
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Source branch: codex/biometric-server-lifecycle-2026-11-20

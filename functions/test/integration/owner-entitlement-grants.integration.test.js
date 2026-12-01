@@ -22,7 +22,7 @@ const ownerRequest = (uid, data) => ({
   } },
 });
 const makeGrantId = (requestId, uid) =>
-  createHash("sha256").update(`mawdda-owner-grant-v1:${requestId}:${uid}`).digest("hex");
+  createHash("sha256").update(`X-MOOD PLATFORM-owner-grant-v1:${requestId}:${uid}`).digest("hex");
 
 test("owner free grant is MFA-gated, audited, coin-neutral, idempotent and repeatable", async () => {
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");

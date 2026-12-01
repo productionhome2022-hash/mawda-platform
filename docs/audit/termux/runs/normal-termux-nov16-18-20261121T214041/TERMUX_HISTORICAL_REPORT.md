@@ -1,8 +1,8 @@
 # Termux normal environment historical evidence
 Collection: 2026-11-21T21:40:41+03:00
 Environment: Normal Termux, not Ubuntu
-Repository: productionhome2022-hash/mawda-platform
-Branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Period: 2026-11-16 through 2026-11-18
 Method: Historical evidence collection only; no tests rerun.
 
@@ -19,7 +19,7 @@ error: "/data/data/com.termux/files/home/flutter/bin/cache/dart-sdk/bin/dart": e
 
 ## Current repository identity
 4416ab336357c1bf95514d187ee205cd738a0abb
-## codex/mawda-full-platform-implementation...origin/codex/mawda-full-platform-implementation
+## codex/X-MOOD PLATFORM-full-platform-implementation...origin/codex/X-MOOD PLATFORM-full-platform-implementation
 ?? docs/audit/termux/runs/normal-termux-nov16-18-20261121T214041/
 
 ## Commit history: requested dates
@@ -80,9 +80,9 @@ d69c722d7bf5642e14897fb96e24adbeb941cb32 | 84c2b2d80831c239a05b57166ea2b96309ee5
 73b95606c09a73989b7f297b56071a336290cb1f | 2e05d1cf586d9aa7ecd1375a75efbc03a33a776e | 2026-11-17T23:02:27+03:00 | production home | fix(notifications): route opened member pushes from the single bootstrap
 2e05d1cf586d9aa7ecd1375a75efbc03a33a776e | a50d205397b755997bb7a08e88616fa19970c257 | 2026-11-17T23:01:19+03:00 | production home | fix(ci): correct PWA icon path validation shell syntax
 a50d205397b755997bb7a08e88616fa19970c257 | 4088e97d2cb62d3cf6c9115659294cbe437a7b1b | 2026-11-17T22:57:23+03:00 | production home | test(web): verify PWA and push notification assets
-4088e97d2cb62d3cf6c9115659294cbe437a7b1b | 389f78fef895484a3247fd1a2757df28b83baa09 | 2026-11-17T22:57:16+03:00 | production home | fix(web): use an existing Mawdda icon for push notifications
+4088e97d2cb62d3cf6c9115659294cbe437a7b1b | 389f78fef895484a3247fd1a2757df28b83baa09 | 2026-11-17T22:57:16+03:00 | production home | fix(web): use an existing X-MOOD PLATFORM icon for push notifications
 389f78fef895484a3247fd1a2757df28b83baa09 | 23d83ce42f15b6b201a2313011b061eca423c519 | 2026-11-17T22:15:10+03:00 | production home | docs: record launch readiness baseline commit evidence
-23d83ce42f15b6b201a2313011b061eca423c519 | c9ed620372333690393453c04cb84ed853bca75a | 2026-11-17T22:14:43+03:00 | production home | docs: define free-first Mawdda launch readiness gates
+23d83ce42f15b6b201a2313011b061eca423c519 | c9ed620372333690393453c04cb84ed853bca75a | 2026-11-17T22:14:43+03:00 | production home | docs: define free-first X-MOOD PLATFORM launch readiness gates
 c9ed620372333690393453c04cb84ed853bca75a | 2f3bd7a4fa645f07e2f328496de51af159d4de12 | 2026-11-17T16:58:03+03:00 | production home | docs(android): link official Flutter ABI versioning guidance
 2f3bd7a4fa645f07e2f328496de51af159d4de12 | b4d27031ff4815ad0f3ace2f4d84fa12cab8d15c | 2026-11-17T16:57:57+03:00 | production home | docs(android): record ABI version-code compatibility correction
 b4d27031ff4815ad0f3ace2f4d84fa12cab8d15c | 8e095965a6e56c1b12ddccc626f8c1a410ed57fd | 2026-11-17T16:57:46+03:00 | production home | docs(android): align release checklist with ABI version offsets
@@ -261,7 +261,7 @@ f3e91e4aced58e3f58ac0b3f6393f6960dc6cad0 | 5f963ec1b12537a5d779812322d061d61d1c1
 2ee99c21d9ee9dcacda257a7dd03f6a0073915f6 | 385e1a13d28ab3f89a5fff9cac9d1937532585e5 | 2026-11-16T13:46:46+03:00 | production home | Connect production application review to web-only owner console
 385e1a13d28ab3f89a5fff9cac9d1937532585e5 | 7ac6467978e6d195f5636a85cbe6cdba568a762f | 2026-11-16T13:46:38+03:00 | production home | Add owner review console for production membership applications
 7ac6467978e6d195f5636a85cbe6cdba568a762f | bc6052550dcf21ea01184a66799846c2f99cbf37 | 2026-11-16T13:46:20+03:00 | production home | Connect web-only production membership applications in Media Workspace
-bc6052550dcf21ea01184a66799846c2f99cbf37 | 4b6c2f3b870b677d0c3c50d159cf46765063ad59 | 2026-11-16T13:46:09+03:00 | production home | Add web-only Mawdda production membership application form
+bc6052550dcf21ea01184a66799846c2f99cbf37 | 4b6c2f3b870b677d0c3c50d159cf46765063ad59 | 2026-11-16T13:46:09+03:00 | production home | Add web-only X-MOOD PLATFORM production membership application form
 4b6c2f3b870b677d0c3c50d159cf46765063ad59 | 301d35cf9bf6d02e2cb7b4f40e55984a78482eb9 | 2026-11-16T13:45:46+03:00 | production home | Implement web-only production membership application and owner review callables
 301d35cf9bf6d02e2cb7b4f40e55984a78482eb9 | bd1cab8f9a87d73880bfe809c560f5de7ced29e6 | 2026-11-16T13:43:57+03:00 | production home | Apply web and desktop-only channel clause across contract templates
 bd1cab8f9a87d73880bfe809c560f5de7ced29e6 | e491771de95623c1dfd29e51e9d89474050780cc | 2026-11-16T13:43:54+03:00 | production home | Clarify web and desktop-only legal portal policy
@@ -271,8 +271,8 @@ e491771de95623c1dfd29e51e9d89474050780cc | 88d840007970b8adde49ef3af236a04b70cab
 a2dd9fa7696ad8d19e6a2f2b4047317a2edccde8 | db695c6afd923bd506499131a3129691e44e1953 | 2026-11-16T13:42:11+03:00 | production home | Show owner contract and intake consoles only on web
 db695c6afd923bd506499131a3129691e44e1953 | 1921a64b290db8d0054259ea56820bcea3777bf1 | 2026-11-16T13:41:53+03:00 | production home | Enforce web App Check identity for contract and creator workflows
 1921a64b290db8d0054259ea56820bcea3777bf1 | bd53a62c5d0a4871396529fb74d9cf47b2fbb0ab | 2026-11-16T13:41:23+03:00 | production home | Fix web-only Media Workspace entry declarations
-bd53a62c5d0a4871396529fb74d9cf47b2fbb0ab | dd6a55d1e194d89e203564aa0526525b5d02950b | 2026-11-16T13:41:15+03:00 | production home | Restrict contracts, representative and creator workflows to Mawdda web portal
-dd6a55d1e194d89e203564aa0526525b5d02950b | fb66e2acdab6df62c8c346294d594ea3f31df005 | 2026-11-16T13:40:25+03:00 | production home | Add structured validation for Mawdda production membership applications
+bd53a62c5d0a4871396529fb74d9cf47b2fbb0ab | dd6a55d1e194d89e203564aa0526525b5d02950b | 2026-11-16T13:41:15+03:00 | production home | Restrict contracts, representative and creator workflows to X-MOOD PLATFORM web portal
+dd6a55d1e194d89e203564aa0526525b5d02950b | fb66e2acdab6df62c8c346294d594ea3f31df005 | 2026-11-16T13:40:25+03:00 | production home | Add structured validation for X-MOOD PLATFORM production membership applications
 fb66e2acdab6df62c8c346294d594ea3f31df005 | b2f830ce67888d2a5b1feba4b7648e66c5bae256 | 2026-11-16T13:39:56+03:00 | production home | Constrain advertising intake review transitions and avoid compound index dependency
 b2f830ce67888d2a5b1feba4b7648e66c5bae256 | 90ad904bd6609f2a0bf9b734639cee52ad2a2554 | 2026-11-16T13:39:36+03:00 | production home | Add owner advertising intake review to Super Admin console
 90ad904bd6609f2a0bf9b734639cee52ad2a2554 | 0ec2028e077347aaaecdc00c963f0241fc70b77f | 2026-11-16T13:39:29+03:00 | production home | Add owner review console for advertising intake and representative applications
@@ -309,7 +309,7 @@ b7c648daff7e86fd2a766c313ff8a95eb725bfcd | 5de38193346f7e2d136a57b7c1521103d41be
 c0a86886ec8eb97a62fb2abf6e2792b9f17acc9e | 7017c0c36c673fd0fc6c23596e1ca9728338b82b | 2026-11-16T13:22:11+03:00 | production home | Add validated contract lifecycle and signature evidence domain
 7017c0c36c673fd0fc6c23596e1ca9728338b82b | fdb07a1793010c6282d7a4ea3a740f850f854d0f | 2026-11-16T13:20:32+03:00 | production home | Cover corrected Media Workspace routes and creator intake
 fdb07a1793010c6282d7a4ea3a740f850f854d0f | 7b4560f39484216a9d59d6cd2924c20858d33144 | 2026-11-16T13:20:29+03:00 | production home | Fix duplicated Media Workspace creator intake and align approved routes
-7b4560f39484216a9d59d6cd2924c20858d33144 | 397eb06767fc19984d3c8878b82314d6387b8293 | 2026-11-16T12:35:38+03:00 | production home | Add official company and Mawdda contract header specification
+7b4560f39484216a9d59d6cd2924c20858d33144 | 397eb06767fc19984d3c8878b82314d6387b8293 | 2026-11-16T12:35:38+03:00 | production home | Add official company and X-MOOD PLATFORM contract header specification
 397eb06767fc19984d3c8878b82314d6387b8293 | 6956171e99fd7ab352d87291b4afe4a58c10540b | 2026-11-16T12:35:35+03:00 | production home | Document official brand asset placement for advertising system
 6956171e99fd7ab352d87291b4afe4a58c10540b | 2c48980a315be5b1841206398a0341cd04990ce2 | 2026-11-16T12:35:09+03:00 | production home | Use stable IDs for owner-managed advertising role grants
 2c48980a315be5b1841206398a0341cd04990ce2 | c89f563bad24d3e6a2a3f6e37d2a5e98373198b0 | 2026-11-16T12:35:07+03:00 | production home | Test stable specialized role grant identity
@@ -391,7 +391,7 @@ a098075443d6b30879417d3b7374da6103267d83 | 93839a8419c47f1b2eef63c962e69827efe39
 471abbdfa3bc398a3399311775afedc990c130a2 | fc1c537c61d9672b71cf80682eca4005d1916a71 | 2026-11-16T04:08:54+03:00 | production home | docs: record owner-approved experimental economy baseline
 fc1c537c61d9672b71cf80682eca4005d1916a71 | 7b3ec6a4ad9a0c1d5e8055271fb748691aa580a8 | 2026-11-16T04:02:55+03:00 | production home | docs: align traceability execution order with three owner-directed stages
 7b3ec6a4ad9a0c1d5e8055271fb748691aa580a8 | a821fc787425ad099ace2b547cdad4d8dd6f5842 | 2026-11-16T04:02:31+03:00 | production home | docs: record owner-directed three-phase delivery sequence
-a821fc787425ad099ace2b547cdad4d8dd6f5842 | 108fb703e1b34e8bafd97b4c4ca3478bcc6a7351 | 2026-11-16T04:02:20+03:00 | production home | docs: reorganize Mawdda delivery into three owner-directed phases
+a821fc787425ad099ace2b547cdad4d8dd6f5842 | 108fb703e1b34e8bafd97b4c4ca3478bcc6a7351 | 2026-11-16T04:02:20+03:00 | production home | docs: reorganize X-MOOD PLATFORM delivery into three owner-directed phases
 108fb703e1b34e8bafd97b4c4ca3478bcc6a7351 | afbffd36103c4a23d715be1866563c069b938927 | 2026-11-16T03:56:46+03:00 | production home | docs: record accelerated execution baseline and 5000 RSVP contention finding
 afbffd36103c4a23d715be1866563c069b938927 | 1cb1fe268f0d0a84aefae61fe53a583c619fceb4 | 2026-11-16T03:51:19+03:00 | production home | docs: add premium UX and cloud sync acceptance gates
 1cb1fe268f0d0a84aefae61fe53a583c619fceb4 | c70c2b6885cd29e344c06336a3da81e347eefbc3 | 2026-11-16T03:50:30+03:00 | production home | docs: record 5000 persona contention blocker for sprint
@@ -400,7 +400,7 @@ c70c2b6885cd29e344c06336a3da81e347eefbc3 | 7abb3cbd1b1ed520c61f5054b9e215d7ba3dc
 98cb12e94bca260dbda4aa3a1817a9b2c2d5a2e7 | d3d3b5e5843644f64c6d48c44bbcc696539616bd | 2026-11-16T03:38:01+03:00 | production home | docs: audit GitHub workflows and branch protection rollout
 d3d3b5e5843644f64c6d48c44bbcc696539616bd | b1bf19fa498b91e50e8c8796d48e12ec42229e8a | 2026-11-16T02:35:13+03:00 | production home | docs: append verified execution and cloud trial audit findings
 b1bf19fa498b91e50e8c8796d48e12ec42229e8a | ba2470869cc3d28e6e1a7633bcd6b07c498ec449 | 2026-11-16T02:31:42+03:00 | production home | docs: clarify Google Cloud trial exclusions effective 2026-11-16
-ba2470869cc3d28e6e1a7633bcd6b07c498ec449 | 830498d02c96fc3dd0a7225eaaaceef51b2d4323 | 2026-11-16T02:31:19+03:00 | production home | docs: record verified Mawdda execution baseline for 2026-11-16
+ba2470869cc3d28e6e1a7633bcd6b07c498ec449 | 830498d02c96fc3dd0a7225eaaaceef51b2d4323 | 2026-11-16T02:31:19+03:00 | production home | docs: record verified X-MOOD PLATFORM execution baseline for 2026-11-16
 830498d02c96fc3dd0a7225eaaaceef51b2d4323 | 01d7ecd6fdb541457aa4c7d5f26d7e0ffb051373 | 2026-11-16T02:04:00+03:00 | production home | docs: clarify exact simulation checkout and current audit pointer
 01d7ecd6fdb541457aa4c7d5f26d7e0ffb051373 | 9715485b637998c53bdf0e592e24842255f20fb2 | 2026-11-16T02:03:35+03:00 | production home | docs: record 5000-persona RSVP failure and retention policy correction
 9715485b637998c53bdf0e592e24842255f20fb2 | 7807cc257dfbaece7373a3a3e54d289c47b91400 | 2026-11-16T02:03:07+03:00 | production home | docs: align retention operations with approved three-mode policy
@@ -452,7 +452,7 @@ COMMIT b0767d99450147a22aa1db93a994508822c652a1 2026-11-19 docs: track phase one
 A	docs/PHASE1_UNIFIED_INTEGRATION_STATUS_2026-11-19.md
 
 COMMIT 9c1313df6c9cb44b0f80df3de138d8883f7c7342 2026-11-19 ci: run domain regression on phase one unified branch
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 
 COMMIT 6c4c3aaaa5cb2abbb2b6c1122acb66caac3ee3ab 2026-11-19 ci: validate phase one unified integration branch
 M	.github/workflows/validate.yml
@@ -572,7 +572,7 @@ COMMIT aacf985becbb8d57751b8179b8c6716f3183d9d4 2026-11-19 ci(step1): restrict v
 M	.github/workflows/validate.yml
 
 COMMIT 25c0d6b026869bc3f8af5e1f0c0718349745c6f6 2026-11-19 ci(step1): run role capacity and store gifting regressions on unified branch
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 
 COMMIT f76a5a68ea6d19eec3468770d631bb376208cfdf 2026-11-19 test(step1): register role capacity and store gifting integration suites
 M	functions/package.json
@@ -718,7 +718,7 @@ M	functions/src/index.ts
 COMMIT 255613920d1eacf122fbec256b8e2bee3c9cb411 2026-11-19 docs: record cross-workstream phase one audit and paused load lab
 M	docs/PHASES_1_2_CLOSEOUT_STATUS.md
 
-COMMIT ca3c4516637f55e91223bcd9853d52a609daa904 2026-11-19 docs: add owner-approved Mawdda contracts package register
+COMMIT ca3c4516637f55e91223bcd9853d52a609daa904 2026-11-19 docs: add owner-approved X-MOOD PLATFORM contracts package register
 A	docs/legal-governance/MAWDDA_CONTRACTS_PACKAGE_APPROVAL_REGISTER_2026.md
 
 COMMIT e762e233c87ec13ec1462e0785b9c41097c67c7d 2026-11-19 docs: record owner-approved company logo and asset status
@@ -901,10 +901,10 @@ M	docs/MAWADDA_PRODUCT_CONSTITUTION.md
 COMMIT d1b9fb47b7b5373ec5f1e95153d8e0a9c76bc3a4 2026-11-19 docs: add documentation consolidation index and source register
 A	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
 
-COMMIT 0bf6316df9f1a5b9399f503c6f854b91fb11f85f 2026-11-19 docs: add unified Mawdda platform vision 2026
+COMMIT 0bf6316df9f1a5b9399f503c6f854b91fb11f85f 2026-11-19 docs: add unified X-MOOD PLATFORM vision 2026
 A	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
 
-COMMIT a8402d85d1bf757f318d25e9e1152e7919f7eafe 2026-11-19 docs: add consolidated Mawdda constitution 2026
+COMMIT a8402d85d1bf757f318d25e9e1152e7919f7eafe 2026-11-19 docs: add consolidated X-MOOD PLATFORM constitution 2026
 A	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
 
 COMMIT 1e2131aa65e3658d0185589738aeb187614db39a 2026-11-19 economy: version owner-managed store catalogue items
@@ -941,7 +941,7 @@ COMMIT c6ddc7a51924505da51a8d17071caa933a633ec0 2026-11-19 test: avoid composite
 M	functions/test/integration/wallet-store.integration.test.js
 
 COMMIT 1bf7f628b12a22aecf6a2dbdc98c2a8d7705a98b 2026-11-19 ci: validate governance branch on every push
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 
 COMMIT 164eb6d45ca3f889f75a29f6f445eee969115060 2026-11-19 ci: validate governance branch on every push
 M	.github/workflows/validate.yml
@@ -1140,7 +1140,7 @@ COMMIT 988872266d842d919b11898aa55330235d0cd939 2026-11-18 docs: record timed ad
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 
 COMMIT 084c79b2a278429873c3b29c68ef9118a7166e04 2026-11-18 fix(ads): filter active reward campaigns before limiting
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	functions/src/index.ts
 M	functions/test/integration/engagement-rewards.integration.test.js
 
@@ -1148,7 +1148,7 @@ COMMIT 532c0b0fb2033bbcf2735c521cd0847158e130a0 2026-11-18 docs(calls): record d
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 
 COMMIT 7c8e6985ddf11ef32417e7b61c1bce9fe373cf9a 2026-11-18 ci(calls): run call lifecycle emulator regression
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 
 COMMIT c67a11c2e94993eb4cf707c1c262c710e97d8acc 2026-11-18 test(calls): cover expired reconnect confirmation
 M	functions/test/integration/call-signaling.integration.test.js
@@ -1264,7 +1264,7 @@ M	.github/workflows/validate.yml
 COMMIT 389f78fef895484a3247fd1a2757df28b83baa09 2026-11-17 docs: record launch readiness baseline commit evidence
 M	docs/operations/LAUNCH_READINESS_FREE_FIRST.md
 
-COMMIT 23d83ce42f15b6b201a2313011b061eca423c519 2026-11-17 docs: define free-first Mawdda launch readiness gates
+COMMIT 23d83ce42f15b6b201a2313011b061eca423c519 2026-11-17 docs: define free-first X-MOOD PLATFORM launch readiness gates
 A	docs/operations/LAUNCH_READINESS_FREE_FIRST.md
 
 COMMIT c9ed620372333690393453c04cb84ed853bca75a 2026-11-17 docs(android): link official Flutter ABI versioning guidance

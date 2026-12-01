@@ -1,12 +1,12 @@
 # Biometric verification — Super Owner manual-review policy amendment
 Date: 2026-11-20
-Repository: `productionhome2022-hash/mawda-platform`
-Target integration line: `codex/mawdda-phase1-unified-2026-11-19`
+Repository: `productionhome2022-hash/x-mood-platform`
+Target integration line: `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19`
 Status: Owner-directed policy amendment; implementation and tests remain required.
 
 ## Authority and supersession
 
-This amendment records the Owner's latest explicit direction in the Mawdda HQ conversation on 2026-11-20. It supersedes conflicting biometric-policy details in earlier drafts and branch notes where they require automated platform attestation providers, cryptographic device attestation, automated voice/face classification, or a three-month rejection lockout.
+This amendment records the Owner's latest explicit direction in the X-MOOD PLATFORM HQ conversation on 2026-11-20. It supersedes conflicting biometric-policy details in earlier drafts and branch notes where they require automated platform attestation providers, cryptographic device attestation, automated voice/face classification, or a three-month rejection lockout.
 
 The approved initial verification decision is **manual review by the Super Owner only**. Google Play Integrity, Apple App Attest, device-key attestation and automated biometric classifiers are not approval prerequisites for this workflow. No Admin, specialist supervisor, moderator or other staff member may accept or reject a biometric request.
 

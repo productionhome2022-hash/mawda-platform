@@ -1,9 +1,9 @@
-# Mawdda repository cleanup execution
+# X-MOOD PLATFORM repository cleanup execution
 
-- Repository: productionhome2022-hash/mawda-platform
+- Repository: productionhome2022-hash/x-mood-platform
 - Main preserved: main
-- Full Platform preserved: codex/mawda-full-platform-implementation
-- Simulation repository preserved: productionhome2022-hash/mawdda-5000-simulation-lab
+- Full Platform preserved: codex/X-MOOD PLATFORM-full-platform-implementation
+- Simulation repository preserved: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab
 - UTC execution: 20261127T093142Z
 
 ## Execution policy
@@ -13,7 +13,7 @@
 
 ## Before inventory
 ### Branches
-codex/mawda-full-platform-implementation
+codex/X-MOOD PLATFORM-full-platform-implementation
 main
 
 ### Tags
@@ -22,7 +22,7 @@ main
 
 ## After inventory
 ### Remaining branches
-codex/mawda-full-platform-implementation
+codex/X-MOOD PLATFORM-full-platform-implementation
 main
 
 ### Remaining tags

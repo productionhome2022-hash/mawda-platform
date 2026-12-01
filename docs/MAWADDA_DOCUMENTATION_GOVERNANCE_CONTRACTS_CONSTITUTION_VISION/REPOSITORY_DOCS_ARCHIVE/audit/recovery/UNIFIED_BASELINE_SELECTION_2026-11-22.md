@@ -1,20 +1,20 @@
-# Mawdda Unified Baseline Selection — 2026-11-22
+# X-MOOD PLATFORM Unified Baseline Selection — 2026-11-22
 
 ## Decision
 
-Use `e522acb5a47964b529b84f49bacd9db0167a6dc5` as the sole canonical platform baseline and integration destination. E522 is an immutable Git commit; therefore the existing ref `codex/mawda-recovery-integration-2026-11-21`, already 12 commits ahead and 0 behind E522, is the sole mutable continuation pointer for accepted descendants of E522. This ref is not a competing baseline or a separate development target. All accepted source and documentation changes must be committed on this E522-descendant line only. Preserve `e12897ad7dc5f383501d997117fb1211c67632e7` solely as the historical integration-and-CI anchor.
+Use `e522acb5a47964b529b84f49bacd9db0167a6dc5` as the sole canonical platform baseline and integration destination. E522 is an immutable Git commit; therefore the existing ref `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`, already 12 commits ahead and 0 behind E522, is the sole mutable continuation pointer for accepted descendants of E522. This ref is not a competing baseline or a separate development target. All accepted source and documentation changes must be committed on this E522-descendant line only. Preserve `e12897ad7dc5f383501d997117fb1211c67632e7` solely as the historical integration-and-CI anchor.
 
-Work only on the existing E522-descendant continuation ref `codex/mawda-recovery-integration-2026-11-21`; do not use `codex/mawda-full-platform-implementation`, `main`, or any other branch as an integration destination. Do not create a competing baseline. Do not deploy, change production Firebase resources, enable billing, or change live retention policy.
+Work only on the existing E522-descendant continuation ref `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`; do not use `codex/X-MOOD PLATFORM-full-platform-implementation`, `main`, or any other branch as an integration destination. Do not create a competing baseline. Do not deploy, change production Firebase resources, enable billing, or change live retention policy.
 
 ## Why this is the best-supported chain
 
 1. The historical development archive ref `archive/development-pre-unification-2026-11-15` points to `f068a8b2e3ad`.
-2. The unified integration ref `codex/mawdda-phase1-unified-2026-11-19` points to `e12897ad7dc5f383501d997117fb1211c67632e7`. GitHub ancestry comparison shows this commit is 742 commits ahead of the archive ref and 0 behind it.
+2. The unified integration ref `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19` points to `e12897ad7dc5f383501d997117fb1211c67632e7`. GitHub ancestry comparison shows this commit is 742 commits ahead of the archive ref and 0 behind it.
 3. The historical anchor `e12897ad` passed two independent GitHub Actions runs:
-   - Run [44792361450](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44792361450): Flutter analysis/tests/web release build; Cloud Functions compile/unit tests and broad Firestore/Storage emulator suites; scanner image and media sanitization tests. All three jobs succeeded.
-   - Run [44792361211](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44792361211): retention/room reservation emulator regressions and Flutter UI analysis/widget tests. Both jobs succeeded.
+   - Run [44792361450](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44792361450): Flutter analysis/tests/web release build; Cloud Functions compile/unit tests and broad Firestore/Storage emulator suites; scanner image and media sanitization tests. All three jobs succeeded.
+   - Run [44792361211](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44792361211): retention/room reservation emulator regressions and Flutter UI analysis/widget tests. Both jobs succeeded.
 4. The current development head `e522acb5a47964b529b84f49bacd9db0167a6dc5` is a direct descendant of `e12897ad`: GitHub comparison reports 421 commits ahead and 0 behind, with `e12897ad` as the merge base. Thus the newer branch did not replace the historical integrated tree; it carries that tree forward.
-5. On `e522acb`, GitHub Actions run [44944086740](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44944086740) succeeded for the complete emulator-only Test Center and Flutter analysis/tests/web release build. Run [44944086768](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44944086768) also succeeded for economic verification.
+5. On `e522acb`, GitHub Actions run [44944086740](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44944086740) succeeded for the complete emulator-only Test Center and Flutter analysis/tests/web release build. Run [44944086768](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44944086768) also succeeded for economic verification.
 6. The `e522acb` backend log shows the biometric emulator integration suite completed with 5 tests passed and 0 failed. It explicitly passed:
    - versioned consent and the approved spoken phrase;
    - ClamAV-approved evidence, Super Owner review and exactly-once reward;
@@ -32,7 +32,7 @@ Work only on the existing E522-descendant continuation ref `codex/mawda-recovery
 
 ## Why not select the specialist biometric branch as the whole baseline
 
-The branch `codex/biometric-server-lifecycle-2026-11-20` at `f79f146e96b9a4ae1210a1fcc37a861ebebcd294` had a failed PR workflow run [44789805359](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44789805359). It is useful as a source of changes to inspect, not as the standalone platform baseline. The current `e522acb` tree contains the integrated biometric lifecycle and passed its own emulator test suite.
+The branch `codex/biometric-server-lifecycle-2026-11-20` at `f79f146e96b9a4ae1210a1fcc37a861ebebcd294` had a failed PR workflow run [44789805359](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44789805359). It is useful as a source of changes to inspect, not as the standalone platform baseline. The current `e522acb` tree contains the integrated biometric lifecycle and passed its own emulator test suite.
 
 ## Termux/Ubuntu historical-test evidence boundary
 

@@ -4,8 +4,8 @@ SOURCE: /root/.bash_history
 3:git clone --depth 1 --single-branch https://github.com/flutter/flutter.git -b stable ~/flutter
 4:export PATH="$PATH:$HOME/flutter/bin"
 5:flutter config --enable-web
-6:git clone https://github.com/productionhome2022-hash/mawda-platform.git
-7:cd mawda-platform
+6:git clone https://github.com/productionhome2022-hash/x-mood-platform.git
+7:cd x-mood-platform
 8:flutter pub get
 9:flutter build web
 10:flutter clean
@@ -29,20 +29,20 @@ SOURCE: /root/.bash_history
 28:git add .
 29:git commit -m "trigger cloud build"
 30:git push
-31:git remote set-url origin https://Ghp_pG9PbnwTFym0gvjDr28RqWDwDTWDRU2vu7Ux@github.com/productionhome2022-hash/mawda-platform.git
+31:git remote set-url origin https://Ghp_pG9PbnwTFym0gvjDr28RqWDwDTWDRU2vu7Ux@github.com/productionhome2022-hash/x-mood-platform.git
 32:git push
 33-[REDACTED_GITHUB_TOKEN]
-34:git remote set-url origin https://[REDACTED_GITHUB_TOKEN]@github.com/productionhome2022-hash/mawda-platform.git
+34:git remote set-url origin https://[REDACTED_GITHUB_TOKEN]@github.com/productionhome2022-hash/x-mood-platform.git
 35:git push
 36:git remote -v
 37:git config --global credential.helper store
-38:git remote set-url origin https://productionhome2022-hash:[REDACTED_GITHUB_TOKEN]@github.com/productionhome2022-hash/mawda-platform.git
+38:git remote set-url origin https://productionhome2022-hash:[REDACTED_GITHUB_TOKEN]@github.com/productionhome2022-hash/x-mood-platform.git
 39:git push
 40:git pull origin main --rebase
 41:git push
-42:cd ~/mawda-platform
+42:cd ~/x-mood-platform
 43:cat << 'EOF' > .github/workflows/firebase-deploy.yml
-44:name: Build and Deploy Mawda Platform
+44:name: Build and Deploy X-MOOD PLATFORM
 45-
 46-on:
 47:  push:
@@ -76,17 +76,17 @@ SOURCE: /root/.bash_history
 82-          repoToken: '${{ secrets.GITHUB_TOKEN }}'
 83:          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_MAWDA_PLATFORM }}'
 84-          channelId: live
-85:          projectId: mawda-platform
+85:          projectId: x-mood-platform
 86-EOF
 87-
 88:git add .github/workflows/firebase-deploy.yml
 89:git commit -m "fix: update workflow configuration for stable web build"
 90:git push
-91:git remote set-url origin https://productionhome2022-hash:Ghp_9RvwUCKNxOpPB2qoZ0ZbAaHAVerTGZ1Kehwj@github.com/productionhome2022-hash/mawda-platform.git
+91:git remote set-url origin https://productionhome2022-hash:Ghp_9RvwUCKNxOpPB2qoZ0ZbAaHAVerTGZ1Kehwj@github.com/productionhome2022-hash/x-mood-platform.git
 92:git push
-93:git remote set-url origin https://productionhome2022-hash:[REDACTED_GITHUB_TOKEN]@github.com/productionhome2022-hash/mawda-platform.git && git push -u origin main
+93:git remote set-url origin https://productionhome2022-hash:[REDACTED_GITHUB_TOKEN]@github.com/productionhome2022-hash/x-mood-platform.git && git push -u origin main
 94:cat << 'EOF' > .github/workflows/firebase-deploy.yml
-95:name: Build and Deploy Mawda Platform
+95:name: Build and Deploy X-MOOD PLATFORM
 96-
 97-on:
 98:  push:
@@ -120,12 +120,12 @@ SOURCE: /root/.bash_history
 131-          repoToken: '${{ secrets.GITHUB_TOKEN }}'
 132:          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_MAWDA_PLATFORM }}'
 133-          channelId: live
-134:          projectId: mawda-platform
+134:          projectId: x-mood-platform
 135-EOF
 136-
 137:git commit -am "fix: update flutter to stable version" && git push -u origin main
 138:cat << 'EOF' > .github/workflows/firebase-deploy.yml
-139:name: Build and Deploy Mawda Platform
+139:name: Build and Deploy X-MOOD PLATFORM
 140-
 141-on:
 142:  push:
@@ -159,12 +159,12 @@ SOURCE: /root/.bash_history
 175-          repoToken: '${{ secrets.GITHUB_TOKEN }}'
 176:          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_MAWDA_PLATFORM }}'
 177-          channelId: live
-178:          projectId: mawda-platform
+178:          projectId: x-mood-platform
 179-EOF
 180-
 181:git commit -am "fix: use exact stable flutter version 3.22.2" && git push -u origin main
 182:cat << 'EOF' > .github/workflows/firebase-deploy.yml
-183:name: Build and Deploy Mawda Platform
+183:name: Build and Deploy X-MOOD PLATFORM
 184-
 185-on:
 186:  push:
@@ -197,7 +197,7 @@ SOURCE: /root/.bash_history
 218-          repoToken: '${{ secrets.GITHUB_TOKEN }}'
 219:          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_MAWDA_PLATFORM }}'
 220-          channelId: live
-221:          projectId: mawda-platform
+221:          projectId: x-mood-platform
 222-EOF
 223-
 224:git commit -am "fix: use stable channel directly" && git push -u origin main
@@ -228,41 +228,41 @@ SOURCE: /root/.bash_history
 258:    apiKey: '[REDACTED_API_KEY]',
 259-    appId: '1:1234567890:web:abcdef123456',
 260-    messagingSenderId: '1234567890',
-261:    projectId: 'mawda-platform',
-262:    authDomain: 'mawda-platform.firebaseapp.com',
-263:    storageBucket: 'mawda-platform.appspot.com',
+261:    projectId: 'x-mood-platform',
+262:    authDomain: 'x-mood-platform.firebaseapp.com',
+263:    storageBucket: 'x-mood-platform.appspot.com',
 264-  );
 265-
 266:  static const FirebaseOptions android = FirebaseOptions(
 267:    apiKey: '[REDACTED_API_KEY]',
 268-    appId: '1:1234567890:android:abcdef123456',
 269-    messagingSenderId: '1234567890',
-270:    projectId: 'mawda-platform',
-271:    storageBucket: 'mawda-platform.appspot.com',
+270:    projectId: 'x-mood-platform',
+271:    storageBucket: 'x-mood-platform.appspot.com',
 272-  );
 273-
 274:  static const FirebaseOptions ios = FirebaseOptions(
 275:    apiKey: '[REDACTED_API_KEY]',
 276-    appId: '1:1234567890:ios:abcdef123456',
 277-    messagingSenderId: '1234567890',
-278:    projectId: 'mawda-platform',
-279:    storageBucket: 'mawda-platform.appspot.com',
+278:    projectId: 'x-mood-platform',
+279:    storageBucket: 'x-mood-platform.appspot.com',
 280-  );
 281-
 282:  static const FirebaseOptions macos = FirebaseOptions(
 283:    apiKey: '[REDACTED_API_KEY]',
 284-    appId: '1:1234567890:macos:abcdef123456',
 285-    messagingSenderId: '1234567890',
-286:    projectId: 'mawda-platform',
-287:    storageBucket: 'mawda-platform.appspot.com',
+286:    projectId: 'x-mood-platform',
+287:    storageBucket: 'x-mood-platform.appspot.com',
 288-  );
 289-
 290:  static const FirebaseOptions windows = FirebaseOptions(
 291:    apiKey: '[REDACTED_API_KEY]',
 292-    appId: '1:1234567890:windows:abcdef123456',
 293-    messagingSenderId: '1234567890',
-294:    projectId: 'mawda-platform',
-295:    storageBucket: 'mawda-platform.appspot.com',
+294:    projectId: 'x-mood-platform',
+295:    storageBucket: 'x-mood-platform.appspot.com',
 296-  );
 297-}
 298-EOF
@@ -296,41 +296,41 @@ SOURCE: /root/.bash_history
 335:    apiKey: '[REDACTED_API_KEY]',
 336-    appId: '1:1234567890:web:abcdef123456',
 337-    messagingSenderId: '1234567890',
-338:    projectId: 'mawda-platform',
-339:    authDomain: 'mawda-platform.firebaseapp.com',
-340:    storageBucket: 'mawda-platform.appspot.com',
+338:    projectId: 'x-mood-platform',
+339:    authDomain: 'x-mood-platform.firebaseapp.com',
+340:    storageBucket: 'x-mood-platform.appspot.com',
 341-  );
 342-
 343:  static const FirebaseOptions android = FirebaseOptions(
 344:    apiKey: '[REDACTED_API_KEY]',
 345-    appId: '1:1234567890:android:abcdef123456',
 346-    messagingSenderId: '1234567890',
-347:    projectId: 'mawda-platform',
-348:    storageBucket: 'mawda-platform.appspot.com',
+347:    projectId: 'x-mood-platform',
+348:    storageBucket: 'x-mood-platform.appspot.com',
 349-  );
 350-
 351:  static const FirebaseOptions ios = FirebaseOptions(
 352:    apiKey: '[REDACTED_API_KEY]',
 353-    appId: '1:1234567890:ios:abcdef123456',
 354-    messagingSenderId: '1234567890',
-355:    projectId: 'mawda-platform',
-356:    storageBucket: 'mawda-platform.appspot.com',
+355:    projectId: 'x-mood-platform',
+356:    storageBucket: 'x-mood-platform.appspot.com',
 357-  );
 358-
 359:  static const FirebaseOptions macos = FirebaseOptions(
 360:    apiKey: '[REDACTED_API_KEY]',
 361-    appId: '1:1234567890:macos:abcdef123456',
 362-    messagingSenderId: '1234567890',
-363:    projectId: 'mawda-platform',
-364:    storageBucket: 'mawda-platform.appspot.com',
+363:    projectId: 'x-mood-platform',
+364:    storageBucket: 'x-mood-platform.appspot.com',
 365-  );
 366-
 367:  static const FirebaseOptions windows = FirebaseOptions(
 368:    apiKey: '[REDACTED_API_KEY]',
 369-    appId: '1:1234567890:windows:abcdef123456',
 370-    messagingSenderId: '1234567890',
-371:    projectId: 'mawda-platform',
-372:    storageBucket: 'mawda-platform.appspot.com',
+371:    projectId: 'x-mood-platform',
+372:    storageBucket: 'x-mood-platform.appspot.com',
 373-  );
 374-}
 375-EOF
@@ -358,13 +358,13 @@ SOURCE: /root/.bash_history
 456-  @override
 457-  Widget build(BuildContext context) {
 458-    return MaterialApp(
-459:      title: 'Mawda Platform',
+459:      title: 'X-MOOD PLATFORM',
 460-      theme: ThemeData(
 461-        primarySwatch: Colors.pink,
 --
 463-      home: const Scaffold(
 464-        body: Center(
-465:          child: Text('Welcome to Mawda Platform'),
+465:          child: Text('Welcome to X-MOOD PLATFORM'),
 466-        ),
 467-      ),
 --
@@ -390,13 +390,13 @@ SOURCE: /root/.bash_history
 490-  @override
 491-  Widget build(BuildContext context) {
 492-    return MaterialApp(
-493:      title: 'Mawda Platform',
+493:      title: 'X-MOOD PLATFORM',
 494-      theme: ThemeData(
 495-        primarySwatch: Colors.pink,
 --
 497-      home: const Scaffold(
 498-        body: Center(
-499:          child: Text('Welcome to Mawda Platform'),
+499:          child: Text('Welcome to X-MOOD PLATFORM'),
 500-        ),
 501-      ),
 --
@@ -458,15 +458,15 @@ SOURCE: /root/.bash_history
 668-gcloud cloud-shell ssh --authorize-session
 669:gcloud config set project mawda-app-2026
 670-gcloud cloud-shell ssh --authorize-session
-671:git clone --branch codex/mawda-full-platform-implementation https://github.com/productionhome2022-hash/mawda-platform.git "$HOME/mawda-platform"
+671:git clone --branch codex/X-MOOD PLATFORM-full-platform-implementation https://github.com/productionhome2022-hash/x-mood-platform.git "$HOME/x-mood-platform"
 672-gcloud cloud-shell ssh --authorize-session
 673-cat > "$HOME/mawdda_bootstrap.sh" <<'MAWDDA_SCRIPT'
 --
 675-set -Eeuo pipefail
 676-
-677:REPO="https://github.com/productionhome2022-hash/mawda-platform.git"
-678:BRANCH="codex/mawda-full-platform-implementation"
-679:DIR="$HOME/mawda-platform"
+677:REPO="https://github.com/productionhome2022-hash/x-mood-platform.git"
+678:BRANCH="codex/X-MOOD PLATFORM-full-platform-implementation"
+679:DIR="$HOME/x-mood-platform"
 680:PROJECT="mawda-app-2026"
 681-
 682-echo "========================================"
@@ -544,9 +544,9 @@ SOURCE: /root/.bash_history
 --
 818-umask 077
 819-
-820:REPO="https://github.com/productionhome2022-hash/mawda-platform.git"
-821:BRANCH="codex/mawda-full-platform-implementation"
-822:DIR="$HOME/mawda-platform"
+820:REPO="https://github.com/productionhome2022-hash/x-mood-platform.git"
+821:BRANCH="codex/X-MOOD PLATFORM-full-platform-implementation"
+822:DIR="$HOME/x-mood-platform"
 823:PROJECT="mawda-app-2026"
 824-
 825-exec > >(tee -a "$HOME/mawdda_cloudshell_job.log") 2>&1
@@ -639,7 +639,7 @@ SOURCE: /root/.bash_history
 --
 989-umask 077
 990-
-991:DIR="$HOME/mawda-platform"
+991:DIR="$HOME/x-mood-platform"
 992-REPORT="$HOME/mawdda_readonly_audit.log"
 993-
 --
@@ -700,7 +700,7 @@ SOURCE: /root/.bash_history
 --
 1104-echo "===== 11. PROJECT IDENTITY REFERENCES ====="
 1105-grep -RniE \
-1106:  'mawda-app-2026|mawda-platform-nonprod-2026|com\.mawdda\.platform\.app' \
+1106:  'mawda-app-2026|mawda-platform-nonprod-2026|com\.X-MOOD PLATFORM\.platform\.app' \
 1107:  .firebaserc firebase.json android ios web lib \
 1108-  --exclude='*.lock' --exclude='*.png' --exclude='*.jpg' \
 1109-  2>/dev/null | head -n 180 || true
@@ -724,11 +724,11 @@ SOURCE: /root/.bash_history
 --
 1152-umask 077
 1153-
-1154:cd "$HOME/mawda-platform"
+1154:cd "$HOME/x-mood-platform"
 1155-R="$HOME/mawdda_env_audit.log"
 1156-exec > >(tee -a "$R") 2>&1
 --
-1158-echo "===== MAWDDA ENVIRONMENT & BUILD AUDIT ====="
+1158-echo "===== X-MOOD PLATFORM ENVIRONMENT & BUILD AUDIT ====="
 1159-date -Is
 1160:echo "COMMIT=$(git rev-parse HEAD)"
 1161:echo "BRANCH=$(git branch --show-current)"
@@ -749,7 +749,7 @@ SOURCE: /root/.bash_history
 1176:echo "===== 3. FIREBASE PROJECT IDS ONLY ====="
 1177-python3 - <<'PY'
 1178-import json, pathlib, re
-1179:root = pathlib.Path.home() / "mawda-platform"
+1179:root = pathlib.Path.home() / "x-mood-platform"
 1180-for name in ["android/app/google-services.json"]:
 1181-    p = root / name
 --
@@ -775,7 +775,7 @@ SOURCE: /root/.bash_history
 1221:echo "===== 7. FLUTTER CI WORKFLOWS ====="
 1222:for f in .github/workflows/flutter-ci.yml \
 1223- .github/workflows/validate.yml \
-1224- .github/workflows/mawdda-test-center.yml \
+1224- .github/workflows/X-MOOD PLATFORM-test-center.yml \
 --
 1232-echo "===== 8. FUNCTIONS NODE REQUIREMENTS ====="
 1233-node -e '
@@ -804,7 +804,7 @@ SOURCE: /root/.bash_history
 --
 1284-set -u
 1285-REMOTE='
-1286:cd "$HOME/mawda-platform" || exit 1
+1286:cd "$HOME/x-mood-platform" || exit 1
 1287-
 1288-echo "===== PUBSPEC SDK CONSTRAINTS ====="
 --
@@ -849,7 +849,7 @@ SOURCE: /root/.bash_history
 --
 1342-exec > >(tee "$OUT") 2>&1
 1343-
-1344:echo "===== MAWDDA TERMUX LAUNCH CHECK ====="
+1344:echo "===== X-MOOD PLATFORM TERMUX LAUNCH CHECK ====="
 1345-date
 1346-echo
 1347-
@@ -879,7 +879,7 @@ SOURCE: /root/.bash_history
 1376-
 1377-echo
 1378-echo "===== GITHUB BRANCH ====="
-1379:gh api repos/productionhome2022-hash/mawda-platform/branches/codex/mawda-full-platform-implementation \
+1379:gh api repos/productionhome2022-hash/x-mood-platform/branches/codex/X-MOOD PLATFORM-full-platform-implementation \
 1380-  --jq '.name + " | " + .commit.sha' 2>&1
 1381-
 --
@@ -889,7 +889,7 @@ SOURCE: /root/.bash_history
 1397:gh auth login --hostname github.com --git-protocol https --web
 1398:proot-distro login ubuntu -- bash -lc '
 1399-set -e
-1400:cd /root/mawda-platform || exit 1
+1400:cd /root/x-mood-platform || exit 1
 1401-echo "===== GITHUB AUTHENTICATION ====="
 1402:gh auth status
 1403-echo
@@ -897,7 +897,7 @@ SOURCE: /root/.bash_history
 1405:gh auth setup-git
 1406-echo
 1407-echo "===== VERIFY DEVELOPMENT BRANCH ACCESS ====="
-1408:git ls-remote origin refs/heads/codex/mawda-full-platform-implementation
+1408:git ls-remote origin refs/heads/codex/X-MOOD PLATFORM-full-platform-implementation
 1409-echo
 1410-echo "===== LOCAL REPOSITORY ====="
 1411:git branch --show-current
@@ -905,12 +905,12 @@ SOURCE: /root/.bash_history
 1413-echo "===== VERIFICATION COMPLETE ====="
 1414-'
 1415-set -e
-1416:cd /root/mawda-platform
+1416:cd /root/x-mood-platform
 1417-echo "===== GITHUB AUTHENTICATION ====="
 1418:gh auth status
 1419:gh auth login --hostname github.com --git-protocol https --web
 1420-set -e
-1421:cd /root/mawda-platform
+1421:cd /root/x-mood-platform
 1422-echo "===== GITHUB AUTH ====="
 1423:gh auth status
 1424-echo
@@ -918,17 +918,17 @@ SOURCE: /root/.bash_history
 1426:gh auth setup-git
 1427-echo
 1428-echo "===== VERIFY REMOTE BRANCH ====="
-1429:git ls-remote origin refs/heads/codex/mawda-full-platform-implementation
+1429:git ls-remote origin refs/heads/codex/X-MOOD PLATFORM-full-platform-implementation
 1430-echo
 1431-echo "===== LOCAL REPOSITORY ====="
 1432:git branch --show-current
 1433:git rev-parse HEAD
 1434-echo "===== VERIFICATION COMPLETE ====="
 1435-set -Eeuo pipefail
-1436:SRC="/root/mawda-platform"
-1437:BRANCH="codex/mawda-full-platform-implementation"
+1436:SRC="/root/x-mood-platform"
+1437:BRANCH="codex/X-MOOD PLATFORM-full-platform-implementation"
 1438-STAMP="$(date -u +%Y%m%dT%H%M%SZ)"
-1439:WT="/tmp/mawda-ubuntu-historical-$STAMP"
+1439:WT="/tmp/X-MOOD PLATFORM-ubuntu-historical-$STAMP"
 1440:REL="docs/audit/ubuntu/runs/ubuntu-historical-nov16-18-$STAMP"
 1441-echo "===== 1. SOURCE VALIDATION ====="
 1442-cd "$SRC"
@@ -954,15 +954,15 @@ SOURCE: /root/.bash_history
 1462-
 1463-set +e
 1464-export CI=1
-1465:export GCLOUD_PROJECT=demo-mawda-audit
-1466:export GOOGLE_CLOUD_PROJECT=demo-mawda-audit
-1467:export FIREBASE_PROJECT=demo-mawda-audit
+1465:export GCLOUD_PROJECT=demo-X-MOOD PLATFORM-audit
+1466:export GOOGLE_CLOUD_PROJECT=demo-X-MOOD PLATFORM-audit
+1467:export FIREBASE_PROJECT=demo-X-MOOD PLATFORM-audit
 1468-
-1469:REPO="/root/mawda-platform"
-1470:BRANCH="codex/mawda-full-platform-implementation"
+1469:REPO="/root/x-mood-platform"
+1470:BRANCH="codex/X-MOOD PLATFORM-full-platform-implementation"
 1471-BASE="c759083e04ffd98616691c2e736207095aaf2dbc"
 1472-STAMP="$(date -u +%Y%m%dT%H%M%SZ)"
-1473:ROOT="/tmp/mawda-nov17-ubuntu-replay-$STAMP"
+1473:ROOT="/tmp/X-MOOD PLATFORM-nov17-ubuntu-replay-$STAMP"
 1474-WT="$ROOT/test-worktree"
 1475-PUB="$ROOT/report-worktree"
 --
@@ -1031,7 +1031,7 @@ SOURCE: /root/.bash_history
 1600-  echo "- Development branch: \`$BRANCH\`"
 1601-  echo "- Actual replay time UTC: $(date -u)"
 1602:  echo "- Environment: Ubuntu"
-1603:  echo "- Repository: productionhome2022-hash/mawda-platform"
+1603:  echo "- Repository: productionhome2022-hash/x-mood-platform"
 1604-  echo "- This is a new replay of the historical test suite, NOT proof that tests ran on November 17."
 1605:  echo "- No production deployment or Firebase production operation is authorized or performed."
 1606-  echo
@@ -1137,8 +1137,8 @@ SOURCE: /root/.bash_history
 1727:    docker info > "$LOGS/docker-info.log" 2>&1
 1728:    DOCKER_RC=$?
 1729:    if [ "$DOCKER_RC" -eq 0 ]; then
-1730:      run scanner_docker_build docker build --tag mawda-clamav-scanner:ci .
-1731:      run scanner_docker_npm_tests docker run --rm --entrypoint npm mawda-clamav-scanner:ci test
+1730:      run scanner_docker_build docker build --tag X-MOOD PLATFORM-clamav-scanner:ci .
+1731:      run scanner_docker_npm_tests docker run --rm --entrypoint npm X-MOOD PLATFORM-clamav-scanner:ci test
 1732-    else
 1733:      skip "Docker daemon unavailable in this Ubuntu environment" scanner_docker_tests
 1734-    fi
@@ -1222,7 +1222,7 @@ SOURCE: /root/.bash_history
 --
 1844-  echo "REPORT DIRECTORY: $DEST"
 1845-  echo "REPORT URL:"
-1846:  echo "https://github.com/productionhome2022-hash/mawda-platform/tree/$BRANCH/$DEST"
+1846:  echo "https://github.com/productionhome2022-hash/x-mood-platform/tree/$BRANCH/$DEST"
 1847:  echo "PUSH_STATUS=SUCCESS"
 1848-else
 1849-  echo "===== REPORT PUBLICATION FAILED ====="
@@ -1240,14 +1240,14 @@ SOURCE: /root/.bash_history
 1861-#!/usr/bin/env bash
 1862-set -Eeuo pipefail
 1863-
-1864:REPO="productionhome2022-hash/mawda-platform"
-1865:BRANCH="codex/mawda-full-platform-implementation"
-1866:ROOT="/root/mawda-platform"
+1864:REPO="productionhome2022-hash/x-mood-platform"
+1865:BRANCH="codex/X-MOOD PLATFORM-full-platform-implementation"
+1866:ROOT="/root/x-mood-platform"
 1867-START="2026-11-16T21:00:00Z"
 1868-END="2026-11-18T21:00:00Z"
 1869-STAMP="$(date -u +%Y%m%dT%H%M%SZ)"
 1870-AUDIT="docs/audit/historical-events-nov17-18-2026-${STAMP}"
-1871:BASE="/tmp/mawda-historical-audit-${STAMP}"
+1871:BASE="/tmp/X-MOOD PLATFORM-historical-audit-${STAMP}"
 1872-WT="${BASE}/worktree"
 1873-DATA="${BASE}/evidence"
 --
@@ -1439,7 +1439,7 @@ SOURCE: /root/.bash_history
 2171-
 2172-echo "===== 20. PUBLISH REPORT TO DEVELOPMENT BRANCH ====="
 2173:git -C "$WT" add "$AUDIT"
-2174:git -C "$WT" -c user.name="Mawdda Historical Audit" \
+2174:git -C "$WT" -c user.name="X-MOOD PLATFORM Historical Audit" \
 2175-  -c user.email="productionhome2022@gmail.com" \
 2176-  commit -m "docs(audit): recover historical evidence for Nov 17-18 2026" ||
 2177-  fail "Report commit failed"
@@ -1467,14 +1467,14 @@ SOURCE: /root/.bash_history
 2201-#!/usr/bin/env bash
 2202-set -Eeuo pipefail
 2203-
-2204:REPO="productionhome2022-hash/mawda-platform"
-2205:BRANCH="codex/mawda-full-platform-implementation"
-2206:ROOT="/root/mawda-platform"
+2204:REPO="productionhome2022-hash/x-mood-platform"
+2205:BRANCH="codex/X-MOOD PLATFORM-full-platform-implementation"
+2206:ROOT="/root/x-mood-platform"
 2207-START="2026-11-16T21:00:00Z"
 2208-END="2026-11-18T21:00:00Z"
 2209-STAMP="$(date -u +%Y%m%dT%H%M%SZ)"
 2210-AUDIT="docs/audit/historical-events-nov17-18-2026-${STAMP}"
-2211:BASE="/tmp/mawda-historical-audit-${STAMP}"
+2211:BASE="/tmp/X-MOOD PLATFORM-historical-audit-${STAMP}"
 2212-WT="${BASE}/worktree"
 2213-DATA="${BASE}/evidence"
 --
@@ -1666,7 +1666,7 @@ SOURCE: /root/.bash_history
 2511-
 2512-echo "===== 20. PUBLISH REPORT TO DEVELOPMENT BRANCH ====="
 2513:git -C "$WT" add "$AUDIT"
-2514:git -C "$WT" -c user.name="Mawdda Historical Audit" \
+2514:git -C "$WT" -c user.name="X-MOOD PLATFORM Historical Audit" \
 2515-  -c user.email="productionhome2022@gmail.com" \
 2516-  commit -m "docs(audit): recover historical evidence for Nov 17-18 2026" ||
 2517-  fail "Report commit failed"

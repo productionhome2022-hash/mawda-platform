@@ -1,7 +1,7 @@
 # تقرير التدقيق الزمني والمصالحة الوثائقية — 21 نوفمبر 2026
 
-**المستودع:** `productionhome2022-hash/mawda-platform`  
-**الفرع المفحوص:** `codex/mawda-full-platform-implementation`  
+**المستودع:** `productionhome2022-hash/x-mood-platform`  
+**الفرع المفحوص:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
 **HEAD عند بدء الفحص:** `81a0ade1086fddbcb11490d5348b6eadb428587d` (2026-11-21 09:56:13 UTC)  
 **نطاق هذه الجولة:** قراءة ساكنة للوثائق المركزية، جرد الشجرة، سجل commits، تعريفات workflows، package scripts، وسجلات GitHub Actions.  
 **القيود:** لم تُشغّل محاكاة 5,000 شخصية، ولم يُشغّل المختبر المستقل، ولم تُلمس `main` أو موارد الإنتاج/Firebase.
@@ -61,7 +61,7 @@
 - `functions/scripts/generate-persona-load-fixtures.cjs`
 - `functions/test/integration/persona-load.integration.test.js`
 
-أُبقيت اختبارات الشخصيات الصغيرة الحتمية منفصلة؛ `test:seeded-persona-interaction` لا يستخدم مولد 5,000 ولا اختبار الحمل. لم تُشغّل المحاكاة للتحقق من الإصلاح. كذلك أُزيل الفرع الموازي `codex/mawdda-phase1-unified-2026-11-19` من مشغلات Workflow `validate.yml` ليتوافق مع GOV-DEV-001. يلزم إعادة فحص ساكن بعد هذه التعديلات.
+أُبقيت اختبارات الشخصيات الصغيرة الحتمية منفصلة؛ `test:seeded-persona-interaction` لا يستخدم مولد 5,000 ولا اختبار الحمل. لم تُشغّل المحاكاة للتحقق من الإصلاح. كذلك أُزيل الفرع الموازي `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19` من مشغلات Workflow `validate.yml` ليتوافق مع GOV-DEV-001. يلزم إعادة فحص ساكن بعد هذه التعديلات.
 
 ## 6. مطابقة GitHub Actions مع الوثائق
 
@@ -69,11 +69,11 @@
 
 | Run | SHA | الوظائف/النتيجة | الدليل |
 |---|---|---|---|
-| `44891916020` Mawdda Test Center | `81a0ade...` | Backend emulator job نجح؛ Flutter job فشل في Analyze بسبب 4 ملاحظات deprecated `value` في `owner_featured_ads_screen.dart` الأسطر 294 و435 و444 و452 | [Run](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44891916020) |
-| `44891907832` Mawdda Test Center | `29a98c6...` | Flutter Analyze فشل بالملاحظات الأربع نفسها؛ Backend نجح | [Run](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44891907832) |
-| `44887091747` Mawdda Test Center | `6cbd176...` | Backend نجح؛ Flutter Analyze فشل بأربع deprecated notices وبخطأ `requireAnySafeDerivative` غير المعروف في `member_media_upload_service.dart:607` | [Run](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44887091747) |
-| `44887212228` Validate Mawda | `5f2da18...` | Functions compile/unit وserver integration نجحا؛ Flutter فشل؛ emulator integration وscanner تخطيا بسبب dependency chain | [Run](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44887212228) |
-| `44887212207` Biometric cross-platform smoke | `5f2da18...` | Android Debug وiOS no-codesign نجحا؛ Web/PWA فشل بسبب الملاحظات الأربع نفسها | [Run](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44887212207) |
+| `44891916020` X-MOOD PLATFORM Test Center | `81a0ade...` | Backend emulator job نجح؛ Flutter job فشل في Analyze بسبب 4 ملاحظات deprecated `value` في `owner_featured_ads_screen.dart` الأسطر 294 و435 و444 و452 | [Run](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44891916020) |
+| `44891907832` X-MOOD PLATFORM Test Center | `29a98c6...` | Flutter Analyze فشل بالملاحظات الأربع نفسها؛ Backend نجح | [Run](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44891907832) |
+| `44887091747` X-MOOD PLATFORM Test Center | `6cbd176...` | Backend نجح؛ Flutter Analyze فشل بأربع deprecated notices وبخطأ `requireAnySafeDerivative` غير المعروف في `member_media_upload_service.dart:607` | [Run](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44887091747) |
+| `44887212228` Validate X-MOOD PLATFORM | `5f2da18...` | Functions compile/unit وserver integration نجحا؛ Flutter فشل؛ emulator integration وscanner تخطيا بسبب dependency chain | [Run](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44887212228) |
+| `44887212207` Biometric cross-platform smoke | `5f2da18...` | Android Debug وiOS no-codesign نجحا؛ Web/PWA فشل بسبب الملاحظات الأربع نفسها | [Run](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44887212207) |
 
 في آخر 100 تشغيل مسترجع عند الفحص: 7 حالات فشل Test Center و76 إلغاء Test Center و10 حالات فشل Validate، إضافة إلى فشل/إلغاء تشغيلات أخرى. هذه عينة أحدث 100 وليست إحصاءً كاملاً لتاريخ Actions. الإلغاءات لا تُسجل كنجاح أو فشل اختبار.
 
@@ -115,10 +115,10 @@
 
 ### 10.1 نتيجة التشغيل الوسيط وفشل workflow الاقتصاد
 
-- تشغيل `Mawdda economy regression #44893319009` على SHA `ac27e70bf8179b5befa5292428bb5ccce8c4dfa5` فشل في job التكامل الاقتصادي بعد نجاح تجميع Functions والاختبارات الوحدوية. السبب المباشر المثبت في السجل: `npm error Missing script: test:featured-ad-reward-policy-integration`.
+- تشغيل `X-MOOD PLATFORM economy regression #44893319009` على SHA `ac27e70bf8179b5befa5292428bb5ccce8c4dfa5` فشل في job التكامل الاقتصادي بعد نجاح تجميع Functions والاختبارات الوحدوية. السبب المباشر المثبت في السجل: `npm error Missing script: test:featured-ad-reward-policy-integration`.
 - أصلحنا تعريف `economy-regression.yml` على فرع التطوير باستخدام الأوامر المتاحة فعلاً في `functions/package.json`: `test:featured-ad-finance-integration` و`test:store-gifting-integration`. Commit الإصلاح: `2aa572e38924264792bcce1fd9a7936493fed1fa`.
-- التشغيل الجديد `Mawdda economy regression #44893384432` بدأ على SHA الإصلاح، وكان job التكامل لا يزال `in_progress` وقت آخر قراءة؛ لا يُسجل نجاحاً حتى يكتمل.
-- تشغيلات `Mawdda Test Center #44893422770` و`Economic phase verification #44893422772` كانت pending على SHA توثيق لاحق، و`Validate Mawda #44893384390` كان pending على SHA الإصلاح. لم تتوفر نتائج نهائية لهذه التشغيلات عند إعداد هذا التحديث.
+- التشغيل الجديد `X-MOOD PLATFORM economy regression #44893384432` بدأ على SHA الإصلاح، وكان job التكامل لا يزال `in_progress` وقت آخر قراءة؛ لا يُسجل نجاحاً حتى يكتمل.
+- تشغيلات `X-MOOD PLATFORM Test Center #44893422770` و`Economic phase verification #44893422772` كانت pending على SHA توثيق لاحق، و`Validate X-MOOD PLATFORM #44893384390` كان pending على SHA الإصلاح. لم تتوفر نتائج نهائية لهذه التشغيلات عند إعداد هذا التحديث.
 
 **الحالة الحالية للأدلة:** تم إصلاح التعريفات والنداءات غير الصحيحة، لكن CI على أحدث SHA لم يكتمل بعد؛ لذا تبقى بوابة الاختبارات مفتوحة.
 
@@ -167,7 +167,7 @@
 ## 12. تحديث بعد إكمال إصلاح Flutter وامتداد التسلسل الزمني
 
 - امتد ملحق التسلسل الزمني ليضيف **16 commit** جديدة بعد لقطة `2aa572e38924264792bcce1fd9a7936493fed1fa`، حتى commit `19b68a17a49db2f5ca87a0caf05e7e9af6c74d5f`. وبذلك أصبح مجموع الإضافات المسجلة بعد لقطة `81a0ade` في الملحق 43 commit حتى ذلك الرأس. commit إنشاء هذا التحديث الزمني هو `46508bd905a8b790470b6edcae072b81fcc41894`، وهو لاحق لآخر صف في الملحق.
-- **Validate Mawda #44894069999** على SHA إصلاح الكود `2009bb02e035b932a58de006b2fa9117657f2174`: اكتملت بنجاح وظائف Cloud Functions compile/unit tests، وserver evidence/authorization/biometric reward integration، وFlutter analysis/tests/web build. بقي job منفصل `Comprehensive backend emulator integration — final SHA` قيد التنفيذ عند آخر قراءة.
+- **Validate X-MOOD PLATFORM #44894069999** على SHA إصلاح الكود `2009bb02e035b932a58de006b2fa9117657f2174`: اكتملت بنجاح وظائف Cloud Functions compile/unit tests، وserver evidence/authorization/biometric reward integration، وFlutter analysis/tests/web build. بقي job منفصل `Comprehensive backend emulator integration — final SHA` قيد التنفيذ عند آخر قراءة.
 - **Economic phase verification #44894265987** اكتمل بنجاح على SHA `ab4c0a459f10539dcd4e7568ac5b3ac783c822f4`.
 - تشغيل Test Center #44894350583 على SHA `19b68a17a49db2f5ca87a0caf05e7e9af6c74d5f` أُلغي عند وصول تحديث لاحق؛ لم يظهر تشغيل Test Center على HEAD `46508bd905a8b790470b6edcae072b81fcc41894` في آخر قراءة.
 - تشغيل Economic phase verification #44894396814 على HEAD `46508bd905a8b790470b6edcae072b81fcc41894` كان pending عند آخر قراءة.
@@ -222,7 +222,7 @@
 - أصبحت حالات المصالحة: **19 RECONCILED**، و**5 IN_REVIEW**، و**1,109** لم تكتمل مراجعتها الفردية.
 - **Validate #44894069999** على SHA `2009bb02e035b932a58de006b2fa9117657f2174` اكتمل الآن بنجاح في جميع الوظائف الخمس: Functions compile/unit tests، server evidence/authorization/biometric reward integration، Flutter analyze/tests/web build، comprehensive backend emulator integration، وClamAV scanner gateway tests/image build. هذا نجاح كامل لذلك SHA تحديداً، وليس إثبات قبول HEAD الأحدث.
 - **Economic phase verification #44894265987** نجح على SHA `ab4c0a459f10539dcd4e7568ac5b3ac783c822f4`.
-- **Mawdda Test Center #44894857440** على SHA `bbc677d025078448ecb68fc67c04adbedef83d4e` كان لا يزال `in_progress` في وظيفتي backend/emulator وFlutter عند آخر قراءة. تشغيل Economic phase verification على ذلك SHA أُلغي.
+- **X-MOOD PLATFORM Test Center #44894857440** على SHA `bbc677d025078448ecb68fc67c04adbedef83d4e` كان لا يزال `in_progress` في وظيفتي backend/emulator وFlutter عند آخر قراءة. تشغيل Economic phase verification على ذلك SHA أُلغي.
 - تشغيلات جديدة على SHA `d1a1bfa488ad5677bbe3aa69fe49f43b4b880304` كانت pending عند آخر قراءة؛ لا توجد نتيجة نهائية على HEAD الأحدث بعد تحديث سجل القرارات والمصالحة.
 - لم تُشغّل محاكاة 5,000 شخصية، ولم يُشغّل أو يُعدّل المختبر المستقل.
 

@@ -1,7 +1,7 @@
 # Semantic review batch 008 — group-call policy and BetaCoins terminology candidates 97–108
 Date: 2026-11-25
-Repository: productionhome2022-hash/mawda-platform
-Target branch: codex/mawda-full-platform-implementation
+Repository: productionhome2022-hash/x-mood-platform
+Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
 Target HEAD at report creation: 1c92bf46464e420e079269151aa20ff4ce9398ce
 Candidate CSV blob: 296134e6de35b04304413a090469e79c3fb13388
 Scope: unique UNMATCHED candidates 97–108, continuing sequentially.

@@ -1,4 +1,4 @@
-BRANCH: codex/mawdda-retention-approval-ci-repair-2026-11-19
+BRANCH: codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19
 SHA: 179ba95fa582082c7ed32c3f3016b899b414b0ca
 TARGET: 51106aa973aefafc20b9bd30080e09f3fb1738d0
 
@@ -46,7 +46,7 @@ a8c0656b648bfbec3877c86f25838729904bf074 docs: record confirmed retention policy
 - 179ba95fa582082c7ed32c3f3016b899b414b0ca test: cover store catalog version overflow boundary
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
@@ -58,7 +58,7 @@ M	functions/test/integration/premium-profile.integration.test.js
 M	functions/test/integration/wallet-store.integration.test.js
 
 === NUMSTAT ===
-1	0	.github/workflows/mawdda-domain-regression.yml
+1	0	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 1	0	.github/workflows/validate.yml
 1	1	docs/IMPLEMENTATION_TRACEABILITY.md
 10	0	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md

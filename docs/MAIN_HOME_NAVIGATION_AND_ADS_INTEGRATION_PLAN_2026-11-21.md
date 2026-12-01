@@ -1,8 +1,8 @@
 # Main Home Navigation & Advertising Integration Plan — 2026-11-21
 
-**Target repository:** productionhome2022-hash/mawda-platform  
-**Target branch:** codex/mawda-full-platform-implementation  
-**Authority:** latest explicit owner instruction in Mawdda Platform 2026 — HQ  
+**Target repository:** productionhome2022-hash/x-mood-platform  
+**Target branch:** codex/X-MOOD PLATFORM-full-platform-implementation  
+**Authority:** latest explicit owner instruction in X-MOOD PLATFORM 2026 — HQ  
 **Status:** Approved navigation requirements; implementation audit in progress. This document does not claim the features below are complete.
 
 ## 1. Owner-approved main-screen order

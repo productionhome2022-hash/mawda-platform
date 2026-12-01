@@ -11,7 +11,7 @@ let env;
 
 test.before(async () => {
   env = await initializeTestEnvironment({
-    projectId: "demo-mawda-rules",
+    projectId: "demo-X-MOOD PLATFORM-rules",
     storage: {
       rules: readFileSync(resolve(__dirname, "../../../storage.rules"), "utf8"),
     },

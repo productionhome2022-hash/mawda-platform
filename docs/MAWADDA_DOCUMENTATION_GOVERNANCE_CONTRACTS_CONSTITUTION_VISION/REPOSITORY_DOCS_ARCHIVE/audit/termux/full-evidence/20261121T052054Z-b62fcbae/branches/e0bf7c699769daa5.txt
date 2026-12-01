@@ -170,7 +170,7 @@ fdc3ae5a3595631573d173f5f731ef37e8160b74 feat: add biometric review decision pol
 + e71f3eb559e7f86edecd97fb366ad9c69b5817c5 docs: establish Production Home Company ownership and brand usage
 
 === FILE STATUS ===
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	README.md
 M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
@@ -207,7 +207,7 @@ M	lib/screens/super_admin_screen.dart
 M	storage.rules
 
 === NUMSTAT ===
-1	0	.github/workflows/mawdda-domain-regression.yml
+1	0	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 1	0	.github/workflows/validate.yml
 2	0	README.md
 32	3	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md

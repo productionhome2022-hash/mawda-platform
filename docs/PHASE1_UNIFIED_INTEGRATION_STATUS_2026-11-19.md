@@ -1,8 +1,8 @@
-# Mawdda Phase 1/14 — Unified integration and acceptance tracker
+# X-MOOD PLATFORM Phase 1/14 — Unified integration and acceptance tracker
 
 **Date:** 2026-11-19  
-**Integration branch:** `codex/mawdda-phase1-unified-2026-11-19`  
-**Source baseline:** `codex/mawda-full-platform-implementation` at `a86fc878a7f5a29d68271bf08bec041a2fb31f80`  
+**Integration branch:** `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19`  
+**Source baseline:** `codex/X-MOOD PLATFORM-full-platform-implementation` at `a86fc878a7f5a29d68271bf08bec041a2fb31f80`  
 **Status:** OPEN — inventory and CI entry-point established; source reconciliation, remediation and exact-head acceptance remain incomplete.  
 **Safety:** `main`, production Firebase, billing and paid infrastructure were not changed.
 
@@ -12,7 +12,7 @@ A new isolated integration branch was created from the exact current development
 
 The two build/test workflows were updated on this integration branch only so pushes to this branch run:
 - `.github/workflows/validate.yml` — Flutter analysis/tests/Web builds, Firebase identity checks, Functions compile/unit tests, emulator suites and scanner validation.
-- `.github/workflows/mawdda-domain-regression.yml` — retention, room reservations/events, owner grants, specialized-role capacity, store gifting, call signaling, reward regression and Flutter widget tests.
+- `.github/workflows/X-MOOD PLATFORM-domain-regression.yml` — retention, room reservations/events, owner grants, specialized-role capacity, store gifting, call signaling, reward regression and Flutter widget tests.
 
 Both workflows remain build/test-only. No production deployment trigger was added. They still use push/workflow_dispatch rather than pull_request; exact-head Actions run evidence must be read after the new branch commit is pushed.
 
@@ -20,14 +20,14 @@ Both workflows remain build/test-only. No production deployment trigger was adde
 
 GitHub branch search returned 51 refs at the time of this audit:
 
-- Archives: `archive/development-pre-unification-2026-11-15`, `archive/main-pre-unification-2026-11-15`, `codex/mawdda-audit-archive`, `codex/mawdda-audit-archive-full`, `codex/mawdda-final-archive-v2`.
-- Main development baseline: `codex/mawda-full-platform-implementation`.
-- Unified/phase candidates: `codex/mawda-unified-constitution-vision-2026-11-19`, `codex/mawdda-unified-final`, `codex/mawdda-unified-final-v2`, `codex/mawdda-unified-final-v3`, `codex/mawdda-unified-release`, `codex/mawdda-unified-test-2026-11-18`, `codex/phase1-integration-batch-01-inventory-2026-11-19`, `codex/mawdda-phase1-unified-2026-11-19`.
-- Economy/ads: `codex/economic-phase1-closeout-2026-11-18`, `codex/economic-phase-completion-2026-11-18`, `codex/economic-phase-controlled-integration-2026-11-19`, `codex/economy-official-port-2026-11-18`, `codex/economy-recovery-2026-11-18`, `codex/mawdda-economy-selective-port-2026-11-19`, `codex/featured-ads-secure-lifecycle-20261118`, `codex/featured-ads-serving-foundation`.
-- Governance/roles/biometrics: `codex/canonical-role-terminology-owner-confirmation-2026-11-19`, `codex/governance-biometric-integration-2026-11-19`, `codex/mawdda-step1-role-reconcile-2026-11-19`, `codex/mawdda-role-capacity-after-retention-2026-11-19`, `codex/mawdda-role-capacity-consolidation-2026-11-19`, `codex/mawdda-role-capacity-final-2026-11-19`, `codex/mawdda-deep-governance-audit-2026-11-19`, `codex/structural-governance-biometric-roles-2026-11-19`.
-- Media/chat/rooms: `codex/mawda-phase2-hardening`, `codex/mawdda-room-audio-duration-enforcement`, `codex/mawdda-room-events`, `codex/mawdda-member-inbox`, `codex/mawdda-member-inbox-rebased`, `codex/mawdda-safety-ui`, `codex/mawdda-mfa-signin`, `codex/mawdda-native-platform-scaffold`.
-- Store/entitlements: `codex/mawdda-store-entitlement-coverage`, `codex/mawdda-store-entitlement-hardening`, `codex/mawdda-store-entitlement-hardening-v2`, `codex/mawdda-store-wallet-entitlement-closure`, `codex/mawdda-premium-effects`, `codex/mawdda-premium-features`.
-- Other active/older candidates: `codex/mawdda-test-account-system`, `codex/mawdda-pr3-port`, `codex/production-readiness-tests`, `main`.
+- Archives: `archive/development-pre-unification-2026-11-15`, `archive/main-pre-unification-2026-11-15`, `codex/X-MOOD PLATFORM-audit-archive`, `codex/X-MOOD PLATFORM-audit-archive-full`, `codex/X-MOOD PLATFORM-final-archive-v2`.
+- Main development baseline: `codex/X-MOOD PLATFORM-full-platform-implementation`.
+- Unified/phase candidates: `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`, `codex/X-MOOD PLATFORM-unified-final`, `codex/X-MOOD PLATFORM-unified-final-v2`, `codex/X-MOOD PLATFORM-unified-final-v3`, `codex/X-MOOD PLATFORM-unified-release`, `codex/X-MOOD PLATFORM-unified-test-2026-11-18`, `codex/phase1-integration-batch-01-inventory-2026-11-19`, `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19`.
+- Economy/ads: `codex/economic-phase1-closeout-2026-11-18`, `codex/economic-phase-completion-2026-11-18`, `codex/economic-phase-controlled-integration-2026-11-19`, `codex/economy-official-port-2026-11-18`, `codex/economy-recovery-2026-11-18`, `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19`, `codex/featured-ads-secure-lifecycle-20261118`, `codex/featured-ads-serving-foundation`.
+- Governance/roles/biometrics: `codex/canonical-role-terminology-owner-confirmation-2026-11-19`, `codex/governance-biometric-integration-2026-11-19`, `codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19`, `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19`, `codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19`, `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19`, `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`, `codex/structural-governance-biometric-roles-2026-11-19`.
+- Media/chat/rooms: `codex/X-MOOD PLATFORM-phase2-hardening`, `codex/X-MOOD PLATFORM-room-audio-duration-enforcement`, `codex/X-MOOD PLATFORM-room-events`, `codex/X-MOOD PLATFORM-member-inbox`, `codex/X-MOOD PLATFORM-member-inbox-rebased`, `codex/X-MOOD PLATFORM-safety-ui`, `codex/X-MOOD PLATFORM-mfa-signin`, `codex/X-MOOD PLATFORM-native-platform-scaffold`.
+- Store/entitlements: `codex/X-MOOD PLATFORM-store-entitlement-coverage`, `codex/X-MOOD PLATFORM-store-entitlement-hardening`, `codex/X-MOOD PLATFORM-store-entitlement-hardening-v2`, `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure`, `codex/X-MOOD PLATFORM-premium-effects`, `codex/X-MOOD PLATFORM-premium-features`.
+- Other active/older candidates: `codex/X-MOOD PLATFORM-test-account-system`, `codex/X-MOOD PLATFORM-pr3-port`, `codex/production-readiness-tests`, `main`.
 
 Some names returned by branch search could not be dereferenced by GitHub file APIs (reported no commit for the ref). These are **unverified refs**, not assumed deleted or merged. Their exact heads and histories must be resolved before any source-port or cleanup.
 
@@ -43,12 +43,12 @@ GitHub compare results use the official development branch as base. Ahead/behind
 | `codex/economy-official-port-2026-11-18` | 20 | 232 | 9 | Manual coin purchase/payment hardening; compare against current code before port |
 | `codex/featured-ads-secure-lifecycle-20261118` | 199 | 233 | 58 | Broad divergent media/ads branch; selective extraction only |
 | `codex/governance-biometric-integration-2026-11-19` | 89 | 229 | 39 | Divergent role/rules/biometric source; security review required |
-| `codex/mawda-phase2-hardening` | 78 | 2260 | 23 | Very stale ancestry; inspect media security delta only |
-| `codex/mawdda-deep-governance-audit-2026-11-19` | 10 | 140 | 1 | Audit document; retain as evidence and reconcile findings |
-| `codex/mawdda-economy-selective-port-2026-11-19` | 10 | 56 | 9 | PR #43 unique store gifting; tests/CI not yet accepted |
-| `codex/mawdda-role-capacity-final-2026-11-19` | 40 | 140 | 16 | PR #42 stacked on PR #35; do not merge independently |
-| `codex/mawdda-room-audio-duration-enforcement` | 5 | 1110 | 12 | Very stale ancestry; extract the 60-second enforcement delta only after exact cross-layer comparison |
-| `codex/mawdda-store-wallet-entitlement-closure` | 4 | 1264 | 3 | Very stale ancestry; inspect only test/UI deltas |
+| `codex/X-MOOD PLATFORM-phase2-hardening` | 78 | 2260 | 23 | Very stale ancestry; inspect media security delta only |
+| `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | 10 | 140 | 1 | Audit document; retain as evidence and reconcile findings |
+| `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` | 10 | 56 | 9 | PR #43 unique store gifting; tests/CI not yet accepted |
+| `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | 40 | 140 | 16 | PR #42 stacked on PR #35; do not merge independently |
+| `codex/X-MOOD PLATFORM-room-audio-duration-enforcement` | 5 | 1110 | 12 | Very stale ancestry; extract the 60-second enforcement delta only after exact cross-layer comparison |
+| `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure` | 4 | 1264 | 3 | Very stale ancestry; inspect only test/UI deltas |
 | `codex/phase1-integration-batch-01-inventory-2026-11-19` | 0 | 51 | 0 | PR #41 is already merged into official development; documentation-only inventory |
 
 ## 4. PR dependency and unique-change decisions
@@ -138,8 +138,8 @@ The owner-confirmed 30-day important-chat text policy is already reflected in th
 ## 9. First exact-head workflow evidence
 
 The unified branch head `b0767d99450147a22aa1db93a994508822c652a1` produced:
-- Mawdda domain regression run **44583891695** — completed successfully. Both jobs passed: Flutter UI analysis/widget tests; retention and room reservation emulator regression. The backend job passed unit tests, retention, room event reservations, owner grants, specialized-role capacity, store gifting, call signaling and timed-ad reward integration tests.
-- Validate Mawda run **44583891823** — remained pending with no jobs returned at the last read. It is not a pass and does not certify Flutter Web build, full Functions/rules suites, or scanner jobs.
+- X-MOOD PLATFORM domain regression run **44583891695** — completed successfully. Both jobs passed: Flutter UI analysis/widget tests; retention and room reservation emulator regression. The backend job passed unit tests, retention, room event reservations, owner grants, specialized-role capacity, store gifting, call signaling and timed-ad reward integration tests.
+- Validate X-MOOD PLATFORM run **44583891823** — remained pending with no jobs returned at the last read. It is not a pass and does not certify Flutter Web build, full Functions/rules suites, or scanner jobs.
 
 The domain regression success applies only to SHA `b0767d99450147a22aa1db93a994508822c652a1`. Any later commit requires new exact-head evidence.
 
@@ -166,42 +166,42 @@ codex/economy-recovery-2026-11-18
 codex/featured-ads-secure-lifecycle-20261118
 codex/featured-ads-serving-foundation
 codex/governance-biometric-integration-2026-11-19
-codex/mawda-full-platform-implementation
-codex/mawda-phase2-hardening
-codex/mawda-unified-constitution-vision-2026-11-19
-codex/mawdda-audit-archive
-codex/mawdda-audit-archive-full
-codex/mawdda-deep-audit-profile-store
-codex/mawdda-deep-governance-audit-2026-11-19
-codex/mawdda-economy-selective-port-2026-11-19
-codex/mawdda-final-archive-v2
-codex/mawdda-member-inbox
-codex/mawdda-member-inbox-rebased
-codex/mawdda-mfa-signin
-codex/mawdda-native-platform-scaffold
-codex/mawdda-phase1-phase2-hardening
-codex/mawdda-phase1-unified-2026-11-19
-codex/mawdda-pr3-port
-codex/mawdda-premium-effects
-codex/mawdda-premium-features
-codex/mawdda-retention-approval-ci-repair-2026-11-19
-codex/mawdda-role-capacity-after-retention-2026-11-19
-codex/mawdda-role-capacity-consolidation-2026-11-19
-codex/mawdda-role-capacity-final-2026-11-19
-codex/mawdda-room-audio-duration-enforcement
-codex/mawdda-room-events
-codex/mawdda-safety-ui
-codex/mawdda-step1-role-reconcile-2026-11-19
-codex/mawdda-store-entitlement-coverage
-codex/mawdda-store-entitlement-hardening
-codex/mawdda-store-entitlement-hardening-v2
-codex/mawdda-store-wallet-entitlement-closure
-codex/mawdda-test-account-system
-codex/mawdda-unified-final
-codex/mawdda-unified-final-v2
-codex/mawdda-unified-final-v3
-codex/mawdda-unified-release
-codex/mawdda-unified-test-2026-11-18
+codex/X-MOOD PLATFORM-full-platform-implementation
+codex/X-MOOD PLATFORM-phase2-hardening
+codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
+codex/X-MOOD PLATFORM-audit-archive
+codex/X-MOOD PLATFORM-audit-archive-full
+codex/X-MOOD PLATFORM-deep-audit-profile-store
+codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19
+codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19
+codex/X-MOOD PLATFORM-final-archive-v2
+codex/X-MOOD PLATFORM-member-inbox
+codex/X-MOOD PLATFORM-member-inbox-rebased
+codex/X-MOOD PLATFORM-mfa-signin
+codex/X-MOOD PLATFORM-native-platform-scaffold
+codex/X-MOOD PLATFORM-phase1-phase2-hardening
+codex/X-MOOD PLATFORM-phase1-unified-2026-11-19
+codex/X-MOOD PLATFORM-pr3-port
+codex/X-MOOD PLATFORM-premium-effects
+codex/X-MOOD PLATFORM-premium-features
+codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19
+codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19
+codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19
+codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19
+codex/X-MOOD PLATFORM-room-audio-duration-enforcement
+codex/X-MOOD PLATFORM-room-events
+codex/X-MOOD PLATFORM-safety-ui
+codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19
+codex/X-MOOD PLATFORM-store-entitlement-coverage
+codex/X-MOOD PLATFORM-store-entitlement-hardening
+codex/X-MOOD PLATFORM-store-entitlement-hardening-v2
+codex/X-MOOD PLATFORM-store-wallet-entitlement-closure
+codex/X-MOOD PLATFORM-test-account-system
+codex/X-MOOD PLATFORM-unified-final
+codex/X-MOOD PLATFORM-unified-final-v2
+codex/X-MOOD PLATFORM-unified-final-v3
+codex/X-MOOD PLATFORM-unified-release
+codex/X-MOOD PLATFORM-unified-test-2026-11-18
 codex/phase1-integration-batch-01-inventory-2026-11-19
 codex/production-readiness-tests
 codex/structural-governance-biometric-roles-2026-11-19
@@ -217,34 +217,34 @@ GitHub returned **38 PRs**: 17 open (all Draft), 21 closed, of which 8 are merge
 | Candidate | Ahead | Behind | Changed paths | Disposition |
 |---|---:|---:|---:|---|
 | `codex/economy-recovery-2026-11-18` | 618 | 236 | 105 | Very broad historical candidate; review file-by-file, never wholesale merge |
-| `codex/mawdda-unified-test-2026-11-18` | 311 | 236 | 77 | Broad historical integration candidate; split into source families before any port |
-| `codex/mawda-unified-constitution-vision-2026-11-19` | 142 | 144 | 64 | Divergent constitution/traceability candidate; reconcile approved decisions, not whole branch |
+| `codex/X-MOOD PLATFORM-unified-test-2026-11-18` | 311 | 236 | 77 | Broad historical integration candidate; split into source families before any port |
+| `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19` | 142 | 144 | 64 | Divergent constitution/traceability candidate; reconcile approved decisions, not whole branch |
 | `codex/featured-ads-serving-foundation` | 139 | 236 | 31 | Historical serving/media candidate; compare against current secure media pipeline |
 | `codex/structural-governance-biometric-roles-2026-11-19` | 79 | 236 | 35 | Divergent governance/biometric candidate; security and proof-model review required |
-| `codex/mawdda-test-account-system` | 37 | 1268 | 11 | Stale test harness; separate repository and current emulator coverage take precedence |
-| `codex/mawdda-role-capacity-after-retention-2026-11-19` | 22 | 144 | 12 | Stacked role/capacity history; current baseline already contains stronger capacity implementation |
-| `codex/mawdda-role-capacity-consolidation-2026-11-19` | 6 | 144 | 6 | Historical role/capacity candidate; no wholesale port |
-| `codex/mawdda-room-events` | 5 | 1316 | 4 | Stale audit-archive delta; unrelated to room events by current changed paths |
-| `codex/mawdda-audit-archive` | 14 | 1352 | 6 | Stale archive implementation; compare with current audit export/archive contract |
-| `codex/mawdda-member-inbox` | 5 | 1271 | 5 | Stale inbox/privacy delta; compare against current direct-message authorization |
-| `codex/mawdda-member-inbox-rebased` | 7 | 1270 | 7 | Rebased inbox delta; compare only missing deletion/media changes |
-| `codex/mawdda-premium-effects` | 5 | 1350 | 4 | Stale presentation branch; no backend entitlement authority |
-| `codex/mawdda-unified-final` | 17 | 1393 | 5 | Stale profile/email delta; verify if current profile flow supersedes |
-| `codex/mawdda-unified-release` | 4 | 1400 | 4 | Stale biometric-cycle delta; keep reward fail-closed pending cryptographic proof |
-| `codex/mawdda-store-entitlement-coverage` | 2 | 1315 | 2 | Stale tests/UI delta; current integration suite is newer |
-| `codex/mawdda-store-entitlement-hardening` | 2 | 1321 | 2 | Stale room/store fixture delta |
-| `codex/mawdda-store-entitlement-hardening-v2` | 1 | 1316 | 1 | Stale test-only delta |
-| `codex/mawdda-phase1-phase2-hardening` | 1 | 1352 | 1 | Closure matrix only; retain as historical reference |
-| `codex/mawdda-final-archive-v2` | 3 | 1305 | 0 | No changed paths in compare; archive/history only |
-| `codex/mawdda-deep-audit-profile-store` | 0 | 1293 | 0 | Ancestor-only/stale; no unique commits ahead |
-| `codex/mawdda-mfa-signin` | 0 | 1279 | 0 | Ancestor-only/stale; no unique commits ahead |
-| `codex/mawdda-native-platform-scaffold` | 0 | 1290 | 0 | Ancestor-only/stale; no unique commits ahead |
-| `codex/mawdda-pr3-port` | 0 | 1373 | 0 | Ancestor-only/stale; no unique commits ahead |
-| `codex/mawdda-premium-features` | 0 | 1349 | 0 | Ancestor-only/stale; no unique commits ahead |
-| `codex/mawdda-safety-ui` | 0 | 1371 | 0 | Ancestor-only/stale; no unique commits ahead |
-| `codex/mawdda-unified-final-v2` | 0 | 1378 | 0 | Ancestor-only/stale; no unique commits ahead |
-| `codex/mawdda-unified-final-v3` | 0 | 1338 | 0 | Ancestor-only/stale; no unique commits ahead |
-| `codex/mawdda-audit-archive-full` | 0 | 1307 | 0 | Ancestor-only/stale; no unique commits ahead |
+| `codex/X-MOOD PLATFORM-test-account-system` | 37 | 1268 | 11 | Stale test harness; separate repository and current emulator coverage take precedence |
+| `codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19` | 22 | 144 | 12 | Stacked role/capacity history; current baseline already contains stronger capacity implementation |
+| `codex/X-MOOD PLATFORM-role-capacity-consolidation-2026-11-19` | 6 | 144 | 6 | Historical role/capacity candidate; no wholesale port |
+| `codex/X-MOOD PLATFORM-room-events` | 5 | 1316 | 4 | Stale audit-archive delta; unrelated to room events by current changed paths |
+| `codex/X-MOOD PLATFORM-audit-archive` | 14 | 1352 | 6 | Stale archive implementation; compare with current audit export/archive contract |
+| `codex/X-MOOD PLATFORM-member-inbox` | 5 | 1271 | 5 | Stale inbox/privacy delta; compare against current direct-message authorization |
+| `codex/X-MOOD PLATFORM-member-inbox-rebased` | 7 | 1270 | 7 | Rebased inbox delta; compare only missing deletion/media changes |
+| `codex/X-MOOD PLATFORM-premium-effects` | 5 | 1350 | 4 | Stale presentation branch; no backend entitlement authority |
+| `codex/X-MOOD PLATFORM-unified-final` | 17 | 1393 | 5 | Stale profile/email delta; verify if current profile flow supersedes |
+| `codex/X-MOOD PLATFORM-unified-release` | 4 | 1400 | 4 | Stale biometric-cycle delta; keep reward fail-closed pending cryptographic proof |
+| `codex/X-MOOD PLATFORM-store-entitlement-coverage` | 2 | 1315 | 2 | Stale tests/UI delta; current integration suite is newer |
+| `codex/X-MOOD PLATFORM-store-entitlement-hardening` | 2 | 1321 | 2 | Stale room/store fixture delta |
+| `codex/X-MOOD PLATFORM-store-entitlement-hardening-v2` | 1 | 1316 | 1 | Stale test-only delta |
+| `codex/X-MOOD PLATFORM-phase1-phase2-hardening` | 1 | 1352 | 1 | Closure matrix only; retain as historical reference |
+| `codex/X-MOOD PLATFORM-final-archive-v2` | 3 | 1305 | 0 | No changed paths in compare; archive/history only |
+| `codex/X-MOOD PLATFORM-deep-audit-profile-store` | 0 | 1293 | 0 | Ancestor-only/stale; no unique commits ahead |
+| `codex/X-MOOD PLATFORM-mfa-signin` | 0 | 1279 | 0 | Ancestor-only/stale; no unique commits ahead |
+| `codex/X-MOOD PLATFORM-native-platform-scaffold` | 0 | 1290 | 0 | Ancestor-only/stale; no unique commits ahead |
+| `codex/X-MOOD PLATFORM-pr3-port` | 0 | 1373 | 0 | Ancestor-only/stale; no unique commits ahead |
+| `codex/X-MOOD PLATFORM-premium-features` | 0 | 1349 | 0 | Ancestor-only/stale; no unique commits ahead |
+| `codex/X-MOOD PLATFORM-safety-ui` | 0 | 1371 | 0 | Ancestor-only/stale; no unique commits ahead |
+| `codex/X-MOOD PLATFORM-unified-final-v2` | 0 | 1378 | 0 | Ancestor-only/stale; no unique commits ahead |
+| `codex/X-MOOD PLATFORM-unified-final-v3` | 0 | 1338 | 0 | Ancestor-only/stale; no unique commits ahead |
+| `codex/X-MOOD PLATFORM-audit-archive-full` | 0 | 1307 | 0 | Ancestor-only/stale; no unique commits ahead |
 | `archive/development-pre-unification-2026-11-15` | 0 | 628 | 0 | Historical archive; retain |
 | `archive/main-pre-unification-2026-11-15` | 0 | 2828 | 0 | Historical archive; retain |
 | `codex/phase1-integration-batch-01-inventory-2026-11-19` | 0 | 51 | 0 | PR #41 already merged into development; docs-only provenance |
@@ -288,7 +288,7 @@ Each stage remains open until its own exact-SHA acceptance gate passes. Stage 1 
 
 The latest integration-branch head at this checkpoint is `79d495303725ca8266c27dbd4bf08a6be2570148`:
 - Domain regression run **44584545444** — success; both Flutter UI/widget and retention/room reservation emulator jobs passed.
-- Validate Mawda run **44584545469** — still pending, with no jobs returned at the last read. It is not a pass.
+- Validate X-MOOD PLATFORM run **44584545469** — still pending, with no jobs returned at the last read. It is not a pass.
 - The earlier domain regression success on `b0767d99450147a22aa1db93a994508822c652a1` is retained as historical evidence only, not as a substitute for the current head.
 
 **Current disposition:** the branch inventory now covers all 51 refs and all 38 PRs; selective comparisons have identified stale/duplicate candidates and high-divergence branches. Stage 1 remains OPEN until the remaining changed-file semantic matrix, permission/media remediation, and full Validate exact-head gate are complete.
@@ -299,11 +299,11 @@ The latest integration-branch head at this checkpoint is `79d495303725ca8266c27d
 ## Execution addendum — 19 November 2026 (latest verified checkpoint)
 
 ### Unified branch and exact-head validation
-- Unified branch: `codex/mawdda-phase1-unified-2026-11-19`.
+- Unified branch: `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19`.
 - Verified head before this documentation addendum: `825e9489b5dcb351998229fc062d71ce0489044b`.
-- Compared with `codex/mawda-full-platform-implementation`: 16 commits ahead, 0 behind; no ancestry divergence.
-- Exact-head Validate Mawda run [44588230937](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44588230937): all three jobs completed successfully. Flutter analysis/tests and both Web release builds passed; Cloud Functions compile/unit plus Firestore/Storage emulator integration and rules tests passed; isolated ClamAV build, media sanitization and EICAR checks passed.
-- Exact-head domain regression run [44588230887](https://github.com/productionhome2022-hash/mawda-platform/actions/runs/44588230887): both jobs completed successfully, including specialized role capacity/concurrency and store-gifting integration.
+- Compared with `codex/X-MOOD PLATFORM-full-platform-implementation`: 16 commits ahead, 0 behind; no ancestry divergence.
+- Exact-head Validate X-MOOD PLATFORM run [44588230937](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44588230937): all three jobs completed successfully. Flutter analysis/tests and both Web release builds passed; Cloud Functions compile/unit plus Firestore/Storage emulator integration and rules tests passed; isolated ClamAV build, media sanitization and EICAR checks passed.
+- Exact-head domain regression run [44588230887](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/44588230887): both jobs completed successfully, including specialized role capacity/concurrency and store-gifting integration.
 - These are CI/emulator/build results only; they are not production deployment, physical-device acceptance, or non-production live-service acceptance.
 
 ### Selective branch reconciliation
@@ -314,11 +314,11 @@ The latest integration-branch head at this checkpoint is `79d495303725ca8266c27d
 ### Confirmed delegated-authorization blocker
 - A full source read of unified `functions/src/index.ts` found no call site for `hasAdvertisingPermission`; the helper is defined in `functions/src/advertising-governance.ts`.
 - Owner-only management callables do not constitute enforcement of delegated specialist permissions at protected operations. The approved permission vocabulary and authoritative resource scopes must be reconciled before enabling any delegated staff access.
-- Tracking issue: [#48 — enforce specialized-role permissions at protected callables](https://github.com/productionhome2022-hash/mawda-platform/issues/48).
+- Tracking issue: [#48 — enforce specialized-role permissions at protected callables](https://github.com/productionhome2022-hash/x-mood-platform/issues/48).
 - Keep the affected specialist paths fail-closed. Do not infer permissions, scopes, or resource ownership from client input or role display labels.
 
 ### 5,000-persona simulation evidence and exact-head gap
-- Lab run [44476167496](https://github.com/productionhome2022-hash/mawdda-5000-simulation-lab/actions/runs/44476167496) completed successfully in Firebase Emulator-only mode. Its report records 5,000 provisioned personas, 5,000/5,000 persona coverage, 5,000/5,000 lifecycle completions, and all 13 lifecycle stages at 5,000. Wallet/message scenario errors were zero.
+- Lab run [44476167496](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/44476167496) completed successfully in Firebase Emulator-only mode. Its report records 5,000 provisioned personas, 5,000/5,000 persona coverage, 5,000/5,000 lifecycle completions, and all 13 lifecycle stages at 5,000. Wallet/message scenario errors were zero.
 - That successful run tested platform SHA `63916ade25d9c6d5db640204637053042415fa06`, not the current unified SHA `825e9489b5dcb351998229fc062d71ce0489044b`; it is strong historical simulation evidence but does not close the exact-head gate.
 - The lab PR #4 workflow default was updated on its isolated branch to pin the unified SHA. Lab commit: `380b35c3eb0d7700d4dc4cbeaa526abeddbde838`.
 - The push did not produce a new simulation run. A manual `workflow_dispatch` with `platform_ref=825e9489b5dcb351998229fc062d71ce0489044b` remains required. Keep lab PR #4 Draft until that exact-head run produces and verifies a 5,000/5,000 report.
@@ -346,22 +346,22 @@ The latest integration-branch head at this checkpoint is `79d495303725ca8266c27d
 
 ### GitHub Actions evidence
 The following previously running executions have now completed. All listed jobs and steps returned `completed / success`:
-- Validate Mawda: run `44597517337` — Flutter analysis/tests, web builds (including production-configured candidate without deployment), Cloud Functions compile/unit tests, Firestore/Storage Emulator integration and rules tests, isolated scanner image tests.
-- Mawdda Domain Regression: run `44597499592` — retention/room reservation Emulator regression and Flutter UI analysis/widget tests.
-- Validate Mawda: run `44597499646` — same validation suite as above.
+- Validate X-MOOD PLATFORM: run `44597517337` — Flutter analysis/tests, web builds (including production-configured candidate without deployment), Cloud Functions compile/unit tests, Firestore/Storage Emulator integration and rules tests, isolated scanner image tests.
+- X-MOOD PLATFORM Domain Regression: run `44597499592` — retention/room reservation Emulator regression and Flutter UI analysis/widget tests.
+- Validate X-MOOD PLATFORM: run `44597499646` — same validation suite as above.
 These are validation results for their recorded commit only; they do not close the source-branch extraction or server authorization gaps. Existing workflows include isolated scanner-image tests; no 5000-person simulation or external production E2E was initiated in this pass.
 
 ### Branch inventory and selective comparison
 A live inventory returned 51 branches. Content-level/commit comparisons were performed for economy, featured advertising/media, governance/biometric, specialized-role, store, room-audio, member-inbox and premium-feature candidates against this unified branch. Important findings:
 - Several source branches are deeply divergent; examples: `economy-recovery` 618 ahead / 251 behind; `economic-phase-completion` 181 ahead / 251 behind; `featured-ads-secure-lifecycle` 199 ahead / 252 behind; `structural-governance-biometric-roles` 79 ahead / 251 behind.
 - Do not merge these branches wholesale. Their file sets overlap, and the same file versions differ.
-- The unified specialized-role integration test is materially broader than the version on `mawdda-role-capacity-final`; the older source test must not replace it.
+- The unified specialized-role integration test is materially broader than the version on `X-MOOD PLATFORM-role-capacity-final`; the older source test must not replace it.
 - `coin-purchase-requests.ts`, `wallet-reconciliation.ts`, and `group-call-economy.ts` match the unified branch on the compared economic-completion source. `economy-pricing.ts` and store-gifting integration coverage differ and require semantic, dependency and test review before any port.
 - Some compared branches are already behind with no unique commits (including safety-ui, mfa-signin and premium-features at this comparison point).
 
 ### Tracked continuation
 Created Issue #52 to track file-by-file selective extraction of the remaining divergent economy, media and governance changes, with explicit acceptance criteria and guardrails:
-https://github.com/productionhome2022-hash/mawda-platform/issues/52
+https://github.com/productionhome2022-hash/x-mood-platform/issues/52
 
 ### Still open / blocking
 - Issue #48: server-side enforcement for specialized advertising roles.
@@ -381,8 +381,8 @@ PR #47 remains Draft. No merge to `main`, deployment, production Firebase mutati
 
 ## Workflow concurrency remediation — 2026-11-19
 
-- Exact-head SHA `baf1f7c9b14fce9967ccf4679fb050cf499b7e6b` completed Validate Mawda push run `44599803416` with all three jobs successful: scanner/security and media sanitization; Cloud Functions compile, unit tests and configured Firestore/Storage Emulator suites; Flutter analysis/tests and both web release candidate builds.
-- The same SHA completed Mawdda Domain Regression run `44599803297` with both jobs successful, including specialized-role capacity/concurrency and store-gifting integration.
+- Exact-head SHA `baf1f7c9b14fce9967ccf4679fb050cf499b7e6b` completed Validate X-MOOD PLATFORM push run `44599803416` with all three jobs successful: scanner/security and media sanitization; Cloud Functions compile, unit tests and configured Firestore/Storage Emulator suites; Flutter analysis/tests and both web release candidate builds.
+- The same SHA completed X-MOOD PLATFORM Domain Regression run `44599803297` with both jobs successful, including specialized-role capacity/concurrency and store-gifting integration.
 - Validate PR run `44599813285` was cancelled while the push validation for the same branch completed. Inspection found the Validate concurrency group used only `github.ref_name`, so push and pull_request events shared a cancellation group.
 - Fixed `.github/workflows/validate.yml` to key concurrency by both `github.event_name` and `github.ref_name`. This prevents push validation from cancelling the PR validation for the same branch; newer runs of the same event/branch may still supersede older ones.
 - Fix commit: `3e81e33bd7b96850e46f5d313f8af9899e6e9a80`. Its new exact-head workflows must be checked independently; prior success on `baf1f7c` does not prove the modified workflow commit passed.
@@ -395,17 +395,17 @@ This addendum supersedes older SHA/run-state references above where they differ.
 ### Current unified branch evidence
 - Unified branch head at this update: `0ba52679710e789a9c1802d87850b52dd83f8c69`.
 - Commit message: `test(media): cover expired retention URL denial`.
-- PR #47 head matches this SHA; PR #47 remains open and Draft, base remains `codex/mawda-full-platform-implementation`, and it is not merged.
-- Validate Mawda Push run `44604718288`: **completed / success** on this exact SHA. All three jobs passed: isolated ClamAV scanner image/sanitization/EICAR; Cloud Functions compile/unit tests and configured Firestore/Storage Emulator suites; Flutter analysis/tests and both web release candidate builds.
-- Validate Mawda Pull Request run `44604732231`: **completed / success** on this exact SHA. All three jobs and all steps passed.
-- Mawdda Domain Regression run `44604718634`: **completed / success** on this exact SHA. Both jobs passed, including retention/room reservation Emulator regression, specialized-role capacity/concurrency, store gifting, call lifecycle, timed-ad rewards and Flutter widget/unit regression.
+- PR #47 head matches this SHA; PR #47 remains open and Draft, base remains `codex/X-MOOD PLATFORM-full-platform-implementation`, and it is not merged.
+- Validate X-MOOD PLATFORM Push run `44604718288`: **completed / success** on this exact SHA. All three jobs passed: isolated ClamAV scanner image/sanitization/EICAR; Cloud Functions compile/unit tests and configured Firestore/Storage Emulator suites; Flutter analysis/tests and both web release candidate builds.
+- Validate X-MOOD PLATFORM Pull Request run `44604732231`: **completed / success** on this exact SHA. All three jobs and all steps passed.
+- X-MOOD PLATFORM Domain Regression run `44604718634`: **completed / success** on this exact SHA. Both jobs passed, including retention/room reservation Emulator regression, specialized-role capacity/concurrency, store gifting, call lifecycle, timed-ad rewards and Flutter widget/unit regression.
 - No run above deployed anything. Production-configured web candidate builds are build artifacts only, not deployment or release acceptance.
 
 ### Additional media regression
 - Added an Emulator integration test in `functions/test/integration/media-callables.integration.test.js` proving that an otherwise linked/approved image whose server-side `retentionExpiresAt` has elapsed cannot receive a new signed delivery URL.
 - The test expects `failed-precondition` from `getChatImageAttachmentUrl`; it changes only its isolated fixture and does not alter live retention settings.
 - Commit: `0ba52679710e789a9c1802d87850b52dd83f8c69`.
-- The new test passed in Validate Mawda runs `44604718288` and `44604732231`, step “Run media callable authorization and audit integration tests”.
+- The new test passed in Validate X-MOOD PLATFORM runs `44604718288` and `44604732231`, step “Run media callable authorization and audit integration tests”.
 
 ### Fresh branch extraction classification
 - Compared the six high-risk candidate branches against this unified branch after the latest commit. All are divergent; none was merged wholesale.
@@ -430,10 +430,10 @@ This addendum supersedes older SHA/run-state references above where they differ.
 This is the current authoritative verification entry and supersedes the earlier placeholder timestamp and older SHA/run references above.
 
 ### Unified branch and PR
-- Branch: `codex/mawdda-phase1-unified-2026-11-19`
+- Branch: `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19`
 - Verified source commit: `6c8b963576fd98055328a68297e873509c9d2cb5`
 - Commit: `test(media): protect legal-hold assets from deletion`
-- PR #47 head matches the verified source commit; PR remains open, Draft, unmerged, and targets `codex/mawda-full-platform-implementation`.
+- PR #47 head matches the verified source commit; PR remains open, Draft, unmerged, and targets `codex/X-MOOD PLATFORM-full-platform-implementation`.
 
 ### New media test
 - File: `functions/test/integration/media-callables.integration.test.js`
@@ -444,9 +444,9 @@ This is the current authoritative verification entry and supersedes the earlier 
 
 ### Exact-SHA workflow evidence
 All runs below used `6c8b963576fd98055328a68297e873509c9d2cb5` and completed successfully:
-- Validate Mawda Push: run `44616457662` — Cloud Functions 37/37, Flutter analysis/tests/web candidate build 16/16, isolated ClamAV tests/image build 11/11.
-- Validate Mawda Pull Request: run `44616469443` — Cloud Functions 37/37, Flutter analysis/tests/web candidate build 16/16, isolated ClamAV tests/image build 11/11.
-- Mawdda Domain Regression: run `44616457580` — retention/room reservation and associated emulator regression 17/17; Flutter widget/unit regression 9/9.
+- Validate X-MOOD PLATFORM Push: run `44616457662` — Cloud Functions 37/37, Flutter analysis/tests/web candidate build 16/16, isolated ClamAV tests/image build 11/11.
+- Validate X-MOOD PLATFORM Pull Request: run `44616469443` — Cloud Functions 37/37, Flutter analysis/tests/web candidate build 16/16, isolated ClamAV tests/image build 11/11.
+- X-MOOD PLATFORM Domain Regression: run `44616457580` — retention/room reservation and associated emulator regression 17/17; Flutter widget/unit regression 9/9.
 - Media legal hold/release, message legal hold/resumed retention, Firestore and Storage Emulator rules, and backup/restore steps completed successfully in Validate Push and PR.
 - These are CI/emulator/build results only. No deployment, signed Android release, iOS device acceptance, production service mutation, or 5,000-persona simulation is implied.
 
@@ -464,11 +464,11 @@ All runs below used `6c8b963576fd98055328a68297e873509c9d2cb5` and completed suc
 
 - Selectively ported the narrow two-file delta from PR #56 to the unified branch; its base was the unified SHA with zero commits behind and two commits ahead.
 - Target SHA: `ae1272799e86f82440d941bb3592b0e449aaa443`.
-- `.github/workflows/validate.yml` now invokes `npm run test:store-gifting-integration` in Validate Mawda.
+- `.github/workflows/validate.yml` now invokes `npm run test:store-gifting-integration` in Validate X-MOOD PLATFORM.
 - `functions/test/integration/store-gifting.integration.test.js` now races two identical gift requests and asserts exactly one non-replay and one idempotent replay. Existing sender debit, recipient-not-charged, ledger and entitlement assertions remain.
 - Exact-SHA Validate Push run `44687811967`: **completed / success** (Cloud Functions 38 steps, Flutter 16 steps, ClamAV 11 steps).
 - Exact-SHA Validate PR run `44687817947`: **completed / success** (Cloud Functions 38 steps, Flutter 16 steps, ClamAV 11 steps).
-- Exact-SHA Mawdda Domain Regression run `44687811950`: **completed / success** (retention/room regression and Flutter regression both passed).
+- Exact-SHA X-MOOD PLATFORM Domain Regression run `44687811950`: **completed / success** (retention/room regression and Flutter regression both passed).
 - No production callable, price, quota, entitlement policy or live service was changed. PR #47 remains Draft/open/unmerged; Step 1/14 remains OPEN.
 
 ## Additional branch content review — 2026-11-20
@@ -480,9 +480,9 @@ All runs below used `6c8b963576fd98055328a68297e873509c9d2cb5` and completed suc
 
 ## Unified integration continuation — 2026-11-20 (authoritative latest checkpoint)
 
-- Unified branch: `codex/mawdda-phase1-unified-2026-11-19`.
+- Unified branch: `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19`.
 - Source SHA: `09a023c64d496499aa35f9184bad55a57ca10b40`.
-- Comparison with official development branch `codex/mawda-full-platform-implementation`: **48 commits ahead, 0 behind**.
+- Comparison with official development branch `codex/X-MOOD PLATFORM-full-platform-implementation`: **48 commits ahead, 0 behind**.
 - Exact-head Validate Push run `44690788490`: **success** — Cloud Functions 39 steps, Flutter/web 16 steps, isolated ClamAV 11 steps.
 - Exact-head Validate PR run `44690796406`: **success** — Cloud Functions 39 steps, Flutter/web 16 steps, isolated ClamAV 11 steps.
 - Exact-head Domain Regression run `44690788551`: **success** — room/retention/economy/call lifecycle emulator regressions and Flutter UI/widget tests passed.
@@ -497,8 +497,8 @@ All runs below used `6c8b963576fd98055328a68297e873509c9d2cb5` and completed suc
 
 ### Source PR evidence and remaining gates
 
-- PR #57 source head `20519494a898b19f08bcaf4f22e4af64acff622b` passed Validate Mawda run `44688818346` before selective port.
-- PR #58 source head `41dc2c2fd679f736d48f912c1e248f8615554649` passed Validate Mawda run `44689323911` before selective port.
+- PR #57 source head `20519494a898b19f08bcaf4f22e4af64acff622b` passed Validate X-MOOD PLATFORM run `44688818346` before selective port.
+- PR #58 source head `41dc2c2fd679f736d48f912c1e248f8615554649` passed Validate X-MOOD PLATFORM run `44689323911` before selective port.
 - Issue #49 remains open for the broader media lifecycle, deletion-race and end-to-end acceptance beyond the tested callbacks.
 - Issue #23 remains P0/open: join request/approval lifecycle, participant call entitlement and financial consent, trusted provider-side media evidence, per-participant metering, atomic settlement, audio capacity policy, full video UI/media delivery, and device/load acceptance.
 - Delegated advertising callable authorization and resource-scope mapping remain open; no guessed permission wiring was introduced.
@@ -547,15 +547,15 @@ No merge to `main`, deployment, production Firebase mutation, paid-resource acti
 - Exact head SHA: `f6cdf552494e222c2cefd3a4d27ca36515fd93cf`.
 - Root cause: direct-call preflight read peer standing, age, block lists and direct-chat participants outside the creation transaction, while the transaction re-read only the caller. Peer state or chat membership could change between those reads and call creation.
 - Change: transaction now re-reads the direct chat and peer user record and validates both members' standing/profile state, exact two-member participant set, age-class compatibility and mutual blocks before call creation. Added focused unit tests for membership mismatch, malformed participant sets, cross-age-class denial and both block directions.
-- Exact-head Validate Mawda run `44699159743`: success; Cloud Functions compile/unit + emulator 39/39, Flutter analysis/tests/web candidate 16/16, isolated ClamAV/security/sanitization 11/11. Call-signaling Emulator integration passed.
+- Exact-head Validate X-MOOD PLATFORM run `44699159743`: success; Cloud Functions compile/unit + emulator 39/39, Flutter analysis/tests/web candidate 16/16, isolated ClamAV/security/sanitization 11/11. Call-signaling Emulator integration passed.
 - PR #59 remains Draft/open/unmerged. This does not establish device acceptance or full group-call request/approval/entitlement/settlement/SFU readiness.
 
 ## Domain regression workflow trigger repair — 2026-11-20
 
 - Commit on unified development branch: `fd71e7dab7d0cf5b48b3a952f93e44f42a654989`.
-- Updated `.github/workflows/mawdda-domain-regression.yml` to run for pull requests targeting the official unified development branch, as well as push; added manual dispatch and separated concurrency groups by event type.
+- Updated `.github/workflows/X-MOOD PLATFORM-domain-regression.yml` to run for pull requests targeting the official unified development branch, as well as push; added manual dispatch and separated concurrency groups by event type.
 - Exact-head Domain Regression run `44699253517` on SHA `fd71e7d...`: success (Flutter 9/9, retention/room emulator job 17/17).
-- Exact-head Validate Mawda run `44699253652` on the same SHA was still in progress at the time of this record; do not count it as passed until its three jobs complete successfully.
+- Exact-head Validate X-MOOD PLATFORM run `44699253652` on the same SHA was still in progress at the time of this record; do not count it as passed until its three jobs complete successfully.
 
 
 ## Integration continuation and workflow audit — 2026-11-20 11:xx UTC+3
@@ -563,7 +563,7 @@ No merge to `main`, deployment, production Firebase mutation, paid-resource acti
 ### Verified repository state
 - Unified integration branch head after selective merges: `6d047458514dd9493c29fa0d046f9ca70bfb63da`.
 - Official `main` remains at `460a79a7dc2e16f4ad146af22aab58e152ad1e8c` (2026-11-15); its only workflow is the legacy Flutter CI. It does not contain the unified Functions/emulator/scanner/domain validation workflows.
-- PR #47 remains Draft/open and targets `codex/mawda-full-platform-implementation`, not `main`. PR #2 remains Draft/open and targets `main`. Neither is merged.
+- PR #47 remains Draft/open and targets `codex/X-MOOD PLATFORM-full-platform-implementation`, not `main`. PR #2 remains Draft/open and targets `main`. Neither is merged.
 - The unified branch is still an integration candidate; no main promotion, production deployment, Firebase mutation, billing activation or branch-protection change was performed.
 
 ### Completed selective integration and PR hygiene
@@ -574,10 +574,10 @@ No merge to `main`, deployment, production Firebase mutation, paid-resource acti
 
 ### Exact-head workflow state
 - New exact-head validation was automatically queued/started for `6d047458...` after the selective merges:
-  - Validate Mawda push run `44701285103`: queued at last check.
-  - Mawdda Domain Regression push run `44701285153`: in progress; Flutter regression job passed, backend retention/room/call/reward job still running.
-  - Validate Mawda PR run `44701291922`: pending at last check.
-  - Mawdda Domain Regression PR run `44701292004`: in progress; Flutter regression job passed, backend job still running.
+  - Validate X-MOOD PLATFORM push run `44701285103`: queued at last check.
+  - X-MOOD PLATFORM Domain Regression push run `44701285153`: in progress; Flutter regression job passed, backend retention/room/call/reward job still running.
+  - Validate X-MOOD PLATFORM PR run `44701291922`: pending at last check.
+  - X-MOOD PLATFORM Domain Regression PR run `44701292004`: in progress; Flutter regression job passed, backend job still running.
 - Do not mark the new exact head accepted until all four runs finish successfully. Older green runs do not replace exact-head evidence.
 
 ### 5,000-persona boundary
@@ -596,15 +596,15 @@ No merge to `main`, deployment, production Firebase mutation, paid-resource acti
 
 ### Exact-head workflow closure
 All four required workflows completed successfully on the same integration candidate SHA `78d0b982723abd76b6ef098ef2c96e79f8e36821`:
-- Validate Mawda — Push: run `44701498032`, success.
-- Validate Mawda — Pull Request: run `44701506387`, success.
-- Mawdda Domain Regression — Push: run `44701498125`, success.
-- Mawdda Domain Regression — Pull Request: run `44701506405`, success.
+- Validate X-MOOD PLATFORM — Push: run `44701498032`, success.
+- Validate X-MOOD PLATFORM — Pull Request: run `44701506387`, success.
+- X-MOOD PLATFORM Domain Regression — Push: run `44701498125`, success.
+- X-MOOD PLATFORM Domain Regression — Pull Request: run `44701506405`, success.
 
 The successful validation jobs include Cloud Functions build/unit tests, the configured Firestore/Storage Emulator integration suites, scanner container tests and EICAR detection, Flutter analysis/widget tests and web release build. This closes the exact-head CI result for this candidate SHA; it does not close every product/security acceptance gate.
 
 ### New parallel review branches / PRs
-- PR #60, branch `codex/phase1-media-hold-delete-race-2026-11-20`, head `d1127aa8c146e8bfc1d4dc3ae7b3c4184bd8c72c`: adds an Emulator-backed race test between the real Owner media legal-hold callable and permanent deletion. Domain Regression passed (run `44708364802`); Validate Mawda was still in progress at checkpoint (run `44708364891`). Draft; not merged.
+- PR #60, branch `codex/phase1-media-hold-delete-race-2026-11-20`, head `d1127aa8c146e8bfc1d4dc3ae7b3c4184bd8c72c`: adds an Emulator-backed race test between the real Owner media legal-hold callable and permanent deletion. Domain Regression passed (run `44708364802`); Validate X-MOOD PLATFORM was still in progress at checkpoint (run `44708364891`). Draft; not merged.
 - PR #61, branch `codex/phase1-specialized-callable-auth-inventory-2026-11-20`, head `315c8d53dc4b7e6df0af1803191df7bf5786adcc`: documents the source-backed specialized-callable authorization inventory and missing authoritative resource/assignment bindings. Validate and Domain Regression were in progress (runs `44708580004`, `44708579922`). Draft; not merged.
 - Issue #50 closed after exact parity tests were confirmed in `functions/test/advertising-permissions.test.js` and included in `npm test`; this is catalogue parity only, not callable delegation.
 
@@ -628,7 +628,7 @@ These are file-level comparisons against the unified candidate, not wholesale br
 ## Store gifting permanent-entitlement closure — 2026-11-20
 
 - PR #67 was reviewed and merged into this integration branch only: merge commit `6380ad5bde33b12cbbd2398c836fb61a7bc68ce0`.
-- Exact PR head `b4546e69543b70a08b4e50c678316ac848c70c06` passed both required workflows: Validate Mawda run `44711482922` and Mawdda Domain Regression run `44711482934`.
+- Exact PR head `b4546e69543b70a08b4e50c678316ac848c70c06` passed both required workflows: Validate X-MOOD PLATFORM run `44711482922` and X-MOOD PLATFORM Domain Regression run `44711482934`.
 - Added Emulator coverage for permanent store-gift entitlement (`durationDays: null`, `expiresAt: null`), immutable catalog version, sender-only debit, recipient balance unchanged, ledger/receipt, idempotent replay, and suspended-recipient rejection without extra debit or gift.
 - Issue #46 is closed as completed after the PR merge and exact-head workflow evidence.
 - The integration branch's post-merge workflow evidence must still be checked on the new merge head; the pre-merge exact-head green results are not substituted for post-merge validation.
@@ -636,7 +636,7 @@ These are file-level comparisons against the unified candidate, not wholesale br
 
 ## Current acceptance boundary after PR #67
 
-- The unified branch head before PR #67 was `bfe1eac2bec7c21d7b01fb53e56aecc7a13ed9bb`; both Validate Mawda run `44711592831` and Mawdda Domain Regression run `44711592639` completed successfully on that exact SHA.
+- The unified branch head before PR #67 was `bfe1eac2bec7c21d7b01fb53e56aecc7a13ed9bb`; both Validate X-MOOD PLATFORM run `44711592831` and X-MOOD PLATFORM Domain Regression run `44711592639` completed successfully on that exact SHA.
 - PR #67 merged to the unified branch at `6380ad5bde33b12cbbd2398c836fb61a7bc68ce0`; this new head requires its own exact-head workflow results before the tracker can mark it validated.
 - Issue #48 remains open: the permission helper is not connected to protected operations, and the owner-approved permission-to-operation/resource-scope matrix is not yet established. Keep delegated access fail-closed.
 - Issue #49 remains open: the prior media hardening is not full lifecycle acceptance; scanner callback replay/generation permutations, complete download authorization, no-original-object exposure and robust deletion/retry evidence remain to be closed.
@@ -647,8 +647,8 @@ These are file-level comparisons against the unified candidate, not wholesale br
 ## Media callback replay and current integration checkpoint — 2026-11-20
 
 - PR #68 adds an Emulator regression that replays the exact same signed malicious scanner verdict (same provider, media ID, object generation and SHA-256) and asserts `idempotentReplay === true`, with exactly one matching verdict audit record and deletion restricted to the pinned quarantine generation.
-- PR #68 exact head `87ff3963868a4431948274695c83dce255aaa350` passed Validate Mawda run `44713189054`: Cloud Functions 39/39, isolated ClamAV scanner 11/11, Flutter/web 16/16; all jobs successful.
-- PR #68 exact head passed Mawdda Domain Regression run `44713188733`: retention/room 17/17 and Flutter UI/widget 9/9; all jobs successful.
+- PR #68 exact head `87ff3963868a4431948274695c83dce255aaa350` passed Validate X-MOOD PLATFORM run `44713189054`: Cloud Functions 39/39, isolated ClamAV scanner 11/11, Flutter/web 16/16; all jobs successful.
+- PR #68 exact head passed X-MOOD PLATFORM Domain Regression run `44713188733`: retention/room 17/17 and Flutter UI/widget 9/9; all jobs successful.
 - PR #68 was merged by squash into this unified integration branch only; merge commit and new branch head: `0d4ee49b66a9b7dde44299d8836db9d3448a2e56`.
 - New post-merge exact-head workflows are running and are not yet accepted: Validate PR `44724688812`, Domain Regression PR `44724688640`, Validate Push `44724679810`, Domain Regression Push `44724679857`. Do not substitute the pre-merge PR-head success for these post-merge runs.
 
@@ -672,7 +672,7 @@ Source review on unified branch head `0d4ee49b66a9b7dde44299d8836db9d3448a2e56`:
 
 ## PR #47 readiness re-evaluation — 2026-11-20
 
-- PR #47 remains Draft/open and targets only `codex/mawda-full-platform-implementation`; its current head is `0d4ee49b66a9b7dde44299d8836db9d3448a2e56`.
+- PR #47 remains Draft/open and targets only `codex/X-MOOD PLATFORM-full-platform-implementation`; its current head is `0d4ee49b66a9b7dde44299d8836db9d3448a2e56`.
 - Compare against official development: **67 commits ahead, 0 behind**.
 - The media callback replay regression is now merged into the candidate, but the post-merge exact-head workflows are still running.
 - PR #47 is **not ready to merge**: P0 delegated callable authorization/resource mapping (#48), full media delivery lifecycle acceptance (#49), direct paid-call economy (#66), group-call lifecycle (#23), remaining branch reconciliation (#52), repository branch governance (#51), current-SHA 5,000-persona simulation, and owner acceptance remain open.
@@ -700,10 +700,10 @@ Source review on unified branch head `0d4ee49b66a9b7dde44299d8836db9d3448a2e56`:
 ## Additional exact-head verification — 2026-11-20 (PR #54)
 
 - CI coverage change: PR #54 adds the existing specialized role-capacity/seat-lifecycle and store-gifting/replay emulator suites to `.github/workflows/validate.yml`.
-- PR: https://github.com/productionhome2022-hash/mawda-platform/pull/54
+- PR: https://github.com/productionhome2022-hash/x-mood-platform/pull/54
 - Branch: `codex/phase1-ci-coverage-role-store-2026-11-20`
 - Exact tested SHA: `d46cd7095915bf98480ef38574356c62d72e6a95`
-- Workflow: Validate Mawda run `44620178339` — completed successfully.
+- Workflow: Validate X-MOOD PLATFORM run `44620178339` — completed successfully.
 - All three jobs passed: Flutter analysis/tests/web release and production-configured candidate builds (no deployment); isolated ClamAV scanner tests/container and EICAR detection; Cloud Functions compile/unit tests and emulator integration suites.
 - Newly wired steps both passed: `test:specialized-role-capacity-integration` and `test:store-gifting-integration`.
 - The Functions job also passed the existing media, retention, deletion, entitlement, wallet/store, featured-ad, room, call-signaling, FCM, biometric, safety/privacy, guest, audit, legal-hold, profile-media and Firestore/Storage rules suites.

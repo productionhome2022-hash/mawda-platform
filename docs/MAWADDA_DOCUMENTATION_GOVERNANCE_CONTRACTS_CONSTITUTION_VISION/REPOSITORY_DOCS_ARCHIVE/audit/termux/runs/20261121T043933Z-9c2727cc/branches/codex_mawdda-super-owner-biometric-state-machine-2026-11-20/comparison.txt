@@ -1,6 +1,6 @@
-Branch: codex/mawdda-super-owner-biometric-state-machine-2026-11-20
+Branch: codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20
 Branch SHA: 40845f2de04106081640b9e83bb8d0fa983fbf49
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -26,7 +26,7 @@ M	functions/test/integration/email-verification-renewal.integration.test.js
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-40845f2d (origin/codex/mawdda-super-owner-biometric-state-machine-2026-11-20) test(verification): assert email renewal leaves biometric state unchanged
+40845f2d (origin/codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20) test(verification): assert email renewal leaves biometric state unchanged
 e14406cf test(biometric): reject malformed fourth-attempt state
 9b05e25e fix(biometric): validate persisted review state invariants
 ffeeeb51 docs(biometric): record retry state machine and remaining implementation gates

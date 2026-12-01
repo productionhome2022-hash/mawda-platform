@@ -1,6 +1,6 @@
-Branch: codex/mawdda-economy-selective-port-2026-11-19
+Branch: codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19
 Branch SHA: 7d93d4c097f2079668b1dc25b0a4fb1fc1afb8d0
-Target: codex/mawda-full-platform-implementation
+Target: codex/X-MOOD PLATFORM-full-platform-implementation
 Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 
 --- Ahead / behind counts (target...source) ---
@@ -10,7 +10,7 @@ Target SHA: e37f0c7d114bdb2b2833fb2588652b60343dd6c7
 946ead61208f5007299802c5293f31c329b7c2d2
 
 --- Changed files relative to common ancestor ---
-M	.github/workflows/mawdda-domain-regression.yml
+M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/STEP1_ECONOMY_PR43_VALIDATION_TRIGGER_2026-11-19.md
 M	functions/package.json
@@ -21,7 +21,7 @@ A	functions/test/store-gifting.test.js
 M	lib/screens/shop_screen.dart
 
 --- Diff statistics ---
- .github/workflows/mawdda-domain-regression.yml     |   3 +
+ .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |   3 +
  .github/workflows/validate.yml                     |   1 +
  ...1_ECONOMY_PR43_VALIDATION_TRIGGER_2026-11-19.md |   7 +
  functions/package.json                             |   3 +-
@@ -36,7 +36,7 @@ M	lib/screens/shop_screen.dart
 DIFF_CHECK: PASS
 
 --- Source-only commits ---
-7d93d4c0 (origin/codex/mawdda-economy-selective-port-2026-11-19) test(economy): isolate store gifting catalog fixture
+7d93d4c0 (origin/codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19) test(economy): isolate store gifting catalog fixture
 16f4eeeb ci(step1): trigger exact-head validation for PR 43
 21092dba feat(shop): add server-validated store gifting action
 ddbe502c ci(economy): run store gifting integration coverage
