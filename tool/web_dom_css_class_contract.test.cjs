@@ -27,7 +27,7 @@ function collectMatches(source, expression, project) {
   return values;
 }
 
-test("application runtime DOM class names are valid CSS tokens with declared selectors", () => {
+test("all application DOM class names are valid CSS tokens and match declared selectors", () => {
   const files = sourceRoots.flatMap(walk);
   const css = files.map((file) => {
     const source = fs.readFileSync(file, "utf8");
@@ -47,47 +47,37 @@ test("application runtime DOM class names are valid CSS tokens with declared sel
   for (const file of files.filter((file) => /\.(?:html|js|cjs|mjs|ts|tsx)$/i.test(file))) {
     const source = fs.readFileSync(file, "utf8");
     references.push(...collectMatches(
-      source,
-      /\bclass\s*=\s*["'\x60]([^"'\x60]*)["'\x60]/g,
+      source, /\bclass\s*=\s*["']([^"']*)["']/g,
       (match) => match[1].split(/\s+/).filter(Boolean)
         .map((value) => ({ value, file, kind: "class attribute" })),
     ));
     references.push(...collectMatches(
-      source,
-      /\bclassName\s*=\s*["'\x60]([^"'\x60]*)["'\x60]/g,
+      source, /\bclassName\s*=\s*["']([^"']*)["']/g,
       (match) => match[1].split(/\s+/).filter(Boolean)
         .map((value) => ({ value, file, kind: "className assignment" })),
     ));
     references.push(...collectMatches(
-      source,
-      /classList\.(?:add|remove|toggle|contains)\(\s*["'\x60]([^"'\x60]*)["'\x60]/g,
+      source, /classList\.(?:add|remove|toggle|contains)\(\s*["']([^"']*)["']/g,
       (match) => [{ value: match[1], file, kind: "classList token" }],
     ));
     references.push(...collectMatches(
-      source,
-      /querySelector(?:All)?\(\s*["'\x60]([^"'\x60]*)["'\x60]/g,
+      source, /querySelector(?:All)?\(\s*["']([^"']*)["']/g,
       (match) => [...match[1].matchAll(/\.([A-Za-z_-][A-Za-z0-9_-]*)/g)]
         .map((item) => ({ value: item[1], file, kind: "DOM selector" })),
     ));
     references.push(...collectMatches(
-      source,
-      /setAttribute\(\s*["']class["']\s*,\s*["']([^"']*)["']/g,
+      source, /setAttribute\(\s*["']class["']\s*,\s*["']([^"']*)["']/g,
       (match) => match[1].split(/\s+/).filter(Boolean)
         .map((value) => ({ value, file, kind: "setAttribute class" })),
     ));
   }
 
   for (const reference of references) {
-    assert.match(
-      reference.value,
-      classTokenPattern,
-      "Invalid class token \"" + reference.value + "\" in " +
-        path.relative(root, reference.file) + " (" + reference.kind + ")",
-    );
-    assert.ok(
-      cssClasses.has(reference.value),
+    assert.match(reference.value, classTokenPattern,
+      "Invalid class token \"" + reference.value + "\" in " + reference.file +
+      " (" + reference.kind + ")");
+    assert.ok(cssClasses.has(reference.value),
       "DOM class \"" + reference.value + "\" has no matching CSS selector in " +
-        path.relative(root, reference.file),
-    );
+      reference.file + " (" + reference.kind + ")");
   }
 });
