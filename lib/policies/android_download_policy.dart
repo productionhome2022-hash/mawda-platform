@@ -4,7 +4,10 @@
 /// contain no user-info or non-default port, and resolve to an APK path. Query
 /// parameters are allowed for short-lived signed distribution URLs.
 bool isApprovedAndroidDownloadUrl(String value, String allowedHostsConfig) {
-  if (value.isEmpty || value != value.trim()) return false;
+  if (value.isEmpty || value != value.trim() ||
+      value.codeUnits.any((unit) => unit <= 0x20 || unit == 0x7f)) {
+    return false;
+  }
   final uri = Uri.tryParse(value);
   if (uri == null ||
       !uri.hasAuthority ||
@@ -37,7 +40,7 @@ bool isApprovedAndroidDownloadUrl(String value, String allowedHostsConfig) {
           decoded.contains('/') ||
           decoded.codeUnits.contains(0x5c) ||
           decoded.contains('%') ||
-          decoded.codeUnits.any((unit) => unit < 0x20 || unit == 0x7f)) {
+          decoded.codeUnits.any((unit) => unit <= 0x20 || unit == 0x7f)) {
         return false;
       }
       decodedSegments.add(decoded);
