@@ -1,5 +1,5 @@
 (() => {
-  const key = "X-MOOD PLATFORM-install-prompt-dismissed-until";
+  const key = "x-mood-install-prompt-dismissed-until";
   let deferredPrompt = null;
   let panel = null;
 
@@ -47,34 +47,34 @@
   function showPanel() {
     if (panel || isStandalone() || Date.now() < getDismissedUntil()) return;
     panel = document.createElement("section");
-    panel.className = "X-MOOD PLATFORM-install-panel";
+    panel.className = "x-mood-install-panel";
     // This is a non-modal install hint; do not announce it as a blocking dialog.
     panel.setAttribute("role", "region");
     panel.setAttribute("aria-live", "polite");
     panel.setAttribute("aria-label", "تثبيت تطبيق X-MOOD PLATFORM");
     panel.innerHTML = `
-      <button class="X-MOOD PLATFORM-install-close" type="button" aria-label="إغلاق">×</button>
-      <div class="X-MOOD PLATFORM-install-copy">
+      <button class="x-mood-install-close" type="button" aria-label="إغلاق">×</button>
+      <div class="x-mood-install-copy">
         <strong>${isIos() ? "أضف X-MOOD PLATFORM إلى جهازك" : "ثبّت X-MOOD PLATFORM كتطبيق مستقل"}</strong>
         <span>${isIos()
           ? "استخدم X-MOOD PLATFORM الآن من Safari وأضفها إلى الشاشة الرئيسية للوصول السريع."
           : "افتح X-MOOD PLATFORM كتطبيق مستقل من سطح المكتب أو قائمة التطبيقات، بدلاً من البحث عن تبويب المتصفح كل مرة."}</span>
       </div>
-      <button class="X-MOOD PLATFORM-install-action" type="button">${deferredPrompt ? "تثبيت تطبيق X-MOOD PLATFORM" : "عرض طريقة التثبيت"}</button>
-      <span class="X-MOOD PLATFORM-install-help" aria-live="polite"></span>
+      <button class="x-mood-install-action" type="button">${deferredPrompt ? "تثبيت تطبيق X-MOOD PLATFORM" : "عرض طريقة التثبيت"}</button>
+      <span class="x-mood-install-help" aria-live="polite"></span>
     `;
     document.body.appendChild(panel);
 
-    panel.querySelector(".X-MOOD PLATFORM-install-close").addEventListener("click", () => {
+    panel.querySelector(".x-mood-install-close").addEventListener("click", () => {
       setDismissedUntil(Date.now() + 7 * 24 * 60 * 60 * 1000);
       panel.remove();
       panel = null;
     });
 
-    panel.querySelector(".X-MOOD PLATFORM-install-action").addEventListener("click", async () => {
+    panel.querySelector(".x-mood-install-action").addEventListener("click", async () => {
       const currentPanel = panel;
-      const help = currentPanel?.querySelector(".X-MOOD PLATFORM-install-help");
-      const action = currentPanel?.querySelector(".X-MOOD PLATFORM-install-action");
+      const help = currentPanel?.querySelector(".x-mood-install-help");
+      const action = currentPanel?.querySelector(".x-mood-install-action");
       if (deferredPrompt) {
         const promptEvent = deferredPrompt;
         deferredPrompt = null;
@@ -105,7 +105,7 @@
     deferredPrompt = event;
     showPanel();
     if (panel) {
-      const action = panel.querySelector(".X-MOOD PLATFORM-install-action");
+      const action = panel.querySelector(".x-mood-install-action");
       if (action) action.textContent = "تثبيت تطبيق X-MOOD PLATFORM";
     }
   });
