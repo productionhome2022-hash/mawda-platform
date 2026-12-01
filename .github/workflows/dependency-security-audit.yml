@@ -14,6 +14,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: x-mood-dependency-security-audit-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   functions-dependency-audit:
     name: Functions dependency audit (Node 22)
