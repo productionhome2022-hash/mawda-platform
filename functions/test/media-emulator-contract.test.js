@@ -91,3 +91,46 @@ test("Functions entrypoint and media regression use the canonical normalized med
   assert.match(mediaPlaneTest, /require\(["']\.\.\/lib\/x_mood_media_plane["']\)/);
   assert.doesNotMatch(mediaPlaneTest, /X-MOOD PLATFORM-media-plane|mawdda-media-plane/);
 });
+
+
+test("storage-backed emulator integrations configure the Storage Emulator before Admin/media imports", () => {
+  const integrationPaths = [
+    "chat-retention.integration.test.js",
+    "member-profile-media.integration.test.js",
+    "direct-message-deletion.integration.test.js",
+    "media-callables.integration.test.js",
+    "media-legal-hold.integration.test.js",
+    "biometric-verification.integration.test.js",
+  ];
+  for (const filename of integrationPaths) {
+    const source = fs.readFileSync(
+      path.join(root, "functions/test/integration", filename),
+      "utf8",
+    );
+    const emulatorHost = source.indexOf("process.env.STORAGE_EMULATOR_HOST");
+    const imports = [
+      source.indexOf('require("firebase-admin/app")'),
+      source.indexOf('require("firebase-admin/firestore")'),
+      source.indexOf('require("firebase-admin/storage")'),
+      source.indexOf('require("../../lib/index")'),
+      source.indexOf('require("../../lib/media")'),
+    ].filter((index) => index >= 0);
+    assert.ok(emulatorHost >= 0, filename + " must configure STORAGE_EMULATOR_HOST");
+    assert.ok(imports.length > 0, filename + " must import its Firebase Admin/media dependencies");
+    assert.ok(emulatorHost < Math.min(...imports),
+      filename + " must configure the Storage Emulator before Admin/media imports");
+    assert.doesNotMatch(source, /demo-[A-Z][A-Za-z0-9 -]*-/,
+      filename + " must not use a malformed Firebase demo project ID");
+  }
+});
+
+test("emulator backup/restore smoke script uses a valid isolated demo project", () => {
+  const source = fs.readFileSync(
+    path.join(root, "functions/scripts/test-emulator-backup-restore.cjs"),
+    "utf8",
+  );
+  assert.match(source, /const projectId = "demo-x-mood-platform-[a-z0-9-]+";/);
+  assert.match(source, /"emulators:start"/);
+  assert.match(source, /"firestore,storage"/);
+  assert.match(source, /"--config", "\.\.\/firebase\.json"/);
+});
