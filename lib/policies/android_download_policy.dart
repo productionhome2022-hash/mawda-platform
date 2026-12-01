@@ -18,14 +18,21 @@ bool isApprovedAndroidDownloadUrl(String value, String allowedHostsConfig) {
 
   // Inspect the raw path before Uri normalization: parsing can erase dot segments.
   final authorityStart = value.indexOf('://') + 3;
-  final pathStart = value.indexOf('/', authorityStart);
-  if (pathStart < 0) return false;
-  final queryStart = value.indexOf('?', pathStart);
-  final fragmentStart = value.indexOf('#', pathStart);
+  final slash = value.indexOf('/', authorityStart);
+  final query = value.indexOf('?', authorityStart);
+  final fragment = value.indexOf('#', authorityStart);
+  var authorityEnd = value.length;
+  if (slash >= 0 && slash < authorityEnd) authorityEnd = slash;
+  if (query >= 0 && query < authorityEnd) authorityEnd = query;
+  if (fragment >= 0 && fragment < authorityEnd) authorityEnd = fragment;
+  // A slash occurring only inside the query is not an APK path.
+  if (authorityEnd == value.length || value[authorityEnd] != '/') return false;
+  final queryStart = value.indexOf('?', authorityEnd);
+  final fragmentStart = value.indexOf('#', authorityEnd);
   var pathEnd = value.length;
   if (queryStart >= 0 && queryStart < pathEnd) pathEnd = queryStart;
   if (fragmentStart >= 0 && fragmentStart < pathEnd) pathEnd = fragmentStart;
-  final rawSegments = value.substring(pathStart + 1, pathEnd).split('/');
+  final rawSegments = value.substring(authorityEnd + 1, pathEnd).split('/');
   if (rawSegments.isEmpty || rawSegments.any((raw) => raw.isEmpty)) return false;
 
   final decodedSegments = <String>[];

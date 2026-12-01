@@ -77,6 +77,8 @@ void main() {
       'https://$official/a/../app.apk',
       'https://$official/a/%2e%2e/app.apk',
       'https://$official/a%2f..%2fapp.apk',
+      'https://$official/a%5c..%5capp.apk',
+      'https://$official?next=/app.apk',
     ]) {
       expect(isApprovedAndroidDownloadUrl(url, allowed), isFalse, reason: url);
     }
