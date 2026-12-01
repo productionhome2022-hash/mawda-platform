@@ -1,16 +1,16 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { getApps, deleteApp } = require("firebase-admin/app");
-const { getFirestore, Timestamp } = require("firebase-admin/firestore");
-const { getStorage } = require("firebase-admin/storage");
-
-const projectId = process.env.GCLOUD_PROJECT || "demo-X-MOOD PLATFORM-profile-media";
+const projectId = process.env.GCLOUD_PROJECT || "demo-x-mood-platform-profile-media";
 const rawStorageEmulatorHost = process.env.FIREBASE_STORAGE_EMULATOR_HOST ?? "127.0.0.1:9199";
 process.env.STORAGE_EMULATOR_HOST = `http://${rawStorageEmulatorHost.replace("https://", "").replace("http://", "")}`;
 process.env.GCLOUD_PROJECT = projectId;
 process.env.FIREBASE_CONFIG = JSON.stringify({
   projectId, storageBucket: `${projectId}.appspot.com`,
 });
+
+const { getApps, deleteApp } = require("firebase-admin/app");
+const { getFirestore, Timestamp } = require("firebase-admin/firestore");
+const { getStorage } = require("firebase-admin/storage");
 const { setMemberProfileMedia, resetMemberProfileMedia } = require("../../lib/index");
 const { getMemberProfileMediaUrl } = require("../../lib/media");
 const { listMemberProfileGallery } = require("../../lib/media");
