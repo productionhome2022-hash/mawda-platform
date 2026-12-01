@@ -16,7 +16,7 @@ The Super Owner confirms that `main` is the only permitted branch for all author
 - No parallel, development, feature, temporary, backup, integration, or alternative branches may be created or used.
 - All authorized repository changes must be committed directly to the existing `main` branch.
 - No pull-request branch workflow or branch-based integration path is authorized.
-- Existing tags, historical commits, and archived evidence must not be rewritten or deleted under this authorization.
+- Existing tags and historical commits must not be rewritten. Archived report files may be migrated from legacy paths into `docs/reports/` only under the narrow, explicit owner authorization recorded in Section 6 below; preserve their original content/blob and Git history, and remove only the superseded working-tree path after verifying the approved destination.
 - Before any future branch-related operation, re-read this authorization and the current Super Owner Lock Charter.
 
 ## 2. Unified product and repository roles
@@ -63,3 +63,13 @@ This authorization does not approve:
 - any simulation run not explicitly approved in advance for its exact scope under the Super Owner Lock Charter.
 
 Any action in these excluded categories requires separate, specific owner authorization immediately before that action. The 2026-12-01 Super Owner Lock Charter controls if any older wording in this record is inconsistent with its explicit repair-versus-execution rules.
+
+
+## 6. Specific superseding authorization — legacy report-path migration
+
+- **Owner direction:** Explicit Super Owner instruction in the project conversation dated 2026-12-01, issued after review of the legacy report-path conflict.
+- **Authorized scope:** Move legacy operational, engineering, audit, validation, milestone, and completion report-like text files outside `docs/reports/` into the approved `docs/reports/` directory in both repositories; update both report indexes; remove their old working-tree paths only after confirming the destination preserves the exact original blob content.
+- **Conflict-record handling:** Once the paired resolution report and matching index entries are committed and verified, remove the superseded legacy report-path conflict record from both current trees. The resolution report remains the authoritative record.
+- **Preservation boundary:** Do not rewrite historical commits or tags. Do not delete raw JSON/TSV evidence, source artifacts, or non-report files merely because they share a legacy directory. Preserve all migrated report contents byte-for-byte.
+- **Reporting:** The migration report must be mirrored byte-for-byte and indexed in both repositories under the current dual-repository reporting policy.
+- **Limit:** This exception authorizes documentation-path consolidation only. It does not authorize production changes, destructive data/resource actions, billing, release/deployment, or 5,000-persona simulation execution.
