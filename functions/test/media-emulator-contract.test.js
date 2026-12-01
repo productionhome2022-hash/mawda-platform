@@ -11,6 +11,12 @@ const integration = fs.readFileSync(
   "utf8",
 );
 const mediaSource = fs.readFileSync(path.join(root, "functions/src/media.ts"), "utf8");
+const functionsEntry = fs.readFileSync(path.join(root, "functions/src/index.ts"), "utf8");
+const mediaPlaneSourcePath = path.join(root, "functions/src/x_mood_media_plane.ts");
+const mediaPlaneTest = fs.readFileSync(
+  path.join(root, "functions/test/x_mood_media_plane.test.js"),
+  "utf8",
+);
 
 test("media integration uses the same valid demo project as the locked local Firebase CLI", () => {
   const command = packageJson.scripts["test:media-integration"];
@@ -51,4 +57,31 @@ test("scanner callback uses one valid HTTP header token across gateway, backend 
     assert.ok(source.includes(header), "missing canonical scanner signature header");
     assert.doesNotMatch(source, /x-X-MOOD PLATFORM-scanner-signature/);
   }
+});
+
+
+test("all Firebase Emulator package scripts use isolated valid demo project IDs and supported CLI options", () => {
+  const scripts = Object.entries(packageJson.scripts)
+    .filter(([, command]) => /firebase emulators:(?:exec|start)/.test(command));
+  assert.ok(scripts.length > 0, "at least one isolated emulator script must exist");
+  for (const [name, command] of scripts) {
+    const projects = [...command.matchAll(/--project\\s+([^\\s"']+)/g)].map((match) => match[1]);
+    assert.equal(projects.length, 1, name + " must specify exactly one emulator project");
+    assert.match(projects[0], /^demo-x-mood-platform-[a-z0-9]+(?:-[a-z0-9]+)*$/,
+      name + " must use a lowercase isolated demo project ID");
+    assert.doesNotMatch(command, /(?:^|\\s)--(?:cwd|dir)(?:\\s|=|$)/,
+      name + " must not use unsupported --cwd/--dir flags");
+    assert.match(command, /--config\\s+\\.\\.\\/firebase\\.json/,
+      name + " must use the repository Firebase emulator configuration");
+    assert.match(command, /--only\\s+[a-z,]+/,
+      name + " must explicitly select emulator services");
+  }
+});
+
+test("Functions entrypoint and media regression use the canonical normalized media-plane module", () => {
+  assert.ok(fs.existsSync(mediaPlaneSourcePath), "canonical media-plane source must exist");
+  assert.match(functionsEntry, /from ["']\\.\\/x_mood_media_plane["']/);
+  assert.doesNotMatch(functionsEntry, /X-MOOD PLATFORM-media-plane|mawdda-media-plane/);
+  assert.match(mediaPlaneTest, /require\\(["']\\.\\.\\/lib\\/x_mood_media_plane["']\\)/);
+  assert.doesNotMatch(mediaPlaneTest, /X-MOOD PLATFORM-media-plane|mawdda-media-plane/);
 });
