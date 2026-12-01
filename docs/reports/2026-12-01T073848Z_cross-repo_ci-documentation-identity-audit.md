@@ -102,7 +102,7 @@ Direct content comparisons confirm material omissions in canonical documents:
 | `docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md` | 295 | 237 | Current text is substantially shorter; the opening source-status and references are partly blank. |
 | `docs/MAWADDA_PRODUCT_CONSTITUTION.md` | 655 | 632 | Current opening metadata/reference text is partly blank. |
 | `docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md` | 650 | 571 | Current title/intro and some owner clarification lines are incomplete. |
-| `docs/MAWDA_MASTER_DEVELOPMENT_CHARTER_2026.md` | 545 | 363 | 18,? bytes were removed from a key engineering charter; the tree-level byte delta is recorded below. |
+| `docs/MAWDA_MASTER_DEVELOPMENT_CHARTER_2026.md` | 545 | 363 | 63,740 → 14,220 bytes (-49,520) in the tree-level comparison. |
 | `docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md` | 268 | 212 | Current metadata and multiple headings/labels are blank. |
 | `docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md` | 297 | 118 | Current file is 1,603 bytes with 15 empty bold-label fields, versus 20,080 bytes before rebrand. |
 
@@ -126,12 +126,12 @@ The pre-rebrand baseline `9b7b6481...` used `com.mawdda.platform.app` for Androi
 
 The rebrand commit [2dc43562986c69bf595a4bafeb97a7096316367f](https://github.com/productionhome2022-hash/x-mood-platform/commit/2dc43562986c69bf595a4bafeb97a7096316367f) changed Android `namespace` and `applicationId` to `com.X-MOOD PLATFORM.platform.app`. Current iOS `PRODUCT_BUNDLE_IDENTIFIER` entries are also `com.X-MOOD PLATFORM.platform.app` (and corresponding RunnerTests identifiers). These values contain spaces and are not valid package/bundle identifier syntax.
 
-This is not a complaint about the human-readable brand rename. It is a machine-identifier substitution and conflicts with the owner’s explicit instruction not to change iOS identity/Bundle ID. No identifier was changed in this audit. Native Android/iOS builds were not run; current Flutter CI validates Web only, and native build workflows are locked.
+This is not a complaint about the human-readable brand rename. It is a machine-identifier substitution and conflicts with the owner’s explicit instruction not to change iOS identity/Bundle ID. No identifier was changed in this audit. Native Android/iOS builds were not run; current Flutter CI validates Web only, and `bootstrap-native-platforms.yml.locked-super-owner-only` is locked.
 
 ## 9. Workflow and governance boundaries
 
 - Latest `SUPER_OWNER_LOCK.md` states `main` is the only active branch. Older governance/authorization files still contain `codex/X-MOOD PLATFORM-full-platform-implementation` and the prior development-branch restriction. The branch string with spaces is not a valid existing branch name.
-- `refresh-flutter-lock.yml` and `resolve-flutter-lock.yml` still target the obsolete codex branch and declare `contents: write`; neither was run.
+- `refresh-flutter-lock.yml` is hard-coded to the obsolete codex branch and declares `contents: write`; `resolve-flutter-lock.yml` also declares `contents: write` and pushes to the triggering `github.ref`. Neither was run.
 - Both repositories’ `main` branches are not protected in GitHub settings. No branch-protection change was made.
 - The lab’s current-main workflows remain locked; no lab simulation or test workflow was executed.
 
