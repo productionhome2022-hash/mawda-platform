@@ -82,9 +82,21 @@ void main() {
       'https://$official/a%252f..%252fapp.apk',
       'https://$official/a%255c..%255capp.apk',
       'https://$official/a%2/app.apk',
+      'https://$official/a/%00/app.apk',
       'https://$official?next=/app.apk',
     ]) {
       expect(isApprovedAndroidDownloadUrl(url, allowed), isFalse, reason: url);
     }
   });
 }
+
+
+  test('allows a signed APK URL when only the query contains slashes', () {
+    expect(
+      isApprovedAndroidDownloadUrl(
+        'https://$official/releases/app.apk?token=abc%2Fdef&return=/download',
+        allowed,
+      ),
+      isTrue,
+    );
+  });
