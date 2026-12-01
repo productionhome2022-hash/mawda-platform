@@ -43,7 +43,6 @@ test("media module remains safe to import before Firebase Admin initialization",
   );
 });
 
-
 test("scanner callback uses one valid HTTP header token across gateway, backend and emulator fixture", () => {
   const backend = fs.readFileSync(path.join(root, "functions/src/media.ts"), "utf8");
   const gateway = fs.readFileSync(path.join(root, "scanner/server.js"), "utf8");
@@ -52,13 +51,12 @@ test("scanner callback uses one valid HTTP header token across gateway, backend 
     "utf8",
   );
   const header = "x-x-mood-platform-scanner-signature";
-  assert.match(header, /^[!#$%&'*+.^_`|~0-9a-z-]+$/);
+  assert.match(header, /^[a-z0-9-]+$/);
   for (const source of [backend, gateway, liveProbe, integration]) {
     assert.ok(source.includes(header), "missing canonical scanner signature header");
     assert.doesNotMatch(source, /x-X-MOOD PLATFORM-scanner-signature/);
   }
 });
-
 
 test("all Firebase Emulator package scripts use isolated valid demo project IDs and supported CLI options", () => {
   const scripts = Object.entries(packageJson.scripts)
@@ -67,14 +65,22 @@ test("all Firebase Emulator package scripts use isolated valid demo project IDs 
   for (const [name, command] of scripts) {
     const projects = [...command.matchAll(/--project\s+([^\s"']+)/g)].map((match) => match[1]);
     assert.equal(projects.length, 1, name + " must specify exactly one emulator project");
-    assert.match(projects[0], /^demo-x-mood-platform-[a-z0-9]+(?:-[a-z0-9]+)*$/,
-      name + " must use a lowercase isolated demo project ID");
-    assert.doesNotMatch(command, /(?:^|\s)--(?:cwd|dir)(?:\s|=|$)/,
-      name + " must not use unsupported --cwd/--dir flags");
-    assert.match(command, /--config\s+\.\.\/firebase\.json/,
-      name + " must use the repository Firebase emulator configuration");
-    assert.match(command, /--only\s+[a-z,]+/,
-      name + " must explicitly select emulator services");
+    assert.match(
+      projects[0],
+      /^demo-x-mood-platform-[a-z0-9]+(?:-[a-z0-9]+)*$/,
+      name + " must use a lowercase isolated demo project ID",
+    );
+    assert.doesNotMatch(
+      command,
+      /(?:^|\s)--(?:cwd|dir)(?:\s|=|$)/,
+      name + " must not use unsupported --cwd/--dir flags",
+    );
+    assert.match(
+      command,
+      /--config\s+\.\.\/firebase\.json/,
+      name + " must use the repository Firebase emulator configuration",
+    );
+    assert.match(command, /--only\s+[a-z,]+/, name + " must explicitly select emulator services");
   }
 });
 
