@@ -25,7 +25,7 @@ Each row records repository, snapshot HEAD, path, Git blob SHA, blob size, exten
 
 | Measure | Platform | Simulation lab |
 |---|---:|---:|
-| Documentation files in refreshed snapshot | 3,052 | 3,052 |
+| Documentation files in final refreshed snapshot | 3,053 | 3,053 |
 | Paths with a date hint | 1,223 | 1,223 |
 | Paths with a pre-2026-11-18 date hint | 44 | 44 |
 | Files under REPOSITORY_DOCS_ARCHIVE | 1,195 | 1,195 |
@@ -33,10 +33,10 @@ Each row records repository, snapshot HEAD, path, Git blob SHA, blob size, exten
 | Previous inventory paths absent from the current tree | 476 | 476 |
 | Current tree files absent from the previous inventory | 2,396 | 2,396 |
 
-- Platform refreshed tree snapshot HEAD: `90a157c6dd53366a6b62c12b680060c9e15f8b6a`
-- Platform refreshed inventory commit: `2f58d697f45ceac7ff0f883cd50ccd960fb2f0d6`
-- Lab refreshed tree snapshot HEAD: `ae7885daccd947b0112a24638b0386bc907c74e0`
-- Lab refreshed inventory commit: `70cfa12977c5311e29efb18c18b8dad61ef3f311`
+- Platform final tree snapshot HEAD: `2bd565fe14cd00072b1594e7f024c5a732898afb`
+- Platform final inventory commit: `06b5c85c1162f24f9cc110ab6ebde86ed6581dee`
+- Lab final tree snapshot HEAD: `b35400e71029cb186a692a20c1736a3b63e693da`
+- Lab final inventory commit: `f20a861d37d89da5637b58624e9cb381e8108389`
 
 ## 3. Material finding: the previous inventory does not cover the current docs tree
 
