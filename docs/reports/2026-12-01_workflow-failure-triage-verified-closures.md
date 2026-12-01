@@ -1,53 +1,53 @@
-# X-MOOD PLATFORM — سجل فرز وإغلاق إخفاقات GitHub Actions المرصودة في 1 ديسمبر 2026
+# X-MOOD PLATFORM — GitHub Actions Failure Triage and Verified Closure Register — 2026-12-01
 
 - **Report ID:** XMOOD-WORKFLOW-FAILURE-TRIAGE-2026-12-01-01
-- **الحالة:** VERIFIED_SUPERSEDED_FAILURES — الإخفاقات أدناه مغلقة تاريخياً بإصلاح ناجح مثبت؛ لا تُعرض كأعطال مفتوحة حالية
-- **النطاق:** مختبر المحاكاة، فحوصات آمنة غير محاكية
-- **الفرع:** main
+- **Status:** VERIFIED_SUPERSEDED_FAILURES — the failures below are historical and closed by later verified fixes; they are not current open failures
+- **Scope:** simulation-lab safe, non-simulation checks
+- **Branch:** main
 
-## 1. إخفاق اختبارات Flutter في المختبر — مغلق بإصلاح مثبت
+## 1. Lab Flutter test failure — closed by verified fix
 
-- التشغيل الفاشل: [46687545417](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46687545417)
-- SHA الفشل: `d3dd814fabf4289425c349b5406fa60b4f38dead`
+- Failed run: [46687545417](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46687545417)
+- Failure SHA: `d3dd814fabf4289425c349b5406fa60b4f38dead`
 - Job: `142785569258`
-- الخطوة الفاشلة: `Run Flutter unit and widget tests`
-- النتيجة: 30 اختباراً ناجحاً واختباران فاشلان في `test/policies/android_download_policy_test.dart`. الاختباران كانا يتوقعان قبول مضيفي التنزيل الرسمي والبديل، بينما سياسة المضيفين الحالية رفضتهما.
-- المقارنة إلى SHA اللاحق الناجح أظهرت commit واحداً وملفاً واحداً متغيراً: `test/policies/android_download_policy_test.dart` (+19/-9).
-- التشغيل اللاحق: [46688007219](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46688007219)
-- SHA التحقق: `33f3180fe05e02aaa7a33bc9fde8ea59d69f6377`
+- Failed step: `Run Flutter unit and widget tests`
+- Result: 30 tests passed and two failed in `test/policies/android_download_policy_test.dart`. The two tests expected the official and alternative download hosts to be accepted, while the then-current host policy rejected them.
+- Comparison with the later successful SHA found one intervening commit and one changed file: `test/policies/android_download_policy_test.dart` (+19/-9).
+- Later successful run: [46688007219](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46688007219)
+- Verification SHA: `33f3180fe05e02aaa7a33bc9fde8ea59d69f6377`
 - Job: `142787247815`
-- النتيجة: التحليل ناجح وجميع الاختبارات الـ33 ناجحة؛ وتثبت الاختبارات الجديدة رفض أسماء المضيفين التي تحتوي مسافات.
-- **التصنيف:** `CLOSED_SUPERSEDED_BY_VERIFIED_FIX`. لا يُعاد فتح التشغيل الفاشل ما لم يظهر دليل جديد على عودة الخلل.
+- Result: analysis passed and all 33 tests passed; the updated tests explicitly reject hostnames containing whitespace.
+- **Disposition:** `CLOSED_SUPERSEDED_BY_VERIFIED_FIX`. Do not reopen unless new evidence proves recurrence.
 
-## 2. إخفاق فحص توافق التبعيات في المختبر — مغلق بإصلاح مثبت
+## 2. Lab dependency compatibility failure — closed by verified fix
 
-- التشغيل الفاشل: [46685585083](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46685585083)
-- SHA الفشل: `7ce31ec06aaed6d1b256f2d07c52e42597147ed7`
+- Failed run: [46685585083](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46685585083)
+- Failure SHA: `7ce31ec06aaed6d1b256f2d07c52e42597147ed7`
 - Job: `142778535486`
-- الخطوة الفاشلة: `Verify patched cross-spawn lockfile and emulator project identifiers`.
-- بسبب فشل خطوة التوافق، تخطى Workflow خطوات إنشاء `npm-audit.json` وبوابة الشدة؛ لذلك لا يُفسر غياب ملف التدقيق كإخفاق مستقل في نتائج الثغرات.
-- المقارنة إلى SHA اللاحق الناجح أظهرت commit واحداً وملفاً واحداً متغيراً: `functions/test/dependency-security-compatibility.test.js` (+1/-1).
-- التشغيل اللاحق: [46685797849](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46685797849)
-- SHA التحقق: `6ef53e91f373297e224f77afc06ea2e16d42d65c`
+- Failed step: `Verify patched cross-spawn lockfile and emulator project identifiers`.
+- Because the compatibility step failed, the Workflow skipped creation of `npm-audit.json` and the severity gate. The missing audit file is therefore not a separate advisory-result failure.
+- Comparison with the later successful SHA found one intervening commit and one changed file: `functions/test/dependency-security-compatibility.test.js` (+1/-1).
+- Later successful run: [46685797849](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46685797849)
+- Verification SHA: `6ef53e91f373297e224f77afc06ea2e16d42d65c`
 - Job: `142779310668`
-- النتيجة: خطوة التوافق نجحت، وتشغيل npm audit وبوابة الشدة ورفع الأدلة نجح.
-- **التصنيف:** `CLOSED_SUPERSEDED_BY_VERIFIED_FIX`.
+- Result: the compatibility step passed, npm audit ran, the severity gate passed, and evidence artifacts uploaded.
+- **Disposition:** `CLOSED_SUPERSEDED_BY_VERIFIED_FIX`.
 
-## 3. نتائج حالية لا يجوز الخلط بينها وبين الإخفاقات المغلقة
+## 3. Current results must remain distinct from closed failures
 
-- آخر فحص Flutter آمن للمختبر نجح على SHA `33f3180fe05e02aaa7a33bc9fde8ea59d69f6377`.
-- آخر فحص تبعيات للمختبر المذكور أعلاه نجح على SHA `6ef53e91f373297e224f77afc06ea2e16d42d65c`.
-- نجاح هذه التشغيلات لا يثبت نجاح محاكاة 5,000 شخصية ولا قبول المنصة على الأجهزة الحقيقية.
-- لا توجد في هذه المعالجة إعادة تشغيل لأي من التشغيلات الفاشلة؛ تم التحقق من إصلاح لاحق عبر تشغيلات ناجحة على SHAs لاحقة.
+- The latest reviewed safe Flutter check passed on SHA `33f3180fe05e02aaa7a33bc9fde8ea59d69f6377`.
+- The reviewed lab dependency audit passed on SHA `6ef53e91f373297e224f77afc06ea2e16d42d65c`.
+- These results do not prove completion of the 5,000-persona simulation or real-device platform acceptance.
+- Neither failed run was rerun for this triage. The later successful runs were inspected and verified against the relevant checks.
 
-## 4. إجراءات السجل الإلزامية
+## 4. Mandatory ledger controls
 
-1. تُحفظ التشغيلات الفاشلة كأدلة تاريخية ولا تُعرض ضمن قائمة الأعطال المفتوحة.
-2. تُربط كل واقعة بـSHA الفشل وJob والخطوة وSHA الإصلاح والتشغيل الناجح.
-3. لا يُعاد فتح هذه الوقائع دون دليل جديد يثبت عودة الخلل.
-4. لا يُستنتج نجاح تشغيل على SHA لاحق من مجرد وجود commit لاحق؛ يجب أن يكون التشغيل الناجح قد نفذ الاختبار المعني فعلياً.
-5. لا يوجد في هذه الجولة تشغيل لمحرك المحاكاة أو مجموعات اختبار المحاكاة الخاصة.
+1. Preserve failed runs as historical evidence; do not list them as open current defects after verified closure.
+2. Link every event to failure SHA, Job, failed step, repair SHA, successful verification run, and result.
+3. Do not reopen these events without new evidence of recurrence.
+4. Do not infer success from a later commit alone; the later run must actually execute the relevant test.
+5. No simulation engine or simulation-specific suite was run in this review.
 
-## 5. القيود
+## 5. Boundaries
 
-لم يُعدّل الكود في هذه الجولة؛ الإصلاحان موثقان مسبقاً في commits اللاحقة المشار إليها. لم يتم نشر التطبيق أو تعديل موارد الإنتاج أو Firebase أو الفوترة أو سياسات الحذف الحية. هذا التقرير يثبت فرز وإغلاق هاتين الواقعتين فقط، ولا يدعي إغلاق جميع إخفاقات المستودعين.
+No source code was changed in this triage; the verified repairs were already present in the later commits identified above. No production deployment, production resource mutation, Firebase mutation, billing change, live deletion/retention operation, or simulation run was performed. This report closes only the two identified events and does not claim that every failure in both repositories has been closed.
