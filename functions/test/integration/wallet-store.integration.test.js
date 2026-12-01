@@ -5,7 +5,7 @@ const { getFirestore, Timestamp } = require("firebase-admin/firestore");
 
 // The emulator provides GCLOUD_PROJECT; initialize Admin explicitly before getFirestore.
 if (getApps().length === 0) {
-  initializeApp({ projectId: process.env.GCLOUD_PROJECT || "demo-X-MOOD PLATFORM-wallet-store" });
+  initializeApp({ projectId: process.env.GCLOUD_PROJECT || "demo-x-mood-platform-wallet-store" });
 }
 const {
   transferCoins, getOwnerWalletReconciliation, purchaseStoreItem, getOwnerStoreCatalog, setStoreCatalogItem, getAvailableCoinPackages, getOwnerEconomyPricing,
