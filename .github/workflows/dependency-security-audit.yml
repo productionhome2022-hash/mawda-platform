@@ -33,7 +33,7 @@ jobs:
           cache-dependency-path: functions/package-lock.json
 
       - name: Install locked dependency tree
-        run: npm ci
+        run: npm ci --no-audit
 
       - name: Verify patched cross-spawn lockfile and emulator project identifiers
         run: node --test test/dependency-security-compatibility.test.js
