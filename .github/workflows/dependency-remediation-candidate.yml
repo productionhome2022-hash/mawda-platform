@@ -8,6 +8,10 @@ on:
       - "functions/package.json"
       - "functions/package-lock.json"
       - ".github/workflows/dependency-remediation-candidate.yml"
+      - "README.md"
+      - "docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md"
+      - "lib/privacy_policy.dart"
+      - "functions/src/privacy-acknowledgement.ts"
 
 permissions:
   contents: write
