@@ -4,13 +4,13 @@
 
 ## Canonical role names
 
-| Role | Canonical display name | Capacity | Scope |
+| Role | Canonical display name | Arabic display name | Capacity | Scope |
 |---|---|---:|---|
-| Platform owner | **Super Owner** | Exactly one | Sole actual platform owner; sovereign authority over every platform domain, system and administrative function. No Admin or other role may become a co-owner or inherit owner sovereignty. |
-| General administration | **Admin 1, Admin 2, Admin 3…** | Open-ended | Appointed by Super Owner to assist with platform administration. Each Admin receives only the specific permissions explicitly delegated by Super Owner. The Admin title grants no automatic sovereign or unrestricted authority. |
-| Media administration | **Admin Media 1–5** | Exactly five | The five general administrators of the integrated Advertising Department and Media Workspace system. This is a separate role family from platform Admin and production supervisors. |
-| General production supervision | **General Production Supervisor 1–5** | Exactly five | The five general production supervisors. They retain only their defined sending permissions and are distinct from Admin Media and Team Production Supervisors. |
-| Team production supervision | **Team Production Supervisor** | Open-ended | Each supervisor is scoped to the assigned team and its specific assigned or rented room only. |
+| Platform owner | **Super Owner** | **المالك الأعلى** | Exactly one | Sole actual platform owner; sovereign authority over every platform domain, system and administrative function. No Admin or other role may become a co-owner or inherit owner sovereignty. |
+| General administration | **Admin 1, Admin 2, Admin 3…** | **مسؤول 1، مسؤول 2، مسؤول 3…** | Open-ended | Appointed by Super Owner to assist with platform administration. Each Admin receives only the specific permissions explicitly delegated by Super Owner. The Admin title grants no automatic sovereign or unrestricted authority. |
+| Media administration | **Admin Media 1–5** | **مسؤول الإعلام 1–5** | Exactly five | The five general administrators of the integrated Advertising Department and Media Workspace system. This is a separate role family from platform Admin and production supervisors. |
+| General production supervision | **General Production Supervisor 1–5** | **مشرف إنتاج عام 1–5** | Exactly five | The five general production supervisors. They retain only their defined sending permissions and are distinct from Admin Media and Team Production Supervisors. |
+| Team production supervision | **Team Production Supervisor** | **مشرف إنتاج الفريق** | Open-ended | Each supervisor is scoped to the assigned team and its specific assigned or rented room only. |
 
 ## Separation and authorization
 

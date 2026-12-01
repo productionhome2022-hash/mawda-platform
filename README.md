@@ -1,7 +1,7 @@
-# X-MOOD PLATFORM (Platform) | منصة إكس مود (المنصة)
+# X-MOOD PLATFORM (Simulation Lab) | منصة إكس مود (مختبر المحاكاة)
 
 - **Official Identity / الهوية الرسمية:** `X-MOOD PLATFORM`
-- **Repository / المستودع:** `https://github.com/productionhome2022-hash/x-mood-platform`
+- **Repository / المستودع:** `https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab`
 - **Single Branch / الفرع الوحيد:** `main`
 - **Exclusive Authority / السلطة الحصرية:** Super Owner Personal Authorization Only | موافقة المالك الأعلى الشخصية فقط
 
@@ -42,4 +42,4 @@
 
 - **Mandatory reporting policy:** [Dual-Repository Reporting and Evidence Policy](docs/governance/DUAL_REPOSITORY_REPORTING_POLICY.md)
 - **Official reports directory:** [docs/reports/](docs/reports/README.md)
-- Every report must be mirrored byte-for-byte in the X-MOOD 5000 Simulation Lab repository. Both copies and both indexes are required for completion.
+- Every report must be mirrored byte-for-byte in the X-MOOD PLATFORM primary repository. Both copies and both indexes are required for completion.

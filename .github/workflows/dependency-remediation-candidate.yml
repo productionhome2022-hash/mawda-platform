@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: mawda-dependency-candidate-${{ github.ref }}
+  group: x-mood-dependency-candidate-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
