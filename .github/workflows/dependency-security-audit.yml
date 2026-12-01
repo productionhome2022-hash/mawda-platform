@@ -7,6 +7,7 @@ on:
     paths:
       - "functions/package.json"
       - "functions/package-lock.json"
+      - "functions/test/dependency-security-compatibility.test.js"
       - ".github/workflows/dependency-security-audit.yml"
   workflow_dispatch:
 
@@ -22,10 +23,10 @@ jobs:
         working-directory: functions
     steps:
       - name: Checkout exact source revision
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Node.js 22 with npm cache
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: "22"
           cache: npm
@@ -33,6 +34,9 @@ jobs:
 
       - name: Install locked dependency tree
         run: npm ci
+
+      - name: Verify patched cross-spawn lockfile and emulator project identifiers
+        run: node --test test/dependency-security-compatibility.test.js
 
       - name: Run npm audit and preserve machine-readable evidence
         id: audit
@@ -71,7 +75,7 @@ jobs:
           exit 0
 
       - name: Enforce no critical or high advisories
-        if: always()
+        if: steps.audit.outcome == 'success'
         run: |
           node -e 'const r=require("./npm-audit.json"); const v=r.metadata?.vulnerabilities ?? {}; const c=v.critical ?? 0; const h=v.high ?? 0; console.log(JSON.stringify({critical:c,high:h,moderate:v.moderate??0,low:v.low??0})); if(c>0 || h>0) process.exit(1);'
 
@@ -103,7 +107,7 @@ jobs:
 
       - name: Upload npm audit evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: functions-npm-audit-${{ github.sha }}
           path: functions/npm-audit.json
