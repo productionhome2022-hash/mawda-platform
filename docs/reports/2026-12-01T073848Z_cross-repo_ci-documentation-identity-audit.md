@@ -145,3 +145,47 @@ This is not a complaint about the human-readable brand rename. It is a machine-i
 ## 11. Actions not performed
 
 No merge, deployment, production/Firebase/Google Cloud mutation, billing action, data deletion, live retention change, secret access, iOS signing/provisioning change, Android/iOS identifier change, or simulation/load test was performed.
+
+## 12. Follow-up verification — 2026-12-01T07:59:54Z
+
+### 12.1 Current repository and tested-code baseline
+
+At the start of this follow-up, the repository heads were:
+
+| Repository | Branch | HEAD SHA |
+|---|---|---|
+| X-MOOD Platform | main | `db7b4574f765716d8b6db6d2657cdff3ee166d85` |
+| X-MOOD 5000 Simulation Lab | main | `03b0ab3e592cb4480f3d17c8f3e242f86d077c6c` |
+
+GitHub compare results from the previously tested platform code SHA `629c3704bbe57bc1368cad81b1cac98c37e42799` to the current platform HEAD, and from lab baseline `a2dc8fe7ceef2a3956a0eb6844b8f6485c864a30` to current lab HEAD, each show three documentation commits affecting only this report and `docs/reports/INDEX.md`. No application source, dependency manifest, test, or workflow file changed in those commits. Therefore the platform CI evidence in Section 4 still applies to the same platform source/workflow tree; it does not establish native Android/iOS acceptance. The lab still has no successful validation run on current `main`.
+
+The latest platform push-triggered CodeQL run, [46602265387](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46602265387), ran on platform HEAD `db7b4574...`. Both jobs completed successfully: JavaScript/TypeScript analysis and GitHub Actions analysis. All listed steps in both jobs succeeded.
+
+### 12.2 Gmail security timeline — corrected
+
+A full Gmail thread read confirms four GitHub account-security messages:
+- 2026-12-01 04:54:48 UTC — password setup request.
+- 2026-12-01 04:56:01 UTC — password reset completed.
+- 2026-12-01 04:57:50 UTC — another password reset request.
+- 2026-12-01 04:58:34 UTC — a second password reset completed.
+
+The messages do not identify who initiated these actions. No reset link or token was opened, used, copied into repository content, or acted upon by this audit. The Super Owner must verify both completed resets against their own activity. If either was not initiated by the owner, treat the account as potentially compromised and review the GitHub security log, active sessions, authorized applications, and personal access tokens using GitHub's account-security controls.
+
+### 12.3 Workflow and authorization cross-check
+
+Both current `SUPER_OWNER_LOCK.md` files are timestamped 2026-12-01 04:24:08 UTC and identify `main` as the single active branch. Their blob SHAs are platform `f7ef8c90f7f60a26db5755328acce7eff844b786` and lab `43a55f2b315e55805239d4dac79b738ed9a684fc`.
+
+The platform's `OWNER_EXECUTION_AUTHORIZATION_2026-11-30.md` still authorizes the now-absent development branch `codex/X-MOOD PLATFORM-full-platform-implementation`, says execution is development-branch-only, and prohibits merge to `main`. This conflicts with the newer main-only lock and remains unresolved as an execution-authority record. GitHub currently lists only `main` in both repositories; both branches report `protected=false`. No source or workflow change was made under this unresolved authority.
+
+The platform's `.github/workflows/refresh-flutter-lock.yml` and `.github/workflows/resolve-flutter-lock.yml` remain write-capable (`contents: write`) and hard-code `codex/mawda-full-platform-implementation`, which is not the branch named in the older authorization and is not present in GitHub's current branch list. Neither workflow was run or modified. Retargeting or disabling these write-capable workflows requires an unambiguous owner execution directive.
+
+The lab's `validate.yml.locked-super-owner-only` and `mawdda-test-center.yml.locked-super-owner-only` remain locked. Their contents include emulator journeys and seeded-persona interaction. No lab workflow, persona simulation, load test, or costly test was run.
+
+### 12.4 Current disposition
+
+- Platform source/workflow verification remains successful on code SHA `629c3704...`; documentation-only commits advanced the repository HEAD.
+- Platform CodeQL is additionally verified on documentation HEAD `db7b4574...` by run `46602265387`.
+- Lab current-main validation remains unverified.
+- The P02 consolidated report remains `OPEN (NOT CLOSED)` and pilot readiness remains `NOT READY`.
+- Documentation preservation, application identifier integrity, governance reconciliation, and write-capable lockfile workflow disposition remain open.
+- No merge, deployment, production/Firebase/Google Cloud mutation, billing action, data deletion, live retention change, native identity/signing change, secret access, or simulation/load test was performed.
