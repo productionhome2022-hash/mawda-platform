@@ -41,6 +41,9 @@ void main() {
       'http://$official/app.apk',
       'https://user:password@$official/app.apk',
       ' https://$official/app.apk',
+      'https://$official/a b.apk',
+      'https://$official/a%20b.apk',
+      'https://$official/app.apk?token=one two',
       'https://$official/app.apk#download',
     ]) {
       expect(isApprovedAndroidDownloadUrl(url, allowed), isFalse, reason: url);
