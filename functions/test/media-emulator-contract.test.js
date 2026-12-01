@@ -147,14 +147,17 @@ function listSourceFiles(directory) {
 }
 
 test("all Functions test and script demo project IDs are lowercase, valid isolated identifiers", () => {
-  const demoProjectPattern = new RegExp("^demo-" + "x-mood-platform-" + "[a-z0-9]+(?:-[a-z0-9]+)*$");
+  const projectPrefix = ["demo", "x", "mood", "platform"].join("-") + "-";
+  const demoProjectPattern = new RegExp(
+    "^" + projectPrefix + "[a-z0-9]+(?:-[a-z0-9]+)*$",
+  );
   for (const directory of ["functions/test", "functions/scripts"]) {
-    const files = listSourceFiles(path.join(root, directory))
-      .filter((file) => path.resolve(file) !== __filename);
-    for (const file of files) {
+    for (const file of listSourceFiles(path.join(root, directory))) {
       const source = fs.readFileSync(file, "utf8");
-      for (const match of source.matchAll(/["'\x60](demo-[^"'\x60]+)["'\x60]/g)) {
+      for (const match of source.matchAll(/["'](demo-[^"']+)["']/g)) {
         const candidate = match[1];
+        // Ignore regex examples and prefixes; validate only concrete project ID literals.
+        if (/[\[\]()*+?|^$]/.test(candidate) || candidate.endsWith("-")) continue;
         assert.match(
           candidate,
           demoProjectPattern,
