@@ -10,7 +10,7 @@ on:
       - ".github/workflows/dependency-remediation-candidate.yml"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: mawda-dependency-candidate-${{ github.ref }}
@@ -40,7 +40,7 @@ jobs:
           cache: npm
           cache-dependency-path: functions/package-lock.json
 
-      - name: Add a workspace-only patched gRPC override
+      - name: Generate isolated Firebase SDK and gRPC security candidate
         id: generate
         shell: bash
         run: |
@@ -80,8 +80,12 @@ jobs:
           ])].filter((key) =>
             JSON.stringify(beforeManifest[key]) !== JSON.stringify(afterManifest[key])
           ).sort();
-          if (changedManifestKeys.some((key) => key !== "overrides")) {
-            throw new Error("Candidate manifest changed fields beyond the intended overrides entry: " + changedManifestKeys.join(", "));
+          if (changedManifestKeys.some((key) => !["dependencies", "overrides"].includes(key))) {
+            throw new Error("Candidate manifest changed fields beyond the intended SDK dependencies and overrides: " + changedManifestKeys.join(", "));
+          }
+          if (afterManifest.dependencies?.["firebase-admin"] !== "^14.5.1" ||
+              afterManifest.dependencies?.["firebase-functions"] !== "^7.4.0") {
+            throw new Error("Candidate manifest does not use the reviewed Firebase Admin 14.5.1 and Functions 7.4.0 baselines.");
           }
           if (afterManifest.overrides?.["@grpc/grpc-js"] !== "1.14.7") {
             throw new Error("Candidate manifest does not pin @grpc/grpc-js to 1.14.7.");
@@ -112,6 +116,8 @@ jobs:
           const report = {
             baselineSha: process.env.GITHUB_SHA,
             manifestChangedTopLevelKeys: changedManifestKeys,
+            firebaseAdmin: afterManifest.dependencies["firebase-admin"],
+            firebaseFunctions: afterManifest.dependencies["firebase-functions"],
             grpcOverride: afterManifest.overrides["@grpc/grpc-js"],
             lockfileVersionBefore: beforeLock.lockfileVersion,
             lockfileVersionAfter: afterLock.lockfileVersion,
@@ -127,6 +133,8 @@ jobs:
             "## Candidate lockfile diff review\n\n" +
             "- Manifest changed keys: " + changedManifestKeys.join(", ") + "\n" +
             "- Changed lockfile package entries: " + changedPackages.length + "\n" +
+            "- Firebase Admin: " + beforeManifest.dependencies["firebase-admin"] + " -> " + afterManifest.dependencies["firebase-admin"] + "\n" +
+            "- Firebase Functions: " + beforeManifest.dependencies["firebase-functions"] + " -> " + afterManifest.dependencies["firebase-functions"] + "\n" +
             "- Root @grpc/grpc-js: " + report.rootGrpcBefore + " -> " + report.rootGrpcAfter + "\n\n" +
             changedPackages.map((item) => "- " + item.path + ": " + item.beforeVersion + " -> " + item.afterVersion + " (" + item.changedFields.join(", ") + ")").join("\n") + "\n");
           NODE
@@ -198,6 +206,20 @@ jobs:
         if: ${{ always() && steps.audit_candidate.outcome == 'success' }}
         run: |
           node -e 'const r=require("./npm-audit-candidate-summary.json"); console.log(JSON.stringify(r)); if(r.critical>0 || r.high>0 || r.grpcJsRootVersion!=="1.14.7") process.exit(1);'
+
+      - name: Commit the validated SDK security candidate to main
+        if: ${{ success() }}
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package.json package-lock.json
+          if git diff --cached --quiet; then
+            echo "Candidate manifests already match the committed dependency tree."
+            exit 0
+          fi
+          git commit -m "Upgrade Firebase SDKs to patched security releases"
+          git push origin HEAD:main
 
       - name: Upload candidate manifest, lockfile, audit and summary
         if: always()
