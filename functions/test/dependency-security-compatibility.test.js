@@ -64,5 +64,5 @@ test("dependency remediation preview audits the installed candidate lockfile", (
     fix >= 0 && install > fix && audit > install,
     "The remediation preview must install the candidate lockfile before auditing it",
   );
-  assert.match(workflow, /npm-audit-preview-install\\.log/);
+  assert.match(workflow, /npm-audit-preview-install\.log/);
 });
