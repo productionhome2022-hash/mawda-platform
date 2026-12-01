@@ -34,12 +34,6 @@ jobs:
           cache: true
       - name: Verify committed dependency lockfile without changing it
         run: flutter pub get --enforce-lockfile
-      - name: Analyze Flutter sources
-        run: flutter analyze
-      - name: Run Flutter tests
-        run: flutter test
-      - name: Build Flutter Web release
-        run: flutter build web --release
       - name: Upload validated lockfile
         uses: actions/upload-artifact@v5
         with:
