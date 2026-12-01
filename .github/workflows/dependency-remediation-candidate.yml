@@ -5,6 +5,8 @@ on:
     branches:
       - main
     paths:
+      - "functions/package.json"
+      - "functions/package-lock.json"
       - ".github/workflows/dependency-remediation-candidate.yml"
 
 permissions:
