@@ -129,7 +129,9 @@ test("emulator backup/restore smoke script uses a valid isolated demo project", 
     path.join(root, "functions/scripts/test-emulator-backup-restore.cjs"),
     "utf8",
   );
-  assert.match(source, /const projectId = "demo-x-mood-platform-[a-z0-9-]+";/);
+  const projectId = source.match(/const projectId = ["']([^"']+)["'];/)?.[1];
+  assert.ok(projectId, "backup/restore script must declare its emulator project ID");
+  assert.match(projectId, /^demo-x-mood-platform-[a-z0-9]+(?:-[a-z0-9]+)*$/);
   assert.match(source, /"emulators:start"/);
   assert.match(source, /"firestore,storage"/);
   assert.match(source, /"--config", "\.\.\/firebase\.json"/);
