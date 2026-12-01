@@ -42,4 +42,4 @@
 
 ## Governance and cross-repository operating policy
 
-- [Unified Governance, Documentation & Workflow Reliability Policy](../governance/X_MOOD_UNIFIED_GOVERNANCE_DOCUMENTATION_AND_WORKFLOW_RELIABILITY_POLICY.md) — owner-approved v1.1, effective 2026-12-01; includes immediate execution mandate and governs precedence, historical-document inventory and deletion criteria, failure closure, code-document-test traceability, workflow reliability, and mandatory dual-repository records.
+- [Unified Governance, Documentation & Workflow Reliability Policy](../governance/X_MOOD_UNIFIED_GOVERNANCE_DOCUMENTATION_AND_WORKFLOW_RELIABILITY_POLICY.md) — owner-approved v1.2, effective 2026-12-01; includes immediate execution mandate and governs precedence, historical-document inventory and deletion criteria, failure closure, code-document-test traceability, workflow reliability, and mandatory dual-repository records.
