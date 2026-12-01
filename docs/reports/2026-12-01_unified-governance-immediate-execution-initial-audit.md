@@ -11,7 +11,7 @@
 The unified governing policy was updated to version 1.2. Article 15 makes it an immediate execution mandate, not a static document. Retrieval, inspection, inventory, classification, traceability, repair, testing, documentation, and permitted documentation deletion are mandatory work.
 
 - Policy path in both repositories: `docs/governance/X_MOOD_UNIFIED_GOVERNANCE_DOCUMENTATION_AND_WORKFLOW_RELIABILITY_POLICY.md`
-- Matching policy Blob SHA in both repositories: `pending final content-equivalence check`
+- Matching policy Blob SHA in both repositories: `c6d9dfe89d63843bc6703ca31487d0726492f113`
 - Platform policy update commit: `8484e55faaecc7b194f4d51429565a4c187cc58c`
 - Lab policy update commit: `1f610134d9c9606731b8eca636c9054f31cb8083`
 
@@ -25,26 +25,26 @@ Each row records repository, snapshot HEAD, path, Git blob SHA, blob size, exten
 
 | Measure | Platform | Simulation lab |
 |---|---:|---:|
-| Documentation files in snapshot | 3,048 | 3,048 |
+| Documentation files in refreshed snapshot | 3,052 | 3,052 |
 | Paths with a date hint | 1,223 | 1,223 |
 | Paths with a pre-2026-11-18 date hint | 44 | 44 |
 | Files under REPOSITORY_DOCS_ARCHIVE | 1,195 | 1,195 |
 | Rows in the previous source inventory | 1,133 | 1,133 |
 | Previous inventory paths absent from the current tree | 476 | 476 |
-| Current tree files absent from the previous inventory | 2,393 | 2,393 |
+| Current tree files absent from the previous inventory | 2,396 | 2,396 |
 
-- Platform tree snapshot HEAD: `a4614ddcb46688a276b4c5d0970ad3c5b45f1802`
-- Platform inventory commit: `153d5846dde33dc0133f155c8f7bcb01dd67e6e7`
-- Lab tree snapshot HEAD: `0120f931012cab41b3acc83182e72bb75cf63130`
-- Lab inventory commit: `60b72ccc2a5925f8e62f2dd54f541217fbc10acc`
+- Platform refreshed tree snapshot HEAD: `90a157c6dd53366a6b62c12b680060c9e15f8b6a`
+- Platform refreshed inventory commit: `2f58d697f45ceac7ff0f883cd50ccd960fb2f0d6`
+- Lab refreshed tree snapshot HEAD: `ae7885daccd947b0112a24638b0386bc907c74e0`
+- Lab refreshed inventory commit: `70cfa12977c5311e29efb18c18b8dad61ef3f311`
 
 ## 3. Material finding: the previous inventory does not cover the current docs tree
 
-The previous source inventory contains 1,133 rows and does not cover the full 3,048-file documentation tree captured in this snapshot. In addition, 476 previously inventoried paths are absent from the current tree, while 2,393 current documentation files are not listed in the previous inventory.
+The previous source inventory contains 1,133 rows but only 1,132 unique paths: `docs/testing/x_mood_TEST_CENTER_RUNBOOK.md` is duplicated. It does not cover the full 3,052-file documentation tree captured in this snapshot. In addition, 476 previously inventoried paths are absent from the current tree, while 2,396 current documentation paths are not listed in the previous inventory.
 
 This does not prove that the unlisted files are new or unimportant, nor does it prove that the absent paths were incorrectly removed. It does prove that the old inventory alone is insufficient as a basis for deletion or approval. The new tree snapshot is therefore the baseline for reconciliation. Every item must be checked against Git history, source authority, content, references, and current code/feature impact before final classification.
 
-The current tree snapshot contains 44 paths with filename/path date hints before 2026-11-18, compared with 21 rows in the previous inventory whose filename-date field showed a pre-cutoff date. This is a coverage gap in the previous inventory, not an automatic deletion decision.
+The current tree snapshot contains 44 paths with filename/path date hints before 2026-11-18. Path-specific Git history review found only 3 were actually created before the cutoff; the other 41 were created on or after 2026-11-18. See `2026-12-01_pre18-document-git-history-review.md`. This is not an automatic deletion decision.
 
 ## 4. Actions not yet performed
 
