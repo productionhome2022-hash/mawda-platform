@@ -19,7 +19,7 @@ Scope: unique UNMATCHED candidates at zero-based indexes 132–143 (candidate nu
 | 139 | 630431051e09c80d9276065ee372396cd5bde82f | Document profile-scoped gifting UX and remove shop gifting | Current economic audit documents recipient-profile-only feature gifting and removal of shop-originated gifting. Present. |
 | 140 | 05f26e299b5c788bb7137a4383323e9c78f04e67 | Record recipient-profile-only gifting decision | Current approved decisions document profile UID as recipient source, no username lookup, and server-side revalidation. Present. |
 | 141 | 92a4d5d653a5a4d3de90cea15eba96a558567bf6 | Remove obsolete username gift lookup endpoint | lookupStoreGiftRecipient is absent from current functions/src/index.ts. Present. |
-| 142 | 0a25e3a0dc9c60c26f9550cef685fd3f2eed5e53 | Remove store-originated gifting entry point | Current shop screen no longer contains _gift or an إهداء action; shop remains browse/self-purchase. Present. |
+| 142 | 0a25e3a0dc9c60c26f9550cef685fd3f2eed5e53 | Remove store-originated gifting entry point | Current shop screen no longer contains _gift or an action; shop remains browse/self-purchase. Present. |
 | 143 | 67951103a9a376a15c12637dd8cb60c221a75566 | Use catalog fulfillment contract and recipient display name | Current profile feature-gift flow filters purchaseEnabled and fulfillmentReady, displays the actual profile recipient name, and passes exact catalog version to giftStoreItem. Present and hardened. |
 | 144 | 061a330be675aafd6655782d4f993abf667ea00f | Move member gifting entry point to recipient profile | Current profile exposes coin/package and feature gifting only when viewing another member; the recipient UID is widget.profileUserId. Present. |
 

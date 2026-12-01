@@ -1,75 +1,60 @@
-# سجل القرارات المعتمدة وتتبع التنفيذ — X-MOOD PLATFORM 2026
+# — X-MOOD PLATFORM 2026
 
-هذا السجل يربط قرارات المالك بالرؤية والدستور والتنفيذ والاختبارات. عند التعارض، تكون أحدث موافقة صريحة للمالك هي المرجع، ويجب تصحيح الوثائق والكود قبل التنفيذ. لا تعني حالة «معتمد» أن الميزة منفذة.
+Super Owner . . « » .
 
-## قواعد الحالة
+- ** :** SHA .
+- ** / :** non-production .
+- ** :** Super Owner . CI.
 
-- **معتمد — لم يبدأ:** المتطلب ثابت لكن لا يوجد تنفيذ كافٍ.
-- **قيد التنفيذ:** توجد تغييرات غير مكتملة.
-- **منفذ جزئياً:** توجد أجزاء في المصدر، لكن دورة الاستخدام أو الضوابط أو الاختبارات غير مكتملة.
-- **منفذ ومختبر آلياً:** الكود والاختبارات المحددة موجودة ونجحت على SHA معلوم.
-- **قبول أجهزة/تشغيل حي:** اختبارات أجهزة فعلية أو موارد non-production الحية موثقة.
-- **جاهز للإطلاق:** كل بوابات الأمن والخصوصية والقانون والتشغيل والمالك مكتملة. لا يوجد ادعاء بهذه الحالة لمجرد نجاح CI.
+1. [ ](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md) — .
+2. [ ](x_mood_PRODUCT_CONSTITUTION.md) — .
+3. [ ](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md) — .
+4. [ ](SEVEN_PHASE_EXECUTION_PLAN.md) — .
+5. [ ](IMPLEMENTATION_TRACEABILITY.md) — .
+6. [ ](RELEASE_READINESS_CHECKLIST.md) — .
+7. [ ](DEVELOPMENT_AND_SIMULATION_BOUNDARY.md) — 5000 .
 
-## المراجع الرسمية
-
-1. [الرؤية الشاملة](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md) — نطاق المنتج وتجربة المستخدم والأنظمة.
-2. [الدستور](x_mood_PRODUCT_CONSTITUTION.md) — قواعد ملزمة للمنتج والأمن والاقتصاد والحوكمة.
-3. [العلامة وتجربة المنتج](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md) — الهوية والألوان والشعار والخلفيات.
-4. [خطة المراحل السبع](SEVEN_PHASE_EXECUTION_PLAN.md) — ترتيب التسليم والمخرجات.
-5. [التتبع الهندسي التفصيلي](IMPLEMENTATION_TRACEABILITY.md) — المتطلبات الفنية والاختبارات.
-6. [قائمة قبول الإطلاق](RELEASE_READINESS_CHECKLIST.md) — بوابات القبول.
-7. [حدود المختبر والمستودع الأساسي](DEVELOPMENT_AND_SIMULATION_BOUNDARY.md) — فصل اختبار 5000 شخصية.
-
-## سجل القرارات والميزات
-
-| المعرّف | المجال / القرار المعتمد | الحالة الحالية بحسب الأدلة المتاحة | بوابة الإغلاق |
 |---|---|---|---|
-| GOV-001 | مالك فعلي واحد وهوية UID واحدة؛ Super Owner هو المالك الوحيد وصاحب السلطة السيادية المطلقة على جميع مفاصل المنصة. يعين Admin 1..N لمساعدته ويمنح كل واحد صلاحيات محددة صراحة. توجد خمس وظائف Admin Media لإدارة قسم الإعلانات والميديا وورك سبيس المتكامل، وخمسة «المشرف العام للإنتاج» مع صلاحيات الإرسال المحددة، وعدد غير محدود من «مشرف إنتاج الفريق» ضمن الفريق/الغرفة المعيّنة فقط. الفئات منفصلة ولا تورّث صلاحيات بعضها | توثيق التسلسل والمسميات موحّد في GOV-001؛ التنفيذ الفعلي للصلاحيات الخادمية، حدود التعيين، سجل التفويض والإلغاء، وMFA/استرداد المالك لا يزال يحتاج تدقيقاً واختبارات على HEAD | إثبات هوية المالك الوحيدة وMFA؛ اختبارات التعيين/الإلغاء/الترقيم والسعة والفصل بين النطاقات؛ deny-by-default وaudit وsession revoke على non-production |
-| ID-001 | التسجيل والبريد والملف الشخصي والاسم الفريد والخصوصية وإقرار سياسة الخصوصية | أساس التنفيذ موجود؛ بعض دورات التحقق والاختبارات الواقعية مفتوحة | اختبارات Auth والأجهزة وتجديد البريد والقانون |
-| GST-001 | الضيف: اسم وبلد وجنس فقط، 60 دقيقة لكل 24 ساعة، غرف all_ages، نص وصوت فقط، دون محفظة/متجر/خاص | أساس الضيف ومحاكياته موثق؛ مكافحة تكرار الهويات والاختبارات المادية مفتوحة | اختبارات abuse/App Check والأجهزة |
-| PROF-001 | ملفات عامة/خاصة واكتشاف وحظر وإبلاغ وروابط اجتماعية موثقة | واجهات ووظائف أساسية موجودة؛ ربط OAuth الفعلي والتحقق الخارجي ما زال بوابة | اختبارات provider ownership والخصوصية والروابط |
-| CHAT-001 | محادثات خاصة وغرف، إيصالات، إشعارات، حظر وإبلاغ واستئناف وصندوق رسائل | callable صندوق المحادثات، حالة غير المقروء، إيصالات القراءة، إخفاء المحادثة عند حظر أي طرف، وشاشة Flutter موجودة؛ قبول الأجهزة/الإشعارات الحية ما زال مفتوحاً | اختبارات تكامل عابرة للحسابات وأجهزة حقيقية |
-| MEDIA-001 | الأعضاء: صور/GIF/صوت/فيديو فقط؛ منع PDF والمستندات؛ استثناء المالك المثبت | قواعد وسياسات وفحوص ماسح موجودة؛ GCS/Cloud Run الحي والأجهزة مفتوحة | signed URL، scanner live، MIME، deletion، أجهزة |
-| MEDIA-002 | التدمير الذاتي لوسائط الدردشة/الغرف بعد 4 ساعات، بما فيها الأصل والمشتقات والنسخ السحابية القابلة للحذف | منطق احتفاظ/حذف واختبارات محاكي موجودة؛ إثبات الحذف الفعلي من GCS/CDN والنسخ مفتوح | تشغيل non-production وgeneration delete وrestore proof |
-| ROOM-001 | غرف عامة/خاصة، إيجارات، مشرفون، فعاليات وRSVP | أساس الغرف والإيجارات والفعاليات موجود. أضيفت سعة مقاعد مستقلة للحدث مع تحقق ذري من الامتلاء، RSVP idempotency، وإلغاء التسجيل قبل بدء الحدث مع تحرير المقعد؛ اختبارات emulator تغطي الامتلاء والإلغاء وإعادة المحاولة. التحقق الدقيق على HEAD قيد التشغيل؛ القبول التشغيلي/الأجهزة مفتوح | lifecycle + notifications + devices + reconciliation + concurrency/seat-capacity tests |
-| CALL-001 | صوت ومرئي منفصلان؛ باقات 24h/7d/30d؛ 5 صوت و3 مرئي لكل 24h متحركة؛ 5 دقائق لكل مكالمة | **منفذ جزئياً:** signaling/session lifecycle موجود للمحادثات المباشرة والغرف، مع قفل المشاركين، حصة محاولات 5/3، وتسقيف خادمي 300 ثانية بعد إبلاغ الطرفين بالاتصال؛ لكن لا يوجد تحقق من استحقاق صوت/فيديو لدى الطرفين عند الإنشاء/الانضمام، ولا consent/preferences كامل، ولا TURN provisioned. | ربط باقات الصوت/الفيديو بالمحرك المركزي، تحقق الطرفين خادمياً في الإنشاء والانضمام، استهلاك quota صحيح، consent/preferences، TURN/STUN، اختبارات التكامل والأجهزة؛ لا تعتبر signaling وحده مكالمات مدفوعة مكتملة |
-| CALL-002 | المكالمة المفتوحة استمرار للباقة نفسها بعد استنفاد المتصل حصته؛ 120 صوت/400 فيديو إجمالي بالدقيقة؛ إذا استنفد الطرفان يدفع كل منهما 60/200؛ وإذا استنفد المتصل وحده يدفع 120/400 وحده | **غير منفذ:** لا يوجد metering للوقت المتصل، ولا allocation مالي بين الطرفين، ولا خصم ذري أو قيود رصيد أو ledger مرتبط بفترات الفوترة. قاعدة التقريب/وحدة الفوترة لم تُحسم بعد، لذلك لا يجوز تفعيل open calling. | allocation خادمي ذري حسب quota الطرفين، تحديد وحدة الفوترة والتقريب بموافقة المالك، disclosures وموافقة كل طرف ملزم بالدفع، خصم ذري idempotent وسجلات ledger ومصالحة، اختبارات حدود/إعادة اتصال/تزامن |
-| WAL-001 | تحويل كوينز ذري بمعرف موحد وسجل المرسل والمستلم والمنصة والعمولة | تنفيذ backend واختبارات emulator موثقة في وثائق الحالة؛ قبول التشغيل الحي غير حاصل | مراجعة reconciliation والاختبارات الحالية وnon-prod |
-| STORE-001 | متجر ديناميكي وأسعار ومدة واستحقاقات خادمية؛ لا تفعيل دون fulfillment فعلي | شاشة المتجر تتحقق من purchaseId وitemId وnewBalance قبل النجاح؛ اختبارات emulator تغطي الخصم الذري والسجل والاستحقاق وربطه بالملف الشخصي؛ قبول كل SKU والأجهزة ما زال مفتوحاً | كل SKU مع consumer واختبار end-to-end |
-| STORE-002 | الإطارات المتحركة، الأسماء الملونة/المتحركة، التحليلات، التصميم الاحترافي، الأقسام المثبتة، boosts، الثيمات، التحية، VIP والشارات والألقاب | أجزاء من وظائف الاستحقاق والملف الشخصي موثقة؛ لا تعني كل المزايا مكتملة في تجربة المنتج | تحقق كل entitlement عبر كل الشاشة/السيناريو |
-| REWARD-001 | 500 كوين لكل دورة بريد 90 يوماً بعد إثبات خادمي | تجديد البريد/المكافأة له أساس backend واختبارات؛ قبول Auth حي مفتوح | اختبارات Auth/device والـ exactly-once |
-| REWARD-002 | 1500 كوين لكل دورة بيومترية 30 يوماً فقط بعد إثبات خادمي تشفيري مقاوم للتزوير؛ local_auth وحده غير كافٍ | **معطل fail-closed**؛ لا تمنح مكافأة أو امتيازاً من ادعاء العميل | challenge-bound key proof/attestation، nonce، signature، replay/revocation، ledger |
-| AD-001 | الإعلانات المميزة وإعلانات المكافآت: اعتماد المالك، سلامة المادة، الاستهداف الجغرافي، المشغل، حدود المكافآت، وسجل المحفظة | **منفذ جزئياً:** دورة timed-ad المستقلة فيها إنشاء/تعديل حملات للمالك، نشر/إيقاف/أرشفة، تحقق من مادة المالك المعتمدة أمنياً، جلسات وheartbeats خادمية، حجز ميزانية، ومنح ذري مع claim وwallet ledger؛ واجتازت اختبارات emulator المحددة. وحدة featured showcase/reward تحتوي منطق اختيار وسياسة مكافأة واختبارات وحدات فقط، لكنها غير موصولة بواجهات Firestore/Cloud Functions أو شاشة عرض فعلية؛ `FeaturedAdsScreen` ما زالت تعرض حالة ثابتة، ولا يوجد سجل مكافآت متصل بها. لا يوجد تكامل مزود إعلانات خارجي. | API خادمي وملكية/موافقة واستهداف موثقة، ربط المشغل الآمن، policy owner-configured دون افتراض أسعار/حصص، منح ذري idempotent وسجل عضو، اختبارات emulator للحدود والتزامن والإلغاء/السحب، وربط واجهة فعلية واختبارات أجهزة؛ لا إعلان اكتمال قبلها |
-| OWNER-001 | لوحة المالك: الأعضاء والسلامة والمحادثات والاقتصاد والمتجر والغرف والوسائط والخلفيات والإعلانات والسحابة والتكلفة والنسخ والاستعادة والتدقيق | أجزاء متعددة موجودة؛ مركز العمليات السيادي الكامل غير مكتمل | اختبارات owner MFA، كل وحدة backend، audit، restore |
-| AI-001 | مساعد تقني وشخصيات اجتماعية AI مع وسم مرئي صغير، خصوصية، 18+ للرومانسي، ميزانيات وkill switches | رؤية معتمدة، غير منفذة كخدمة مكتملة | gateway، isolation، consent, moderation, safety, budget tests |
+| GOV-001 | UID Super Owner Super Owner . Admin 1..N . Admin Media « » « » / . | GOV-001 MFA/ Super Owner HEAD | Super Owner MFA / / deny-by-default audit session revoke non-production |
+| ID-001 | | | Auth |
+| GST-001 | : 60 24 all_ages / / | | abuse/App Check |
+| PROF-001 | / | OAuth | provider ownership |
+| CHAT-001 | | callable Flutter / | |
+| MEDIA-001 | : /GIF/ / PDF Super Owner | GCS/Cloud Run | signed URL scanner live MIME deletion |
+| MEDIA-002 | / 4 | / GCS/CDN | non-production generation delete restore proof |
+| ROOM-001 | / RSVP | . RSVP idempotency emulator . HEAD / | lifecycle + notifications + devices + reconciliation + concurrency/seat-capacity tests |
+| CALL-001 | 24h/7d/30d 5 3 24h 5 | ** :** signaling/session lifecycle 5/3 300 / / consent/preferences TURN provisioned. | / quota consent/preferences TURN/STUN signaling |
+| CALL-002 | 120 /400 60/200 120/400 | ** :** metering allocation ledger . / open calling. | allocation quota Super Owner disclosures idempotent ledger / / |
+| WAL-001 | | backend emulator | reconciliation non-prod |
+| STORE-001 | fulfillment | purchaseId itemId newBalance emulator SKU | SKU consumer end-to-end |
+| STORE-002 | / boosts VIP | | entitlement / |
+| REWARD-001 | 500 90 | / backend Auth | Auth/device exactly-once |
+| REWARD-002 | 1500 30 local_auth | ** fail-closed** | challenge-bound key proof/attestation nonce signature replay/revocation ledger |
+| AD-001 | : Super Owner | ** :** timed-ad / / / Super Owner heartbeats claim wallet ledger emulator . featured showcase/reward Firestore/Cloud Functions `FeaturedAdsScreen` . . | API / policy owner-configured / idempotent emulator / |
+| OWNER-001 | Super Owner: | | owner MFA backend audit restore |
+| AI-001 | AI 18+ kill switches | | gateway isolation consent, moderation, safety, budget tests |
 
-| TEST-001 | مركز اختبارات يدوي ومحاكيات وشخصيات تجريبية معزولة | Workflow يدوي، seed محمي بمشاريع demo ومحاكيات فقط، كتالوج personas ومصفوفة تغطية الرحلات موجودة؛ تشغيل مختبر 5000 ما زال يحتاج نجاحاً كاملاً على SHA ثابت | تشغيل كامل exact-head، مراجعة عزل البيئة، ثم تقرير 5000 موثق |
-| SIM-5000 | مختبر منفصل لمحاكاة 5000 شخصية؛ المشروع الأساسي يحتفظ بكل الاختبارات العادية | المستودع الخاص أُنشئ ونُقلت إليه ملفات harness؛ تحقق syntax/safety CI نجح في run 43667179459؛ لم يُثبت تشغيل 5000 فعلياً بعد. يتطلب checkout للمستودع الأساسي السري Actions secret باسم x_mood_PLATFORM_READ_TOKEN بصلاحية Contents: read فقط | إضافة السر من إعدادات GitHub، ثم تشغيل يدوي على SHA محدد، تقرير 5000، مراجعة العزل والأداء |
-| CI-001 | المشروع الأساسي يشغل analyze/unit/integration/security/build فقط؛ لا deploy ولا تغييرات Firebase حية من CI | شجرة التطوير تحتوي ثلاثة workflows للتحقق والبناء فقط؛ Hosting workflow محذوف، والـ native workflow يتحقق من إعدادات non-production الملتزمة دون Firebase CLI أو FIREBASE_TOKEN أو تعديل المشروع. أحدث تشغيل تحقق أساسي على SHA 3c6fdfdf9ad3445748708ac2aec409f95ddf9b9a اجتاز الوظائف الثلاث؛ Android native build اجتاز على التشغيل 43667249374، وiOS كان قيد البناء وقت تحرير هذا السجل | استمرار مراجعة scripts/terraform وملفات التشغيل؛ إثبات iOS native build و5000-persona lab على SHA ثابت؛ لا deploy |
-| COST-001 | البقاء على Firebase Spark/Emulator-first؛ لا Blaze أو موارد مدفوعة أو WORM/retention lock دون موافقة منفصلة | خطة التكلفة والدستور يثبتان عدم تفعيل موارد مدفوعة أو WORM؛ لا Terraform apply أو نشر موارد تم بواسطة هذه الأعمال | مراجعة تكلفة/قانون وموافقة مالك مستقلة قبل أي تفعيل |
-| REL-001 | لا دمج إلى main ولا نشر إنتاجي إلا بعد بوابات ناجحة وموافقة منفصلة | PR #2 Draft ومفتوح؛ لا دمج ولا نشر | exact-head green، 5000 lab pass، review، release checklist، موافقة مالك مستقلة |
+| TEST-001 | | Workflow seed demo personas 5000 SHA | exact-head 5000 |
+| SIM-5000 | 5000 | harness syntax/safety CI run 43667179459 5000 . checkout Actions secret x_mood_PLATFORM_READ_TOKEN Contents: read | GitHub SHA 5000 |
+| CI-001 | analyze/unit/integration/security/build deploy Firebase CI | workflows Hosting workflow native workflow non-production Firebase CLI FIREBASE_TOKEN . SHA 3c6fdfdf9ad3445748708ac2aec409f95ddf9b9a Android native build 43667249374 iOS | scripts/terraform iOS native build 5000-persona lab SHA deploy |
+| COST-001 | Firebase Spark/Emulator-first Blaze WORM/retention lock | WORM Terraform apply | / |
+| REL-001 | main | PR #2 Draft | exact-head green 5000 lab pass review release checklist |
 
 ## Canonical administrative hierarchy — owner confirmation 2026-11-19
 
 - **Super Owner:** one actual owner only; sole sovereign authority across every platform domain and system.
 - **Admin 1..N:** open-ended appointments by Super Owner; each Admin receives only explicitly delegated permissions. The title itself grants no implicit privilege.
 - **Admin Media 1..5:** exactly five administrators for the integrated Advertising Department and Media Workspace.
-- **المشرف العام للإنتاج 1..5:** exactly five general production supervisors; preserve this exact Arabic title and their defined sending permissions.
-- **مشرف إنتاج الفريق:** open-ended capacity; each supervisor is limited to the assigned team and its assigned/rented room.
+- ** 1..5:** exactly five general production supervisors; preserve this exact Arabic title and their defined sending permissions.
+- ** :** open-ended capacity; each supervisor is limited to the assigned team and its assigned/rented room.
 - These are separate role families. Authorization must use stable server-side role identifiers and explicit scope checks, never display labels. Do not migrate claims/IDs or change owner identity as part of a naming-only change.
 
-## تصحيح التعارضات المعروفة
+1. ** :** 15 60 /200 120/400. : 120/400 60/200 120/400 . .
+2. ** :** LocalAuthentication BiometricPrompt . : .
+3. ** 5000:** Firebase scanner . commit .
+4. ** :** UI callable test . end-to-end / .
 
-1. **فوترة المكالمات:** بعض مسودات 15 نوفمبر القديمة وصفت 60 صوتاً/200 فيديو كسعر مستقل لكل دقيقة، ثم جاءت موافقة أوضح تحدد السعر الإجمالي 120/400. تم توحيد مادة المكالمات في الدستور إلى قاعدة واحدة: 120/400 إجمالي؛ 60/200 لكل طرف فقط إذا استنفد الطرفان الحصة؛ المتصل وحده يدفع 120/400 إذا كان المستقبل لا يزال يملك محاولات. لا يجوز إحياء الصياغات القديمة.
-2. **المكافأة البيومترية:** أي نص أقدم يسمح بمكافأة اعتماداً على نجاح نافذة LocalAuthentication أو BiometricPrompt من العميل فقط لا يُعمل به. السياسة الحالية: المكافأة والامتيازات البيومترية معطلة حتى إثبات خادمي تشفيري موثوق مرتبط بالتحدي والحساب والجهاز ومقاوم لإعادة التشغيل والتزوير.
-3. **مختبر 5000:** لا تُنقل اختبارات الوحدة أو التكامل أو قواعد Firebase أو اختبارات scanner من المستودع الأساسي. ينقل المختبر فقط مولد الشخصيات وسيناريوهات التحميل واسعة النطاق وأدواتها، ويختبر كود المنصة الأصلي من commit مثبت.
-4. **حالة الإنجاز:** لا يُستنتج قبول ميزة من وجود UI أو callable أو test واحد. يلزم تنفيذ end-to-end واختبار مناسب، ثم قبول أجهزة/تشغيل حي عندما يتطلب الأمر.
-
-## قاعدة تحديث هذا السجل
-
-يُحدّث هذا الملف مع كل قرار جديد أو تغيير حالة. أي تعديل دستوري يجب أن يحدّث الرؤية وهذا السجل والاختبارات/المتطلبات المتأثرة في commit واحد أو سلسلة commits مترابطة. عند عدم وجود دليل كافٍ تبقى الحالة «جزئي» أو «غير مقبول»، ولا ترفع إلى «مكتمل».
-
+. / commit commits . « » « » « ».
 
 ## Approved owner amendments — 15 November 2026
 
@@ -94,14 +79,11 @@ The following decisions are binding and are also specified in [the Master Develo
 - The 1,500-coin biometric reward remains disabled until cryptographic server proof and all existing security gates are satisfied.
 - These decisions do not authorize merge to main, production deployment, paid infrastructure or real-money payment activation.
 
-
-
 ## GOV-003 — Technical collaborators and owner authorization (approved 15 November 2026)
 
 | Decision | Binding rule | Status / evidence required |
 |---|---|---|
 | GOV-003 | ChatGPT and Gemini are the designated technical/software-development collaborators; the human owner remains the sole product and operational authority. No secret/credential access or use, deployment, protected-branch merge, production/live-system change, paid action, destructive operation, external publication/message, or third-party authorization without prior explicit personal approval for that exact action and scope. Routine isolated-branch coding and local/emulator tests may proceed under the standing development mandate only when no secrets, charges, live external effects, or real-user data are involved. | Approved governance rule. Apply to all future work; each approval-gated action must have an explicit approval record and evidence of execution or non-execution. |
-
 
 ## GOV-004 — Cross-project owner-control agreement
 **Owner direction — 15 November 2026**
@@ -119,7 +101,6 @@ The following decisions are binding and are also specified in [the Master Develo
 
 **Implementation evidence:** OCA-001 updated in the development branch; project constitution and master charter cross-reference this decision. No external provider terms or legal relationship has been modified.
 
-
 ## MEDIA-005 — Universal 60-second live audio recording cap and economic media enforcement
 
 **Owner clarification — 15 November 2026 (supersedes any earlier 10-minute direct-chat voice-note wording):**
@@ -129,7 +110,6 @@ The following decisions are binding and are also specified in [the Master Develo
 - Owner-approved technical ceilings: image 3MB; GIF 3MB/20 seconds/50 frames (40MP complexity ceiling retained); uploaded chat/room audio 5MB/60 seconds; video ingress 25MB and safe derivative 15MB/90 seconds; owner-verified PDF 20MB only. Live microphone recordings remain 60 seconds maximum. These are technical safeguards, not commercial entitlements or daily/monthly quotas; economic entitlement budgets remain owner-configurable and require a separate cost-accounted catalogue.
 
 **Implementation evidence required:** scanner unit tests for both chat and room purposes; emulator integration tests for member direct chat, public room, rented private room and guest room; client recording timers set to 60 seconds; exact-head Flutter, Functions, scanner and rules CI. Physical-device and live non-production media tests remain separate release gates.
-
 
 ## Approved owner amendment — cross-platform access and launch download choices (15 November 2026)
 
@@ -146,12 +126,11 @@ The following decisions are binding and are also specified in [the Master Develo
 - Android download must point to the exact verified signed release artifact or approved distribution URL; never point to a debug APK.
 - Desktop install must call the browser's install prompt only after the browser exposes it. If unavailable, show contextual instructions for the browser menu. Avoid falsely labeling a shortcut as a standalone app.
 - iPhone/iPad guidance must explain Share → Add to Home Screen; mention that some browser versions may offer “Add to Home Screen” or a shortcut rather than a native iOS app.
-- Keep the native iOS card visible but explicitly “قريباً — تطبيق iOS قيد التجهيز” until Apple signing/distribution is separately funded and approved.
+- Keep the native iOS card visible but explicitly “ — iOS ” until Apple signing/distribution is separately funded and approved.
 - Keep the landing experience responsive, keyboard accessible, screen-reader labelled, localized, and consistent with the approved X-MOOD PLATFORM brand.
 - The PWA cache must not expose private messages, wallet data, credentials, or account-specific sensitive content after logout/account switching. Test logout, account switching, stale cache, service-worker update and offline states.
 - Every requirement above must link to concrete source files, automated tests, platform/device acceptance evidence, and a release checklist entry. A manifest, install prompt, successful web build, or debug APK alone is not acceptance.
 - These decisions do not authorize deployment, Firebase/production changes, paid services, Apple enrollment, or merging to main.
-
 
 ## ANDROID-REL-002 — Android release signing custody and iOS deferral (owner clarification, 15 November 2026)
 
@@ -161,7 +140,6 @@ The following decisions are binding and are also specified in [the Master Develo
 - Future signing gate: provision the existing keystore and its passwords through an approved encrypted secret channel (for example, repository Actions Secrets), build Release without exposing credentials, verify the resulting APK with `apksigner`, and compare its signer certificate SHA-256 with the fingerprint above. Then verify install/update compatibility on a physical Android device. Do not publish the APK until every check passes.
 - iOS native app work is deferred by owner direction. Do not build, sign, distribute, or link an iOS native app for the current experimental launch. On the public pre-authentication landing/portal, the iOS option opens a small localized notice explaining that the native iOS app is currently being prepared/tested; users may use the web version meanwhile. This is a UI notice, not an iOS download link or a claim of App Store availability.
 - This decision does not authorize GitHub secret mutation, key transfer, signing, merge to `main`, production deployment, or paid infrastructure. The Android signing workflow and the iOS portal notice remain implementation/acceptance tasks.
-
 
 ## PLAT-002 — Cross-platform install portal implementation status (15 November 2026)
 
@@ -176,7 +154,6 @@ The owner reaffirmed that desktop PWA installation and usable experiences across
 - Android signing: `.github/workflows/android-signed-release.yml` provides a manual, development-branch-only signed Release build that expects the owner's existing JKS and passwords as GitHub Actions secrets and checks the APK signer fingerprint. It has not been run and no signed APK is currently evidenced. The keystore remains local to the owner's Termux environment; only verification output was shared. The owner-required encrypted backups and explicit secret-provisioning approval remain prerequisites. No keystore or password is committed or modified.
 
 These tasks do not authorize merge, publication, deployment, production Firebase changes, paid infrastructure, or mutation of GitHub secrets.
-
 
 ## IOS-FB-001 — Preserve the existing Firebase iOS app registration and configuration (owner clarification, 15 November 2026)
 
@@ -198,7 +175,6 @@ Safeguards:
 6. No Firebase Console mutation, app deletion, settings change, or credential rotation was performed as part of this decision.
 
 Current evidence boundary: repository source confirms the iOS FirebaseOptions identity values listed above. The owner previously confirmed the app registration already existed (Firebase returned `409 ALREADY_EXISTS`) and downloaded the plist. The repository does not prove the present availability or integrity of the owner's local plist/backup, nor does this documentation perform a live Firebase Console audit. Verify those custody facts before any future iOS release work.
-
 
 ## GOV-006 / MEDIA-006 / COM-001 / RET-004 — Owner-approved policy clarifications (15 November 2026)
 
@@ -237,7 +213,6 @@ Current evidence boundary: repository source confirms the iOS FirebaseOptions id
 
 This amendment records policy approval only. It does not establish that code, tests, scanners, catalog entries or production services already enforce these rules. No merge to `main`, deployment, production Firebase mutation, paid infrastructure activation, or destructive live operation is authorized by this entry.
 
-
 ## CREATOR-001 — Fifth Media Workspace route: Creator Content & Influencer Proposals (16 November 2026)
 
 **Authority:** Explicit owner approval in the X-MOOD PLATFORM HQ conversation on 16 November 2026. This is a binding product-scope decision, not evidence of implementation or legal clearance.
@@ -252,10 +227,9 @@ This amendment records policy approval only. It does not establish that code, te
 - Do not invent creator rates, guaranteed reach, legal classification, payment terms or usage rights. No real-money checkout, payout, or production activation is authorized.
 - **Implementation status:** Requirements documented and traceability row added. UI, data model, server authorization, media/link integration, negotiation workflow and tests remain open until implemented and verified on an identified commit.
 
-
 ## ADS-FEATURED-ENTRY-001 — Direct featured-ad home entry and dedicated reward-history route (Owner approval, 16 November 2026)
 
-**Decision:** Add a prominent **Featured Ads + Rewards / الإعلانات المميزة والمكافآت** button to the authenticated member home screen. It opens the featured-ad discovery/viewing experience directly. Add a sixth Media Workspace option **Featured Ad Viewing Rewards / مكافآت مشاهدة الإعلانات المميزة** for eligibility guidance and the authenticated member's own qualified-view/reward history.
+**Decision:** Add a prominent **Featured Ads + Rewards / ** button to the authenticated member home screen. It opens the featured-ad discovery/viewing experience directly. Add a sixth Media Workspace option **Featured Ad Viewing Rewards / ** for eligibility guidance and the authenticated member's own qualified-view/reward history.
 
 **Reward rule:** Neither button press nor opening either screen, preview, carousel, category or card earns coins. Coins are credited only after a full selected-ad player session is validated server-side. Featured-ad credits carry a distinct ledger source/type (e.g. `featured_ad_reward`) but use the already approved experimental ad reward limits: 2 coins per eligible view, max 10 views / 20 coins per UTC day, and same campaign once per rolling 24 hours. No second reward or duplicate credit is created for the same qualified view. The Owner may adjust settings through the central versioned server configuration.
 
@@ -265,41 +239,36 @@ This amendment records policy approval only. It does not establish that code, te
 
 **Implementation status:** Approved requirement only. The existing timed-ad reward center is not yet a featured-ad serving system; its current reward-center placement and completion path must not be relabelled as featured ads. Backend serving, campaign geography/featured placement integration, daily and rolling-frequency reward enforcement, dedicated ledger classification, member UI/history, owner controls and exact-head tests remain required. This decision does not authorize real-money payment, production mutation, deployment or merge to main.
 
+## — 16 2026
 
-## قرارات الإعلانات والإنتاج ومركز العقود — 16 نوفمبر 2026
-
-| المعرّف | القرار | الحالة / بوابة القبول |
 |---|---|---|
-| ADS-GOV-001 | فصل صلاحيات المشرفين الإداريين للمنصة العامة عن المشرفين والمتعاقدين المتخصصين في الإعلانات وصناعة المحتوى؛ لا توريث صلاحيات بين المجالين | مواصفة مضافة؛ يلزم ربط كل callable وواجهة وقاعدة بيانات باختبارات deny-by-default |
-| ADS-GEO-001 | واجهات الاستهداف الجغرافي العشر، وحقل استهداف إلزامي، ومطابقة منظمة versioned دون استنتاج IP/لغة | مواصفة مضافة؛ يلزم geo resolver واختبارات التداخل وعدم الازدواج |
-| PROD-ROOM-001 | فريق غرفة الإنتاج خمسة أشخاص كحد أقصى بمن فيهم مشرف الإنتاج؛ المراقبون الإداريون privileged observers خارج roster | أساس validator واختبار وحدة مضاف؛ يلزم تكامل الخادم والواجهات وقواعد الوصول |
-| PROD-PUB-001 | كل إنجاز عام يحتاج موافقة مالك مستقلة مع حقوق العرض وإظهار المشاركين | أساس predicate واختبار وحدة مضاف؛ يلزم workflow خادمي وتكامل الواجهة |
-| CONTRACT-001 | مركز عقود سيادي، أربعة مشرفين قانونيين/إداريين، والتفويض بالتوقيع مستقل ومحدود وقابل للسحب | مواصفة ونماذج مضافة؛ يلزم مخزن العقود والتوقيع والتفويض والأرشفة والتدقيق |
-| CONTRACT-002 | حق الشركة/المنصة في تعليق أو إنهاء أو فسخ أو عدم تجديد العقود وفق الشروط والقانون، مع تسوية الحقوق المكتسبة وعدم ادعاء إسقاط الحقوق الآمرة | صيغ أولية مضافة؛ مراجعة قانونية محلية مطلوبة قبل الاستخدام |
-| ADS-REWARD-001 | 2 كوين/مشاهدة، 10 مشاهدات و20 كوين يومياً UTC، وحد 3 مرات لكل حملة/عضو/نافذة 24 ساعة، صورة 10 ثوان وفيديو 90% | مواصفة مضافة؛ يلزم تحديث backend الحالي الذي يستخدم حدوداً أقدم واختبارات التزامن |
+| ADS-GOV-001 | | callable deny-by-default |
+| ADS-GEO-001 | versioned IP/ | geo resolver |
+| PROD-ROOM-001 | privileged observers roster | validator |
+| PROD-PUB-001 | | predicate workflow |
+| CONTRACT-001 | / | |
+| CONTRACT-002 | / | |
+| ADS-REWARD-001 | 2 / 10 20 UTC 3 / / 24 10 90% | backend |
 
+## — 17 2026
 
-
-## قرارات الإطلاق التجريبي والتوزيع متعدد القنوات — 17 نوفمبر 2026
-
-| المعرّف | القرار المعتمد من المالك | حالة التنفيذ / بوابة القبول |
+| | Super Owner | / |
 |---|---|---|
-| LAUNCH-PAY-001 | المرحلة الأولى بلا بوابة دفع أو checkout أو تحصيل آلي؛ الاتفاق والدفع بالتواصل المباشر مع Super Owner فقط، والاعتماد اليدوي بعد تحقق خارجي موثق | مسار طلبات الشراء اليدوي موجود جزئياً؛ يلزم إثبات سجل التدقيق الكامل، حماية MFA، واختبارات عدم إصدار الكوينز قبل اعتماد المالك |
-| LAUNCH-APK-001 | موقع X-MOOD PLATFORM قناة APK الأساسية والموصى بها، وليست حصرية؛ يجوز التوزيع عبر قنوات موثوقة إضافية بموافقة المالك | أضيفت سياسة exact-host لروابط HTTPS وقائمة مضيفين معتمدة؛ يلزم ضبط النطاق الأساسي والمرايا، بناء Release موقّع، اختبار الأجهزة والنشر العام |
-| LAUNCH-SIGN-001 | كل القنوات توزع التطبيق الرسمي نفسه وبهوية توقيع X-MOOD PLATFORM المتوافقة؛ لا APK غير موقع أو Debug | workflow توقيع يدوي موجود لكنه لم يثبت تشغيله؛ النسخ الاحتياطية المشفرة والأسرار والبناء والتحقق الفعلي ما زالت بوابات مفتوحة |
-| LAUNCH-PWA-001 | تثبيت نسخة الويب كتطبيق PWA في المرحلة الأولى على Android وSafari iOS ومتصفحات سطح المكتب المدعومة | manifest وإرشادات التثبيت موجودة؛ يلزم اختبار installability فعلي لكل متصفح/جهاز وتوثيق القيود |
-| LAUNCH-IOS-001 | تأجيل التطبيق الأصلي ومتجر Apple ورسوم العضوية؛ لا يُخلط Safari PWA مع تطبيق iOS أصلي | قرار موثق؛ التسجيل الأصلي والتوقيع والاختبارات والنشر مؤجلة |
-| LAUNCH-PLAY-001 | تأجيل Google Play ورسوم Play Console إلى ما بعد نجاح التجربة وموافقة المالك | قرار موثق؛ عند الانتقال يجب إعداد حزمة المتجر المناسبة (AAB عادة للتطبيقات الجديدة) واختبار توافق التوقيع والتحديث |
-| ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع X-MOOD PLATFORM؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
-| LAUNCH-CLOUD-001 | عدم تفعيل Blaze أو خدمات/اشتراكات مدفوعة أو إجراء نشر/تغيير إنتاجي دون موافقة منفصلة وتقدير تكلفة وأهلية | قرار موثق؛ لم يتم تفعيل فوترة أو نشر إنتاجي ضمن هذا التغيير |
+| LAUNCH-PAY-001 | checkout Super Owner | MFA Super Owner |
+| LAUNCH-APK-001 | X-MOOD PLATFORM APK Super Owner | exact-host HTTPS Release |
+| LAUNCH-SIGN-001 | X-MOOD PLATFORM APK Debug | workflow |
+| LAUNCH-PWA-001 | PWA Android Safari iOS | manifest installability / |
+| LAUNCH-IOS-001 | Apple Safari PWA iOS | |
+| LAUNCH-PLAY-001 | Google Play Play Console Super Owner | (AAB ) |
+| ANDROID-REL-003 | APK AAB X-MOOD PLATFORM Play App Signing APK | workflow Universal/ABI APK AAB SHA-256 Super Owner artifact |
+| LAUNCH-CLOUD-001 | Blaze / / | |
 
-**مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
+** :** [ ](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md) [ Android Google Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). CI .
 
+## ANDROID-REL-004 — Android Firebase (17 2026)
 
-## ANDROID-REL-004 — منع إصدار Android المرتبط ببيئة Firebase غير الإنتاجية (17 نوفمبر 2026)
-
-- إعداد Flutter الافتراضي `x_mood_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
-- يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `x_mood_FIREBASE_ENV=production` صراحة.
-- يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `x_mood_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
-- أُضيف تحقق آلي لهويات Android وiOS الإنتاجية في `functions/scripts/validate-firebase-config.cjs` واختبارات لها. غياب ملف Google Services الإنتاجي أو عدم التطابق يمنع بناء الإصدار.
-- لم يُقدّم المالك بعد سر ملف Google Services الإنتاجي في هذه المراجعة، ولذلك لم يُشغّل workflow الموقّع ولم تُنتج حزم Release.
+- Flutter `x_mood_FIREBASE_ENV=nonprod` .
+- APK/AAB `x_mood_FIREBASE_ENV=production` .
+- workflow `google-services.json` `x_mood_PRODUCTION_GOOGLE_SERVICES_JSON_B64` project ID App ID API Storage bucket FlutterFire production options.
+- Android iOS `functions/scripts/validate-firebase-config.cjs` . Google Services .
+- Super Owner Google Services workflow Release.

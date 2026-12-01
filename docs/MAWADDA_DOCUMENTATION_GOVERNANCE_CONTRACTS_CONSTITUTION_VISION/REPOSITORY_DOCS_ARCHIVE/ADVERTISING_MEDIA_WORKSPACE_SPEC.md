@@ -4,13 +4,13 @@
 
 ## 1. Purpose and product boundary
 
-Build the Advertising Department as an independent, auditable subsystem within X-MOOD PLATFORM. It is not ordinary member chat plus a media upload button. It includes applicant onboarding and electronic commercial-cooperation agreements; up to five Admin Media 1–5 with individually delegated permissions; an unlimited number of approved Advertising Representatives (مندوب إعلانات معتمد); a dedicated Media Workspace separated from personal chats; structured requests with mandatory creative descriptions; secure media/link intake and previews; owner-controlled per-ad commission terms and acceptance; review, scheduling, publication, emergency pause/withdrawal and geographic distribution; durable notifications, finance handoff, audit evidence and retention controls.
+Build the Advertising Department as an independent, auditable subsystem within X-MOOD PLATFORM. It is not ordinary member chat plus a media upload button. It includes applicant onboarding and electronic commercial-cooperation agreements; up to five Admin Media 1–5 with individually delegated permissions; an unlimited number of approved Advertising Representatives ( ); a dedicated Media Workspace separated from personal chats; structured requests with mandatory creative descriptions; secure media/link intake and previews; owner-controlled per-ad commission terms and acceptance; review, scheduling, publication, emergency pause/withdrawal and geographic distribution; durable notifications, finance handoff, audit evidence and retention controls.
 
 Existing member-to-member chats, personal disappearing messages and personal retention settings must not be reused as the authority or storage model for Media Workspace.
 
 ## 2. Roles and capacity
 
-### 2.1 Super Owner (مالك المنصة)
+### 2.1 Super Owner ( )
 
 The Owner is the sovereign role. Only the Owner can appoint, suspend, reactivate and revoke Admin Media 1–5; assign and revoke each supervisor's individual permissions; set or change the commission rate for each advertisement; approve final advertising price and duration; confirm actual receipt of advertiser funds; sign/countersign representative agreements for the Company; access the advertising financial ledger and Company revenue reports; override all delegated actions; immediately pause/withdraw any campaign from every placement/feed/cache; and change global geographic configuration.
 
@@ -24,7 +24,7 @@ The Owner may optionally grant the permission advertising.campaign.publish. Even
 
 ### 2.3 Advertising Representatives
 
-The approved representative role is **مندوب إعلانات معتمد** (Advertising Representative). The number of representatives is not capped by the five-supervisor limit. Each representative has one assigned primary/home geographic scope and may select up to two additional enabled scopes (maximum three total). Representatives can create and submit their own requests, provide advertiser information, mandatory description, media/link, targeting, initial proposed price and requested duration, discuss and follow their own requests, and accept the commission terms set by the Owner for each individual advertisement. They cannot set final price/duration, confirm payment, approve/publish campaigns, manage other representatives or access general financial reports.
+The approved representative role is ** ** (Advertising Representative). The number of representatives is not capped by the five-supervisor limit. Each representative has one assigned primary/home geographic scope and may select up to two additional enabled scopes (maximum three total). Representatives can create and submit their own requests, provide advertiser information, mandatory description, media/link, targeting, initial proposed price and requested duration, discuss and follow their own requests, and accept the commission terms set by the Owner for each individual advertisement. They cannot set final price/duration, confirm payment, approve/publish campaigns, manage other representatives or access general financial reports.
 
 Appointment is inactive until both parties complete the approved electronic agreement process.
 
@@ -274,7 +274,6 @@ This specification is approved for engineering design and development on the dev
 
 Before implementation, inspect existing code, models, owner authorization, chat/message infrastructure, media pipeline, retention/legal holds, Firestore/Storage rules and tests. Reuse existing services where safe. Implement in small reviewable steps with tests. Keep the logo placeholder until the Owner supplies the official asset. Complete legal review before activating agreements or collecting sensitive data.
 
-
 ## Engineering progress note — 2026-11-16
 
 - Added the initial pure permission-domain helper at `functions/src/advertising-permissions.ts`. It defines the five-supervisor capacity, validates the explicit supervisor permission catalogue, reserves commission/payment/finance/Owner countersignature/emergency withdrawal actions to the Owner, and models the publication gates.
@@ -283,7 +282,6 @@ Before implementation, inspect existing code, models, owner authorization, chat/
 - No test command or CI workflow run has been observed for these commits. Therefore the new tests are written but **not yet executed or passed**.
 - The existing Firestore rules remain default-deny for all not-yet-implemented collections. Do not loosen them to make the new feature appear functional; implement server callables and emulator/rules tests first.
 
-
 ## 16. Owner-approved homepage placement and independent ad viewing
 
 ### 16.1 Two distinct homepage destinations
@@ -291,7 +289,7 @@ Before implementation, inspect existing code, models, owner authorization, chat/
 The X-MOOD PLATFORM main screen on both the mobile application and web platform must present two separate, peer-level destinations alongside one another:
 
 1. **Media Workspace** — the operational hub for advertising requests, collaboration applications and authorized administrative communication.
-2. **Watch Ads / مشاهدة الإعلانات** — the member-facing experience for discovering and watching eligible advertisements, with its own reward-eligibility and reward-accounting flow.
+2. **Watch Ads / ** — the member-facing experience for discovering and watching eligible advertisements, with its own reward-eligibility and reward-accounting flow.
 
 These are separate product areas, not tabs or modes of one shared section. Their navigation entries, route boundaries, access rules, data models and lifecycle responsibilities must remain distinct. A member selecting Media Workspace enters its six-option landing screen; a member selecting Watch Ads enters the ad-viewing experience directly.
 
@@ -304,7 +302,7 @@ On entry, Media Workspace presents exactly these six primary options:
 3. **Message Admin N** — a distinct route to the Super Owner administration inbox. The Owner can answer directly or assign/route the conversation to a specifically authorized Admin Media. Routing must be auditable and must not grant the assignee broader permissions.
 4. **Advertise Directly** — submit a direct advertising inquiry/request as an individual or business without requiring Advertising Representative status or a signed representative agreement.
 5. **Creator Content & Influencer Proposals** — a separate intake route for influencers, YouTubers, public-page owners, video creators, photographers and advertising-content producers who want to present their channels, published work, creator portfolio or completed campaigns directly to X-MOOD PLATFORM administration for review and possible commercial collaboration.
-6. **Featured Ad Viewing Rewards / مكافآت مشاهدة الإعلانات المميزة** — a member-facing information and history route showing the eligibility rules, qualified featured-ad views, earned coin credits and reward history. It is not an advertising-request route and does not grant coins merely when opened; members must enter the separate Watch Ads destination and complete a server-validated eligible view.
+6. **Featured Ad Viewing Rewards / ** — a member-facing information and history route showing the eligibility rules, qualified featured-ad views, earned coin credits and reward history. It is not an advertising-request route and does not grant coins merely when opened; members must enter the separate Watch Ads destination and complete a server-validated eligible view.
 
 These five options must be independently permissioned and route to their respective workflows. Direct advertiser inquiries must not be forced into the representative-only request flow.
 
@@ -361,12 +359,11 @@ The campaign delivery service may supply eligible campaign metadata to Watch Ads
 - Owner withdrawal blocks ad delivery in Watch Ads as well as all other campaign placements.
 - Reward amount and provisional view cap are defined only by section 17.4; no cash payout/redemption terms or financial promises are authorized.
 
-
 ## 17. Owner-approved Watch Ads viewing layout and experience
 
 ### 17.1 Watch Ads discovery screen
 
-The separate homepage entry **Watch Ads / مشاهدة الإعلانات** opens a dedicated ad discovery screen. Preserve the following two-zone structure:
+The separate homepage entry **Watch Ads / ** opens a dedicated ad discovery screen. Preserve the following two-zone structure:
 
 **Upper zone — featured/preview advertising strip**
 - The upper half/upper prominent area contains featured ad previews that rotate/pass in a compact, fast-moving carousel/strip.
@@ -452,11 +449,9 @@ The existing experimental starter prices and durations documented in docs/ROOMS_
 
 All present and future commercial prices, durations, variants, purchase availability and rewarded-view settings must remain centralized and Owner-editable, server-validated, versioned and audited. New Watch Ads reward settings must extend the existing economy configuration architecture where appropriate rather than create a conflicting second wallet or coin authority. Keep viewing reward ledger entries distinct by transaction type and source campaign, but integrate them with the canonical wallet/ledger service. Existing purchase gates remain closed until feature fulfillment and acceptance tests pass.
 
-
 ### Legacy client-model compatibility note
 
 A legacy Flutter model currently contains a client-side default field named adWatchRewardCoins with value 20. This is not an authoritative reward policy or server-side entitlement. During implementation, do not trust or use that client default to credit coins. Migrate the effective value to the server-authoritative owner-editable configuration specified in section 17.4, and ensure there is one canonical wallet/ledger credit path. Add compatibility tests so old clients cannot self-award or override the server value.
-
 
 ## 15. Owner-approved featured advertising showcase behavior
 
@@ -498,12 +493,11 @@ If priority campaigns exist but do not cover the current audience/geographic pla
 - Paused, withdrawn, expired, geographically ineligible or payment-gate-incomplete campaigns are never served.
 - Empty eligible inventory produces an honest empty state, not synthetic content.
 
-
 ### 15.5 Dedicated featured-ad entry point and reward-history route
 
-The Owner approves a prominent member-home entry labelled **Featured Ads + Rewards / الإعلانات المميزة والمكافآت**. Selecting it opens the featured-ad discovery experience directly, without first entering Media Workspace, the generic attendance reward center or advertiser administration.
+The Owner approves a prominent member-home entry labelled **Featured Ads + Rewards / **. Selecting it opens the featured-ad discovery experience directly, without first entering Media Workspace, the generic attendance reward center or advertiser administration.
 
-Media Workspace also contains a separate sixth option labelled **Featured Ad Viewing Rewards / مكافآت مشاهدة الإعلانات المميزة**. This route explains the reward conditions and displays only the authenticated member's qualified-view/reward history, current UTC-day progress and ledger credits when the server integration is ready. It is an information/history surface, not a second reward-claim mechanism.
+Media Workspace also contains a separate sixth option labelled **Featured Ad Viewing Rewards / **. This route explains the reward conditions and displays only the authenticated member's qualified-view/reward history, current UTC-day progress and ledger credits when the server integration is ready. It is an information/history surface, not a second reward-claim mechanism.
 
 The two entry points serve different intents:
 - Home button: discover and watch featured campaigns.

@@ -1,60 +1,54 @@
-# سجل المسميات القياسية والهوية الإدارية والعملة — X-MOOD PLATFORM 2026
+# — X-MOOD PLATFORM 2026
 
-**المعرف:** NOM-001  
-**التاريخ:** 2026-11-21  
-**المستودع:** productionhome2022-hash/x-mood-platform  
-**الفرع:** codex/X-MOOD PLATFORM-full-platform-implementation  
-**الحالة:** توجيه مالك موثق؛ توحيد الوثائق المركزية منفذ على الفرع؛ المسح البرمجي الشامل والتطبيقات لم يكتمل بعد.
+** :** NOM-001
+** :** 2026-11-21
+** :** productionhome2022-hash/x-mood-platform
+** :** codex/X-MOOD PLATFORM-full-platform-implementation
 
-## 1. المالك الأعلى
+## 1. Super Owner
 
-- المسمى الظاهر والقياسي الوحيد للمالك: **Super Owner**.
-- هوية مالك واحدة canonical UID؛ لا تنشأ هوية أو حساب مالك منفصل بسبب استعمال Owner أو Super Admin أو Super Owner في مصدر قديم.
-- في واجهات المستخدم ولوحات الإدارة والوثائق الجديدة والترجمات والإشعارات ورسائل النظام، يستعمل Super Owner.
-- قد تبقى claims أو enum أو collection fields أو identifiers legacy مثل `super_admin` لأسباب توافق، لكنها لا تظهر كاسم دور للمستخدم، ولا يعاد تسميتها قبل فحص المصادقة وقواعد Firestore/Storage وCloud Functions وAPI والبيانات والاختبارات.
+- : **Super Owner**.
+- canonical UID Owner Super Admin Super Owner .
+- Super Owner.
+- claims enum collection fields identifiers legacy `super_admin` Firestore/Storage Cloud Functions API .
 
-## 2. الإدارة العامة
+## 2.
 
-- التسمية القياسية: **Admin 1، Admin 2، …، Admin N**.
-- العدد الفعلي متغير ويحدده Super Owner ويعدله؛ لا يوجد افتراض بعدد ثابت.
-- لكل مقعد رقم/معرف ثابت لا يعاد استخدامه، وحالة مستقلة، ومجموعة صلاحيات يختارها المالك صراحة.
-- لا يعني الترقيم ترتيباً في السلطة أو تطابق الصلاحيات. ولا يحق لأي Admin إنشاء Admin آخر أو توسيع صلاحياته إلا بتفويض صريح مستقل من Super Owner.
-- لا تستخدم Admin N وحدها كاسم ظاهر لحساب؛ هي صيغة عامة للتسلسل.
+- : **Admin 1 Admin 2 … Admin N**.
+- Super Owner .
+- / Super Owner .
+- . Admin Admin Super Owner.
+- Admin N .
 
-## 3. عائلات إدارية متخصصة مستقلة
+## 3.
 
-- **Admin Media 1–5:** إدارة الإعلانات وMedia Workspace؛ بحد أقصى خمسة وفق المواصفة المصدرية، مستقلة عن الإدارة العامة.
-- **مشرف إنتاج عام 1–5:** خمسة مقاعد مستقلة وفق الدستور الحالي.
-- **مشرف إنتاج الفريق:** صلاحيات محصورة بفريقه وغرفته ومهامه.
-- **المشرفون القانونيون/الإداريون للعقود:** أربعة مقاعد تخصصية وفق الدستور وسجل العقود؛ لا توقيع دون تفويض توقيع مستقل وساري.
-- **مندوب إعلانات معتمد:** دور تجاري تشغيلي منفصل، لا يكتسب صلاحيات الإدارة أو المالك.
-- **فريق المراجعة التقنية للإنتاج:** نطاق مراجعة محدد ولا يكتسب صلاحيات عامة.
+- **Admin Media 1–5:** Media Workspace .
+- ** 1–5:** .
+- ** :** Super Owner.
 
-لا يجوز دمج هذه العائلات أو نقل صلاحيات بينها لمجرد تشابه كلمة Admin أو Supervisor. أي تعديل لأعداد المقاعد المتخصصة يحتاج الرجوع إلى مصدر القرار الخاص بها؛ مرونة عدد Admin 1…N لا تغير أعداد الأدوار الأخرى.
+Admin Supervisor. Admin 1…N .
 
-## 4. العملة
+## 4.
 
-- الاسم العربي القياسي: **بيتاكوينز**.
-- الاسم الإنجليزي القياسي: **BetaCoins**.
-- يطبق الاسم على النصوص الظاهرة والوثائق التشغيلية الجديدة والترجمات والرسائل والإشعارات والمتجر والمحفظة والجوائز والمنح.
-- يمنع استعمال «كوينز» أو «Coins» كاسم منتج بديل في واجهة X-MOOD PLATFORM؛ وقد تظل كلمة coin في سياق تقني عام أو تاريخي لا يصف اسم العملة.
-- لا تغيير تلقائي لأسماء حقول Firestore أو مفاتيح الدفتر أو API أو migration IDs أو السجلات التاريخية. أي تغيير داخلي يتطلب تحليل توافق وترحيلاً قابلاً للعكس واختبارات وقراءة رجعية.
+- : **BetaCoins**.
+- « » «Coins» X-MOOD PLATFORM coin .
+- Firestore API migration IDs . .
 
-## 5. قواعد التوحيد والتحقق
+## 5.
 
-1. المسح مطلوب في Flutter Android/iOS/PWA/Web، Cloud Functions، قواعد Firestore وStorage، الترجمات، الإشعارات، رسائل النظام، الاختبارات، الوثائق، CI وواجهات API.
-2. صنف كل تطابق إلى: مسمى واجهة، ترجمة، اسم دور تقني، claim، enum، سجل تاريخي، نص اختبار، أو اسم متغير/حقل.
-3. صحح المسميات الظاهرة أولاً مع الحفاظ على الهوية والصلاحيات.
-4. لا تستبدل النصوص آلياً داخل identifiers أو migrations أو بيانات الأعضاء.
-5. اختبر أن Super Owner وحده يملك claim المالك، وأن Admin 1…N لا يتجاوز الصلاحيات المفوضة، وأن Admin Media والأدوار المتخصصة لا تتسرب صلاحياتها.
-6. اربط كل تغيير بمعرف NOM-001 ومسار الملف وSHA ونتيجة الاختبار.
-7. لا يعتبر توثيق هذه القاعدة دليلاً على اكتمال المسح البرمجي أو قبول التطبيقات.
+1. Flutter Android/iOS/PWA/Web Cloud Functions Firestore Storage CI API.
+2. : claim enum / .
+3. .
+4. identifiers migrations .
+5. Super Owner claim Super Owner Admin 1…N Admin Media .
+6. NOM-001 SHA .
+7. .
 
-## 6. المصادر
+## 6.
 
-- `MAWADDA_UNIFIED_CONSTITUTION_2026.md` — المادة 3 والأدوار.
-- `MAWADDA_UNIFIED_PLATFORM_VISION_2026.md` — المواد 1 و8 و14.
+- `MAWADDA_UNIFIED_CONSTITUTION_2026.md` — 3 .
+- `MAWADDA_UNIFIED_PLATFORM_VISION_2026.md` — 1 8 14.
 - `OWNER_SOVEREIGN_AUTHORITY_AND_DELEGATION_CONSTITUTION.md`.
-- `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` — إدارة الإعلانات وAdmin Media.
+- `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` — Admin Media.
 - `MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md`.
-- `MAWADDA_PRODUCT_CONSTITUTION.md` — مصدر تاريخي محفوظ للمصالحة دون حذف.
+- `MAWADDA_PRODUCT_CONSTITUTION.md` — .

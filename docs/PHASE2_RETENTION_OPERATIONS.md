@@ -1,7 +1,6 @@
 # X-MOOD PLATFORM chat retention — implementation and infrastructure gate
 
-> **مرجع حاكم مُحدّث — 2026-11-28:** هذه الوثيقة تشغيلية/تاريخية وليست مصدر قرار المنتج. المرجع الملزم الحالي هو `docs/policies/RETENTION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md`. عند أي تعارض، تسود السياسة الحاكمة. العبارات التاريخية الواردة أدناه (بما فيها إعادة ضبط المؤقت بآخر نشاط أو إشعار الطرفين أو عدم تحديد صاحب اختيار الوضع) لا تمثل السياسة الحالية ولا يجوز استخدامها كمتطلبات تنفيذ.
-
+> ** — 2026-11-28:** / . `docs/policies/RETENTION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md`. . ( ) .
 
 Status: mode-aware code and emulator coverage exist on the development branch; **no production worker is deployed or enabled**. This document is subordinate to the binding constitution, especially sections 19.1–19.3.
 
@@ -50,7 +49,6 @@ Status: mode-aware code and emulator coverage exist on the development branch; *
 - These are emulator/CI results, not proof of real GCS generation/soft-delete behavior, backup/PITR semantics, deployed schedulers or production deletion.
 - Exact candidate CI, non-production live GCS tests, legal-hold/recovery tests and explicit owner policy approval remain required before any closure or activation.
 
-
 ---
 
 ## Owner-approved scope clarification — 2026-11-28
@@ -71,7 +69,6 @@ No production deployment, Firebase/Storage configuration change, destructive pro
 ## Owner decision propagation — RET-006 (2026-11-28)
 
 No bilateral participant consent, second-participant approval or veto is required to apply the retention policy. The first successful sender selects the immutable mode. No standalone retention notice is sent. The temporary-chat deadline is fixed from the first message, and the current source includes the full-conversation deletion worker and legacy clock backfill. See the binding governing record §3 and the chat/room media policy.
-
 
 ## Current development implementation delta — pending CI acceptance
 
@@ -109,7 +106,6 @@ CI failure root cause and correction:
 
 No 5,000-persona simulation engine was run as part of this reconciliation. No production Firebase/Storage configuration, production data, deployment, billing, or destructive production job was changed. The remaining acceptance gates include exact-head green CI, proof of immediate access denial, real non-production GCS generation/soft-delete behavior, backup/PITR/replica/cache handling, monitoring and retry/backlog recovery. Phase 2 must remain open until those gates have evidence.
 
-
 ## 2026-11-28 — final bounded sticker-pack reference scan removed
 
 A follow-up source review found one remaining fixed-size read in the sticker-specific expiry path: `stickerPacks.limit(500)`. This could leave references in later packs untouched even though other retention workers had moved to cursor pagination. The scan now orders by document ID and advances through every page using the shared retention batch size. The same source change is mirrored in both repositories:
@@ -119,7 +115,6 @@ A follow-up source review found one remaining fixed-size read in the sticker-spe
 - The two `functions/src/retention.ts` files have the same blob SHA after the change.
 
 **Validation remains pending:** no exact-head Functions build, emulator test or GitHub Actions run has been confirmed for these commits. This removes the identified 500-pack cap in source; it does not establish runtime success or close Phase 2. Temporary full-conversation deletion, immediate access-denial evidence, non-production GCS generation/soft-delete, backup/PITR/replica/cache behavior, and monitoring/retry/backlog recovery remain open. No production job was enabled and no simulation engine was run.
-
 
 ## 2026-11-28 — execution evidence and remaining technical blockers
 

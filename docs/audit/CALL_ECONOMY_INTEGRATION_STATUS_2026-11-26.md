@@ -1,58 +1,44 @@
-# تدقيق تكامل اقتصاد المكالمات — 2026-11-26
+# — 2026-11-26
 
-الحالة: تدقيق مرحلي داخل Full Platform؛ لا يمثل إغلاقاً نهائياً لمسار الاقتصاد أو التحصيل.
+: Full Platform .
 
-## النطاق والمرجعية
-
-- المستودع: `productionhome2022-hash/x-mood-platform`
-- فرع التنفيذ الوحيد: `codex/X-MOOD PLATFORM-full-platform-implementation`
-- وثائق الحوكمة الملزمة:
+- : `productionhome2022-hash/x-mood-platform`
+- : `codex/X-MOOD PLATFORM-full-platform-implementation`
   - `docs/governance/FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md`
   - `docs/governance/FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
-- تفويض الاقتصاد التجريبي: `docs/governance/OWNER_EXPERIMENTAL_ECONOMY_AUTHORIZATION_2026-11-26.md`
+- : `docs/governance/OWNER_EXPERIMENTAL_ECONOMY_AUTHORIZATION_2026-11-26.md`
 
-## ما ثبت وجوده
+1. Firestore Flutter .
+2. Super Owner `getOwnerGroupCallPricingPolicy` `setOwnerGroupCallPricingPolicy` Cloud Functions Super Owner Firestore .
+3. . .
+4. `validateGroupCallEntitlementPolicy` `environment: test_only` `billingEnabled: false` `isGroupCallBillingCollectionEnabled` `false` .
+5. Flutter callable : `setOwnerGroupCallPricingPolicy`.
+6. .
 
-1. تسعير المكالمات الجماعية يقرأ سياسة مالك ذات إصدار، ويحتفظ بقيم الأسعار في إعدادات Firestore، لا في واجهة Flutter بوصفها تعرفة ثابتة.
-2. دالة المالك `getOwnerGroupCallPricingPolicy` ودالة الحفظ `setOwnerGroupCallPricingPolicy` موجودتان في Cloud Functions، مع تحقق من صلاحية المالك، والتحقق من المدخلات، وزيادة الإصدار داخل معاملة Firestore، وسجل تدقيق للمالك.
-3. نموذج تسعير المكالمات الجماعية يحتوي دوال تحقق وحساب توزيع حصص وحساب حجز أقصى وتسوية نهائية حسابية. توجد اختبارات وحدات تغطي توزيع العملات والحالات الحدية.
-4. سياسة مكالمات الاختبار مفصولة صراحة عن التحصيل؛ `validateGroupCallEntitlementPolicy` تشترط `environment: test_only` و`billingEnabled: false`، و`isGroupCallBillingCollectionEnabled` تعيد `false` دائماً.
-5. استدعاء Flutter لحفظ تسعير المكالمات الجماعية يستخدم اسم callable المطابق: `setOwnerGroupCallPricingPolicy`.
-6. مسارات بدء المكالمة وتثبيت الاتصال وإنهائها موجودة، وتستخدم لقطات سياسة مدة المكالمة وحالة الاتصال، لكن ذلك لا يثبت وجود دورة تسوية مالية.
+1. ** :** `startCall` `testPricingSnapshot` `groupCallPricingSnapshot`. .
+2. ** :** `projectGroupCallTestPricingSnapshot` `policyVersion` `coinsPerMinute` `environment` `billingEnabled` `active` `version` `audioCoinsPerMinute` `videoCoinsPerMinute`. .
+3. ** :** `calculateGroupCallFinalSettlement` .
+4. ** :** / .
+5. ** :** Full Platform .
 
-## عيوب التكامل التي تمنع الإغلاق
+- `isGroupCallBillingCollectionEnabled` true .
+- `coins` `coinsBalance` / / idempotency .
+- immutable schema .
+- BetaCoins . Firebase.
 
-1. **عدم تطابق لقطة السعر:** يبدأ `startCall` بإنشاء `testPricingSnapshot` وحفظها في مستند المكالمة، بينما مسارات الموافقة المالية وطلب الانضمام تقرأ `groupCallPricingSnapshot`. هذان الاسمان لا يتطابقان.
-2. **عدم تطابق بنية اللقطة:** ناتج `projectGroupCallTestPricingSnapshot` يحتوي `policyVersion` و`coinsPerMinute` و`environment` و`billingEnabled`، بينما مسار الموافقة يقرأ حقولاً مثل `active` و`version` وسعر النمط من `audioCoinsPerMinute` أو `videoCoinsPerMinute`. لذلك لا توجد حالياً بنية عقد موحدة بين إنشاء اللقطة والموافقة.
-3. **غياب التسوية من دورة الاتصال:** `calculateGroupCallFinalSettlement` موجودة كحساب رياضي واختبار وحدات، لكن لا يظهر ربط مكتمل لها بإنهاء المكالمة أو انتهاء المدة، ولا خصم ذري أو حجز رصيد أو استرداد أو قيود دفتر محفظة خاصة بالمكالمة.
-4. **عدم اكتمال موافقة جميع الأطراف كشرط محاسبي:** توجد حقول ومسارات موافقة تجريبية، لكن لا توجد دورة متكاملة تثبت أن كل طرف وافق على لقطة موحدة قبل الاتصال، وأن الرصيد حُجز أو أُعيد عند الرفض/الانقطاع.
-5. **عدم كفاية الأدلة لإعلان تكامل كل المنصة:** هذا التدقيق يخص مسار اقتصاد المكالمات فقط ولا يغطي جميع وحدات Full Platform أو مطابقة الفروع التاريخية.
+## GitHub Actions
 
-## ضوابط التنفيذ الحالية
+- Economic phase verification — run `45839153155`: Functions call signaling Firestore Emulator.
+- Validate X-MOOD PLATFORM — run `45839153279`: Functions / / / / / . Flutter Dart Flutter .
+- X-MOOD PLATFORM Test Center — run `45839153227`: Flutter Dart Flutter . Backend/Firebase emulator .
+- `completed` `conclusion: success`.
 
-- إبقاء التحصيل مغلقاً؛ لا تغيّر `isGroupCallBillingCollectionEnabled` إلى true ولا تسمح لأي إعداد عميل بتجاوزه.
-- لا تُجرِ خصماً من `coins` أو `coinsBalance` قبل توحيد نموذج المحفظة وتحديد الحجز/التسوية/الاسترداد ومعرف idempotency ثابت لكل عملية.
-- يجب أن تكون كل قراءات وكتابات المحفظة وسجل القيود ومستند التسوية داخل معاملة خادمية واحدة، مع تحقق كافٍ من أرصدة جميع الأطراف وتعارضات التزامن.
-- يجب أن تحفظ المكالمة لقطة سعر immutable ذات schema واحد وإصدار واضح، وتربط بها موافقات الأطراف، وتُرفض أي موافقة على إصدار مختلف.
-- يجب أن تحدد السياسة بدقة قاعدة التقريب، والدقائق القابلة للفوترة، والأطراف المستحق عليها الخصم، وحدود المدة، وحالات عدم الاتصال/الرفض/الانقطاع، والاسترداد.
-- تظل BetaCoins تجريبية فقط. لا مدفوعات حقيقية أو مزود دفع أو نشر إنتاجي أو تعديل فوترة Firebase.
+## Full Platform
 
-## اختبارات GitHub Actions المرصودة عند التدقيق
+1. backend Flutter .
+2. idempotency .
+3. / .
+4. snapshots / .
+5. Firebase Emulator GitHub Actions .
+6. Super Owner . .
 
-- Economic phase verification — run `45839153155`: اكتمل بنجاح، بما في ذلك بناء Functions واختبارات الوحدات واختبارات تكامل call signaling على Firestore Emulator.
-- Validate X-MOOD PLATFORM — run `45839153279`: وظائف البناء واختبارات Functions وتكاملات التفويض/الوسائط/الهدايا/الإعلانات/المكافآت/التحقق البيومتري اكتملت بنجاح. كانت وظيفة Flutter لا تزال قيد التنفيذ عند آخر قراءة؛ تحليل Dart نجح، واختبارات Flutter كانت جارية، ولم يكن بناء الويب قد بدأ بعد.
-- X-MOOD PLATFORM Test Center — run `45839153227`: وظيفة Flutter وتحليل Dart واختبارات Flutter وبناء الويب اكتملت بنجاح. وظيفة Backend/Firebase emulator كانت لا تزال قيد التنفيذ عند آخر قراءة.
-- لا يُعلن نجاح أي تشغيل كامل قبل أن تكون جميع وظائفه في حالة `completed` مع `conclusion: success`.
-
-## خطة الإغلاق المطلوبة داخل Full Platform
-
-1. توحيد عقد لقطة السعر في backend وFlutter وواجهات الموافقة، وإضافة اختبارات عقد وتكامل تمنع اختلاف أسماء الحقول أو إصدارات السياسة.
-2. تصميم وتنفيذ حجز رصيد قبل بدء الاتصال، مع التحقق من رصيد كل طرف وفق السياسة المعتمدة، ومعرف idempotency لا يتغير عند إعادة المحاولة.
-3. تنفيذ التسوية عند الإنهاء أو انتهاء المدة، مع تحرير/استرداد الحجوزات عند الرفض أو فشل الاتصال أو الانقطاع، ومنع التسوية المكررة.
-4. كتابة قيود دفتر محفظة متوازنة وقابلة للمصالحة، مع snapshots للرصيد قبل/بعد، ومرجع المكالمة، وإصدار السياسة، والمبالغ والتوزيع.
-5. اختبار التزامن وإعادة المحاولة وانقطاع الوظيفة والإنهاء المتزامن وتغيير السياسة أثناء المكالمة، عبر Firebase Emulator وGitHub Actions داخل المستودع الأساسي.
-6. بعد نجاح كل الاختبارات ومراجعة أمنية مستقلة، يُعرض على المالك تقرير قرار منفصل بشأن السماح بتفعيل التحصيل التجريبي. لا تمنح هذه الوثيقة ذلك الإذن.
-
-## الخلاصة
-
-الأساس التجريبي للتسعير والحوكمة والحساب موجود، لكن ربط لقطة السعر والموافقة والتسوية بالمحفظة غير مكتمل. لذلك تبقى حالة المسار: **غير مكتمل — التحصيل مغلق بأمان**.

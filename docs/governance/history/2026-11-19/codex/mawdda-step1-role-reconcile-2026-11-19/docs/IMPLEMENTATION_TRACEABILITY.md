@@ -109,15 +109,12 @@ Add a dedicated workstream across the platform:
 | AI-6 Cost/commerce | Budget enforcement, hard-stop/alert tests, purchase integrity, anti-coercion review | Not implemented |
 | AI-7 Governance | Global/module/character kill switch tests, permission matrix, immutable audit and recovery drills | Not implemented |
 
-
-
 ### AI identity badge and room-link authorization additions
 
 - Every AI character displays a small, persistent, accessible AI badge on its avatar or cover only. It is a visual marker with no explanatory pop-up and no AI announcements in direct chats, public rooms, or rented private rooms. It must not resemble a human verification badge.
 - AI followers, reactions, activity and popularity are separately identified and never represented as human-member metrics.
 - Role matrix: members with server-confirmed biometric verification receive a free entitlement to post direct YouTube, Facebook, Instagram, and X/Twitter HTTPS links in DMs, public rooms, and rented private rooms. Unverified members remain blocked. Authorized room owners/moderators retain their room-scoped YouTube, Instagram/Reels, and Facebook permission. Super Owner may post any HTTP/HTTPS URL after owner-claim and fresh MFA verification.
 - Backend tests cover owner/moderator authorization, moderator revocation, non-moderator rejection, room scope, URL normalization, IDN/punycode, redirects, shorteners, lookalikes, obfuscation, and rich-preview/caption bypasses.
-
 
 ### Free biometric-verification link entitlement
 
@@ -126,7 +123,6 @@ Add a dedicated workstream across the platform:
 - Pending, failed, expired, or revoked verification does not qualify. Revocation/expiry must immediately remove the entitlement.
 - Allowed direct destinations: YouTube, Facebook, Instagram, and X/Twitter official domains (including youtu.be and youtube-nocookie.com). Shorteners including `t.co` remain blocked until safe redirect verification is implemented.
 - The biometric verification workflow itself remains a separate implementation and release gate; the link-policy wiring does not prove that biometric verification is already available.
-
 
 ## Member profile social links (owner-approved addition)
 
@@ -151,7 +147,6 @@ Add a dedicated workstream across the platform:
 - No moderator, support agent, AI, or client role may call these controls.
 - Tests: each freeze switch, already-open sessions, racing/in-flight transactions, payment callbacks, per-member restrictions, unauthorized callers, MFA freshness, missing reason, duplicate idempotency, partial/full forfeiture, insufficient balance, immutable ledger, reversal, appeal/audit completeness.
 
-
 ## Real email verification and external account ownership (approved requirements)
 
 - Registration sends a genuine, single-use, expiring email action link to the submitted address. The trusted auth provider's verified state is authoritative; client flags cannot grant verification.
@@ -162,7 +157,6 @@ Add a dedicated workstream across the platform:
 - Instagram official API eligibility limitation: Professional Business/Creator accounts only; ordinary personal accounts must not be shown as OAuth-verified if provider API does not support them.
 - WhatsApp consumer accounts have no general consumer OAuth identity flow equivalent to the other providers. Verify phone-number control with a one-time code via an approved SMS/voice or officially supported WhatsApp route, then create a wa.me contact link. Label as phone-number verified, not WhatsApp OAuth connected. WhatsApp Business onboarding is a separate business integration.
 - Tests: expired/replayed email links, wrong-address redemption, resend abuse, enumeration resistance, unverified reward denial, app-link tampering, OAuth state/PKCE mismatch, wrong provider subject, token leakage, revoked/disconnected accounts, provider scope minimization, Instagram personal-account ineligibility, and WhatsApp phone-number verification.
-
 
 ## High-assurance biometric verification, 1,500-coin reward, and entitlements (approved)
 
@@ -178,8 +172,6 @@ Add a dedicated workstream across the platform:
 - Complete DPIA and jurisdiction-specific legal review before biometric collection, including GDPR special-category data requirements where applicable. Obtain explicit consent where legally required, explain processing/retention/provider/rights, minimize raw media and template retention, encrypt transfers/storage, restrict and audit staff access, prohibit unrelated use or model training, and implement deletion/withdrawal workflows.
 - The badge must state only the assurance actually completed; liveness alone must not be represented as government-ID or identity verification.
 - Required release tests include spoof/replay/deepfake/injection, nonce/session/provider signature validation, wrong UID, duplicate-account reward farming, webhook forgery, expiry/revocation/cache invalidation, account recovery, false-reject appeal, data deletion, staff access audit, and exactly-once 1,500-coin ledger posting.
-
-
 
 ## Recurring verification leases and registration notices (approved; implementation pending)
 
@@ -230,7 +222,6 @@ Add a dedicated workstream across the platform:
 - Daily project monitoring is a separate reporting mechanism; it does not perform code changes or imply a continuously running developer. Engineering work is performed in explicit, traceable sessions and commits.
 - **Current state:** push-triggered development validation has been configured in `.github/workflows/validate.yml`. Confirm the resulting GitHub Actions run on the new workflow commit and maintain green checks on every subsequent head; do not claim successful execution until GitHub reports it.
 
-
 ## Firebase production configuration guard — 12 November 2026
 
 - Added `functions/scripts/validate-firebase-config.cjs` as a reusable fail-closed validator for the Firebase CLI project alias and registered FlutterFire Web app identity.
@@ -238,21 +229,18 @@ Add a dedicated workstream across the platform:
 - Added Node tests for matching configuration, CLI/project mismatch, FlutterFire project mismatch, wrong Web App ID, placeholder credentials, and missing/malformed options.
 - **Status:** latest validated development snapshot `70617a0a61b4458a19eddc7992129905f96852f0` passed GitHub Actions run `43269355123`: strict lockfile installs, Flutter analysis/tests/Web release build, Cloud Functions compilation/unit tests, and Firestore/Storage emulator tests all succeeded. This validates that exact PR snapshot, not production Firebase configuration, external provider integrations, or deployment. No merge or production deployment was performed.
 
-
 ## Sole-owner review authority and privacy acknowledgement (approved; partial implementation)
 
 - Constitution authority: Sections 5.3 and 7.1.
 - Product scope: owner-only silent and announced review of any available one-to-one conversation (active or ended) and member/guest files; no report/case is required as a product-level precondition.
 - Silent mode must not emit participant notifications, alter read receipts/read state, presence, typing indicators, or message/file content. Announced mode displays an administrative notice chosen by the owner.
-- Owner participation labels: “إدارة منصة X-MOOD PLATFORM”, “Super Owner”, or “مجهول”. Anonymous is a display alias only; backend identity and message provenance remain bound to the sole owner's UID. Impersonation of member accounts is prohibited.
+- Owner participation labels: “ X-MOOD PLATFORM”, “Super Owner”, or “ ”. Anonymous is a display alias only; backend identity and message provenance remain bound to the sole owner's UID. Impersonation of member accounts is prohibited.
 - Privacy policy acknowledgement is required before registration submission and before guest-session issuance or protected guest/member content access. Store policy version/hash, locale, server timestamp, actor type, UID or pseudonymous guest session, app version, and event. Material policy changes trigger renewed acknowledgement where required.
 - Backend must enforce owner-only access using server-managed platformOwner claims, recent authentication and fresh MFA/step-up; append-only tamper-evident logs capture successful and failed attempts, targets, data categories, mode, timestamps, outcomes, and actor UID. A reason/case is optional audit context, not a product-level access prerequisite.
 - Announced review now publishes the owner's explicit notice as a separate administrative message to both participants, sends generic notifications without exposing message content in the notification preview, visibly labels the notice, and binds subsequent announced-history review to the exact owner-authored notice ID. The action is idempotent and writes request/result events to the hash chain.
 - The backend now provides owner-only member conversation discovery (metadata only) and one-to-one message review. Both require the sole owner claim and recent MFA; successful list/review operations are audited before message content is read. Review is explicitly read-only and silent, with no reason/case prerequisite; an optional reason is audit context only. The Flutter owner console exposes member conversation listing and a read-only review dialog. Cursor-based pagination has now been added to both member conversation discovery and message history, with per-page audit records and cursor scope validation. Remaining gaps: guest files, member file review, comprehensive no-read-state-side-effect tests, external audit-chain anchoring and verification beyond 5,000 events, and legal/DPIA review.
 - **Current status: partial implementation, not release-ready.** Member direct-conversation metadata discovery and bounded one-to-one message review are owner-only and require a recent MFA session. The Flutter owner console exposes the review. Authenticated non-owner/MFA denials are recorded; successful review/list attempts create server-side audit entries before message data is returned. Still open: guest files, member file review, comprehensive denied/failure audit coverage, external audit-chain anchoring and verification beyond 5,000 events, explicit no-read-state-side-effect tests, and legal/DPIA review. The three owner participation labels remain separate from announced review mode, which now has its own notice-and-review workflow.
 - Release gates must include cross-account denial, non-owner denial, stale/MFA failure, silent-mode no-side-effect assertions, anonymous-label/true-actor audit binding, file URL leakage prevention, guest acknowledgement bypass prevention, policy-version re-acknowledgement, audit tamper resistance, and jurisdictional legal approval.
-
-
 
 ## Owner review pagination hardening — 12 November 2026
 
@@ -263,7 +251,6 @@ Add a dedicated workstream across the platform:
 - Added unit coverage for valid/default/invalid cursor inputs, member scoping inputs, and bounded page sizes.
 - **Validation state:** implementation is committed to the development branch; the GitHub Actions validation run for the new head must complete successfully before this work is marked tested. No local test run or production deployment is claimed.
 
-
 ## Owner-review hash-chained audit events — 12 November 2026
 
 - Added canonical SHA-256 event hashing with stable recursive key ordering, monotonically increasing sequence numbers, and previous-event hash linkage.
@@ -272,8 +259,6 @@ Add a dedicated workstream across the platform:
 - Added unit tests for stable canonical hashes, complete-chain verification, edited-event detection, previous-hash tampering, missing sequence entries, and head mismatch.
 - **Scope and limitation:** the chain applies to new owner-review events routed through this helper. Historical audit records are not retroactively chained. The chain head and entries currently reside in the same Firebase project; this detects accidental or partial tampering but is not an independent immutable anchor against a project administrator who can rewrite both. An owner-only verification callable and Super Owner console control now verify the complete chain up to 5,000 events. External signing/anchoring and paged verification beyond 5,000 events remain open release hardening items.
 - **Validation state:** owner participation hash-chain integration and announced-review failure-audit handling passed the full CI suite on `1d383176b5242e66da2c3c4b2413e3cc2913f977` in run `43276736215`, including Flutter analysis/tests/Web release build, Cloud Functions compilation/unit tests, and Firestore/Storage emulator tests. This documentation-only update must still pass its own head CI. No local test execution or production deployment is claimed.
-
-
 
 ## Secure media intake foundation — 13 November 2026
 
@@ -285,7 +270,6 @@ Add a dedicated workstream across the platform:
 - Firestore rules deny all client access to media metadata and audit collections; Storage rules continue to deny all client reads and writes, including quarantine paths. Emulator regression tests cover these denials.
 - **Open before release:** integrate a trusted malware/content scanner and safe image/video/audio processing pipeline; enforce upload size at the signed-upload transport layer rather than only at finalization; add per-account quotas/rate limits and abandoned-upload cleanup; add owner UI; add signed URL leakage/expiry tests, storage emulator/integration tests for callable behavior, and verify the actual production bucket CORS/configuration. Do not set `security_approved` or expose media to members until scanner verdicts are authenticated and tested.
 - **Validation:** implementation commits are on the development branch. GitHub Actions validation for the latest branch head must pass before this milestone is called tested. No local tests, production Firebase changes, or deployment are claimed.
-
 
 ## Owner-only member and guest media review — 13 November 2026
 
@@ -314,7 +298,6 @@ Remaining phase-two closure items:
 - Enforce upload-size limits at the transport boundary, add per-account quotas/rate limits, and test abandoned-upload cleanup.
 - Validate real Firebase bucket configuration/CORS and owner MFA lifecycle in a non-production Firebase project; complete device/platform verification.
 
-
 ## Signed media URL lifetime policy — 13 November 2026
 
 - Centralized the V4 signed URL lifetime values in `media-security.ts` and wired both upload-intent and owner-inspection signing to that helper: five minutes for upload and 60 seconds for owner inspection.
@@ -322,7 +305,6 @@ Remaining phase-two closure items:
 - **Important bearer-link limitation:** a Cloud Storage V4 signed URL is reusable by anyone who obtains it until it expires (or the underlying object/credentials are invalidated). The current implementation does not provide one-time redemption or replay prevention. The UI therefore continues to withhold preview links; do not describe these links as single-use.
 - These tests validate the application expiry values passed to the signer. They do not yet exercise Cloud Storage's actual expiry enforcement, URL leakage, or post-expiry HTTP behavior; those require a Storage integration test.
 - Audit retention/export and media retention/deletion remain unconfigured. No automatic deletion schedule has been introduced because the product/legal retention period has not been approved.
-
 
 ## Phase 2 — media security implementation checkpoint (13 November 2026)
 
@@ -332,7 +314,6 @@ Remaining phase-two closure items:
 - These commits are implementation work, not yet validated until the current exact-head CI completes. The existing green baseline remains commit `8438775ffc5a0ec4535d69fbdf3a0a07fc4566d5`, run `43375529010`.
 - Still open: real HTTP PUT/GET signed URL behavior against a dedicated non-production GCS bucket (including expiry, create-only replay/overwrite and generation checks); replace the owner inspection bearer URL handoff with an authenticated streaming preview; integrate a trusted malware scanner and isolated content processing; expired-intent cleanup and abandoned-reservation recovery; retention/export/legal-hold policy approval; App Check/MFA lifecycle and real-device verification.
 - Do not treat the new quota defaults as owner-approved production policy. Do not enable member delivery or `security_approved` until a trusted scanner verdict and safe processing pipeline are verified. No production Firebase changes, merge, or deployment.
-
 
 ## Phase 2 — secure media hardening update (13 November 2026)
 
@@ -346,7 +327,6 @@ Remaining phase-two closure items:
 - Still open before phase-two exit: deploy and verify the scanner in non-production (including EICAR detection, clean samples, malformed/oversized objects, stale generation, bad HMAC, duplicate callback and retry behavior); execute the real-GCS HTTP test; initialize App Check in Flutter and verify supported platforms; finish safe processing for video/audio/PDF; confirm retention/legal-hold and audit-retention/export policy; test actual bucket CORS, IAM, MFA lifecycle and device flows.
 - No production Firebase data, bucket configuration, rules, deployment, merge or destructive retention action was changed or authorized.
 
-
 ## Owner-approved follow-up requirements — 13 November 2026
 
 | Requirement | Required implementation | Current status |
@@ -359,7 +339,6 @@ Remaining phase-two closure items:
 
 These additions are Phase 1/2 scope only. Phase 3 remains paused pending the owner's separate proposal and approval.
 
-
 ## Owner identity and configurable payment-channel amendment — 13 November 2026
 
 - The Owner and Super Owner labels belong to one human and one canonical owner UID. There must be no second independent owner/Super Owner identity. Internal claims may be aliases, but all privileged operations resolve to the same canonical owner.
@@ -369,7 +348,6 @@ These additions are Phase 1/2 scope only. Phase 3 remains paused pending the own
 - Implementation and acceptance are open: canonical owner UID/claim migration audit, owner payment-channel settings UI and callable, manual request/conversation lifecycle, provider adapter/webhook signature/replay/refund/reconciliation tests, and end-to-end issuance gating.
 - Automated checkout remains disabled and no provider, bank account, payment contract or credential is assumed to exist.
 
-
 ## Current Firebase/CI reconciliation — 15 November 2026
 
 - The default development Firebase target is mawda-platform-nonprod-2026; production mawda-app-2026 remains an explicit separate target.
@@ -378,7 +356,6 @@ These additions are Phase 1/2 scope only. Phase 3 remains paused pending the own
 - The actual production Storage bucket remains unresolved because the historical owner-supplied config and current production Flutter options use different bucket suffixes. Do not enable media until the owner independently verifies the real bucket and non-production signed URL/CORS/IAM/deletion tests pass.
 - Android/iOS native build validation is separate from physical-device acceptance and release signing.
 - The latest evidence and current open gates are tracked in the canonical [Approved Decisions and Traceability Register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) and [Release Readiness Checklist](RELEASE_READINESS_CHECKLIST.md). Historical run IDs above remain historical evidence only.
-
 
 ## Unified owner-approved commercial, retention and rewards workstream — 15 November 2026
 
@@ -404,7 +381,6 @@ Source of truth: [Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_
 
 ### Current baseline warning
 Existing implementation records include mode-aware seven/thirty-day text retention (temporary full-chat deletion remains open), store purchase/entitlement coverage, and partial owner free-entitlement grants. Those do not establish temporary inactivity deletion, Media Saver, the generalized pricing engine, attendance schedules, ad completion verification, free coin grants or group/room collective grant workflows. Each remains separately tracked until the tests above pass on an identified commit.
-
 
 ## Owner-directed three-stage execution order — 2026-11-16
 
@@ -436,25 +412,19 @@ The featured policy helper is preparatory code only. It must not be presented as
 
 The Creator Content & Influencer Proposals route is an approved fifth Media Workspace destination. Its first authenticated intake slice now exists on the development branch, but the route is not end-to-end complete. It must use the existing campaign, media-security, Owner approval, payment-confirmation, audit and geographic-targeting authorities; it must not create a parallel advertising or wallet subsystem.
 
-
 **Latest advertising implementation note — 16 November 2026:** The homepage featured-ad entry and sixth Media Workspace reward-guidance route are present as UI scaffolding. The dedicated featured campaign serving and wallet-credit path remain intentionally unavailable until their server-side eligibility, daily caps, rolling cooldown, payment/approval gates, audit and member-history integration are complete and tested.
 
+## — X-MOOD PLATFORM (2026-11-16)
 
-## تحديث تنفيذ — بوابة صُنّاع X-MOOD PLATFORM وقرار الويب الحصري (2026-11-16)
+- X-MOOD PLATFORM / .
+- Callable submitProductionApplication App Check idempotency .
+- Callable optimistic version checks .
+- Super Owner .
+- Media Workspace . .
 
-أضيفت في فرع التطوير، دون تشغيل اختبارات أو محاكاة في هذه الدفعة:
-- نموذج تقديم طلب عضوية صُنّاع X-MOOD PLATFORM مع مسار عضو إنتاج/مرشح إشراف، التخصصات العشرة، الخبرة والأدوات والمشاريع والشركات والإنجازات وروابط السيرة وملف الأعمال ووصف الدور وإجابات المقابلة وموافقة مستقلة على تجربة إبداعية وتأكيد الحقوق.
-- Callable خادمي باسم submitProductionApplication مع App Check وهوية موثقة وبوابة الويب الحصرية، تحقق مركزي للمدخلات، idempotency، تخزين طلب غير مفعل، وسجل تدقيق.
-- Callable للمالك لعرض الطلبات ومراجعتها مع optimistic version checks وانتقالات حالات محددة وسجل تدقيق.
-- شاشة مراجعة للمالك مرتبطة بلوحة Super Owner وتظهر على الويب فقط.
-- ربط نموذج العضوية في Media Workspace مع الويب فقط. لا ينشأ دور أو صلاحية إنشاء غرف بمجرد التقديم أو القبول المبدئي.
-
-حدود مهمة:
-- لم يتم بعد ربط قبول الطلب بتوقيع اتفاقية العضوية النهائية أو منح الدور والصلاحيات؛ تبقى هذه خطوات مستقلة ومقفلة.
-- التحقق من App Check يعتمد قائمة x_mood_LEGAL_PORTAL_APP_IDS الفارغة افتراضياً. لا يمكن تشغيل البوابة القانونية/المهنية قبل إضافة App IDs الموثقة لبوابة الويب وواجهة سطح المكتب المعتمدة في بيئة غير إنتاجية. لا تضف App IDs لتطبيق Android أو iOS.
-- تطبيق Android وiOS يبقيان خارج التسجيل المهني والعقود والمراسلات القانونية والتوقيع. يجب أن تبقى بقية وظائف التطبيقين مستقلة ومتاحة وفق صلاحياتها وسياساتها.
-- لم يُشغّل Flutter Analyze أو TypeScript build أو unit/emulator/integration tests في هذه الدفعة؛ لا يوجد ادعاء نجاح اختبار أو جاهزية إطلاق.
-
+- App Check x_mood_LEGAL_PORTAL_APP_IDS . / App IDs . App IDs Android iOS.
+- Android iOS . .
+- Flutter Analyze TypeScript build unit/emulator/integration tests .
 
 ## 2026-11-16 — Production application review audit atomicity
 
@@ -464,14 +434,12 @@ The Creator Content & Influencer Proposals route is an approved fifth Media Work
 - Implementation commit: `44d2b37bc546aa1245ca5309edba8cc16da40e03`.
 - Validation status: source updated on the development branch; TypeScript build, unit tests, emulator tests, and CI have **not yet been run on this commit**. Do not treat this as verified until exact-head checks pass.
 
-
 ## 2026-11-16 — Voluntary creative-trial consent
 
 - Corrected the production membership application form so consent to a possible non-commercial creative assessment remains optional and independent. Applicants must confirm the accuracy/rights declaration, but declining the creative-trial invitation no longer blocks submitting the membership application.
 - The server validator already accepts either boolean value for `creativeTrialConsent`; no server-side consent weakening was introduced.
 - Implementation commit: `ed2f5330260f5dd25e95e70ed069918766fde388`.
 - Flutter analysis/widget tests have not yet run on this commit.
-
 
 ## 2026-11-16 — App Check client integration blocker (Issue #19)
 
@@ -481,7 +449,6 @@ The Creator Content & Influencer Proposals route is an approved fifth Media Work
 - Tracked as [Issue #19](https://github.com/productionhome2022-hash/x-mood-platform/issues/19). The portal callables are not yet proven operational. Do not weaken App Check or add Android/iOS IDs to the allowlist.
 - Next safe work: add a compatible FlutterFire App Check dependency and web initialization using an owner-provided Firebase-registered site key; update the lockfile with the pinned Flutter toolchain; then validate in a dedicated non-production Firebase app after explicit authorization. No production Firebase change is authorized.
 
-
 ## 2026-11-16 — Room rental idempotency and lifecycle integrity
 
 - Room rental creation and renewal request IDs are now bound to the original request details; conflicting retries fail closed and cannot be treated as successful replays.
@@ -490,14 +457,12 @@ The Creator Content & Influencer Proposals route is an approved fifth Media Work
 - Implementation/test commits: `3782b0576a3e494d8027e355e388298925e194ca`, `c244e81c90c84fe7609a218ceff8fa9a4e610b41`, `5de6a9e3309f75cd4ba59bb3df309663ed4f3446`, `e66b74ad64d67351fa391832ac2c9026e450035b`.
 - Automated tests have not yet run on this exact branch head. Cancellation/refund remains unimplemented pending explicit owner policy; no financial refund behavior was assumed.
 
-
 ## 2026-11-16 — Reject invitations to inactive rooms
 
 - `inviteMemberToRoom` now rejects invitations unless the target room is in `active` status. This aligns invitation creation with `joinRoom`, which already rejects frozen/closed rooms.
 - Added an emulator integration assertion that a room owner cannot create a new invitation after closing the room.
 - Implementation commit: `64f2e9c8710dd36d867e08387e5f338e6de3d7a0`; test-source commit: `32d3bffb293b8e5e43de40c58c97c6d112e9a7c5`.
 - Test execution is not claimed: Firestore Emulator integration has not been run on this branch head.
-
 
 ## 2026-11-16 — Store purchase idempotency binds confirmed price
 
@@ -506,7 +471,6 @@ The Creator Content & Influencer Proposals route is an approved fifth Media Work
 - Added unit coverage for matching and conflicting member/item/price combinations.
 - Implementation commits: `3a7b76f41564a6d8c7bc09a5ce50d72356294448`, `282bd777367d976cb7129498c102c896329d8ab9`; test commit: `58cfab19f98c9ebb634547386a2996a1f24e9317`.
 - Tests have not been executed on this branch head; source-level test coverage was added only.
-
 
 ## 2026-11-16 — Media processor boundary tests and documentation alignment
 
@@ -539,7 +503,6 @@ The Creator Content & Influencer Proposals route is an approved fifth Media Work
 - Preserved the legacy counter as a conservative migration floor during reads: the greater of the new scoped counter and old counter is enforced, so rollout does not reset historical claim counts. Legacy ambiguous ownership may conservatively deny an additional claim but cannot increase a member's allowance.
 - Added unit tests for stable hashes, underscore-collision separation, and invalid identifiers. Firestore emulator/integration and TypeScript build remain unexecuted in this session.
 - Commits: `2d3dba74195cd9c2b6bb678ea0646e38b9721a45`, `457e7773157d6ea493ccb11bea81f2742dae6a4d`, `6e25af97333c1c236d4f4a5f21fd453c7147be42`, `10aae3aaf01b92f6b134b52700f26aa0a953d699`.
-
 
 ## 2026-11-16 — Timed-ad legacy counter collision integration regression
 
@@ -576,7 +539,6 @@ Status: **implemented in source; automated validation pending; device/network ac
 - Validation boundary: test source is committed, but Flutter formatter, analyzer and widget tests have **not** yet completed in this session. The change remains pending exact-head CI and real browser/device viewport verification.
 - No backend behavior, Firebase resources, production data, payment configuration, or release channel was changed.
 
-
 ## 2026-11-18 — Call deadline re-entry hardening and CI coverage
 
 - Static review found that `markCallConnected` returned the previously stored connected state before independently checking whether the five-minute server deadline had elapsed. Other call operations and the scheduled cleanup already expired overdue sessions, but a stale/replayed connection-confirmation request could still receive a successful idempotent response until another expiry path ran.
@@ -586,7 +548,6 @@ Status: **implemented in source; automated validation pending; device/network ac
 - Commits: backend fix `cc7a7c73db63e87dc29ef31e2ef93711ac809b9e`; integration regression `c67a11c2e94993eb4cf707c1c262c710e97d8acc`; CI workflow `7c8e6985ddf11ef32417e7b61c1bce9fe373cf9a`.
 - Validation status: code and test changes are committed; exact-head CI/emulator results are pending. This is a narrow signaling lifecycle hardening, not completion of paid call entitlements, metered billing, quota display, or real-device WebRTC acceptance.
 - No Firebase production resources, billing, TURN secrets, production data, merge, or deployment were changed.
-
 
 ## 2026-11-18 — Timed reward-ad discovery and exact-head regression
 
@@ -599,7 +560,6 @@ Status: **implemented in source; automated validation pending; device/network ac
 - Exact-head CI evidence: GitHub Actions run `44179510781` completed successfully on this SHA. Both Flutter UI analysis/widget tests and the retention/room reservation emulator regression job (which also runs call signaling and timed-ad reward integration tests) succeeded. The standalone `Validate X-MOOD PLATFORM` workflow was still running at the time of this traceability update; its outcome must be checked separately.
 - Scope boundary: this fixes campaign discovery ordering only. It does not complete geographic featured-ad campaign serving, the separate featured showcase UI, advertising intake/review/payment workflows, or release acceptance. No production Firebase resources, billing, deployment, merge to `main`, or production data were changed.
 
-
 ## 2026-11-18 — Reward-center campaign discovery parity
 
 - Follow-up UI-to-backend tracing showed that `RewardCenterScreen` loads campaigns through `getRewardCenter`, while the earlier campaign-discovery regression covered `getActiveTimedAdCampaigns`. The reward-center endpoint still queried the first 100 published campaigns and applied placement/date filters afterward, so the same expired-campaign prefix could hide a valid campaign in the actual member screen.
@@ -609,7 +569,6 @@ Status: **implemented in source; automated validation pending; device/network ac
 - Exact-head CI evidence: domain-regression run `44180452013` completed successfully on this SHA. Flutter UI analysis/widget tests and the retention/room-reservation emulator job both succeeded; the latter includes the timed advertising and reward-ledger integration suite.
 - The separate full validation workflow for this exact SHA was queued at the time of this documentation update; do not infer web build or full validation success from domain regression alone.
 - No reward policy values, campaign pricing, production Firebase resources, billing, production data, deployment, or merge to `main` were changed.
-
 
 ## 2026-11-18 — exact-head CI and priority-gap reconciliation
 
@@ -657,7 +616,6 @@ No production Firebase/Google Cloud resource, live member data, billing setting,
 - No code was ported from the divergent draft branches in this audit. No tests or builds were run on this documentation commit. Exact-head CI must be run after each subsequent source integration.
 - **Economic phase status: OPEN.** Follow the controlled order and closure criteria in the linked audit. No merge to `main`, deployment, production mutation, billing activation or paid-resource activation is authorized.
 
-
 ## 2026-11-19 — manual coin payment and financial replay hardening
 
 - Ported the compatible payment/wallet hardening from the isolated economic port branch into the official development branch in small source/test changes; no wholesale branch merge was performed.
@@ -668,13 +626,11 @@ No production Firebase/Google Cloud resource, live member data, billing setting,
 - **Validation status:** source and test files are committed, but no local build, unit test, emulator run, Flutter analysis or exact-HEAD CI result has been verified in this execution. Do not treat the work as tested or closed until the exact current SHA passes the configured workflows.
 - No payment provider, automated checkout, production Firebase resource, production wallet, paid service, deployment or `main` merge was changed. Existing owner-controlled prices and payment-mode selection remain authoritative.
 
-
 ## 2026-11-19 — read-only wallet reconciliation foundation
 
 - Added the pure read-only `reconcileWalletLedger` helper and unit tests. It distinguishes `consistent`, `mismatch`, `incomplete`, and `corrupt`; legacy rows without balance snapshots remain `incomplete`, and malformed arithmetic/continuity is reported rather than auto-corrected.
 - Added owner-only `getOwnerWalletReconciliation`, a read-only diagnostic for one member's `walletLedger`. It inspects at most 1,000 entries and explicitly reports truncated or unorderable history as `incomplete`; it does not auto-correct or rewrite historical rows. There is not yet pagination beyond that cap, an owner UI, or a cross-domain scan across transfer/platform/store/room/advertising ledgers. Historical balances are never mutated.
 - Validation status: test source is committed, but the exact current development SHA has not yet been built or tested in this execution.
-
 
 ## 2026-11-19 — owner-scoped payment policy and featured-ad financial records
 
@@ -684,20 +640,17 @@ No production Firebase/Google Cloud resource, live member data, billing setting,
 - Added unit and Firestore-emulator integration tests for payment-policy validation, CHF/JPY currency precision, owner policy versioning, empty unconfigured pricing, featured-ad event replay integrity, payment gating and non-activation.
 - Validation status: all changes are committed to the official development branch, but no exact-HEAD Functions build, emulator run, Flutter analysis or CI conclusion has been verified in this execution.
 
-
 ## 2026-11-19 — terminology audit scope and main-branch boundary
 
 - The current official development branch has had the legacy visible labels found in its inspected Flutter screens, model comments, economic/advertising documents and server-generated role text updated. The PR #33 governance branch has separately received the canonical role names and the relevant source/comment cleanups.
 - A repository search against the default `main` branch still finds old visible strings in legacy files including `lib/screens/super_admin_screen.dart`, `lib/screens/chat_room_screen.dart`, `lib/screens/landing_page.dart`, and `lib/services/room_billing_service.dart`; some of those files are absent from the current development branch. These are not silently changed on `main` because the owner has reserved merge and production authority.
 - Therefore, do not claim that every branch and every historical file is globally clean yet. The remaining `main`-branch labels must be resolved through an owner-approved integration/merge, followed by a full-tree audit on the resulting development SHA.
 
-
 ## 2026-11-19 — group-call economic P0 gate
 
 - The official development branch currently exposes one-to-one call signaling callables (`startCall`, `respondToCall`, `markCallConnected`, `sendCallSignal`, `getCallSignals`, `endCall`, `getCallIceConfiguration`, `getActiveCall`). It has no integrated group-call economic start/join/settlement/charging callables.
 - Do not activate or port group-call billing from the isolated economic branch as a complete feature. The P0 evidence gaps remain: trusted media-provider participant/usage evidence, complete participant lifecycle and reconnect accounting, server-side entitlement checks for every participant, reservation and atomic partial settlement, large-room SFU architecture/cost/security review, UI acceptance, and 5,000-person simulation.
 - Group-call billing must remain absent/fail-closed until the full evidence chain and concurrency/replay tests are implemented and accepted. No call prices or charging durations are inferred here.
-
 
 ## ROLE-001 — Administrative role capacity and lifecycle (19 November 2026)
 

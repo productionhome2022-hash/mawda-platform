@@ -1,4 +1,4 @@
-> **تنبيه حوكمي — 2026-11-21:** هذه الوثيقة تاريخية فقط وليست إذناً بالتشغيل. يحظر GOV-SIM-5000-001 تشغيل أو استدعاء محاكاة 5,000 شخصية أو أحمالها/دورات حياتها في مستودع المنصة. لا يُشغّل أو يُعدّل المختبر المستقل دون تكليف صريح منفصل من المالك. المرجع التشغيلي الحالي: [حدود التطوير والمحاكاة](DEVELOPMENT_AND_SIMULATION_BOUNDARY.md) و[سجل القرارات](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md).
+> ** — 2026-11-21:** . GOV-SIM-5000-001 5,000 / . Super Owner. : [ ](DEVELOPMENT_AND_SIMULATION_BOUNDARY.md) [ ](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md).
 
 # X-MOOD PLATFORM synthetic persona load testing
 

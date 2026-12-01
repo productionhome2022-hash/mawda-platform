@@ -9,20 +9,20 @@
 
 The completed-member home screen must present these primary sections in this order:
 
-1. **استكشاف الأعضاء** — member discovery and the previously approved discovery filters.
-2. **الأعضاء** — member directory/presence presentation, including online and offline states; members with currently valid paid visibility/priority entitlements receive the approved priority placement. Card/avatar sizes and responsive density must be consistent and accessible.
-3. **المتاجر والاقتصاد** — one clear entry to the central store experience, covering Coins, Beta Coins, premium features, badges, titles, VIP and other owner-approved catalog categories. This is one navigation entry, not permission to duplicate economic engines or invent products/prices/quotas.
-4. **قسم مشاهدة الإعلانات** — a distinct primary section. Inside it:
-   - **الإعلانات العادية** — geographic ad browsing, with explicit region selection from the approved geographic taxonomy and server-verified viewing eligibility/completion.
-   - **مشاهدة الإعلانات المميزة** — a separate subsection, geographically filtered and governed by its own eligibility/placement rules.
+1. ** ** — member discovery and the previously approved discovery filters.
+2. ** ** — member directory/presence presentation, including online and offline states; members with currently valid paid visibility/priority entitlements receive the approved priority placement. Card/avatar sizes and responsive density must be consistent and accessible.
+3. ** ** — one clear entry to the central store experience, covering Coins, Beta Coins, premium features, badges, titles, VIP and other owner-approved catalog categories. This is one navigation entry, not permission to duplicate economic engines or invent products/prices/quotas.
+4. ** ** — a distinct primary section. Inside it:
+- ** ** — geographic ad browsing, with explicit region selection from the approved geographic taxonomy and server-verified viewing eligibility/completion.
+- ** ** — a separate subsection, geographically filtered and governed by its own eligibility/placement rules.
 5. **Media Workspace** — a distinct primary section beside the ad-viewing section, retaining its production, creator, collaboration, representative, advertiser and administrative workspace routes.
-6. **العقود والتوثيق القانوني** — reserve a clear primary navigation location in the home architecture. Detailed implementation is deferred until the owner authorizes that phase after integration/merge work is complete.
+6. ** ** — reserve a clear primary navigation location in the home architecture. Detailed implementation is deferred until the owner authorizes that phase after integration/merge work is complete.
 
 Other existing navigation destinations (profile, messages, stories, rooms, notifications, safety, wallet, rewards and owner console) must remain reachable and must not be silently removed. They may be placed in secondary navigation/utility areas without displacing the six primary sections above.
 
 ## 2. Featured-ad floating shortcut
 
-A separate floating action shortcut must open **مشاهدة الإعلانات المميزة** directly. It is not a third primary home section and must not replace the nested entry inside **قسم مشاهدة الإعلانات**.
+A separate floating action shortcut must open ** ** directly. It is not a third primary home section and must not replace the nested entry inside ** **.
 
 The owner referenced previously agreed visibility exceptions. Their exact complete list was not present in the source files inspected during this audit. Therefore the floating shortcut's final show/hide conditions are a blocking requirement: do not invent exceptions or implement unconditional visibility until those approved conditions are recovered and recorded.
 
@@ -33,7 +33,7 @@ The owner referenced previously agreed visibility exceptions. Their exact comple
   - Current order includes profile, messages, stories, discovery, featured ads/rewards, reward center, wallet, rooms, conditional Super Owner, Media Workspace, and shop.
   - It does not implement the owner-approved primary ordering above.
   - Featured ads are currently a normal `FilledButton`, not a floating shortcut.
-  - No dedicated primary **قسم مشاهدة الإعلانات** entry exists.
+- No dedicated primary ** ** entry exists.
 - `lib/screens/featured_ads_screen.dart`
   - Contains a geographic selector and a placeholder state saying no eligible campaigns are currently available.
   - It does not currently render a live campaign feed.
@@ -57,7 +57,7 @@ The owner referenced previously agreed visibility exceptions. Their exact comple
 
 ## 4. Confirmed implementation gaps
 
-1. No dedicated home entry named **قسم مشاهدة الإعلانات** with the required two nested destinations.
+1. No dedicated home entry named ** ** with the required two nested destinations.
 2. No verified ordinary geographic member ad-feed screen/service was found in the inspected screen and callable entry points.
 3. Featured-ad UI currently shows a placeholder rather than a live campaign feed.
 4. Featured-ad reward policy helpers exist, but the inspected member UI does not demonstrate a complete server-authoritative featured viewing session, heartbeat, completion, idempotent claim and member reward-history flow.
@@ -90,7 +90,7 @@ The owner referenced previously agreed visibility exceptions. Their exact comple
 ## 6. Delivery sequence
 
 1. Reconcile advertising requirements and current callable/service contracts; document whether the existing timed-ad engine can safely support either member-facing ad category.
-2. Implement the **قسم مشاهدة الإعلانات** hub with separate ordinary and featured destinations; do not expose a fake live feed.
+2. Implement the ** ** hub with separate ordinary and featured destinations; do not expose a fake live feed.
 3. Implement and test ordinary geographic delivery end to end.
 4. Complete featured delivery, reward claims and history end to end.
 5. Add the floating featured shortcut only after the exact visibility exceptions are recovered and tested.

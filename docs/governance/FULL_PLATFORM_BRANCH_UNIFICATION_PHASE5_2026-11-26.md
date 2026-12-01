@@ -1,92 +1,84 @@
-# المرحلة الخامسة — فحص دلالي موجه للتغييرات عالية الأثر
 
-التاريخ: 2026-11-26  
-المستودع: `productionhome2022-hash/x-mood-platform`  
-الفرع الوحيد المعتمد: `codex/X-MOOD PLATFORM-full-platform-implementation`  
-المرجعان الحاكمان: `FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md` و`FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
+: 2026-11-26
+: `productionhome2022-hash/x-mood-platform`
+: `codex/X-MOOD PLATFORM-full-platform-implementation`
+: `FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md` `FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
 
-## 1. فحص مباشر لملفات محددة من الفروع التاريخية
+## 1.
 
-تمت قراءة النسخ الفعلية من Full Platform ومن الفروع التاريخية، لا الاكتفاء بعدد commits أو الملفات.
+Full Platform commits .
 
-### 1.1 التحقق من أهلية المكالمة المباشرة
+### 1.1
 
-المصدر: `codex/phase1-direct-call-transaction-revalidation-2026-11-20`  
-الملف: `functions/src/room-call-policy.ts`
+: `codex/phase1-direct-call-transaction-revalidation-2026-11-20`
+: `functions/src/room-call-policy.ts`
 
 - Full Platform blob: `7941f63dca354599f8a4d88f0f2092d1d674e795`
-- المصدر التاريخي blob: `8105298a68d48af8b3014be6f91c7732f112bb32`
-- محتوى الملف التاريخي موجود بالكامل داخل ملف Full Platform، وFull Platform أطول (109 أسطر مقابل 95).
-- الدالة `areDirectCallParticipantsEligible` موجودة في Full Platform مع تحقق UID ومصفوفة المشاركين ولقطات الحساب ومنع الحظر والتوافق العمري.
-- اختبار Full Platform كان يفتقد حالات العضوية وإعادة التحقق من مكالمة مباشرة في ملف `functions/test/room-call-policy.test.js`، رغم وجود دوال الحماية في المصدر.
-- أضيفت إلى اختبار Full Platform حالات بقاء كل أعضاء الغرفة صالحين، ورفض snapshots ناقصة/مفقودة، والتحقق من المحادثة ذات العضوين تحديداً، ومنع اختلاف UID والتكرار، والتحقق من الفئة العمرية والحظر المتبادل والمدخلات المشوهة.
-- التعديل لا ينقل ملف المصدر القديم؛ بل يضيف تغطية موجهة إلى اختبار Full Platform الحالي.
+- blob: `8105298a68d48af8b3014be6f91c7732f112bb32`
+- Full Platform Full Platform (109 95).
+- `areDirectCallParticipantsEligible` Full Platform UID .
+- Full Platform `functions/test/room-call-policy.test.js` .
+- Full Platform snapshots / UID .
+- Full Platform .
 
-### 1.2 سعة مكالمات الغرف
+### 1.2
 
-المصدر: `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2`  
-الملف: `functions/src/room-call-policy.ts`
+: `codex/X-MOOD PLATFORM-group-call-capacity-2026-11-20-r2`
+: `functions/src/room-call-policy.ts`
 
-- Full Platform والمصدر التاريخي متطابقان تماماً.
-- SHA في كليهما: `7941f63dca354599f8a4d88f0f2092d1d674e795`.
-- فرق الفرع في `index.ts` يتضمن تصحيح fixture اختبار السعة بحيث لا ينشئ غرفة صوت بسعة أقل من الحد الأدنى 5 عند اختبار أعداد صغيرة.
-- لا يثبت ذلك وجود كود إنتاج فريد مفقود؛ التغيير الظاهر في الالتزام الطرفي تعديل بيانات اختبار. لم يتم نقله في هذه المرحلة لعدم استكمال مقارنة كامل ملف الاختبار والسياق.
+- Full Platform .
+- SHA : `7941f63dca354599f8a4d88f0f2092d1d674e795`.
+- `index.ts` fixture 5 .
 
-### 1.3 اختبار الهدايا والتزامن في المتجر
+### 1.3
 
-المصدر: `codex/phase1-store-gift-concurrency-2026-11-20`
+: `codex/phase1-store-gift-concurrency-2026-11-20`
 
-- فرع المصدر يضيف تشغيل `test:store-gifting-integration` في workflow.
-- اختبار المصدر التاريخي يستخدم `recipientUsername` ويعيد بناء فهرس username في التنظيف.
-- اختبار Full Platform الحالي يعتمد UID المستلم ومصادقة Emulator، وهو نموذج هوية أقوى ومتسق مع صلاحيات الخادم.
-- لا تنقل اختبار username القديم ولا تستبدل اختبار UID.
-- يلزم التأكد من أن workflow الحالي يشغّل اختبار الإهداء المكافئ؛ لم تتوفر في هذه الجولة صلاحية dispatch لتشغيل Workflow جديد.
+- `test:store-gifting-integration` workflow.
+- `recipientUsername` username .
+- Full Platform UID Emulator .
+- username UID.
+- workflow dispatch Workflow .
 
-### 1.4 سباق الحذف والاحتفاظ في الوسائط
+### 1.4
 
-المصدر: `codex/phase1-media-hold-delete-race-2026-11-20`
+: `codex/phase1-media-hold-delete-race-2026-11-20`
 
-- التزام طرفي الفرع التاريخي الذي تمت قراءته يضيف اختبار منع العضو الموقوف/المحظور من قراءة رسائل الغرفة مع بقاء عضويته.
-- ملف `functions/src/media.ts` التاريخي أقدم بنيوياً من نسخة Full Platform (2159 مقابل 2380 سطراً)، ولا يصح استبدال النسخة الحالية به.
-- التغيير الاختباري الجديد في التزام الفرع لم يُثبت بعد أنه غائب عن مجموعة اختبارات Full Platform؛ لا يُنقل قبل مقارنة ملف الاختبار كاملاً وسياق handler الحالي.
-- لا تعديل في سياسة الاحتفاظ الحية.
+- `functions/src/media.ts` Full Platform (2159 2380 ) .
+- Full Platform handler .
 
-### 1.5 اختبار استجابة الماسح الضار
+### 1.5
 
-المصدر: `codex/phase1-scanner-error-callback-test-2026-11-20`
+: `codex/phase1-scanner-error-callback-test-2026-11-20`
 
-- التزام الفرع الطرفي الذي فُحص هو تحديث توثيقي لاختبار سابق، وليس إضافة كود إنتاج جديدة.
-- سجل الفرع يصف اختبار HMAC تجريبي لنتيجة malicious والتحقق من رفض الأصل وحذف generation المحدد وتسجيل التدقيق.
-- لا يجوز اعتبار وصف التقرير دليلاً مستقلاً على أن الاختبار موجود في Full Platform؛ يلزم فحص ملف الاختبار نفسه وتشغيله في بيئة المستودع الأساسي.
-- لا تعديل في ماسح إنتاجي أو bucket حي.
+- HMAC malicious generation .
+- Full Platform .
+- bucket .
 
-## 2. نتائج سلبية مقصودة تمنع النقل الخاطئ
+## 2.
 
-1. لا تستبدل ملفات Full Platform بملفات تاريخية أقدم لمجرد أن المقارنة تعرض additions.
-2. لا تعتمد اختبار username القديم بديلاً عن UID/Auth Emulator.
-3. لا تخلط test-only pricing مع الموافقة المالية أو التحصيل.
-4. لا تعتبر التزاماً طرفياً واحداً ممثلاً لجميع commits الفريدة في الفرع؛ قد توجد commits أقدم غير ظاهرة في التزام HEAD.
-5. لم يثبت في هذه المرحلة أن الفروع التاريخية الـ33 خالية من كل تغيير فريد.
+1. Full Platform additions.
+2. username UID/Auth Emulator.
+3. test-only pricing .
+4. commits commits HEAD.
+5. 33 .
 
-## 3. تغييرات الكود والاختبارات
+## 3.
 
-- تعديل الاختبار: `functions/test/room-call-policy.test.js`، commit `044968189f5d8c39c342f6764f571aa199547da7`، blob `e8427732b64107da859969c8c925895106ce3976`.
-- أضيفت تغطية Unit لاختبارات عضوية الغرفة والتحقق من العلاقة في المكالمات المباشرة والمدخلات المشوهة.
-- اختبارات شُغلت: لا شيء في هذه الجلسة؛ لا تدّعى نتيجة نجاح.
-- Workflows جديدة شُغلت: لا شيء؛ أدوات GitHub المتاحة في هذه الجلسة لا تعرض dispatch workflow.
-- فروع محذوفة: لا شيء.
-- لم يحدث دمج إلى `main` أو نشر أو تعديل Firebase الإنتاجي أو تفعيل فوترة أو مساس بمختبر 5000 شخصية.
+- : `functions/test/room-call-policy.test.js` commit `044968189f5d8c39c342f6764f571aa199547da7` blob `e8427732b64107da859969c8c925895106ce3976`.
+- Unit .
+- Workflows : GitHub dispatch workflow.
+- `main` Firebase 5000 .
 
-## 4. العمل المتبقي — ما زال مفتوحاً
+## 4. —
 
-1. استكمال مقارنة كل commits الفريدة في الفروع الـ33، وليس التزام HEAD فقط.
-2. تدقيق كل ملف اختبار مرشح، وإثبات وجود/غياب كل حالة في Full Platform.
-3. استكمال المقارنة الدلالية لفروع الاقتصاد/المتجر/الهدايا، الوسائط/الماسح، الحوكمة/الأدوار، البيومتري، والإعلانات.
-4. فحص تكامل دورة التسوية الجماعية مع المحفظة والدفتر المالي؛ يظل التحصيل معطلاً حتى قرار المالك المالي.
-5. مراجعة الحدود الدقيقة للوسائط وMedia Saver واعتماديات العميل والخادم والقواعد.
-6. تشغيل اختبارات المستودع الأساسي عبر Workflow معتمد عند توفر صلاحية تشغيله، ثم توثيق SHA والنتائج الفعلية.
-7. إبقاء الفروع الـ33 حتى إغلاق كل سجل، ثم طلب موافقة مستقلة للحذف.
+1. commits 33 HEAD .
+2. / Full Platform.
+3. / / / / .
+4. Super Owner .
+5. Media Saver .
+6. Workflow SHA .
+7. 33 .
 
-## 5. الحالة
+## 5.
 
-هذه المرحلة أغلقت فحصاً دلالياً موجهاً لخمسة مسارات ذات أثر مرتفع، وحددت ما لا ينبغي نقله. وهي ليست إغلاقاً لمهمة توحيد الفروع كاملة ولا اعتماداً لحذف أي فرع.

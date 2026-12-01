@@ -1,4 +1,4 @@
-> **تحديث تنفيذي — 22 نوفمبر 2026:** E522 هي القاعدة والوجهة الوحيدة للنقل والدمج. مؤشر Git المتحرك الوحيد هو `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` بوصفه امتداداً لـE522. بعد مراجعة هذا الجرد، أُنشئ سجل التنفيذ التفصيلي `E522_NON_X_BRANCH_TRANSFER_LEDGER_2026-11-22.md`، وهو المرجع الحالي لحالة كل فرع غير X. دُمجت دفعة المصدر الموجودة على فرع التطوير السابق إلى مسار E522 عبر PR #88 (merge `18289a83fb67b92f3bf9aeaa29d0f1c70cafb1bb`). هذا الجرد الأصلي كان read-only وقت كتابته؛ لا تُستخدم عباراته التاريخية التي تفترض أن فرع التطوير السابق هو الوجهة. لا تزال ثلاثة فروع كبيرة تحتاج مراجعة تفصيلية، ولا يُعد هذا السجل إغلاقاً شاملاً. X مجمد ومستثنى حتى اكتمال جميع فروع non-X، ثم يصدر تقرير سلامة الحذف قبل أي حذف.
+> ** — 22 2026:** E522 . Git `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` E522. `E522_NON_X_BRANCH_TRANSFER_LEDGER_2026-11-22.md` X. E522 PR #88 (merge `18289a83fb67b92f3bf9aeaa29d0f1c70cafb1bb`). read-only . . X non-X .
 
 # Recovery Integration Audit — Domain Branch Inventory (2026-11-22)
 
@@ -50,7 +50,6 @@
 ## Evidence limitation
 Compare endpoints expose branch ancestry and changed-file summaries, not the full semantic effect of every unique commit. This inventory is a triage record, not a claim that every specialist branch has been exhaustively reviewed. Local Termux/Ubuntu historical replay evidence remains incomplete as recorded in the baseline-selection report.
 
-
 ## Additional role, capacity and room-media comparisons
 
 - `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` is divergent (40 ahead / 679 behind; 16 changed paths), but its copies of `platform-role-identities.ts`, `platform-role-identities.test.js`, and `advertising-governance.ts` are smaller than the selected baseline. The selected baseline versions are therefore not to be overwritten by this older branch snapshot.
@@ -61,7 +60,6 @@ Compare endpoints expose branch ancestry and changed-file summaries, not the ful
 
 ## Revised port decision
 The second pass strengthens the decision to retain the selected baseline source files. Several specialist branches contain unique commits but their checked source snapshots are older/smaller than the baseline. The remaining candidate work is primarily assertion-level gap analysis, documentation reconciliation, and checking whether any newer specialist test covers a failure mode not already exercised by the baseline.
-
 
 ## Test assertion gap checks completed
 

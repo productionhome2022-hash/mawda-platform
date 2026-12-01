@@ -58,8 +58,6 @@ The owner can configure channel availability and package availability independen
 
 Before enabling any automated provider, require owner-supplied provider/contract details, secure secret provisioning, webhook signature and replay tests, refund/chargeback handling, reconciliation, fraud/risk controls, tax and legal review, and explicit owner activation. Never store card or bank login credentials in X-MOOD PLATFORM. Never issue coins from an unverified client event.
 
-
-
 Real-money coin acquisition is a manual, owner-approved process; no payment gateway or automatic payment collection is enabled.
 
 1. A member submits either an owner-configured coin package or a custom positive integer quantity.
@@ -93,7 +91,6 @@ A visible sign-out action must be reachable for ordinary members and the platfor
 
 The repository already has an owner link allowance in text-message policy and a Firebase sign-out service/action in the main member shell. That is not the requested integrated live-stream player, room-wide owner broadcast path, or manual coin-request lifecycle. Those remain implementation work and must not be represented as complete until the acceptance tests above pass on an exact CI-tested commit.
 
-
 ## 8. Official development branch follow-up — 2026-11-18
 
 The separate port branch `codex/economy-official-port-2026-11-18` is based on `codex/X-MOOD PLATFORM-full-platform-implementation`, not the unified test branch. The following source changes have been ported independently against that branch's current code:
@@ -107,7 +104,6 @@ The separate port branch `codex/economy-official-port-2026-11-18` is based on `c
 - Owner entitlement grant replay verifies the grant, grant-ledger and audit evidence, and does not overwrite a newer paid entitlement after the original grant has expired or been superseded.
 - Unit and emulator test source has been updated. No build, test, emulator or Flutter analysis was run; final validation remains deferred until internal implementation is complete.
 
-
 ## 2026-11-19 payment policy and currency controls
 
 - The owner payment policy is service-scoped. Manual coin purchases and owner-recorded featured-ad financial events are the only currently permitted manual paths. Public advertising, influencer services and paid store entitlements remain disabled until their complete request, fulfilment, refund and audit paths are implemented.
@@ -116,7 +112,6 @@ The separate port branch `codex/economy-official-port-2026-11-18` is based on `c
 - Coin purchase requests capture immutable pricing/payment-policy versions. Payment instructions are versioned and cannot be silently edited after issue. A member payment report is only a claim and never credits coins. The owner must verify the external payment and approve the request; approval atomically updates the wallet, ledger and audit records.
 - Featured-ad finance events record external receipts, refunds, settlement and review only. They do not activate or publish a campaign, and they do not represent movement of external funds by X-MOOD PLATFORM.
 
-
 ## NOM-001 terminology clarification — 21 November 2026
 
-All user-facing references in this historical requirements document to “coin/coins” or «كوينز» must be rendered as **بيتاكوينز / BetaCoins** in current X-MOOD PLATFORM interfaces, notifications and user-facing copy. This does not rename technical identifiers, API fields, ledger keys or historical records. The owner-controlled pricing and manual verification rules remain unchanged; no price or package amount is inferred by this terminology correction.
+All user-facing references in this historical requirements document to “coin/coins” or « » must be rendered as ** / BetaCoins** in current X-MOOD PLATFORM interfaces, notifications and user-facing copy. This does not rename technical identifiers, API fields, ledger keys or historical records. The owner-controlled pricing and manual verification rules remain unchanged; no price or package amount is inferred by this terminology correction.

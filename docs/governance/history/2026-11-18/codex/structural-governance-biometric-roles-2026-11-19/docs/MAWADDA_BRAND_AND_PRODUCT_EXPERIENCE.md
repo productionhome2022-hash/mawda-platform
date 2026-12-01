@@ -11,9 +11,9 @@ Read this alongside the [Comprehensive Product Vision](MAWADDA_COMPREHENSIVE_PRO
 
 - Arabic brand: X-MOOD PLATFORM
 - Preferred Latin brand spelling: X-MOOD PLATFORM
-- Primary tagline: حين تلتقي القلوب… تبدأ الحكايات.
+- Primary tagline: … .
 - English tagline: Where Hearts Find Their Story.
-- Supporting line: X-MOOD PLATFORM… عالم يجمع القلوب ويصنع الحكايات.
+- Supporting line: X-MOOD PLATFORM… .
 - Brand promise: a welcoming global social community for friendship, meaningful connection, serious relationship intentions, and shared interests.
 
 Use X-MOOD PLATFORM consistently in Latin wordmarks, app-store metadata, and brand assets. Keep the Arabic name X-MOOD PLATFORM as the primary Arabic identity. Before public launch, perform trademark, domain, app-store, and social-handle clearance in target markets.
@@ -75,13 +75,12 @@ Suggested intro animation: two luminous paths approach, flow around one another 
 ## 6. Brand copy
 
 Primary:
-"X-MOOD PLATFORM | X-MOOD PLATFORM — حين تلتقي القلوب… تبدأ الحكايات."
+"X-MOOD PLATFORM | X-MOOD PLATFORM — … ."
 
 Short bio:
-"ليست مجرد منصة… إنها عالم من اللقاءات والمشاعر والصداقات والحكايات الجميلة. اكتشف أشخاصاً يشاركونك اهتماماتك، عبّر عن نفسك، وانضم إلى مجتمع يصنع للتواصل معنى جديداً."
 
 Official description:
-"مرحباً بك في X-MOOD PLATFORM X-MOOD PLATFORM، عالم اجتماعي صُمّم ليكون أكثر من مجرد مكان للتواصل. هنا تبدأ الحكايات بلقاء، وتنمو بالاهتمامات المشتركة، وتزدهر بالصداقة وX-MOOD PLATFORM والتعارف الهادف. اكتشف أشخاصاً من ثقافات مختلفة، أنشئ ملفك الشخصي بأسلوبك الخاص، شارك لحظاتك وصورك وقصصك، وانضم إلى مجتمعات وغرف تجمع أصحاب الاهتمامات المتشابهة. استمتع بالمحادثات والتفاعل والفعاليات والهدايا والمكافآت، واكتشف عالماً من المزايا والتجارب التي تمنح حضورك طابعاً فريداً."
+" X-MOOD PLATFORM X-MOOD PLATFORM . X-MOOD PLATFORM . . ."
 
 English:
 "X-MOOD PLATFORM — Where Hearts Find Their Story."
@@ -128,7 +127,6 @@ These are approved product directions and staged roadmap items. They must not be
 - Reuse existing backend contracts and data models; do not create duplicate wallet, room, profile or moderation systems.
 - Keep the Firebase project configuration blocker unresolved until actual Firebase app registrations are verified. Never fabricate API keys or app identifiers.
 - Report separately what is specified, implemented, CI-tested, emulator-tested, and verified against real Firebase/devices.
-
 
 ## 11. Cross-platform support and adaptive experience (owner-approved requirement)
 
@@ -180,7 +178,7 @@ Treat security as a continuous engineering requirement:
 
 Display a discreet but readable legal notice at the bottom of the external landing/welcome page, responsive and localized where practical. Place the official GitHub profile avatar for the repository owner beside the company name as a small circular mark. Approved Arabic wording:
 
- > © 2026 جميع الحقوق القانونية والتجارية والتقنية محفوظة لصالح مجموعة Production Home Company 2022. يُمنع نسخ أو إعادة استخدام أو استغلال أو تعديل أي جزء من المنصة أو هويتها أو محتواها دون إذن كتابي مسبق من أصحاب الحقوق.
+> © 2026 Production Home Company 2022. .
 
 This notice is an attribution and reservation-of-rights statement; it does not by itself establish trademark registration, copyright ownership of third-party material, or replace legal review. Confirm the correct legal entity, ownership, jurisdiction and year before public release.
 
@@ -209,7 +207,7 @@ Show a compact, accessible social-links row directly beneath the Production Home
 The links are intentionally unconfigured and must not point to guessed, placeholder, personal or unofficial destinations. Until the platform owner supplies and publishes the verified official URLs, render the entries as disabled/hidden (never as misleading active links). The owner can set, edit, disable and publish each destination independently from the Super Owner brand-management section. Validate allowed URL schemes and expected hostnames per provider; reject javascript:, data:, malformed URLs and unrelated domains. For WhatsApp, accept an official wa.me or approved WhatsApp destination format. Open external destinations safely and accessibly, with clear labels and screen-reader semantics. Social destinations are public content and must not expose private admin data.
 
 ### 17.2 Super Owner brand and content management
-Add a dedicated section within the existing Super Owner console named “إدارة هوية ومحتوى المنصة” (Brand & Platform Content). It must allow the authenticated platform owner to manage, preview and publish:
+Add a dedicated section within the existing Super Owner console named “ ” (Brand & Platform Content). It must allow the authenticated platform owner to manage, preview and publish:
 - Arabic and English brand descriptions/bios for the platform and app, with French and Spanish localization fields as the localization workflow supports them.
 - Short bio, full platform/app description, landing-page introductory copy, supporting tagline and selected editable public-facing text blocks.
 - Brand logo assets and logo variants (symbol-only, Arabic wordmark, Latin wordmark), including replacing the current logo when a new approved identity is ready.
@@ -244,31 +242,24 @@ Extend the Brand & Platform Content section so the platform owner can manage the
 
 This requirement covers shared platform/app surfaces only. Existing special-purpose backgrounds for one-to-one chats and rented rooms remain independently governed. Background management is a product requirement, not evidence that its UI, upload pipeline, delivery configuration or tests have already been implemented.
 
+- **Super Owner**: . : ** **. .
+- **Admin 1, Admin 2, Admin 3, ...**: .
+- **Admin Media 1–5**: / Media Workspace.
+- ** 1–5**: .
+- ** ** / **Team Production Supervisor**: / .
 
-## معيار المصطلحات والهوية الإدارية الموحد — إلزامي على مستوى المنصة والوثائق
+README GitHub . Android iOS PWA Workspace .
 
-هذا القسم مرجع موحد ملزم، ويُقرأ مع بقية قرارات المنتج دون أن يغيّر مفاتيح الصلاحيات أو هويات البيانات الداخلية:
+legacy/internal-only . claims callable .
 
-- **Super Owner**: المسمى الإنجليزي الرسمي الوحيد لمالك المنصة في جميع النصوص والواجهات والوثائق. التسمية العربية التفسيرية الموحدة: **مالك المنصة**. لا تُعرض تسميات بديلة أو قديمة للمالك.
-- **Admin 1, Admin 2, Admin 3, ...**: فريق الإدارة العامة المفتوح العدد، بتسلسل دائم متزايد لا يعاد استخدامه ولا يعاد ترقيمه.
-- **Admin Media 1–5**: خمسة مقاعد مستقلة حصراً لإدارة الإعلام/الإعلانات وMedia Workspace.
-- **مشرف إنتاج عام 1–5**: خمسة مقاعد مستقلة للإشراف على الإنتاج العام.
-- **مشرف إنتاج الفريق** / **Team Production Supervisor**: فئة مستقلة مفتوحة العدد، ونطاقها الفريق/الغرفة المخصصة أو المستأجرة فقط.
+: . Flutter . Draft SHA .
 
-يجب تطبيق هذه المسميات حرفياً وباتساق في دستور المنتج، والرؤية الشاملة، وسجل القرارات، ومواصفات العلامة وتجربة المنتج، وخطط التنفيذ، ومصفوفات التتبع، وأدلة التشغيل والهندسة والاختبار، وREADME، وكل وثائق GitHub ذات الصلة. كما يجب أن تتطابق مع جميع واجهات Android وiOS وPWA والويب، والملفات الشخصية والشارات والقوائم والغرف والمحادثات وWorkspace والإعلانات ولوحات الإدارة، ورسائل النظام والإشعارات الفورية وسجلات العرض الموجهة للمستخدم.
+## Super Owner — Production Home Company
 
-أي ذكر تاريخي لمسمى قديم داخل سجل ترحيل أو وصف توافق تقني يجب أن يكون موسوماً بوضوح بأنه legacy/internal-only، وألا يظهر كخيار أو لقب أو نص للمستخدم. تُحفظ مفاتيح التفويض والـclaims وأسماء المجموعات والحقول وواجهات callable القديمة عند الحاجة للتوافق، ولا يجوز استبدالها آلياً لمجرد تشابه الاسم.
-
-بوابة القبول: فحص شامل متعدد اللغات لكل ملفات الوثائق ومصادر النصوص والواجهات والإشعارات والرسائل، مع قائمة نتائج قابلة للمراجعة واختبارات تمنع إعادة إدخال المسميات القديمة في النصوص الظاهرة. يجب تدقيق مواضع الظهور الديناميكية ومخرجات الخادم وبيانات الإشعار، وليس ملفات Flutter وحدها. لا يُعلن اكتمال التوحيد ولا يُرفع طلب الدمج من Draft قبل إغلاق نتائج الفحص والاختبارات على SHA النهائي.
-
-
-## هوية الجهة المالكة والعلامة المؤسسية — Production Home Company
-
-- الجهة المالكة للمنصة وفق اعتماد مالك المشروع: **Production Home Company**. ويُعتمد شعار الشركة الذي زوّد به المالك بتاريخ 19 نوفمبر 2026 بوصفه أصل الهوية البصرية المؤسسية المرجعي في مستندات X-MOOD PLATFORM واتفاقياتها الإلكترونية.
-- **Super Owner** هو المسمى الوظيفي/التمثيلي المعتمد لمالك المنصة في الواجهات والمراسلات. وفي العقود والاتفاقيات تكون صياغة الطرف الممثل: **Production Home Company، ممثلةً بواسطة Super Owner (مالك المنصة)، أو من يفوضه تفويضاً صحيحاً وموثقاً**، مع استكمال الاسم القانوني المسجل وبيانات التسجيل والعنوان والتوقيع بحسب ما يقدمه المالك ويعتمده قبل استخدام أي قالب قانوني.
-- لا يُفترض أن عبارة Super Owner وحدها تحل محل الاسم القانوني للشخص أو الكيان أو تمنح سلطة توقيع تلقائية. يجب أن تُظهر النماذج صفة الموقّع وسند تفويضه، وأن تظل حقول بيانات الطرف القانونية قابلة للاستكمال والتحقق. لا تُخترع أرقام تسجيل أو عناوين أو أسماء ممثلين.
-- يسري معيار الهوية هذا على اتفاقيات التوظيف والتعاون ومقدمي الخدمات والشراكات، وعقود الإعلانات والحملات التجارية، وأوامر العمل والموافقات والملاحق والفواتير/المستندات المرتبطة بها، مع مراجعة قانونية محلية قبل تفعيل أي نموذج للتوقيع.
-- يوضع شعار Production Home Company في رأس/ترويسة العقود والاتفاقيات الإلكترونية وفي صفحات الغلاف أو التذييل بحسب تصميم القالب، مع الحفاظ على نسبه وألوانه ووضوحه وعدم تشويهه. لا يُعد إدراج الشعار وحده إثباتاً للتوقيع أو الصفة القانونية.
-- يُعتمد الشعار أيضاً كأصل خلفية/هوية مرئي ضمن قسم مشاهدة الإعلانات وMedia Workspace، على أن يكون التنفيذ اللاحق عبر نظام الأصول والخلفيات المعتمد: نسخة محسّنة ومهيأة للأحجام المختلفة، خلفية لا تحجب المحتوى، وتوزيع هندسي واضح للأزرار والبطاقات مع تباين وإتاحة جيدين. لا يُستبدل الشعار أو يُنشر أصل معدل قبل مراجعة واعتماد المالك.
-- الملف المرفق في محادثة المالك هو المرجع البصري الأولي. إدراجه الفعلي كملف binary داخل المستودع، وإنشاء نسخ شفافة/عالية الدقة أو مؤثرات بصرية، وتنفيذ خلفيات التطبيق والعقود هي أعمال أصول وتصميم وتنفيذ لاحقة؛ لا تدّعي هذه الوثيقة أنها أُنجزت بمجرد اعتماد المرجع.
-- لا يُسمح باستخدام الشعار في إعلانات أو عقود منشورة خارج المنصة أو توزيعها فعلياً دون مراجعة المالك وموافقته على النسخة النهائية.
+- Super Owner : **Production Home Company**. Super Owner 19 2026 X-MOOD PLATFORM .
+- **Super Owner** / . : **Production Home Company Super Owner ( ) ** Super Owner .
+- Super Owner . . .
+- Production Home Company / . .
+- / Media Workspace : . Super Owner.
+- Super Owner . binary / .
+- Super Owner .

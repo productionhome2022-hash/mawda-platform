@@ -21,7 +21,7 @@ Scope: unique UNMATCHED candidates 133–144 (12 commits).
 | 141 | 92a4d5d653a5a4d3de90cea15eba96a558567bf6 | Remove obsolete username lookup callable | Current functions/src/index.ts no longer exports lookupStoreGiftRecipient | Present |
 | 142 | 0a25e3a0dc9c60c26f9550cef685fd3f2eed5e53 | Remove store-originated gift entry point | Removed the shop _gift method and its username-based gift button. Commit: 07b8464569c99510143a568b1209f406795733dd | Implemented |
 | 143 | 67951103a9a376a15c12637dd8cb60c221a75566 | Use catalog fulfillment contract and recipient display name | Profile feature gifting now filters purchaseEnabled and fulfillmentReady catalog items, displays the profile recipient name, and submits recipientUid with item/version/price to giftStoreItem | Implemented in profile screen |
-| 144 | 061a330be675aafd6655782d4f993abf667ea00f | Move member feature gifting to recipient profile | Added a profile-level 'إهداء ميزة من المتجر' action for another member; it is absent from the store purchase screen | Implemented in profile screen |
+| 144 | 061a330be675aafd6655782d4f993abf667ea00f | Move member feature gifting to recipient profile | Added a profile-level ' ' action for another member; it is absent from the store purchase screen | Implemented in profile screen |
 
 ## Changed source references
 - Profile implementation commit: ee0f9b6fb02bdb2677f48b71236f8506c6961167; current profile blob at review: ceee8eaaffa1c75ee7039e3cfa785d885aaf0290.

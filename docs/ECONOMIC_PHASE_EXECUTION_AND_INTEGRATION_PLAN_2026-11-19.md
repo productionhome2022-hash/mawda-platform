@@ -1,188 +1,156 @@
-# المرحلة الاقتصادية الشاملة — خطة التكامل التنفيذي والحوكمة والإغلاق
 
-**الإصدار:** 1.0  
-**التاريخ:** 19 نوفمبر 2026  
-**فرع التكامل المخصص:** `codex/economic-phase-controlled-integration-2026-11-19`  
-**الفرع المرجعي الذي أُنشئ منه:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
-**SHA الأساس عند إنشاء الفرع:** `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`  
-**الحالة:** OPEN — خطة تنفيذ وضبط تكامل، وليست شهادة اكتمال أو إذناً للنشر.
+** :** 1.0
+** :** 19 2026
+** :** `codex/economic-phase-controlled-integration-2026-11-19`
+** :** `codex/X-MOOD PLATFORM-full-platform-implementation`
+**SHA :** `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`
+** :** OPEN — .
 
-## 1. الغرض والنطاق
+## 1.
 
-تُدار المرحلة الاقتصادية الشاملة بوصفها برنامج تكامل واحداً يربط المحفظة والكوينز والتحويلات والشراء والمتجر والاستحقاقات والمكافآت والإعلانات المميزة والإعلانات المؤقتة والمكالمات والغرف والإيجارات والفعاليات ووسائط الحفظ ولوحة المالك والتكاليف والحوكمة.
+Super Owner .
 
-الهدف ليس جمع الملفات أو دمج الفروع دفعة واحدة؛ بل بناء خط أساس موحد، وانتقاء التغييرات الصحيحة من كل فرع، وحل التعارضات، وربط واجهات العميل بالوظائف الخادمية والبيانات والسجلات، ثم التحقق باختبارات متدرجة على SHA ثابت.
+SHA .
 
-## 2. قواعد حاكمة لا يجوز تجاوزها
+## 2.
 
-1. هذا الفرع هو مساحة التكامل المعزولة. لا دمج إلى `main` ولا إلى الإنتاج ولا نشر ولا تغيير Firebase حي ولا تفعيل Billing/Blaze أو خدمات مدفوعة دون موافقة مالك منفصلة.
-2. لا دمج شامل لأي فرع متشعب. كل تغيير يراجع على مستوى commit/file/API/schema/rules/index/test ثم يُنقل انتقائياً.
-3. لا حذف للفروع أو الملفات أو السجلات التاريخية قبل إثبات نقل كل تغيير فريد وحفظ مرجعه.
-4. لا اعتبار لميزة مكتملة بسبب وجود واجهة أو callable أو اختبار منفرد. يجب إثبات دورة end-to-end، وحماية الخادم، والتكامل، واختبارات الحدود والفشل والتزامن.
-5. كل تعديل مالي خادمي، ذري، idempotent، قابل للتدقيق والمصالحة، ويفشل مغلقاً عند نقص البيانات أو الصلاحيات أو الاستحقاق.
-6. لا تعديل تلقائي للأرصدة أو إعادة كتابة التاريخ المالي أثناء المصالحة؛ تبدأ المصالحة للقراءة فقط وتُظهر mismatch/incomplete/corrupt.
-7. لا يُسمح بتفعيل خصم مكالمات أو تحصيل آلي أو دفع عمولة أو إعلان مدفوع أو استحقاق غير مكتمل.
-8. لا يُسمح للواجهة بتحديد السعر أو الرصيد أو إثبات الدفع أو حالة المشاهدة أو أهلية المكافأة.
-9. كل قيمة تجارية قابلة للضبط من المالك وفق القرار المعتمد؛ لا أسعار بديلة أو حصص أو مدد مخترعة.
-10. يبقى مختبر 5,000 شخصية في مستودعه المستقل، ويختبر SHA مثبتاً من المنصة ولا ينقل harness إلى مستودع التطبيق.
-11. موافقة المالك الصريحة الأحدث هي مرجع القرار. سياسة نص المحادثة المهمة 30 يوماً، العادية 7 أيام، الوسائط 4 ساعات، والمؤقتة حذف المحادثة بعد 4 ساعات من خمول خادمي؛ تفاصيل اختيار النمط وموافقة الطرفين ما زالت مفتوحة.
-12. المستندات القانونية مسودات حتى مراجعة الاختصاص القانوني والكيان والتوقيع الصحيح. لا يصطنع النظام أرقام تسجيل أو عناوين أو بيانات اتصال.
+1. . `main` Firebase Billing/Blaze .
+2. . commit/file/API/schema/rules/index/test .
+3. .
+4. callable . end-to-end .
+5. idempotent .
+6. mismatch/incomplete/corrupt.
+7. .
+8. .
+9. Super Owner .
+10. 5,000 SHA harness .
+11. Super Owner . 30 7 4 4 .
+12. . .
 
-## 3. جرد الفروع وطلبات الدمج التي يجب مصالحتها
+## 3.
 
-الأعداد أدناه ناتجة عن مقارنة GitHub بين الفرع المرجعي وقت إنشاء الخطة وبين رؤوس الفروع الظاهرة في المستودع. التفرع الكبير يعني اختلاف تاريخ الأساس، ولا يعني أن كل commits مستقلة أو صالحة للدمج.
+GitHub . commits .
 
-| المرجع | الفرع | مقارنة تقريبية بالأساس 8a1c... | المعالجة |
+| | | 8a1c... | |
 |---|---|---:|---|
-| PR #30 | `codex/economy-official-port-2026-11-18` | +20 / -92، 9 ملفات | مراجعة انتقائية لدورة طلب شراء الكوينز اليدوية، إثباتات المالك، replay، الغرف والمتجر |
-| PR #31 | `codex/economic-phase-completion-2026-11-18` | +181 / -92، 45 ملفاً | مصدر مرشح لسياسة الاقتصاد، التسعير، الهدايا، المصالحة، featured-ad finance، group calls؛ ممنوع الدمج الشامل |
-| PR #22 | `codex/economic-phase1-closeout-2026-11-18` | +124 / -92، 34 ملفاً | مراجعة تقارير الإغلاق والقرارات واختبارات المكالمات والمكافآت؛ تحقق من تكرار/تعارض PR #31 |
-| PR #28 | `codex/economy-recovery-2026-11-18` | +618 / -92، 105 ملفات | فرع تجميعي شديد الاتساع؛ لا دمج شامل. استخراج فقط التغييرات الفريدة الموثقة بعد تحليل الاعتماديات |
-| PR #24 | `codex/featured-ads-secure-lifecycle-20261118` | +199 / -93، 58 ملفاً | مراجعة دورة الإعلانات المميزة/الوسائط/الملصقات والاختبارات، ومقارنتها مع PR #31 |
-| PR #25 | `codex/X-MOOD PLATFORM-phase2-hardening` | +78 / -2120، 23 ملفاً | خط أساس قديم جداً؛ مراجعة تغييرات أمان الوسائط فقط مقابل الكود الحالي، لا إعادة دمج البنية القديمة |
-| PR #26 | `codex/X-MOOD PLATFORM-test-account-system` | +37 / -1124، 11 ملفاً | استخراج مصفوفة التغطية وأدوات الحسابات التجريبية الآمنة فقط؛ عدم خلطها بمختبر 5,000 |
-| PR #27 | `codex/X-MOOD PLATFORM-unified-final` | +17 / -1249، 5 ملفات | مراجعة تجديد البريد والملف الشخصي فقط؛ انتقاء أي delta غير موجود بالأساس الحالي |
-| PR #35 | `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` | +12 / 0، 8 ملفات | فرع قريب من التطوير الحالي؛ إصلاح version لكتالوج المتجر وقرار الاحتفاظ واختبارات المحفظة. لا يُدمج قبل CI كامل أخضر |
-| PR #38 | `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | +24 / 0، 12 ملفاً | فرع مكدّس فوق PR #35؛ مراجعة سعة الأدوار واختباراته، ولا يخلط بمتطلبات اقتصاد المستخدم إلا حيث تؤثر صلاحيات المالك |
-| PR #34 | `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | وثائق تدقيق | مصدر تدقيق حوكمي؛ ترحيل النتائج إلى هذا المسار مع حفظ التقرير الأصلي |
-| PR #32/#33 | فروع الحوكمة/البيومتري | متشعبة ومتداخلة | مصالحة مستقلة؛ لا دمج الاثنين. نقل ما يلزم من صلاحيات المالك والتدقيق فقط بعد حسم سياسة البيومتري |
-| PR #2 | فرع المنصة الكامل مقابل main | واسع النطاق | خارج نطاق دمج هذه المرحلة إلى main؛ main غير صالح كهدف دمج مباشر حتى استبدال قواعده وبنيته القديمة بمراجعة شاملة |
+| PR #30 | `codex/economy-official-port-2026-11-18` | +20 / -92 9 | Super Owner replay |
+| PR #31 | `codex/economic-phase-completion-2026-11-18` | +181 / -92 45 | featured-ad finance group calls |
+| PR #22 | `codex/economic-phase1-closeout-2026-11-18` | +124 / -92 34 | / PR #31 |
+| PR #28 | `codex/economy-recovery-2026-11-18` | +618 / -92 105 | . |
+| PR #24 | `codex/featured-ads-secure-lifecycle-20261118` | +199 / -93 58 | / / PR #31 |
+| PR #25 | `codex/X-MOOD PLATFORM-phase2-hardening` | +78 / -2120 23 | |
+| PR #26 | `codex/X-MOOD PLATFORM-test-account-system` | +37 / -1124 11 | 5,000 |
+| PR #27 | `codex/X-MOOD PLATFORM-unified-final` | +17 / -1249 5 | delta |
+| PR #35 | `codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19` | +12 / 0 8 | version . CI |
+| PR #38 | `codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19` | +24 / 0 12 | PR #35 Super Owner |
+| PR #34 | `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` | | |
+| PR #32/#33 | / | | . Super Owner |
+| PR #2 | main | | main main |
 
-**تنبيه:** توجد فروع أخرى ظاهرة (premium effects/features, room events/audio, safety UI, store entitlement, native scaffold, MFA وغيرها). تُحصر في سجل تغييرات تفصيلي لاحقاً، ولا تُعتبر مدمجة لمجرد وجود PR مغلق؛ يجب فحص حالة merged والـ ancestry والـ file diff لكل فرع.
+** :** (premium effects/features, room events/audio, safety UI, store entitlement, native scaffold, MFA ). PR merged ancestry file diff .
 
-## 4. خريطة المجالات والاعتماديات
+## 4.
 
-### A. الهوية والصلاحيات والحوكمة
-- هوية المالك الواحدة، MFA/step-up، صلاحيات الخادم، حالة الحساب، التدقيق، التفويض والسحب.
-- ربط كل إجراء اقتصادي حساس بصلاحية محددة، ومنع استخدام دور أو مقعد غير معتمد.
-- لا منح أو تعديل أسعار أو تسوية أو اعتماد إثبات دفع من الواجهة.
+### A.
+- Super Owner MFA/step-up .
 
-### B. دفتر الكوينز والمحفظة والتحويلات
-- مصدر رصيد خادمي موحد.
-- دفتر immutable منطقي بسجلات مترابطة للمرسل والمستلم والمنصة والرسوم.
-- idempotency ومفاتيح replay وatomicity وقيود الحالة والرصيد.
-- مصالحة قراءة فقط مع pagination completeness وتحديد legacy/incomplete/corrupt.
-- عدم إعادة حساب المشتريات التاريخية أو تغيير أسعارها.
+### B.
+- immutable .
+- idempotency replay atomicity .
+- pagination completeness legacy/incomplete/corrupt.
 
-### C. طلبات شراء الكوينز والدفع
-- طلب العضو ادعاء غير مالي، لا يضيف رصيداً.
-- تعليمات الدفع immutable/versioned؛ التحقق والموافقة للمالك فقط.
-- ربط الطلب بإثبات ومبلغ وعملة ومرجع، ومنع إعادة الاعتماد.
-- الدفع الآلي معطل حتى اختيار مزود، webhook موقع، مطابقة المبلغ/العملة/الطلب، refunds/reversals وتسوية، وموافقة مستقلة.
+### C.
+- immutable/versioned .
+- webhook / / refunds/reversals .
 
-### D. المحرك التجاري والمتجر والهدايا والاستحقاقات
-- محرك موحد لكل SKU حالي/مستقبلي: 24 ساعة، أسبوع، شهر، دائم عند السماح.
-- سعر مستقل لكل مدة، كمية وحدود وتجديد وحالة تشغيل يتحكم بها المالك.
-- snapshot للسعر والنسخة عند الشراء؛ خصم وإيصال واستحقاق وسجل ذري.
-- gift/grant/renewal/revoke/expiry consumers؛ لا تفعيل SKU بلا مستهلك فعلي واختبار.
-- Media Saver entitlement لا يمدد الاحتفاظ بالخادم.
+### D.
+- SKU / : 24 .
+- Super Owner.
+- snapshot .
+- gift/grant/renewal/revoke/expiry consumers SKU .
+- Media Saver entitlement .
 
-### E. المكافآت والتفاعل
-- بريد 500 كوين لكل دورة مؤهلة 90 يوماً exactly-once.
-- البيومتري 1500 كوين معطل حتى إثبات خادمي تشفيري مقاوم للتزوير وإعادة التشغيل.
-- مكافآت الإعلانات والفعاليات والأنشطة تتطلب evidence خادمياً وlimits وanti-abuse وledger.
-- إلغاء/انتهاء/سحب المكافأة حسب سياسة موثقة دون حذف الأثر المالي.
+### E.
+- 500 90 exactly-once.
+- 1500 .
+- evidence limits anti-abuse ledger.
 
-### F. الإعلانات المؤقتة والمميزة
-- عدم الخلط بين timed ads وfeatured ads وrewarded ads.
-- ملكية المادة والموافقة والسلامة والاستهداف والمدة والميزانية والمشغل.
-- جلسات مشاهدة موثوقة، حجز ميزانية، أحداث مالية مستقلة، منح مكافأة ذرية.
-- نشر/سحب/إيقاف/استرداد/تسوية، ربط واجهات العضو والمالك، وإثبات عدم التكرار.
-- لا مزود خارجي ولا تحصيل حقيقي قبل تكامل معتمد.
+### F.
+- timed ads featured ads rewarded ads.
+- / / / / Super Owner .
 
-### G. المكالمات الفردية والجماعية والغرف
-- ربط الاستحقاق لكل مشارك عند الإنشاء والانضمام.
-- حد 5 دقائق للمكالمة، 5 صوت و3 فيديو خلال 24 ساعة متحركة وفق السياسة المعتمدة.
-- أسعار المكالمات المفتوحة 120 صوت/400 فيديو إجمالاً للدقيقة؛ إذا استنفد الطرفان الحصة 60/200 لكل طرف، وإذا استنفد المتصل وحده يدفع 120/400 وحده.
-- يلزم حسم وحدة التقريب والفوترة وموافقة الدافع، trusted media start/stop/reconnect، reservation/hold، insufficient funds، atomic idempotent settlement.
-- مكالمات المجموعة: لا فوترة قبل إثبات topology مناسبة (SFU عند الحاجة)، اتصال كل مشارك فعلياً، إشارات وسائط موثوقة لا ادعاءات العميل، consent، توزيع التكلفة، واختبارات الضغط. تظل fail-closed.
-- الغرف المستأجرة والفعاليات/RSVP تتطلب billing lifecycle، capacity، cancellation، reconciliation.
+### G.
+- 5 5 3 24 .
+- 120 /400 60/200 120/400 .
+- trusted media start/stop/reconnect reservation/hold insufficient funds atomic idempotent settlement.
+- : topology (SFU ) consent . fail-closed.
+- /RSVP billing lifecycle capacity cancellation reconciliation.
 
-### H. الوسائط والحفظ والاحتفاظ
-- MIME/size/duration validation، scanner، signed URLs، quotas، derivatives.
-- 4 ساعات للوسائط، حفظ محلي فقط باستحقاق Media Saver فعال؛ لا يمدد retention.
-- حذف الأصل والمشتقات والنسخ السحابية القابلة للحذف مع retries وaudit.
-- استكمال temporary-chat full deletion وmode consent، مع استبعاد legal/financial holds وفق أساس موثق.
+### H.
+- MIME/size/duration validation scanner signed URLs quotas derivatives.
+- 4 Media Saver retention.
+- retries audit.
+- temporary-chat full deletion mode consent legal/financial holds .
 
-### I. إدارة التكاليف وحماية التشغيل
-- خط الأساس التخطيطي: 1,000 MAU؛ هدف 7.50 USD تشغيل + 2.50 USD احتياطي، إجمالي 10 USD شهرياً كهدف تخطيطي لا سقف مضمون.
-- قياس التخزين/التحميل/egress/processing/functions/ads/call usage.
-- quotas/alerts/circuit breakers/protect mode، مع إبقاء النص والسلامة الأساسيين.
-- تحقق من SKU والمنطقة وbucket والفوترة الفعلية قبل أي التزام مالي. لا تفعيل Billing أو Blaze ضمن هذا المسار دون موافقة منفصلة.
+### I.
+- : 1,000 MAU 7.50 USD + 2.50 USD 10 USD .
+- / /egress/processing/functions/ads/call usage.
+- quotas/alerts/circuit breakers/protect mode .
+- SKU bucket . Billing Blaze .
 
-### J. الحوكمة القانونية والعقود والسجلات
-- فهرسة كل دستور/رؤية/قرار/ميثاق/سياسة/اتفاقية/نموذج/ملحق.
-- تثبيت سلطة المرجع، معرف لكل قرار، مصدر موافقة وتاريخ، قيمة حالية، حالة تنفيذ، owner وevidence.
-- حفظ النماذج الأصلية وعدم صهر العقود المختلفة؛ كل عقد حسب العلاقة والغرض.
-- التحقق من كيان الشركة والبيانات والعناوين وحقوق العلامة والأصول؛ لا اختراع حقائق.
-- تدقيق النسخ والبصمات والتوقيع المتبادل والتفويض والإشعار والأرشفة والإنهاء وتسوية الحقوق.
-- فصل المسودة التقنية عن الرأي القانوني؛ مراجعة محامٍ مختص بكل ولاية قضائية قبل النفاذ.
+### J.
+- owner evidence.
 
-## 5. مراحل التنفيذ الإجرائية وبوابات الانتقال
+## 5.
 
-### المرحلة 0 — تجميد خط الأساس وجرد شامل
-المخرجات:
-- تثبيت SHA مرجعي واحد، قائمة الفروع/PRs/commits، workflow runs، artifacts، وحالة كل بند.
-- جرد ملفات الكود والاختبارات والواجهات والقواعد والفهارس والوظائف والـ schemas.
-- جرد الوثائق القانونية والحوكمية والمصادر المكررة والمتعارضة.
-- تسجيل التغييرات الفريدة والتغييرات المتكررة والملفات عالية التعارض.
-بوابة الخروج: لا فرع أو PR ذي صلة مجهول؛ لكل تغيير disposition: port / duplicate / obsolete / blocked / retain-history.
+### 0 —
+- SHA /PRs/commits workflow runs artifacts .
+- schemas.
+: PR disposition: port / duplicate / obsolete / blocked / retain-history.
 
-### المرحلة 1 — توحيد السلطة والقرارات والوثائق
-المخرجات:
-- مصفوفة أولوية الوثائق وسجل قرارات واحد.
-- توحيد 30d/7d/4h retention.
-- تثبيت سياسات الأسعار والعمولات والمكافآت دون اختراع قيم.
-- سجل تعارضات قانونية/تجارية مفتوحة ومسؤوليتها.
-- ربط كل قرار بمتطلب تقني واختبار.
-بوابة الخروج: لا تعارض مؤثر غير مسجل، ولا صياغة مقترحة تعرض كقرار.
+### 1 —
+- 30d/7d/4h retention.
 
-### المرحلة 2 — إنشاء فرع تكامل اقتصادي مضبوط
-المخرجات:
-- فرع تكامل واحد من SHA التطوير المثبت.
-- نقل تغييرات PR #35 أولاً بعد CI، ثم تغييرات PR #30 في وحدات صغيرة.
-- نقل التغييرات الفريدة من PR #22/#31/#24/#28 وغيرها انتقائياً وفق الاعتماديات.
-- الحفاظ على branch protection وCI build/test only؛ لا deploy.
-بوابة الخروج: تاريخ واضح، لا cherry-pick مكرر، لا تعارضات غير محلولة، وكل دفعة لها commit واختبار.
+### 2 —
+- SHA .
+- PR #35 CI PR #30 .
+- PR #22/#31/#24/#28 .
+- branch protection CI build/test only deploy.
+: cherry-pick commit .
 
-### المرحلة 3 — محرك المحفظة والمدفوعات
-المخرجات:
-- ledger invariants وcoin requests/manual approval/replay.
+### 3 —
+- ledger invariants coin requests/manual approval/replay.
 - store purchase, grants, gifts, renewals, expiry.
 - read-only reconciliation.
-بوابة الخروج: اختبارات concurrency/replay/rollback/insufficient balance/suspended state، ونتائج تطابق السجلات.
+: concurrency/replay/rollback/insufficient balance/suspended state .
 
-### المرحلة 4 — المكافآت والإعلانات
-المخرجات:
+### 4 —
 - email reward and eligible reward lifecycle.
 - timed-ad vs featured-ad separation.
 - featured campaign finance, budget reservations, serving/reward evidence.
-بوابة الخروج: owner/member flows مكتملة، كل event exactly-once، tests على حالات الإلغاء والسحب والميزانية.
+: owner/member flows event exactly-once tests .
 
-### المرحلة 5 — المكالمات والغرف والإيجارات
-المخرجات:
+### 5 —
 - entitlement gating for every participant.
 - trusted metering and settlement.
 - group-call architecture P0 remediation.
 - rental/RSVP/cancellation finance reconciliation.
-بوابة الخروج: لا خصم قبل media evidence وconsent، ولا partial inconsistent settlement، وgroup-call charging stays disabled until independently accepted.
+: media evidence consent partial inconsistent settlement group-call charging stays disabled until independently accepted.
 
-### المرحلة 6 — الوسائط والتكلفة والحماية
-المخرجات:
+### 6 —
 - Media Saver full lifecycle.
 - retention/delete proof.
 - cost meter, quotas, alerts, protect mode.
-بوابة الخروج: اختبار deletion/retry/restore، وتحقق من cost thresholds دون إيقاف النص والسلامة.
+: deletion/retry/restore cost thresholds .
 
-### المرحلة 7 — ربط الواجهات وتجربة المالك والعضو
-المخرجات:
+### 7 — Super Owner
 - Flutter owner/member screens linked to authoritative callables/streams.
 - clear pending/success/failure/refund/expiry states.
 - accessibility, RTL, offline/error handling.
-بوابة الخروج: لا UI وهمي ولا local financial mutation، واختبارات واجهات/مسارات مستخدم.
+: UI local financial mutation / .
 
-### المرحلة 8 — التحقق المحلي/CI المتدرج
-التنفيذ عبر بيئة GitHub Actions/Emulator المصرح بها:
+### 8 — /CI
+GitHub Actions/Emulator :
 1. format/analyze/lint/typecheck.
 2. Functions compile + unit tests.
 3. targeted Firestore/Storage emulator tests.
@@ -191,37 +159,33 @@
 6. security/rules/dependency/secrets/config checks.
 7. complete Validate workflow on exact SHA.
 8. repeat failed suites after fix; no green result from another SHA counts.
-بوابة الخروج: كل الوظائف المطلوبة خضراء على SHA واحد محدد، مع artifacts/logs محفوظة.
+: SHA artifacts/logs .
 
-### المرحلة 9 — اختبار المختبر والقبول
-- تشغيل مختبر 5,000 شخصية من مستودعه المنفصل وعلى SHA مثبت بعد نجاح CI.
-- لا يُعاد تشغيل حمل مكلف إلا بعد مراجعة سبب الفشل وتفويض/إذن التشغيل المناسب.
-- إثبات 5,000/5,000 أو تسجيل عجز واضح ومعالجته.
-- قبول الأجهزة الحقيقية وnon-production وsecurity/privacy/legal review.
-بوابة الخروج: تقرير قابل لإعادة الإنتاج، لا مجرد status أخضر.
+### 9 —
+- 5,000 SHA CI.
+- 5,000/5,000 .
+- non-production security/privacy/legal review.
+: status .
 
-### المرحلة 10 — قرار إغلاق المرحلة
-- تحديث الدستور والرؤية وسجل القرارات والتتبع والفهرس وقائمة الإصدار.
-- كل بند يملك implementation reference, test, exact SHA, evidence, owner disposition.
-- مراجعة نهائية للتعارضات والثغرات والمخاطر المتبقية.
-- إغلاق PRs المكررة بعد حفظ التغييرات الفريدة.
-- الإغلاق الهندسي لا يساوي إذن الدمج إلى main أو النشر أو تفعيل billing؛ تلك موافقات منفصلة.
+### 10 —
+- implementation reference, test, exact SHA, evidence, owner disposition.
+- PRs .
+- main billing .
 
-## 6. بروتوكول فحص كل دفعة كود
+## 6.
 
-لكل فرع/commit:
-1. compare base/head وتحديد merge-base وحجم التفرع.
-2. فحص الملفات المتغيرة وتصنيفها (backend/client/rules/index/workflow/docs/schema).
-3. قراءة diff كاملة للملفات الحرجة: `functions/src/index.ts`, ledger/payment/store/call/media modules, Firestore/Storage rules, indexes, Flutter screens.
-4. تحديد العقود والواجهات والحقول والـ collections ومخططات البيانات المتأثرة.
-5. كشف duplicate callable names, divergent schemas, hardcoded prices, client-trusted fields, missing auth, replay/race conditions, stale indexes, cleanup omissions.
-6. مراجعة الاختبارات: ما الذي تثبته وما الذي لا تثبته؛ إضافة اختبار regression قبل إصلاح الخلل.
-7. نقل التغيير إلى فرع التكامل بcommit محدود، ثم تشغيل suite المتأثرة.
-8. توثيق القرار والنتيجة والـ SHA والـ run ID قبل الانتقال إلى الدفعة التالية.
+/commit:
+1. compare base/head merge-base .
+2. (backend/client/rules/index/workflow/docs/schema).
+3. diff : `functions/src/index.ts`, ledger/payment/store/call/media modules, Firestore/Storage rules, indexes, Flutter screens.
+4. collections .
+5. duplicate callable names, divergent schemas, hardcoded prices, client-trusted fields, missing auth, replay/race conditions, stale indexes, cleanup omissions.
+6. : regression .
+7. commit suite .
+8. SHA run ID .
 
-## 7. نموذج حالة موحد لكل بند
+## 7.
 
-كل بند يأخذ حالة واحدة فقط:
 - NOT_INVENTORIED
 - INVENTORIED
 - BLOCKED_BY_POLICY
@@ -231,41 +195,36 @@
 - DEVICE_OR_NONPROD_ACCEPTED
 - RELEASE_APPROVED
 
-لا ترفع الحالة دون evidence. تسجل أيضاً: decision ID, source branch/PR/commit, target commit, files, dependencies, tests, run IDs, unresolved risks, owner approval.
+evidence. : decision ID, source branch/PR/commit, target commit, files, dependencies, tests, run IDs, unresolved risks, owner approval.
 
-## 8. أول دفعة تنفيذية
+## 8.
 
-الترتيب الأولي:
-1. مراجعة exact-head CI لPR #35 و#38، ثم معالجة كل فشل قبل النقل.
-2. تحليل PR #30 ملفاً بملف ونقل manual payment/wallet replay فقط مع اختبارات emulator.
-3. تحليل PR #31 و#22 معاً لاستخراج التغييرات الفريدة وتحديد تداخلها، خاصة `functions/src/index.ts` وpricing/rewards/call/group-call.
-4. مراجعة PR #24 مع PR #31 لتوحيد featured-ad finance وعدم ازدواج الأحداث/ledger.
-5. مراجعة PR #28 باعتباره فرع تجميعي لا مصدراً موثوقاً للدمج الشامل.
-6. بعد ذلك مراجعة PR #25/#26/#27 والامتدادات الأخرى التي تؤثر على media, test coverage, profiles/email.
-7. تنفيذ integration matrix وCI exact-head بعد كل دفعة.
+1. exact-head CI PR #35 #38 .
+2. PR #30 manual payment/wallet replay emulator.
+3. PR #31 #22 `functions/src/index.ts` pricing/rewards/call/group-call.
+4. PR #24 PR #31 featured-ad finance /ledger.
+5. PR #28 .
+6. PR #25/#26/#27 media, test coverage, profiles/email.
+7. integration matrix CI exact-head .
 
-## 9. قيود القدرة والاختبارات
+## 9.
 
-- GitHub connector يستطيع قراءة الفروع والملفات والـ PRs والـ diffs والـ workflow logs/artifacts، وإجراء تغييرات موثقة في الفروع وإنشاء commits وPRs وتشغيل workflows إذا كان الإذن والـ workflow يدعمان ذلك.
-- GitHub Actions/Emulator هو مسار الاختبار المحلي المعزول المتاح داخل CI؛ لا يُدّعى تشغيل emulator على جهاز المستخدم أو اختبار أجهزة حقيقية من GitHub.
-- لا يمكن من هذا المسار إثبات إعدادات Firebase Console الحية أو billing/SKU أو أداء جهاز Android فعلي دون قبول منفصل/دليل من البيئة المعنية.
-- لا تُطلب من المستخدم أوامر Termux إلا إذا ثبت أن هناك خطوة لا يمكن تنفيذها من GitHub connector أو CI.
-- لا تجرى عمليات تشغيل 5,000 أو إعادة تشغيل باهظة لمجرد إعادة المحاولة؛ يلزم تحليل السبب أولاً.
+- GitHub connector PRs diffs workflow logs/artifacts commits PRs workflows workflow .
+- GitHub Actions/Emulator CI emulator GitHub.
+- Firebase Console billing/SKU Android / .
+- Termux GitHub connector CI.
+- 5,000 .
 
-## 10. سجل الحالة الأولي
+## 10.
 
-- تم إنشاء فرع التكامل المعزول من SHA `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`.
-- تم التحقق من وجود الفروع الاقتصادية/الحوكمية الرئيسية المذكورة أعلاه ومقارنة رؤوسها بفرع التطوير.
-- تبين أن معظم الفروع القديمة متشعبة بدرجات كبيرة، لذلك لا تصلح للدمج المباشر.
-- PR #35 و#38 متقدمان فقط على فرع التطوير الحالي دون commits خلفية حسب مقارنة GitHub، لكنهما ما زالا Draft ويحتاجان exact-head CI ناجحاً.
-- لا يُعلن اكتمال أي بند من هذه الخطة في هذه النسخة.
+- SHA `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`.
+- PR #35 #38 commits GitHub Draft exact-head CI .
 
+## 11. — 19 2026
 
-## 11. تنفيذ التدقيق الأولي ونتائج الاختبار — 19 نوفمبر 2026
+### 11.1 5,000
 
-### 11.1 نجاح مثبت في مختبر 5,000 شخصية
-
-- Workflow run: `44476167496` — [تشغيل المحاكاة](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/44476167496).
+- Workflow run: `44476167496` — [ ](https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/44476167496).
 - Lab branch SHA: `fdc25b2893b832ec34de6ab2eb10cab73e3d764e`.
 - Exact platform source SHA checked out by the lab: `63916ade25d9c6d5db640204637053042415fa06` (commit subject: return server catalog version from transactional publish).
 - Result: 8/8 test cases passed; `completedRows=5000`; all 13 reported lifecycle counters reached 5000.
@@ -320,7 +279,6 @@
 7. Perform the legal/governance source audit and create a document-to-decision-to-implementation register without replacing original agreements.
 8. Only after source integration stabilizes, run the full exact-head Validate, then the appropriately scoped 5,000-persona scenarios and device/non-production acceptance.
 
-
 ### 11.7 PR #30 manual-payment source comparison
 
 A direct source comparison of all seven non-document PR #30 files against the current official development branch found:
@@ -345,7 +303,6 @@ Correction applied on both current PR branches:
 
 The first PR #38 domain regression failed because the test fixture supplied `advertising.requests.view_all`, which is not in the canonical permission allowlist. The accepted Admin Media permission is `advertising.requests.review`. The invalid fixture also caused the concurrency case to observe no successful assignment. The fixture was corrected and the subsequent domain regression on SHA `8175a8aaa7fcf9e6275d9c934eb6a3541037f3f7` passed; a later exact-head run on SHA `1fd56b4e967072aa322f5791d8c35ea995479d35` is in progress. This validates the tested five-seat role path only, not the full Admin N permanent-number lifecycle.
 
-
 ### 11.10 Store catalogue defaults and duration-policy gap
 
 Source inspection of the official development branch found two issues that must be reconciled before the commercial engine is accepted:
@@ -356,11 +313,9 @@ Source inspection of the official development branch found two issues that must 
 
 No production or user data was changed. This is a source-audit finding to be addressed in a dedicated migration-safe code/test batch after the current exact-head CI gate.
 
+## — Super Owner ECON-PHASE-003
 
-## شرط الفحص المرحلي الشامل — اعتماد المالك ECON-PHASE-003
-
-تُعد بوابات الفحص والإغلاق الواردة في `ECONOMIC_PHASE_EXECUTION_CHECKLIST_AND_STAGE_CLOSURE_2026-11-19.md` شرطاً حاكماً لهذه الخطة. لا يجوز الانتقال بين المراحل الأربع عشرة دون إغلاق موثق للمرحلة السابقة بعد مراجعة عميقة وتشغيل جميع الاختبارات والفحوصات المتاحة والملائمة في GitHub وبيئات الاختبار. يجب معالجة الثغرات والعيوب الحرجة والعالية وإعادة الاختبارات على SHA نهائي ثابت. الفحص غير المتاح أو غير المنطبق يوثق مع السبب ولا يدعى نجاحه. بوابة المرحلة 0 تأسيسية وليست مرحلة إضافية ضمن المراحل الأربع عشرة.
-
+`ECONOMIC_PHASE_EXECUTION_CHECKLIST_AND_STAGE_CLOSURE_2026-11-19.md` . GitHub . SHA . . 0 .
 
 ### 11.11 Manual coin-purchase port — currency-contract incompatibility
 

@@ -22,7 +22,7 @@ The member submits:
 ### Voice phrase challenge
 
 - The platform must have a pre-established phrase or controlled phrase set before the member records audio.
-- The member must read this exact owner-approved phrase and submit that recording as the voice evidence: **«أنا أريد الانضمام إلى مرحلة التوثيق البيومتري لأحصل على مكافأة ألف وخمسمائة بيتكوينز. الرجاء قبول التوثيق.»** The phrase is versioned as `owner-approved-2026-11-20-v1`.
+- The member must read this exact owner-approved phrase and submit that recording as the voice evidence: **« . .»** The phrase is versioned as `owner-approved-2026-11-20-v1`.
 - The biometric-evidence audio recording must not exceed **20 seconds** or **5 MiB**; enforce the duration from uploaded media bytes on the server, not client metadata.
 - The Super Owner listens to the recording and manually reviews it as part of the decision.
 - The exact phrase above is the owner-supplied approved phrase and is versioned as `owner-approved-2026-11-20-v1`; any future wording change requires a new owner-approved version.
@@ -92,11 +92,9 @@ No production activation, production Firebase mutation, paid-service enablement,
 
 Any older implementation that imposes a 3-month lockout after the third rejection, omits the pre-existing spoken phrase challenge, omits the 20-second maximum biometric audio duration or the 3–5 second video requirement, allows a member to choose or override gender during verification, or uses device/provider attestation as a prerequisite conflicts with this final policy and must be adapted rather than copied wholesale.
 
-
 ## Owner reaffirmation — BIO-002 (2026-11-20)
 
 The platform owner explicitly reaffirmed that the Super Owner's personal review of the submitted evidence and explicit approval are sufficient by themselves for biometric verification. No independent device cryptographic proof, Play Integrity, App Attest, provider/device attestation, automated face/voice matching score, or automated classification may be introduced as an approval prerequisite. On acceptance, the member receives 1,500 BetaCoins through the central economy ledger exactly once for the accepted lifecycle. This reaffirmation supersedes any contradictory older clause in other repository documents or source branches. Server-side Super Owner authorization, private evidence access, decision/audit records, atomic ledger credit, idempotency, renewal, revocation/deletion and tests remain mandatory safeguards; they do not reintroduce device attestation as a decision gate.
-
 
 ## Owner-approved amendment — BIO-003 (2026-11-21): biometric voice-evidence duration
 
@@ -105,12 +103,11 @@ The platform owner explicitly reaffirmed that the Super Owner's personal review 
 - This amendment does **not** change the separate 60-second maximum for live voice recording in chats/rooms, nor does it change attached/recorded audio policies outside biometric verification.
 - The 3–5 second biometric video limit, 1,500 BetaCoins reward, manual Super Owner review, three-attempt lifecycle, and one-calendar-month renewal remain unchanged.
 
+## 7. ( 2026-11-21)
 
-## 7. إتاحة الدورة عبر المنصات (قرار 2026-11-21)
-
-- دورة التوثيق البيومتري متاحة للمستخدم من موقع الويب عبر المتصفح، وPWA المثبتة، وتطبيق Android، وتطبيق iOS عند جاهزيته للإطلاق.
-- يجب أن تتشارك المنصات الطلب الخادمي نفسه، وحدود الأدلة نفسها، وقرار Super Owner نفسه، وقواعد المحاولات والمكافأة نفسها. لا توجد دورة تحقق مستقلة لكل منصة.
-- يجب أن تسمح واجهات الويب/PWA بالتقاط الصوت والفيديو عبر صلاحيات المتصفح أو اختيار ملفات محلية مدعومة، مع احترام حدود 20 ثانية للصوت و3–5 ثوانٍ للفيديو والتحقق الخادمي من بايتات الملفات.
-- في Android وiOS، تُطلب صلاحيات الميكروفون والكاميرا عند الاستخدام الصريح فقط، وتوضح رسائل النظام غرض جمع أدلة التوثيق. لا تجمع X-MOOD PLATFORM قوالب بصمة الإصبع أو الوجه؛ دليل التوثيق المطلوب هو الصوت والفيديو الذي يراجعه Super Owner.
-- سطح المكتب: يتيح موقع الويب وPWA المثبتة دورة التوثيق على الحاسوب. لا يُعلن دعم تطبيق أصلي Windows/macOS/Linux حتى إضافة أهدافه وبناءاته واختباراته الفعلية.
-- يجب إدراج فحوصات الويب/PWA وAndroid وiOS ضمن بوابات CI ذات الصلة، ثم إجراء اختبارات متصفح وأجهزة فعلية قبل الإطلاق. لا يعد نجاح CI وحده قبولاً نهائياً.
+- PWA Android iOS .
+- Super Owner . .
+- /PWA 20 3–5 .
+- Android iOS . X-MOOD PLATFORM Super Owner.
+- : PWA . Windows/macOS/Linux .
+- /PWA Android iOS CI . CI .

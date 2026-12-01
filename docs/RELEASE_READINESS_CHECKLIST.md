@@ -2,7 +2,6 @@
 
 > **Current HQ work-scope override (owner-confirmed 2026-11-22):** This workstream is limited to internal GitHub Actions tests. Do not perform or report as completed any 5,000-persona simulation, external testing, physical Android/iOS device testing, actual APK/AAB signing, keystore/certificate operations, production Firebase Console setup or mutation, production deployment, billing, or paid-resource activation. These items remain outside this workstream; they are neither passed nor required for its internal-only result. Track internal CI evidence and remaining internal test gaps in [INTERNAL_GITHUB_ACCEPTANCE_SCOPE_2026-11-22.md](audit/recovery/INTERNAL_GITHUB_ACCEPTANCE_SCOPE_2026-11-22.md). The broader release gates below remain historical/product release requirements unless separately changed by the owner; do not execute their excluded operations under this workstream.
 
-
 This checklist is a release gate, not a statement that the listed work is complete. Keep the product on the development branch until every applicable gate is evidenced and reviewed.
 
 ## 1. Repository and continuous integration
@@ -152,8 +151,6 @@ By the owner's current delivery instruction, the 5,000-persona load simulation a
 - [ ] AI prompts/tooling pass prompt-injection, cross-member data isolation, secret-exposure, and unauthorized-action tests.
 - [ ] Privacy/legal review, member-facing disclosures, consent where required, retention/deletion rules, and incident procedures are complete.
 
-
-
 ### Additional X-MOOD PLATFORM AI identity and link-policy release gates
 
 - [ ] Every AI character displays a persistent, accessible AI badge on avatar/cover and profile header; activating it explains the AI identity; it is not styled as human verification.
@@ -164,7 +161,6 @@ By the owner's current delivery instruction, the 5,000-persona load simulation a
 - [ ] URL tests cover redirects, shorteners, lookalikes, IDN/punycode, deceptive subdomains, credentials, unsafe schemes, obfuscation, embedded URLs, rich previews, and authorization bypass.
 - [ ] Global/module/character shutdown stops active generation promptly and revokes AI tool permissions.
 
-
 ### Super Owner link exception and AI badge presentation
 
 - [ ] Platform Super Owner, verified server-side by platformOwner claim and fresh MFA/step-up session, can send ordinary HTTP/HTTPS links to any domain in direct chats, public rooms, and rented private rooms.
@@ -172,14 +168,12 @@ By the owner's current delivery instruction, the 5,000-persona load simulation a
 - [ ] Unverified ordinary members remain blocked from all links. Biometrically verified members receive free YouTube, Facebook, Instagram, and X/Twitter links across DMs and public/rented-private room chats; room owners/moderators retain their room-scoped YouTube, Instagram/Reels, and Facebook allowlist.
 - [ ] AI badge appears as a small visual AI marker on avatar or cover only; no explanatory pop-up and no AI announcements inside direct chats or rooms.
 
-
 ### Free biometric-verification link entitlement release gates
 
 - [ ] A trusted biometric verification workflow is implemented and independently tested; a client cannot set or forge status, expiry, or revocation fields; eligibility requires a future server-owned `expiresAt` and no `revokedAt`.
 - [ ] The entitlement is free and available in direct messages, public-room chats, and rented-private-room chats only while the server-owned biometric verification remains valid.
 - [ ] Expired, revoked, failed, or pending biometric status immediately loses the link entitlement; tests cover stale state, cross-account attempts, and status changes.
 - [ ] Approved destinations include YouTube, Facebook, Instagram, and X/Twitter official domains (including youtu.be and youtube-nocookie.com). Shorteners such as `t.co` remain blocked until safe redirect verification is implemented.
-
 
 ## Additional approved profile and financial-control release gates
 
@@ -204,7 +198,6 @@ By the owner's current delivery instruction, the 5,000-persona load simulation a
 - [ ] Bulk grants use owner MFA, a reason, preview/confirmation, stable request idempotency, bounded technical chunks, per-recipient partial results, immutable grant ledger and audit.
 - [ ] Free administrative grants never debit coins or create a paid purchase receipt; coin grants, group/room snapshots and collective rewards remain separate release gates until implemented.
 
-
 ## Email ownership and external account verification release gates
 - [ ] Registration sends a real, single-use, expiring activation link to the submitted email; only provider-confirmed redemption sets verified status.
 - [ ] Pending screen explicitly directs members to Inbox and Spam/Junk, explains the message may land in Spam, and asks them to mark it important/move to Inbox/trust the sender where supported; delivery is not falsely guaranteed.
@@ -215,7 +208,6 @@ By the owner's current delivery instruction, the 5,000-persona load simulation a
 - [ ] Instagram eligibility accurately distinguishes Professional Business/Creator accounts from ordinary personal accounts; unsupported accounts are not falsely marked verified.
 - [ ] WhatsApp personal contact is labeled phone-number verified after OTP proof, not OAuth-connected; WhatsApp Business integration uses official Business Platform onboarding if required.
 - [ ] Expiry, revocation, disconnect, privacy visibility, wrong-account linking, token exposure, and all provider-specific failure paths are tested.
-
 
 ## Owner-reviewed biometric verification and 1,500-BetaCoins reward release gates
 
@@ -241,8 +233,6 @@ By the owner's current delivery instruction, the 5,000-persona load simulation a
 **Test coverage required on the final candidate:** authorization/MFA, UID and evidence binding, phrase version, immutable gender, attempt boundaries and calendar-month arithmetic, 20-second audio and 3–5-second video byte-level boundaries, malicious/invalid media, private storage access, audit failure fail-closed behavior, concurrent accept/reject, exactly-once wallet credit, replay, expiry/revocation, and deletion retry. Historical CI results are evidence for their own SHAs only; rerun on the final release candidate.
 
 **Superseded text:** any earlier paragraph in this checklist requiring an identity provider, randomized provider liveness/PAD, signed provider callbacks, device attestation, cryptographic challenge proof, or an automated assurance score as a condition for this approved workflow is obsolete and must not be used as a release criterion.
-
-
 
 ## Recurring email/biometric verification and member notice release gates
 
@@ -285,7 +275,7 @@ By the owner's current delivery instruction, the 5,000-persona load simulation a
 - [ ] Owner can open any available direct conversation (active or ended) and member/guest file without a report/case as a product-level precondition; deleted/expired/held/unavailable data is represented accurately.
 - [ ] Silent review causes no push/in-app participant notification, read receipt/read-state change, presence/typing signal, membership change, or content mutation. Announced review displays the chosen administrative notice.
 - [ ] Every successful and failed review/file access is recorded in append-only, tamper-evident audit with true actor UID, target, data category, mode, timestamp, authentication assurance, outcome, and policy version. Reason/case is optional context, not an access prerequisite.
-- [ ] Owner participation modes display exactly the selected “إدارة منصة X-MOOD PLATFORM”, “السوبر أدمن”, or “مجهول” label. Anonymous messages remain internally attributed to the owner's UID and cannot impersonate a real member.
+- [ ] Owner participation modes display exactly the selected “ X-MOOD PLATFORM”, “ ”, or “ ” label. Anonymous messages remain internally attributed to the owner's UID and cannot impersonate a real member.
 - [ ] File previews/downloads/exports use scoped short-lived authorization, do not leak public storage URLs, and are separately audited; bulk export receives additional controls.
 - [ ] Test all non-owner denials, MFA freshness, session revocation, guest bypasses, policy version changes, cross-account isolation, silent-mode side effects, audit tamper resistance, and legal-hold/retention behavior.
 - [ ] The capability remains disabled for production until privacy/legal approval, full backend and UI implementation, and all release evidence are complete.
@@ -322,7 +312,6 @@ Implementation review on the development branch confirms the following code is p
 
 Latest exact-head automated validation: [run 43607804675](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43607804675) passed on `570bfe410d33a8aa698dd1d2bcd2d8b76788743c`; it includes the guest-session and seeded persona interactions, member/guest privacy, wallet/store, media, retention, legal-hold and rules suites. Native CI builds are green in [run 43606228297](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43606228297). Physical-device and live-cloud acceptance remain open. No production deployment or merge is authorized by these implementation notes.
 
-
 ## Latest development-head reconciliation — 14 November 2026
 
 - Current development head at this documentation update: `dec6f66e6f49858c436b0b5709a59b84f91de31c` (documentation-only reconciliation after the validated code head).
@@ -335,7 +324,6 @@ Latest exact-head automated validation: [run 43607804675](https://github.com/pro
 ### Firebase owner-side evidence request — read-only
 
 Before enabling live media, independently confirm the actual Storage bucket name(s) in Firebase Console / Google Cloud Storage for project `mawda-app-2026`. The historical owner-supplied configuration record lists `mawda-app-2026.appspot.com`; current FlutterFire-generated client configuration lists `mawda-app-2026.firebasestorage.app`. Record which bucket is the default Firebase Storage bucket, whether the other bucket exists and what purpose it serves, and the region. Then verify the non-production Functions runtime bucket, `x_mood_MEDIA_TEST_BUCKET`, IAM and CORS. Do not test uploads or deletions against production data. Never paste access tokens, private keys, service-account JSON, or full credential files into chat.
-
 
 ## Cross-platform installation and Android signing — owner-approved release gate (15 November 2026)
 
@@ -357,7 +345,6 @@ Current implementation changes on the development branch:
 
 No merge to `main`, public APK release, production deployment, Firebase mutation, paid infrastructure activation, or signing-secret mutation was performed by these changes.
 
-
 ## Firebase iOS registration preservation — mandatory non-destructive rule
 
 - [x] Owner decision recorded: the existing Firebase iOS app registration is retained even though native iOS build/signing/distribution is deferred.
@@ -368,7 +355,6 @@ No merge to `main`, public APK release, production deployment, Firebase mutation
 - [ ] Any future change to the iOS Firebase app, identifiers, settings, plist, or options requires an explicit owner-approved change plan.
 
 **Prohibited:** deleting, disabling, recreating, renaming, re-registering, or changing the existing Firebase iOS app/settings simply because the native iOS application is deferred. No Firebase mutation was performed by recording this rule.
-
 
 ## Owner-approved Phase 1 launch and distribution gates — 17 November 2026
 

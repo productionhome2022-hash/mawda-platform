@@ -1,130 +1,115 @@
-# سجل توحيد مهام GitHub داخل Full Platform — 2026-11-26
+# GitHub Full Platform — 2026-11-26
 
-## السلطة والنطاق
+Issues (#87 #72 #69 #66 #52 #51 #49 #48 #44 #23 #20 #19 #5 #4).
 
-هذا السجل هو مرجع التسوية للمهام الأربع عشرة الظاهرة في قائمة Issues المصورة (#87، #72، #69، #66، #52، #51، #49، #48، #44، #23، #20، #19، #5، #4).
+- : `productionhome2022-hash/x-mood-platform`
+- : `codex/X-MOOD PLATFORM-full-platform-implementation`
+- SHA : `c7997d2e23bc2e91ab472e6f1921ed892c3c53e4`
 
-المرجع التنفيذي الوحيد:
-- المستودع: `productionhome2022-hash/x-mood-platform`
-- الفرع: `codex/X-MOOD PLATFORM-full-platform-implementation`
-- SHA المقارنة قبل إضافة هذا السجل: `c7997d2e23bc2e91ab472e6f1921ed892c3c53e4`
+: `c46f890f909cf85544cbbca7ab5973a047bdf26d`.
+: Full Platform 477 commit 0. Full Platform 214 commit SHA `1a7884841a07d04ae543154f4fe72cf3b8317535). SHA 3,368 .
 
-المقارنة المرجعية السابقة: `c46f890f909cf85544cbbca7ab5973a047bdf26d`.
-نتيجة المقارنة: Full Platform متقدم بـ477 commit ومتأخر بـ0. كما أن Full Platform متقدم بـ214 commit عن SHA التدقيق الجماعي الأقدم `1a7884841a07d04ae543154f4fe72cf3b8317535). شجرة SHA الحالي تضم 3,368 مدخلاً، وفحص الشجرة لم يكن مقتصراً على أسماء الملفات؛ تمت مراجعة محتويات ملفات التنفيذ والواجهات والوثائق ذات الصلة أدناه.
+. Issue Full Platform . Full Platform.
 
-هذا السجل لا يعلن اكتمال الميزات ولا نجاح الاختبارات. إغلاق Issue يعني استبدال بطاقة العمل المنفصلة بمرجع Full Platform الموحد فقط. كل فجوة أو قرار غير محسوم أدناه يبقى متطلباً قائماً داخل Full Platform.
+Issue SHA . :
+- ** / :** Full Platform .
 
-## معيار المقارنة والتصنيف
-
-لكل Issue تمت مراجعة وصفها الأصلي ومقارنة المتطلبات الجوهرية مع الملفات البرمجية والواجهات والاختبارات والوثائق الموجودة على SHA أعلاه. التصنيفات:
-- **مستوعبة/مستبدلة:** محتوى المهمة أصبح جزءاً من هيكل Full Platform أو سجلها الموحد؛ لا يعني ذلك قبولاً نهائياً.
-- **مستوعبة جزئياً:** توجد أكواد أو واجهات أحدث، لكن دورة الاستخدام أو الاختبارات أو البنية الحية ما زالت ناقصة.
-- **فجوة/قرار محفوظ:** لا يوجد تنفيذ كافٍ أو يتطلب قراراً سيادياً/قبولاً مستقلاً؛ يبقى المتطلب محفوظاً ولا يُسجل كإنجاز.
-
-## سجل المطابقة التفصيلي
-
-| Issue | المجال | الأدلة الحالية في Full Platform | نتيجة المقارنة والفجوات المحفوظة |
+| Issue | | Full Platform | |
 |---|---|---|---|
-| #87 | الإعلانات العادية والمميزة والاقتصاد | `docs/AD_VIEWING_AND_OWNER_SOVEREIGN_ECONOMY_POLICY_2026-11-22.md`؛ `functions/src/featured-advertising.ts`؛ `functions/src/featured-ad-rewards.ts`؛ `functions/src/featured-ad-finance.ts`؛ `functions/src/index.ts`؛ `lib/screens/ad_viewing_screen.dart`؛ `lib/screens/featured_ads_screen.dart`؛ `lib/screens/owner_featured_ads_dashboard_screen.dart`؛ `docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md` | **مستوعبة جزئياً مع تعارض واجب الإصلاح.** توجد حملات مميزة منفصلة، مشغل وجلسات start/heartbeat/complete، وحجوزات/مطالبات مكافأة ودفتر مركزي وواجهات مالك وعضو. سياسة 22 نوفمبر تمنع الجغرافيا في المميز، والكود الخادمي الحالي يفرض أن تكون `geographicTargets` فارغة عند نشر الحملة المميزة، ويستثني النوع المميز من مطابقة الاستهداف الجغرافي. دالة مساعدة جغرافية قديمة في ملف الاختيار لا يظهر استدعاؤها في `index.ts` الحالي؛ لذلك لا أسجلها كتعارض تنفيذي مثبت. تبقى مراجعة إزالة/تقاعد الدالة القديمة وفحص UI واختبارات exact-head ضمن التنظيف والتحقق. يجب أيضاً إثبات exact-head CI واختبارات دورة العرض/المكافأة قبل إعلان الاكتمال. |
-| #72 | مراجعة Super Owner البيومترية ودورة الأدلة | `functions/src/biometric-evidence.ts`؛ `functions/src/biometric-lifecycle.ts`؛ `functions/src/biometric-review-state.ts`؛ `functions/src/biometric-media.ts`؛ `lib/screens/biometric_verification_screen.dart`؛ `lib/screens/owner_biometric_review_screen.dart`؛ `docs/BIOMETRIC_CROSS_PLATFORM_REQUIREMENTS_2026-11-21.md` | **مستوعبة جزئياً.** توجد دورة خادمية ورفع أدلة ومراجعة مالك وواجهة عضو/مالك وربط بمكافأة المحفظة. القبول عبر الويب/PWA وAndroid وiOS يتطلب اختبارات منصات وأجهزة فعلية؛ لا توجد أهداف تطبيق سطح مكتب أصلية في الشجرة الحالية. لا يُستنتج قبول متعدد المنصات من وجود الشاشات أو بناء الويب. |
-| #69 | مصدر شعار X-MOOD PLATFORM الموحد | `docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md`؛ `web/X-MOOD PLATFORM-app-icon.svg`؛ `web/icons/X-MOOD PLATFORM-192.svg`؛ `web/icons/X-MOOD PLATFORM-512.svg`؛ أصول Android وiOS | **فجوة محفوظة.** توجد أصول شعار حالية، لكن SVG المفحوص ما زال شكلاً قلبياً عاماً، بينما مواصفة العلامة تطلب رمزاً نحتياً/متشابكاً ولا تعتمد القلب المسطح كشعار نهائي. لا يوجد في الأدلة المفحوصة إثبات مصدر رئيسي نهائي معتمد من المالك أو اشتقاق موحد واختبار بصري لكل المنصات. لا تغيّر هوية iOS أو Bundle ID. |
-| #66 | تسعير المكالمات الفردية المدفوعة والموافقة والقياس والتسوية | `functions/src/call-signaling.ts`؛ `functions/src/call-usage-policy.ts`؛ `functions/src/index.ts`؛ `docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md`؛ `docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md` | **مستوعبة جزئياً فقط.** توجد إشارة المكالمة والتحقق من المشاركين والحصص والمدة. لم يظهر في سطح المصدر الحالي callable لتسوية المكالمات الفردية أو خصم ذري من المحفظة، ولا دورة مكتملة لتسعير المالك/الاستحقاق المدفوع/الموافقة المالية/قياس مدة اتصال موثوقة. لا تفعيل للفوترة. |
-| #52 | استخراج الفروقات الفريدة من الفروع القديمة | `docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md`؛ `docs/ENGINEERING_WORK_HISTORY_AND_MERGE_LEDGER_2026.md`؛ فهرس وأرشيف تدقيق التوحيد داخل `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/` | **مستبدلة تنظيمياً مع استمرار شرط التتبع.** Full Platform يضم سجلات توحيد وفهارس وأرشيفات ومكونات الاقتصاد والوسائط والحوكمة. لا يجوز اعتبار وجود السجل وحده دليلاً على أن كل ملف فريد من كل فرع قد دُمج؛ يجب أن تبقى المطابقة الدلالية ومصدر كل تغيير ونتائج اختباره في سجل التكامل الموحد. |
-| #51 | حوكمة الفروع والتحقق الإلزامي للـPR | `docs/ENGINEERING_WORK_HISTORY_AND_MERGE_LEDGER_2026.md`؛ `docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md`؛ `.github/workflows/validate.yml`؛ `.github/workflows/X-MOOD PLATFORM-domain-regression.yml` | **مستبدلة تنظيمياً/فجوة إعدادات.** توجد سياسة وسجلات تحقق وملفات workflows. تعذر على تكامل GitHub قراءة إعدادات Branch Protection (403 Resource not accessible)، لذلك لم يتم إثبات إعدادات الحماية الفعلية أو required checks على GitHub. لا تغيير لإعدادات الحماية دون تفويض صريح مستقل. |
-| #49 | دورة تسليم الوسائط الآمنة وEmulator | `functions/src/media-security.ts`؛ `functions/src/media-scanner.ts`؛ `functions/src/media-derivative-contract.ts`؛ `functions/src/media.ts`؛ `functions/src/media-legal-hold.ts`؛ `functions/src/retention.ts`؛ اختبارات Functions/Rules وملفات scanner | **مستوعبة جزئياً.** توجد بوابة رفع موقعة، quarantine/scanner/verdict، مشتقات آمنة، تفويض تنزيل، legal holds، حذف وتغطية Emulator. تبقى اختبارات GCS الحية وCloud Run/ClamAV non-production والنسخ الاحتياطية/PITR/CDN والحذف الفعلي وإثبات الإعدادات التشغيلية بوابات منفصلة. |
-| #48 | تفويض الصلاحيات المتخصصة عند callable المحمي | `functions/src/advertising-governance.ts`؛ `functions/src/advertising-permissions.ts`؛ `docs/PHASE1_SPECIALIZED_CALLABLE_AUTH_AUDIT_2026-11-20.md`؛ `functions/src/index.ts` | **فجوة محفوظة مع fail-closed.** نموذج المنح ومقيّم الصلاحيات موجودان، لكن التدقيق التوثيقي يقول إن `hasAdvertisingPermission` غير موصول بالـcallables المحمية، وفحص SHA الحالي لم يجد استدعاءً له داخل `functions/src/index.ts`. تبقى العمليات Owner-only حتى اعتماد مصفوفة الصلاحيات والنطاق وربطها واختبارها. |
-| #44 | سلامة معاملات سعة الأدوار المتخصصة | `functions/src/platform-role-identities.ts`؛ `functions/test/platform-role-identities.test.js`؛ `functions/src/index.ts`؛ وثائق الحوكمة | **مستوعبة جزئياً.** توجد حراسة سعة وأسماء أدوار واختبارات وحدات للحالات الحدية. لم يتوفر في الشجرة الملف المحدد لاختبار تكامل السعة الذي توقعه الفحص، لذلك لا يُدعى أن تزامن معاملات Firestore واختبار التنافس قد اجتازا على SHA الحالي. |
-| #23 | انضمام المكالمات الجماعية والاستحقاق والقياس والتسوية | `functions/src/group-call-economy.ts`؛ `functions/src/call-entitlements.ts`؛ `functions/src/index.ts`؛ `docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-25.md` | **مستوعبة جزئياً، والتدقيق الأقدم يحتاج تحديثاً.** على SHA الحالي توجد callables لطلبات الانضمام وموافقة المنشئ و`consentToRoomCallBilling`؛ لذا فإن ملاحظة غيابها في تدقيق 25 نوفمبر عند SHA `1a788484...` أصبحت متجاوزة بعد 214 commit. لكن لم يظهر callable تسوية فعلي مثل `processGroupCallBillingSettlement` أو دليل على أحداث اتصال وسائط موثوقة وفترات اتصال لكل عضو وخصم/استرداد ذري idempotent. لا فوترة جماعية حتى إغلاق هذه الفجوات. |
-| #20 | سياسة إلغاء استئجار الغرف والاسترداد | `functions/src/room-rental.ts`؛ `docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md`؛ وصف Issue الأصلي | **قرار مالك غير محسوم ومحفوظ.** يوجد تأجير وتجديد وانتهاء، لكن قواعد الطرف المخول بالإلغاء ونسب الاسترداد والتناسب الزمني وعكس الدفتر لم تُعتمد. لا تُنشأ سياسة أو عملية refund افتراضية. |
-| #19 | Firebase App Check لبوابة الويب | `functions/src/legal-portal-access.ts`؛ `functions/src/index.ts`؛ `pubspec.yaml`؛ `lib/main.dart`؛ `web/index.html` | **مستوعبة جزئياً مع بقاء تكامل العميل.** توجد callables بفرض App Check وقائمة سماح لهوية تطبيق الويب مع استبعاد هويات Android/iOS. لكن `pubspec.yaml` لا يحتوي `firebase_app_check`، وتهيئة `lib/main.dart` تهيئ Firebase Core فقط، و`web/index.html` لا يهيئ App Check. تبقى البوابة مغلقة حتى ربط العميل بمزود معتمد ومفتاح إعداد غير مخترع وبيئة non-production مصرح بها. |
-| #5 | إغلاق Phase 1/2 وبوابات قبول المنتج والبنية | `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE1_PHASE2_CLOSURE_MATRIX.md`؛ `docs/IMPLEMENTATION_TRACEABILITY.md`؛ `docs/ENGINEERING_WORK_HISTORY_AND_MERGE_LEDGER_2026.md` | **مستبدلة بسجل إغلاق Full Platform، والبوابات باقية.** مصفوفة الإغلاق تحفظ متطلبات الاقتصاد والمكالمات والعضوية والوسائط والاختبارات والأجهزة. لا تعتبر المراحل مغلقة؛ يجب نقل كل بوابة مفتوحة إلى سجل التنفيذ الموحد وربطها بدليل exact SHA. |
-| #4 | بوابات Phase 2: scanner/GCS والأرشيف والاحتفاظ | `docs/PHASE2_NONPRODUCTION_LIVE_VALIDATION.md`؛ `docs/PHASE2_VALIDATION_AND_CLOSURE_PROGRESS.md`؛ `functions/src/owner-audit-export.ts`؛ `functions/src/retention.ts` | **مستوعبة جزئياً والقبول الحي ما زال مفتوحاً.** يوجد runbook واختبارات Emulator وتصدير تدقيق وآليات احتفاظ/حجز قانوني. لا يوجد إثبات في هذه المراجعة لتشغيل GCS signed HTTP الحقيقي أو Cloud Run scanner E2E أو اختبار backup/PITR/WORM/retention-lock؛ كما أن تفعيل الحذف الحي محظور حتى استيفاء الموافقات والاختبارات. |
+| #87 | | `docs/AD_VIEWING_AND_OWNER_SOVEREIGN_ECONOMY_POLICY_2026-11-22.md` `functions/src/featured-advertising.ts` `functions/src/featured-ad-rewards.ts` `functions/src/featured-ad-finance.ts` `functions/src/index.ts` `lib/screens/ad_viewing_screen.dart` `lib/screens/featured_ads_screen.dart` `lib/screens/owner_featured_ads_dashboard_screen.dart` `docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md` | ** .** start/heartbeat/complete / . 22 `geographicTargets` . `index.ts` . / UI exact-head . exact-head CI / . |
+| #72 | Super Owner | `functions/src/biometric-evidence.ts` `functions/src/biometric-lifecycle.ts` `functions/src/biometric-review-state.ts` `functions/src/biometric-media.ts` `lib/screens/biometric_verification_screen.dart` `lib/screens/owner_biometric_review_screen.dart` `docs/BIOMETRIC_CROSS_PLATFORM_REQUIREMENTS_2026-11-21.md` | ** .** / . /PWA Android iOS . . |
+| #69 | X-MOOD PLATFORM | `docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md` `web/X-MOOD PLATFORM-app-icon.svg` `web/icons/X-MOOD PLATFORM-192.svg` `web/icons/X-MOOD PLATFORM-512.svg` Android iOS | ** .** SVG / . Super Owner . iOS Bundle ID. |
+| #66 | | `functions/src/call-signaling.ts` `functions/src/call-usage-policy.ts` `functions/src/index.ts` `docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md` `docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md` | ** .** . callable Super Owner/ / / . . |
+| #52 | | `docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md` `docs/ENGINEERING_WORK_HISTORY_AND_MERGE_LEDGER_2026.md` `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/` | ** .** Full Platform . . |
+| #51 | PR | `docs/ENGINEERING_WORK_HISTORY_AND_MERGE_LEDGER_2026.md` `docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md` `.github/workflows/validate.yml` `.github/workflows/X-MOOD PLATFORM-domain-regression.yml` | ** / .** workflows. GitHub Branch Protection (403 Resource not accessible) required checks GitHub. . |
+| #49 | Emulator | `functions/src/media-security.ts` `functions/src/media-scanner.ts` `functions/src/media-derivative-contract.ts` `functions/src/media.ts` `functions/src/media-legal-hold.ts` `functions/src/retention.ts` Functions/Rules scanner | ** .** quarantine/scanner/verdict legal holds Emulator. GCS Cloud Run/ClamAV non-production /PITR/CDN . |
+| #48 | callable | `functions/src/advertising-governance.ts` `functions/src/advertising-permissions.ts` `docs/PHASE1_SPECIALIZED_CALLABLE_AUTH_AUDIT_2026-11-20.md` `functions/src/index.ts` | ** fail-closed.** `hasAdvertisingPermission` callables SHA `functions/src/index.ts`. Owner-only . |
+| #44 | | `functions/src/platform-role-identities.ts` `functions/test/platform-role-identities.test.js` `functions/src/index.ts` | ** .** . Firestore SHA . |
+| #23 | | `functions/src/group-call-economy.ts` `functions/src/call-entitlements.ts` `functions/src/index.ts` `docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-25.md` | ** .** SHA callables `consentToRoomCallBilling` 25 SHA `1a788484...` 214 commit. callable `processGroupCallBillingSettlement` / idempotent. . |
+| #20 | | `functions/src/room-rental.ts` `docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md` Issue | ** .** . refund . |
+| #19 | Firebase App Check | `functions/src/legal-portal-access.ts` `functions/src/index.ts` `pubspec.yaml` `lib/main.dart` `web/index.html` | ** .** callables App Check Android/iOS. `pubspec.yaml` `firebase_app_check` `lib/main.dart` Firebase Core `web/index.html` App Check. non-production . |
+| #5 | Phase 1/2 | `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE1_PHASE2_CLOSURE_MATRIX.md` `docs/IMPLEMENTATION_TRACEABILITY.md` `docs/ENGINEERING_WORK_HISTORY_AND_MERGE_LEDGER_2026.md` | ** Full Platform .** . exact SHA. |
+| #4 | Phase 2: scanner/GCS | `docs/PHASE2_NONPRODUCTION_LIVE_VALIDATION.md` `docs/PHASE2_VALIDATION_AND_CLOSURE_PROGRESS.md` `functions/src/owner-audit-export.ts` `functions/src/retention.ts` | ** .** runbook Emulator / . GCS signed HTTP Cloud Run scanner E2E backup/PITR/WORM/retention-lock . |
 
-## بوابات لا يجوز إسقاطها عند إغلاق Issues
+## Issues
 
-1. لا تعني حالة Issue المغلقة أن الميزة مكتملة أو مختبرة أو مقبولة للإطلاق.
-2. تبقى الفجوات أعلاه ضمن قائمة أعمال Full Platform، ويجب أن تُسجل كتغييرات موحدة في وثائق المجال وسجل العمل الهندسي.
-3. لا دمج إلى `main` أو نشر أو تعديل Firebase الإنتاجي أو تشغيل فوترة/موارد مدفوعة أو تغيير سياسات الاحتفاظ الحية.
-4. لا تُغيّر هوية iOS أو تسجيل Firebase أو Bundle ID.
-5. لا تُعلن نتائج اختبارات على SHA الحالي؛ استعلام combined status لـ`c7997d2...` لم يُرجع status checks. يجب تشغيل/توثيق CI على الرأس النهائي قبل أي ادعاء نجاح.
-6. إغلاق Issues هنا سببه **الاستبدال بمرجع Full Platform الموحد** (`state_reason=not_planned`) وليس `completed`. سجل GitHub الأصلي وتعليقاته لا تُحذف؛ تبقى محفوظة للتاريخ والتدقيق.
+1. Issue .
+2. Full Platform .
+3. `main` Firebase / .
+4. iOS Firebase Bundle ID.
+5. SHA combined status `c7997d2...` status checks. / CI .
+6. Issues ** Full Platform ** (`state_reason=not_planned`) `completed`. GitHub .
 
-## النتيجة
-
-Full Platform هو المرجع الوحيد للمحتوى البرمجي والتقني والتوثيقي. تم حفظ المقارنة والفجوات وقرارات عدم الاكتمال في هذا السجل حتى لا يؤدي إغلاق البطاقات القديمة إلى إسقاط متطلب أو الإيحاء بقبول غير مثبت.
-
+Full Platform . .
 
 ---
 
-## ملحق توجيهات المالك المعتمدة للتنفيذ والإغلاق الموحد — 2026-11-27
+## Super Owner — 2026-11-27
 
-**صفة الملحق:** قرارات وتوجيهات صريحة من مالك X-MOOD PLATFORM. هذا الملحق مكمل لسجل توحيد المهام والفجوات، ولا يعني أن الوظائف المذكورة قد اكتملت برمجياً أو اجتازت القبول.
+** :** X-MOOD PLATFORM. .
 
-### 1. المرجعية ووحدة جسم المنصة
-1. المستودع التنفيذي الوحيد للمنصة: `productionhome2022-hash/x-mood-platform`.
-2. فرع التطوير المعتمد: `codex/X-MOOD PLATFORM-full-platform-implementation`.
-3. يجب أن تكون جميع الميزات والخدمات والنماذج والواجهات والصلاحيات والتكاملات والاختبارات والوثائق الخاصة بوظائف المنتج جزءاً من جسم X-MOOD PLATFORM الموحد وشجرته المعتمدة.
-4. يمنع إنشاء منصة موازية أو مشروع ميزات منفصل أو خدمة أعمال مستقلة خارج جسم المنصة لمعالجة فجوة وظيفية. أي Adapter أو طبقة تحقق أو عقد تكامل يجب أن تكون وحدة داخل المجال الوظيفي المعني في المستودع الأساسي.
-5. يبقى مستودع مختبر محاكاة 5000 شخصية منفصلاً بوصفه مختبر تحقق فقط، وليس نسخة ثانية من منطق المنصة أو مشروعاً موازياً لها.
-6. يجب فحص الكود والاعتماديات الحالية قبل أي تغيير، وإعادة استخدام الخدمات المركزية القائمة، ومنع تكرار النماذج وقواعد العمل.
+### 1.
+1. : `productionhome2022-hash/x-mood-platform`.
+2. : `codex/X-MOOD PLATFORM-full-platform-implementation`.
+3. X-MOOD PLATFORM .
+4. . Adapter .
+5. 5000 .
+6. .
 
-### 2. المكالمات الصوتية والمرئية — X-MOOD PLATFORM تملك الخدمة
-1. X-MOOD PLATFORM هي مالكة ومشغلة منظومة المكالمات. لا يشترط مزود صوت/فيديو خارجي لإكمال المنصة، ولا يُعتمد مزود خارجي إلزامي في المعمارية المستهدفة.
-2. تُبنى داخل جسم المنصة دورة المكالمات والإشارات وإدارة الغرف والأعضاء والصلاحيات والموافقات وقياس الاستخدام والربط الاقتصادي.
-3. طبقة نقل الصوت والصورة يجب أن تعمل عبر بنية وسائط تحت سيطرة X-MOOD PLATFORM. وقد تتطلب البنية خادم وسائط من نوع SFU وخدمة TURN لعبور NAT؛ وجود كود الإشارات أو Cloud Functions وحده لا يثبت وجود نقل صوت/فيديو فعلي.
-4. أي منطق لإدارة خادم الوسائط أو Adapter أو عقد إعداد أو فحوص جاهزية وصحة أو اختبارات تكامل يجب أن يكون كوداً داخلياً ضمن المستودع الأساسي وجسم المنصة، لا مشروعاً خارجياً منفصلاً.
-5. استضافة خوادم الوسائط والشبكة والنطاقات والشهادات والموارد المدفوعة متطلبات تشغيل وإطلاق مستقلة عن كتابة الكود، ولا يجوز إنشاؤها أو دفع تكلفتها أو تعديل الإنتاج بشأنها دون موافقة صريحة مستقلة من المالك.
-6. يمكن دراسة ربط مزود مكالمات خارجي اختيارياً عند الإطلاق التجريبي أو الفعلي إذا قرر المالك ذلك لاحقاً. لا يكون شرطاً لإكمال التطوير، ولا يجوز أن يجزئ منطق المكالمات أو ينقل ملكية المجال خارج X-MOOD PLATFORM.
-7. يظل تحصيل المكالمات الجماعية معطلاً ومغلقاً في الإنتاج حتى اكتمال واختبار دورة حجز الرصيد والقياس والتسوية الذرية والاسترداد وإعادة المحاولة ومنع التكرار والانقطاع والمهلة والمصالحة. هذا الملحق لا يمنح إذناً بتفعيل التحصيل الفعلي.
+### 2. — X-MOOD PLATFORM
+1. X-MOOD PLATFORM . / .
+2. .
+3. X-MOOD PLATFORM. SFU TURN NAT Cloud Functions / .
+4. Adapter .
+5. Super Owner.
+6. Super Owner . X-MOOD PLATFORM.
+7. . .
 
-### 3. الإعلانات — منظومة داخلية مملوكة لـ X-MOOD PLATFORM
-1. X-MOOD PLATFORM هي التي تنشئ إعلاناتها العادية والمميزة وتملكها وتراجعها وتدير حملاتها وتعرضها وتحاسب عليها. لا توجد شبكة إعلانات خارجية إلزامية ولا مزود إعلاني خارجي مطلوب لإكمال المنصة.
-2. إدارة الحملات والمواد الإعلانية والموافقة والإظهار والتدوير والاستهداف والتسليم وإثبات المشاهدة والمكافآت والمحفظة والدفتر والميزانيات والمصالحة والإشراف وسجل التدقيق كلها وظائف داخل جسم X-MOOD PLATFORM.
-3. يُسمح ببناء طبقة إثبات وتحقق خادمية داخل مجال الإعلانات نفسه إذا كانت لازمة لاستقلال المنصة ودقة عملها. يمنع تحويلها إلى منتج منفصل أو خدمة خارجية أو مشروع موازٍ.
-4. لا تُعد إشارات العميل أو heartbeat وحدها دليلاً موثوقاً على مشاهدة إعلان مستحق للمكافأة. يجب الاعتماد على أدلة تسليم وتشغيل/ظهور قابلة للتحقق خادمياً، مع هوية حدث فريدة وحماية من إعادة الإرسال وتسوية ذرية مانعة للتكرار. عند غياب الدليل الموثوق تُرفض المكافأة ويظل المسار مغلقاً.
-5. يجوز بحث ربط مزود إعلانات خارجي اختيارياً في مرحلة إطلاق لاحقة وبقرار مستقل من المالك فقط. لا تبنِ ولا تشترط الآن تكاملاً مع شبكة إعلانية خارجية.
+### 3. — X-MOOD PLATFORM
+1. X-MOOD PLATFORM . .
+2. X-MOOD PLATFORM.
+3. . .
+4. heartbeat . / . .
+5. Super Owner . .
 
-### 4. حفظ الوسائط وحذف الرسائل — صلاحيات المرسل والمستقبل
-1. يحق للمستقبل حفظ الوسائط التي وصلته فوراً متى أراد، وفق الاستحقاق وضوابط الأمان المعتمدة. لا يملك المرسل حق منع المستقبل من الحفظ المحلي.
-2. يجب أن تتضمن خيارات المرسل بوضوح خيارين منفصلين: **الحذف لدي** و**الحذف لدى الجميع**.
-3. الحذف لدي يخفي الرسالة أو الوسائط لدى صاحب الطلب فقط، ولا يحذفها من محادثة الطرف الآخر.
-4. الحذف لدى الجميع ينفذ طلب إزالة/إبطال الرسالة أو الوسائط من المحادثة لدى الطرفين عبر الخادم، مع التحقق من صلاحية المرسل والتدقيق واحترام الحجز القانوني وضوابط الحذف الآمن.
-5. إذا كان المستقبل قد حفظ نسخة محلية قبل الحذف لدى الجميع، فلا يجوز الادعاء بأن الحذف الخادمي يمحو تلك النسخة من جهازه أو من أي نسخة مستقلة أخرى.
-6. تظل خدمة X-MOOD PLATFORM Media Saver خدمة موحدة داخل المنصة، ويتحقق الخادم من الاستحقاق عند كل عملية حفظ. الحفظ المحلي لا يمدد مدة الاحتفاظ على الخادم.
-7. مدد الاحتفاظ المعتمدة لا تتغير بهذا الملحق: المحادثة الخاصة المؤقتة تُحذف كاملة بعد أربع ساعات من آخر نشاط مسجل خادمياً؛ الوضع العادي يحتفظ بالوسائط أربع ساعات والنصوص سبعة أيام؛ الوضع المهم يحتفظ بالوسائط أربع ساعات والنصوص ثلاثين يوماً. يجب إبلاغ الطرفين بالسياسة المطبقة.
-8. حسم هذا الملحق صلاحية المستقبل في الحفظ وخياري المرسل للحذف. لا يخترع الملحق قاعدة جديدة لاختيار وضع الاحتفاظ، ولا يجيز تشغيل أو تغيير دورة حذف إنتاجية حية تلقائياً. أي تغيير إنتاجي في سلوك الحذف أو جدوله يتطلب تنفيذًا واختبارات وأدلة وموافقة إنتاجية مستقلة، مع احترام الحجوزات القانونية وسجلات التدقيق.
+### 4. —
+1. . .
+2. : ** ** ** **.
+3. .
+4. / .
+5. .
+6. X-MOOD PLATFORM Media Saver . .
+7. : . .
+8. . . .
 
-### 5. القياسات والسعة ولوحة Super Owner
-1. القياسات قدرة مركزية خادمية للمنصة وليست عدادات منفصلة غير مترابطة لكل ميزة.
-2. يجب ربط مصادر القياس الموثوقة للرفع والتنزيل والتخزين المحتفظ به والمعالجة واستخدام المكالمات وعدد الملفات وأحجامها والأعضاء النشطين بإطار السعة المركزي وإسقاطات لوحة Super Owner.
-3. تستخدم هوية حدث ثابتة وعمليات ذرية مانعة للتكرار ومصالحة. إذا لم يوجد مصدر موثوق تبقى القيمة مجهولة/فارغة، ولا تحول إلى صفر افتراضي. منح رابط تنزيل موقّع لا يثبت أن البيانات نُزّلت.
-4. يبقى الإنفاذ في وضع المراقبة فقط حيث لم تثبت سلامته. لا تُخترع أسعار أو حصص أو استحقاقات مدفوعة، وتبقى القيم الاقتصادية تحت سيطرة المالك.
+### 5. Super Owner
+1. .
+2. Super Owner.
+3. . / . .
+4. . Super Owner.
 
-### 6. قائمة الإغلاق الوظيفي الإلزامية
-تبقى الأعمال التالية مفتوحة حتى يثبت إغلاقها على SHA محدد:
-- استكمال مسار مكالمات X-MOOD PLATFORM المملوك لها وطبقة الوسائط الفعلية ودورة المكالمة؛ مع إبقاء التحصيل الإنتاجي مغلقاً حتى سلامة الدورة المالية.
-- استكمال أدلة التسليم والمشاهدة الخادمية داخل نظام الإعلانات وتسوية المكافآت؛ ومنع الاعتماد على بيانات العميل وحدها.
-- توصيل جميع مصادر الاستخدام الموثوقة بالعدادات المركزية ولوحة المالك.
-- إكمال دورة الملصقات: صلاحيات المالك والعضو، ربط الأصل المفحوص غير القابل للاستبدال، المراجعة والفحص، المشتقات الآمنة، النشر والكتالوج والوصول والإرسال والانتهاء والإبطال والاحتفاظ ومصالحة الكائنات المتأخرة.
-- التحقق من دورة التوثيق البيومتري والأدلة والمراجعة والحدود الأمنية والمدد المعتمدة عبر العملاء المعنيين.
-- إكمال حفظ الوسائط والحذف لدي والحذف لدى الجميع وx_mood Media Saver وفق الصلاحيات أعلاه.
-- الحفاظ على حدود الوسائط المعتمدة، وحد التسجيل الصوتي الحي 60 ثانية، وحد دليل الصوت البيومتري 20 ثانية، وذرية الاقتصاد ومنع التكرار، وجميع ضوابط الأمن والخصوصية.
-- إضافة اختبارات وحدات وتكامل ومحاكاة Emulator واختبارات أمنية لكل دورة كاملة وحالات الفشل وإعادة الإرسال والتزامن والتعارض.
+### 6.
+SHA :
+- X-MOOD PLATFORM .
+- Super Owner.
+- : Super Owner .
+- x_mood Media Saver .
+- 60 20 .
+- Emulator .
 
-### 7. ضوابط التنفيذ والقبول والسيادة
-1. قبل كل تعديل: فحص الملفات والاعتماديات، تحديد السبب الجذري والأثر على بقية النظام، تنفيذ أقل تغيير آمن داخل جسم المنصة، إضافة الاختبارات، مراجعة النتائج، وتحديث الوثائق المرجعية.
-2. مسار التحقق المسموح لهذه المرحلة هو اختبارات GitHub الداخلية والـworkflows المتاحة. لا تطلب من المالك تشغيل اختبارات خارجية أو أوامر Termux أو محاكاة حية جديدة لـ5000 شخصية. لا تدّع نجاح اختبار دون سجل تشغيل وSHA مطابقين.
-3. نجاح CI لا يثبت وجود مزود أو خادم وسائط غير منفذ، ولا يثبت القبول النهائي للمنصة أو قبول محاكاة 5000 شخصية. يجب تسجيل الاختبارات المتجاوزة والاعتماديات التشغيلية الخارجية بوضوح.
-4. يُمنع الدمج إلى `main` أو النشر أو تعديل Firebase الإنتاجي أو حذف بيانات إنتاجية أو تفعيل الفوترة/Blaze أو إنشاء بنية مدفوعة أو تغيير هويات التوقيع أو تنظيف مراجع المستودع حذفياً دون موافقة صريحة مستقلة.
-5. يجب الحفاظ على مختبر 5000 شخصية كسياق اختبار منفصل، وعدم دمج وظيفته التشغيلية في كود المنتج أو حذف أدلته.
-6. تنظيف المستودع مرحلة أخيرة بعد الإغلاق الوظيفي فقط: جرد المراجع والملفات والأدلة، إثبات حفظ المحتوى الفريد، التحقق من عدم وجود اعتماد تشغيلي أو استردادي، ثم طلب موافقة المالك قبل أي حذف.
-7. يجب الفصل في التقارير بين: منفذ، مختبر داخلياً، متحقق منه في CI على SHA محدد، متوقف على بنية تشغيلية، مصرح إنتاجياً، ومقبول نهائياً. لا يجوز اختزال هذه الحالات في وصف واحد هو «مكتمل».
+### 7.
+1. : .
+2. GitHub workflows . Super Owner Termux 5000 . SHA .
+3. CI 5000 . .
+4. `main` Firebase /Blaze .
+5. 5000 .
+6. : Super Owner .
+7. : CI SHA . « ».
 
-### 8. قاعدة ضبط التغيير وعدم العودة للفوضى
-هذا الملحق هو توجيه المالك المعتمد في المجالات المذكورة، ويعلو على أي صياغة تخطيطية أقدم تشترط مزود مكالمات أو شبكة إعلانات خارجية، أو تجعل حفظ المستقبل خاضعاً لإرادة المرسل. تبقى الوثائق والسجلات التاريخية محفوظة كما هي لأغراض التدقيق؛ ويجب توجيه الفهارس والوثائق التنفيذية النشطة إلى هذا الملحق دون إعادة كتابة الأدلة التاريخية. لا يجوز الانحراف عن هذه السياسة أو إنشاء استثناء إلا بقرار جديد وصريح من المالك.
+### 8.
+Super Owner . . Super Owner.
 
-**الخلاصة التنفيذية:** جسم X-MOOD PLATFORM واحد ومتكامل؛ المكالمات والإعلانات خدمات داخلية مملوكة للمنصة؛ أي مزود خارجي مستقبلاً اختياري وبقرار لاحق؛ المستقبل يملك حق الحفظ فوراً؛ والمرسل يملك خيار الحذف لديه أو لدى الجميع؛ ولا يبدأ تنظيف المستودع إلا بعد إغلاق الفجوات بأدلة قابلة للتحقق.
-
+** :** X-MOOD PLATFORM .
 
 ---
 

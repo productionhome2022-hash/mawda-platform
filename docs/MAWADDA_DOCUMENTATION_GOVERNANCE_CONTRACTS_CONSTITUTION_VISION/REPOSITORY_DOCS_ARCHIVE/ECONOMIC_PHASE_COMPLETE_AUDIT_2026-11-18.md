@@ -1,97 +1,57 @@
-# المرحلة الاقتصادية الشاملة — تدقيق وإغلاق 2026-11-18
+# — 2026-11-18
 
-## نطاق المرحلة
+- BetaCoins .
+- SKU .
+- Advertising Media Workspace .
+- Media Saver .
+- Android iOS Web .
 
-هذه المرحلة هي المسار الاقتصادي الموحد للمنصة وتطبيقاتها، وتشمل:
-
-- BetaCoins والمحفظة والتحويلات والعمولات وسجل التدقيق.
-- جميع المتاجر والـSKU والاستحقاقات والمدد والأسعار التجريبية.
-- شراء المزايا، المنح، الإهداء، والهدايا.
-- مكافآت الحضور الساعي واليومي والأسبوعي.
-- مكافآت التحقق من البريد.
-- مكافآت الإعلانات العادية والمميزة.
-- الإعلانات والحملات والجلسات والنبضات والسحب.
-- Advertising Media Workspace وطلبات المحتوى وصنّاع المحتوى والاتفاقيات.
-- Media Saver والوسائط الآمنة.
-- المكالمات الصوتية والمرئية واستحقاقاتها وحصصها والفوترة التجريبية.
-- Android وiOS وWeb كعملاء لنفس المحرك الاقتصادي المركزي.
-
-## قواعد سيادية
-
-- المالك وSuper Admin هوية واحدة وشخص واحد.
-- كلمة «الإدارة» في الاقتصاد تعني المالك/Super Admin فقط.
-- المشرفون العامون لا يحصلون على صلاحيات المالك أو رؤية الرصيد المالي لمجرد امتلاك دور إشرافي.
-- لا توجد أسعار أو حصص إطلاق مثبتة في العميل.
-- قيم الاختبار/التطوير قابلة للتعديل من المالك وليست أسعار إطلاق.
-- لا نشر أو دمج إلى main أو فوترة إنتاجية من هذه المرحلة.
+- Super Owner Super Admin .
+- « » Super Owner/Super Admin .
+- Super Owner .
+- / Super Owner .
+- main .
 
 ## BetaCoins
 
-الاسم التجاري الظاهر المعتمد في جميع واجهات المنصة والتطبيقات هو **BetaCoins** كلمة إنجليزية واحدة دون مسافة.
+**BetaCoins** .
 
-المعرفات التقنية القديمة مثل `coins` تبقى مؤقتاً حفاظاً على التوافق مع البيانات والعقود الخادمية، ولا يتم تغييرها لمجرد تغيير الاسم التجاري.
+`coins` .
 
-## خصوصية الرصيد
-
-- صاحب الملف يرى رصيده.
-- المالك/Super Admin يرى رصيد أي ملف.
-- العضو العادي والصديق وغير الصديق والمشرف العام لا يرى الرقم.
-- عند إخفاء الرصيد يظهر قفل بدلاً من الرقم.
-- الحماية خادمية: الرصيد لا يدخل الإسقاط العام للملف للمستخدم غير المصرح له.
+- Super Owner/Super Admin .
 
 ## Hide Coins
 
-تم إغلاق قاعدة الصلاحيات وتنفيذ إسقاط الرصيد الخادمي في ملف العضو، مع اختبار مصفوفة:
 - self
 - ordinary member
 - moderator
 - sole owner/Super Admin
 
-ولا يكفي إخفاء الرقم في Flutter وحده.
+Flutter .
 
-## المشغل الإعلاني
+**60% 40% ** 75/25. 75/25 .
 
-النسبة المعتمدة للتجربة المرئية هي **60% للمشغل و40% للمعلومات**، وتُفسر حسب عرض الشاشة، وليس 75/25. أي مواصفة قديمة تقول 75/25 يجب ألا تستخدم في التنفيذ.
-
-## المكالمات
-
-المكالمات جزء من الاقتصاد الشامل، لكن لا تُعلن مكتملة حتى تتوافر:
-- استحقاقات الطرفين.
-- الحصص 5 صوت/3 مرئي لكل نافذة 24 ساعة متحركة.
-- سقف المكالمة 5 دقائق.
-- الفوترة المفتوحة بعد استنفاد الحصة.
-- خصم ذري وidempotency وledger.
-- إفصاح وموافقة كل طرف قابل للخصم.
-- اختبار إعادة الاتصال والتزامن ونفاد الرصيد.
-- TURN/STUN وقبول جهاز فعلي.
-
-**قيمة اختبار التطوير المقترحة لوحدة الفوترة:** دقيقة متصلة واحدة، مع تقريب إلى الأعلى عند استهلاك الوحدة التالية. هذه قيمة اختبارية فقط وليست سعر إطلاق.
+- 5 /3 24 .
+- 5 .
+- idempotency ledger.
+- TURN/STUN .
 
 ## Media Saver
 
-المواصفة: منتج مدفوع موحد للمحادثات الخاصة والغرف العامة والغرف الخاصة المستأجرة، يحفظ الصور/GIF/الفيديو/الصوت محلياً ولا يمدد الاحتفاظ الخادمي.
+: /GIF/ / .
 
-حالة الإغلاق: ما زال يحتاج دورة حفظ محلية متعددة المنصات واختبار end-to-end قبل تفعيل الشراء.
+: end-to-end .
 
-## الإعلانات
+. feed heartbeat completion evidence claim idempotency wallet ledger history pause/withdrawal .
 
-الإعلانات المميزة والإعلانات العادية يجب أن تشتركا في محرك المكافآت المركزي دون خلط الجلسات أو السجلات.
+1. exact-head CI.
+2. Functions Emulator Flutter.
+3. .
+4. .
+5. SHA .
+6. .
 
-لا تعتبر واجهة العرض الثابتة أو دوال القرار وحدها دورة إعلان مكتملة. يلزم feed خادمي، جلسة، heartbeat، completion evidence، claim idempotency، wallet ledger، history، pause/withdrawal، واختبارات التزامن.
-
-## بوابة الاختبار
-
-لا يرفع هذا الملف حالة المرحلة إلى «مكتملة». حالة المرحلة تبقى «قيد الإغلاق» حتى:
-1. نجاح exact-head CI.
-2. نجاح اختبارات Functions وEmulator وFlutter.
-3. اكتمال الاختبارات المحلية الممكنة.
-4. معالجة كل فشل.
-5. توثيق SHA ونتائج الاختبار.
-6. بعد ذلك فقط ننتقل إلى اختبار المرحلة الشامل متعدد المنصات.
-
-## آخر تغيير في هذه الجولة
-
-تم تنفيذ حماية رصيد BetaCoins خادمياً، وتوحيد اسم BetaCoins في واجهات الملف والإعلانات المميزة، وتثبيت نسبة 60/40 في وثيقة المرحلة، مع عدم دمج main أو لمس الإنتاج.
+BetaCoins BetaCoins 60/40 main .
 
 ## New hardening in this execution pass
 
@@ -112,7 +72,6 @@ The development branch tree inspected in this pass contains no dedicated Media S
 ### Call UI lifecycle audit
 The inspected Flutter call screen reports connection and uses a five-minute display, but it does not show a billing-consent step or billing status. This is a concrete integration gap, not a cosmetic issue. The next call-economy implementation must fail closed when entitlement/consent/settlement state is missing and must not infer consent from accepting a call.
 
-
 ## Daily rewarded-ad cap testability hardening — 2026-11-18
 
 - Extracted the daily claim/coin cap decision into the pure `decideTimedAdDailyCap` guard used by the existing Firestore transaction.
@@ -120,11 +79,9 @@ The inspected Flutter call screen reports connection and uses a five-minute disp
 - Added exact-boundary unit cases for 9/10 claims, 20/21 daily coins, and malformed inputs. These tests are committed but have **not** been executed in this environment.
 - The transaction still reads the per-member UTC-day counter before writes and applies the wallet credit, reward claim, campaign budget, and daily counter atomically. Cap rejection continues through the existing cancellation path, which releases the reserved campaign reward and grants no coins.
 
-
 ## Store fulfillment safety correction — Hide Coins SKU
 
 The server-side profile projection already withholds every member's BetaCoins balance from all non-owner viewers, regardless of whether the target member has purchased a Hide Coins entitlement. Therefore the current `hide_coins_30d` SKU would charge for no additional observable behavior under the approved privacy rule. Its fulfillment-ready allowlist entry has been removed and purchase validation now fails closed. The catalog item may remain unpublished/disabled for future redesign, but it must not be sold until a distinct, owner-approved behavior exists that does not weaken the baseline privacy rule.
-
 
 ## Owner clarification: recurring store entitlements and gifting — 2026-11-18
 
@@ -138,7 +95,6 @@ Approved behavior now recorded as ECON-007 in the decision traceability register
 
 Historical gap recorded before the implementation sections below. This gap was partially addressed by the backend and recipient-profile-only UI changes documented in sections 142–167. Remaining acceptance work is Functions/Firestore Emulator execution, Flutter analysis/widget tests, renewal/expiry integration tests, and cross-platform coverage. Do not mark the gifting path fully accepted until those tests pass.
 
-
 ## Member-to-member gifting backend implementation — 2026-11-18
 
 - Added the giftStoreItem callable on the development branch. Anonymous senders are rejected from the verified Firebase Auth provider claim. Recipient Auth provider data is checked server-side; a recipient must also have a completed, good-standing member profile and no dedicated guest profile/session records. Sender and recipient are checked again in the Firestore transaction.
@@ -146,7 +102,6 @@ Historical gap recorded before the implementation sections below. This gap was p
 - Request IDs are bound to sender, recipient, item and confirmed price. Replaying the same request returns the original result; a distinct request ID remains a distinct gift.
 - Timed entitlements stack from the later of server time and current expiry. An active permanent entitlement is not shortened by a timed gift. Discovery boost expiry is also considered when applying a boost gift.
 - Added pure domain tests for eligibility, replay compatibility, expiry stacking, permanent entitlement preservation and malformed durations. Tests are committed but have NOT been executed. UI integration, emulator transaction tests and platform acceptance remain open.
-
 
 ## Recipient-profile-only feature gifting UX — 2026-11-18
 
@@ -156,7 +111,6 @@ Historical gap recorded before the implementation sections below. This gap was p
 - Backend eligibility and guest checks remain authoritative. No client-side state is trusted for settlement.
 - Static source review only; Flutter analysis/tests and Functions/Firestore Emulator tests have not been run.
 
-
 ## BetaCoins gifting choices on recipient profile — 2026-11-18
 
 - The profile's existing BetaCoins gift button now opens two choices: an owner-configured active package, or a custom amount transferred from the sender's own current balance.
@@ -165,7 +119,6 @@ Historical gap recorded before the implementation sections below. This gap was p
 - Backend package requests bind giftRecipientUid to the open profile, reject self-gifting, verify recipient membership/Auth eligibility and guest exclusion, and include recipient identity in replay compatibility. Owner approval revalidates recipient eligibility and atomically credits the recipient (not the purchaser), writes the recipient wallet ledger, coinPackageGifts receipt, coinPackageGiftHistory and in-app notification, and records owner audit. Push delivery is best-effort after commit.
 - Received coin package gifts are included in the member gift history. Purchaser request history and owner approval queue identify the gift recipient. Regression tests were added for package recipient validation and disallowing custom package gifts through this request path.
 - Tests have NOT been executed. No real payment was processed and no coin package was credited in production.
-
 
 ## Owner-approved group-call pricing and capacity amendment — 2026-11-18
 
@@ -177,14 +130,12 @@ Historical gap recorded before the implementation sections below. This gap was p
 - Metering starts only after connected state is established and must track each member's actual connected intervals. Ringing/unconnected time is excluded. Joins, leaves, reconnects, concurrent joins, insufficient balances, and retries require safe, auditable handling. Show each participant's share before consent; settle with atomic, idempotent server-side debits and wallet-ledger entries.
 - This is an approved policy amendment, not an implementation-complete claim. Current startCall code still accepts active rooms without verifying rented-private status, selects all room members, and applies a fixed two-to-five participant bound. The call path does not yet implement group-call metering, split allocation, or the approved video four-member rule. These are open engineering gaps; direct-call pricing is unchanged.
 
-
 ### Owner clarification — integer group-call billing and initiator remainder (2026-11-18)
 - BetaCoins wallet balances and ledger amounts remain whole integers; fractional coin amounts are never stored or debited.
 - For each billable group-call interval, divide the approved total by the actual connected participant count using integer floor shares for every participant other than the call initiator. Charge the initiator the exact remaining amount so the sum of all participant debits equals the approved interval total exactly.
 - The initiator therefore absorbs the complete rounding remainder. Example for 1,000 BetaCoins audio: with 7 connected members, six non-initiators pay 142 each and the initiator pays 148; with 9 connected members, eight non-initiators pay 111 each and the initiator pays 112. With 4 members, each pays 250. For 2,000 BetaCoins video and 4 members, each pays 500.
 - The split must be calculated server-side from the immutable participant set for that billed interval, validated as positive safe integers, and persisted with the corresponding idempotent wallet debits/ledger entries in one atomic settlement. A participant who is not actually connected in that interval is not included. Direct one-to-one call pricing is unchanged.
 - This is an approved allocation rule, not a claim that group-call entitlement, metering, or settlement has been integrated or accepted.
-
 
 ## Room-call security gate implementation update — 2026-11-18
 
