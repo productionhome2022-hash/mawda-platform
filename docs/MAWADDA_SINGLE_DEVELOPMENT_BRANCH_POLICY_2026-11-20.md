@@ -1,3 +1,5 @@
+> **STATUS: SUPERSEDED — 2026-12-01.** This document's development-branch procedure and branch name are historical evidence only. It is no longer an operational instruction. The current Owner-approved model is one permitted branch, `main`, with authorized development and verification committed directly to `main`, as defined by [OWNER_MAIN_ONLY_EXECUTION_AUTHORIZATION_2026-12-01.md](governance/OWNER_MAIN_ONLY_EXECUTION_AUTHORIZATION_2026-12-01.md) and [DEPLOYMENT_APPROVAL_POLICY.md](governance/DEPLOYMENT_APPROVAL_POLICY.md). Preserve this document for decision history; do not create or use the historical branch. Production, billing, destructive operations, signing changes, and 5,000-persona simulation remain separately approval-gated.
+
 # : — X-MOOD PLATFORM 2026
 
 ** :** GOV-DEV-001

@@ -1,3 +1,5 @@
+> **SUPERSESSION NOTICE — 2026-12-01 — OWNER-APPROVED:** This charter contains historical references to isolated development branches and restrictions on direct commits to `main`. Those branch-execution provisions are superseded by [OWNER_MAIN_ONLY_EXECUTION_AUTHORIZATION_2026-12-01.md](governance/OWNER_MAIN_ONLY_EXECUTION_AUTHORIZATION_2026-12-01.md), [DEPLOYMENT_APPROVAL_POLICY.md](governance/DEPLOYMENT_APPROVAL_POLICY.md), and [SUPER_OWNER_LOCK.md](governance/SUPER_OWNER_LOCK.md). Current authorized development and verification occur directly on the sole permitted branch, `main`. All other compatible security, privacy, product, cost, and production-approval requirements in this charter remain in force. This notice does not authorize deployment, live production mutation, billing, destructive retention, signing-identity changes, or 5,000-persona simulation.
+
 > ** — 21 2026:** / . : NOM-001 « / BetaCoins» MiB GOV-SIM-5000-001 / 5,000 . SHA . .
 
 # — X-MOOD PLATFORM 2026
