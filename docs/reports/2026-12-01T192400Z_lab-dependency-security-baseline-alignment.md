@@ -3,7 +3,7 @@
 - **Report ID:** XMOOD-LAB-DEPENDENCY-SECURITY-ALIGNMENT-2026-12-01-192400Z
 - **Timestamp:** 2026-12-01T19:24:00Z
 - **Scope:** lab
-- **Status:** IMPLEMENTED_UNVERIFIED — dependency baseline aligned; post-change Actions verification not yet observed
+- **Status:** VERIFIED — zero-advisory dependency baseline, Functions build/unit tests, five emulator regressions, and Flutter safe regression passed
 - **Platform repository:** `productionhome2022-hash/x-mood-platform`
 - **Platform `main` HEAD at report preparation:** `e6867ce28dc484ee88fb346068fbfa918c1ac3f4`
 - **Lab repository:** `productionhome2022-hash/x-mood-5000-simulation-lab`
@@ -38,12 +38,29 @@ The baseline was validated on the canonical platform before aligning the lab:
 - Economy regression [46720400604](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46720400604): success.
 - Current platform CodeQL push run [46720994941](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46720994941): success on platform HEAD `e6867ce28dc484ee88fb346068fbfa918c1ac3f4`.
 
-## 4. Lab verification status and limitation
+## 4. Lab regression drift discovered and repaired
 
-After lab commit `56cf9bdd50bedc4e4342cac1e12ed6cbfc55fa41`, the connected GitHub Actions run-list and commit-workflow-run queries returned no new lab workflow runs. Therefore the lab's post-change install, audit, build, unit tests, and emulator regressions have **not** been observed and are not claimed as passed. The previous lab Flutter Safe Regression success `46688007219` and previous dependency audit `46685797849` predate this change and cannot verify it.
+The first candidate run exposed three pre-existing verification mismatches, not dependency incompatibilities:
+- The canonical administrative terminology document lacked Arabic display labels required by the lab regression test. It now includes **مشرف إنتاج عام 1–5** and **مشرف إنتاج الفريق**, plus Arabic labels for the other role families.
+- The lab README did not link the canonical terminology source. The link was restored while retaining the lab repository identity.
+- The lab Flutter privacy notice hash was stale (`3af7c404…`) while the backend policy constant and canonical platform notice used `cc15a471…`. The lab Flutter notice was synchronized to the canonical policy body and hash.
 
-The next required acceptance evidence is a lab candidate workflow run on the new dependency baseline showing a zero-advisory npm audit and passing all candidate build/unit/emulator steps. If GitHub Actions remains unavailable or does not trigger, the exact workflow execution blocker must be resolved before marking this repair VERIFIED.
+The candidate workflow path filter now runs the full regression set when the README, canonical terminology, privacy policy, or backend privacy acknowledgement inputs change. Its concurrency group uses the X-MOOD identity.
 
-## 5. Boundaries
+## 5. Final lab verification evidence
 
-No production Firebase resources, live member data, billing, release, deployment, iOS identity, signing material, or 5,000-persona simulation were touched or run. The lab remains a supporting verification repository; this change aligns its dependency test environment with the canonical platform and does not authorize a separate product implementation.
+- Dependency Security Audit [run 46726135353](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46726135353): **success**; log output explicitly reports 0 critical, 0 high, 0 moderate, 0 low, 0 total.
+- Functions Dependency Override Candidate [run 46727241630](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46727241630) on lab SHA `1d7081d9c0125d12d406cdd705c2d8b5324632e7`: **success**. Candidate installation and audit passed; Functions build and full unit suite passed; wallet/store, call-signaling, retention, featured-ad finance/reward-policy, and store-gifting emulator regressions all passed; zero-advisory gate passed.
+- Lab Flutter Safe Regression [run 46727226651](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46727226651) on SHA `e2d4b3cee36b7cd62fd61fe5f0749e8fb8f52ae9`: **success**; Flutter analysis and unit/widget tests passed. No 5,000-persona simulation ran.
+
+## 6. Canonical platform verification evidence
+
+- Platform candidate verification [run 46727217998](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46727217998) on current platform main SHA `3bd9830db0117443fda99a4fe10eca05a20239ca`: **success**.
+- Platform Push-on-main CodeQL [run 46727227251](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46727227251) on the same SHA: **success**.
+- Platform dependency audit [run 46720400614](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46720400614) and domain/economy regressions [run 46720400575](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46720400575), [run 46720400604](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46720400604) remain successful on validated revision `5c7bf65579517c4bf4678f08ded4aa492b3f6cd2`.
+
+## 7. Remaining independent blocker
+
+The GitHub `main` required-status-check enforcement gap remains open. The connected integration receives HTTP 403 when reading branch-protection details, and the available GitHub actions do not expose branch-protection writes. The owner account is reported as an administrator, but the integration endpoint remains restricted. This is not a dependency or code regression and must be closed through an authorized GitHub administration path.
+
+The historical workflow failure ledger remains a separate review item; this report closes the current lab dependency and regression failures only.
