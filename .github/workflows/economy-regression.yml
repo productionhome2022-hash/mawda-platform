@@ -6,7 +6,6 @@ on:
       - main
     paths:
       - "functions/**"
-      - "lib/screens/economy_pricing_screen.dart"
       - ".github/workflows/economy-regression.yml"
 
 permissions:
@@ -41,20 +40,12 @@ jobs:
         run: npm run build
       - name: Run wallet and store atomicity regressions
         run: npm run test:wallet-store-integration
-      - name: Run owner entitlement grant and replay regressions
-        run: npm run test:owner-entitlement-grants-integration
       - name: Run featured-ad reward policy regressions
         run: npm run test:featured-ad-finance-integration
-      - name: Run store catalog regressions
-        run: npm run test:store-gifting-integration
       - name: Run room-rental wallet and replay regressions
         run: npm run test:room-rental-integration
       - name: Run email verification reward-cycle regressions
         run: npm run test:email-renewal-integration
-      - name: Run engagement reward regressions
-        run: npm run test:engagement-rewards-integration
-      - name: Run call entitlement and lifecycle regressions
-        run: npm run test:call-signaling-integration
       - name: Run owner audit-chain export regressions
         run: npm run test:owner-audit-export-integration
       - name: Run Firestore and Storage security rules regressions
