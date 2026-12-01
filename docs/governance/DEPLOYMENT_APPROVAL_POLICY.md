@@ -1,11 +1,15 @@
-# X-MOOD PLATFORM — Single Reference & Explicit Deployment Approval Policy
+# X-MOOD PLATFORM — Single Main Branch & Explicit Deployment Approval Policy
 
-- **Updated (UTC):** `2026-11-27 10:52:58 UTC`
-- **Repository:** `productionhome2022-hash/x-mood-platform`
-- **Single Development & Build Reference Branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`
-- **Protected iOS Bundle ID:** `com.X-MOOD PLATFORM.platform.app`
+- **Updated:** 2026-12-01
+- **Canonical product repository:** `productionhome2022-hash/x-mood-platform`
+- **Supporting verification repository:** `productionhome2022-hash/x-mood-5000-simulation-lab`
+- **Sole permitted branch in both repositories:** `main`
+- **Protected iOS Bundle ID:** `com.mawdda.platform.app`
 
 ## Core Policies
-1. **Single Platform Reference:** `codex/X-MOOD PLATFORM-full-platform-implementation` is the unified development and build reference branch for the full X-MOOD PLATFORM.
-2. **Branch Protection:** Deletion and non-fast-forward pushes on `codex/X-MOOD PLATFORM-full-platform-implementation` are blocked via active GitHub ruleset without blocking the repository owner or requiring external third-party reviewers.
-3. **Explicit Approval Required for External Deployments:** No deployment, hosting push, DNS/edge change, billing/Blaze activation, or resource mutation on **Firebase**, **Google Cloud**, **Cloudflare**, or any external environment may run automatically or without explicit owner approval.
+1. **Single Product Source:** `x-mood-platform` is the one canonical, integrated product source. The simulation-lab repository is supporting verification/evidence infrastructure only and is not a parallel product implementation.
+2. **Single Branch:** `main` is the only permitted branch for authorized development, builds, internal verification, and documentation. No parallel, feature, temporary, development, backup, or alternative branches may be created or used. Changes are committed directly to `main`; no PR branch integration path is authorized.
+3. **Branch Protection Status:** The latest GitHub branch inventory on 2026-12-01 showed only `main` in both repositories, but GitHub returned `protected=false` for both. Therefore branch protection/ruleset enforcement is NOT VERIFIED as enabled. Repository settings must be reviewed separately; this document does not claim that protection has been configured.
+4. **Explicit Approval Required for External Operations:** No deployment, release, hosting push, DNS/edge change, billing/Blaze activation, paid-resource creation, or mutation on Firebase, Google Cloud, Cloudflare, or any production environment may run automatically or without separate, explicit owner approval.
+5. **No Implied Production Permission:** Authorization to develop and build on `main` does not authorize production deployment, production data mutation, live destructive retention/deletion, iOS identity/signing changes, secrets operations, or 5,000-persona simulation execution/modification.
+6. **Evidence-Based Acceptance:** Every change must be tied to its exact `main` commit SHA and actual CI/test results. A successful build or CI run is not production or device acceptance.
