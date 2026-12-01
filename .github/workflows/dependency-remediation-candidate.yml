@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   candidate:
-    name: Generate and verify isolated gRPC override candidate
+    name: Generate and verify isolated Firebase SDK security candidate
     runs-on: ubuntu-latest
     timeout-minutes: 60
     defaults:
@@ -48,6 +48,7 @@ jobs:
           const fs = require("node:fs");
           const file = "package.json";
           const pkg = JSON.parse(fs.readFileSync(file, "utf8"));
+          pkg.dependencies = { ...(pkg.dependencies ?? {}), "firebase-admin": "^14.5.1", "firebase-functions": "^7.4.0" };
           pkg.overrides = { ...(pkg.overrides ?? {}), "@grpc/grpc-js": "1.14.7" };
           fs.writeFileSync(file, JSON.stringify(pkg, null, 2) + "\n");
           NODE
