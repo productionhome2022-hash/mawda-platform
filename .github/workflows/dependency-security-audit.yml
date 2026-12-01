@@ -116,7 +116,7 @@ jobs:
 
       - name: Upload non-breaking dependency remediation preview
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: functions-dependency-remediation-preview-${{ github.sha }}
           path: |
