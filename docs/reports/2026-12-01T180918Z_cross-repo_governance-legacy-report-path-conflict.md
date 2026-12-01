@@ -20,13 +20,50 @@ The following current files were read from `main` in both repositories:
 
 ## 2. Verified report-path conflict
 
-The current tree in **both** repositories contains the following report-like records outside the only approved report directory:
+A recursive, non-truncated Git tree scan of each repository found **29 report-like Markdown/text files outside `docs/reports/`**: 26 under `audits/`, 2 under `audit-reports/`, and 1 under root `reports/`. The path and blob-SHA inventory is identical in both repositories. The tree also contains raw JSON/TSV evidence artifacts; those are not counted as report-like text files here.
 
-1. `reports/mawda-5000-run-46055971553-detailed-report.md` — blob SHA `48a97a0508a85facfe38bc5efa1643e38bf8de59`; the same blob exists in both repositories. It records historical run `46055971553` on the former `codex/X-MOOD PLATFORM-full-platform-implementation` branch, with historical lab SHA `896dd5ba40796b3ded04eac9c5d83de5938d6707` and platform SHA `fefd4cd6264f447ab1affa45a46b617f2ef9077b`. Its claimed success is **historical only** and is not accepted as current simulation verification.
-2. `audit-reports/independent-index-reconciliation-20261121.md` — blob SHA `ec2e1009d88fd5e38e59f60d9edfa297fb22c655`; the same historical audit report exists in both repositories.
-3. `audit-reports/merged-pr-audit-20261126T173723Z/README.txt` — blob SHA `2c0ba28de913084d3c8ac2fdd3b3f1e400cb7a44`; this appears to be a manifest for raw JSON/TSV merged-PR evidence. It is recorded for owner classification, not assumed to be a standalone report.
+Key records include:
 
-The two `docs/reports/INDEX.md` files were byte-identical at review start (blob SHA `6cb6c68af71ab8b8ee81a77482a34531c0d1071a`) and do not list the two legacy Markdown reports above.
+- `reports/mawda-5000-run-46055971553-detailed-report.md` — historical run `46055971553` on the former `codex/X-MOOD PLATFORM-full-platform-implementation` branch, with historical lab SHA `896dd5ba40796b3ded04eac9c5d83de5938d6707` and platform SHA `fefd4cd6264f447ab1affa45a46b617f2ef9077b`. Its claimed success is **historical only** and is not accepted as current simulation verification.
+- `audit-reports/independent-index-reconciliation-20261121.md` — historical audit report that explicitly requires preserving original evidence paths unless separate owner approval authorizes archival or deletion.
+- `audit-reports/merged-pr-audit-20261126T173723Z/README.txt` — an audit manifest for the associated raw JSON/TSV evidence; its status as a report versus a raw-evidence manifest requires owner classification.
+- The `audits/` paths include comprehensive verification reports, verification summaries, execution/test ledgers, four load-5000 report files, a 5000-persona lifecycle report, mandate-verification reports, and practical-verification reports. They are historical evidence and were not treated as current acceptance.
+
+### Full report-like path/blob inventory (identical in both repositories)
+
+| Path | Git blob SHA |
+|---|---|
+| `audit-reports/independent-index-reconciliation-20261121.md` | `ec2e1009d88fd5e38e59f60d9edfa297fb22c655` |
+| `audit-reports/merged-pr-audit-20261126T173723Z/README.txt` | `2c0ba28de913084d3c8ac2fdd3b3f1e400cb7a44` |
+| `audits/comprehensive-verification/full_exec_20261127T213518Z/EXECUTION_EVIDENCE_AND_WORKFLOW_LEDGER_full_exec_20261127T213518Z.md` | `3b49622c43f71b8b7c65849215750de56fa03f5e` |
+| `audits/comprehensive-verification/full_exec_20261127T213518Z/INSPECTED_AND_MODIFIED_FILES_LEDGER_full_exec_20261127T213518Z.md` | `8aa4b3f5defab7ab38dd2193c8b4d59422a40523` |
+| `audits/comprehensive-verification/full_exec_20261127T213518Z/MAWDA_PLATFORM_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md` | `8b59ab2c2f9e5ff4895652e9ff849d6c48487712` |
+| `audits/comprehensive-verification/full_exec_20261127T213518Z/MAWDDA_5000_LAB_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md` | `476920c3e1851cd58b1d601444bd728608f5c78e` |
+| `audits/comprehensive-verification/full_exec_20261127T213518Z/TEST_AND_SCENARIO_VERIFICATION_LEDGER_full_exec_20261127T213518Z.md` | `3b349e0b70ae1066efbc05416d22c9bc1d258931` |
+| `audits/comprehensive-verification/full_exec_20261127T213518Z/VERIFICATION_RESULTS_SUMMARY_full_exec_20261127T213518Z.md` | `937eaa2bf7d2bf06de8e5363d5b1709c057d9f48` |
+| `audits/full-verification/verify_suite_20261127T212550Z/CHANGE_AND_GUARDRAIL_LEDGER_verify_suite_20261127T212550Z.md` | `308241dada65e4f6c9af2a9ae8a297505d081ccb` |
+| `audits/full-verification/verify_suite_20261127T212550Z/EXECUTION_EVIDENCE_verify_suite_20261127T212550Z.md` | `8f4372c505eea0fe4154a530d1d60b975e9051ae` |
+| `audits/full-verification/verify_suite_20261127T212550Z/MAWDA_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md` | `7b1eccad125b652301dcc28e76937580643562b8` |
+| `audits/full-verification/verify_suite_20261127T212550Z/MAWDDA_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md` | `251445910a905d6ee70ff3ad2d82d077f43483ec` |
+| `audits/full-verification/verify_suite_20261127T212550Z/TEST_AND_SCENARIO_LEDGER_verify_suite_20261127T212550Z.md` | `bac25db17af6fafbef2d5cc49de32f55f013403e` |
+| `audits/full-verification/verify_suite_20261127T212550Z/VERIFICATION_SUMMARY_verify_suite_20261127T212550Z.md` | `153bea95bc106f9a142ce01c9d175c047b1e9d15` |
+| `audits/load-5000/load_5000_20261127T215414Z/LOAD_5000_STRESS_REPORT_load_5000_20261127T215414Z.md` | `a0234a2192aa77fbb9576340e175638c3882d09e` |
+| `audits/load-5000/load_5000_cwd_20261127T215730Z/LOAD_5000_CWD_REPORT_load_5000_cwd_20261127T215730Z.md` | `ee4a6ef29089efadf8d4019d4d2296e100736ae3` |
+| `audits/load-5000/load_5000_direct_20261127T215947Z/LOAD_5000_DIRECT_REPORT_load_5000_direct_20261127T215947Z.md` | `d7c569fc200c626635973f7e1a9143ded85fcbb5` |
+| `audits/load-5000/load_5000_emu_diag_20261127T22:04:58Z/LOAD_5000_EMU_DIAG_load_5000_emu_diag_20261127T22:04:58Z.md` | `3c3fc05db1e0504dbc1a7bb8301ff8ebedd12097` |
+| `audits/mandate-verification/mandate_verify_20261127T214059Z/CHANGES_AND_GUARDRAILS_LEDGER_mandate_verify_20261127T214059Z.md` | `cfd4d938ee3cfe11c8172e64c3f329f72147f132` |
+| `audits/mandate-verification/mandate_verify_20261127T214059Z/EXECUTION_EVIDENCE_mandate_verify_20261127T214059Z.md` | `d4b684de8f42bf9d7d32b2b27bdcc8f581c15c50` |
+| `audits/mandate-verification/mandate_verify_20261127T214059Z/EXECUTIVE_VERIFICATION_REPORT_mandate_verify_20261127T214059Z.md` | `a572ada80cddf1742d55926dd6271b50d6e34b25` |
+| `audits/mandate-verification/mandate_verify_20261127T214059Z/RESULTS_SUMMARY_mandate_verify_20261127T214059Z.md` | `14a923e4d64308015262c012d2a82fefe0dfab9f` |
+| `audits/mandate-verification/mandate_verify_20261127T214059Z/TEST_AND_SCENARIO_LEDGER_mandate_verify_20261127T214059Z.md` | `91f3397d03138dc73a2d8590711540686e3e5eee` |
+| `audits/mandate-verification/mandate_verify_20261127T214059Z/WORKFLOW_AND_CONSTITUTION_LEDGER_mandate_verify_20261127T214059Z.md` | `6291ac445f83bb8bc53b57937962ef29319f035d` |
+| `audits/persona-5000-lifecycle/verify_5000_20261128T063646Z/MAWDA_PLATFORM_5000_LIFECYCLE_REPORT_verify_5000_20261128T063646Z.md` | `f13810da96b2488eeb2a9283e56de4c779114e88` |
+| `audits/practical-execution/practical_exec_20261127T214527Z/MAWDA_PLATFORM_PRACTICAL_VERIFICATION_practical_exec_20261127T214527Z.md` | `58baaeaa37bd04c48ecbe4d3f953be3042e20725` |
+| `audits/practical-execution/practical_exec_20261127T214527Z/MAWDDA_5000_LAB_PRACTICAL_VERIFICATION_practical_exec_20261127T214527Z.md` | `6a07cf1485a3f1bc50720d50d5b24ff7651f764b` |
+| `audits/practical-execution/practical_exec_20261127T214527Z/PRACTICAL_TEST_AND_POLICY_LOGS_practical_exec_20261127T214527Z.md` | `09f2928905da3781f22b8ea0426bb4f56274049f` |
+| `reports/mawda-5000-run-46055971553-detailed-report.md` | `48a97a0508a85facfe38bc5efa1643e38bf8de59` |
+
+The raw JSON/TSV artifacts and the nested merged-PR evidence directory were not moved, rewritten, or deleted. The two `docs/reports/INDEX.md` files were byte-identical at review start (blob SHA `6cb6c68af71ab8b8ee81a77482a34531c0d1071a`) and did not list these legacy report paths.
 
 ## 3. Root cause and conflict
 
