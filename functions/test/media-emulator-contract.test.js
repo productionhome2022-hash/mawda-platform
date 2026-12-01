@@ -152,10 +152,13 @@ test("all Functions test and script demo project IDs are lowercase, valid isolat
     for (const file of listSourceFiles(path.join(root, directory))) {
       const source = fs.readFileSync(file, "utf8");
       for (const match of source.matchAll(/["'`](demo-[^"'`]+)["'`]/g)) {
+        const candidate = candidate;
+        // Ignore regex examples and prefixes; validate only concrete project ID literals.
+        if (/[\[\]()*+?|^$]/.test(candidate) || candidate.endsWith("-")) continue;
         assert.match(
-          match[1],
+          candidate,
           /^demo-[a-z0-9]+(?:-[a-z0-9]+)*$/,
-          "Invalid Firebase Emulator project ID in " + file + ": " + match[1],
+          "Invalid Firebase Emulator project ID in " + file + ": " + candidate,
         );
       }
     }
