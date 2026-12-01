@@ -1,196 +1,194 @@
-# X-MOOD PLATFORM — السياسة الحاكمة الموحدة للمرجعيات والوثائق والإخفاقات وموثوقية Workflows
+# X-MOOD PLATFORM — Unified Governing Policy for Reference Precedence, Documentation, Failure Closure, and Workflow Reliability
 
-- **الحالة:** معتمدة من مالك المشروع ونافذة
-- **تاريخ الاعتماد والنفاذ:** 2026-12-01
-- **النطاق:** جميع مستودعات X-MOOD PLATFORM، وجميع الأعمال والوثائق والأكواد والميزات والاختبارات وعمليات التطوير والوكلاء والمطورين والأدوات ذات الصلة.
-- **المستودع المرجعي:** `productionhome2022-hash/x-mood-platform`
-- **مستودع النسخة الحاكمة:** `productionhome2022-hash/x-mood-5000-simulation-lab`
-- **النسخة:** 1.1
+- **Status:** Owner-approved and effective
+- **Effective date:** 2026-12-01
+- **Scope:** All X-MOOD PLATFORM repositories, work, documents, code, features, tests, workflows, agents, developers, and related tools
+- **Canonical repository:** `productionhome2022-hash/x-mood-platform`
+- **Governing-copy repository:** `productionhome2022-hash/x-mood-5000-simulation-lab`
+- **Version:** 1.2
 
-## المادة 1 — الغرض والإلزام والنفاذ
+## Article 1 — Purpose, Binding Effect, and Effective Date
 
-1. تنشئ هذه السياسة مرجعية حاكمة وملزمة وموحدة لإدارة أولوية المرجعيات والقرارات والوثائق والسجلات التاريخية، وإغلاق الإخفاقات، وموثوقية GitHub Workflows، والربط الفعلي بين المتطلبات والكود والوثائق والاختبارات، والتوثيق المتبادل بين المستودعات.
-2. تهدف إلى إنهاء التعارضات الواقعة ضمن نطاقها، ومنع إعادة فتح الإخفاقات المغلقة دون دليل جديد، ومنع انفصال التوثيق عن التنفيذ الفعلي.
-3. **بمجرد إعلان مالك المشروع اعتماد هذه السياسة، تصبح نافذة فوراً وملزمة على جميع المستودعات والأعمال والوكلاء والمطورين والأدوات والأكواد والميزات والسجلات والوثائق والاختبارات والأعمال السابقة والحالية واللاحقة الداخلة في نطاقها.** لا يتوقف نفاذها على إتمام رفع النسخ أو تحديث الفهارس؛ توثيق الاعتماد في المستودعات إجراء إلزامي لإثباتها وتعميمها وليس شرطاً منشئاً لنفاذ قرار المالك.
-4. لا يجوز لأي وكيل أو مطور أو أداة أو Workflow إنشاء مرجعية موازية أو الاستناد إلى حكم متعارض معها في موضوعات نطاقها.
-5. تسري هذه السياسة على الأعمال السابقة من تاريخ نفاذها من حيث مراجعة الحالة وتصنيفها وتسوية تعارضاتها وإغلاق سجلاتها، ولا تعني إعادة كتابة التاريخ أو الادعاء بأن ضوابطها كانت مطبقة قبل اعتمادها.
-6. تُقرأ هذه السياسة مع بقية السياسات الحاكمة للمنصة. وهي تحسم التعارضات في موضوعاتها المحددة، ولا تلغي الأحكام السيادية أو التقنية المستقلة التي لا تتناولها، ولا تمنح صلاحيات إنتاجية أو مالية أو تدميرية لم يمنحها المالك صراحة.
+1. This policy establishes one binding governance framework for precedence among owner decisions, policies, documents, and historical records; closure of failures; GitHub Workflow reliability; traceability between requirements, code, documentation, and tests; and mandatory cross-repository records.
+2. Its purpose is to resolve conflicts within its scope, prevent closed failures from being reopened without new evidence, and prevent documentation from diverging from actual implementation.
+3. **Upon the Project Owner's explicit approval, this policy takes effect immediately and binds every project repository, workstream, agent, developer, tool, workflow, codebase, feature, record, document, test, and related activity, whether created before, on, or after the approval date.** Publishing copies and updating indexes are mandatory evidence and distribution steps; they are not conditions that postpone the policy's effective date.
+4. No agent, developer, tool, or workflow may establish a parallel governing source or rely on a conflicting provision within the subject matter governed by this policy.
+5. The policy applies to pre-approval work by requiring its current state to be reviewed, classified, reconciled, and recorded. It does not rewrite history or falsely represent that the policy's controls were applied before its effective date.
+6. This policy is read together with other governing policies. It resolves conflicts within its expressly defined subjects, but does not cancel independent sovereign or technical requirements that it does not address, and does not grant production, financial, or destructive authority not expressly granted by the Owner.
 
-## المادة 2 — نطاق المستودعات والتطبيق
+## Article 2 — Repository Scope and Application
 
-1. تسري السياسة على المستودع الأساسي `productionhome2022-hash/x-mood-platform` ومختبر `productionhome2022-hash/x-mood-5000-simulation-lab`، وعلى أي مستودع آخر يُضاف رسمياً إلى منظومة المشروع.
-2. تشمل الكود والتبعيات والميزات والواجهات والخدمات والاختبارات وملفات GitHub Actions وWorkflows والوثائق الحاكمة والهندسية والتشغيلية وسجلات الأعطال والإصلاحات وتقارير الفحص والتكاملات بين المستودعات.
-3. لا يُعد اختلاف دور المستودعين مبرراً لعدم تطبيق السياسة؛ تُراعى وظيفة كل مستودع وحدوده التشغيلية مع الالتزام بالمرجعية الحاكمة المشتركة.
+1. This policy applies to `productionhome2022-hash/x-mood-platform`, `productionhome2022-hash/x-mood-5000-simulation-lab`, and any repository formally added to the project.
+2. It covers source code, dependencies, features, interfaces, services, tests, GitHub Actions and Workflows, governing, engineering and operational documents, failure and repair records, audit reports, and cross-repository integrations.
+3. The repositories' different roles do not exempt either repository from this policy. Each repository's purpose and operational boundaries must be respected while maintaining one aligned governing framework.
 
-## المادة 3 — أولوية المرجعيات وتسوية التعارضات
+## Article 3 — Precedence and Conflict Resolution
 
-1. عند وجود تعارض، تكون الأولوية بالترتيب التالي:
-   - أحدث موافقة صريحة ونافذة من مالك المشروع في الموضوع ونطاقها.
-   - أحدث سياسة حاكمة معتمدة من المالك، ما لم توجد موافقة لاحقة تخالفها صراحة.
-   - أحدث قرار معتمد من المالك في الموضوع المحدد.
-   - أحدث تنفيذ ناجح مثبت بالأدلة، إذا لم يخالف قراراً حاكماً أحدث ونافذاً أو موافقة مالك لاحقة.
-   - الوثائق الهندسية والمواصفات السابقة التي لم تُستبدل ولم تتعارض مع مرجعية أعلى.
-2. **حداثة الوثيقة:** يُعتد بالوثيقة الأحدث بوصفها المرجع المعتمد عند عدم وجود تعارض بينها وبين قرار آخر ملزم أو ميثاق أو وثيقة صادرة عن المالك. إذا وجد تعارض، تُحسم الأولوية وفق مصدر الاعتماد ونطاقه وتاريخه وأحكام هذه المادة؛ ولا يكفي التاريخ وحده لتجاوز موافقة مالك ملزمة.
-3. **التنفيذ الناجح:** لا يُرفض تنفيذ ناجح لمجرد مخالفته قراراً حاكماً قديماً. يُعتد بالتنفيذ الناجح المثبت ما دام لا يخالف قراراً حاكماً أحدث ونافذاً أو موافقة لاحقة صريحة من المالك. ويظل المتطلب القديم المتوافق سارياً إذا لم يُستبدل.
-4. لا يُعد الاقتراح أو المسودة قراراً نافذاً ما لم يثبت اعتماد المالك لها.
-5. لا يُعد تاريخ إنشاء الوثيقة وحده دليلاً كافياً على اعتمادها إذا كانت حالتها أو مصدرها أو موافقة المالك غير مثبتة.
-6. لا يجوز إلغاء متطلب قديم لمجرد قدمه إذا ظل متوافقاً وضرورياً ولم يثبت استبداله.
-7. يجب تسجيل كل تعارض جوهري، وتحديد الوثائق أو القرارات المتعارضة، ومرجع الحسم، وأثره على الكود والاختبارات والفهارس، وحالة التسوية.
-8. في موضوعات هذه السياسة، تُعد أحكامها المرجع الموحد الحاسم؛ وتُحدّث أو تُصنّف المراجع المخالفة باعتبارها متجاوزة أو تاريخية، ولا يُعمل بحكمها المتعارض.
+1. In a conflict, apply the following order:
+   - The latest explicit and effective Project Owner approval within its stated subject and scope.
+   - The latest Owner-approved governing policy, unless a later Owner approval expressly changes it.
+   - The latest Owner-approved decision for the specific subject.
+   - The latest successful implementation supported by evidence, provided it does not violate a newer effective governing decision or later explicit Owner approval.
+   - Earlier engineering documents and specifications that have not been superseded and do not conflict with a higher authority.
+2. **Document recency:** The latest document is treated as the current approved reference when it does not conflict with another binding Owner decision, charter, or Owner-issued document. Where such a conflict exists, resolve precedence by authority, approval status, scope, and date under this Article; date alone does not override a binding Owner approval.
+3. **Successful implementation:** A successful, evidenced implementation must not be rejected merely because it differs from an old governing decision. It remains valid if it does not conflict with a newer effective governing decision or later explicit Owner approval. Older requirements that remain compatible and have not been superseded continue to apply.
+4. A proposal or draft is not an effective decision unless Owner approval is established.
+5. A document's creation date alone is not sufficient proof of approval where its status, source, or Owner authorization is unclear.
+6. An older requirement must not be discarded solely because it is old if it remains compatible, necessary, and unsuperseded.
+7. Every material conflict must be recorded with the conflicting sources, the controlling authority, its impact on code and tests, the resolution, and the status of the affected indexes.
+8. For the subjects governed by this policy, this policy is the controlling common reference. Conflicting older references must be updated or marked superseded/historical and must not be used as current operational instructions.
 
-## المادة 4 — جرد ما قبل 18 نوفمبر 2026 والحذف الإلزامي وفق معيار الأثر
+## Article 4 — Inventory of Documents Before 2026-11-18 and Controlled Deletion
 
-1. يُجرى **جرد شامل وموثق** لكل وثيقة وسجل وتقرير وقرار ومواصفة واختبار أُنشئ قبل 2026-11-18 في جميع مستودعات المشروع، مع تحديد المسار والتاريخ والحالة ومصدر الاعتماد والروابط والمراجع المتبادلة وأثر المحتوى على الكود والميزات الحالية.
-2. يُفحص كل عنصر على حدة، ولا يُتخذ التاريخ وحده سبباً للحذف أو الاحتفاظ.
-3. **يجب حذف الوثيقة السابقة لـ 2026-11-18 إذا ثبت تحقق أي من الشرطين التاليين:**
-   - أنها أُعيدت كتابتها بالكامل أو عُدّلت بالكامل بحيث لم تعد نسختها القديمة تحمل مضموناً مستقلاً لازماً أو مرجعاً تاريخياً مطلوباً للتدقيق؛ أو
-   - أنه لم يبق لها أي أثر تشغيلي أو فعلي على المنصة الحالية، بما يشمل الأكواد والميزات والخدمات والاختبارات والسياسات والقرارات النافذة.
-4. إذا احتوت الوثيقة القديمة على قرار مالك أو متطلب أو قيد أمني أو سلوك لا يزال نافذاً، أو دليل لازم لفهم تغيير أو إثبات إصلاح أو تدقيق، فلا تُحذف قبل نقل المضمون أو الدليل الضروري إلى المرجع الحالي وتوثيق مصدره وروابطه.
-5. إذا استُبدلت سياسة قديمة بسياسة أحدث، يُحفظ فقط ما يلزم لإثبات تاريخ القرار أو الامتثال أو فهم التغيير؛ ويجوز حذف النسخة القديمة بعد التحقق من عدم وجود أثر مستقل مطلوب، مع تسجيل قرار الحذف ومصدره.
-6. تُزال النسخ المكررة المطابقة بعد التحقق من تطابقها وعدم اعتماد أي مرجع عليها. وتُحذف المسودات غير المعتمدة إذا لم يكن لها أثر أو قيمة تدقيقية لازمة.
-7. **قرار الحذف في هذه المادة معتمد من المالك** للعناصر التي يثبت انطباق معايير الحذف عليها. لكن تنفيذ الحذف يتم بعد الجرد والتصنيف والتحقق من الروابط والاعتماديات ونقل ما يلزم؛ ولا يُنفذ حذف جماعي أعمى أو حذف لعنصر لم يُفحص.
-8. لكل عنصر نتيجة جرد صريحة: `KEEP_ACTIVE` أو `ARCHIVE_HISTORICAL` أو `MERGE_THEN_DELETE` أو `DELETE_NO_REMAINING_EFFECT` أو `BLOCKED_OWNER_REVIEW`، مع السبب والأدلة والمسؤولية والتاريخ.
-9. لا يجوز أن يؤدي الحذف إلى كسر رابط مطلوب أو فقد قرار نافذ أو سجل تدقيق أو دليل اختبار. تُحدّث الفهارس والروابط بعد كل دفعة حذف موثقة.
-10. تبقى المواد السابقة المتوافقة والنافذة سارية إلى أن يثبت استبدالها؛ ويُمنع استخدام الأرشيف التاريخي باعتباره مرجعاً تشغيلياً حالياً إذا تعارض مع هذه السياسة أو مع قرار أحدث.
+1. A comprehensive inventory must be performed for every document, record, report, decision, specification, and test created before 2026-11-18 in every project repository. The inventory must identify path, Git history, date evidence, approval source, status, references, dependencies, and impact on current code and features.
+2. Each item must be reviewed individually. The date alone is not a deletion criterion.
+3. **A pre-2026-11-18 document must be deleted from the active repository documentation set when either condition is proven:**
+   - It has been fully rewritten or fully replaced such that the old copy contains no independent requirement, approved decision, operational instruction, or audit evidence that must be retained; or
+   - It has no remaining operational or actual effect on the current platform, including its code, features, services, tests, effective policies, and decisions.
+4. If an old document contains an Owner decision, requirement, security constraint, or behavior that remains effective, or evidence needed to understand a change, prove a repair, or support an audit, its necessary substance or evidence must first be transferred to the current governing record. Unique historical evidence must not be discarded merely because it is old.
+5. Where an old policy has been superseded, retain only the material needed to prove the decision history, compliance, or rationale. The old copy may be removed from active references after its necessary substance and provenance are preserved and its remaining references are reconciled.
+6. Exact duplicate copies may be removed after verifying identical content and confirming that no unique audit value or live reference depends on the duplicate. Unapproved drafts may be deleted only after confirming that they have no remaining effect or required audit value.
+7. **The Owner's deletion decision in this Article applies to items proven to meet its criteria.** Actual deletion must follow the inventory, classification, dependency/reference checks, and transfer of necessary content. Blind bulk deletion and deletion of unreviewed items are prohibited.
+8. Every item must receive an explicit disposition: `KEEP_ACTIVE`, `ARCHIVE_HISTORICAL`, `MERGE_THEN_DELETE`, `DELETE_NO_REMAINING_EFFECT`, or `BLOCKED_OWNER_REVIEW`, with evidence, rationale, date, and responsible task.
+9. Deletion must not break required links or destroy effective decisions, audit records, or necessary test evidence. Indexes and references must be updated after each documented deletion batch.
+10. Compatible and effective pre-cutoff requirements remain in force unless proven superseded. Historical archives must not be used as current operational instructions where they conflict with this policy or a newer decision.
 
-## المادة 5 — سجل الإخفاقات والإصلاحات والإغلاق ومنع إعادة الفتح
+## Article 5 — Failure Records, Repair, Closure, and Reopening Controls
 
-1. تنشأ وتُحافظ على سجلات موحدة قابلة للتدقيق لكل إخفاق سابق أو حالي أو مستقبلي، سواء ظهر في Workflow أو Job أو اختبار أو بناء أو تحليل أو تكامل أو تشغيل أداة.
-2. يجب أن يحتوي سجل كل إخفاق، متى كانت البيانات متاحة، على الأقل على:
-   - معرف المستودع وWorkflow وRun وJob.
-   - SHA والفرع ووقت الفشل.
-   - رسالة الخطأ والسجل أو مقتطف الدليل الأصلي.
-   - الملف أو المكون أو المسار المتأثر.
-   - السبب الجذري المثبت أو حالة `ROOT_CAUSE_UNCONFIRMED`.
-   - أثر الإخفاق ونطاقه والميزات المتأثرة.
-   - الإصلاح المحدد والملفات التي تغيرت وSHA الإصلاح.
-   - الاختبار الذي يثبت الإصلاح وRun/Job ونتيجته.
-   - الحالة الحالية وتاريخ آخر تحقق وروابط الأدلة.
-3. لا يجوز اعتبار الإخفاق مغلقاً لمجرد إعادة تشغيل Workflow أو اختفاء التنبيه أو نجاح تشغيل غير مرتبط. يجب إثبات معالجة السبب الجذري باختبار مناسب أو دليل فني قابل للتحقق.
-4. بعد ثبوت الإصلاح، تُغلق الحالة وتُزال من قوائم الإخفاقات المفتوحة، مع الاحتفاظ بسجل الفشل والإصلاح في التاريخ التدقيقي. لا يُحذف التاريخ ولا يُعاد إدراج الفشل المغلق كعطل مفتوح.
-5. **يحظر إعادة فتح إخفاق مغلق دون دليل جديد محدد** يثبت عودة المشكلة أو ظهور أثر لم يكن مشمولاً بالإصلاح. ويجب إنشاء واقعة جديدة مرتبطة بالسجل السابق، مع بيان الدليل الجديد والفرق في SHA أو البيئة أو المدخلات أو السلوك.
-6. إذا كان الفشل القديم قد تجاوزه إصلاح ناجح مثبت، فيصنف `CLOSED_SUPERSEDED_BY_VERIFIED_FIX`، ولا يعرض كإخفاق حالي. تبقى بياناته التاريخية متاحة للتدقيق.
-7. يجب التمييز بين فشل عابر، وفشل بنيوي، وفشل بيئي، وفشل تبعية، وفشل اختبار، وفشل كود، وفشل إعداد Workflow؛ ولا يجوز دمجها في سبب عام غير مثبت.
-8. كل إخفاق جديد يُفرز ويُسجل ويُعالج ضمن دورة العمل نفسها؛ لا يجوز ترك إشعارات الفشل المتكررة دون تحليل وربط وإجراء.
-9. يجب تسجيل محاولات الإصلاح الفاشلة أيضاً، وربطها بالإخفاق الأصلي، وتوضيح سبب فشل الإصلاح، ومنع تكرار المحاولة نفسها دون تغيير مبرر.
-10. يجب الاحتفاظ بالأدلة الأصلية ونتائج التحقق وروابط GitHub والـ SHA. لا يجوز اختلاق نتيجة أو نقل حالة إلى ناجح دون تحقق فعلي.
-11. تُطبق هذه الضوابط على الإخفاقات التي وقعت قبل اعتماد السياسة بقدر ما تسمح به الأدلة المتاحة، وعلى جميع الإخفاقات اللاحقة دون استثناء.
-12. لا يُغلق بند إذا بقيت آثاره أو فروعه أو وظائفه التابعة غير مفحوصة؛ ويُسجل الجزء المتبقي كبند مستقل مفتوح.
+1. A unified, auditable record must be maintained for every past, current, and future failure found in a Workflow, Job, test, build, analysis, integration, or tool operation.
+2. Each failure record must include, where available:
+   - Repository, Workflow, Run, and Job identifiers.
+   - Commit SHA, branch, and failure time.
+   - Original error message and log evidence.
+   - Affected file, component, or path.
+   - Proven root cause, or `ROOT_CAUSE_UNCONFIRMED` where not yet established.
+   - Impact and affected features.
+   - Specific repair, changed files, and repair SHA.
+   - The test proving the repair, its Run/Job, and result.
+   - Current status, last verification date, and evidence links.
+3. A failure must not be closed merely because a Workflow was rerun, an alert disappeared, or an unrelated run succeeded. Closure requires evidence that the root cause was corrected through an appropriate test or verifiable technical proof.
+4. After verification, the failure must be closed and removed from open-failure lists while its original failure and repair evidence remain in the audit history. Historical evidence must not be deleted or listed as a current open defect.
+5. **A closed failure must not be reopened without specific new evidence** that the defect returned or that an uncovered impact exists. The new occurrence must be recorded as a new event linked to the earlier record, with the new evidence and relevant SHA, environment, input, or behavior difference.
+6. A historical failure superseded by a proven successful repair must be classified `CLOSED_SUPERSEDED_BY_VERIFIED_FIX` and must not be presented as a current failure.
+7. Distinguish transient, structural, environmental, dependency, test, source-code, and Workflow-configuration failures. Do not collapse them into an unproven generic cause.
+8. Every new failure must be triaged, recorded, and addressed as part of the same operating process. Repeated failure notifications must not be ignored or left unanalyzed.
+9. Failed repair attempts must also be recorded and linked to the original failure, including why the repair failed. The same unsuccessful attempt must not be repeated without a justified change.
+10. Preserve original evidence, verification results, GitHub links, and exact SHAs. Never fabricate results or mark a check successful without observing it.
+11. Apply these controls to earlier failures to the extent evidence is available, and to all future failures without exception.
+12. Do not close a task while affected branches or dependent functions remain unreviewed; record remaining work as a separate open item.
 
-## المادة 6 — الربط التنفيذي الإلزامي بين المتطلبات والكود والوثائق والاختبارات
+## Article 6 — Mandatory Traceability Between Requirements, Code, Documentation, and Tests
 
-1. يجب إنشاء ربط فعلي قابل للتتبع، وليس مجرد وصف نظري، بين كل متطلب وميزة وقسم وتغيير برمجي ووثيقة واختبار ودليل قبول.
-2. لكل ميزة أو متطلب أو إصلاح جوهري معرف ثابت أو مرجع موحد، ويجب ربطه بـ:
-   - قرار المالك أو السياسة أو مصدر المتطلب.
-   - وثيقة الميزة وحالتها الحالية ومعيار قبولها.
-   - ملفات الكود والخدمات والواجهات وقواعد البيانات والوظائف ذات الصلة.
-   - الاعتماديات والتكاملات والمسارات المتأثرة.
-   - اختبارات الوحدة والتكامل والأمان والواجهة المناسبة.
-   - SHA الذي يحتوي التنفيذ.
-   - Workflow Run وJob ونتائج الاختبارات ذات الصلة.
-   - أدلة القبول والقيود والعوائق المتبقية.
-3. يُنشأ ويُحافظ على سجل تتبع مركزي أو آلية مكافئة قابلة للفحص آلياً، وتُربط به سجلات الميزات في المستودع الأساسي ونسخة مرجعية متزامنة في مختبر المحاكاة.
-4. لا يجوز إعلان ميزة مكتملة اعتماداً على وجود ملفات أو واجهات أو توثيق فقط؛ يجب أن يثبت تنفيذ السلوك المطلوب واختباره وفق معايير القبول.
-5. لا يجوز اعتبار الاختبار ناجحاً للميزة إذا لم يكن يغطي المتطلب أو السلوك المقصود أو إذا كان مرتبطاً بـ SHA مختلف دون توضيح صلاحية النتيجة.
-6. عند تغيير الكود، يجب تحديد الوثائق والاختبارات المتأثرة وتحديثها ضمن التغيير نفسه أو تسجيل سبب موثق لتأجيلها.
-7. عند تغيير وثيقة أو قرار، يجب تحديد الميزات والكود والاختبارات المتأثرة، وفتح مهام التحقق أو التعديل اللازمة.
-8. يجب أن تكشف المراجعات الآلية أو الدورية حالات الانفصال، مثل متطلب بلا اختبار، أو اختبار بلا متطلب واضح، أو ميزة مكتملة بلا دليل، أو توثيق يصف كوداً غير موجود.
-9. تُحفظ الفجوات غير المغلقة بحالة واضحة وسبب ومالك إجراء ومعيار قبول؛ ولا تُخفى بتغيير الحالة أو حذف المرجع.
-10. يجب أن يكون الربط قابلاً للتدقيق على مستوى الميزة والقسم والمنصة، بما يمنع تكرار العيوب الناتجة عن اختلاف الوثائق عن التنفيذ.
+1. A real, auditable traceability link must exist between every requirement, feature, section, source change, document, test, and acceptance record. A prose statement or superficial link alone is insufficient.
+2. Each material requirement, feature, or repair must have a stable identifier or unified reference linked to:
+   - The Owner decision, governing policy, or originating requirement.
+   - The feature dossier, current status, and acceptance criteria.
+   - Relevant source files, services, interfaces, database rules, and server functions.
+   - Dependencies, integrations, and affected paths.
+   - Relevant unit, integration, security, UI, and regression tests.
+   - The implementation SHA.
+   - Relevant Workflow Run/Job and test outcomes.
+   - Acceptance evidence, constraints, and remaining blockers.
+3. Create and maintain a central traceability register or equivalent machine-auditable mechanism. Link it to feature records in the canonical repository and keep a synchronized governing reference in the simulation lab.
+4. A feature must not be declared complete solely because files, interfaces, or documentation exist. The required behavior must be implemented and tested against its acceptance criteria.
+5. A test does not verify a feature unless it covers the intended requirement or behavior, and its SHA must match the implementation being accepted or its applicability must be explicitly justified.
+6. When code changes, identify and update affected documents and tests in the same change where practical, or record a justified deferral.
+7. When a policy or requirement changes, identify affected features, code, and tests, and create the necessary verification or implementation tasks.
+8. Automated or periodic reviews must detect broken traceability, including requirements without tests, tests without a clear requirement, completed features without evidence, and documentation describing nonexistent or different code.
+9. Open traceability gaps must remain visible with status, rationale, action owner, and acceptance criteria; they must not be hidden by status changes or reference deletion.
+10. Traceability must be auditable at feature, section, and platform level to prevent defects caused by divergence between documentation and implementation.
 
-## المادة 7 — التوثيق المزدوج الإلزامي وحفظ المرجعيات الحاكمة في مختبر المحاكاة
+## Article 7 — Mandatory Dual-Repository Records and Governing Copies in the Simulation Lab
 
-1. **كل تقرير أو طلب أو خطة أو سجل يتعلق بإنشاء ميزة أو تطوير ميزة أو قسم أو تكامل أو إصلاح جذري أو إصلاح إخفاق عام أو معالجة تعارض أو نتيجة اختبار جوهرية يجب توثيقه في كلا المستودعين.**
-2. لا يُعد التوثيق مكتملاً إذا رُفع إلى مستودع واحد فقط. يجب أن تتضمن النسختان معرفاً أو رابطاً متبادلاً يوضح أنهما تمثلان السجل نفسه.
-3. يُعد مستودع `x-mood-5000-simulation-lab` مستودعاً حاوياً للنسخ المرجعية من جميع الوثائق والسياسات والقرارات الحاكمة الخاصة بالمنظومة، وليس مجرد مكان لنتائج المحاكاة.
-4. يجب أن توجد في مختبر المحاكاة نسخة من كل وثيقة حاكمة وكل سياسة حاكمة معتمدة، بما في ذلك هذه السياسة وأي تعديل معتمد عليها، وأن تكون مطابقة للمحتوى الحاكم في المستودع الأساسي.
-5. عند إصدار أو تعديل أو إلغاء وثيقة حاكمة، يجب تحديث النسختين والفهارس وسجل الإصدارات في العملية التوثيقية نفسها، مع تسجيل SHA لكل مستودع ونتيجة التحقق من تطابق المحتوى.
-6. إذا تعذر تحديث أحد المستودعين، يسجل ذلك كإخفاق توثيقي مفتوح مع السبب، ولا يُعلن اكتمال التوثيق المزدوج حتى إصلاحه.
-7. تقارير التطوير والإصلاح والاختبارات المشتركة يجب أن تعرض بوضوح ما يخص كل مستودع على حدة، ثم النتيجة المشتركة؛ نجاح مستودع لا يثبت نجاح الآخر.
-8. يجب ألا يؤدي نسخ الوثائق الحاكمة إلى مختبر المحاكاة إلى تشغيل المحاكاة أو منح صلاحية لتعديل الإنتاج أو تجاوز حدود المختبر.
+1. **Every report, request, plan, or record concerning feature creation, feature development, a section, integration, root-level repair, general failure repair, conflict resolution, or material test result must be documented in both repositories.**
+2. Documentation is incomplete if it is published in only one repository. Both copies must carry a common identifier or reciprocal links proving they represent the same record.
+3. The `x-mood-5000-simulation-lab` repository is also a governing-document container. It must hold a reference copy of every approved governing document, policy, and Owner decision for the platform; it is not merely a location for simulation results.
+4. A copy of every approved governing policy and governing document, including this policy and every approved amendment, must be present in the lab and match the canonical governing content in the platform repository.
+5. When a governing document is issued, amended, or superseded, update both copies, their indexes, and the version history as one documentation task. Record each repository's commit SHA and verify content equivalence.
+6. If either repository cannot be updated, record an open documentation failure with its cause. Do not claim dual-repository completion until synchronization is verified.
+7. Shared development, repair, and test reports must state each repository's result independently and then state the combined result. Success in one repository does not prove success in the other.
+8. Mirroring governing documents into the lab does not authorize running the simulation or changing production.
 
-## المادة 8 — موثوقية GitHub Workflows
+## Article 8 — GitHub Workflow Reliability
 
-1. يجب فحص Workflows في كلا المستودعين وإصلاح الأسباب الجذرية للفشل، وليس الاكتفاء بإعادة التشغيل أو إخفاء حالات الفشل.
-2. تشمل المراجعة صحة YAML، المحفزات، الشروط، الصلاحيات، أقل صلاحية، التبعيات، التسلسل، البيئات، الأسرار المشار إليها دون كشفها، التزامن، الإلغاء، إعادة المحاولة، مسارات الملفات، أوامر البناء والاختبار، وشروط النجاح والفشل.
-3. يجب التحقق من أن كل Workflow يشير إلى ملفات وأدوات وبيئات موجودة وصحيحة، وأن شروطه متوافقة مع سياسة المستودع ونطاقه.
-4. لا يجوز تجاوز اختبار مطلوب أو إضعاف معيار قبول أو تحويل فشل حقيقي إلى نجاح شكلي دون مبرر هندسي موثق وموافقة مناسبة.
-5. يجب ربط كل تشغيل بالـ SHA والنتيجة والسبب والإصلاح إن وجد، وفق المادة الخامسة.
-6. يجب مراجعة التداخل بين Workflows في المستودعين، ومنع الاعتماد الخاطئ أو التكرار أو تعارض صلاحيات التشغيل.
-7. لا يُعلن استقرار Workflows إلا بعد تشغيل الفحوصات الآمنة المناسبة وتوثيق نتائجها على SHA محدد.
+1. Workflows in both repositories must be inspected and root causes of known failures corrected; rerunning or hiding failures is not a repair.
+2. Review YAML structure, triggers, conditions, permissions, least privilege, dependencies, job ordering, environments, referenced secrets without exposing them, concurrency, cancellation, retries, file paths, build/test commands, and success/failure conditions.
+3. Verify that every Workflow references existing files, tools, and environments and is consistent with repository policy and scope.
+4. Do not bypass a required test, weaken an acceptance gate, or turn a real failure into a cosmetic success without a documented engineering justification and the required approval.
+5. Link every run to its SHA, result, root cause, and repair, in accordance with Article 5.
+6. Review interactions between Workflows across both repositories and prevent incorrect dependencies, duplicate execution, and permission conflicts.
+7. Do not declare Workflow reliability until relevant safe checks have actually run and their results are recorded against a specific SHA.
 
-## المادة 9 — التكامل بين المستودعين
+## Article 9 — Cross-Repository Integration
 
-1. يُعامل المستودع الأساسي ومختبر المحاكاة بوصفهما مكونين ضمن منظومة واحدة، مع بقاء حدود البيئة والصلاحيات الخاصة بكل منهما.
-2. يجب توثيق نقاط التكامل والاعتماد المتبادل ومصادر البيانات والاختبارات والمسؤوليات.
-3. لا يُعد نجاح أحد المستودعين دليلاً تلقائياً على نجاح الآخر.
-4. يجب إجراء تحقق مستقل لكل مستودع ثم تحقق تكاملي مشترك بالقدر الآمن والمصرح.
-5. يجب منع اختلاف السياسات والوثائق الحاكمة بين المستودعين، وتطبيق النسخ المتطابقة المنصوص عليها في المادة السابعة.
-6. لا يجوز استخدام المختبر لإجراء تغيير إنتاجي أو نشر أو تعديل موارد حية.
+1. Treat the canonical platform repository and the simulation lab as components of one system while preserving each repository's environment and permission boundaries.
+2. Document integration points, dependencies, data sources, tests, and responsibilities.
+3. Success in one repository is not automatic evidence of success in the other.
+4. Verify each repository independently and then perform safe, authorized integration verification.
+5. Prevent governing-document and policy divergence through the mirrored copies required by Article 7.
+6. The lab must not be used to perform production changes, deployment, or live-resource mutation.
 
-## المادة 10 — الاختبارات والمحاكاة والقيود السيادية
+## Article 10 — Tests, Simulation, and Safety Boundaries
 
-1. يجوز إجراء الفحوصات والتحليلات والاختبارات الآمنة والمعزولة ضمن الصلاحيات المعتمدة.
-2. لا يُعد نجاح اختبارات محدودة أو Harness دليلاً على اكتمال محاكاة 5,000 شخصية.
-3. يُحظر تشغيل محاكاة 5,000 شخصية دون موافقة صريحة مستقلة ومحددة من المالك.
-4. قبل طلب الموافقة على تشغيل المحاكاة، تُقدم خطة تحدد السبب والنطاق والحجم والمدة والحمل والتزامن والبيئة والموارد والتكلفة والتعرض الخارجي والمخاطر والبدائل ومعايير القبول.
-5. يجب توثيق كل تشغيل معتمد بواسطة SHA والسيناريو والحجم والمدة والنتائج.
-6. لا يجوز توسيع اختبار آمن إلى اختبار مكلف أو خارجي أو إنتاجي دون الموافقة المستقلة المطلوبة.
+1. Safe, isolated checks and tests may be performed within existing authorization.
+2. Passing limited tests or a Harness does not prove completion of a 5,000-persona simulation.
+3. Running the 5,000-persona simulation engine or its simulation-specific test suites requires separate, explicit, scope-specific Owner approval in advance.
+4. Before requesting approval, present the purpose, scope, scale, duration, workload, concurrency, environment, resources, cost, external exposure, risks, alternatives, and acceptance criteria.
+5. Record every approved run with its SHA, scenario, scale, duration, and results.
+6. Do not expand a safe test into a costly, external, or production test without the required separate approval.
 
-## المادة 11 — سجل التغيير والتوثيق التنفيذي
+## Article 11 — Change and Execution Records
 
-كل تغيير جوهري يجب أن يسجل وصف الحاجة أو المشكلة، والسبب الجذري أو المبرر، والقرار الحاكم، والملفات والمكونات المتأثرة، والتغيير المنفذ، والاختبارات ونتائجها، وSHA، وروابط التشغيل، والمخاطر والقيود، وحالة المهمة ومعيار قبولها. ويجب تحديث سجلات المستودعين وفق المادة السابعة.
+Every material change must record the need or problem, root cause or rationale, governing decision, affected files and components, implemented change, tests and results, SHA, run links, risks and constraints, task status, and acceptance criteria. Update both repositories under Article 7.
 
-## المادة 12 — الصلاحيات السيادية وحدود التنفيذ
+## Article 12 — Sovereign Authority and Execution Boundaries
 
-لا تمنح هذه السياسة أي أداة أو وكيل أو مطور صلاحية مستقلة للقيام بما يلي دون موافقة صريحة مستقلة ومحددة من المالك:
-- النشر أو تعديل الإنتاج.
-- تعديل موارد Firebase أو Google Cloud الحية أو بيانات الأعضاء.
-- تفعيل الفوترة أو الخدمات المدفوعة.
-- تنفيذ حذف أو تعديل لسياسات الاحتفاظ الحية.
-- تغيير هوية تسجيل iOS أو App ID أو Bundle ID أو مفاتيح التوقيع أو الأسرار.
-- تشغيل محاكاة 5,000 شخصية.
-- تنفيذ إجراء إنتاجي أو مالي أو تدميري أو غير قابل للتراجع لم يشمله التفويض صراحة.
-- تغيير قواعد الفروع أو الحماية أو الدمج خارج التفويض المعتمد.
+This policy does not independently authorize any agent, developer, or tool to:
+- Deploy, publish, or modify production.
+- Mutate live Firebase, Firestore, Storage, Cloud Functions, Google Cloud resources, or member data.
+- Enable billing, Blaze, paid services, or paid resources.
+- Activate live deletion/retention workers or change live retention policies.
+- Change iOS registration, App ID, Bundle ID, signing identity, or secrets.
+- Run the 5,000-persona simulation.
+- Perform destructive, financial, production, or irreversible actions not expressly covered by a separate Owner authorization.
 
-قرار الحذف الوثائقي الوارد في المادة الرابعة يخص الوثائق والسجلات التي يثبت انطباق معاييرها، ولا يجيز حذف بيانات إنتاجية أو موارد تشغيلية.
+The documentation deletion authority in Article 4 applies only to documents that meet its stated criteria. It does not authorize deletion of production data or operational resources.
 
-## المادة 13 — معايير الإغلاق النهائي
+## Article 13 — Final Closure Criteria
 
-لا يُعلن إغلاق مشروع الحوكمة والتوثيق وموثوقية Workflows إلا بعد إثبات:
-1. جرد الوثائق السابقة لـ 2026-11-18 وتصنيفها ومعالجة كل عنصر وفق المادة الرابعة.
-2. تسوية التعارضات المعروفة ضمن نطاق السياسة وتحديث المراجع والفهارس.
-3. إغلاق الإخفاقات التي ثبت إصلاحها، وتوثيق المفتوح منها بأسباب وعوائق واضحة.
-4. معالجة الأسباب الجذرية المعروفة لفشل Workflows في كلا المستودعين.
-5. نجاح الفحوصات الآمنة المناسبة على SHAs محددة.
-6. وجود ربط فعلي قابل للتدقيق بين المتطلبات والميزات والكود والوثائق والاختبارات.
-7. وجود نسخ متطابقة من جميع السياسات والوثائق الحاكمة في المستودعين.
-8. توثيق النتائج المستقلة لكل مستودع والنتيجة التكاملية.
-9. فصل المنجز والمختبر والمعلق والمحظور وما يتطلب موافقة المالك.
+The governance, documentation, and Workflow reliability project may be declared closed only after evidence proves:
+1. The pre-2026-11-18 document inventory is complete and every item has been classified and handled under Article 4.
+2. Known conflicts within scope have been resolved and affected references and indexes updated.
+3. Proven repaired failures are closed, and remaining failures have clear causes or blockers.
+4. Known root causes of Workflow failures in both repositories have been addressed.
+5. Relevant safe checks pass on identified SHAs.
+6. Real, auditable traceability exists between requirements, features, code, documentation, and tests.
+7. Matching copies of all governing policies and documents exist in both repositories.
+8. Each repository's results and the combined integration result are documented.
+9. Completed, tested, pending, blocked, and approval-gated work are distinguished.
 
-لا يعني الإغلاق ضمان عدم ظهور أي عطل مستقبلاً؛ بل يعني معالجة الأسباب المعروفة، وتطبيق ضوابط تمنع تكرارها أو تكشفها مبكراً، وتوفير دورة إلزامية لتسجيل أي إخفاق جديد ومعالجته.
+Closure does not guarantee that no future defect will ever occur. It means known causes have been addressed, controls exist to prevent or detect recurrence, and every new failure enters a mandatory triage and repair process.
 
-## المادة 14 — إدارة النسخ والنفاذ والتعديلات
+## Article 14 — Versioning, Effective Date, and Amendments
 
-1. هذه النسخة معتمدة ونافذة اعتباراً من 2026-12-01 بناءً على اعتماد مالك المشروع.
-2. أي تعديل لاحق على هذه السياسة يتطلب موافقة صريحة من المالك، ويجب نشر النسخة المعتمدة في كلا المستودعين وتسجيل تاريخها ومعرف نسختها وSHA لكل نسخة.
-3. لا يجوز تعديل السياسة بصمت أو استبدالها دون الاحتفاظ بسجل يوضح النسخة السابقة والتعديل وسبب التغيير والاعتماد.
-4. عند وجود اختلاف بين نسختي المستودعين، يُسجل إخفاق توثيقي، وتُراجع النسخة المعتمدة الأحدث وفق سجل اعتماد المالك، ثم تُعاد مزامنة النسختين.
-5. لا يجوز تفسير تأخر النسخ أو تحديث الفهارس على أنه تعليق لنفاذ قرار المالك.
+1. This policy is Owner-approved and effective as of 2026-12-01.
+2. Any later amendment requires explicit Owner approval and must be published in both repositories with its effective date, version, and each repository's SHA.
+3. No silent edit or replacement is permitted. Preserve a record of the prior version, the change, its rationale, and its approval.
+4. If the two repository copies diverge, record an open documentation failure, identify the latest Owner-approved version, and restore matching copies.
+5. Delayed publication or index updates do not suspend the Owner's effective decision.
 
+## Article 15 — Immediate Effective Execution and Mandatory Work
 
-## المادة 15 — النفاذ التنفيذي الفوري والعمل الإلزامي بمحتوى السياسة
-
-1. **هذه السياسة ليست وثيقة توثيقية ساكنة أو إعلان نوايا؛ إنها تكليف تنفيذي مباشر وملزم. يجب على الوكيل التقني وجميع الوكلاء والمطورين والأدوات وعمليات التطوير ذات الصلة البدء فوراً في تنفيذ جميع أحكامها وإجراءاتها ومخرجاتها، وعدم الاكتفاء بإنشاء الوثيقة أو نسخها أو الإشارة إليها في التقارير.**
-2. يبدأ التنفيذ من تاريخ اعتماد المالك، ويشمل الأعمال المتراكمة والسابقة والحالية واللاحقة التي تقع ضمن نطاق السياسة، بما في ذلك الجلب والفحص والجرد والمقارنة والتصنيف والتحديث والربط والإصلاح والاختبار والتوثيق والحذف الوثائقي المسموح به وفق المادة الرابعة.
-3. يجب تحويل كل حكم تنفيذي في هذه السياسة إلى مهمة قابلة للتتبع ذات نطاق واضح ومتطلبات وأولوية ومعيار قبول ومسؤولية وحالة وأدلة ونتائج، ومتابعتها حتى الإغلاق أو تسجيل عائق حقيقي محدد.
-4. لا يجوز تأجيل بدء التنفيذ بحجة أن السياسة وُثقت أو أن إعداد خطة مستقبلية يكفي. الجرد والفحص والإصلاح والربط والمزامنة والتوثيق المزدوج أعمال فعلية واجبة، وتنفذ على دفعات آمنة متتابعة مع توثيق كل نتيجة في المستودعين.
-5. يجب البدء بجلب الحالة الفعلية الحالية من المستودعين، بما يشمل رؤوس الفروع والوثائق والملفات وسجلات التشغيل والإخفاقات والاختبارات، ثم بناء جرد موثق ومحدث قبل إجراء أي حذف أو تغيير واسع.
-6. تُنفذ عمليات حذف الوثائق التي أجازت المادة الرابعة حذفها بعد إثبات شروط الحذف لكل عنصر، والتحقق من عدم بقاء أثر تشغيلي أو قرار نافذ أو اعتماد أو رابط أو دليل تدقيق لازم، ونقل أي مضمون ضروري أولاً. لا يجوز تفسير النفاذ الفوري على أنه إذن بحذف غير مفحوص أو حذف بيانات أو موارد إنتاجية.
-7. يجب تنفيذ الربط الفعلي بين المتطلبات والميزات والكود والوثائق والاختبارات، وليس الاكتفاء بإضافة روابط شكلية. ويجب تسجيل الفجوات وفتح مهام لإغلاقها والتحقق من النتائج على SHA محدد.
-8. يجب معالجة الإخفاقات وWorkflows وفق المادة الخامسة والثامنة فور اكتشافها، مع حفظ الأدلة وعدم إعادة فتح الإخفاق المغلق دون دليل جديد. لا تعتبر إعادة التشغيل وحدها إصلاحاً.
-9. يجب تحديث المستودعين معاً لكل سياسة أو تقرير أو سجل أو إصلاح أو نتيجة جوهرية وفق المادة السابعة. ويُعد فشل التوثيق في أحدهما بنداً مفتوحاً حتى تتم المزامنة والتحقق من التطابق.
-10. يجب أن يعمل الوكيل بصورة استباقية ومتواصلة ضمن حدود الأدوات والصلاحيات المتاحة في كل جلسة، وأن يواصل التنفيذ من آخر حالة موثقة دون مطالبة المالك بإعادة شرح القرارات أو الأعمال المسجلة. لا يجوز الادعاء بالعمل بين الجلسات أو في الخلفية ما لم تثبت أداة ذلك.
-11. عند تعذر إجراء أي خطوة بسبب صلاحية أو أداة أو خطر أو اعتماد سيادي، يجب توثيق العائق المحدد والأثر والبديل الآمن والخطوة المطلوبة من المالك، مع مواصلة بقية الأعمال المستقلة المسموح بها وعدم تعطيل المشروع كله بسبب عائق جزئي.
-12. لا تلغي هذه المادة القيود السيادية في المادة الثانية عشرة أو حظر تشغيل محاكاة 5,000 شخصية دون موافقة مستقلة، ولا تمنح صلاحية للنشر أو تعديل الإنتاج أو الفوترة أو الموارد الحية أو أي إجراء محظور.
-13. لا يجوز إعلان اكتمال السياسة أو المشروع بمجرد تحديث الوثيقة؛ لا يكون الإغلاق إلا بعد استيفاء معايير المادة الثالثة عشرة بأدلة قابلة للتحقق، مع تقرير حالة يميز المنجز والمختبر والمتبقي والعوائق.
+1. **This policy is not a static documentation artifact or statement of intent. It is a direct, binding execution mandate. The technical agent and all relevant agents, developers, tools, and development processes must immediately begin carrying out every applicable provision, procedure, and required output. Creating, copying, or referencing this document alone is not compliance.**
+2. Execution begins on the Owner's approval date and covers accumulated, prior, current, and future work within scope, including retrieval, inspection, inventory, comparison, classification, updating, traceability, repair, testing, documentation, and permitted documentation deletion under Article 4.
+3. Convert every executable provision into a traceable task with scope, requirements, priority, acceptance criteria, responsibility, status, evidence, and outcome. Track it to closure or a specific genuine blocker.
+4. Do not defer commencement on the grounds that the policy has been published or that a future plan has been prepared. Retrieval, inspection, inventory, repair, traceability, synchronization, and dual-repository documentation are actual required work and must proceed in safe, documented batches.
+5. Begin by retrieving the actual current state of both repositories, including branch heads, documents, files, run/failure records, and tests. Build a verified inventory before deletion or broad changes.
+6. Execute deletions allowed by Article 4 only after proving the criteria for each item, checking for operational effects, effective decisions, dependencies, references, and necessary audit evidence, and transferring necessary content first. Immediate effect is not permission for blind deletion or production-data deletion.
+7. Implement real traceability between requirements, features, code, documents, and tests. Do not substitute superficial links. Record gaps as tasks and verify results against specific SHAs.
+8. Address failures and Workflows under Articles 5 and 8 when discovered, preserve evidence, and do not reopen closed failures without new evidence. A rerun alone is not a repair.
+9. Update both repositories for every policy, report, record, repair, and material result under Article 7. A failure to document in either repository remains open until synchronized and verified.
+10. The agent must work proactively within the tools and permissions available in each session and continue from the last documented state without asking the Owner to repeat recorded decisions or work. Do not claim background or between-session execution unless a tool proves it.
+11. If a step is blocked by permission, tooling, risk, or a sovereign approval gate, record the exact blocker, impact, safe alternative, and Owner action required. Continue all independent work that remains authorized; a partial blocker must not halt the entire project.
+12. This Article does not waive Article 12 or the separate approval gate for running the 5,000-persona simulation, and does not authorize deployment, production mutation, billing, live-resource changes, or other prohibited actions.
+13. Do not declare the policy or project complete merely because the document was updated. Closure requires the evidence specified in Article 13, with a report distinguishing completed, tested, remaining, and blocked work.
