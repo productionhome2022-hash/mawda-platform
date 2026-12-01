@@ -16,26 +16,16 @@ bool isApprovedAndroidDownloadUrl(String value, String allowedHostsConfig) {
     return false;
   }
 
-  // Inspect the raw path before URI normalization: parsers may erase dot segments.
-  final authorityStart = value.indexOf('://') + 3;
-  final slash = value.indexOf('/', authorityStart);
-  final query = value.indexOf('?', authorityStart);
-  final fragment = value.indexOf('#', authorityStart);
-  var authorityEnd = value.length;
-  if (slash >= 0 && slash < authorityEnd) authorityEnd = slash;
-  if (query >= 0 && query < authorityEnd) authorityEnd = query;
-  if (fragment >= 0 && fragment < authorityEnd) authorityEnd = fragment;
-
-  // A slash occurring only inside the query is not an APK path.
-  if (authorityEnd == value.length || value[authorityEnd] != '/') return false;
-
-  final queryStart = value.indexOf('?', authorityEnd);
-  final fragmentStart = value.indexOf('#', authorityEnd);
-  var pathEnd = value.length;
-  if (queryStart >= 0 && queryStart < pathEnd) pathEnd = queryStart;
-  if (fragmentStart >= 0 && fragmentStart < pathEnd) pathEnd = fragmentStart;
-
-  final rawSegments = value.substring(authorityEnd + 1, pathEnd).split('/');
+  // Parse the original URL text so URI dot-segment normalization cannot
+  // hide traversal segments before the allow-list decision.
+  final rawUrl = RegExp(
+    r'^https://([^/?#]+)(/[^?#]*)?(?:\?[^#]*)?$',
+    caseSensitive: false,
+  ).firstMatch(value);
+  if (rawUrl == null) return false;
+  final rawPath = rawUrl.group(2);
+  if (rawPath == null || rawPath.length < 2) return false;
+  final rawSegments = rawPath.substring(1).split('/');
   if (rawSegments.isEmpty || rawSegments.any((raw) => raw.isEmpty)) return false;
 
   final decodedSegments = <String>[];
@@ -55,7 +45,6 @@ bool isApprovedAndroidDownloadUrl(String value, String allowedHostsConfig) {
   } on FormatException {
     return false;
   }
-
   if (decodedSegments.isEmpty ||
       !decodedSegments.last.toLowerCase().endsWith('.apk')) {
     return false;

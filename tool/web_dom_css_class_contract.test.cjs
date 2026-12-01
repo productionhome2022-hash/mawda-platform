@@ -22,9 +22,15 @@ function collectMatches(source, expression, project) {
 
 test("all web DOM class names are valid CSS tokens and match declared selectors", () => {
   const files = walk(webRoot);
-  const css = files.map((file) => fs.readFileSync(file, "utf8"))
-    .join("\n")
-    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "");
+  const css = files.map((file) => {
+    const source = fs.readFileSync(file, "utf8");
+    if (/\.css$/i.test(file)) return source;
+    if (/\.html$/i.test(file)) {
+      return [...source.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/gi)]
+        .map((match) => match[1]).join("\n");
+    }
+    return "";
+  }).join("\n");
   const cssClasses = new Set(
     [...css.matchAll(/\.([A-Za-z_-][A-Za-z0-9_-]*)/g)].map((match) => match[1]),
   );
