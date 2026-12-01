@@ -134,3 +134,46 @@ test("emulator backup/restore smoke script uses a valid isolated demo project", 
   assert.match(source, /"firestore,storage"/);
   assert.match(source, /"--config", "\.\.\/firebase\.json"/);
 });
+
+
+function listSourceFiles(directory) {
+  return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const file = path.join(directory, entry.name);
+    if (entry.isDirectory()) return listSourceFiles(file);
+    return /\.(?:js|cjs|mjs)$/.test(entry.name) ? [file] : [];
+  });
+}
+
+test("all Functions test and script demo project IDs are lowercase, valid isolated identifiers", () => {
+  for (const directory of ["functions/test", "functions/scripts"]) {
+    for (const file of listSourceFiles(path.join(root, directory))) {
+      const source = fs.readFileSync(file, "utf8");
+      for (const match of source.matchAll(/["'`](demo-[^"'`]+)["'`]/g)) {
+        assert.match(
+          match[1],
+          /^demo-[a-z0-9]+(?:-[a-z0-9]+)*$/,
+          "Invalid Firebase Emulator project ID in " + file + ": " + match[1],
+        );
+      }
+    }
+  }
+});
+
+test("Storage-backed integration suites configure Emulator targets before Firebase Admin imports", () => {
+  const paths = [
+    "functions/test/integration/media-legal-hold.integration.test.js",
+    "functions/test/integration/chat-retention.integration.test.js",
+    "functions/test/integration/direct-message-deletion.integration.test.js",
+    "functions/test/integration/member-profile-media.integration.test.js",
+  ];
+  for (const relative of paths) {
+    const source = fs.readFileSync(path.join(root, relative), "utf8");
+    const storageTarget = source.indexOf("process.env.STORAGE_EMULATOR_HOST");
+    const firebaseConfig = source.indexOf("process.env.FIREBASE_CONFIG");
+    const adminImport = source.search(/require\(["']firebase-admin\//);
+    assert.ok(storageTarget >= 0 && firebaseConfig >= 0 && adminImport >= 0,
+      relative + " must explicitly configure its emulator before importing Firebase Admin");
+    assert.ok(storageTarget < adminImport && firebaseConfig < adminImport,
+      relative + " initializes Firebase Admin before selecting the emulator");
+  }
+});
