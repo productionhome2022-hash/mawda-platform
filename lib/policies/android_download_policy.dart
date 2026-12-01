@@ -44,6 +44,8 @@ bool isApprovedAndroidDownloadUrl(String value, String allowedHostsConfig) {
     }
   } on FormatException {
     return false;
+  } on ArgumentError {
+    return false;
   }
   if (decodedSegments.isEmpty ||
       !decodedSegments.last.toLowerCase().endsWith('.apk')) {
