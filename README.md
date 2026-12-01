@@ -1,24 +1,34 @@
-# X-MOOD PLATFORM | منصة إكس مود
+# X-MOOD PLATFORM (Platform) | منصة إكس مود (المنصة)
 
-- **Official Brand Identity / الهوية الرسمية المعتمدة:** `X-MOOD PLATFORM`
+- **Official Identity / الهوية الرسمية:** `X-MOOD PLATFORM`
 - **Repository / المستودع:** `https://github.com/productionhome2022-hash/x-mood-platform`
-- **Single & Only Active Branch / الفرع الوحيد المعتمد:** `main`
+- **Single Branch / الفرع الوحيد:** `main`
 - **Exclusive Authority / السلطة الحصرية:** Super Owner Personal Authorization Only | موافقة المالك الأعلى الشخصية فقط
 
 ---
 
+## What X-MOOD PLATFORM Is & What It Offers (English)
+**X-MOOD PLATFORM** is a Super Owner-governed platform offering registration, email and biometric verification, 1-hour guest access per 24 hours, Facebook-style profiles plus **X-MOOD PLATFORM** features, public and rented private rooms, events, voice and video calls (including private group voice and video calls in rented private rooms), daily/hourly/weekly attendance rewards, multi-stores (**Beta Coins**, **Special Features**, **Badges**, **Titles**, **VIP**), geographic and featured ads with **Super Owner coin rewards**, a **Media Workspace** with supervisors and accredited external ad reps, a **Legal** division for contracts and agreements under accredited lawyers/legal agents, a **Business & Digital Economy** section, and a **Digital Technology** division for building custom apps, platforms, pages, and websites on user request.
+
+---
+
+## ما هي X-MOOD PLATFORM وماذا تقدم؟ (بالعربية)
+**X-MOOD PLATFORM** هي منصة بإدارة المالك الأعلى تقدم التسجيل، والتوثيق البريدي والبيومتري، ودخول الزوار لمدة ساعة خلال 24 ساعة، وملفاً شخصياً بنظام قريب من فيسبوك مع ميزات **X-MOOD PLATFORM**، وغرفاً عامة وغرفاً خاصة مستأجرة وفعاليات، ومكالمات صوتية وفيديو تشمل المكالمات الصوتية الجماعية الخاصة والمكالمات الفيديو الجماعية الخاصة داخل الغرف الخاصة المستأجرة، ومكافآت الحضور اليومي والساعي والأسبوعي، ومتاجر متعددة (**بيتا كوينز**، **الميزات الخاصة**، **الأوسمة**، **الألقاب**، **مزايا VIP**)، وإعلانات جغرافية ومميزة بمكافآت كوينزات من السوبر أونر، و**ميديا وورك سبيس** ومندوبين معتمدين للإعلانات الخارجية، وقسماً قانونياً للعقود والاتفاقيات بإشراف محامين ووكلاء قانونيين معتمدين، وقسماً للأعمال والاقتصاد الرقمي، وقسماً لصناعة التكنولوجيا والتطبيقات والمواقع والمنصات حسب طلبات المستخدمين.
+
+---
+
 ## Absolute Super Owner Governance Lock (English)
-1. **Strict Single-Branch Mandate (`main` Only):** Creating, cloning, checking out, or activating ANY branch other than `main` — for development, build, testing, bug fixes, or any other purpose whatsoever — is **strictly forbidden under all circumstances** without explicit prior approval from the Super Owner. This rule binds **GitHub, Gemini, Gemini CLI, ChatGPT, Bing AI, Termux**, and all other tools or agents unconditionally.
-2. **Strict Cloud, Production & Billing Lock:** Any deployment, production release, DNS/hosting change, or billing/paid action across **Firebase, Google Cloud, Cloudflare**, or any other cloud service is **strictly forbidden** without explicit personal authorization from the Super Owner.
-3. **Strict Legacy Brand Ban & Immediate Replacement:** Any use of, reference to, or work containing the legacy platform name is **strictly forbidden**. Wherever the legacy name is found in any modifiable location, it must be immediately replaced with **`X-MOOD PLATFORM`**.
-4. **English-Only Code & App Mandate:** All code, logic, identifiers, and technical files must be written in **English only**, except under **extreme necessity** for Arabic user-interface localization when users select Arabic.
-5. **Full Bilingual Charter / الميثاق الكامل باللغتين:** See [SUPER_OWNER_LOCK.md](docs/governance/SUPER_OWNER_LOCK.md).
+1. **Single Branch Only (`main`):** Creating, cloning, or activating ANY branch other than `main` — for development, build, testing, bug fixes, or any other purpose — is **strictly forbidden** without explicit prior approval from the Super Owner across **GitHub, Gemini, Gemini CLI, ChatGPT, Bing AI, Termux**, and all other tools/agents.
+2. **Cloud, Production & Billing Lock:** Any deployment, production release, DNS/hosting change, or billing action across **Firebase, Google Cloud, Cloudflare**, or any other cloud platform is **strictly forbidden** without explicit personal authorization from the Super Owner.
+3. **Legacy Brand Ban & Immediate Replacement:** Any use of or reference to the legacy platform name is **strictly forbidden**, and any occurrence in modifiable files must be immediately replaced with **`X-MOOD PLATFORM`**.
+4. **English-Only Code Rule:** All code, logic, identifiers, and technical files must be written in **English only**, with an exception solely under **extreme necessity** for Arabic user-interface localization when users select Arabic.
+5. **Governance & Vision Docs:** See [SUPER_OWNER_LOCK.md](docs/governance/SUPER_OWNER_LOCK.md) and [VISION_AND_PLATFORM_GUIDE.md](docs/governance/VISION_AND_PLATFORM_GUIDE.md).
 
 ---
 
 ## ميثاق قفل المالك الأعلى الصارم (بالعربية)
-1. **إلزامية الفرع الواحد فقط (`main`):** يُحظر ويُمنع منعاً باتاً في كافة الأحوال وبأي شكل أو غرض كان (للتطوير، البناء، الاختبار، الإصلاح، أو غيره) إنشاء أو استنساخ أو تفعيل أي فرع غير فرع `main` إلا بموافقة وتصريح شخصي صريح من المالك الأعلى، ويسري ذلك على **GitHub، Gemini، Gemini CLI، ChatGPT، Bing AI، Termux**، وكافة الأدوات والوكلاء.
-2. **قفل السحابة والإنتاج والفوترة:** يُحظر منعاً باتاً أي نشر، أو إطلاق إنتاجي، أو تعديل استضافة/نطاقات، أو تفعيل فوترة على **Firebase، Google Cloud، Cloudflare**، أو أي منصة سحابية أخرى إلا بتصريح شخصي صريح من المالك الأعلى.
-3. **حظر الاسم القديم والاستبدال الفوري:** يُمنع منعاً باتاً العمل أو الكتابة أو الإشارة إلى اسم المنصة القديم، ويجب تغييره واستبداله فوراً بالاسم الحديث **`X-MOOD PLATFORM`** أينما وُجد في أي مكان قابل للتعديل.
-4. **إلزامية اللغة الإنجليزية في الكود والتطبيقات:** يُمنع كتابة أي كود أو تطبيق بغير اللغة الإنجليزية، إلا في حالة **الضرورة القصوى** المتعلقة بالواجهات الخاصة بالمستخدمين الراغبين باختيار اللغة العربية لتعريب واجهاتهم.
-5. **الوثيقة الكاملة باللغتين:** راجع [SUPER_OWNER_LOCK.md](docs/governance/SUPER_OWNER_LOCK.md).
+1. **فرع واحد فقط (`main`):** يُحظر منعاً باتاً في كافة الأحوال وبأي غرض كان (تطوير، بناء، اختبار، إصلاح، أو غيره) إنشاء أو استنساخ أو تفعيل أي فرع غير `main` إلا بموافقة شخصية صريحة من المالك الأعلى، ويسري على **GitHub، Gemini، Gemini CLI، ChatGPT، Bing AI، Termux**، وكافة الأدوات والوكلاء.
+2. **قفل السحابة والإنتاج والفوترة:** يُحظر منعاً باتاً أي نشر أو إطلاق إنتاجي أو تعديل استضافة/نطاقات أو تفعيل فوترة على **Firebase، Google Cloud، Cloudflare** أو أي منصة أخرى إلا بموافقة شخصية صريحة من المالك الأعلى.
+3. **حظر الاسم القديم والاستبدال الفوري:** يُمنع منعاً باتاً العمل أو الكتابة أو الإشارة إلى الاسم القديم، ويجب تغييره فوراً إلى **`X-MOOD PLATFORM`** أينما وُجد في أي مكان قابل للتعديل.
+4. **إلزامية الإنجليزية في الكود:** يُمنع كتابة أي كود أو تطبيق بغير الإنجليزية إلا في حالة **الضرورة القصوى** لتعريب الواجهات للمستخدمين الذين يختارون العربية.
+5. **وثائق الحوكمة والرؤية:** راجع [SUPER_OWNER_LOCK.md](docs/governance/SUPER_OWNER_LOCK.md) و[VISION_AND_PLATFORM_GUIDE.md](docs/governance/VISION_AND_PLATFORM_GUIDE.md).
