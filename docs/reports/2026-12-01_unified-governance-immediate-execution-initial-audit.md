@@ -25,13 +25,13 @@ Each row records repository, snapshot HEAD, path, Git blob SHA, blob size, exten
 
 | Measure | Platform | Simulation lab |
 |---|---:|---:|
-| Documentation files in final refreshed snapshot | 3,053 | 3,053 |
+| Documentation files in final refreshed snapshot | 3,054 | 3,054 |
 | Paths with a date hint | 1,223 | 1,223 |
 | Paths with a pre-2026-11-18 date hint | 44 | 44 |
 | Files under REPOSITORY_DOCS_ARCHIVE | 1,195 | 1,195 |
 | Rows in the previous source inventory | 1,133 | 1,133 |
 | Previous inventory paths absent from the current tree | 476 | 476 |
-| Current tree files absent from the previous inventory | 2,396 | 2,396 |
+| Current tree files absent from the previous inventory | 2,398 | 2,398 |
 
 Each row records the exact `snapshot_head` used to create that repository-specific inventory. The inventory file's Git history records its publication and subsequent refreshes.
 
