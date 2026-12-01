@@ -26,7 +26,7 @@ Super Owner .
 - : X-MOOD PLATFORM / X-MOOD PLATFORM .
 - : RTL/LTR .
 - : Android iOS . .
-- Android iOS : com.X-MOOD PLATFORM.platform.app.
+- Android iOS : com.mawdda.platform.app.
 
 ## 3.
 
@@ -166,7 +166,7 @@ MFA .
 ## 14.1
 
 - Test Center GitHub Actions Firebase Emulators demo .
-- / . seed emulator demo-x-mood-platform- opt-in .
+- / . seed emulator demo-x-mood-platform-<scenario> (opt-in) .
 - AUTH/GUEST/PROFILE/CHAT/MEDIA/WALLET/STORE/ROOM/BIO/OWNER/SAFETY/PUSH/LOAD/RULES/PERSONA . 5000 .
 
 ## 15.
