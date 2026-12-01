@@ -40,7 +40,7 @@ jobs:
           cache: npm
           cache-dependency-path: functions/package-lock.json
 
-      - name: Generate isolated Firebase SDK and gRPC security candidate
+      - name: Generate isolated Firebase SDK and non-breaking dependency candidate
         id: generate
         shell: bash
         run: |
@@ -53,6 +53,11 @@ jobs:
           fs.writeFileSync(file, JSON.stringify(pkg, null, 2) + "\n");
           NODE
           npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+          set +e
+          npm audit fix --package-lock-only --ignore-scripts --no-fund --no-progress > npm-audit-fix-preview.log 2>&1
+          audit_fix_exit=$?
+          set -e
+          echo "Non-breaking npm audit fix exit: $audit_fix_exit"
           node -e 'const p=require("./package-lock.json"); const v=p.packages?.["node_modules/@grpc/grpc-js"]?.version; console.log("candidate root @grpc/grpc-js:",v); if(v!=="1.14.7") process.exit(1);'
 
       - name: Review generated candidate against committed dependency tree
@@ -226,7 +231,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: mawda-dependency-override-candidate-${{ github.sha }}
+          name: x-mood-dependency-sdk-candidate-${{ github.sha }}
           path: |
             functions/package-committed.json
             functions/package-lock-committed.json
