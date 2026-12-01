@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
 
-const projectId = "demo-X-MOOD PLATFORM-backup-restore";
+const projectId = "demo-x-mood-platform-backup-restore";
 const bucket = `${projectId}.appspot.com`;
 const marker = `X-MOOD PLATFORM-restore-${Date.now()}`;
 const documentId = `restore_${Date.now()}`;
