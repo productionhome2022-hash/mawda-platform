@@ -124,3 +124,26 @@ The Lab has no current-main run for the removed harness-validation workflow. The
 ## 8. Safety statement
 
 No merge, release, deployment, production Firebase/Firestore/Storage/Functions or Google Cloud mutation, billing activation, financial transaction, live deletion/retention operation, signing/Bundle ID change, secret access, or 5,000-persona simulation was performed.
+
+## 9. Follow-up evidence — 2026-12-01 05:43 UTC
+
+### Current repository revisions and current-main checks
+
+- Platform current `main` HEAD: `c9dda15431b48557e480302de8546d878cc9b611`.
+- Lab current `main` HEAD: `385f46dce3cc7080d3355cab899e8a1253fe4099`.
+- Platform [CodeQL run 46584053711](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46584053711) completed on the exact current platform HEAD. Both jobs passed: `Analyze (actions)` and `Analyze (javascript-typescript)`. No artifacts were produced.
+- The Lab's latest harness validation on its former development branch remains [run 46521652012](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46521652012), SHA `605b2bba438df6ef8ad0bb1403431f327a3475ee`; all eight validation steps passed. The latest harness run visible for Lab `main` is [run 45904630316](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/45904630316), SHA `c9a3a330c914e84a8e0a3bbb524028d79264cf30`; its validation job passed. Neither is a test of current Lab HEAD `385f46dce3cc7080d3355cab899e8a1253fe4099`. The current `main` tree still has no active `validate-lab.yml` or `run-persona-simulation.yml`; privileged workflow files remain locked.
+- No open PRs or Issues were returned for either repository in the current GitHub query.
+
+### Additional platform failure surfaced by Gmail and independently verified in GitHub
+
+- [Economic phase verification — run 46442680343](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46442680343), branch `codex/mawda-full-platform-implementation`, SHA `4b3d327ada1f4d65daedd436d0bc9afb63f16613`, job `141931643419`.
+- Failed step: `Build Functions and run unit tests` (step 6). Exact assertion: `every literal httpsCallable name used by Flutter must be exported by functions/src/index.ts`. The actual stale references were `getOwnerFeaturedAdFinancialEvents` at `lib/screens/owner_featured_ads_screen.dart:344` and `saveFeaturedAdCampaign` at `lib/screens/owner_featured_ads_screen.dart:182`.
+- Test summary: 502 tests, 500 passed, 1 failed, 1 skipped. The call-signaling emulator step was skipped because the preceding unit-test step failed. No workflow artifact was produced.
+- This is the same root cause already recorded in section 2.0 (legacy owner-advertising callable references after the canonical advertising/reward-screen consolidation), not a new defect requiring a second repair. The later [Economic phase verification — run 46553908049](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46553908049), SHA `8c096202310b7d6074d71d8c8595a7cec4e8b3c6`, passed: Functions unit suite 504 tests / 503 passed / 0 failed / 1 skipped, followed by 8/8 call-signaling emulator tests. The current platform `main` retains the corrected callable-contract test blob `44629c5d131a0cd26617e9131797780aba6676f6`; no duplicate source repair was applied.
+- The commit `4b3d327` also modified the media-scanner deployment-freeze workflow, but the observed failure was in the Functions unit-test contract, not a deployment attempt. No deployment was executed.
+
+### Execution limitation and unchanged boundary
+
+- The connected GitHub operations exposed run/job/log/artifact inspection and failed-job rerun, but no workflow-dispatch operation. A fresh `workflow_dispatch` run could therefore not be started from this session. Historical failed jobs were not rerun because their fixes are already present on later revisions and the source branches are no longer listed by GitHub.
+- No new Lab test, simulation, load test, deployment, production mutation, or source/workflow change was performed. Current-main functional acceptance remains unverified; the successful CodeQL result is static security analysis only.
