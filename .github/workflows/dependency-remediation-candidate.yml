@@ -40,7 +40,7 @@ jobs:
           cache: npm
           cache-dependency-path: functions/package-lock.json
 
-      - name: Generate isolated Firebase SDK and non-breaking dependency candidate
+      - name: Generate isolated Firebase SDK and transitive security candidate
         id: generate
         shell: bash
         run: |
@@ -49,8 +49,22 @@ jobs:
           const file = "package.json";
           const pkg = JSON.parse(fs.readFileSync(file, "utf8"));
           pkg.dependencies = { ...(pkg.dependencies ?? {}), "firebase-admin": "^14.5.1", "firebase-functions": "^7.4.0" };
-          pkg.devDependencies = { ...(pkg.devDependencies ?? {}), "firebase-tools": "13.11.2" };
-          pkg.overrides = { ...(pkg.overrides ?? {}), "@grpc/grpc-js": "1.14.7" };
+          pkg.overrides = {
+            ...(pkg.overrides ?? {}),
+            "@grpc/grpc-js": "1.14.7",
+            "@google-cloud/pubsub": "6.4.1",
+            "@opentelemetry/core": "2.12.1",
+            "archiver": "8.0.0",
+            "glob": "13.0.7",
+            "google-gax": "6.17.0",
+            "googleapis-common": "9.3.1",
+            "minimatch": "11.0.9",
+            "rimraf": "6.1.4",
+            "uuid": "11.1.1",
+            "zip-stream": "7.0.5",
+            "gaxios@6.7.1": "7.3.1",
+            "gaxios@7.1.3": "7.3.1"
+          };
           fs.writeFileSync(file, JSON.stringify(pkg, null, 2) + "\n");
           NODE
           npm install --package-lock-only --ignore-scripts --no-audit --no-fund
@@ -87,18 +101,32 @@ jobs:
           ])].filter((key) =>
             JSON.stringify(beforeManifest[key]) !== JSON.stringify(afterManifest[key])
           ).sort();
-          if (changedManifestKeys.some((key) => !["dependencies", "devDependencies", "overrides"].includes(key))) {
-            throw new Error("Candidate manifest changed fields beyond the intended SDK/CLI dependencies and overrides: " + changedManifestKeys.join(", "));
+          if (changedManifestKeys.some((key) => !["dependencies", "overrides"].includes(key))) {
+            throw new Error("Candidate manifest changed fields beyond the intended Firebase SDK dependencies and security overrides: " + changedManifestKeys.join(", "));
           }
           if (afterManifest.dependencies?.["firebase-admin"] !== "^14.5.1" ||
               afterManifest.dependencies?.["firebase-functions"] !== "^7.4.0") {
             throw new Error("Candidate manifest does not use the reviewed Firebase Admin 14.5.1 and Functions 7.4.0 baselines.");
           }
-          if (afterManifest.devDependencies?.["firebase-tools"] !== "13.11.2") {
-            throw new Error("Candidate manifest does not pin the audit-recommended Firebase CLI 13.11.2 candidate.");
-          }
-          if (afterManifest.overrides?.["@grpc/grpc-js"] !== "1.14.7") {
-            throw new Error("Candidate manifest does not pin @grpc/grpc-js to 1.14.7.");
+          const expectedOverrides = {
+            "@grpc/grpc-js": "1.14.7",
+            "@google-cloud/pubsub": "6.4.1",
+            "@opentelemetry/core": "2.12.1",
+            "archiver": "8.0.0",
+            "glob": "13.0.7",
+            "google-gax": "6.17.0",
+            "googleapis-common": "9.3.1",
+            "minimatch": "11.0.9",
+            "rimraf": "6.1.4",
+            "uuid": "11.1.1",
+            "zip-stream": "7.0.5",
+            "gaxios@6.7.1": "7.3.1",
+            "gaxios@7.1.3": "7.3.1",
+          };
+          for (const [name, version] of Object.entries(expectedOverrides)) {
+            if (afterManifest.overrides?.[name] !== version) {
+              throw new Error("Candidate security override mismatch: " + name);
+            }
           }
           const beforePackages = beforeLock.packages ?? {};
           const afterPackages = afterLock.packages ?? {};
@@ -128,8 +156,7 @@ jobs:
             manifestChangedTopLevelKeys: changedManifestKeys,
             firebaseAdmin: afterManifest.dependencies["firebase-admin"],
             firebaseFunctions: afterManifest.dependencies["firebase-functions"],
-            firebaseTools: afterManifest.devDependencies["firebase-tools"],
-            grpcOverride: afterManifest.overrides["@grpc/grpc-js"],
+            securityOverrides: afterManifest.overrides,
             lockfileVersionBefore: beforeLock.lockfileVersion,
             lockfileVersionAfter: afterLock.lockfileVersion,
             packageCountBefore: Object.keys(beforePackages).length,
@@ -146,7 +173,7 @@ jobs:
             "- Changed lockfile package entries: " + changedPackages.length + "\n" +
             "- Firebase Admin: " + beforeManifest.dependencies["firebase-admin"] + " -> " + afterManifest.dependencies["firebase-admin"] + "\n" +
             "- Firebase Functions: " + beforeManifest.dependencies["firebase-functions"] + " -> " + afterManifest.dependencies["firebase-functions"] + "\n" +
-            "- Firebase CLI: " + beforeManifest.devDependencies["firebase-tools"] + " -> " + afterManifest.devDependencies["firebase-tools"] + "\n" +
+            "- Security overrides: " + Object.keys(afterManifest.overrides).sort().join(", ") + "\n" +
             "- Root @grpc/grpc-js: " + report.rootGrpcBefore + " -> " + report.rootGrpcAfter + "\n\n" +
             changedPackages.map((item) => "- " + item.path + ": " + item.beforeVersion + " -> " + item.afterVersion + " (" + item.changedFields.join(", ") + ")").join("\n") + "\n");
           NODE
@@ -214,10 +241,10 @@ jobs:
         if: ${{ always() && steps.install_candidate.outcome == 'success' }}
         run: npm run test:store-gifting-integration
 
-      - name: Enforce no critical or high candidate advisories
+      - name: Enforce zero candidate dependency advisories
         if: ${{ always() && steps.audit_candidate.outcome == 'success' }}
         run: |
-          node -e 'const r=require("./npm-audit-candidate-summary.json"); console.log(JSON.stringify(r)); if(r.critical>0 || r.high>0 || r.grpcJsRootVersion!=="1.14.7") process.exit(1);'
+          node -e 'const r=require("./npm-audit-candidate-summary.json"); console.log(JSON.stringify(r)); if(r.total>0 || r.grpcJsRootVersion!=="1.14.7") process.exit(1);'
 
       - name: Commit the validated SDK security candidate to main
         if: ${{ success() }}
