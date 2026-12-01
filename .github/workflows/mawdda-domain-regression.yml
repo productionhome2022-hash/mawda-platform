@@ -1,4 +1,4 @@
-name: Mawdda domain regression
+name: X-MOOD Platform domain regression
 
 on:
   # Targeted non-deploying emulator and Flutter regression suite for main.
@@ -42,6 +42,10 @@ jobs:
         run: npm test
       - name: Run mode-aware chat retention integration tests
         run: npm run test:retention-integration
+      - name: Run media upload/import emulator integration
+        run: npm run test:media-integration
+      - name: Run privacy acknowledgement Firestore integration
+        run: npm run test:guest-privacy-integration
       - name: Run room event seat reservation and cancellation integration tests
         run: npm run test:room-events-integration
       - name: Run owner entitlement grant and bulk replay integration tests

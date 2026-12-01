@@ -7,6 +7,7 @@ const assert = require("node:assert/strict");
 const rawStorageEmulatorHost = process.env.FIREBASE_STORAGE_EMULATOR_HOST ?? "127.0.0.1:9199";
 const storageEmulatorHost = rawStorageEmulatorHost.replace("https://", "").replace("http://", "");
 process.env.STORAGE_EMULATOR_HOST = `http://${storageEmulatorHost}`;
+const MEDIA_TEST_PROJECT_ID = "demo-x-mood-platform-media";
 const testScannerSecret = "scanner-callback-test-secret-".padEnd(48, "x");
 const testScannerProvider = "clamav-X-MOOD PLATFORM-gateway";
 // defineString defaults are deployment configuration; explicitly seed the
@@ -54,16 +55,16 @@ const testKey = generateKeyPairSync("rsa", { modulusLength: 2048 }).privateKey
   .export({ type: "pkcs8", format: "pem" });
 const testCredentialsPath = path.join(os.tmpdir(), `X-MOOD PLATFORM-media-test-${process.pid}.json`);
 fs.writeFileSync(testCredentialsPath, JSON.stringify({
-  type: "service_account", project_id: "demo-X-MOOD PLATFORM-media", private_key_id: "test-only",
+  type: "service_account", project_id: MEDIA_TEST_PROJECT_ID, private_key_id: "test-only",
   private_key: testKey,
-  client_email: "firebase-adminsdk@demo-X-MOOD PLATFORM-media.iam.gserviceaccount.com",
+  client_email: `firebase-adminsdk@${MEDIA_TEST_PROJECT_ID}.iam.gserviceaccount.com`,
   client_id: "123456789012345678901", token_uri: "https://oauth2.googleapis.com/token",
 }), { mode: 0o600 });
 process.env.GOOGLE_APPLICATION_CREDENTIALS = testCredentialsPath;
 after(() => { try { fs.unlinkSync(testCredentialsPath); } catch {} });
 
 if (getApps().length === 0) {
-  initializeApp({ projectId: "demo-X-MOOD PLATFORM-media", storageBucket: "demo-X-MOOD PLATFORM-media.appspot.com" });
+  initializeApp({ projectId: MEDIA_TEST_PROJECT_ID, storageBucket: `${MEDIA_TEST_PROJECT_ID}.appspot.com` });
 }
 const db = getFirestore();
 const { runChatMediaRetentionSweep } = require("../../lib/retention");

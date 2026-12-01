@@ -2,66 +2,83 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:x_mood_app/policies/android_download_policy.dart';
 
 void main() {
-  const allowed = 'x-mood-platform.example,downloads.x-mood-platform.example';
+  const official = 'x-mood-platform.example';
+  const mirror = 'downloads.x-mood-platform.example';
+  const allowed = '$official,$mirror';
 
-  test('accepts the official website host', () {
+  test('accepts an APK on the exact official host', () {
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://x-mood-platform.example/downloads/x-mood-platform.apk',
+        'https://$official/downloads/x-mood-platform.apk',
         allowed,
       ),
       isTrue,
     );
   });
 
-  test('accepts an explicitly approved alternative distribution host', () {
+  test('accepts an explicitly approved mirror and signed query parameters', () {
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://downloads.x-mood-platform.example/releases/x-mood-platform.apk',
+        'https://$mirror/releases/x-mood-platform.apk?token=short-lived',
         allowed,
       ),
       isTrue,
     );
   });
 
-  test('rejects hosts that are not explicitly allow-listed', () {
-    expect(
-      isApprovedAndroidDownloadUrl(
-        'https://unapproved.example/x-mood-platform.apk',
-        allowed,
-      ),
-      isFalse,
-    );
+  test('rejects unapproved hosts and subdomains not explicitly listed', () {
+    for (final url in [
+      'https://unapproved.example/x-mood-platform.apk',
+      'https://cdn.$official/x-mood-platform.apk',
+      'https://$official.evil.example/x-mood-platform.apk',
+    ]) {
+      expect(isApprovedAndroidDownloadUrl(url, allowed), isFalse, reason: url);
+    }
   });
 
-  test('rejects non-HTTPS and credential-bearing URLs', () {
-    expect(
-      isApprovedAndroidDownloadUrl('http://x-mood-platform.example/app.apk', allowed),
-      isFalse,
-    );
-    expect(
-      isApprovedAndroidDownloadUrl(
-        'https://user:password@x-mood-platform.example/app.apk',
-        allowed,
-      ),
-      isFalse,
-    );
+  test('rejects non-HTTPS, credentials, whitespace and fragments', () {
+    for (final url in [
+      'http://$official/app.apk',
+      'https://user:password@$official/app.apk',
+      ' https://$official/app.apk',
+      'https://$official/app.apk#download',
+    ]) {
+      expect(isApprovedAndroidDownloadUrl(url, allowed), isFalse, reason: url);
+    }
   });
 
-  test('rejects non-standard ports and wildcard host entries', () {
+  test('rejects non-standard ports and malformed allow-list hostnames', () {
     expect(
-      isApprovedAndroidDownloadUrl(
-        'https://x-mood-platform.example:8443/app.apk',
-        allowed,
-      ),
+      isApprovedAndroidDownloadUrl('https://$official:8443/app.apk', allowed),
       isFalse,
     );
-    expect(
-      isApprovedAndroidDownloadUrl(
-        'https://cdn.x-mood-platform.example/app.apk',
-        '*.x-mood-platform.example',
-      ),
-      isFalse,
-    );
+    for (final host in [
+      '*.example',
+      'x mood.example',
+      'bad..example',
+      '-bad.example',
+      'bad-.example',
+      'localhost',
+      'example.com/path',
+    ]) {
+      expect(
+        isApprovedAndroidDownloadUrl('https://$official/app.apk', host),
+        isFalse,
+        reason: host,
+      );
+    }
+  });
+
+  test('rejects non-APK, empty, traversal and encoded path segments', () {
+    for (final url in [
+      'https://$official/',
+      'https://$official/download',
+      'https://$official/app.aab',
+      'https://$official/a/../app.apk',
+      'https://$official/a/%2e%2e/app.apk',
+      'https://$official/a%2f..%2fapp.apk',
+    ]) {
+      expect(isApprovedAndroidDownloadUrl(url, allowed), isFalse, reason: url);
+    }
   });
 }
