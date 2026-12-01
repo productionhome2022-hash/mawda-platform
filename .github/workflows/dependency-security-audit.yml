@@ -3,14 +3,14 @@ name: Dependency Security Audit
 on:
   push:
     branches:
-      - codex/mawda-full-platform-implementation
+      - main
     paths:
       - "functions/package.json"
       - "functions/package-lock.json"
       - ".github/workflows/dependency-security-audit.yml"
   pull_request:
     branches:
-      - codex/mawda-full-platform-implementation
+      - main
     paths:
       - "functions/package.json"
       - "functions/package-lock.json"

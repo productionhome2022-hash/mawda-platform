@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "environmentPolicy": {
-    "allowedProjectIdPrefix": "demo-X-MOOD PLATFORM-",
+    "allowedProjectIdPrefix": "demo-x-mood-platform-",
     "requiredEmulators": [
       "FIREBASE_AUTH_EMULATOR_HOST",
       "FIRESTORE_EMULATOR_HOST"

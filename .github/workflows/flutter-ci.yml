@@ -1,6 +1,17 @@
 name: Flutter CI
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "lib/**"
+      - "test/**"
+      - "assets/**"
+      - "web/**"
+      - "pubspec.yaml"
+      - "pubspec.lock"
+      - ".github/workflows/flutter-ci.yml"
   workflow_dispatch:
 
 permissions:

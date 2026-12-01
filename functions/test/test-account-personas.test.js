@@ -1,6 +1,9 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const personas = require("./fixtures/test-account-personas.json");
+const fs = require("node:fs");
+const path = require("node:path");
+const packageManifest = require("../package.json");
 
 test("test persona catalogue has unique stable IDs and complete profile requirements", () => {
   const ids = personas.personas.map((persona) => persona.id);
@@ -92,4 +95,25 @@ test("every persona has a complete, age-safe isolated profile fixture", () => {
     handles.push(`${persona.id.replace(/[^a-z0-9]/g, "_")}_x_mood_test`);
   }
   assert.equal(new Set(handles).size, handles.length);
+});
+
+
+test("emulator project IDs and seeded test identities use valid X-MOOD identifiers", () => {
+  const prefix = personas.environmentPolicy.allowedProjectIdPrefix;
+  assert.equal(prefix, "demo-x-mood-platform-");
+  assert.match(prefix, /^demo-[a-z0-9-]+-$/);
+
+  for (const [scriptName, command] of Object.entries(packageManifest.scripts || {})) {
+    for (const [, projectId] of command.matchAll(/--project\s+([^\s]+)/g)) {
+      assert.match(projectId, /^demo-x-mood-platform-[a-z0-9-]+$/, scriptName + " must use a valid isolated Firebase demo project ID");
+    }
+    assert.equal(command.includes("demo-X-MOOD PLATFORM-"), false, scriptName + " contains the invalid legacy display-name project ID");
+  }
+
+  const seedSource = fs.readFileSync(path.join(__dirname, "../scripts/seed-test-accounts.cjs"), "utf8");
+  assert.match(seedSource, /const testEmailDomain = "test\.x-mood-platform\.invalid";/);
+
+  const gitignore = fs.readFileSync(path.join(__dirname, "../../.gitignore"), "utf8").split(/\r?\n/);
+  assert.ok(gitignore.includes("functions/.X-MOOD PLATFORM-test-credentials.local.json"));
+  assert.ok(gitignore.includes("functions/X-MOOD PLATFORM-load-artifacts/"));
 });

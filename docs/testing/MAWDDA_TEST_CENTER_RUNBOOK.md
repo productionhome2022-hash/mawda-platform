@@ -2,7 +2,7 @@
 
 ## Purpose and release gates
 
-This is the repeatable engineering test environment for X-MOOD PLATFORM 2026. It is not a production account manager. All seeded identities and fixtures belong to Firebase Emulator Suite projects whose IDs start with `demo-X-MOOD PLATFORM-` or `demo-X-MOOD PLATFORM-`. Never point this workflow at a live Firebase project.
+This is the repeatable engineering test environment for X-MOOD PLATFORM 2026. It is not a production account manager. All seeded identities and fixtures belong to Firebase Emulator Suite projects whose IDs start with `demo-x-mood-platform-` or `demo-x-mood-platform-`. Never point this workflow at a live Firebase project.
 
 A release candidate is not considered ready because one unit-test command passes. The release checklist is:
 1. backend TypeScript build and Node unit tests;

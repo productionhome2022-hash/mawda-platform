@@ -3,7 +3,7 @@ name: Functions Dependency Override Candidate
 on:
   push:
     branches:
-      - codex/mawda-full-platform-implementation
+      - main
     paths:
       - ".github/workflows/dependency-remediation-candidate.yml"
 
@@ -23,7 +23,7 @@ jobs:
       run:
         working-directory: functions
     steps:
-      - name: Checkout exact development-branch revision
+      - name: Checkout exact main revision
         uses: actions/checkout@v5
 
       - name: Snapshot committed dependency manifests

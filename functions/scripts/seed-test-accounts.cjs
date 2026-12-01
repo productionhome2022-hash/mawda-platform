@@ -46,7 +46,7 @@ if (process.env.FUNCTIONS_EMULATOR !== "true" && process.env.x_mood_ALLOW_TEST_S
 const app = getApps()[0] || initializeApp({ projectId });
 const auth = getAuth(app);
 const db = getFirestore(app);
-const testEmailDomain = "test.X-MOOD PLATFORM.invalid";
+const testEmailDomain = "test.x-mood-platform.invalid";
 const outputPath = path.resolve(process.cwd(), ".X-MOOD PLATFORM-test-credentials.local.json");
 
 function randomPassword() {

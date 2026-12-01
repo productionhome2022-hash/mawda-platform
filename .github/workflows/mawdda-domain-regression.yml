@@ -1,7 +1,17 @@
 name: Mawdda domain regression
 
 on:
-  # Overlaps the staged Validate Mawda pipeline; retain manual targeted runs only.
+  # Targeted non-deploying emulator and Flutter regression suite for main.
+  push:
+    branches:
+      - main
+    paths:
+      - "functions/**"
+      - "lib/**"
+      - "test/**"
+      - "pubspec.yaml"
+      - "pubspec.lock"
+      - ".github/workflows/mawdda-domain-regression.yml"
   workflow_dispatch:
 
 permissions:
