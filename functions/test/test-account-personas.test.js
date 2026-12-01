@@ -117,3 +117,25 @@ test("emulator project IDs and seeded test identities use valid X-MOOD identifie
   assert.ok(gitignore.includes("functions/.X-MOOD PLATFORM-test-credentials.local.json"));
   assert.ok(gitignore.includes("functions/X-MOOD PLATFORM-load-artifacts/"));
 });
+
+
+function listSourceFiles(directory) {
+  return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const file = path.join(directory, entry.name);
+    if (entry.isDirectory()) return listSourceFiles(file);
+    return /\.(?:js|cjs|mjs)$/i.test(entry.name) ? [file] : [];
+  });
+}
+
+test("all active Functions tests and scripts reject legacy malformed Firebase demo project IDs", () => {
+  const sourceFiles = [
+    ...listSourceFiles(path.join(__dirname)),
+    ...listSourceFiles(path.join(__dirname, "../scripts")),
+  ];
+  const malformedProjectId = /demo-[A-Z][A-Za-z0-9 -]*-[a-z0-9-]+/;
+  for (const file of sourceFiles) {
+    const source = fs.readFileSync(file, "utf8");
+    assert.doesNotMatch(source, malformedProjectId,
+      path.relative(path.join(__dirname, ".."), file) + " contains a malformed Firebase demo project ID");
+  }
+});
