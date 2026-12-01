@@ -22,6 +22,10 @@
 - الهوية المعتمدة والوحيدة في جميع الأماكن هي: **`X-MOOD PLATFORM`**.
 - في حال العثور على الاسم القديم في أي موقع أو ملف أو إعداد قابل للتعديل، يجب تغييره واستبداله فوراً بالاسم الحديث **`X-MOOD PLATFORM`** دون تأخير (باستثناء المعرّفات السحابية التقنية الثابتة التي تمنع المنصة السحابية تغييرها بعد الإنشاء).
 
+### 4. حظر كتابة الكود والتطبيقات بغير اللغة الإنجليزية (مع استثناء تعريب الواجهات عند الضرورة القصوى)
+- يُمنع ويُحظر كتابة أي كود برمجي، أو منطق تطبيق، أو معرّفات، أو دوال، أو متغيرات، أو أسماء ملفات، أو مسارات، أو تعليقات تقنية بأي لغة غير **اللغة الإنجليزية**.
+- يُستثنى من ذلك حصراً **حالة الضرورة القصوى** المتعلقة بالواجهات الخاصة بالمستخدمين (UI / Localization) للذين يرغبون في اختيار اللغة العربية لتعريب واجهاتهم.
+
 ---
 
 ## Section Two: In English (English Governance Mandate)
@@ -38,3 +42,7 @@
 - Any use of, reference to, or work containing any spelling or variant of the legacy platform name is **strictly forbidden** across all source code, user interfaces, documentation, contracts, comments, configuration files, and AI/tool outputs.
 - The sole and exclusive official brand identity everywhere is: **`X-MOOD PLATFORM`**.
 - Whenever the legacy platform name is detected in any modifiable file, setting, or location, it must be **immediately replaced** with **`X-MOOD PLATFORM`** without delay (excluding immutable cloud infrastructure IDs locked by the cloud provider after creation).
+
+### 4. English-Only Code & Application Mandate (Extreme-Necessity Arabic UI Localization Exception Only)
+- Writing any source code, application logic, identifiers, functions, variables, file names, paths, or technical comments in any language other than **English** is **strictly forbidden**.
+- The sole exception is **extreme necessity** for user-facing interfaces (UI / localization) serving users who choose Arabic to localize their interfaces.
