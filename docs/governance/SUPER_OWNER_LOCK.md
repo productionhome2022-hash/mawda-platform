@@ -46,3 +46,12 @@
 ### 4. English-Only Code & Application Mandate (Extreme-Necessity Arabic UI Localization Exception Only)
 - Writing any source code, application logic, identifiers, functions, variables, file names, paths, or technical comments in any language other than **English** is **strictly forbidden**.
 - The sole exception is **extreme necessity** for user-facing interfaces (UI / localization) serving users who choose Arabic to localize their interfaces.
+
+
+## 5. Mandatory Dual-Repository Reporting
+
+- All operational, engineering, repair, validation, audit, phase, milestone, and completion reports MUST be stored only in `docs/reports/` in each repository.
+- Every report MUST be committed to both `productionhome2022-hash/x-mood-platform/docs/reports/` and `productionhome2022-hash/x-mood-5000-simulation-lab/docs/reports/`, using the same filename and byte-for-byte identical content, even when the work concerns only one repository.
+- Maintain matching `docs/reports/INDEX.md` files in both repositories. A report is not complete until both copies and both indexes are read back and verified.
+- This requirement binds every human developer, AI agent, assistant, CLI, script, workflow, automation, and external tool, including Termux, Gemini, Gemini CLI, ChatGPT, and GitHub Actions. No alternate report location is permitted.
+- Use `docs/governance/DUAL_REPOSITORY_REPORTING_POLICY.md` as the detailed report schema and evidence standard. This reporting rule does not override branch, production, billing, security, or simulation restrictions.
