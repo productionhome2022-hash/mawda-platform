@@ -107,7 +107,7 @@ test("emulator project IDs and seeded test identities use valid X-MOOD identifie
     for (const [, projectId] of command.matchAll(/--project\s+([^\s]+)/g)) {
       assert.match(projectId, /^demo-x-mood-platform-[a-z0-9-]+$/, scriptName + " must use a valid isolated Firebase demo project ID");
     }
-    assert.equal(command.includes("demo-X-MOOD PLATFORM-"), false, scriptName + " contains the invalid legacy display-name project ID");
+    assert.doesNotMatch(command, /demo-[A-Z][A-Za-z0-9 -]*-/, scriptName + " contains a non-canonical Firebase Emulator project ID");
   }
 
   const seedSource = fs.readFileSync(path.join(__dirname, "../scripts/seed-test-accounts.cjs"), "utf8");
