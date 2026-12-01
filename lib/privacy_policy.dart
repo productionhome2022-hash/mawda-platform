@@ -1,6 +1,6 @@
 const x_moodPrivacyPolicyVersion = '2026-11-14.1';
 const x_moodPrivacyPolicyHash =
-    '3af7c404337db26a806031864f979f54e15a74495818fb24e0eff58a1a267c93';
+    'cc15a4719aa6607f2ad14d56828990c36bb3c8f3bef35da6410084b612682daa';
 const x_moodAppVersion = '1.0.0+1';
 
 const x_moodPrivacyNoticeArabic = '''تعالج X-MOOD PLATFORM بيانات الحساب والاتصال والتحقق والملف الشخصي والمحتوى الذي تنشئه، بما في ذلك الرسائل وبيانات الغرف والوسائط وسجلات المحفظة والشراء والأمان والموافقات، لتشغيل الخدمة وحماية الحسابات وتنفيذ الميزات التي تختارها والامتثال للالتزامات القانونية.

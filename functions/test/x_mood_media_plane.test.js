@@ -4,14 +4,14 @@ const {
   validatex_moodMediaPlaneConfig,
   validatex_moodTurnUrls,
   evaluatex_moodMediaPlaneReadiness,
-} = require("../lib/X-MOOD PLATFORM-media-plane");
+} = require("../lib/x_mood_media_plane");
 
 const config = {
   owner: "X-MOOD PLATFORM",
   deploymentId: "x_mood_sfu_2026",
-  sfuEndpoint: "wss://media.X-MOOD PLATFORM.example/sfu",
-  turnUrls: ["turns:turn.X-MOOD PLATFORM.example:5349"],
-  turnCredentialSecretRef: "secret-manager/X-MOOD PLATFORM-turn",
+  sfuEndpoint: "wss://media.x-mood-platform.example/sfu",
+  turnUrls: ["turns:turn.x-mood-platform.example:5349"],
+  turnCredentialSecretRef: "secret-manager/x-mood-platform-turn",
   enabled: true,
 };
 const health = {
@@ -50,11 +50,11 @@ test("accepts only X-MOOD PLATFORM-owned secure SFU/TURN configuration with secr
     ...config, turnCredentialSecretRef: "plain-secret-value",
   }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
   for (const secretRef of [
-    "/secret-manager/X-MOOD PLATFORM-turn",
-    "secret-manager/X-MOOD PLATFORM-turn/",
-    "secret-manager//X-MOOD PLATFORM-turn",
-    "secret-manager/../X-MOOD PLATFORM-turn",
-    "secret-manager/./X-MOOD PLATFORM-turn",
+    "/secret-manager/x-mood-platform-turn",
+    "secret-manager/x-mood-platform-turn/",
+    "secret-manager//x-mood-platform-turn",
+    "secret-manager/../x-mood-platform-turn",
+    "secret-manager/./x-mood-platform-turn",
   ]) {
     assert.throws(() => validatex_moodMediaPlaneConfig({
       ...config, turnCredentialSecretRef: secretRef,

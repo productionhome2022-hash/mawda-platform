@@ -34,6 +34,10 @@
 5. **وثائق الحوكمة والرؤية:** راجع [SUPER_OWNER_LOCK.md](docs/governance/SUPER_OWNER_LOCK.md) و[VISION_AND_PLATFORM_GUIDE.md](docs/governance/VISION_AND_PLATFORM_GUIDE.md).
 
 
+## Governance and product documentation
+
+- [Canonical administrative terminology](docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md)
+
 ## Reporting and Evidence
 
 - **Mandatory reporting policy:** [Dual-Repository Reporting and Evidence Policy](docs/governance/DUAL_REPOSITORY_REPORTING_POLICY.md)
