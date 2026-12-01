@@ -5,10 +5,10 @@ const path = require("node:path");
 
 const projectId = "demo-x-mood-platform-backup-restore";
 const bucket = `${projectId}.appspot.com`;
-const marker = `X-MOOD PLATFORM-restore-${Date.now()}`;
+const marker = `x-mood-platform-restore-${Date.now()}`;
 const documentId = `restore_${Date.now()}`;
 const objectName = `restore-smoke/${documentId}.txt`;
-const exportDir = fs.mkdtempSync(path.join(os.tmpdir(), "X-MOOD PLATFORM-emulator-export-"));
+const exportDir = fs.mkdtempSync(path.join(os.tmpdir(), "x-mood-platform-emulator-export-"));
 
 function delay(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -22,7 +22,14 @@ function startEmulators(extraArgs = []) {
     "--config", "../firebase.json",
     ...extraArgs,
   ];
-  const child = spawn(process.env.FIREBASE_CLI || "firebase", args, {
+  // Resolve the repository-pinned Firebase CLI directly; do not depend on
+  // node_modules/.bin being injected into PATH when this script is run via node.
+  const firebaseCli = process.env.FIREBASE_CLI;
+  const executable = firebaseCli || process.execPath;
+  const cliArgs = firebaseCli
+    ? args
+    : [require.resolve("firebase-tools/lib/bin/firebase.js"), ...args];
+  const child = spawn(executable, cliArgs, {
     cwd: process.cwd(),
     env: { ...process.env, GCLOUD_PROJECT: projectId },
     stdio: ["ignore", "pipe", "pipe"],

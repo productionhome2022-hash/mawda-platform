@@ -186,3 +186,15 @@ test("Storage-backed integration suites configure Emulator targets before Fireba
       relative + " initializes Firebase Admin before selecting the emulator");
   }
 });
+
+
+test("emulator backup/restore smoke test invokes the repository-pinned Firebase CLI", () => {
+  const source = fs.readFileSync(
+    path.join(root, "functions/scripts/test-emulator-backup-restore.cjs"),
+    "utf8",
+  );
+  assert.ok(source.includes('const executable = firebaseCli || process.execPath;'));
+  assert.ok(source.includes('require.resolve("firebase-tools/lib/bin/firebase.js")'));
+  assert.ok(source.includes("spawn(executable, cliArgs, {"));
+  assert.ok(!source.includes('spawn(process.env.FIREBASE_CLI || "firebase"'));
+});
