@@ -9,6 +9,8 @@
 
 This matrix connects approved product decisions to implementation phases and objective release evidence. It is not a claim that roadmap items are complete. Update it whenever a requirement, implementation, test, risk, or release decision changes.
 
+> **Current governance supersession — 2026-12-01:** This matrix contains historical implementation notes written under earlier branch policies. Any references below to a development branch, branch pushes, pull-request targets, or a prohibition on direct commits to `main` are historical evidence only and are not current execution instructions. The Owner-approved main-only authorization requires authorized development and verification commits directly to `main`. Production deployment, live Firebase/Google Cloud mutation, billing, destructive retention, signing-identity changes, and 5,000-persona simulation remain separately approval-gated.
+
 ## Non-negotiable delivery rules
 - BetaCoins transfers must reject new transactions when either account is suspended, banned, or has an unknown explicit status; preserve atomic ledger writes and idempotent replay.
 - Account suspension/bans must be enforced by the trusted backend on every direct-message send, room join, and room-message send; never rely only on client UI or stale membership.
@@ -17,7 +19,7 @@ This matrix connects approved product decisions to implementation phases and obj
 2. A requirement moves through distinct states: **specified → designed → implemented → automated-tested → emulator/integration-tested → device/platform-tested → security-reviewed → release-approved**. Never collapse these states into a single “done”.
 3. Every privileged action and financial mutation must be server-authoritative, least-privilege, auditable, idempotent where appropriate, and fail closed.
 4. Never invent Firebase configuration, payment confirmation, verification, balances, user activity, or test results.
-5. No merge to `main` and no production deployment without separate explicit owner approval.
+5. Authorized development and verification are committed directly to the sole permitted branch, `main`, under the Owner's 2026-12-01 authorization. No alternative branch or PR-branch integration path is authorized. Production deployment remains separately approval-gated.
 6. Preserve privacy, consent, dignity, adult/minor safeguards, accessibility, localization, performance, and legal review throughout implementation—not as a final cosmetic pass.
 
 ## Delivery phases and traceability
