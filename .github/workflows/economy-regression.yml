@@ -1,4 +1,4 @@
-name: Mawdda economy regression
+name: X-MOOD Platform economy regression
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: mawdda-economy-regression-${{ github.ref }}
+  group: x-mood-economy-regression-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
