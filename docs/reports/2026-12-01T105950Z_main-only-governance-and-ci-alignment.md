@@ -4,7 +4,7 @@
 - Canonical product repository: `productionhome2022-hash/x-mood-platform`
 - Supporting verification repository: `productionhome2022-hash/x-mood-5000-simulation-lab`
 - Sole branch observed after changes: `main`
-- Owner decision: confirmed explicitly on 2026-12-01
+- Owner decision: explicitly confirmed on 2026-12-01
 
 ## 1. Owner decision and authority reconciliation
 The Super Owner confirmed that `main` is the only permitted branch for development, source changes, builds, internal verification, and documentation. No parallel, feature, temporary, backup, development, or alternative branches may be created or used.
@@ -23,30 +23,32 @@ The following files were updated in both repositories:
 The historical 2026-11-30 authorization was not deleted or rewritten.
 
 ## 3. Workflow safety changes
-In both repositories:
+In the core platform repository:
 - `.github/workflows/refresh-flutter-lock.yml` now runs only on `main`, uses read-only repository permissions, verifies the committed lockfile with `flutter pub get --enforce-lockfile`, and performs no commit or push.
 - `.github/workflows/resolve-flutter-lock.yml` is retired as an automatic writer. It is manual-only, read-only, and reports that the old write path is retired.
 
-No workflow was configured to create or push to another branch. Existing main-only CI workflows were not retargeted unnecessarily.
+In the supporting lab repository:
+- The legacy Flutter lockfile validator was retired to prevent treating incomplete mirrored application UI sources as a second canonical application.
+- The legacy lockfile writer is manual-only and read-only.
+- This retirement does not activate or alter the 5,000-persona engine.
+
+No workflow was configured to create or push to another branch.
 
 ## 4. Branch inventory after commits
 GitHub returned exactly one branch in each repository:
-- Core platform: `main` at `beac4a2b132025e4931edb5fb339e8e14b3cc2f4`.
-- Simulation lab: `main` at `bbc04dbd5f3f2a69f5db4c74755d010617c47d07`.
+- Core platform: `main` at `6b72fe36dea615d0217981c5fd31acc89a962977`.
+- Simulation lab: `main` at `d377766fec6d0cbf8032ab4560d2ee291ff51c3f`.
 
 No additional branch was created.
 
 GitHub reported `protected=false` for both main branches. Branch protection/ruleset enforcement is therefore NOT VERIFIED as enabled. The available connected GitHub tools expose read-only ruleset/branch-protection inspection and do not provide an administration write operation. This remains an owner-side GitHub settings task; no false protection claim is made.
 
-## 5. CI runs triggered by workflow-file updates
-The main-only read-only lockfile validation workflows were triggered by the workflow-file commits:
-- Core platform run: [46632089984](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46632089984), commit `b4e8a177137e37e344d08643440929e993f1e954`.
-- Simulation lab run: [46632110496](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46632110496), commit `39c947af15419ea41cf2fec49acd71cbf0b870d0`.
-- Core platform CodeQL run: [46632096617](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46632096617), commit `beac4a2b132025e4931edb5fb339e8e14b3cc2f4`.
+## 5. CI results triggered by workflow-file updates
+- Core platform Flutter lockfile validation: [run 46632089984](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46632089984) — SUCCESS. The committed lockfile check, Flutter Analyze, Flutter Tests, and Flutter Web release build all passed on commit `b4e8a177137e37e344d08643440929e993f1e954`.
+- Core platform CodeQL: [run 46632096617](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46632096617) — SUCCESS. Both Actions and JavaScript/TypeScript analysis jobs passed on commit `beac4a2b132025e4931edb5fb339e8e14b3cc2f4`.
+- Supporting lab Flutter lockfile validation: [run 46632110496](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46632110496) — FAILURE at Flutter Analyze, before the Flutter test or build steps. The log reports missing UI source files and unresolved imports/methods in chat/call/sticker/download screens (14 analyzer issues). This exposed that the lab's mirrored app sources are incomplete; the lab validator was then retired rather than copying app files into the supporting repository or treating it as a second product source.
 
-At the time this report was prepared, these runs were still in progress. Their outcomes must be read back before declaring the workflow changes validated.
-
-The lab's Flutter test directory contains ordinary app/policy/service/widget tests; no `test/simulation` or `test/5000` directory was found. This does not authorize or constitute execution of the 5,000-persona engine.
+The lab run did not reach `flutter test`, did not execute a 5,000-persona engine, and did not run a simulation workflow. The lab test tree inspection found ordinary app/policy/service/widget test files; no `test/simulation` or `test/5000` directory was present.
 
 ## 6. Preserved boundaries and remaining work
 - No production deployment or release was performed.
@@ -56,7 +58,7 @@ The lab's Flutter test directory contains ordinary app/policy/service/widget tes
 - No branch was created or deleted.
 - Historical reports and branch references in archived evidence were preserved; they are not active branch instructions.
 - Branch protection remains unverified because GitHub reported `protected=false` and the connected tool cannot administer rulesets.
-- The active workflow results listed above require final read-back.
+- The lab's incomplete mirrored application UI sources remain a finding, not an instruction to duplicate the canonical app implementation there.
 
 ## 7. Result
-The owner-approved main-only policy is now documented in both repositories, the conflicting execution authorization is superseded for branch location only, and the active Flutter lockfile writer paths have been made read-only. This is a governance/CI alignment change, not a declaration that all platform features are complete or production-ready.
+The owner-approved main-only policy is now documented in both repositories, the conflicting execution authorization is superseded for branch location only, and the active Flutter lockfile writer paths have been made read-only or retired where the lab is not a canonical app source. Core platform CI and CodeQL checks passed. The lab's obsolete app validator exposed 14 analyzer issues and was retired. This is a governance/CI alignment change, not a declaration that all platform features are complete or production-ready.
