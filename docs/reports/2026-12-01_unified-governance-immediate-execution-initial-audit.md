@@ -33,10 +33,7 @@ Each row records repository, snapshot HEAD, path, Git blob SHA, blob size, exten
 | Previous inventory paths absent from the current tree | 476 | 476 |
 | Current tree files absent from the previous inventory | 2,396 | 2,396 |
 
-- Platform final tree snapshot HEAD: `2bd565fe14cd00072b1594e7f024c5a732898afb`
-- Platform final inventory commit: `06b5c85c1162f24f9cc110ab6ebde86ed6581dee`
-- Lab final tree snapshot HEAD: `b35400e71029cb186a692a20c1736a3b63e693da`
-- Lab final inventory commit: `f20a861d37d89da5637b58624e9cb381e8108389`
+Each row records the exact `snapshot_head` used to create that repository-specific inventory. The inventory file's Git history records its publication and subsequent refreshes.
 
 ## 3. Material finding: the previous inventory does not cover the current docs tree
 
