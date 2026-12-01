@@ -91,15 +91,23 @@ jobs:
           fix_exit=$?
           after_manifest="$(sha256sum package.json | awk '{print $1}')"
           after_lock="$(sha256sum package-lock.json | awk '{print $1}')"
-          npm audit --json > npm-audit-remediation-preview.json
-          preview_audit_exit=$?
+          npm ci --ignore-scripts --no-audit --no-fund --no-progress > npm-audit-preview-install.log 2>&1
+          preview_install_exit=$?
+          preview_audit_exit=-1
+          if [ "$preview_install_exit" -eq 0 ]; then
+            npm audit --json > npm-audit-remediation-preview.json
+            preview_audit_exit=$?
+          else
+            echo "::warning::Candidate dependency tree installation failed; preview audit was not run."
+          fi
           manifest_changed=false
           lock_changed=false
           if [ "$before_manifest" != "$after_manifest" ]; then manifest_changed=true; fi
           if [ "$before_lock" != "$after_lock" ]; then lock_changed=true; fi
-          printf '{"npmAuditFixExit":%s,"previewAuditExit":%s,"packageJsonChanged":%s,"packageLockChanged":%s,"forceUsed":false}\n' \
-            "$fix_exit" "$preview_audit_exit" "$manifest_changed" "$lock_changed" > npm-audit-remediation-preview-meta.json
+          printf '{"npmAuditFixExit":%s,"previewInstallExit":%s,"previewAuditExit":%s,"packageJsonChanged":%s,"packageLockChanged":%s,"forceUsed":false}\n' \
+            "$fix_exit" "$preview_install_exit" "$preview_audit_exit" "$manifest_changed" "$lock_changed" > npm-audit-remediation-preview-meta.json
           echo "Non-breaking npm audit fix exit: $fix_exit"
+          echo "Preview install exit: $preview_install_exit"
           echo "Preview npm audit exit: $preview_audit_exit"
           echo "package.json changed: $manifest_changed"
           echo "package-lock.json changed: $lock_changed"
@@ -122,6 +130,7 @@ jobs:
           path: |
             functions/package-lock.json
             functions/npm-audit-fix-preview.log
+            functions/npm-audit-preview-install.log
             functions/npm-audit-remediation-preview.json
             functions/npm-audit-remediation-preview-meta.json
           if-no-files-found: warn
