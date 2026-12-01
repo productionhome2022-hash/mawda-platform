@@ -38,8 +38,8 @@ jobs:
       - name: Install dependencies
         run: flutter pub get --enforce-lockfile
 
-      - name: Verify PWA install prompt and icon contract
-        run: node --test tool/pwa_install_contract.test.cjs
+      - name: Verify PWA install prompt, icon and cross-file CSS/JS class contracts
+        run: node --test tool/pwa_install_contract.test.cjs tool/web_dom_css_class_contract.test.cjs
 
       - name: Analyze
         run: flutter analyze
