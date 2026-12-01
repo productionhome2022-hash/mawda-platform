@@ -38,13 +38,22 @@ bool isApprovedAndroidDownloadUrl(String value, String allowedHostsConfig) {
   final decodedSegments = <String>[];
   try {
     for (final raw in rawSegments) {
-      final decoded = Uri.decodeComponent(raw);
-      if (decoded == '.' ||
-          decoded == '..' ||
-          decoded.contains('/') ||
-          decoded.contains(r'\\')) {
-        return false;
+      var decoded = raw;
+      // Decode repeatedly so double-encoded separators/traversal cannot be
+      // interpreted differently by a downstream proxy or browser.
+      for (var pass = 0; pass < 5; pass++) {
+        final next = Uri.decodeComponent(decoded);
+        if (next == '.' ||
+            next == '..' ||
+            next.contains('/') ||
+            next.contains('\\')) {
+          return false;
+        }
+        if (next == decoded) break;
+        decoded = next;
       }
+      // Any remaining percent escape is too deeply encoded or ambiguous.
+      if (decoded.contains('%')) return false;
       decodedSegments.add(decoded);
     }
   } on FormatException {
