@@ -64,10 +64,17 @@ The first PWA contract test attempt, run 46735323258 on the initial repair commi
 - No billing or paid service was enabled.
 - No iOS Bundle ID, Firebase iOS registration, signing identity, key, or secret was changed.
 - No 5,000-persona simulation engine or simulation-specific suite was executed.
-- The lab repository received only this mirrored report and its report-index entry; its code was not changed in this repair.
+- The lab repository received this mirrored report and index plus a byte-identical copy of the updated central traceability register. No lab application or simulation code was changed.
 
 ## 6. Remaining independent blockers
 
 - Main-branch required-status-check enforcement remains unverified because the connected GitHub integration receives HTTP 403 from the branch-protection details endpoint. The active main-only ruleset excludes `main`; it does not prove that required checks are enforced on `main`. This requires an authorized GitHub administration view.
 - Two historical 5,000-persona simulation failures remain unverified. Any new simulation run remains subject to the exact-scope prior-approval gate in the Super Owner Lock Charter.
 - The broader documentation inventory, conflict reconciliation, and controlled deletion work remains open; this focused repair does not claim that the full documentation set has been reconciled.
+
+## 7. Traceability synchronization
+
+- The platform central traceability register was reconciled with the 2026-12-01 main-only execution authorization and committed as `c083ba9485259859e3c8373401c664b07196b34c`.
+- The identical `docs/IMPLEMENTATION_TRACEABILITY.md` content was mirrored to the lab repository in commit `b9f3a0a60c6863f942fe57dd07a3b81703f3c5c0`.
+- The updated register explicitly classifies earlier development-branch and no-main-commit statements as historical, not current instructions.
+- The lab received documentation only; no lab application code, simulation engine, or simulation workflow was executed or modified.
