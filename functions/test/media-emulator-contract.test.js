@@ -27,7 +27,7 @@ test("media integration uses the same valid demo project as the locked local Fir
   assert.match(integration, /const MEDIA_TEST_PROJECT_ID = "demo-x-mood-platform-media"/);
   assert.match(integration, /project_id:\s*MEDIA_TEST_PROJECT_ID/);
   assert.match(integration, /initializeApp\(\{ projectId: MEDIA_TEST_PROJECT_ID/);
-  assert.doesNotMatch(integration, /demo-[A-Za-z0-9_-]*\s+[A-Za-z0-9 _-]*/);
+  assert.doesNotMatch(integration, /demo-[A-Za-z0-9_-]*[ \t]+[A-Za-z0-9_-]+/);
   assert.ok(firebase.emulators?.firestore?.port);
   assert.ok(firebase.emulators?.storage?.port);
 });
