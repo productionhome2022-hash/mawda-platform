@@ -65,23 +65,23 @@ test("all Firebase Emulator package scripts use isolated valid demo project IDs 
     .filter(([, command]) => /firebase emulators:(?:exec|start)/.test(command));
   assert.ok(scripts.length > 0, "at least one isolated emulator script must exist");
   for (const [name, command] of scripts) {
-    const projects = [...command.matchAll(/--project\\s+([^\\s"']+)/g)].map((match) => match[1]);
+    const projects = [...command.matchAll(/--project\s+([^\s"']+)/g)].map((match) => match[1]);
     assert.equal(projects.length, 1, name + " must specify exactly one emulator project");
     assert.match(projects[0], /^demo-x-mood-platform-[a-z0-9]+(?:-[a-z0-9]+)*$/,
       name + " must use a lowercase isolated demo project ID");
-    assert.doesNotMatch(command, /(?:^|\\s)--(?:cwd|dir)(?:\\s|=|$)/,
+    assert.doesNotMatch(command, /(?:^|\s)--(?:cwd|dir)(?:\s|=|$)/,
       name + " must not use unsupported --cwd/--dir flags");
-    assert.match(command, /--config\\s+\\.\\.\\/firebase\\.json/,
+    assert.match(command, /--config\s+\.\.\/firebase\.json/,
       name + " must use the repository Firebase emulator configuration");
-    assert.match(command, /--only\\s+[a-z,]+/,
+    assert.match(command, /--only\s+[a-z,]+/,
       name + " must explicitly select emulator services");
   }
 });
 
 test("Functions entrypoint and media regression use the canonical normalized media-plane module", () => {
   assert.ok(fs.existsSync(mediaPlaneSourcePath), "canonical media-plane source must exist");
-  assert.match(functionsEntry, /from ["']\\.\\/x_mood_media_plane["']/);
+  assert.match(functionsEntry, /from ["']\.\/x_mood_media_plane["']/);
   assert.doesNotMatch(functionsEntry, /X-MOOD PLATFORM-media-plane|mawdda-media-plane/);
-  assert.match(mediaPlaneTest, /require\\(["']\\.\\.\\/lib\\/x_mood_media_plane["']\\)/);
+  assert.match(mediaPlaneTest, /require\(["']\.\.\/lib\/x_mood_media_plane["']\)/);
   assert.doesNotMatch(mediaPlaneTest, /X-MOOD PLATFORM-media-plane|mawdda-media-plane/);
 });
