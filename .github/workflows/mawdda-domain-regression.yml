@@ -7,10 +7,6 @@ on:
       - main
     paths:
       - "functions/**"
-      - "lib/**"
-      - "test/**"
-      - "pubspec.yaml"
-      - "pubspec.lock"
       - ".github/workflows/mawdda-domain-regression.yml"
   workflow_dispatch:
 
