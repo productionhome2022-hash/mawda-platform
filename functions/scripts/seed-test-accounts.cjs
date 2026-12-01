@@ -37,10 +37,10 @@ for (const variable of requiredEmulators) {
 if (!projectId.startsWith(catalogue.environmentPolicy.allowedProjectIdPrefix)) {
   fail(`project id must start with ${catalogue.environmentPolicy.allowedProjectIdPrefix}; received ${projectId || "(empty)"}.`);
 }
-if (process.env.FUNCTIONS_EMULATOR !== "true" && process.env.MAWDDA_ALLOW_TEST_SEED !== "1") {
+if (process.env.FUNCTIONS_EMULATOR !== "true" && process.env.x_mood_ALLOW_TEST_SEED !== "1") {
   // firebase emulators:exec sets emulator hosts but not always FUNCTIONS_EMULATOR.
   // An explicit opt-in is required to avoid accidental invocation from a developer shell.
-  fail("set MAWDDA_ALLOW_TEST_SEED=1 explicitly when running against the required emulators.");
+  fail("set x_mood_ALLOW_TEST_SEED=1 explicitly when running against the required emulators.");
 }
 
 const app = getApps()[0] || initializeApp({ projectId });
@@ -57,7 +57,7 @@ async function ensureUser(persona) {
   const email = `${persona.id}@${testEmailDomain}`;
   const password = randomPassword();
   const profileFixture = catalogue.profileFixtures?.[persona.id] || {};
-  const username = `${persona.id.replace(/[^a-z0-9]/g, "_")}_mawdda_test`;
+  const username = `${persona.id.replace(/[^a-z0-9]/g, "_")}_x_mood_test`;
   let user;
   try {
     user = await auth.getUserByEmail(email);
@@ -137,7 +137,7 @@ async function ensureUser(persona) {
       walletFixture: { coins: 100000, mode: "sandbox" },
       roomPermissions: [],
       notificationPreferences: { inApp: true, push: false, email: false },
-      testLabels: ["MAWDDA_TEST_ONLY", persona.id],
+      testLabels: ["x_mood_TEST_ONLY", persona.id],
     },
     environment: { projectId, emulatorOnly: true },
     updatedAt: FieldValue.serverTimestamp(),
@@ -160,11 +160,11 @@ async function main() {
         guestWindow: persona.guestWindow,
         profile: {
           ...(catalogue.profileFixtures?.[persona.id] || {}),
-          uniqueHandle: "guest_preview_mawdda_test",
+          uniqueHandle: "guest_preview_x_mood_test",
           avatarFixture: "fixture://avatars/guest-preview",
           coverFixture: "fixture://covers/guest-preview",
           accountState: "active-test-only",
-          testLabels: ["MAWDDA_TEST_ONLY", persona.id],
+          testLabels: ["x_mood_TEST_ONLY", persona.id],
         },
         capabilities: persona.capabilities,
         deniedCapabilities: persona.deniedCapabilities,

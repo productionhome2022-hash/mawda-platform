@@ -17,10 +17,10 @@
 
 ## 2. ما ثبت توثيقه سابقاً
 
-- `NOM-001` في `docs/MAWADDA_CANONICAL_NOMENCLATURE_AND_ROLE_CATALOG_2026.md` يحدد Super Owner، وAdmin 1…Admin N، وAdmin Media 1–5، ومشرف إنتاج عام 1–5، ومشرف إنتاج الفريق، وأربعة مقاعد قانونية/إدارية، ومندوب الإعلانات، وفريق المراجعة التقنية.
+- `NOM-001` في `docs/x_mood_CANONICAL_NOMENCLATURE_AND_ROLE_CATALOG_2026.md` يحدد Super Owner، وAdmin 1…Admin N، وAdmin Media 1–5، ومشرف إنتاج عام 1–5، ومشرف إنتاج الفريق، وأربعة مقاعد قانونية/إدارية، ومندوب الإعلانات، وفريق المراجعة التقنية.
 - `GOV-OWNER-001` و`GOV-OWNER-002` موثقان في سجل القرارات.
-- سجل العقود `docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md` يفصل اتفاقية مشرف إنتاج الفريق عن تكليف المشرف العام للإنتاج وعن إدارة المجال الإعلاني.
-- المصدر الأصلي `docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md` يحتوي على مصطلح Admin Media، والمصدر `docs/MAWDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md` يتضمن المشرف العام للإنتاج، و`docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md` يتضمن مشرف إنتاج الفريق.
+- سجل العقود `docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md` يفصل اتفاقية مشرف إنتاج الفريق عن تكليف المشرف العام للإنتاج وعن إدارة المجال الإعلاني.
+- المصدر الأصلي `docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md` يحتوي على مصطلح Admin Media، والمصدر `docs/x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md` يتضمن المشرف العام للإنتاج، و`docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md` يتضمن مشرف إنتاج الفريق.
 - الدستور والرؤية الموحدان يتضمنان المسميات الأساسية، لكنهما ما زالا بانتظار اعتماد المالك النهائي.
 
 ## 3. أدلة الكود التي فُحصت

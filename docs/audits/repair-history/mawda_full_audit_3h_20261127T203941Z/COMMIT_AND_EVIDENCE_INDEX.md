@@ -1,6 +1,6 @@
 # Commit and Evidence Index
 
-- **Bundle ID:** `mawda_full_audit_3h_20261127T203941Z`
+- **Bundle ID:** `x_mood_full_audit_3h_20261127T203941Z`
 - **Lab:** `6fdf995d85bdbe8eaaf7422d64d0809e8344ab0c` -> `dbc86d3daeaa6fa304a120c7694d2d76b3638453`
 - **Platform:** `fefd4cd6264f447ab1affa45a46b617f2ef9077b` -> `2b0e7e6bd8af42fd4484eabf9daad70999fc5e2f`
 
@@ -79,66 +79,66 @@
 /data/data/com.termux/files/home/x-mood-platform/functions/test/owner-audit-chain.test.js
 /data/data/com.termux/files/home/x-mood-platform/functions/test/owner-audit-export.test.js
 /data/data/com.termux/files/home/x-mood-platform/infra/audit-archive
-/data/data/com.termux/files/home/mawda_audit_archives
-/data/data/com.termux/files/home/mawda_audit_archives/mawda_audit_20261127T202803Z
-/data/data/com.termux/files/home/mawda_audit_archives/mawda_full_audit_2h_20261127T203641Z
-/data/data/com.termux/files/home/mawda_audit_archives/mawda_full_audit_3h_20261127T203941Z
-/data/data/com.termux/files/home/mawda_audit_work_mawda_audit_20261127T202803Z
-/data/data/com.termux/files/home/mawda_audit_workspace_20261121T114701Z
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/audit-reports
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/audit-reports/merged-pr-audit-20261126T173723Z
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/docs/audit
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/docs/audits
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/l/infra/audit-archive
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/o/report.md
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/audit-reports
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/audit-reports/merged-pr-audit-20261126T173723Z
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/docs/audit
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/docs/audits
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/p/infra/audit-archive
-/data/data/com.termux/files/home/mawda_comprehensive_audit_and_publish.sh
-/data/data/com.termux/files/home/mawda_d_20261127T162859Z/o/report.md
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/artifacts/audits
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/audit-reports
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/audit-reports/merged-pr-audit-20261126T173723Z
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/docs/audit
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/docs/audits
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/infra/audit-archive
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/audit
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46048630996_full.log
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46050254882_full.log
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46053231523_full.log
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46055971553_full.log
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/audit-reports
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/audit-reports/merged-pr-audit-20261126T173723Z
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/docs/audit
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/docs/audits
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/infra/audit-archive
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
-/data/data/com.termux/files/home/mawda_forensic_audit_20261121T115934Z
-/data/data/com.termux/files/home/mawda_full_audit_work_mawda_full_audit_2h_20261127T203641Z
-/data/data/com.termux/files/home/mawda_full_audit_work_mawda_full_audit_3h_20261127T203941Z
-/data/data/com.termux/files/home/mawda_index_forensic_audit.sh
+/data/data/com.termux/files/home/x_mood_audit_archives
+/data/data/com.termux/files/home/x_mood_audit_archives/x_mood_audit_20261127T202803Z
+/data/data/com.termux/files/home/x_mood_audit_archives/x_mood_full_audit_2h_20261127T203641Z
+/data/data/com.termux/files/home/x_mood_audit_archives/x_mood_full_audit_3h_20261127T203941Z
+/data/data/com.termux/files/home/x_mood_audit_work_x_mood_audit_20261127T202803Z
+/data/data/com.termux/files/home/x_mood_audit_workspace_20261121T114701Z
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/l/audit-reports
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/l/audit-reports/merged-pr-audit-20261126T173723Z
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/l/docs/audit
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/l/docs/audits
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/l/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/l/infra/audit-archive
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/o/report.md
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/p/audit-reports
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/p/audit-reports/merged-pr-audit-20261126T173723Z
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/p/docs/audit
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/p/docs/audits
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/p/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/p/infra/audit-archive
+/data/data/com.termux/files/home/x_mood_comprehensive_audit_and_publish.sh
+/data/data/com.termux/files/home/x_mood_d_20261127T162859Z/o/report.md
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/artifacts/audits
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/audit-reports
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/audit-reports/merged-pr-audit-20261126T173723Z
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/docs/audit
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/docs/audits
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/infra/audit-archive
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/audit
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/run_46048630996_full.log
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/run_46050254882_full.log
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/run_46053231523_full.log
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/run_46055971553_full.log
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/audit-reports
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/audit-reports/merged-pr-audit-20261126T173723Z
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/docs/audit
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/docs/audits
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/infra/audit-archive
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
+/data/data/com.termux/files/home/x_mood_forensic_audit_20261121T115934Z
+/data/data/com.termux/files/home/x_mood_full_audit_work_x_mood_full_audit_2h_20261127T203641Z
+/data/data/com.termux/files/home/x_mood_full_audit_work_x_mood_full_audit_3h_20261127T203941Z
+/data/data/com.termux/files/home/x_mood_index_forensic_audit.sh
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-M7ey39
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-M7ey39/repo/docs/audit
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/audit
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive-full.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-audit-profile-store.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-audit-archive-full.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-audit-archive.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-deep-audit-profile-store.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-deep-governance-audit-2026-11-19.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive-full.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-audit-profile-store.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-audit-archive-full.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-audit-archive.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-deep-audit-profile-store.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-deep-governance-audit-2026-11-19.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/src/audit-archive.ts
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/functions/src/owner-audit-chain.ts
@@ -149,22 +149,22 @@
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-publish-20261121T043933Z-9c2727cc/infra/audit-archive
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/09-previous-audit-discovery.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive-full
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-governance-audit-2026-11-19
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_x_mood-audit-archive
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_x_mood-audit-archive-full
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-governance-audit-2026-11-19
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-reports/20261121T043933Z-9c2727cc/branches/codex_phase1-branch-governance-audit-2026-11-20
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v2-kWq439
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-audit-archive-full.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-audit-archive.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-deep-audit-profile-store.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_x_mood-audit-archive-full.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_x_mood-audit-archive.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_x_mood-deep-audit-profile-store.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_x_mood-deep-governance-audit-2026-11-19.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-audit-archive-full.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-audit-archive.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-deep-audit-profile-store.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_x_mood-audit-archive-full.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_x_mood-audit-archive.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_x_mood-deep-audit-profile-store.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_x_mood-deep-governance-audit-2026-11-19.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/report/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/repository/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z
 /data/data/com.termux/files/home/X-MOOD PLATFORM-audit-v3-20261121T042744Z/repository/infra/audit-archive
@@ -172,54 +172,54 @@
 /data/data/com.termux/files/home/X-MOOD PLATFORM-pr-audit-20261126T170827Z/audit.git
 /data/data/com.termux/files/home/X-MOOD PLATFORM-pr-audit-20261126T170827Z/audit.git/refs/audit
 /data/data/com.termux/files/home/X-MOOD PLATFORM-pr-content-audit-20261126T171210Z
-/data/data/com.termux/files/home/X-MOOD PLATFORM-unified-integration-20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-audit-archive.log
-/data/data/com.termux/files/home/X-MOOD PLATFORM-unified-integration-20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-deep-governance-audit-2026-11-19.log
+/data/data/com.termux/files/home/X-MOOD PLATFORM-unified-integration-20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-audit-archive.log
+/data/data/com.termux/files/home/X-MOOD PLATFORM-unified-integration-20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-deep-governance-audit-2026-11-19.log
 /data/data/com.termux/files/home/X-MOOD PLATFORM-unified-integration-20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_phase1-branch-governance-audit-2026-11-20.log
-/data/data/com.termux/files/home/mawdda_audit_v3.sh
-/data/data/com.termux/files/home/mawdda_forensic_audit.sh
-/data/data/com.termux/files/home/mawdda_full_audit.sh
-/data/data/com.termux/files/home/mawdda_full_audit_v2.sh
-/data/data/com.termux/files/home/mawdda_full_evidence_audit.sh
-/data/data/com.termux/files/home/mawdda_local_audit.sh
-/data/data/com.termux/files/home/mawdda_next_audit.sh
-/data/data/com.termux/files/home/mawdda_termux_audit.sh
+/data/data/com.termux/files/home/x_mood_audit_v3.sh
+/data/data/com.termux/files/home/x_mood_forensic_audit.sh
+/data/data/com.termux/files/home/x_mood_full_audit.sh
+/data/data/com.termux/files/home/x_mood_full_audit_v2.sh
+/data/data/com.termux/files/home/x_mood_full_evidence_audit.sh
+/data/data/com.termux/files/home/x_mood_local_audit.sh
+/data/data/com.termux/files/home/x_mood_next_audit.sh
+/data/data/com.termux/files/home/x_mood_termux_audit.sh
 /data/data/com.termux/files/home/run_all_reports.sh
-/data/data/com.termux/files/home/run_mawda_audit_bundle.sh
-/data/data/com.termux/files/home/run_mawda_full_history_audit.sh
-/data/data/com.termux/files/home/run_mawda_full_history_audit_3h.sh
+/data/data/com.termux/files/home/run_x_mood_audit_bundle.sh
+/data/data/com.termux/files/home/run_x_mood_full_history_audit.sh
+/data/data/com.termux/files/home/run_x_mood_full_history_audit_3h.sh
 
 === Workflow Files ===
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/android-signed-release.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/biometric-platform-smoke.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/bootstrap-native-platforms.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/deploy-nonproduction-media-scanner.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economic-phase-verification.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economy-regression.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/flutter-ci.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-test-center.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/nonproduction-media-verification.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/refresh-flutter-lock.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/resolve-flutter-lock.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/run-persona-simulation.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/validate-lab.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/validate.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/android-signed-release.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/biometric-platform-smoke.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/bootstrap-native-platforms.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/deploy-nonproduction-media-scanner.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/economic-phase-verification.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/economy-regression.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/firebase-hosting-merge.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/flutter-ci.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/live-nonproduction-validation.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-test-center.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/nonproduction-media-verification.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/refresh-flutter-lock.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/resolve-flutter-lock.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/validate.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/android-signed-release.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/biometric-platform-smoke.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/bootstrap-native-platforms.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/deploy-nonproduction-media-scanner.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/economic-phase-verification.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/economy-regression.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/flutter-ci.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-test-center.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/nonproduction-media-verification.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/refresh-flutter-lock.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/resolve-flutter-lock.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/run-persona-simulation.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/validate-lab.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/validate.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/android-signed-release.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/biometric-platform-smoke.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/bootstrap-native-platforms.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/deploy-nonproduction-media-scanner.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/economic-phase-verification.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/economy-regression.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/firebase-hosting-merge.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/flutter-ci.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/live-nonproduction-validation.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-test-center.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/nonproduction-media-verification.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/refresh-flutter-lock.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/resolve-flutter-lock.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/validate.yml
 
 === Simulation Workflow Excerpt ===
 name: X-MOOD PLATFORM 5000 Emulator & Flutter Integration
@@ -304,7 +304,7 @@ jobs:
 
       - name: Prepare exact 5000-persona fixture and run suite against emulators
         env:
-          MAWDA_PLATFORM_ROOT: "${{ github.workspace }}/platform"
+          x_mood_PLATFORM_ROOT: "${{ github.workspace }}/platform"
           NODE_PATH: "${{ github.workspace }}/platform/functions/node_modules"
         run: |
           set -euo pipefail
@@ -349,7 +349,7 @@ jobs:
           ' | tee -a ci_artifacts/persona_emulator.log
 
           if [ -f ../platform/firebase.json ]; then
-            (cd ../platform && timeout 1500s firebase emulators:exec --only auth,firestore,storage "cd '${{ github.workspace }}/lab' && MAWDA_PLATFORM_ROOT='${{ github.workspace }}/platform' NODE_PATH='${{ github.workspace }}/platform/functions/node_modules' FIRESTORE_EMULATOR_HOST='127.0.0.1:8080' FIREBASE_AUTH_EMULATOR_HOST='127.0.0.1:9099' FIREBASE_STORAGE_EMULATOR_HOST='127.0.0.1:9199' node --test test/persona-load.integration.test.js") | tee -a ci_artifacts/persona_emulator.log
+            (cd ../platform && timeout 1500s firebase emulators:exec --only auth,firestore,storage "cd '${{ github.workspace }}/lab' && x_mood_PLATFORM_ROOT='${{ github.workspace }}/platform' NODE_PATH='${{ github.workspace }}/platform/functions/node_modules' FIRESTORE_EMULATOR_HOST='127.0.0.1:8080' FIREBASE_AUTH_EMULATOR_HOST='127.0.0.1:9099' FIREBASE_STORAGE_EMULATOR_HOST='127.0.0.1:9199' node --test test/persona-load.integration.test.js") | tee -a ci_artifacts/persona_emulator.log
           else
             node --test test/persona-load.integration.test.js | tee -a ci_artifacts/persona_emulator.log
           fi

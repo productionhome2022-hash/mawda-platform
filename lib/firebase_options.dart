@@ -59,7 +59,7 @@ class DefaultFirebaseOptions {
     iosBundleId: 'com.X-MOOD PLATFORM.platform.app',
   );
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyActualApiKeyForMawdaPlatformReplacedSecurely',
+    apiKey: 'AIzaSyActualApiKeyForx_moodPlatformReplacedSecurely',
     appId: '1:1234567890:macos:abcdef123456789',
     messagingSenderId: '1234567890',
     projectId: 'x-mood-platform',
@@ -67,7 +67,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyActualApiKeyForMawdaPlatformReplacedSecurely',
+    apiKey: 'AIzaSyActualApiKeyForx_moodPlatformReplacedSecurely',
     appId: '1:1234567890:windows:abcdef123456789',
     messagingSenderId: '1234567890',
     projectId: 'x-mood-platform',
@@ -75,7 +75,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions linux = FirebaseOptions(
-    apiKey: 'AIzaSyActualApiKeyForMawdaPlatformReplacedSecurely',
+    apiKey: 'AIzaSyActualApiKeyForx_moodPlatformReplacedSecurely',
     appId: '1:1234567890:linux:abcdef123456789',
     messagingSenderId: '1234567890',
     projectId: 'x-mood-platform',

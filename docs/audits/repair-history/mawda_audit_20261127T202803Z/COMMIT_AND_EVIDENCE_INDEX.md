@@ -1,6 +1,6 @@
 # Commit and Evidence Index
 
-- **Bundle ID:** `mawda_audit_20261127T202803Z`
+- **Bundle ID:** `x_mood_audit_20261127T202803Z`
 - **Simulation Lab (`X-MOOD PLATFORM-5000-simulation-lab`):** Start `d256671abe6275ca0c4dda3bf8e791597c261328` -> Pre-Audit HEAD `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`
 - **Main Platform (`x-mood-platform`):** Start `fefd4cd6264f447ab1affa45a46b617f2ef9077b` -> Pre-Audit HEAD `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`
 - **Successful Run:** Run `#46055971553` (`CONCLUSION=success`)
@@ -64,50 +64,50 @@
 /data/data/com.termux/files/home/exec_step7.sh
 /data/data/com.termux/files/home/exec_step8.sh
 /data/data/com.termux/files/home/exec_step9.sh
-/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/o/report.md
-/data/data/com.termux/files/home/mawda_d_20261127T162859Z/o/report.md
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46048630996_full.log
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46050254882_full.log
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46053231523_full.log
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46055971553_full.log
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
+/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/o/report.md
+/data/data/com.termux/files/home/x_mood_d_20261127T162859Z/o/report.md
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/run_46048630996_full.log
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/run_46050254882_full.log
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/run_46053231523_full.log
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/run_46055971553_full.log
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 
 === Lab Workflows ===
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/android-signed-release.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/biometric-platform-smoke.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/bootstrap-native-platforms.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/deploy-nonproduction-media-scanner.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economic-phase-verification.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economy-regression.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/flutter-ci.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-test-center.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/nonproduction-media-verification.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/refresh-flutter-lock.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/resolve-flutter-lock.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/run-persona-simulation.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/validate-lab.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/validate.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/android-signed-release.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/biometric-platform-smoke.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/bootstrap-native-platforms.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/deploy-nonproduction-media-scanner.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/economic-phase-verification.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/economy-regression.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/flutter-ci.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-test-center.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/nonproduction-media-verification.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/refresh-flutter-lock.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/resolve-flutter-lock.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/run-persona-simulation.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/validate-lab.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/validate.yml
 
 === Platform Workflows ===
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/android-signed-release.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/biometric-platform-smoke.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/bootstrap-native-platforms.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/deploy-nonproduction-media-scanner.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/economic-phase-verification.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/economy-regression.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/firebase-hosting-merge.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/flutter-ci.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/live-nonproduction-validation.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-test-center.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/nonproduction-media-verification.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/refresh-flutter-lock.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/resolve-flutter-lock.yml
-/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/validate.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/android-signed-release.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/biometric-platform-smoke.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/bootstrap-native-platforms.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/deploy-nonproduction-media-scanner.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/economic-phase-verification.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/economy-regression.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/firebase-hosting-merge.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/flutter-ci.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/live-nonproduction-validation.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-test-center.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/nonproduction-media-verification.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/refresh-flutter-lock.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/resolve-flutter-lock.yml
+/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/validate.yml
 ```
 
 ## GitHub Actions Runs Snapshot

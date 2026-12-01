@@ -346,7 +346,7 @@ class PlatformFinancialConfigModel {
     this.adWatchRewardCoins = 20,
     this.transferCommissionPercentage = 10.0,
     this.coinPackages = const {},
-    this.customPurchaseContactUrl = 'https://wa.me/mawda_admin',
+    this.customPurchaseContactUrl = 'https://wa.me/x_mood_admin',
   });
 
   Map<String, dynamic> toMap() {

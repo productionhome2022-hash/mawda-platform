@@ -1,18 +1,18 @@
-/tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-phase2-hardening.txt
-/tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt
-/tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-full-platform-implementation.txt
-/tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/tmp/X-MOOD PLATFORM-forensic-nov16-18-20261121T191045Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-phase2-hardening.txt
-/tmp/X-MOOD PLATFORM-forensic-nov16-18-20261121T191045Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/tmp/X-MOOD PLATFORM-forensic-nov16-18-20261121T191045Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-full-platform-implementation.txt
-/tmp/X-MOOD PLATFORM-forensic-nov16-18-20261121T191045Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt
-/tmp/X-MOOD PLATFORM-forensic-nov16-18-20261121T191045Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/tmp/X-MOOD PLATFORM-complete-recovery-20261121T191525Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-phase2-hardening.txt
-/tmp/X-MOOD PLATFORM-complete-recovery-20261121T191525Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/tmp/X-MOOD PLATFORM-complete-recovery-20261121T191525Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-full-platform-implementation.txt
-/tmp/X-MOOD PLATFORM-complete-recovery-20261121T191525Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt
-/tmp/X-MOOD PLATFORM-complete-recovery-20261121T191525Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
+/tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-phase2-hardening.txt
+/tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-phase2-hardening.txt
+/tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-full-platform-implementation.txt
+/tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/tmp/X-MOOD PLATFORM-forensic-nov16-18-20261121T191045Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-phase2-hardening.txt
+/tmp/X-MOOD PLATFORM-forensic-nov16-18-20261121T191045Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/tmp/X-MOOD PLATFORM-forensic-nov16-18-20261121T191045Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-full-platform-implementation.txt
+/tmp/X-MOOD PLATFORM-forensic-nov16-18-20261121T191045Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-phase2-hardening.txt
+/tmp/X-MOOD PLATFORM-forensic-nov16-18-20261121T191045Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/tmp/X-MOOD PLATFORM-complete-recovery-20261121T191525Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-phase2-hardening.txt
+/tmp/X-MOOD PLATFORM-complete-recovery-20261121T191525Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/tmp/X-MOOD PLATFORM-complete-recovery-20261121T191525Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-full-platform-implementation.txt
+/tmp/X-MOOD PLATFORM-complete-recovery-20261121T191525Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-phase2-hardening.txt
+/tmp/X-MOOD PLATFORM-complete-recovery-20261121T191525Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
 /tmp/X-MOOD PLATFORM-nov17-ubuntu-replay-20261121T193041Z/report/logs/flutter_pub_get.log
 /tmp/X-MOOD PLATFORM-nov17-ubuntu-replay-20261121T193041Z/report/logs/flutter_analyze.log
 /tmp/X-MOOD PLATFORM-nov17-ubuntu-replay-20261121T193041Z/report/logs/flutter_tests.log
@@ -20,15 +20,15 @@
 /tmp/X-MOOD PLATFORM-nov17-ubuntu-replay-20261121T193041Z/report/logs/functions_npm_ci.log
 /tmp/X-MOOD PLATFORM-nov17-ubuntu-replay-20261121T193041Z/report/logs/functions_npm_test.log
 /tmp/X-MOOD PLATFORM-nov17-ubuntu-replay-20261121T193041Z/report/logs/functions_test_media-integration.log
-/tmp/X-MOOD PLATFORM-historical-audit-20261121T194610Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-phase2-hardening.txt
-/tmp/X-MOOD PLATFORM-historical-audit-20261121T194610Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/tmp/X-MOOD PLATFORM-historical-audit-20261121T194610Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/tmp/X-MOOD PLATFORM-historical-audit-20261121T194610Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-full-platform-implementation.txt
-/tmp/X-MOOD PLATFORM-historical-audit-20261121T194610Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt
-/tmp/X-MOOD PLATFORM-historical-audit-20261121T195054Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-phase2-hardening.txt
-/tmp/X-MOOD PLATFORM-historical-audit-20261121T195054Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/tmp/X-MOOD PLATFORM-historical-audit-20261121T195054Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-full-platform-implementation.txt
-/tmp/X-MOOD PLATFORM-historical-audit-20261121T195054Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt
-/tmp/X-MOOD PLATFORM-historical-audit-20261121T195054Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
+/tmp/X-MOOD PLATFORM-historical-audit-20261121T194610Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-phase2-hardening.txt
+/tmp/X-MOOD PLATFORM-historical-audit-20261121T194610Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/tmp/X-MOOD PLATFORM-historical-audit-20261121T194610Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/tmp/X-MOOD PLATFORM-historical-audit-20261121T194610Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-full-platform-implementation.txt
+/tmp/X-MOOD PLATFORM-historical-audit-20261121T194610Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-phase2-hardening.txt
+/tmp/X-MOOD PLATFORM-historical-audit-20261121T195054Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-phase2-hardening.txt
+/tmp/X-MOOD PLATFORM-historical-audit-20261121T195054Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/tmp/X-MOOD PLATFORM-historical-audit-20261121T195054Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-full-platform-implementation.txt
+/tmp/X-MOOD PLATFORM-historical-audit-20261121T195054Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-phase2-hardening.txt
+/tmp/X-MOOD PLATFORM-historical-audit-20261121T195054Z/worktree/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
 /root/.pub-cache/hosted/pub.dev/analyzer-10.1.0/test_fail.log
 /root/.dart-tool/dart-flutter-telemetry.log

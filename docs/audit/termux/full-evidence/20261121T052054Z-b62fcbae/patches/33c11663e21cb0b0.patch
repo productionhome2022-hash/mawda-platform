@@ -6,8 +6,8 @@ index a9218430..29cd4905 100644
          id: build_web
          if: ${{ always() && steps.install_flutter_dependencies.outcome == 'success' }}
          env:
-           MAWDA_FCM_VAPID_KEY: ${{ vars.MAWDA_NONPROD_FCM_VAPID_KEY }}
-         run: flutter build web --release --dart-define=MAWDA_FCM_VAPID_KEY="$MAWDA_FCM_VAPID_KEY"
+           x_mood_FCM_VAPID_KEY: ${{ vars.x_mood_NONPROD_FCM_VAPID_KEY }}
+         run: flutter build web --release --dart-define=x_mood_FCM_VAPID_KEY="$x_mood_FCM_VAPID_KEY"
        - name: Upload validated web build artifact
          if: ${{ always() && steps.build_web.outcome == 'success' }}
          uses: actions/upload-artifact@v7.0.2
@@ -21,8 +21,8 @@ index a9218430..29cd4905 100644
          id: build_production_web
          if: ${{ always() && steps.install_flutter_dependencies.outcome == 'success' && steps.build_web.outcome == 'success' }}
          env:
-           MAWDA_FCM_VAPID_KEY: ${{ vars.MAWDA_PRODUCTION_FCM_VAPID_KEY }}
-         run: flutter build web --release --dart-define=MAWDDA_FIREBASE_ENV=production --dart-define=MAWDA_FCM_VAPID_KEY="$MAWDA_FCM_VAPID_KEY"
+           x_mood_FCM_VAPID_KEY: ${{ vars.x_mood_PRODUCTION_FCM_VAPID_KEY }}
+         run: flutter build web --release --dart-define=x_mood_FIREBASE_ENV=production --dart-define=x_mood_FCM_VAPID_KEY="$x_mood_FCM_VAPID_KEY"
        - name: Upload production-configured web release candidate
          if: ${{ always() && steps.build_production_web.outcome == 'success' }}
          uses: actions/upload-artifact@v7.0.2

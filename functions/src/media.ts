@@ -44,12 +44,12 @@ export const mediaBucket = () => {
   return configuredName ? getStorage().bucket(configuredName) : getStorage().bucket();
 };
 
-const mediaScannerHmacSecret = defineSecret("MAWDA_MEDIA_SCANNER_HMAC_SECRET");
-const mediaScannerApiToken = defineSecret("MAWDA_MEDIA_SCANNER_API_TOKEN");
-const mediaBucketName = defineString("MAWDA_MEDIA_BUCKET_NAME", { default: "" });
-const mediaScannerUrl = defineString("MAWDA_MEDIA_SCANNER_URL", { default: "" });
-const mediaScannerCallbackUrl = defineString("MAWDA_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
-const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
+const mediaScannerHmacSecret = defineSecret("x_mood_MEDIA_SCANNER_HMAC_SECRET");
+const mediaScannerApiToken = defineSecret("x_mood_MEDIA_SCANNER_API_TOKEN");
+const mediaBucketName = defineString("x_mood_MEDIA_BUCKET_NAME", { default: "" });
+const mediaScannerUrl = defineString("x_mood_MEDIA_SCANNER_URL", { default: "" });
+const mediaScannerCallbackUrl = defineString("x_mood_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
+const mediaScannerProvider = defineString("x_mood_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
 
 /**
  * Permanently removes one message-linked chat media asset and every exact-name

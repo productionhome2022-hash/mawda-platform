@@ -404,8 +404,8 @@ The comparisons use the live E522 continuation head above. Because these source 
 
 - Source: `codex/X-MOOD PLATFORM-full-platform-implementation`, head `93d19a2cc35dafc5df3c1253d4cbef8cf8e11466`.
 - Two source-only forensic reports were absent from E522 and have now been transferred byte-for-byte into the E522 continuation:
-  - `docs/audit/forensic/MAWDA_COMPLETE_FORENSIC_2026-11-22_20261123-001313.md` (289,526 characters; source blob SHA `681b4ee7b87c8bdcca612ec05b8046e39805d57c`).
-  - `docs/audit/forensic/MAWDA_FORENSIC_2026-11-22_20261122-235817.md` (735,368 characters; source blob SHA `7ea11a3ab4d2ad0b06d19d9d336376f228bb183b`).
+  - `docs/audit/forensic/x_mood_COMPLETE_FORENSIC_2026-11-22_20261123-001313.md` (289,526 characters; source blob SHA `681b4ee7b87c8bdcca612ec05b8046e39805d57c`).
+  - `docs/audit/forensic/x_mood_FORENSIC_2026-11-22_20261122-235817.md` (735,368 characters; source blob SHA `7ea11a3ab4d2ad0b06d19d9d336376f228bb183b`).
 - Transfer commit: `a4200736fd354b4426309f421e6e4b5a57706a75`, parent `7a3e9586d8d4ef514fd3d161a62710aaba276c85`. Ref update used expected-head protection and completed successfully.
 - Follow-up blob-SHA comparison confirms both transferred files now match their source blobs exactly.
 

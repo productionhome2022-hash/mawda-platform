@@ -35,10 +35,10 @@
 - `docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md`
 - `docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md`
 - `docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md`
-- `docs/MAWADDA_CANONICAL_NOMENCLATURE_AND_ROLE_CATALOG_2026.md`
-- `docs/MAWADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md`
-- `docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md`
-- `docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md`
+- `docs/x_mood_CANONICAL_NOMENCLATURE_AND_ROLE_CATALOG_2026.md`
+- `docs/x_mood_DECISION_CONTRACT_CROSSWALK_2026-11-19.md`
+- `docs/x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md`
+- `docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md`
 - `docs/MEDIA_OWNER_EXEMPTION_AND_CAPACITY_UI_2026-11-18.md`
 - `docs/PHASE1_PHASE2_CLOSURE_MATRIX.md`
 - `docs/STEP1_ECONOMY_PR43_VALIDATION_TRIGGER_2026-11-19.md`
@@ -47,8 +47,8 @@
 - `docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md`
 - `docs/audit/2026-11-21/OWNER_ROLE_NOMENCLATURE_AND_DASHBOARD_AUDIT.md`
 - `docs/phase1/INDEPENDENT_VERIFICATION_CYCLE_PROGRESS_2026-11-20.md`
-- `docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md`
-- `docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md`
+- `docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md`
+- `docs/testing/x_mood_TEST_CENTER_RUNBOOK.md`
 
 ## 4. التكرار والنسخ المتشابهة
 
@@ -130,7 +130,7 @@
 - HEAD عند هذه اللقطة: `ab4c0a459f10539dcd4e7568ac5b3ac783c822f4`.
 - عدد ملفات `docs/`: 1,133؛ جرد المصادر: 1,133؛ سجل المصالحة: 1,133.
 - لا توجد مسارات مفقودة بين شجرة الوثائق والجرد، ولا مسارات مكررة داخل مفاتيح الجرد، ولا اختلاف في مجموعة المسارات بين الجرد والمصالحة.
-- بعد قراءة ومقارنة ثلاثة مصادر مركزية إضافية: `MAWADDA_PRODUCT_CONSTITUTION.md` و`OWNER_SOVEREIGN_AUTHORITY_AND_DELEGATION_CONSTITUTION.md` و`MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md`، ارتفع الرصيد إلى **19 RECONCILED** و**5 IN_REVIEW** و**1,109 بانتظار المراجعة الفردية**. أُبقيت المصادر التاريخية كما هي ولم تُحذف.
+- بعد قراءة ومقارنة ثلاثة مصادر مركزية إضافية: `x_mood_PRODUCT_CONSTITUTION.md` و`OWNER_SOVEREIGN_AUTHORITY_AND_DELEGATION_CONSTITUTION.md` و`x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md`، ارتفع الرصيد إلى **19 RECONCILED** و**5 IN_REVIEW** و**1,109 بانتظار المراجعة الفردية**. أُبقيت المصادر التاريخية كما هي ولم تُحذف.
 - الفهرس الرئيسي صُحح من أرقام اللقطة التاريخية 1,099 إلى 1,133، مع إبقاء أرقام 1,094/1,108/1,099 ضمن سياق اللقطات التاريخية لا كأرقام حالية.
 
 ### 11.2 التكرار والتطابق البايتّي
@@ -218,7 +218,7 @@
 
 ## 14. تحديث التحقق والميثاق — 21 نوفمبر 2026
 
-- أُضيف تنبيه أسبقية أعلى `MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md` لأن الميثاق يحتوي صياغات تاريخية عن تسمية العملة وحدود الوسائط ومراحل محاكاة 5,000. سُجل المصدر `SRC-0031` في حالة `IN_REVIEW` حتى تكتمل مراجعته الدلالية؛ لا نعتبر التنبيه بديلاً عن مراجعة الميثاق كاملاً.
+- أُضيف تنبيه أسبقية أعلى `x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md` لأن الميثاق يحتوي صياغات تاريخية عن تسمية العملة وحدود الوسائط ومراحل محاكاة 5,000. سُجل المصدر `SRC-0031` في حالة `IN_REVIEW` حتى تكتمل مراجعته الدلالية؛ لا نعتبر التنبيه بديلاً عن مراجعة الميثاق كاملاً.
 - أصبحت حالات المصالحة: **19 RECONCILED**، و**5 IN_REVIEW**، و**1,109** لم تكتمل مراجعتها الفردية.
 - **Validate #44894069999** على SHA `2009bb02e035b932a58de006b2fa9117657f2174` اكتمل الآن بنجاح في جميع الوظائف الخمس: Functions compile/unit tests، server evidence/authorization/biometric reward integration، Flutter analyze/tests/web build، comprehensive backend emulator integration، وClamAV scanner gateway tests/image build. هذا نجاح كامل لذلك SHA تحديداً، وليس إثبات قبول HEAD الأحدث.
 - **Economic phase verification #44894265987** نجح على SHA `ab4c0a459f10539dcd4e7568ac5b3ac783c822f4`.

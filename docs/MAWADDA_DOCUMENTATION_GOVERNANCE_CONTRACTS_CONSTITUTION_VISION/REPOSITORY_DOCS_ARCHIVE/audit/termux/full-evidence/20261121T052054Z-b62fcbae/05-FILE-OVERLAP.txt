@@ -76,7 +76,7 @@ docs/IMPLEMENTATION_TRACEABILITY.md
   - codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19
   - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 
-docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
   - codex/canonical-role-terminology-owner-confirmation-2026-11-19
   - codex/economic-phase-controlled-integration-2026-11-19
   - codex/economic-phase1-closeout-2026-11-18
@@ -91,40 +91,40 @@ docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
   - codex/X-MOOD PLATFORM-unified-test-2026-11-18
   - codex/structural-governance-biometric-roles-2026-11-19
 
-docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md
+docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md
   - codex/governance-biometric-integration-2026-11-19
   - codex/structural-governance-biometric-roles-2026-11-19
 
-docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
+docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
   - codex/canonical-role-terminology-owner-confirmation-2026-11-19
   - codex/governance-biometric-integration-2026-11-19
   - codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
   - codex/structural-governance-biometric-roles-2026-11-19
 
-docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md
+docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md
   - codex/governance-biometric-integration-2026-11-19
   - codex/structural-governance-biometric-roles-2026-11-19
 
-docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
   - codex/economic-phase-controlled-integration-2026-11-19
   - codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
   - codex/X-MOOD PLATFORM-role-capacity-after-retention-2026-11-19
   - codex/X-MOOD PLATFORM-role-capacity-final-2026-11-19
   - codex/X-MOOD PLATFORM-step1-role-reconcile-2026-11-19
 
-docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
+docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md
   - codex/canonical-role-terminology-owner-confirmation-2026-11-19
   - codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
 
-docs/MAWADDA_PRODUCT_CONSTITUTION.md
+docs/x_mood_PRODUCT_CONSTITUTION.md
   - codex/governance-biometric-integration-2026-11-19
   - codex/structural-governance-biometric-roles-2026-11-19
 
-docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
+docs/x_mood_UNIFIED_CONSTITUTION_2026.md
   - codex/economic-phase-controlled-integration-2026-11-19
   - codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
 
-docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
   - codex/economic-phase-controlled-integration-2026-11-19
   - codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
   - codex/X-MOOD PLATFORM-retention-approval-ci-repair-2026-11-19
@@ -161,13 +161,13 @@ docs/phase1/BIOMETRIC_SUPER_OWNER_IMPLEMENTATION_GAPS_2026-11-20.md
   - codex/biometric-server-lifecycle-2026-11-20
   - codex/X-MOOD PLATFORM-super-owner-biometric-state-machine-2026-11-20
 
-docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
+docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
   - codex/economy-recovery-2026-11-18
   - codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
   - codex/X-MOOD PLATFORM-test-account-system
   - codex/X-MOOD PLATFORM-unified-test-2026-11-18
 
-docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
   - codex/economy-recovery-2026-11-18
   - codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
   - codex/X-MOOD PLATFORM-test-account-system
@@ -811,7 +811,7 @@ lib/screens/main_user_screen.dart
   - codex/X-MOOD PLATFORM-member-inbox-rebased
   - codex/structural-governance-biometric-roles-2026-11-19
 
-lib/screens/mawdda_call_screen.dart
+lib/screens/x_mood_call_screen.dart
   - codex/economic-phase-completion-2026-11-18
   - codex/economy-recovery-2026-11-18
   - codex/featured-ads-serving-foundation
@@ -920,7 +920,7 @@ lib/services/super_admin_security_service.dart
   - codex/economy-recovery-2026-11-18
   - codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19
 
-lib/widgets/mawdda_sticker_widgets.dart
+lib/widgets/x_mood_sticker_widgets.dart
   - codex/economy-recovery-2026-11-18
   - codex/featured-ads-secure-lifecycle-20261118
   - codex/X-MOOD PLATFORM-unified-test-2026-11-18

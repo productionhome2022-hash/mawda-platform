@@ -74,7 +74,7 @@ SOURCE: /root/.bash_history
 80:        uses: FirebaseExtended/action-hosting-deploy@v0
 81-        with:
 82-          repoToken: '${{ secrets.GITHUB_TOKEN }}'
-83:          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_MAWDA_PLATFORM }}'
+83:          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_x_mood_PLATFORM }}'
 84-          channelId: live
 85:          projectId: x-mood-platform
 86-EOF
@@ -118,7 +118,7 @@ SOURCE: /root/.bash_history
 129:        uses: FirebaseExtended/action-hosting-deploy@v0
 130-        with:
 131-          repoToken: '${{ secrets.GITHUB_TOKEN }}'
-132:          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_MAWDA_PLATFORM }}'
+132:          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_x_mood_PLATFORM }}'
 133-          channelId: live
 134:          projectId: x-mood-platform
 135-EOF
@@ -157,7 +157,7 @@ SOURCE: /root/.bash_history
 173:        uses: FirebaseExtended/action-hosting-deploy@v0
 174-        with:
 175-          repoToken: '${{ secrets.GITHUB_TOKEN }}'
-176:          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_MAWDA_PLATFORM }}'
+176:          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_x_mood_PLATFORM }}'
 177-          channelId: live
 178:          projectId: x-mood-platform
 179-EOF
@@ -195,7 +195,7 @@ SOURCE: /root/.bash_history
 216:        uses: FirebaseExtended/action-hosting-deploy@v0
 217-        with:
 218-          repoToken: '${{ secrets.GITHUB_TOKEN }}'
-219:          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_MAWDA_PLATFORM }}'
+219:          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_x_mood_PLATFORM }}'
 220-          channelId: live
 221:          projectId: x-mood-platform
 222-EOF
@@ -349,11 +349,11 @@ SOURCE: /root/.bash_history
 447-
 448-void main() {
 449:  WidgetsFlutterBinding.ensureInitialized();
-450:  runApp(const MawdaApp());
+450:  runApp(const x_moodApp());
 451-}
 452-
-453:class MawdaApp extends StatelessWidget {
-454:  const MawdaApp({super.key});
+453:class x_moodApp extends StatelessWidget {
+454:  const x_moodApp({super.key});
 455-
 456-  @override
 457-  Widget build(BuildContext context) {
@@ -381,11 +381,11 @@ SOURCE: /root/.bash_history
 481:  await Firebase.initializeApp(
 482:    options: DefaultFirebaseOptions.currentPlatform,
 483-  );
-484:  runApp(const MawdaApp());
+484:  runApp(const x_moodApp());
 485-}
 486-
-487:class MawdaApp extends StatelessWidget {
-488:  const MawdaApp({super.key});
+487:class x_moodApp extends StatelessWidget {
+488:  const x_moodApp({super.key});
 489-
 490-  @override
 491-  Widget build(BuildContext context) {
@@ -460,7 +460,7 @@ SOURCE: /root/.bash_history
 670-gcloud cloud-shell ssh --authorize-session
 671:git clone --branch codex/X-MOOD PLATFORM-full-platform-implementation https://github.com/productionhome2022-hash/x-mood-platform.git "$HOME/x-mood-platform"
 672-gcloud cloud-shell ssh --authorize-session
-673-cat > "$HOME/mawdda_bootstrap.sh" <<'MAWDDA_SCRIPT'
+673-cat > "$HOME/x_mood_bootstrap.sh" <<'x_mood_SCRIPT'
 --
 675-set -Eeuo pipefail
 676-
@@ -549,7 +549,7 @@ SOURCE: /root/.bash_history
 822:DIR="$HOME/x-mood-platform"
 823:PROJECT="mawda-app-2026"
 824-
-825-exec > >(tee -a "$HOME/mawdda_cloudshell_job.log") 2>&1
+825-exec > >(tee -a "$HOME/x_mood_cloudshell_job.log") 2>&1
 --
 838-echo
 839-echo "===== 2. TOOL INVENTORY ====="
@@ -558,13 +558,13 @@ SOURCE: /root/.bash_history
 842-    echo "$tool: AVAILABLE"
 843-    case "$tool" in
 844:      git) git --version ;;
-845-      gcloud) gcloud version > /tmp/mawdda_gcloud_version.txt 2>&1 || true
-846-              sed -n '1,3p' /tmp/mawdda_gcloud_version.txt ;;
-847:      gh) gh --version > /tmp/mawdda_gh_version.txt 2>&1 || true
-848-          sed -n '1,2p' /tmp/mawdda_gh_version.txt ;;
+845-      gcloud) gcloud version > /tmp/x_mood_gcloud_version.txt 2>&1 || true
+846-              sed -n '1,3p' /tmp/x_mood_gcloud_version.txt ;;
+847:      gh) gh --version > /tmp/x_mood_gh_version.txt 2>&1 || true
+848-          sed -n '1,2p' /tmp/x_mood_gh_version.txt ;;
 849:      firebase) firebase --version ;;
-850:      flutter) flutter --version > /tmp/mawdda_flutter_version.txt 2>&1 || true
-851:               sed -n '1,4p' /tmp/mawdda_flutter_version.txt ;;
+850:      flutter) flutter --version > /tmp/x_mood_flutter_version.txt 2>&1 || true
+851:               sed -n '1,4p' /tmp/x_mood_flutter_version.txt ;;
 852:      dart) dart --version 2>&1 || true ;;
 853-      node) node --version ;;
 854:      npm) npm --version ;;
@@ -640,7 +640,7 @@ SOURCE: /root/.bash_history
 989-umask 077
 990-
 991:DIR="$HOME/x-mood-platform"
-992-REPORT="$HOME/mawdda_readonly_audit.log"
+992-REPORT="$HOME/x_mood_readonly_audit.log"
 993-
 --
 1008-echo
@@ -725,7 +725,7 @@ SOURCE: /root/.bash_history
 1152-umask 077
 1153-
 1154:cd "$HOME/x-mood-platform"
-1155-R="$HOME/mawdda_env_audit.log"
+1155-R="$HOME/x_mood_env_audit.log"
 1156-exec > >(tee -a "$R") 2>&1
 --
 1158-echo "===== X-MOOD PLATFORM ENVIRONMENT & BUILD AUDIT ====="
@@ -740,7 +740,7 @@ SOURCE: /root/.bash_history
 1167-echo
 1168:echo "===== 2. FIREBASE ENVIRONMENT SELECTION ====="
 1169-grep -RniE \
-1170:'MAWDDA_FIREBASE_ENV|firebase_options_nonprod|DefaultFirebaseOptions|Firebase\.initializeApp|FirebaseOptions|kReleaseMode|kDebugMode' \
+1170:'x_mood_FIREBASE_ENV|firebase_options_nonprod|DefaultFirebaseOptions|Firebase\.initializeApp|FirebaseOptions|kReleaseMode|kDebugMode' \
 1171-lib android ios .github/workflows \
 1172---exclude='*.lock' --exclude='GoogleService-Info.plist' \
 --
@@ -766,7 +766,7 @@ SOURCE: /root/.bash_history
 --
 1210-echo "===== 5. ANDROID BUILD CONFIG (SAFE FILTER) ====="
 1211-grep -nE \
-1212:'applicationId|namespace|compileSdk|minSdk|targetSdk|versionCode|versionName|signingConfig|productFlavors|buildTypes|google-services|MAWDDA_FIREBASE_ENV' \
+1212:'applicationId|namespace|compileSdk|minSdk|targetSdk|versionCode|versionName|signingConfig|productFlavors|buildTypes|google-services|x_mood_FIREBASE_ENV' \
 1213-android/app/build.gradle.kts android/build.gradle.kts android/settings.gradle.kts \
 1214-2>/dev/null || true
 --
@@ -811,7 +811,7 @@ SOURCE: /root/.bash_history
 1290-
 1291-echo
 1292:echo "===== FIREBASE INITIALIZATION REFERENCES ====="
-1293:grep -RniE "MAWDDA_FIREBASE_ENV|DefaultFirebaseOptions|firebase_options_nonprod|Firebase.initializeApp|FirebaseOptions" lib --include="*.dart" | head -n 180
+1293:grep -RniE "x_mood_FIREBASE_ENV|DefaultFirebaseOptions|firebase_options_nonprod|Firebase.initializeApp|FirebaseOptions" lib --include="*.dart" | head -n 180
 1294-
 1295-echo
 1296:echo "===== FIREBASE OPTIONS PROJECT IDS ====="
@@ -842,7 +842,7 @@ SOURCE: /root/.bash_history
 1333:git rev-parse HEAD
 1334-'
 1335-gcloud cloud-shell ssh --authorize-session --command="$REMOTE"
-1336-cat > "$HOME/mawdda_launch_check.sh" <<'BASH'
+1336-cat > "$HOME/x_mood_launch_check.sh" <<'BASH'
 1337:#!/data/data/com.termux/files/usr/bin/bash
 1338-set +e
 1339-umask 077
@@ -949,7 +949,7 @@ SOURCE: /root/.bash_history
 1457:GNAME="$(git config user.name || true)"
 1458:GEMAIL="$(git config user.email || true)"
 1459:if [ -z "$GNAME" ] || [ -z "$GEMAIL" ]; then echo "STOP: Git author identity is not configured."; echo "No identity was invented and no commit was made."; exit 1; fi
-1460:cat > /tmp/mawda_nov17_ubuntu_replay.sh <<'SCRIPT'
+1460:cat > /tmp/x_mood_nov17_ubuntu_replay.sh <<'SCRIPT'
 1461-#!/usr/bin/env bash
 1462-
 1463-set +e
@@ -1064,7 +1064,7 @@ SOURCE: /root/.bash_history
 --
 1646-  '
 1647-
-1648:  run flutter_web_release_build flutter build web --release --dart-define=MAWDA_FCM_VAPID_KEY=
+1648:  run flutter_web_release_build flutter build web --release --dart-define=x_mood_FCM_VAPID_KEY=
 1649-
 1650-  echo "NOTE: The local web build uses an empty VAPID value."
 1651-  echo "It is not equivalent to the CI build with its protected GitHub variables."
@@ -1234,9 +1234,9 @@ SOURCE: /root/.bash_history
 --
 1856-SCRIPT
 1857-
-1858:chmod +x /tmp/mawda_nov17_ubuntu_replay.sh
-1859:bash /tmp/mawda_nov17_ubuntu_replay.sh
-1860:cat > /tmp/mawda_historical_audit_nov17_18.sh <<'SCRIPT'
+1858:chmod +x /tmp/x_mood_nov17_ubuntu_replay.sh
+1859:bash /tmp/x_mood_nov17_ubuntu_replay.sh
+1860:cat > /tmp/x_mood_historical_audit_nov17_18.sh <<'SCRIPT'
 1861-#!/usr/bin/env bash
 1862-set -Eeuo pipefail
 1863-
@@ -1460,10 +1460,10 @@ SOURCE: /root/.bash_history
 --
 2195-SCRIPT
 2196-
-2197:chmod +x /tmp/mawda_historical_audit_nov17_18.sh
-2198:bash /tmp/mawda_historical_audit_nov17_18.sh
+2197:chmod +x /tmp/x_mood_historical_audit_nov17_18.sh
+2198:bash /tmp/x_mood_historical_audit_nov17_18.sh
 2199-SCRIPT
-2200:cat > /tmp/mawda_historical_audit_nov17_18.sh <<'SCRIPT'
+2200:cat > /tmp/x_mood_historical_audit_nov17_18.sh <<'SCRIPT'
 2201-#!/usr/bin/env bash
 2202-set -Eeuo pipefail
 2203-
@@ -1687,7 +1687,7 @@ SOURCE: /root/.bash_history
 --
 2535-SCRIPT
 2536-
-2537:chmod +x /tmp/mawda_historical_audit_nov17_18.sh
-2538:bash /tmp/mawda_historical_audit_nov17_18.sh
+2537:chmod +x /tmp/x_mood_historical_audit_nov17_18.sh
+2538:bash /tmp/x_mood_historical_audit_nov17_18.sh
 2539-SCRIPT
 2540-history -a 2>/dev/null || true

@@ -1255,11 +1255,11 @@ A	docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
 A	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 A	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 M	docs/OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md
 A	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
-A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+A	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+A	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 M	firestore.indexes.json
 M	functions/package.json
 M	functions/src/advertising-intake.ts
@@ -1325,7 +1325,7 @@ M	lib/screens/direct_chat_screen.dart
 M	lib/screens/economy_pricing_screen.dart
 M	lib/screens/featured_ads_screen.dart
 A	lib/screens/gift_coins_screen.dart
-M	lib/screens/mawdda_call_screen.dart
+M	lib/screens/x_mood_call_screen.dart
 M	lib/screens/media_workspace_screen.dart
 A	lib/screens/member_gift_history_screen.dart
 M	lib/screens/owner_advertising_intake_screen.dart
@@ -1341,7 +1341,7 @@ M	lib/screens/super_admin_screen.dart
 M	lib/screens/wallet_screen.dart
 M	lib/services/member_media_upload_service.dart
 M	lib/services/super_admin_security_service.dart
-A	lib/widgets/mawdda_sticker_widgets.dart
+A	lib/widgets/x_mood_sticker_widgets.dart
 M	pubspec.lock
 M	pubspec.yaml
 M	scanner/README.md
@@ -1362,11 +1362,11 @@ M	test/media_workspace_screen_test.dart
 310	0	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 116	0	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 54	2	docs/IMPLEMENTATION_TRACEABILITY.md
-6	3	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+6	3	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 108	15	docs/OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md
 520	0	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
-59	0	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-84	0	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+59	0	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+84	0	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 116	0	firestore.indexes.json
 6	4	functions/package.json
 7	6	functions/src/advertising-intake.ts
@@ -1432,7 +1432,7 @@ M	test/media_workspace_screen_test.dart
 346	46	lib/screens/economy_pricing_screen.dart
 472	99	lib/screens/featured_ads_screen.dart
 246	0	lib/screens/gift_coins_screen.dart
-139	32	lib/screens/mawdda_call_screen.dart
+139	32	lib/screens/x_mood_call_screen.dart
 10	10	lib/screens/media_workspace_screen.dart
 158	0	lib/screens/member_gift_history_screen.dart
 11	1	lib/screens/owner_advertising_intake_screen.dart
@@ -1448,7 +1448,7 @@ M	test/media_workspace_screen_test.dart
 18	2	lib/screens/wallet_screen.dart
 259	1	lib/services/member_media_upload_service.dart
 11	0	lib/services/super_admin_security_service.dart
-249	0	lib/widgets/mawdda_sticker_widgets.dart
+249	0	lib/widgets/x_mood_sticker_widgets.dart
 66	2	pubspec.lock
 2	0	pubspec.yaml
 1	1	scanner/README.md

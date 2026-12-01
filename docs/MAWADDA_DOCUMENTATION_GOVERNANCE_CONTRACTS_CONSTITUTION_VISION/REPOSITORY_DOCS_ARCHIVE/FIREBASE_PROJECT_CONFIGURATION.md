@@ -36,7 +36,7 @@ The committed android/app/google-services.json and ios/Runner/GoogleService-Info
 ## 3. Current environment selection
 
 - .firebaserc selects mawda-platform-nonprod-2026 as the default Firebase CLI project and retains mawda-app-2026 as the separate production alias.
-- lib/main.dart defaults MAWDDA_FIREBASE_ENV to nonprod. Production selection requires an explicit build-time define; ordinary builds and CI do not select production.
+- lib/main.dart defaults x_mood_FIREBASE_ENV to nonprod. Production selection requires an explicit build-time define; ordinary builds and CI do not select production.
 - lib/firebase_options_nonprod.dart is the non-production Dart configuration.
 - lib/firebase_options.dart contains the production Web/Android/iOS options. macOS, Windows and Linux entries remain placeholders and are not accepted release targets.
 - The current Android google-services.json and iOS GoogleService-Info.plist are non-production files. A production mobile release must use separately reviewed production-native configuration; the current native CI job deliberately builds only the non-production target.

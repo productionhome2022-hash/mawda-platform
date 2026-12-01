@@ -27,9 +27,9 @@ This record does not authorize merge to `main`, deployment, production Firebase 
 | 2026-11-27 16:29:41 | `df7a7601aebe6954de2d8f59f9c7352b62acd7af` | docs(test): 5000-persona integration report (0339dba67b52) |
 | 2026-11-27 16:44:32 | `fefd4cd6264f447ab1affa45a46b617f2ef9077b` | docs(test): save CI run 46035610148 report |
 | 2026-11-27 19:53:59 | `0f7b402fb0c5d5ec37e991577d1cac388fb59f38` | docs(report): add detailed report for run 46055971553 |
-| 2026-11-27 20:28:12 | `6b9088ab9af0a8ade8bc435a87029614ffb42014` | docs(audit): add complete repair and simulation engine history (mawda_audit_20261127T202803Z) |
-| 2026-11-27 20:36:50 | `2b0e7e6bd8af42fd4484eabf9daad70999fc5e2f` | docs(audit): full 2-hour repair and simulation engine history (mawda_full_audit_2h_20261127T203641Z) |
-| 2026-11-27 20:39:50 | `37338bb73309709520a2637f130a750a92822bb5` | docs(audit): full 3-hour repair and simulation engine history (mawda_full_audit_3h_20261127T203941Z) |
+| 2026-11-27 20:28:12 | `6b9088ab9af0a8ade8bc435a87029614ffb42014` | docs(audit): add complete repair and simulation engine history (x_mood_audit_20261127T202803Z) |
+| 2026-11-27 20:36:50 | `2b0e7e6bd8af42fd4484eabf9daad70999fc5e2f` | docs(audit): full 2-hour repair and simulation engine history (x_mood_full_audit_2h_20261127T203641Z) |
+| 2026-11-27 20:39:50 | `37338bb73309709520a2637f130a750a92822bb5` | docs(audit): full 3-hour repair and simulation engine history (x_mood_full_audit_3h_20261127T203941Z) |
 | 2026-11-27 20:47:21 | `73530a4c76e6003f08a7a8caabbb27ec00c83d08` | docs(audit): freeze historical audit bundle and record acceptance scope |
 | 2026-11-27 21:26:09 | `30b55af5a1da7add503e3390321c09cc7d389a09` | docs(verify): deposit platform and 5000-persona verification reports (verify_suite_20261127T212550Z) |
 | 2026-11-27 21:28:50 | `adc2f1a347c60d6ed201763e92f5f6f95a37f4a6` | Merge branch 'codex/X-MOOD PLATFORM-full-platform-implementation' of https://github.com/productionhome2022-hash/x-mood-platform into codex/X-MOOD PLATFORM-full-platform-implementation |
@@ -52,7 +52,7 @@ This record does not authorize merge to `main`, deployment, production Firebase 
 | 2026-11-27 16:39:50 | `f3a26e294e1d13ac81e3249cbfd3250bee459d55` | ci(test): add isolated emulator & flutter workflow |
 | 2026-11-27 16:44:27 | `071340bd2c1b4d0c0df6da2616d7a42424996d5c` | test(ci): save CI run 46035610148 report |
 | 2026-11-27 16:54:55 | `f6ac740cd1f68d944f813ed4c298ac76f16f399a` | ci(test): fix Java 21, enforce strict failures, pin SHA, run real emulator & persona suites |
-| 2026-11-27 16:58:59 | `a413bb1b883928b9b60bd56d5ad9df4f9633972d` | ci(test): pass MAWDA_PLATFORM_ROOT and run persona suite inside emulator |
+| 2026-11-27 16:58:59 | `a413bb1b883928b9b60bd56d5ad9df4f9633972d` | ci(test): pass x_mood_PLATFORM_ROOT and run persona suite inside emulator |
 | 2026-11-27 17:02:50 | `9ff0ec26ea1fbc9a86ba3d38d5e93c7ecbc6cf6e` | ci(test): add NODE_PATH for firebase-admin and run persona suite under emulators |
 | 2026-11-27 17:06:57 | `52baeb0cb76a64e34341d5d1de27a15fd06b421e` | ci(test): run persona suite from lab cwd with isolated 5000-persona fixture under emulators |
 | 2026-11-27 17:13:17 | `6fdf995d85bdbe8eaaf7422d64d0809e8344ab0c` | ci(test): match exact persona schema fields in 5000-persona emulator fixture |
@@ -64,9 +64,9 @@ This record does not authorize merge to `main`, deployment, production Firebase 
 | 2026-11-27 18:57:22 | `d256671abe6275ca0c4dda3bf8e791597c261328` | ci(test): increase emulator exec timeout to 900s (15 minutes) |
 | 2026-11-27 19:20:09 | `896dd5ba40796b3ded04eac9c5d83de5938d6707` | test(load): increase batch sizes across persona-load test and set 1500s timeout |
 | 2026-11-27 19:53:53 | `99d8b9a55f9baed93bdd87f8a908525fc1f4d844` | docs(report): add detailed report for run 46055971553 |
-| 2026-11-27 20:28:22 | `44e62f0a3498ec32344baed812b4ff9e96a82cd1` | docs(audit): add complete repair and simulation engine history (mawda_audit_20261127T202803Z) |
-| 2026-11-27 20:36:55 | `dbc86d3daeaa6fa304a120c7694d2d76b3638453` | docs(audit): full 2-hour repair and simulation engine history (mawda_full_audit_2h_20261127T203641Z) |
-| 2026-11-27 20:39:54 | `a40a82e0e696ab4c53b32dcf1e28391921cb8bf4` | docs(audit): full 3-hour repair and simulation engine history (mawda_full_audit_3h_20261127T203941Z) |
+| 2026-11-27 20:28:22 | `44e62f0a3498ec32344baed812b4ff9e96a82cd1` | docs(audit): add complete repair and simulation engine history (x_mood_audit_20261127T202803Z) |
+| 2026-11-27 20:36:55 | `dbc86d3daeaa6fa304a120c7694d2d76b3638453` | docs(audit): full 2-hour repair and simulation engine history (x_mood_full_audit_2h_20261127T203641Z) |
+| 2026-11-27 20:39:54 | `a40a82e0e696ab4c53b32dcf1e28391921cb8bf4` | docs(audit): full 3-hour repair and simulation engine history (x_mood_full_audit_3h_20261127T203941Z) |
 | 2026-11-27 20:47:23 | `fee3325f4bdaf6f2b76c327739af596574b2bed2` | docs(audit): freeze historical audit bundle and record acceptance scope |
 | 2026-11-27 21:26:13 | `848734d61773044c18392fd9653336eb4b12333e` | docs(verify): deposit 5000-persona simulation lab verification reports (verify_suite_20261127T212550Z) |
 | 2026-11-27 21:35:44 | `47c88dcd88e50fd30057577b0da7c83a43b75787` | docs(verify): full verification report bundle full_exec_20261127T213518Z |
@@ -159,7 +159,7 @@ Cancelled runs remain classified as cancellations, not failures or successes.
 | `46039341361` | Empty/invalid Firestore document path in fixture | Persona schema and emulator setup corrections |
 | `46038757101` | Missing `lab/artifacts/personas.json` | Isolated fixture generation and corrected runner path |
 | `46038202356` | `firebase-admin/firestore` module not resolved | Dependency path / `NODE_PATH` correction |
-| `46037685064` | Missing `MAWDA_PLATFORM_ROOT` | Explicit platform root and exact checkout wiring |
+| `46037685064` | Missing `x_mood_PLATFORM_ROOT` | Explicit platform root and exact checkout wiring |
 
 These failures belong to earlier commits. Their fixes are not to be reopened merely because the historical red runs remain in GitHub history.
 
@@ -248,7 +248,7 @@ A source-level verification of the current development branch found:
 
 **Required remediation sequence:** integrate FlutterFire App Check into the client bootstrap for Android, iOS and Web using the appropriate platform providers; keep debug providers restricted to emulator/test builds; validate non-production app registrations and tokens; add callable integration tests for missing, invalid, expired and valid App Check tokens; then enable enforcement in controlled endpoint groups and only after client compatibility is proven. Do not apply a blanket enforcement switch before clients are ready, because that can break all existing callable journeys. No production App Check registration, allowlist mutation or enforcement activation was performed.
 
-Also verified: the chat/media retention scheduler uses `MAWDA_RETENTION_JOBS_ENABLED=false` by default and requires an explicit enable switch plus exact project-ID validation. This remains fail-closed; do not enable it in production under this work.
+Also verified: the chat/media retention scheduler uses `x_mood_RETENTION_JOBS_ENABLED=false` by default and requires an explicit enable switch plus exact project-ID validation. This remains fail-closed; do not enable it in production under this work.
 
 ### 6.3 Security items still open
 
@@ -371,7 +371,7 @@ The 624-test Test Center total is an aggregate of grouped test commands; it is n
 
 ### 11.3 Explicitly skipped external GCS test
 
-The one skipped test is named `real Cloud Storage signed URLs enforce HTTP upload, generation precondition, read and expiry`. The test reports: `Set MAWDA_GCS_HTTP_TEST_BUCKET in an isolated non-production GCS project.` It was not executed because no isolated non-production GCS test bucket was configured. This is **SKIPPED / NOT VERIFIED**, not passed. No external bucket or production resource was created. Under the current GitHub-Actions-only development scope, keep it deferred until an isolated non-production environment is explicitly authorized; do not substitute production credentials or production storage.
+The one skipped test is named `real Cloud Storage signed URLs enforce HTTP upload, generation precondition, read and expiry`. The test reports: `Set x_mood_GCS_HTTP_TEST_BUCKET in an isolated non-production GCS project.` It was not executed because no isolated non-production GCS test bucket was configured. This is **SKIPPED / NOT VERIFIED**, not passed. No external bucket or production resource was created. Under the current GitHub-Actions-only development scope, keep it deferred until an isolated non-production environment is explicitly authorized; do not substitute production credentials or production storage.
 
 ### 11.4 Media Saver client-path evidence
 

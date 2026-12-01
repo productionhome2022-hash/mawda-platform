@@ -115,7 +115,7 @@ async function signedUrl(path: string, action: "write" | "read", contentType: st
     // Never return this test-only URL in deployed Functions.
     const bucketName = mediaBucket().name;
     return "http://" + emulatorHost + "/v0/b/" + encodeURIComponent(bucketName) +
-      "/o/" + encodeURIComponent(path) + "?mawddaEmulatorOnly=1&action=" + action;
+      "/o/" + encodeURIComponent(path) + "?x_moodEmulatorOnly=1&action=" + action;
   }
   const [url] = await mediaBucket().file(path).getSignedUrl({
     version: "v4", action, expires: Date.now() + ttlMs,

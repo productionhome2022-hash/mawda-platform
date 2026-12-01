@@ -6,7 +6,7 @@
 
 ## 1. منهج المصالحة والتنقيح
 
-قورنت الوثائق المصدرية التالية: `MAWADDA_PRODUCT_CONSTITUTION.md`، `MAWADDA_UNIFIED_CONSTITUTION_2026.md`، `MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md`، `MAWADDA_UNIFIED_PLATFORM_VISION_2026.md`، `MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`، `MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md`، `MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md`، `IMPLEMENTATION_TRACEABILITY.md`، فهرس الوثائق الرئيسي، سياسة الفرع الواحد، توجيه التوحيد، وتقارير التدقيق والمصالحة.
+قورنت الوثائق المصدرية التالية: `x_mood_PRODUCT_CONSTITUTION.md`، `x_mood_UNIFIED_CONSTITUTION_2026.md`، `x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md`، `x_mood_UNIFIED_PLATFORM_VISION_2026.md`، `x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md`، `x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md`، `x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md`، `IMPLEMENTATION_TRACEABILITY.md`، فهرس الوثائق الرئيسي، سياسة الفرع الواحد، توجيه التوحيد، وتقارير التدقيق والمصالحة.
 
 قواعد التنقيح:
 - جُمعت الأحكام المتكررة في موضع مرجعي واحد وأعيد ترتيبها موضوعياً وزمنياً.
@@ -61,17 +61,17 @@
 
 | المصدر | الدور الحالي | التعامل |
 |---|---|---|
-| `MAWADDA_PRODUCT_CONSTITUTION.md` | الدستور الأصلي وملاحقه | محفوظ تاريخياً لإثبات أصل الأحكام |
-| `MAWADDA_UNIFIED_CONSTITUTION_2026.md` | الدستور الموحد الحالي | الإصدار 2.0؛ ينتظر اعتماد المالك |
-| `MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md` | الرؤية الأصلية التفصيلية | محفوظة كمصدر تاريخي |
-| `MAWADDA_UNIFIED_PLATFORM_VISION_2026.md` | الرؤية الموحدة الحالية | الإصدار 2.0؛ تنتظر اعتماد المالك |
-| `MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md` | مرجع حالة القرار ومصدر الموافقة | لا يستبدل بهذا السجل |
-| `MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md` | سجل النماذج والحوكمة التعاقدية | مرجع العقود التفصيلي |
-| `MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md` | المرجع الهندسي | مرجع التنفيذ والاختبارات |
+| `x_mood_PRODUCT_CONSTITUTION.md` | الدستور الأصلي وملاحقه | محفوظ تاريخياً لإثبات أصل الأحكام |
+| `x_mood_UNIFIED_CONSTITUTION_2026.md` | الدستور الموحد الحالي | الإصدار 2.0؛ ينتظر اعتماد المالك |
+| `x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md` | الرؤية الأصلية التفصيلية | محفوظة كمصدر تاريخي |
+| `x_mood_UNIFIED_PLATFORM_VISION_2026.md` | الرؤية الموحدة الحالية | الإصدار 2.0؛ تنتظر اعتماد المالك |
+| `x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md` | مرجع حالة القرار ومصدر الموافقة | لا يستبدل بهذا السجل |
+| `x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md` | سجل النماذج والحوكمة التعاقدية | مرجع العقود التفصيلي |
+| `x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md` | المرجع الهندسي | مرجع التنفيذ والاختبارات |
 | `IMPLEMENTATION_TRACEABILITY.md` | ربط المتطلبات بالكود والاختبارات | مصدر حالة التنفيذ |
-| `MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md` | فهرس تاريخي سابق | محفوظ ويربط بالقسم المركزي |
+| `x_mood_DOCUMENTATION_MASTER_INDEX_2026.md` | فهرس تاريخي سابق | محفوظ ويربط بالقسم المركزي |
 | `LEGAL_GOVERNANCE_DOCUMENT_CONTROL_AUDIT_2026-11-19.md` | تدقيق قانوني/حوكمي | تدقيق أولي لا رأي قانوني نهائي |
-| `MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md` | سياسة الفرع الواحد | سياسة تشغيلية معتمدة |
+| `x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md` | سياسة الفرع الواحد | سياسة تشغيلية معتمدة |
 | `UNIFIED_BRANCH_AUDIT_AND_MERGE_EXECUTION_DIRECTIVE.md` | توجيه توحيد الأعمال | مرجع ترتيب التنفيذ |
 
 ## 5. المسائل المفتوحة وحدود الإثبات

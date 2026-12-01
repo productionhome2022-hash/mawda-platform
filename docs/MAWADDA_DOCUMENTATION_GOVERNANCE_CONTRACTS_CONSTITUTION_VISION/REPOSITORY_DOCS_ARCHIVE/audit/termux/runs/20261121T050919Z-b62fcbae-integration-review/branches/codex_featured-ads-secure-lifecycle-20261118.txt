@@ -11,7 +11,7 @@ MERGE BASE: c759083e04ffd98616691c2e736207095aaf2dbc
 M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 A	docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md
 A	docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md
-M	docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
+M	docs/x_mood_ADVERTISING_AND_REWARDS_SPEC.md
 A	docs/MEDIA_OWNER_EXEMPTION_AND_CAPACITY_UI_2026-11-18.md
 M	docs/RELEASE_READINESS_CHECKLIST.md
 A	docs/STICKER_SYSTEM_IMPLEMENTATION_RECORD.md
@@ -59,7 +59,7 @@ A	lib/screens/owner_featured_ads_screen.dart
 A	lib/screens/owner_sticker_packs_screen.dart
 M	lib/screens/super_admin_screen.dart
 M	lib/services/member_media_upload_service.dart
-A	lib/widgets/mawdda_sticker_widgets.dart
+A	lib/widgets/x_mood_sticker_widgets.dart
 M	scanner/processors.js
 M	scanner/security.js
 M	scanner/server.js
@@ -71,7 +71,7 @@ M	test/featured_ads_screen_test.dart
  .github/workflows/X-MOOD PLATFORM-domain-regression.yml     |  19 +-
  docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md     |  35 +
  ..._ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md | 130 +++
- docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md        |  12 +
+ docs/x_mood_ADVERTISING_AND_REWARDS_SPEC.md        |  12 +
  ...A_OWNER_EXEMPTION_AND_CAPACITY_UI_2026-11-18.md | 142 +++
  docs/RELEASE_READINESS_CHECKLIST.md                |  28 +-
  docs/STICKER_SYSTEM_IMPLEMENTATION_RECORD.md       |  56 ++
@@ -119,7 +119,7 @@ M	test/featured_ads_screen_test.dart
  lib/screens/owner_sticker_packs_screen.dart        | 216 +++++
  lib/screens/super_admin_screen.dart                |  20 +
  lib/services/member_media_upload_service.dart      | 168 +++-
- lib/widgets/mawdda_sticker_widgets.dart            | 249 ++++++
+ lib/widgets/x_mood_sticker_widgets.dart            | 249 ++++++
  scanner/processors.js                              |  35 +-
  scanner/security.js                                |  10 +-
  scanner/server.js                                  |  27 +-

@@ -293,7 +293,7 @@ b4ec13ec3e49e4dde6cdd0a66a5dcb2ed9f7e7ab feat(ads): connect member featured-ad d
 M	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
 A	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 M	firestore.indexes.json
 M	functions/src/default-store-catalog.ts
 M	functions/src/index.ts
@@ -309,7 +309,7 @@ M	functions/test/store-catalog.test.js
 M	lib/screens/chat_room_screen.dart
 M	lib/screens/direct_chat_screen.dart
 M	lib/screens/featured_ads_screen.dart
-M	lib/screens/mawdda_call_screen.dart
+M	lib/screens/x_mood_call_screen.dart
 M	lib/screens/media_workspace_screen.dart
 M	lib/screens/owner_advertising_intake_screen.dart
 M	lib/screens/owner_advertising_rewards_screen.dart
@@ -326,7 +326,7 @@ M	test/featured_ads_screen_test.dart
 10	10	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
 116	0	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 54	2	docs/IMPLEMENTATION_TRACEABILITY.md
-6	3	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+6	3	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 32	0	firestore.indexes.json
 2	1	functions/src/default-store-catalog.ts
 818	1	functions/src/index.ts
@@ -342,7 +342,7 @@ M	test/featured_ads_screen_test.dart
 81	15	lib/screens/chat_room_screen.dart
 84	15	lib/screens/direct_chat_screen.dart
 474	99	lib/screens/featured_ads_screen.dart
-139	32	lib/screens/mawdda_call_screen.dart
+139	32	lib/screens/x_mood_call_screen.dart
 10	10	lib/screens/media_workspace_screen.dart
 11	1	lib/screens/owner_advertising_intake_screen.dart
 19	19	lib/screens/owner_advertising_rewards_screen.dart

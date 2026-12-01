@@ -1,4 +1,4 @@
-name: mawda_app
+name: x_mood_app
 # CI refreshes pubspec.lock with the pinned Flutter SDK before strict validation.
 description: تطبيق X-MOOD PLATFORM للتعارف والصداقة والزواج
 publish_to: 'none'

@@ -12,8 +12,8 @@ The following branch files were inspected directly:
 - `functions/src/index.ts`
 - `functions/src/advertising-governance.ts`
 - `docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md`
-- `docs/MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md`
-- `docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md`
+- `docs/x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md`
+- `docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md`
 - `docs/OWNER_SOVEREIGN_AUTHORITY_AND_DELEGATION_CONSTITUTION.md`
 - `docs/IMPLEMENTATION_TRACEABILITY.md`
 - `.github/workflows/validate.yml`

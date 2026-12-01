@@ -1,7 +1,7 @@
 M	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
 A	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 M	firestore.indexes.json
 M	functions/src/default-store-catalog.ts
 M	functions/src/index.ts
@@ -17,7 +17,7 @@ M	functions/test/store-catalog.test.js
 M	lib/screens/chat_room_screen.dart
 M	lib/screens/direct_chat_screen.dart
 M	lib/screens/featured_ads_screen.dart
-M	lib/screens/mawdda_call_screen.dart
+M	lib/screens/x_mood_call_screen.dart
 M	lib/screens/media_workspace_screen.dart
 M	lib/screens/owner_advertising_intake_screen.dart
 M	lib/screens/owner_advertising_rewards_screen.dart

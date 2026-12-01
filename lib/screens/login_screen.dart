@@ -6,7 +6,7 @@ import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import '../services/auth_service.dart';
 import '../privacy_policy.dart';
-import '../widgets/mawdda_app_downloads.dart';
+import '../widgets/x_mood_app_downloads.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -59,7 +59,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 Expanded(
                   child: SingleChildScrollView(
                     child: SelectableText(
-                      'الإصدار $mawdaPrivacyPolicyVersion\\n\\n$mawdaPrivacyNoticeArabic',
+                      'الإصدار $x_moodPrivacyPolicyVersion\\n\\n$x_moodPrivacyNoticeArabic',
                     ),
                   ),
                 ),
@@ -235,11 +235,11 @@ class _LoginScreenState extends State<LoginScreen> {
           await FirebaseFunctions.instance
               .httpsCallable('recordPrivacyAcknowledgement')
               .call({
-            'policyVersion': mawdaPrivacyPolicyVersion,
-            'policyHash': mawdaPrivacyPolicyHash,
+            'policyVersion': x_moodPrivacyPolicyVersion,
+            'policyHash': x_moodPrivacyPolicyHash,
             'locale': ['ar', 'en', 'fr', 'es'].contains(locale) ? locale : 'ar',
             'actorType': 'member',
-            'appVersion': mawdaAppVersion,
+            'appVersion': x_moodAppVersion,
           });
         } catch (_) {
           // Keep the newly-created session alive. AuthGate will show the
@@ -391,7 +391,7 @@ class _LoginScreenState extends State<LoginScreen> {
               ),
               if (kIsWeb) ...[
                 const SizedBox(height: 20),
-                const MawddaAppDownloads(),
+                const x_moodAppDownloads(),
               ],
               const SizedBox(height: 8),
               const Text('إنشاء حساب الدخول لا يعني اكتمال الملف الشخصي؛ ستأتي خطوة استكمال بيانات العضوية لاحقاً.',

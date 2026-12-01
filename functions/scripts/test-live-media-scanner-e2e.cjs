@@ -7,9 +7,9 @@ const { randomUUID } = require("node:crypto");
 const { deflateSync } = require("node:zlib");
 
 const projectId = process.env.GOOGLE_CLOUD_PROJECT;
-const bucketName = process.env.MAWDA_MEDIA_TEST_BUCKET;
-if (process.env.MAWDA_MEDIA_LIVE_SCANNER_E2E !== "1" || !projectId || !bucketName) {
-  throw new Error("Set MAWDA_MEDIA_LIVE_SCANNER_E2E=1, GOOGLE_CLOUD_PROJECT and MAWDA_MEDIA_TEST_BUCKET.");
+const bucketName = process.env.x_mood_MEDIA_TEST_BUCKET;
+if (process.env.x_mood_MEDIA_LIVE_SCANNER_E2E !== "1" || !projectId || !bucketName) {
+  throw new Error("Set x_mood_MEDIA_LIVE_SCANNER_E2E=1, GOOGLE_CLOUD_PROJECT and x_mood_MEDIA_TEST_BUCKET.");
 }
 if (projectId === "mawda-app-2026" ||
     !isExplicitNonProductionTarget(projectId, ["test", "staging", "dev", "nonprod", "sandbox", "qa"]) ||
@@ -256,9 +256,9 @@ async function runCase(label, bytes, expectedStatus) {
 }
 
 async function verifyCallbackRejectsUnauthenticatedRequests() {
-  const callbackUrl = process.env.MAWDA_MEDIA_TEST_CALLBACK_URL;
+  const callbackUrl = process.env.x_mood_MEDIA_TEST_CALLBACK_URL;
   if (!callbackUrl) {
-    throw new Error("Set MAWDA_MEDIA_TEST_CALLBACK_URL to the exact non-production callback endpoint.");
+    throw new Error("Set x_mood_MEDIA_TEST_CALLBACK_URL to the exact non-production callback endpoint.");
   }
   const parsed = new URL(callbackUrl);
   if (parsed.protocol !== "https:" || !parsed.hostname.endsWith(".cloudfunctions.net") ||

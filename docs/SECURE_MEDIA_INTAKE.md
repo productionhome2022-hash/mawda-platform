@@ -35,8 +35,8 @@ Source code now includes an isolated Cloud Run scanner service under `scanner/`:
 ## Scanner deployment contract
 
 See `scanner/README.md`. Required managed configuration:
-- Firebase secrets: `MAWDA_MEDIA_SCANNER_API_TOKEN`, `MAWDA_MEDIA_SCANNER_HMAC_SECRET`.
-- Firebase parameters: `MAWDA_MEDIA_SCANNER_URL` (Cloud Run HTTPS URL ending in `/scan`), `MAWDA_MEDIA_SCANNER_CALLBACK_URL`, `MAWDA_MEDIA_SCANNER_PROVIDER`.
+- Firebase secrets: `x_mood_MEDIA_SCANNER_API_TOKEN`, `x_mood_MEDIA_SCANNER_HMAC_SECRET`.
+- Firebase parameters: `x_mood_MEDIA_SCANNER_URL` (Cloud Run HTTPS URL ending in `/scan`), `x_mood_MEDIA_SCANNER_CALLBACK_URL`, `x_mood_MEDIA_SCANNER_PROVIDER`.
 - Cloud Run secrets/env: matching API token and HMAC secret, callback URL, provider and exact `GCS_BUCKET`.
 - Cloud Run must reject unauthenticated invocations. Grant `roles/run.invoker` only to the Firebase Functions runtime service account. Grant the scanner runtime only the required object-create/object-get access to the `processed/` prefix; do not grant bucket administration.
 - Keep all secrets outside Git and never place signed URLs, tokens or file contents in logs.
@@ -47,9 +47,9 @@ Run only against a disposable non-production bucket with application-default cre
 
 ```sh
 cd functions
-MAWDA_MEDIA_SIGNED_URL_HTTP_TEST=1 \
+x_mood_MEDIA_SIGNED_URL_HTTP_TEST=1 \
 GOOGLE_CLOUD_PROJECT=X-MOOD PLATFORM-media-test \
-MAWDA_MEDIA_TEST_BUCKET=X-MOOD PLATFORM-media-test.appspot.com \
+x_mood_MEDIA_TEST_BUCKET=X-MOOD PLATFORM-media-test.appspot.com \
 npm run test:media-signed-urls-http
 ```
 

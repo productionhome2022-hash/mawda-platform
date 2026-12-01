@@ -72,7 +72,7 @@
 ## المسار E — مطابقة الفروع التاريخية
 
 ### الأدلة الحالية
-- سجل SHA غير المطابق `MAWDDA_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv` يحتوي 1,665 SHA فريداً موزعاً على 31 فرعاً تاريخياً.
+- سجل SHA غير المطابق `x_mood_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv` يحتوي 1,665 SHA فريداً موزعاً على 31 فرعاً تاريخياً.
 - لا يعني عدم تطابق SHA أو patch-id في نطاق زمني واحد أن الميزة مفقودة؛ يجب فحص المحتوى النهائي والتغييرات اللاحقة.
 - مقارنة ممثلة:
   - `codex/featured-ads-secure-lifecycle-20261118`: 199 commits ahead و1,372 behind بالنسبة إلى Full Platform، مع اختلافات في ملفات اختيار الإعلانات والتسعير والمكافآت. Full Platform يحتوي بوابة جغرافية مشتركة واختبارات/قيود إضافية؛ لا يُنقل التنفيذ القديم آلياً.
@@ -140,8 +140,8 @@ Commit إضافي: `47bf81b189e59be01fca815a19c9452d503aa46b`.
 - ما زالت الشجرتان متفرعتين، ولا يُنفذ دمج ضمن هذا العمل.
 - العناصر الظاهرة في مقارنة `main` هي ملف مراجعة SHA وملف CSV التاريخي.
 - تم جلب الملفين من الفرعين والتحقق من تطابق SHA للمحتوى:
-  - `MAWDDA_SECOND_STAGE_SHA_DEDUP_REVIEW_20261124.md`: blob `f32e351cae37d2d25ab98f7cbceca20720adc60f` في الفرعين.
-  - `MAWDDA_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv`: blob `ddbcac03162de6aa40d1602bfbcbaa1f77288a50` في الفرعين.
+  - `x_mood_SECOND_STAGE_SHA_DEDUP_REVIEW_20261124.md`: blob `f32e351cae37d2d25ab98f7cbceca20720adc60f` في الفرعين.
+  - `x_mood_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv`: blob `ddbcac03162de6aa40d1602bfbcbaa1f77288a50` في الفرعين.
 - لا يظهر في هذين التغييرين محتوى وثائقي فريد على `main` غير موجود في Full Platform؛ لا حاجة لدمج commits لمجرد اختلاف التاريخ/النسب.
 - لا يزال يلزم فحص أي تغييرات أخرى إذا تغيرت رؤوس الفروع، ولا يترتب على ذلك إذن دمج `main`.
 

@@ -108,11 +108,11 @@ index ba26aaa2..c96712df 100644
 +functions/.X-MOOD PLATFORM-test-credentials.local.json
 +.X-MOOD PLATFORM-test-credentials.local.json
 +functions/.emulator-data/
-diff --git a/docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md b/docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
+diff --git a/docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md b/docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
 new file mode 100644
 index 00000000..ebc8af38
 --- /dev/null
-+++ b/docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
++++ b/docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
 @@ -0,0 +1,59 @@
 +# X-MOOD PLATFORM — Test Account System
 +
@@ -174,11 +174,11 @@ index 00000000..ebc8af38
 +- Add scenario runners for guest time-window overrides, email verification, biometric challenge, wallet/store, chat/media, room rentals and owner MFA.
 +- Add CI jobs for the Functions test matrix and emulator rules/integration suites.
 \ No newline at end of file
-diff --git a/docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md b/docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+diff --git a/docs/testing/x_mood_TEST_CENTER_RUNBOOK.md b/docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 new file mode 100644
 index 00000000..9f22c84e
 --- /dev/null
-+++ b/docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
++++ b/docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 @@ -0,0 +1,84 @@
 +# X-MOOD PLATFORM Test Center — operator runbook
 +
@@ -218,7 +218,7 @@ index 00000000..9f22c84e
 +npm run test:seed-accounts
 +```
 +
-+This starts only Auth and Firestore emulators with a demo project ID. The script additionally requires explicit `MAWDDA_ALLOW_TEST_SEED=1`, emulator host variables, and the allowlisted project prefix. It writes newly generated credentials to `.X-MOOD PLATFORM-test-credentials.local.json` in the functions directory with owner-only file permissions. This file must never be committed or shared. Re-running rotates the emulator passwords.
++This starts only Auth and Firestore emulators with a demo project ID. The script additionally requires explicit `x_mood_ALLOW_TEST_SEED=1`, emulator host variables, and the allowlisted project prefix. It writes newly generated credentials to `.X-MOOD PLATFORM-test-credentials.local.json` in the functions directory with owner-only file permissions. This file must never be committed or shared. Re-running rotates the emulator passwords.
 +
 +The guest must be created using Firebase anonymous sign-in in the client test flow; the provisioner creates only its non-authenticated profile fixture.
 +
@@ -283,7 +283,7 @@ index 0abea53f..b4bd6319 100644
 +    "test": "npm run build && node --check scripts/bootstrap-owner.cjs && node --check scripts/test-signed-urls-http.cjs && node --check scripts/test-retention-storage.cjs && node --check scripts/seed-test-accounts.cjs && node --test test/*.test.js",
 +    "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:guest-privacy-integration && npm run test:wallet-store-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:biometric-integration && npm run test:email-renewal-integration && npm run test:premium-profile-integration && npm run test:safety-integration && npm run test:push-token-integration && npm run test:media-integration && npm run test:profile-media-integration && npm run test:media-legal-hold-integration && npm run test:message-legal-hold-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-audit-export-integration",
      "bootstrap:owner": "node scripts/bootstrap-owner.cjs",
-+    "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
++    "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
      "test:rules": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-rules \"node --test test/rules/*.test.js\"",
      "test:media-integration": "firebase emulators:exec --config ../firebase.json --only firestore,storage --project demo-X-MOOD PLATFORM-media \"node --test test/integration/media-callables.integration.test.js\"",
      "test:media-signed-urls-http": "npm run build && node scripts/test-signed-urls-http.cjs",
@@ -307,7 +307,7 @@ index 0abea53f..b4bd6319 100644
      "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-events \"node --test test/integration/room-events.integration.test.js\"",
 -    "test:emulator-backup-restore": "node scripts/test-emulator-backup-restore.cjs"
 +    "test:emulator-backup-restore": "node scripts/test-emulator-backup-restore.cjs",
-+    "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-interaction \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\""
++    "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-interaction \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\""
    },
    "dependencies": {
      "firebase-admin": "^13.0.0",
@@ -365,10 +365,10 @@ index 00000000..39d5184a
 +if (!projectId.startsWith(catalogue.environmentPolicy.allowedProjectIdPrefix)) {
 +  fail(`project id must start with ${catalogue.environmentPolicy.allowedProjectIdPrefix}; received ${projectId || "(empty)"}.`);
 +}
-+if (process.env.FUNCTIONS_EMULATOR !== "true" && process.env.MAWDDA_ALLOW_TEST_SEED !== "1") {
++if (process.env.FUNCTIONS_EMULATOR !== "true" && process.env.x_mood_ALLOW_TEST_SEED !== "1") {
 +  // firebase emulators:exec sets emulator hosts but not always FUNCTIONS_EMULATOR.
 +  // An explicit opt-in is required to avoid accidental invocation from a developer shell.
-+  fail("set MAWDDA_ALLOW_TEST_SEED=1 explicitly when running against the required emulators.");
++  fail("set x_mood_ALLOW_TEST_SEED=1 explicitly when running against the required emulators.");
 +}
 +
 +const app = getApps()[0] || initializeApp({ projectId });
@@ -385,7 +385,7 @@ index 00000000..39d5184a
 +  const email = `${persona.id}@${testEmailDomain}`;
 +  const password = randomPassword();
 +  const profileFixture = catalogue.profileFixtures?.[persona.id] || {};
-+  const username = `${persona.id.replace(/[^a-z0-9]/g, "_")}_mawdda_test`;
++  const username = `${persona.id.replace(/[^a-z0-9]/g, "_")}_x_mood_test`;
 +  let user;
 +  try {
 +    user = await auth.getUserByEmail(email);
@@ -465,7 +465,7 @@ index 00000000..39d5184a
 +      walletFixture: { coins: 100000, mode: "sandbox" },
 +      roomPermissions: [],
 +      notificationPreferences: { inApp: true, push: false, email: false },
-+      testLabels: ["MAWDDA_TEST_ONLY", persona.id],
++      testLabels: ["x_mood_TEST_ONLY", persona.id],
 +    },
 +    environment: { projectId, emulatorOnly: true },
 +    updatedAt: FieldValue.serverTimestamp(),
@@ -488,11 +488,11 @@ index 00000000..39d5184a
 +        guestWindow: persona.guestWindow,
 +        profile: {
 +          ...(catalogue.profileFixtures?.[persona.id] || {}),
-+          uniqueHandle: "guest_preview_mawdda_test",
++          uniqueHandle: "guest_preview_x_mood_test",
 +          avatarFixture: "fixture://avatars/guest-preview",
 +          coverFixture: "fixture://covers/guest-preview",
 +          accountState: "active-test-only",
-+          testLabels: ["MAWDDA_TEST_ONLY", persona.id],
++          testLabels: ["x_mood_TEST_ONLY", persona.id],
 +        },
 +        capabilities: persona.capabilities,
 +        deniedCapabilities: persona.deniedCapabilities,
@@ -1609,7 +1609,7 @@ index 00000000..21dfa987
 +      assert.ok(profile.interests.length >= 2);
 +    }
 +    if (persona.id === "owner-operator") assert.equal(profile.profileVisibility, "private");
-+    handles.push(`${persona.id.replace(/[^a-z0-9]/g, "_")}_mawdda_test`);
++    handles.push(`${persona.id.replace(/[^a-z0-9]/g, "_")}_x_mood_test`);
 +  }
 +  assert.equal(new Set(handles).size, handles.length);
 +});

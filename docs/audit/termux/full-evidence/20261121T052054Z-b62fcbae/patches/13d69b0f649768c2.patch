@@ -159,8 +159,8 @@ index 5b1ebc0a..456715e9 100644
          id: build_web
          if: ${{ always() && steps.install_flutter_dependencies.outcome == 'success' }}
          env:
-           MAWDA_FCM_VAPID_KEY: ${{ vars.MAWDA_NONPROD_FCM_VAPID_KEY }}
-         run: flutter build web --release --dart-define=MAWDA_FCM_VAPID_KEY="$MAWDA_FCM_VAPID_KEY"
+           x_mood_FCM_VAPID_KEY: ${{ vars.x_mood_NONPROD_FCM_VAPID_KEY }}
+         run: flutter build web --release --dart-define=x_mood_FCM_VAPID_KEY="$x_mood_FCM_VAPID_KEY"
        - name: Upload validated web build artifact
          if: ${{ always() && steps.build_web.outcome == 'success' }}
          uses: actions/upload-artifact@v7.0.2
@@ -448,10 +448,10 @@ index 00000000..3aec650f
 +## Current decision
 +
 +**P0 remains BLOCKING.** The code and CI have materially advanced, but group calls are not ready for paid activation or phase transition. Keep PR #31 draft and Issue #23 open. No production changes.
-diff --git a/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md b/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+diff --git a/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md b/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 index 79ce868d..d04ece35 100644
---- a/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-+++ b/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+--- a/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
++++ b/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 @@ -217,80 +217,115 @@ Current evidence boundary: repository source confirms the iOS FirebaseOptions id
  - **Status:** Owner-approved policy; catalog/backend/client/test reconciliation remains pending.
  
@@ -523,19 +523,19 @@ index 79ce868d..d04ece35 100644
  | ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع X-MOOD PLATFORM؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
  | LAUNCH-CLOUD-001 | عدم تفعيل Blaze أو خدمات/اشتراكات مدفوعة أو إجراء نشر/تغيير إنتاجي دون موافقة منفصلة وتقدير تكلفة وأهلية | قرار موثق؛ لم يتم تفعيل فوترة أو نشر إنتاجي ضمن هذا التغيير |
  
- **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
+ **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
  
  
  ## ANDROID-REL-004 — منع إصدار Android المرتبط ببيئة Firebase غير الإنتاجية (17 نوفمبر 2026)
  
- - إعداد Flutter الافتراضي `MAWDDA_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
- - يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `MAWDDA_FIREBASE_ENV=production` صراحة.
- - يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
+ - إعداد Flutter الافتراضي `x_mood_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
+ - يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `x_mood_FIREBASE_ENV=production` صراحة.
+ - يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `x_mood_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
  - أُضيف تحقق آلي لهويات Android وiOS الإنتاجية في `functions/scripts/validate-firebase-config.cjs` واختبارات لها. غياب ملف Google Services الإنتاجي أو عدم التطابق يمنع بناء الإصدار.
  - لم يُقدّم المالك بعد سر ملف Google Services الإنتاجي في هذه المراجعة، ولذلك لم يُشغّل workflow الموقّع ولم تُنتج حزم Release.
 +
 +
-+**سجل المطابقة التفصيلي:** [مطابقة القرارات والعقود ومصالحة التغييرات 19 نوفمبر 2026](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md). يحدد مصدر كل نموذج، حالة الاعتماد، التعارضات المفتوحة، وحدود التنفيذ والاختبار.
++**سجل المطابقة التفصيلي:** [مطابقة القرارات والعقود ومصالحة التغييرات 19 نوفمبر 2026](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md). يحدد مصدر كل نموذج، حالة الاعتماد، التعارضات المفتوحة، وحدود التنفيذ والاختبار.
 +
 +
 +## Reconciliation addendum — 19 November 2026
@@ -553,12 +553,12 @@ index 79ce868d..d04ece35 100644
 +- **RET-004:** retention selection authority and bilateral consent remain unresolved. No destructive production deletion is enabled by this addendum.
 +- **CI and acceptance:** tests on PR #28 or any other previous SHA do not validate this branch. Only a completed workflow on the final branch SHA can update implementation status.
 +
-+The detailed per-contract mapping and branch-by-branch decision is maintained in [the master decision/contract traceability register](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md).
++The detailed per-contract mapping and branch-by-branch decision is maintained in [the master decision/contract traceability register](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md).
 +
 +
 +## سجل المصالحة التنفيذية 19 نوفمبر 2026 — PR #30/#31/#33
 +
-+يرتبط هذا السجل بـ[سجل مطابقة القرارات والعقود ومصالحة التغييرات](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md). ويجب اعتماد حالاته عند أي اختلاف في الوثائق أو تقارير الفروع.
++يرتبط هذا السجل بـ[سجل مطابقة القرارات والعقود ومصالحة التغييرات](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md). ويجب اعتماد حالاته عند أي اختلاف في الوثائق أو تقارير الفروع.
 +
 +- **PR #30 — الدفع اليدوي والمحفظة والمتجر والغرف:** لا يُنقل كحزمة؛ نسخة الفرع تقيد العملة بـEUR وتختلف عن دعم العملة/الدقة متعدد العملات في الخط الأساسي. تؤخذ التحسينات المتوافقة فقط بعد مراجعة مصدرها. إبلاغ العضو بالدفع لا يمنح رصيداً، وتعليمات المالك وإصدارها وسجل الموافقة والـledger تبقى غير قابلة للتلاعب.
 +- **PR #31 — الاقتصاد والمكالمات والمتجر:** وحدات السياسة `call-usage-policy.ts` و`group-call-economy.ts` و`room-call-policy.ts` وبعض وحدات/اختبارات المتجر والإعلانات المميزة والمصالحة موجودة في فرع التطوير. وجود هذه الوحدات لا يعني إكمال دورة المكالمات أو قبولها. لا تنقل `giftStoreItem` إذا كان يعتمد البحث عن recipientUsername؛ القرار السابق يشترط بدء الإهداء من ملف المستلم المفتوح/المعرف الموثوق دون البحث عن الأسماء.
@@ -568,10 +568,10 @@ index 79ce868d..d04ece35 100644
 +- **الاختبارات:** لا تنقل نجاح workflow على SHA قديم إلى الرأس الحالي. لا يحدث وصف «منفذ ومختبر» إلا بعد نتيجة على SHA واحد محدد.
 +
 +لا تمنح هذه الإضافات موافقة على الدفع الآلي أو النشر أو الإنتاج أو main.
-diff --git a/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md b/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
+diff --git a/docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md b/docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
 index f32487e5..b5e3a917 100644
---- a/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
-+++ b/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
+--- a/docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
++++ b/docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
 @@ -1,35 +1,35 @@
  # X-MOOD PLATFORM 2026 — Canonical Administrative Terminology
  
@@ -609,19 +609,19 @@ index f32487e5..b5e3a917 100644
  ## Acceptance gate
  
  Before release, run a repository-wide search for legacy owner and supervisor labels, classify each match as display text, documentation, historical note or internal compatibility identifier, and verify every user-visible match. Add regression tests for role capacity, numbering, scope separation and display terminology. Do not claim global completion based only on a few screen labels.
-diff --git a/docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md b/docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
+diff --git a/docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md b/docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
 index 5ff9c427..40e0d121 100644
---- a/docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
-+++ b/docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
+--- a/docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
++++ b/docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
 @@ -1,93 +1,108 @@
  # سجل العقود والحوكمة الموحد — X-MOOD PLATFORM 2026
  
-+**ملف المصالحة المرجعي:** [حصر المرجعيات ومصالحة الفروع 19 نوفمبر 2026](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) — يوضح مصادر الوثائق والعقود، وما نُقل من فرع الحوكمة، وما بقي في فروع مستقلة، ولا يغيّر حالة اعتماد أو تنفيذ أي بند.
++**ملف المصالحة المرجعي:** [حصر المرجعيات ومصالحة الفروع 19 نوفمبر 2026](x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md) — يوضح مصادر الوثائق والعقود، وما نُقل من فرع الحوكمة، وما بقي في فروع مستقلة، ولا يغيّر حالة اعتماد أو تنفيذ أي بند.
 +
 +
  **التاريخ:** 19 نوفمبر 2026  
  **الحالة:** سجل تجميعي للمراجعة؛ لا يُنشئ عقداً موقعاً ولا تفويضاً جديداً ولا يعتمد الصياغة القانونية نهائياً.  
- **المرجع الأعلى:** [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md).
+ **المرجع الأعلى:** [دستور X-MOOD PLATFORM الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md).
  
  ## 1. القاعدة الحاكمة
  
@@ -703,32 +703,32 @@ index 5ff9c427..40e0d121 100644
  
  ## 8. مصادر GitHub الأصلية المحفوظة
  
- - `docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md`
+ - `docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md`
  - `docs/ADVERTISING_MODERATOR_COMMISSION_AGREEMENT.md`
- - `docs/MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md`
+ - `docs/x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md`
  - `docs/OWNER_CONTROL_MASTER_AGREEMENT.md`
- - `docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md`
+ - `docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md`
  - `docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md`
- - `docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`
+ - `docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md`
  
  هذه الملفات تبقى محفوظة كمصادر منفصلة ولا تُحذف أو تُستبدل بهذا السجل.
 +
 +
-+**سجل المطابقة التفصيلي:** [مطابقة القرارات والعقود ومصالحة التغييرات 19 نوفمبر 2026](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md). يحدد مصدر كل نموذج، حالة الاعتماد، التعارضات المفتوحة، وحدود التنفيذ والاختبار.
++**سجل المطابقة التفصيلي:** [مطابقة القرارات والعقود ومصالحة التغييرات 19 نوفمبر 2026](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md). يحدد مصدر كل نموذج، حالة الاعتماد، التعارضات المفتوحة، وحدود التنفيذ والاختبار.
 +
 +
 +## تحديث المطابقة — 19 نوفمبر 2026
 +
-+- يعتمد [سجل مطابقة القرارات والعقود ومصالحة التغييرات](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) مرجعاً تفصيلياً لحالة كل نموذج وتعارضاته.
++- يعتمد [سجل مطابقة القرارات والعقود ومصالحة التغييرات](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) مرجعاً تفصيلياً لحالة كل نموذج وتعارضاته.
 +- C-04 عنوانه التشغيلي الموحد هو تكليف Admin Media 1–5؛ لا يعامل كفئة مشرف عام إضافية منفصلة عن المقاعد الخمسة.
 +- C-05 وC-11 من عائلة اتفاقية العمولة نفسها؛ الملف المستقل نسخة مصدرية تفصيلية وليس نوعاً تعاقدياً ثانياً.
 +- OCA-001 إطار سيادة/حوكمة مدرج للمراجعة القانونية، ولا ينشئ عقود عمل أو تفويضاً للغير.
 +- لا يوجد إثبات في هذه المراجعة على اكتمال مراجعة محامٍ محلي أو وجود جميع العقود الفردية الموقعة أو اكتمال مركز العقود برمجياً.
-diff --git a/docs/MAWADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md b/docs/MAWADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
+diff --git a/docs/x_mood_DECISION_CONTRACT_CROSSWALK_2026-11-19.md b/docs/x_mood_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
 new file mode 100644
 index 00000000..cf872bee
 --- /dev/null
-+++ b/docs/MAWADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
++++ b/docs/x_mood_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
 @@ -0,0 +1,187 @@
 +# مصفوفة مطابقة القرارات والعقود والحوكمة — 19 نوفمبر 2026
 +
@@ -906,7 +906,7 @@ index 00000000..cf872bee
 +تم العثور في مكتبة الملفات على الوثيقة الأصلية:
 +- `دستور_منصة_X-MOOD PLATFORM_النسخة_الموحدة_2026-11-12.docx`
 +- الإصدار 1، تاريخ الإنشاء 12 نوفمبر 2026، الحجم 52,604 بايت.
-+- هي نسخة تاريخية للمتطلبات حتى 12 نوفمبر، وليست النسخة المرجعية الأحدث. جرى مطابقتها مفاهيمياً مع `MAWADDA_PRODUCT_CONSTITUTION.md` وما أضيف لاحقاً في سجل القرارات والرؤية الموحدة.
++- هي نسخة تاريخية للمتطلبات حتى 12 نوفمبر، وليست النسخة المرجعية الأحدث. جرى مطابقتها مفاهيمياً مع `x_mood_PRODUCT_CONSTITUTION.md` وما أضيف لاحقاً في سجل القرارات والرؤية الموحدة.
 +
 +التوفيق مع التعديلات اللاحقة:
 +- مسمى «السوبر أدمن» في الوثيقة التاريخية يستبدل في العرض الحالي بـSuper Owner؛ لا تتغير معرفات التوافق الداخلية تلقائياً.
@@ -917,10 +917,10 @@ index 00000000..cf872bee
 +**فحص المكتبة:** لم تظهر عقود فردية موقعة أو اتفاقيات تجارية منفصلة في قائمة الملفات المتاحة. ظهرت الوثيقة الدستورية التاريخية، وصور/شعارات X-MOOD PLATFORM، وملفات بناء Android Debug وiOS unsigned. لذلك تظل نماذج العقود الموجودة في GitHub قوالب عمل، ولا يثبت وجود عقد نافذ أو موقع. كما أن شعارات X-MOOD PLATFORM ليست دليلاً على توفر شعار Production Home Company؛ لا تخلط بين هويتي الشركة والمنصة.
 +
 +لا تعد هذه المراجعة رأياً قانونياً أو تصديقاً على التوقيعات؛ يلزم توفير النسخ الأصلية الموقعة إن وجدت ومراجعتها وفق القانون المختص.
-diff --git a/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md b/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+diff --git a/docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md b/docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
 index 00619459..fa1001db 100644
---- a/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-+++ b/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+--- a/docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
++++ b/docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
 @@ -1,67 +1,92 @@
  # فهرس الوثائق ومصالحة المصادر — X-MOOD PLATFORM 2026
  
@@ -929,28 +929,28 @@ index 00619459..fa1001db 100644
  **الفرع الذي أُنشئت عليه هذه النسخة:** `codex/X-MOOD PLATFORM-full-platform-implementation`
  
  ## الملفات المركزية الجديدة
- - [سجل العقود والحوكمة الموحد](MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
- - [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md)
- - [الرؤية الشاملة الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md)
- - [سجل القرارات والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
+ - [سجل العقود والحوكمة الموحد](x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
+ - [دستور X-MOOD PLATFORM الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md)
+ - [الرؤية الشاملة الموحدة](x_mood_UNIFIED_PLATFORM_VISION_2026.md)
+ - [سجل القرارات والتتبع](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
  
  ## ترتيب المصادر المحفوظة
  
  | المجال | المرجع الأصلي | طريقة التعامل |
  |---|---|---|
- | الدستور | MAWADDA_PRODUCT_CONSTITUTION.md | مصدر محفوظ؛ النسخة الموحدة تجمعه ولا تحذفه |
- | الرؤية | MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md | مصدر محفوظ |
- | الميثاق الهندسي | MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md | مرجع تنفيذ تفصيلي |
- | القرارات | MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md | المرجع الرسمي لحالة القرار |
+ | الدستور | x_mood_PRODUCT_CONSTITUTION.md | مصدر محفوظ؛ النسخة الموحدة تجمعه ولا تحذفه |
+ | الرؤية | x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md | مصدر محفوظ |
+ | الميثاق الهندسي | x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md | مرجع تنفيذ تفصيلي |
+ | القرارات | x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md | المرجع الرسمي لحالة القرار |
  | الحوكمة | OWNER_CONTROL_MASTER_AGREEMENT.md | اتفاقية سيادة مرجعية؛ لا تستبدل توقيعاً قانونياً |
- | الإعلانات والإنتاج | MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md | مرجع المجال |
- | العقود | MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md | نماذج منفصلة، لا تدمج في عقد واحد |
+ | الإعلانات والإنتاج | x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md | مرجع المجال |
+ | العقود | x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md | نماذج منفصلة، لا تدمج في عقد واحد |
  | اتفاقية العمولة | ADVERTISING_MODERATOR_COMMISSION_AGREEMENT.md | نموذج مستقل |
- | المسميات | MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md | قاموس المصطلحات |
+ | المسميات | x_mood_CANONICAL_ADMIN_TERMINOLOGY.md | قاموس المصطلحات |
  | البيومتري | LOCAL_BIOMETRIC_INTEGRATION.md | مواصفة محلية؛ امتيازات الخادم معطلة حتى الإثبات |
  | الاقتصاد | ECONOMIC_PHASE_CONTROLLED_INTEGRATION_AUDIT_2026-11-19.md | تقرير فجوات لا شهادة اكتمال |
- | الهوية | MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md | مرجع الهوية والخلفيات |
- | الإعلانات والمكافآت | MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md | سياسة المنتج ومراحل التنفيذ |
+ | الهوية | x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md | مرجع الهوية والخلفيات |
+ | الإعلانات والمكافآت | x_mood_ADVERTISING_AND_REWARDS_SPEC.md | سياسة المنتج ومراحل التنفيذ |
  | مساحة العمل | ADVERTISING_MEDIA_WORKSPACE_SPEC.md | تدفقات وصلاحيات ومسارات |
  | الاقتصاد الإعلامي | MEDIA_ECONOMY_OPERATING_MODEL.md | مرجع التشغيل الاقتصادي |
  | الأسعار والغرف | ROOMS_AND_ECONOMY_PRICING.md | لا تُستبدل الأسعار دون قرار المالك |
@@ -995,51 +995,51 @@ index 00619459..fa1001db 100644
 +
 +## ملف المصالحة الموحد — 19 نوفمبر 2026
 +
-+- [ملف توحيد المرجعيات ومصالحة الفروع](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) — حصر العقود والحوكمة والإضافات 16–19 نوفمبر، وتحديد حالة الفروع وطلبات الدمج وفجوات الدمج الانتقائي.
++- [ملف توحيد المرجعيات ومصالحة الفروع](x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md) — حصر العقود والحوكمة والإضافات 16–19 نوفمبر، وتحديد حالة الفروع وطلبات الدمج وفجوات الدمج الانتقائي.
 +- [المواصفة الهيكلية للحوكمة والتوثيق البيومتري](STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md) — من فرع الحوكمة PR #33، منقول كمرجع وثائقي فقط؛ لا يعني دمج الكود أو قبول الاختبارات.
-+- [قاموس المسميات الإدارية المعتمد](MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md) — من فرع الحوكمة PR #33، مرجع تسميات لا يمنح صلاحيات ولا يثبت اكتمال إسقاطها في كل الواجهات.
++- [قاموس المسميات الإدارية المعتمد](x_mood_CANONICAL_ADMIN_TERMINOLOGY.md) — من فرع الحوكمة PR #33، مرجع تسميات لا يمنح صلاحيات ولا يثبت اكتمال إسقاطها في كل الواجهات.
 +
 +فرع التجميع الحالي: `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`. أُنشئ من رأس فرع التطوير الرسمي `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`. لا دمج برمجي شامل لفروع PR #30 أو #31 أو #33؛ تفاصيل التباعد والاختيار الآمن موثقة في ملف المصالحة.
 +
 +## سجل المطابقة الشامل — 19 نوفمبر 2026
 +
-+- [سجل مطابقة القرارات والعقود ومصالحة التغييرات](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) — يربط كل نموذج بعائلته القرارّية، ويكشف التكرار والتعارضات وبوابات نقل الكود والاختبارات.
++- [سجل مطابقة القرارات والعقود ومصالحة التغييرات](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) — يربط كل نموذج بعائلته القرارّية، ويكشف التكرار والتعارضات وبوابات نقل الكود والاختبارات.
 +
 +
 +## سجل المصالحة والحوكمة التفصيلي — 19 نوفمبر 2026
 +
-+- [سجل مطابقة القرارات والعقود ومصالحة التغييرات](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) — المرجع التفصيلي الحاكم لمطابقة العقود والقرارات والفروع وما نُقل وما بقي مفتوحاً.
-+- [الدستور الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md) — السياسات الملزمة وحدود السلطة.
-+- [الرؤية الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md) — نطاق المنتج وتجربة المنصة.
-+- [سجل العقود والحوكمة](MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md) — فهرسة أنواع الاتفاقيات وحالتها.
-+- [ملف توحيد المرجعيات ومصالحة الفروع](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) — أرقام التباعد والأدلة المرجعية.
++- [سجل مطابقة القرارات والعقود ومصالحة التغييرات](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) — المرجع التفصيلي الحاكم لمطابقة العقود والقرارات والفروع وما نُقل وما بقي مفتوحاً.
++- [الدستور الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md) — السياسات الملزمة وحدود السلطة.
++- [الرؤية الموحدة](x_mood_UNIFIED_PLATFORM_VISION_2026.md) — نطاق المنتج وتجربة المنصة.
++- [سجل العقود والحوكمة](x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md) — فهرسة أنواع الاتفاقيات وحالتها.
++- [ملف توحيد المرجعيات ومصالحة الفروع](x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md) — أرقام التباعد والأدلة المرجعية.
 +
 +
-+**ملاحظة:** القياسات أعلاه تخص مقارنة الفروع المتخصصة مع الفرع الرسمي، ولا تعني أن جميع commits فريدة لازمة للنقل. راجع [ملف المصالحة](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) و[سجل المطابقة التفصيلي](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) قبل أي عملية نقل.
-diff --git a/docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md b/docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
++**ملاحظة:** القياسات أعلاه تخص مقارنة الفروع المتخصصة مع الفرع الرسمي، ولا تعني أن جميع commits فريدة لازمة للنقل. راجع [ملف المصالحة](x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md) و[سجل المطابقة التفصيلي](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) قبل أي عملية نقل.
+diff --git a/docs/x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md b/docs/x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
 new file mode 100644
 index 00000000..0b7aef02
 --- /dev/null
-+++ b/docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
++++ b/docs/x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
 @@ -0,0 +1,10 @@
 +# سجل المطابقة الرئيسي — إحالة موحدة
 +
 +هذا الملف محفوظ للتوافق مع الروابط التاريخية. المرجع التفصيلي الوحيد لمطابقة العقود والقرارات والحوكمة ونقل الفروع هو:
 +
-+[مصفوفة مطابقة القرارات والعقود والحوكمة — 19 نوفمبر 2026](MAWADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md)
++[مصفوفة مطابقة القرارات والعقود والحوكمة — 19 نوفمبر 2026](x_mood_DECISION_CONTRACT_CROSSWALK_2026-11-19.md)
 +
 +تُسجل كل إضافة أو نتيجة أو SHA في المصفوفة أعلاه فقط، منعاً لتكرار السجلات وتعارضها.
 +
 +**فرع التجميع:** `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`  
 +**الحالة:** إحالة تحريرية؛ لا تنشئ اعتماداً أو قبولاً أو تفويضاً.
-diff --git a/docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md b/docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
+diff --git a/docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md b/docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md
 index 4e7265b2..504a3e78 100644
---- a/docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
-+++ b/docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
+--- a/docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md
++++ b/docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md
 @@ -1,487 +1,492 @@
  # الميثاق الموحد للتطوير والبرمجة — X-MOOD PLATFORM 2026
  
- > **مرجع توحيد الوثائق — 19 نوفمبر 2026:** [الدستور الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md) و[الرؤية الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md) و[فهرس المصادر](MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md). يبقى هذا الميثاق المرجع الهندسي التفصيلي، ولا تحل وثائق التوحيد محل سجلات الاختبارات أو العقود الأصلية.
+ > **مرجع توحيد الوثائق — 19 نوفمبر 2026:** [الدستور الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md) و[الرؤية الموحدة](x_mood_UNIFIED_PLATFORM_VISION_2026.md) و[فهرس المصادر](x_mood_DOCUMENTATION_MASTER_INDEX_2026.md). يبقى هذا الميثاق المرجع الهندسي التفصيلي، ولا تحل وثائق التوحيد محل سجلات الاختبارات أو العقود الأصلية.
  
  
  **الحالة:** ميثاق عمل هندسي موحد مشتق من الرؤية الشاملة ودستور المنتج والقرارات المعتمدة، مع دمج التعديلات التي اعتمدها المالك حتى 15 نوفمبر 2026.  
@@ -1056,10 +1056,10 @@ index 4e7265b2..504a3e78 100644
  
  يجب قراءة الوثائق التالية كوحدة واحدة:
  
- 1. [دستور X-MOOD PLATFORM](MAWADDA_PRODUCT_CONSTITUTION.md) — أعلى مرجع للسياسات والضوابط الملزمة.
- 2. [الرؤية الشاملة للمنتج](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md) — النطاق الكامل وتجربة المستخدم والأنظمة.
- 3. [سجل القرارات المعتمدة والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) — معرفات القرارات وحالتها وبوابات قبولها.
- 4. [مواصفات العلامة وتجربة المنتج](MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md) — الهوية المرئية وتجربة الاستخدام.
+ 1. [دستور X-MOOD PLATFORM](x_mood_PRODUCT_CONSTITUTION.md) — أعلى مرجع للسياسات والضوابط الملزمة.
+ 2. [الرؤية الشاملة للمنتج](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md) — النطاق الكامل وتجربة المستخدم والأنظمة.
+ 3. [سجل القرارات المعتمدة والتتبع](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) — معرفات القرارات وحالتها وبوابات قبولها.
+ 4. [مواصفات العلامة وتجربة المنتج](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md) — الهوية المرئية وتجربة الاستخدام.
  5. [خطة التنفيذ ذات المراحل السبع](SEVEN_PHASE_EXECUTION_PLAN.md) — ترتيب البناء والتسليم.
  6. [التتبع الهندسي التفصيلي](IMPLEMENTATION_TRACEABILITY.md) — ربط المتطلبات بالملفات والخدمات والاختبارات والأدلة.
  7. [قائمة جاهزية الإصدار](RELEASE_READINESS_CHECKLIST.md) — بوابات القبول قبل الإصدار.
@@ -1529,17 +1529,17 @@ index 4e7265b2..504a3e78 100644
  
  ## 2.1 الإعلان وصناعة المحتوى — ملحق تنفيذي 16 نوفمبر 2026
  
- تُقرأ الوثيقتان [النظام التنفيذي والسياسة الإعلانية وصُنّاع X-MOOD PLATFORM](MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md) و[نماذج العقود والاتفاقيات](MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md) بوصفهما ملاحق إلزامية لهذا الميثاق. تفصلان أدوار إدارة المنصة العامة عن الأدوار المتخصصة للإعلانات والإنتاج والقانون، وتحددان الاستهداف الجغرافي وغرف الإنتاج ومركز العقود وحق الإنهاء التعاقدي وضوابط النشر والمكافآت. وجود المواصفات لا يعني اكتمال التنفيذ.
+ تُقرأ الوثيقتان [النظام التنفيذي والسياسة الإعلانية وصُنّاع X-MOOD PLATFORM](x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md) و[نماذج العقود والاتفاقيات](x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md) بوصفهما ملاحق إلزامية لهذا الميثاق. تفصلان أدوار إدارة المنصة العامة عن الأدوار المتخصصة للإعلانات والإنتاج والقانون، وتحددان الاستهداف الجغرافي وغرف الإنتاج ومركز العقود وحق الإنهاء التعاقدي وضوابط النشر والمكافآت. وجود المواصفات لا يعني اكتمال التنفيذ.
 +
 +
 +## مرجع المصالحة الموحد — 19 نوفمبر 2026
 +
-+قبل أي تعديل على العقود أو الأدوار أو الاقتصاد أو البيومتري، راجع [سجل مطابقة القرارات والعقود ومصالحة التغييرات](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md)، ثم سجل القرار والدستور والرؤية. هذا السجل يحدد أي تغييرات الفروع المتخصصة متطابقة بالفعل، وأيها لا يجوز نقله بسبب التعارض أو تقادم المصدر. لا تنقل ملفات مركزية متداخلة لمجرد اختلاف SHA.
-diff --git a/docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md b/docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md
++قبل أي تعديل على العقود أو الأدوار أو الاقتصاد أو البيومتري، راجع [سجل مطابقة القرارات والعقود ومصالحة التغييرات](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md)، ثم سجل القرار والدستور والرؤية. هذا السجل يحدد أي تغييرات الفروع المتخصصة متطابقة بالفعل، وأيها لا يجوز نقله بسبب التعارض أو تقادم المصدر. لا تنقل ملفات مركزية متداخلة لمجرد اختلاف SHA.
+diff --git a/docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md b/docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md
 new file mode 100644
 index 00000000..69906664
 --- /dev/null
-+++ b/docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md
++++ b/docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md
 @@ -0,0 +1,179 @@
 +# ملف توحيد المرجعيات ومصالحة الفروع — X-MOOD PLATFORM 2026
 +
@@ -1568,26 +1568,26 @@ index 00000000..69906664
 +## 3. الأصول المركزية المحفوظة
 +
 +### الدستور والرؤية والحوكمة
-+- `MAWADDA_UNIFIED_CONSTITUTION_2026.md` — الدستور التجميعي الأعلى للمراجعة.
-+- `MAWADDA_UNIFIED_PLATFORM_VISION_2026.md` — الرؤية الموحدة وتجربة المنصة.
-+- `MAWADDA_PRODUCT_CONSTITUTION.md` — الدستور الأصلي التفصيلي المحفوظ.
-+- `MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md` — الرؤية الأصلية التفصيلية المحفوظة.
-+- `MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md` — ميثاق التطوير والتنفيذ.
-+- `MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md` — سجل القرارات وحالة التنفيذ.
++- `x_mood_UNIFIED_CONSTITUTION_2026.md` — الدستور التجميعي الأعلى للمراجعة.
++- `x_mood_UNIFIED_PLATFORM_VISION_2026.md` — الرؤية الموحدة وتجربة المنصة.
++- `x_mood_PRODUCT_CONSTITUTION.md` — الدستور الأصلي التفصيلي المحفوظ.
++- `x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md` — الرؤية الأصلية التفصيلية المحفوظة.
++- `x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md` — ميثاق التطوير والتنفيذ.
++- `x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md` — سجل القرارات وحالة التنفيذ.
 +- `IMPLEMENTATION_TRACEABILITY.md` و`SEVEN_PHASE_EXECUTION_PLAN.md` — التتبع الهندسي وخطة المراحل.
-+- `MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md` — الفهرس المركزي.
++- `x_mood_DOCUMENTATION_MASTER_INDEX_2026.md` — الفهرس المركزي.
 +
 +### العقود والاتفاقيات
 +- `OWNER_CONTROL_MASTER_AGREEMENT.md` — اتفاقية سيادة المالك والتحكم بالأصول الرقمية OCA-001.
-+- `MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md` — قوالب العقود الإعلانية والتعاون.
++- `x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md` — قوالب العقود الإعلانية والتعاون.
 +- `ADVERTISING_MODERATOR_COMMISSION_AGREEMENT.md` — اتفاقية عمولة مشرف/مندوب الإعلانات.
-+- `MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md` — سياسة الإعلانات والإنتاج ومركز العقود.
-+- `MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md` — سجل أنواع العقود والتفويضات.
++- `x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md` — سياسة الإعلانات والإنتاج ومركز العقود.
++- `x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md` — سجل أنواع العقود والتفويضات.
 +- العقود الفردية يجب أن تبقى مستقلة بحسب العلاقة والعمل والعمولة والنطاق. وجود قالب في GitHub لا يثبت تعبئته أو توقيعه أو نفاذه.
 +
 +### مواصفات المجالات والتشغيل
 +- `ADVERTISING_MEDIA_WORKSPACE_SPEC.md` — الإعلانات وMedia Workspace.
-+- `MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md` — الإعلانات ومكافآت المشاهدة.
++- `x_mood_ADVERTISING_AND_REWARDS_SPEC.md` — الإعلانات ومكافآت المشاهدة.
 +- `MEDIA_ECONOMY_OPERATING_MODEL.md` — اقتصاد الميديا والإنتاج.
 +- `OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md` — بث المالك وطلبات شراء الكوينز اليدوية.
 +- `ROOMS_AND_ECONOMY_PRICING.md` — الغرف والتسعير، مع بقاء كل الأسعار تحت تحكم المالك.
@@ -1662,7 +1662,7 @@ index 00000000..69906664
 +
 +## 5.2 سجل مطابقة القرارات والعقود
 +
-+[سجل مطابقة القرارات والعقود ومصالحة التغييرات](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) هو المرجع التفصيلي لتصنيف العقود، وقرارات 16–19 نوفمبر، والتكرارات والتعارضات، وقرارات عدم النقل.
++[سجل مطابقة القرارات والعقود ومصالحة التغييرات](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) هو المرجع التفصيلي لتصنيف العقود، وقرارات 16–19 نوفمبر، والتكرارات والتعارضات، وقرارات عدم النقل.
 +
 +## 6. العقود: حالة المستندات وحدودها
 +
@@ -1705,7 +1705,7 @@ index 00000000..69906664
 +- PR #33: 89 commits فريدة في فرعه مقابل 89 في فرع التطوير الأساسي.
 +- فرع التجميع مبني من SHA الأساس `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`، وهو متقدم على ذلك الأساس بسلسلة commits وثائقية فقط حتى رأس هذه اللقطة. لا يمثل ذلك دمجاً للفروع المتخصصة.
 +
-+المقارنة الملفية التي أجريت على عينات من وحدات الاقتصاد والبيومتري أكدت أن عدداً من الوحدات والاختبارات موجود ومتطابق حرفياً بين المصدر وفرع التجميع، بينما تختلف ملفات مركزية متداخلة مثل `functions/src/index.ts` وبعض ملفات الاختبارات والواجهات. لا تستبدل الملفات المختلفة بنسخة أقدم من فرع PR. المرجع التفصيلي وقرارات عدم النقل موجود في `MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md`.
++المقارنة الملفية التي أجريت على عينات من وحدات الاقتصاد والبيومتري أكدت أن عدداً من الوحدات والاختبارات موجود ومتطابق حرفياً بين المصدر وفرع التجميع، بينما تختلف ملفات مركزية متداخلة مثل `functions/src/index.ts` وبعض ملفات الاختبارات والواجهات. لا تستبدل الملفات المختلفة بنسخة أقدم من فرع PR. المرجع التفصيلي وقرارات عدم النقل موجود في `x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md`.
 +
 +
 +## 5.4 حالة فرع التجميع بعد المصالحة — 19 نوفمبر 2026
@@ -1713,21 +1713,21 @@ index 00000000..69906664
 +- عند رأس `cf77f5a4b721af4b63176b3dd97ada619f4e1e9a` كان فرع التجميع متقدماً بـ127 commit على فرع التطوير الأساسي الحالي ومتأخراً عنه بصفر؛ أي أن تاريخ فرع التطوير الأساسي موجود في فرع التجميع، مع تغييرات إضافية.
 +- تلا ذلك commit وثائقي واحد لتنظيف سجل الإحالة، دون تغيير كود التطبيق.
 +- هذا الرقم يتغير إذا واصل فرع التطوير الأساسي أو فرع التجميع التقدم؛ المرجع هو مقارنة GitHub على الرأس الذي سيُعتمد، لا رقم ثابت في وثيقة.
-+- ملفات المكتبة التاريخية ومطابقتها موثقة في `MAWADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md`. لم تُعثر في المكتبة على عقود فردية موقعة؛ القوالب في GitHub لا تثبت التوقيع أو النفاذ.
++- ملفات المكتبة التاريخية ومطابقتها موثقة في `x_mood_DECISION_CONTRACT_CROSSWALK_2026-11-19.md`. لم تُعثر في المكتبة على عقود فردية موقعة؛ القوالب في GitHub لا تثبت التوقيع أو النفاذ.
 +
 +## 5.5 حالة التحقق على SHA
 +
 +- محاولات CI السابقة على SHAs متتابعة أُلغيت قبل إكمال جميع الوظائف بسبب تقدم الرأس/إلغاء التشغيل؛ لا يوجد نجاح كامل موثق على الرأس النهائي حتى هذه اللقطة.
 +- ظهرت إخفاقات محددة في اختبارات البيومتري والروابط الاجتماعية وكتالوج المتجر؛ عولجت مصادرها واختباراتها، ثم أضيفت اختبارات UID-bound store gifting وتحديثات إصدارات الكتالوج إلى workflow.
-+- يجب إعادة تشغيل Validate X-MOOD PLATFORM وMawdda domain regression على SHA ثابت بعد توقف التغييرات، ثم توثيق كل job ونتيجته. لا يُعلن نجاح التحليل أو الاختبارات أو البناء قبل ظهور النتيجة الخضراء على نفس SHA.
-diff --git a/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md b/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
++- يجب إعادة تشغيل Validate X-MOOD PLATFORM وx_mood domain regression على SHA ثابت بعد توقف التغييرات، ثم توثيق كل job ونتيجته. لا يُعلن نجاح التحليل أو الاختبارات أو البناء قبل ظهور النتيجة الخضراء على نفس SHA.
+diff --git a/docs/x_mood_UNIFIED_CONSTITUTION_2026.md b/docs/x_mood_UNIFIED_CONSTITUTION_2026.md
 index 879604b0..bdf4105c 100644
---- a/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-+++ b/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
+--- a/docs/x_mood_UNIFIED_CONSTITUTION_2026.md
++++ b/docs/x_mood_UNIFIED_CONSTITUTION_2026.md
 @@ -1,217 +1,222 @@
  # دستور X-MOOD PLATFORM الموحد — X-MOOD PLATFORM Unified Constitution 2026
  
-+**ملف المصالحة المرجعي:** [حصر المرجعيات ومصالحة الفروع 19 نوفمبر 2026](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) — يوضح مصادر الوثائق والعقود، وما نُقل من فرع الحوكمة، وما بقي في فروع مستقلة، ولا يغيّر حالة اعتماد أو تنفيذ أي بند.
++**ملف المصالحة المرجعي:** [حصر المرجعيات ومصالحة الفروع 19 نوفمبر 2026](x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md) — يوضح مصادر الوثائق والعقود، وما نُقل من فرع الحوكمة، وما بقي في فروع مستقلة، ولا يغيّر حالة اعتماد أو تنفيذ أي بند.
 +
 +
  **الإصدار:** 1.0 — تجميع مرجعي بتاريخ 19 نوفمبر 2026  
@@ -1806,7 +1806,7 @@ index 879604b0..bdf4105c 100644
  - المكالمات المفتوحة بعد استنفاد الحصة لها نموذج تكلفة/توزيع محدد في سجل القرارات لكنه **غير منفذ**؛ وحدة القياس والتقريب والتوزيع وموافقة الأطراف والخصم الذري ما زالت بوابات. لا تفعّل open calling أو الفوترة حتى اكتمالها.
  - يلزم استحقاق كل طرف، الموافقة، signaling، STUN/TURN، metering، خصم ذري، سجل محاسبي، انقطاع/إعادة اتصال واختبارات تزامن.
  
- ## 8. الوسائط وMawdda Media Saver
+ ## 8. الوسائط وx_mood Media Saver
  
  الحدود التقنية العليا المعتمدة:
  - الصور: 3 MiB.
@@ -1939,7 +1939,7 @@ index 879604b0..bdf4105c 100644
  لا تمنح المرحلة الأولى أو الثانية تفويضاً تلقائياً للمرحلة الثالثة.
  
  ## 20. سجل الشركة والمواقع والملحقات
- سجل النماذج والاتفاقيات والحوكمة التعاقدية التفصيلي: [سجل العقود والحوكمة الموحد](MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md). تبقى كل وثيقة عقد مستقلة عن الأخرى.
+ سجل النماذج والاتفاقيات والحوكمة التعاقدية التفصيلي: [سجل العقود والحوكمة الموحد](x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md). تبقى كل وثيقة عقد مستقلة عن الأخرى.
  
  
  المكاتب والمقرات الواردة في القسم 13 سجلها المالك صراحة في المحادثة بتاريخ 19 نوفمبر 2026. وتبقى العقود الأصلية، الشعار الأصلي، بيانات الاتصال الرسمية، والنسخ الموقعة محفوظة كأصول/وثائق مصدرية منفصلة مرتبطة بهذا الدستور.
@@ -1955,7 +1955,7 @@ index 879604b0..bdf4105c 100644
 +
 +## 22. ملحق المصالحة المرجعي — 19 نوفمبر 2026
 +
-+يُقرأ هذا الدستور مع [سجل مطابقة القرارات والعقود ومصالحة التغييرات](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) بوصفه سجل المطابقة التفصيلي الحاكم، ومع [ملف توحيد المرجعيات ومصالحة الفروع](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) لحالة الفروع. لا تكرر الوثائق المصدرية نصوص العقود أو السياسات؛ تحيل إليها وتثبت مصدرها وإصدارها.
++يُقرأ هذا الدستور مع [سجل مطابقة القرارات والعقود ومصالحة التغييرات](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) بوصفه سجل المطابقة التفصيلي الحاكم، ومع [ملف توحيد المرجعيات ومصالحة الفروع](x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md) لحالة الفروع. لا تكرر الوثائق المصدرية نصوص العقود أو السياسات؛ تحيل إليها وتثبت مصدرها وإصدارها.
 +
 +**توضيحات ملزمة عند تفسير الدستور:**
 +- أسماء العرض: Super Owner، Admin N، Admin Media 1–5، مشرف إنتاج عام 1–5، مشرف إنتاج الفريق. تحفظ مفاتيح الصلاحيات الداخلية القديمة للتوافق ولا تستخدم للتفويض أو العرض.
@@ -1966,19 +1966,19 @@ index 879604b0..bdf4105c 100644
 +- لا تفعيل حذف حي قبل حسم اختيار وضع الاحتفاظ وموافقة الطرفين.
 +
 +**حالة الملحق:** مصالحة تحريرية وتحديد للتعارضات؛ لا يغير قراراً سابقاً ولا يمنح موافقة على التفعيل أو الدمج إلى main.
-diff --git a/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md b/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+diff --git a/docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md b/docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 index 5945a07e..1c8c0a58 100644
---- a/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-+++ b/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+--- a/docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
++++ b/docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 @@ -1,98 +1,114 @@
  # الرؤية الشاملة الموحدة لمنصة X-MOOD PLATFORM — X-MOOD PLATFORM Unified Platform Vision 2026
  
-+**ملف المصالحة المرجعي:** [حصر المرجعيات ومصالحة الفروع 19 نوفمبر 2026](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) — يوضح مصادر الوثائق والعقود، وما نُقل من فرع الحوكمة، وما بقي في فروع مستقلة، ولا يغيّر حالة اعتماد أو تنفيذ أي بند.
++**ملف المصالحة المرجعي:** [حصر المرجعيات ومصالحة الفروع 19 نوفمبر 2026](x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md) — يوضح مصادر الوثائق والعقود، وما نُقل من فرع الحوكمة، وما بقي في فروع مستقلة، ولا يغيّر حالة اعتماد أو تنفيذ أي بند.
 +
 +
  **الإصدار:** 1.0 — 19 نوفمبر 2026  
  **الحالة:** تجميع مرجعي موحد للمراجعة؛ ليس قبولاً نهائياً للتنفيذ أو تفويضاً بالنشر.  
- **الدستور الحاكم:** [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md).
+ **الدستور الحاكم:** [دستور X-MOOD PLATFORM الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md).
  
  ## 1. التجربة والمنتج
  
@@ -2077,7 +2077,7 @@ index 5945a07e..1c8c0a58 100644
 +
 +## 17. مصالحة الرؤية مع القرارات والعقود — 19 نوفمبر 2026
 +
-+تُفسر هذه الرؤية مع [الدستور الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md)، و[سجل مطابقة القرارات والعقود](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md)، و[فهرس الوثائق المركزي](MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md).
++تُفسر هذه الرؤية مع [الدستور الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md)، و[سجل مطابقة القرارات والعقود](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md)، و[فهرس الوثائق المركزي](x_mood_DOCUMENTATION_MASTER_INDEX_2026.md).
 +
 +تتضمن الرؤية الكاملة خمسة مسارات إدارية مستقلة، وعقوداً منفصلة للعضوية والتكليف والإنتاج والإعلانات والمؤثرين والمعلنين والتفويض والتعليق/الإنهاء. لا تدمج هذه العقود في نموذج واحد، ولا ينشئ المسمى الوظيفي سلطة توقيع.
 +
@@ -2086,10 +2086,10 @@ index 5945a07e..1c8c0a58 100644
 +في الاقتصاد، الدفع اليدوي لا يصدر كوينز إلا باعتماد المالك بعد التحقق الخارجي، والشراء والمنح والاستحقاقات خادمية وذرية، وتمويل مكافآت المشاهدة منفصل عن مدفوعات المعلن. وتظل فوترة المكالمات الجماعية مفتوحة حتى اجتياز Issue #23.
 +
 +هذه الرؤية تحدد النتيجة المقصودة وتجربة المنتج، ولا تثبت اكتمال التنفيذ أو قبول العقود أو الاختبارات.
-diff --git a/docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md b/docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
+diff --git a/docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md b/docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md
 index b8575f3c..de1b5d7b 100644
---- a/docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
-+++ b/docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
+--- a/docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md
++++ b/docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md
 @@ -1,159 +1,161 @@
  # نماذج العقود والاتفاقيات — X-MOOD PLATFORM Advertising & Production 2026
  
@@ -2409,11 +2409,11 @@ index 00000000..0f6c9a9b
 +أي ذكر تاريخي لمسمى قديم داخل سجل ترحيل أو وصف توافق تقني يجب أن يكون موسوماً بوضوح بأنه legacy/internal-only، وألا يظهر كخيار أو لقب أو نص للمستخدم. تُحفظ مفاتيح التفويض والـclaims وأسماء المجموعات والحقول وواجهات callable القديمة عند الحاجة للتوافق، ولا يجوز استبدالها آلياً لمجرد تشابه الاسم.
 +
 +بوابة القبول: فحص شامل متعدد اللغات لكل ملفات الوثائق ومصادر النصوص والواجهات والإشعارات والرسائل، مع قائمة نتائج قابلة للمراجعة واختبارات تمنع إعادة إدخال المسميات القديمة في النصوص الظاهرة. يجب تدقيق مواضع الظهور الديناميكية ومخرجات الخادم وبيانات الإشعار، وليس ملفات Flutter وحدها. لا يُعلن اكتمال التوحيد ولا يُرفع طلب الدمج من Draft قبل إغلاق نتائج الفحص والاختبارات على SHA النهائي.
-diff --git a/docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md b/docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
+diff --git a/docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md b/docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
 new file mode 100644
 index 00000000..ebc8af38
 --- /dev/null
-+++ b/docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
++++ b/docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
 @@ -0,0 +1,59 @@
 +# X-MOOD PLATFORM — Test Account System
 +
@@ -2475,11 +2475,11 @@ index 00000000..ebc8af38
 +- Add scenario runners for guest time-window overrides, email verification, biometric challenge, wallet/store, chat/media, room rentals and owner MFA.
 +- Add CI jobs for the Functions test matrix and emulator rules/integration suites.
 \ No newline at end of file
-diff --git a/docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md b/docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+diff --git a/docs/testing/x_mood_TEST_CENTER_RUNBOOK.md b/docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 new file mode 100644
 index 00000000..9f22c84e
 --- /dev/null
-+++ b/docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
++++ b/docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 @@ -0,0 +1,84 @@
 +# X-MOOD PLATFORM Test Center — operator runbook
 +
@@ -2519,7 +2519,7 @@ index 00000000..9f22c84e
 +npm run test:seed-accounts
 +```
 +
-+This starts only Auth and Firestore emulators with a demo project ID. The script additionally requires explicit `MAWDDA_ALLOW_TEST_SEED=1`, emulator host variables, and the allowlisted project prefix. It writes newly generated credentials to `.X-MOOD PLATFORM-test-credentials.local.json` in the functions directory with owner-only file permissions. This file must never be committed or shared. Re-running rotates the emulator passwords.
++This starts only Auth and Firestore emulators with a demo project ID. The script additionally requires explicit `x_mood_ALLOW_TEST_SEED=1`, emulator host variables, and the allowlisted project prefix. It writes newly generated credentials to `.X-MOOD PLATFORM-test-credentials.local.json` in the functions directory with owner-only file permissions. This file must never be committed or shared. Re-running rotates the emulator passwords.
 +
 +The guest must be created using Firebase anonymous sign-in in the client test flow; the provisioner creates only its non-authenticated profile fixture.
 +
@@ -2649,11 +2649,11 @@ index 2ec84bf9..9a21b7e9 100644
      "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
      "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-events \"node --test test/integration/room-events.integration.test.js\"",
      "test:emulator-backup-restore": "node scripts/test-emulator-backup-restore.cjs",
-     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-guest-session \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
-     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-personas \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
-     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=X-MOOD PLATFORM-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-load 'MAWDDA_LOAD_FIXTURE=X-MOOD PLATFORM-load-artifacts/personas.json MAWDDA_LOAD_REPORT=X-MOOD PLATFORM-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
+     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-guest-session \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
+     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-personas \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
+     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=X-MOOD PLATFORM-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-load 'x_mood_LOAD_FIXTURE=X-MOOD PLATFORM-load-artifacts/personas.json x_mood_LOAD_REPORT=X-MOOD PLATFORM-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
      "test:engagement-rewards-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-engagement-rewards \"node --test test/integration/engagement-rewards.integration.test.js\"",
-     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
+     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
 -    "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:media-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-entitlement-grants-integration && npm run test:wallet-store-integration && npm run test:featured-ad-finance-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:call-signaling-integration && npm run test:emulator-backup-restore && npm run test:push-token-integration && npm run test:biometric-integration && npm run test:engagement-rewards-integration && npm run test:email-renewal-integration && npm run test:safety-integration && npm run test:guest-privacy-integration && npm run test:guest-session-integration && npm run test:owner-audit-export-integration && npm run test:media-legal-hold-integration && npm run test:profile-media-integration && npm run test:premium-profile-integration && npm run test:message-legal-hold-integration",
 +    "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:media-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-entitlement-grants-integration && npm run test:role-capacity-integration && npm run test:wallet-store-integration && npm run test:store-gifting-integration && npm run test:featured-ad-finance-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:call-signaling-integration && npm run test:emulator-backup-restore && npm run test:push-token-integration && npm run test:biometric-integration && npm run test:engagement-rewards-integration && npm run test:email-renewal-integration && npm run test:safety-integration && npm run test:guest-privacy-integration && npm run test:guest-session-integration && npm run test:owner-audit-export-integration && npm run test:media-legal-hold-integration && npm run test:profile-media-integration && npm run test:premium-profile-integration && npm run test:message-legal-hold-integration",
      "test:owner-entitlement-grants-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-entitlement-grants \"node --test test/integration/owner-entitlement-grants.integration.test.js\"",
@@ -3638,12 +3638,12 @@ index 13b1c3e6..6d18f97c 100644
  const db = getFirestore();
  const TRANSFER_SETTINGS = db.doc("platformSettings/coinTransfers");
  const OWNER_REVIEW_AUDIT_HEAD = db.collection("adminAuditChainHeads").doc("ownerReview");
- const legalHoldExpiryEnabled = defineString("MAWDA_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
- const mawddaLegalPortalAppIds = defineString("MAWDDA_LEGAL_PORTAL_APP_IDS", { default: "" });
- const ownerAuditArchiveEnabled = defineString("MAWDA_AUDIT_ARCHIVE_ENABLED", { default: "false" });
- const ownerAuditArchiveBucketName = defineString("MAWDA_AUDIT_ARCHIVE_BUCKET", { default: "" });
- const mawddaTurnUrls = defineString("MAWDDA_TURN_URLS", { default: "" });
- const mawddaTurnSharedSecret = defineSecret("MAWDDA_TURN_SHARED_SECRET");
+ const legalHoldExpiryEnabled = defineString("x_mood_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
+ const x_moodLegalPortalAppIds = defineString("x_mood_LEGAL_PORTAL_APP_IDS", { default: "" });
+ const ownerAuditArchiveEnabled = defineString("x_mood_AUDIT_ARCHIVE_ENABLED", { default: "false" });
+ const ownerAuditArchiveBucketName = defineString("x_mood_AUDIT_ARCHIVE_BUCKET", { default: "" });
+ const x_moodTurnUrls = defineString("x_mood_TURN_URLS", { default: "" });
+ const x_moodTurnSharedSecret = defineSecret("x_mood_TURN_SHARED_SECRET");
  
  /**
   * Append a hash-linked owner-review audit event. A Firestore transaction
@@ -3709,7 +3709,7 @@ index 13b1c3e6..6d18f97c 100644
      const response = await getMessaging().sendEachForMulticast({
        tokens: tokenDocs.map((doc) => doc.data().token as string),
        notification: { title, body }, data,
-       android: { priority: "high", notification: { channelId: "mawda_messages" } },
+       android: { priority: "high", notification: { channelId: "x_mood_messages" } },
        webpush: { headers: { TTL: "60" } },
      });
      const batch = db.batch();
@@ -3727,7 +3727,7 @@ index 13b1c3e6..6d18f97c 100644
    }
  }
  function requireWebPortalAccess(request: { app?: { appId?: string } | null }): void {
-   if (!isAllowedLegalPortalAppId(request.app?.appId, mawddaLegalPortalAppIds.value())) {
+   if (!isAllowedLegalPortalAppId(request.app?.appId, x_moodLegalPortalAppIds.value())) {
      throw new HttpsError(
        "failed-precondition",
        "هذه الخدمة متاحة حصراً عبر بوابة X-MOOD PLATFORM على الويب.",

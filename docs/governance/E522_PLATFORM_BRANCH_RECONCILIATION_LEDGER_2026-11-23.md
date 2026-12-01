@@ -8,7 +8,7 @@
 
 ## 1. Scope and exact inventory
 
-A fresh GitHub branches API inventory returned 84 refs: 79 X-classified source branches, three archive refs, Recovery, and main. The archive manifest at `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/X_BRANCH_SECTION/X_FROZEN_BRANCH_ARCHIVE_MANIFEST_2026-11-23.md` enumerates exactly 79 source branch tips. Each exact SHA below was read from that manifest and cross-checked against the live branches API inventory.
+A fresh GitHub branches API inventory returned 84 refs: 79 X-classified source branches, three archive refs, Recovery, and main. The archive manifest at `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/X_BRANCH_SECTION/X_FROZEN_BRANCH_ARCHIVE_MANIFEST_2026-11-23.md` enumerates exactly 79 source branch tips. Each exact SHA below was read from that manifest and cross-checked against the live branches API inventory.
 
 The owner-reported figure of 76 and an older 61-entry register are both superseded as counts by the current live inventory: 79 X source refs were found. This is a factual inventory result, not a claim that the 79 branches contain 79 unique feature sets.
 
@@ -723,12 +723,12 @@ Focused source-to-Recovery content checks confirmed:
 ### Exact forensic evidence transfer from `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 The source branch's fresh compare against Recovery head `5e8d0958fc8fc6caaa5f99bcceae8d9df6083c66` reports exactly two source-unique changed paths and two commits ahead:
-1. `docs/audit/forensic/MAWDA_COMPLETE_FORENSIC_2026-11-22_20261123-001313.md`
-2. `docs/audit/forensic/MAWDA_FORENSIC_2026-11-22_20261122-235817.md`
+1. `docs/audit/forensic/x_mood_COMPLETE_FORENSIC_2026-11-22_20261123-001313.md`
+2. `docs/audit/forensic/x_mood_FORENSIC_2026-11-22_20261122-235817.md`
 
 Both complete files were copied byte-for-byte into:
-- `docs/audit/forensic/source-branch-2026-11-23/MAWDA_COMPLETE_FORENSIC_2026-11-22_20261123-001313.md` — source and destination blob SHA `681b4ee7b87c8bdcca612ec05b8046e39805d57c`.
-- `docs/audit/forensic/source-branch-2026-11-23/MAWDA_FORENSIC_2026-11-22_20261122-235817.md` — source and destination blob SHA `7ea11a3ab4d2ad0b06d19d9d336376f228bb183b`.
+- `docs/audit/forensic/source-branch-2026-11-23/x_mood_COMPLETE_FORENSIC_2026-11-22_20261123-001313.md` — source and destination blob SHA `681b4ee7b87c8bdcca612ec05b8046e39805d57c`.
+- `docs/audit/forensic/source-branch-2026-11-23/x_mood_FORENSIC_2026-11-22_20261122-235817.md` — source and destination blob SHA `7ea11a3ab4d2ad0b06d19d9d336376f228bb183b`.
 
 A pattern scan of both complete source documents found no GitHub token, Firebase API-key, private-key, or bearer-token patterns and no environment-dump section. This is a limited content scan, not a general guarantee that arbitrary text can never contain sensitive data. The historical reports are preserved as evidence and are not treated as current code, current branch inventory, or current CI status.
 
@@ -1194,16 +1194,16 @@ Exact live tip: `64ccc7b20445e7be15d6ec4d0be0e329f0250f11`
 
 A fresh compare against the current Recovery line found five source-ahead commits and exactly four branch-specific changed document paths:
 
-- `docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`
-- `docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md`
-- `docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md`
+- `docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md`
+- `docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md`
+- `docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md`
 - `docs/RELEASE_READINESS_CHECKLIST.md`
 
 All four paths were checked against Recovery:
 
-1. `MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md` is an exact source/Recovery blob match: `7a8a2a4a489470c7ef2f6df6b122cbcdc94a5119`.
-2. The GOV-001 role hierarchy in `MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md` is present in Recovery, including one Super Owner, delegated Admin 1..N, five Admin Media roles, five «المشرف العام للإنتاج» roles, and open-ended «مشرف إنتاج الفريق» roles with separate scopes. Recovery also contains later decision updates; do not replace its document with the older source snapshot.
-3. The source's Owner/Super Owner identity wording and Super Owner panel terminology in `MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md` are present in Recovery. Recovery additionally contains later biometric and economy governance material.
+1. `x_mood_CANONICAL_ADMIN_TERMINOLOGY.md` is an exact source/Recovery blob match: `7a8a2a4a489470c7ef2f6df6b122cbcdc94a5119`.
+2. The GOV-001 role hierarchy in `x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md` is present in Recovery, including one Super Owner, delegated Admin 1..N, five Admin Media roles, five «المشرف العام للإنتاج» roles, and open-ended «مشرف إنتاج الفريق» roles with separate scopes. Recovery also contains later decision updates; do not replace its document with the older source snapshot.
+3. The source's Owner/Super Owner identity wording and Super Owner panel terminology in `x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md` are present in Recovery. Recovery additionally contains later biometric and economy governance material.
 4. The source's Super Owner link-exception and release-checklist terminology changes are present in Recovery's `RELEASE_READINESS_CHECKLIST.md`; Recovery also contains later biometric acceptance gates.
 
 The complete source tree contains only the four recurring source-only paths already excluded in sections 8 and 17–27; no unique role implementation or test was found on this branch. The source branch changes are documentation/terminology only.

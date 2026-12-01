@@ -389,221 +389,221 @@ docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_governance-biome
 docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_governance-biometric-integration-2026-11-19/merge-tree.txt	bee69c2282792505ab513f68b7529329153bb0e3	9995
 docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_governance-biometric-integration-2026-11-19/source-file-inventory.txt	4ac63c95f8ca44935f7db2d6fe3fa5a5de0fd88b	16244
 docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_governance-biometric-integration-2026-11-19/source-only-commits.txt	4e29cca5ea69e7d0af4ddd2172ac169c905ced95	12782
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawda-phase2-hardening/changed-files.txt	34fa6257b7621c39cdc6662574e2a6d4707ebeef	713
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawda-phase2-hardening/comparison.txt	9ed7378a6fe5fafd1f3d29ee68b228c0c2049032	8369
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawda-phase2-hardening/merge-tree.txt	ecc3da7ad4acea1f31d924df0de5a55b2ae1dc4a	5317
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawda-phase2-hardening/source-file-inventory.txt	b4340c252d6fd0ecafe5d2cd013272b3ee39d4ec	3968
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawda-phase2-hardening/source-only-commits.txt	aec69433aa1932530ae67c3ed120af3884125c26	11347
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawda-unified-constitution-vision-2026-11-19/changed-files.txt	f366740657ba66f827880c3b9074761cd5799a6f	3007
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawda-unified-constitution-vision-2026-11-19/comparison.txt	f070321ebade7565fc3ccc8a00975ea03736d0c9	19809
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawda-unified-constitution-vision-2026-11-19/merge-tree.txt	604feebfb2732a602b793470920ea270086087e6	16737
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawda-unified-constitution-vision-2026-11-19/source-file-inventory.txt	1c1ce01a5de97968d240f96969203080e938f85f	17591
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawda-unified-constitution-vision-2026-11-19/source-only-commits.txt	6f2203c43475310b3c95c52d6c59f820f13ca5b7	21577
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive-full/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive-full/comparison.txt	37bfa1baef96d851eb4faaaeb280b8c33a7b04b2	531
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive-full/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive-full/source-file-inventory.txt	cc48dba6c19d610ebf5d3e1a96732b24a6799946	7654
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive-full/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive/changed-files.txt	cd6b4a8178ebf6dda97d6bdf862017a1703fa770	194
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive/comparison.txt	35d2b0b6076cb7c43373b0cdbfb7577e6c5fed90	2040
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive/merge-tree.txt	70b3ec9dbb4fba517caf3e04089e77f70e6d062a	1486
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive/source-file-inventory.txt	4e98a4fc714f73bcd3ee82705da206dc63d12db8	7367
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-audit-archive/source-only-commits.txt	b74b8bc6b60d692ca43b9963ab90e935dd273b6a	1910
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-biometric-owner-review-policy-2026-11-20/changed-files.txt	82c9bbb7acc4ad7f084e9946fe514f79008f4d45	71
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-biometric-owner-review-policy-2026-11-20/comparison.txt	3baeec2d819e3c8a89183b9761a5abb2c2b4c8ce	962
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-biometric-owner-review-policy-2026-11-20/merge-tree.txt	aa4e4e3c66b0e47904d7202927f2923f3a763aa3	469
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-biometric-owner-review-policy-2026-11-20/source-file-inventory.txt	651b7b5f826951682a754049ab8bc0c755cece60	17970
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-biometric-owner-review-policy-2026-11-20/source-only-commits.txt	1c4c272cc15ac7b8c2c44c2f6a138c0cbcb2d23a	306
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-biometric-proof-gate-2026-11-20/changed-files.txt	e813f6c792cf464276e0173b3db77662f11a4e81	420
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-biometric-proof-gate-2026-11-20/comparison.txt	2d83784bd574f7ba6809d1d748eefd53fac4b35e	2758
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-biometric-proof-gate-2026-11-20/merge-tree.txt	1769cda31f74a68aaabc100b38118a80006da10c	2670
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-biometric-proof-gate-2026-11-20/source-file-inventory.txt	1ca1482a1bcbe2a9f3b8b5c4fa646b5bc415eb25	17901
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-biometric-proof-gate-2026-11-20/source-only-commits.txt	9bd955f67d74b30819b6e733427280f45c09cbce	1682
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/comparison.txt	4ef152503158f3c23d9d8fefecaf3b6398b9fe73	537
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/source-file-inventory.txt	186031b30aeff75031c893027d36346fa4aa73af	7698
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-governance-audit-2026-11-19/changed-files.txt	faaa1cdecc4989deca2d1c4ccafeb05957382ed5	62
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-governance-audit-2026-11-19/comparison.txt	6be1210992c4e32fd740087ba4184e2cc483de1e	1928
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-governance-audit-2026-11-19/merge-tree.txt	397d8f7a2637a4c92699e4e0151fec3bc648458d	433
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-governance-audit-2026-11-19/source-file-inventory.txt	e6ecbfacf00a9e9fa082f4f8a252862aa260b629	16340
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-governance-audit-2026-11-19/source-only-commits.txt	11b9de27965bdbb9451c86e979436f9a39c3f98f	1461
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-economy-selective-port-2026-11-19/changed-files.txt	03bfb495cde09a9e7acadd4c96b4c27c84344225	357
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-economy-selective-port-2026-11-19/comparison.txt	4088858a5434308212d6042424f882a6ee46b5ec	2275
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-economy-selective-port-2026-11-19/merge-tree.txt	30e8ca297df2cdb4c2a57e25a04fd66ba634484b	1861
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-economy-selective-port-2026-11-19/source-file-inventory.txt	a159430e9883fda753cebf8a9f6f83cad28a3c7d	16830
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-economy-selective-port-2026-11-19/source-only-commits.txt	729603c1ab48fe47672413f258c17afd52ee095f	1408
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-final-archive-v2/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-final-archive-v2/comparison.txt	35ab00914e9f3451444cd9d19aecf7a1c731399e	806
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-final-archive-v2/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-final-archive-v2/source-file-inventory.txt	cc48dba6c19d610ebf5d3e1a96732b24a6799946	7654
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-final-archive-v2/source-only-commits.txt	38cf153c58c2a51893da8f0cb107ee762768a1c6	460
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-group-call-capacity-2026-11-20-r2/changed-files.txt	f6e4a6d6353ace499629e6659679bcf3ed2d6a07	167
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-group-call-capacity-2026-11-20-r2/comparison.txt	5f369951a97ae9e75149e3baa67726844b1c050d	1449
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-group-call-capacity-2026-11-20-r2/merge-tree.txt	df21d7149ab7364a769568b796dfca95d412bf4c	589
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-group-call-capacity-2026-11-20-r2/source-file-inventory.txt	1ca1482a1bcbe2a9f3b8b5c4fa646b5bc415eb25	17901
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-group-call-capacity-2026-11-20-r2/source-only-commits.txt	0d54b4f8c34782c47bd0b1e3c4822c32938ad64c	727
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-group-call-capacity-2026-11-20/changed-files.txt	f6e4a6d6353ace499629e6659679bcf3ed2d6a07	167
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-group-call-capacity-2026-11-20/comparison.txt	5059cb5a62b35b363ec45633028349acc43bbc2b	1526
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-group-call-capacity-2026-11-20/merge-tree.txt	c044066e1d879243ff136ac53da964c18114f70d	960
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-group-call-capacity-2026-11-20/source-file-inventory.txt	435985884e8be0309063498bf6c130f78c090406	17847
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-group-call-capacity-2026-11-20/source-only-commits.txt	d0f7e43ca42df1a31b7988d173dd432dc0186ab1	884
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-independent-verification-cycles-2026-11-20/changed-files.txt	e516585c429d84c4b455455a94334c7937118009	434
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-independent-verification-cycles-2026-11-20/comparison.txt	b40a5214b89e49a4b23940d83793a014623c67e5	2634
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-independent-verification-cycles-2026-11-20/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-independent-verification-cycles-2026-11-20/source-file-inventory.txt	c66059be319bed8d364a2bea6018886f04fd62aa	17985
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-independent-verification-cycles-2026-11-20/source-only-commits.txt	ad3d82916e8ff3f1fb6068f5ca8705656ba132b0	1801
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-independent-verification-cycles-dev-2026-11-20/changed-files.txt	3fffb4483127ef65caf1fe564ed04ee40dcf9db0	435
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-independent-verification-cycles-dev-2026-11-20/comparison.txt	bdeef80ec5cf9b5519c892cbb378a600c2d474ae	2568
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-independent-verification-cycles-dev-2026-11-20/merge-tree.txt	1240f41e324704a997545348b494f6bde5e674b0	909
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-independent-verification-cycles-dev-2026-11-20/source-file-inventory.txt	f29f436015a019496faec1b63bd87c6eb781f441	17619
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-independent-verification-cycles-dev-2026-11-20/source-only-commits.txt	70a238505b7d5493be7ccc8845a52abfe4a6ce5a	1607
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/changed-files.txt	3a35ffc7c11646cf514c78b17ed70286f197bbe6	289
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/comparison.txt	39d8cca17df2cbe4a1e1636061f3b942a6e164ba	1916
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/merge-tree.txt	fb12b002e6bea8046cc9edc08e31fecb2e2c99ae	1961
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/source-file-inventory.txt	edb5a92a0a38d69805bb6551df587d3dae1a377f	7865
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/source-only-commits.txt	82b9521e305606c7c3fb8ed24c1060e9b1294a97	1052
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/changed-files.txt	c8aeb293357330797e57039140824b97be515bdd	199
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/comparison.txt	e1a21a9d2f0c1936d32c463b752c493f0b5547ac	1456
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/merge-tree.txt	bd7056f08d86c1eddcd114dd2b2c95cb6b9dc6d7	1129
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/source-file-inventory.txt	edb5a92a0a38d69805bb6551df587d3dae1a377f	7865
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/source-only-commits.txt	d82336948e39adbb715c6a0e1699ef44be9c81f6	688
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-mfa-signin/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-mfa-signin/comparison.txt	9543ba98515264fbe4d024ae1e10d270cf99b8f1	523
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-mfa-signin/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-mfa-signin/source-file-inventory.txt	9bf83a6c96ffa48c140324ba579e011993f56d2a	7827
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-mfa-signin/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-native-platform-scaffold/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-native-platform-scaffold/comparison.txt	e82c05201673ebf793d004a2ca0dde984b4c1303	537
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-native-platform-scaffold/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-native-platform-scaffold/source-file-inventory.txt	7af961917b5babcb1b370566a572de168962e49f	7782
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-native-platform-scaffold/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-phase1-phase2-hardening/changed-files.txt	52eaf02b244c5ef2af844771a23384ddd86410e3	39
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-phase1-phase2-hardening/comparison.txt	9ae1c8bb6bbe4a4a64f3c1e327cff6c1226c20a9	789
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-phase1-phase2-hardening/merge-tree.txt	c1cac8efd9f978d3e659babc2d95372684d28367	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-phase1-phase2-hardening/source-file-inventory.txt	bdbf6d0b1dfa4a1d64555a12df1e2b7499e2ee5f	7245
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-phase1-phase2-hardening/source-only-commits.txt	6c1c7dc007dc6cc109c343ffcb4d74d06731d552	128
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-phase1-unified-2026-11-19/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-phase1-unified-2026-11-19/comparison.txt	d2971bd99c52a2e1f3ed43e12a04cff4c8bfc967	537
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-phase1-unified-2026-11-19/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-phase1-unified-2026-11-19/source-file-inventory.txt	5547b5b10fb20cc877e1c90e8f7b502e688cd7a5	18335
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-phase1-unified-2026-11-19/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-pr3-port/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-pr3-port/comparison.txt	78b7300bc8afd69441dde2fc8e5cd3d27dca350c	521
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-pr3-port/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-pr3-port/source-file-inventory.txt	d52642457789ef3803935a662873a5800dcff658	7111
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-pr3-port/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-premium-effects/changed-files.txt	497b36405f92792e512cda71260ff7451c5548ca	150
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-premium-effects/comparison.txt	9bb1b97e1618f46c8f9db11603b6e88b0a89f966	1343
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-premium-effects/merge-tree.txt	07bf540688c3628738baa23315334e67d914f621	834
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-premium-effects/source-file-inventory.txt	2e5ad9dc5bd5484371e5549ebf371e9890fbc5bc	7249
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-premium-effects/source-only-commits.txt	a16398b9c32cbf2370ad87a8457d1453ebe0a2db	679
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-premium-features/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-premium-features/comparison.txt	bda32fdde1526820c81eb61da0fef5f197f15204	529
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-premium-features/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-premium-features/source-file-inventory.txt	5faa376552393b75b205445b347e53219103be7c	7208
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-premium-features/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-retention-approval-ci-repair-2026-11-19/changed-files.txt	a031dd0fa95c8ca62914a71ff9cf56f9da18a255	516
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-retention-approval-ci-repair-2026-11-19/comparison.txt	6647d686acd7d5df6b062a3b3f5dbf0ada9e6a5a	2948
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-retention-approval-ci-repair-2026-11-19/merge-tree.txt	081799d73c488f8c869ed2c7418f80d37a1d8d27	3708
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-retention-approval-ci-repair-2026-11-19/source-file-inventory.txt	3c3ba51aa1460c7c032ceb9d7dd95c9e9090765e	16280
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-retention-approval-ci-repair-2026-11-19/source-only-commits.txt	ac5179b4da16be65994064b2012e0cf4ddcfba75	2389
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-callable-deny-regressions-2026-11-20/changed-files.txt	562a5cc840d0009f7a74bb068a7bd947b8f7cf53	75
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-callable-deny-regressions-2026-11-20/comparison.txt	7146dc12d8fc0f5887d1c9c14ed4e5f1f9cd54e9	884
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-callable-deny-regressions-2026-11-20/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-callable-deny-regressions-2026-11-20/source-file-inventory.txt	435985884e8be0309063498bf6c130f78c090406	17847
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-callable-deny-regressions-2026-11-20/source-only-commits.txt	2293ccf6b376f7ddd8f7a8ec6b5f5662bfde7e77	152
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-after-retention-2026-11-19/changed-files.txt	f52b1598453aa04424d6069f6823c17424e76da0	601
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-after-retention-2026-11-19/comparison.txt	691bb7ef27fe5dc129671b4b2b958d45a4b3831d	3528
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-after-retention-2026-11-19/merge-tree.txt	cdb8fb865977daa796546b930e43e80656ee3a41	4658
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-after-retention-2026-11-19/source-file-inventory.txt	d1e17acedd8b1b9463da1120fad7b6b214aaaaed	16443
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-after-retention-2026-11-19/source-only-commits.txt	5b6af585f2dd43b9ab7b968a8e420cf2937b11d6	3098
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-consolidation-2026-11-19/changed-files.txt	a7af20b7725a57e32de70c9584be330f3b15aa29	276
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-consolidation-2026-11-19/comparison.txt	efff3247da86edf7ce64c85c8de7a6d5bc4357fb	1739
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-consolidation-2026-11-19/merge-tree.txt	19629f12792b5278117982b29b3448a3f0c8d202	2255
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-consolidation-2026-11-19/source-file-inventory.txt	d1e17acedd8b1b9463da1120fad7b6b214aaaaed	16443
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-consolidation-2026-11-19/source-only-commits.txt	8bddf0706bd31b188a57de014921c96d7c5d994d	848
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-final-2026-11-19/changed-files.txt	3e734be0e9cd92fd13a25b37d08a2737c3994e82	825
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-final-2026-11-19/comparison.txt	268e82f9548738c1a29f10c11222e5435e9453a6	5185
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-final-2026-11-19/merge-tree.txt	0233b678177acd546d62122030be99bc021ac939	6086
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-final-2026-11-19/source-file-inventory.txt	d1e17acedd8b1b9463da1120fad7b6b214aaaaed	16443
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-role-capacity-final-2026-11-19/source-only-commits.txt	46420949c62916bb1851e9c1d0e51a7cc0cf2091	5628
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-room-audio-duration-enforcement/changed-files.txt	12b8682f38baefe129f408d3bcd56735039f2b50	392
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-room-audio-duration-enforcement/comparison.txt	7d70a2fb8278bd6db13c86c214dfb1bd0b30f4a6	2071
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-room-audio-duration-enforcement/merge-tree.txt	d3a10843660056327fed7e5f566a1e24b2d7f8c9	3334
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-room-audio-duration-enforcement/source-file-inventory.txt	b0227d7f5ebc887e698f1c7a9f3e000e2c1692fd	11804
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-room-audio-duration-enforcement/source-only-commits.txt	66854b694ee67e2c6d00bbad8e70c3a7b3e9ac47	719
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-room-events/changed-files.txt	3a5a65a3d8acb38e9943b98509af189c36f9cb61	129
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-room-events/comparison.txt	42aded53543f245846c7f7004ae2437a40de2b2b	1330
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-room-events/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-room-events/source-file-inventory.txt	82e7f0b8aad0fef4004a1d43622cc9cf548a03c5	7618
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-room-events/source-only-commits.txt	3b92425fc4c10ce29220ac43f73148c2fb632237	724
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-safety-ui/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-safety-ui/comparison.txt	33432118fd34cee4da0efbeeae97f77a37a0217b	522
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-safety-ui/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-safety-ui/source-file-inventory.txt	d52642457789ef3803935a662873a5800dcff658	7111
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-safety-ui/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-step1-role-reconcile-2026-11-19/changed-files.txt	cc46159897f95f4db5725a7a8aed3f2ffcda243e	906
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-step1-role-reconcile-2026-11-19/comparison.txt	eea8f8d88a43ed7572b895fda8921ff92e181692	4867
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-step1-role-reconcile-2026-11-19/merge-tree.txt	8fd5f7a2a64987505ef0f1e6951d92ac564ab794	6402
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-step1-role-reconcile-2026-11-19/source-file-inventory.txt	096a8858ccdd2f2cba9b4b3ec8a311ace3116339	16497
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-step1-role-reconcile-2026-11-19/source-only-commits.txt	ceb46e88a4de3b43624e66dbdeda7bc05a06b7dc	4460
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-coverage/changed-files.txt	e47a0190ad0e2a750c78cf96f621e7ce9a3255c5	93
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-coverage/comparison.txt	bc76b047d5f3e48a472588116a9c43fe84cfe1de	1022
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-coverage/merge-tree.txt	17e5cba376eb7dfa3555943bcd194727fdfb55af	889
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-coverage/source-file-inventory.txt	cc48dba6c19d610ebf5d3e1a96732b24a6799946	7654
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-coverage/source-only-commits.txt	d7cb0735b87832727d6394000a82436c72765bf7	284
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-hardening-v2/changed-files.txt	c67202c61690fefa0da680ce3fd9e856f1c23e88	62
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-hardening-v2/comparison.txt	41dfdb9a8645f352bc8a6be63672a62f89064d94	853
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-hardening-v2/merge-tree.txt	a66d910b6951d79fd4d5b933f952cc86265697d7	543
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-hardening-v2/source-file-inventory.txt	82e7f0b8aad0fef4004a1d43622cc9cf548a03c5	7618
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-hardening-v2/source-only-commits.txt	d06a1113162c0b5655f3ad3368990fa6dd9377f8	151
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-hardening/changed-files.txt	c44cfd9c1cb9e533997f2689bd4470a75593ff8c	123
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-hardening/comparison.txt	aca4832ee6b750813b61a9a636e2fa23603cdf48	1037
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-hardening/merge-tree.txt	5633c10cdcb0c74327959cbbbd77c948a301be8f	615
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-hardening/source-file-inventory.txt	a619ddb4e08a85788bc2cd787c2458f72dff31d8	7567
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-entitlement-hardening/source-only-commits.txt	c4c7001463bb98290c085fa0bc1b045f9ee91463	293
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/changed-files.txt	14236f8036d11b33b03b9f2254e6ec631589c00a	135
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/comparison.txt	1a8c20696ccba960f575a306552abfe970c1dea9	1239
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/merge-tree.txt	5c327d61987235d74e7df1c9099b4ff5c9918f61	1051
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/source-file-inventory.txt	edb5a92a0a38d69805bb6551df587d3dae1a377f	7865
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/source-only-commits.txt	ded3b1bf28de4a3b49e384460748033e6f9b097f	540
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-super-owner-biometric-state-machine-2026-11-20/changed-files.txt	2a9e28141f426c343fe19b23a7473e3246c8ffd9	236
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-super-owner-biometric-state-machine-2026-11-20/comparison.txt	0c4f1bb575bf9f06e9048a2aa9c427c6dd0607c1	1621
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-super-owner-biometric-state-machine-2026-11-20/merge-tree.txt	5c0c3514903cc47d6712d5476ee38d8d6d8477ba	465
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-super-owner-biometric-state-machine-2026-11-20/source-file-inventory.txt	4f7370f3ceeb9d98be9962b09dd98bf21f597850	18139
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-super-owner-biometric-state-machine-2026-11-20/source-only-commits.txt	cf768b65fd57d91b2ba35a5a0063745e5f4a0296	898
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/changed-files.txt	c0319ed5d929acdbdb396a0e484fe66e79550b78	492
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/comparison.txt	f6adefdb0e531b93d6bd0ce24533d879070d2ba3	4426
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/merge-tree.txt	95a7e960ed381dfa25cf1375523bee671708dddf	2756
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/source-file-inventory.txt	e4fe61e276ef2f84a1e76e0d3590253b85a40cc2	8301
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/source-only-commits.txt	a1d26a4cca39e0ee452750169226ac3dd088b1c5	5313
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final-v2/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final-v2/comparison.txt	0bf4aa025ecdbfabfe8e0f675240d87528aa974b	529
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final-v2/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final-v2/source-file-inventory.txt	c4e70bee6a18db38380c477fc056628eca64a572	7074
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final-v2/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final-v3/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final-v3/comparison.txt	faa78cf730976d4a957f32ff05f5a0063983ebb6	529
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final-v3/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final-v3/source-file-inventory.txt	b25e62d6521ac73dc6842e1e65379912a82728a2	7408
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final-v3/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final/changed-files.txt	901d5ace87caaac158a12a59cba4280704bd1f04	193
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final/comparison.txt	18614cc1df0efa45b94611af8a821ab033c98eb6	2112
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final/merge-tree.txt	0b77f94c3767d61f0292eb7518d6dada48f7f3dc	1838
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final/source-file-inventory.txt	c4e70bee6a18db38380c477fc056628eca64a572	7074
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-final/source-only-commits.txt	cfdeeed75bb5dcd1596c192a9b0bd2895227f8f1	2216
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-release/changed-files.txt	413ae1c30c293f7c4c6b740943cde102f18bd4e3	161
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-release/comparison.txt	7a309d4aa9d558072b05707c3d92601d8e3a0181	1285
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-release/merge-tree.txt	8874e99032ae5a389cf57faf046202f497f1022c	719
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-release/source-file-inventory.txt	36e27e86f5f141356a450466c9d88fc5b33538ca	7028
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-release/source-only-commits.txt	3feb4fbaa98e054e74929de214e3dd21d181643a	512
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/changed-files.txt	f8f68c3b4eded095e42de374123f86e248945a78	3211
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/comparison.txt	4a6e377788df6fdae932f753c608846c17bf8fe6	31937
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/merge-tree.txt	134abb86f9a34ed9a11eaaff108baae2b31bd85d	12713
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/source-file-inventory.txt	49fc85ea9c4a204175ae595e67dfa1f08104607c	16713
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/source-only-commits.txt	38a08b63b845265117ef860916ae81178527709e	46035
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase2-hardening/changed-files.txt	34fa6257b7621c39cdc6662574e2a6d4707ebeef	713
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase2-hardening/comparison.txt	9ed7378a6fe5fafd1f3d29ee68b228c0c2049032	8369
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase2-hardening/merge-tree.txt	ecc3da7ad4acea1f31d924df0de5a55b2ae1dc4a	5317
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase2-hardening/source-file-inventory.txt	b4340c252d6fd0ecafe5d2cd013272b3ee39d4ec	3968
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase2-hardening/source-only-commits.txt	aec69433aa1932530ae67c3ed120af3884125c26	11347
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-constitution-vision-2026-11-19/changed-files.txt	f366740657ba66f827880c3b9074761cd5799a6f	3007
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-constitution-vision-2026-11-19/comparison.txt	f070321ebade7565fc3ccc8a00975ea03736d0c9	19809
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-constitution-vision-2026-11-19/merge-tree.txt	604feebfb2732a602b793470920ea270086087e6	16737
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-constitution-vision-2026-11-19/source-file-inventory.txt	1c1ce01a5de97968d240f96969203080e938f85f	17591
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-constitution-vision-2026-11-19/source-only-commits.txt	6f2203c43475310b3c95c52d6c59f820f13ca5b7	21577
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-audit-archive-full/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-audit-archive-full/comparison.txt	37bfa1baef96d851eb4faaaeb280b8c33a7b04b2	531
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-audit-archive-full/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-audit-archive-full/source-file-inventory.txt	cc48dba6c19d610ebf5d3e1a96732b24a6799946	7654
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-audit-archive-full/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-audit-archive/changed-files.txt	cd6b4a8178ebf6dda97d6bdf862017a1703fa770	194
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-audit-archive/comparison.txt	35d2b0b6076cb7c43373b0cdbfb7577e6c5fed90	2040
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-audit-archive/merge-tree.txt	70b3ec9dbb4fba517caf3e04089e77f70e6d062a	1486
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-audit-archive/source-file-inventory.txt	4e98a4fc714f73bcd3ee82705da206dc63d12db8	7367
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-audit-archive/source-only-commits.txt	b74b8bc6b60d692ca43b9963ab90e935dd273b6a	1910
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-biometric-owner-review-policy-2026-11-20/changed-files.txt	82c9bbb7acc4ad7f084e9946fe514f79008f4d45	71
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-biometric-owner-review-policy-2026-11-20/comparison.txt	3baeec2d819e3c8a89183b9761a5abb2c2b4c8ce	962
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-biometric-owner-review-policy-2026-11-20/merge-tree.txt	aa4e4e3c66b0e47904d7202927f2923f3a763aa3	469
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-biometric-owner-review-policy-2026-11-20/source-file-inventory.txt	651b7b5f826951682a754049ab8bc0c755cece60	17970
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-biometric-owner-review-policy-2026-11-20/source-only-commits.txt	1c4c272cc15ac7b8c2c44c2f6a138c0cbcb2d23a	306
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-biometric-proof-gate-2026-11-20/changed-files.txt	e813f6c792cf464276e0173b3db77662f11a4e81	420
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-biometric-proof-gate-2026-11-20/comparison.txt	2d83784bd574f7ba6809d1d748eefd53fac4b35e	2758
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-biometric-proof-gate-2026-11-20/merge-tree.txt	1769cda31f74a68aaabc100b38118a80006da10c	2670
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-biometric-proof-gate-2026-11-20/source-file-inventory.txt	1ca1482a1bcbe2a9f3b8b5c4fa646b5bc415eb25	17901
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-biometric-proof-gate-2026-11-20/source-only-commits.txt	9bd955f67d74b30819b6e733427280f45c09cbce	1682
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/comparison.txt	4ef152503158f3c23d9d8fefecaf3b6398b9fe73	537
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/source-file-inventory.txt	186031b30aeff75031c893027d36346fa4aa73af	7698
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-governance-audit-2026-11-19/changed-files.txt	faaa1cdecc4989deca2d1c4ccafeb05957382ed5	62
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-governance-audit-2026-11-19/comparison.txt	6be1210992c4e32fd740087ba4184e2cc483de1e	1928
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-governance-audit-2026-11-19/merge-tree.txt	397d8f7a2637a4c92699e4e0151fec3bc648458d	433
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-governance-audit-2026-11-19/source-file-inventory.txt	e6ecbfacf00a9e9fa082f4f8a252862aa260b629	16340
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-governance-audit-2026-11-19/source-only-commits.txt	11b9de27965bdbb9451c86e979436f9a39c3f98f	1461
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-economy-selective-port-2026-11-19/changed-files.txt	03bfb495cde09a9e7acadd4c96b4c27c84344225	357
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-economy-selective-port-2026-11-19/comparison.txt	4088858a5434308212d6042424f882a6ee46b5ec	2275
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-economy-selective-port-2026-11-19/merge-tree.txt	30e8ca297df2cdb4c2a57e25a04fd66ba634484b	1861
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-economy-selective-port-2026-11-19/source-file-inventory.txt	a159430e9883fda753cebf8a9f6f83cad28a3c7d	16830
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-economy-selective-port-2026-11-19/source-only-commits.txt	729603c1ab48fe47672413f258c17afd52ee095f	1408
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-final-archive-v2/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-final-archive-v2/comparison.txt	35ab00914e9f3451444cd9d19aecf7a1c731399e	806
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-final-archive-v2/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-final-archive-v2/source-file-inventory.txt	cc48dba6c19d610ebf5d3e1a96732b24a6799946	7654
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-final-archive-v2/source-only-commits.txt	38cf153c58c2a51893da8f0cb107ee762768a1c6	460
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-group-call-capacity-2026-11-20-r2/changed-files.txt	f6e4a6d6353ace499629e6659679bcf3ed2d6a07	167
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-group-call-capacity-2026-11-20-r2/comparison.txt	5f369951a97ae9e75149e3baa67726844b1c050d	1449
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-group-call-capacity-2026-11-20-r2/merge-tree.txt	df21d7149ab7364a769568b796dfca95d412bf4c	589
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-group-call-capacity-2026-11-20-r2/source-file-inventory.txt	1ca1482a1bcbe2a9f3b8b5c4fa646b5bc415eb25	17901
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-group-call-capacity-2026-11-20-r2/source-only-commits.txt	0d54b4f8c34782c47bd0b1e3c4822c32938ad64c	727
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-group-call-capacity-2026-11-20/changed-files.txt	f6e4a6d6353ace499629e6659679bcf3ed2d6a07	167
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-group-call-capacity-2026-11-20/comparison.txt	5059cb5a62b35b363ec45633028349acc43bbc2b	1526
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-group-call-capacity-2026-11-20/merge-tree.txt	c044066e1d879243ff136ac53da964c18114f70d	960
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-group-call-capacity-2026-11-20/source-file-inventory.txt	435985884e8be0309063498bf6c130f78c090406	17847
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-group-call-capacity-2026-11-20/source-only-commits.txt	d0f7e43ca42df1a31b7988d173dd432dc0186ab1	884
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-independent-verification-cycles-2026-11-20/changed-files.txt	e516585c429d84c4b455455a94334c7937118009	434
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-independent-verification-cycles-2026-11-20/comparison.txt	b40a5214b89e49a4b23940d83793a014623c67e5	2634
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-independent-verification-cycles-2026-11-20/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-independent-verification-cycles-2026-11-20/source-file-inventory.txt	c66059be319bed8d364a2bea6018886f04fd62aa	17985
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-independent-verification-cycles-2026-11-20/source-only-commits.txt	ad3d82916e8ff3f1fb6068f5ca8705656ba132b0	1801
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-independent-verification-cycles-dev-2026-11-20/changed-files.txt	3fffb4483127ef65caf1fe564ed04ee40dcf9db0	435
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-independent-verification-cycles-dev-2026-11-20/comparison.txt	bdeef80ec5cf9b5519c892cbb378a600c2d474ae	2568
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-independent-verification-cycles-dev-2026-11-20/merge-tree.txt	1240f41e324704a997545348b494f6bde5e674b0	909
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-independent-verification-cycles-dev-2026-11-20/source-file-inventory.txt	f29f436015a019496faec1b63bd87c6eb781f441	17619
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-independent-verification-cycles-dev-2026-11-20/source-only-commits.txt	70a238505b7d5493be7ccc8845a52abfe4a6ce5a	1607
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/changed-files.txt	3a35ffc7c11646cf514c78b17ed70286f197bbe6	289
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/comparison.txt	39d8cca17df2cbe4a1e1636061f3b942a6e164ba	1916
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/merge-tree.txt	fb12b002e6bea8046cc9edc08e31fecb2e2c99ae	1961
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/source-file-inventory.txt	edb5a92a0a38d69805bb6551df587d3dae1a377f	7865
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/source-only-commits.txt	82b9521e305606c7c3fb8ed24c1060e9b1294a97	1052
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/changed-files.txt	c8aeb293357330797e57039140824b97be515bdd	199
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/comparison.txt	e1a21a9d2f0c1936d32c463b752c493f0b5547ac	1456
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/merge-tree.txt	bd7056f08d86c1eddcd114dd2b2c95cb6b9dc6d7	1129
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/source-file-inventory.txt	edb5a92a0a38d69805bb6551df587d3dae1a377f	7865
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/source-only-commits.txt	d82336948e39adbb715c6a0e1699ef44be9c81f6	688
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-mfa-signin/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-mfa-signin/comparison.txt	9543ba98515264fbe4d024ae1e10d270cf99b8f1	523
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-mfa-signin/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-mfa-signin/source-file-inventory.txt	9bf83a6c96ffa48c140324ba579e011993f56d2a	7827
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-mfa-signin/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-native-platform-scaffold/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-native-platform-scaffold/comparison.txt	e82c05201673ebf793d004a2ca0dde984b4c1303	537
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-native-platform-scaffold/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-native-platform-scaffold/source-file-inventory.txt	7af961917b5babcb1b370566a572de168962e49f	7782
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-native-platform-scaffold/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase1-phase2-hardening/changed-files.txt	52eaf02b244c5ef2af844771a23384ddd86410e3	39
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase1-phase2-hardening/comparison.txt	9ae1c8bb6bbe4a4a64f3c1e327cff6c1226c20a9	789
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase1-phase2-hardening/merge-tree.txt	c1cac8efd9f978d3e659babc2d95372684d28367	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase1-phase2-hardening/source-file-inventory.txt	bdbf6d0b1dfa4a1d64555a12df1e2b7499e2ee5f	7245
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase1-phase2-hardening/source-only-commits.txt	6c1c7dc007dc6cc109c343ffcb4d74d06731d552	128
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase1-unified-2026-11-19/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase1-unified-2026-11-19/comparison.txt	d2971bd99c52a2e1f3ed43e12a04cff4c8bfc967	537
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase1-unified-2026-11-19/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase1-unified-2026-11-19/source-file-inventory.txt	5547b5b10fb20cc877e1c90e8f7b502e688cd7a5	18335
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-phase1-unified-2026-11-19/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-pr3-port/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-pr3-port/comparison.txt	78b7300bc8afd69441dde2fc8e5cd3d27dca350c	521
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-pr3-port/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-pr3-port/source-file-inventory.txt	d52642457789ef3803935a662873a5800dcff658	7111
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-pr3-port/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-premium-effects/changed-files.txt	497b36405f92792e512cda71260ff7451c5548ca	150
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-premium-effects/comparison.txt	9bb1b97e1618f46c8f9db11603b6e88b0a89f966	1343
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-premium-effects/merge-tree.txt	07bf540688c3628738baa23315334e67d914f621	834
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-premium-effects/source-file-inventory.txt	2e5ad9dc5bd5484371e5549ebf371e9890fbc5bc	7249
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-premium-effects/source-only-commits.txt	a16398b9c32cbf2370ad87a8457d1453ebe0a2db	679
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-premium-features/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-premium-features/comparison.txt	bda32fdde1526820c81eb61da0fef5f197f15204	529
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-premium-features/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-premium-features/source-file-inventory.txt	5faa376552393b75b205445b347e53219103be7c	7208
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-premium-features/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-retention-approval-ci-repair-2026-11-19/changed-files.txt	a031dd0fa95c8ca62914a71ff9cf56f9da18a255	516
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-retention-approval-ci-repair-2026-11-19/comparison.txt	6647d686acd7d5df6b062a3b3f5dbf0ada9e6a5a	2948
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-retention-approval-ci-repair-2026-11-19/merge-tree.txt	081799d73c488f8c869ed2c7418f80d37a1d8d27	3708
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-retention-approval-ci-repair-2026-11-19/source-file-inventory.txt	3c3ba51aa1460c7c032ceb9d7dd95c9e9090765e	16280
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-retention-approval-ci-repair-2026-11-19/source-only-commits.txt	ac5179b4da16be65994064b2012e0cf4ddcfba75	2389
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-callable-deny-regressions-2026-11-20/changed-files.txt	562a5cc840d0009f7a74bb068a7bd947b8f7cf53	75
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-callable-deny-regressions-2026-11-20/comparison.txt	7146dc12d8fc0f5887d1c9c14ed4e5f1f9cd54e9	884
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-callable-deny-regressions-2026-11-20/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-callable-deny-regressions-2026-11-20/source-file-inventory.txt	435985884e8be0309063498bf6c130f78c090406	17847
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-callable-deny-regressions-2026-11-20/source-only-commits.txt	2293ccf6b376f7ddd8f7a8ec6b5f5662bfde7e77	152
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-after-retention-2026-11-19/changed-files.txt	f52b1598453aa04424d6069f6823c17424e76da0	601
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-after-retention-2026-11-19/comparison.txt	691bb7ef27fe5dc129671b4b2b958d45a4b3831d	3528
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-after-retention-2026-11-19/merge-tree.txt	cdb8fb865977daa796546b930e43e80656ee3a41	4658
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-after-retention-2026-11-19/source-file-inventory.txt	d1e17acedd8b1b9463da1120fad7b6b214aaaaed	16443
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-after-retention-2026-11-19/source-only-commits.txt	5b6af585f2dd43b9ab7b968a8e420cf2937b11d6	3098
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-consolidation-2026-11-19/changed-files.txt	a7af20b7725a57e32de70c9584be330f3b15aa29	276
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-consolidation-2026-11-19/comparison.txt	efff3247da86edf7ce64c85c8de7a6d5bc4357fb	1739
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-consolidation-2026-11-19/merge-tree.txt	19629f12792b5278117982b29b3448a3f0c8d202	2255
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-consolidation-2026-11-19/source-file-inventory.txt	d1e17acedd8b1b9463da1120fad7b6b214aaaaed	16443
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-consolidation-2026-11-19/source-only-commits.txt	8bddf0706bd31b188a57de014921c96d7c5d994d	848
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-final-2026-11-19/changed-files.txt	3e734be0e9cd92fd13a25b37d08a2737c3994e82	825
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-final-2026-11-19/comparison.txt	268e82f9548738c1a29f10c11222e5435e9453a6	5185
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-final-2026-11-19/merge-tree.txt	0233b678177acd546d62122030be99bc021ac939	6086
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-final-2026-11-19/source-file-inventory.txt	d1e17acedd8b1b9463da1120fad7b6b214aaaaed	16443
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-role-capacity-final-2026-11-19/source-only-commits.txt	46420949c62916bb1851e9c1d0e51a7cc0cf2091	5628
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-room-audio-duration-enforcement/changed-files.txt	12b8682f38baefe129f408d3bcd56735039f2b50	392
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-room-audio-duration-enforcement/comparison.txt	7d70a2fb8278bd6db13c86c214dfb1bd0b30f4a6	2071
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-room-audio-duration-enforcement/merge-tree.txt	d3a10843660056327fed7e5f566a1e24b2d7f8c9	3334
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-room-audio-duration-enforcement/source-file-inventory.txt	b0227d7f5ebc887e698f1c7a9f3e000e2c1692fd	11804
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-room-audio-duration-enforcement/source-only-commits.txt	66854b694ee67e2c6d00bbad8e70c3a7b3e9ac47	719
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-room-events/changed-files.txt	3a5a65a3d8acb38e9943b98509af189c36f9cb61	129
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-room-events/comparison.txt	42aded53543f245846c7f7004ae2437a40de2b2b	1330
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-room-events/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-room-events/source-file-inventory.txt	82e7f0b8aad0fef4004a1d43622cc9cf548a03c5	7618
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-room-events/source-only-commits.txt	3b92425fc4c10ce29220ac43f73148c2fb632237	724
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-safety-ui/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-safety-ui/comparison.txt	33432118fd34cee4da0efbeeae97f77a37a0217b	522
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-safety-ui/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-safety-ui/source-file-inventory.txt	d52642457789ef3803935a662873a5800dcff658	7111
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-safety-ui/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-step1-role-reconcile-2026-11-19/changed-files.txt	cc46159897f95f4db5725a7a8aed3f2ffcda243e	906
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-step1-role-reconcile-2026-11-19/comparison.txt	eea8f8d88a43ed7572b895fda8921ff92e181692	4867
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-step1-role-reconcile-2026-11-19/merge-tree.txt	8fd5f7a2a64987505ef0f1e6951d92ac564ab794	6402
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-step1-role-reconcile-2026-11-19/source-file-inventory.txt	096a8858ccdd2f2cba9b4b3ec8a311ace3116339	16497
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-step1-role-reconcile-2026-11-19/source-only-commits.txt	ceb46e88a4de3b43624e66dbdeda7bc05a06b7dc	4460
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-coverage/changed-files.txt	e47a0190ad0e2a750c78cf96f621e7ce9a3255c5	93
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-coverage/comparison.txt	bc76b047d5f3e48a472588116a9c43fe84cfe1de	1022
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-coverage/merge-tree.txt	17e5cba376eb7dfa3555943bcd194727fdfb55af	889
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-coverage/source-file-inventory.txt	cc48dba6c19d610ebf5d3e1a96732b24a6799946	7654
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-coverage/source-only-commits.txt	d7cb0735b87832727d6394000a82436c72765bf7	284
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-hardening-v2/changed-files.txt	c67202c61690fefa0da680ce3fd9e856f1c23e88	62
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-hardening-v2/comparison.txt	41dfdb9a8645f352bc8a6be63672a62f89064d94	853
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-hardening-v2/merge-tree.txt	a66d910b6951d79fd4d5b933f952cc86265697d7	543
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-hardening-v2/source-file-inventory.txt	82e7f0b8aad0fef4004a1d43622cc9cf548a03c5	7618
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-hardening-v2/source-only-commits.txt	d06a1113162c0b5655f3ad3368990fa6dd9377f8	151
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-hardening/changed-files.txt	c44cfd9c1cb9e533997f2689bd4470a75593ff8c	123
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-hardening/comparison.txt	aca4832ee6b750813b61a9a636e2fa23603cdf48	1037
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-hardening/merge-tree.txt	5633c10cdcb0c74327959cbbbd77c948a301be8f	615
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-hardening/source-file-inventory.txt	a619ddb4e08a85788bc2cd787c2458f72dff31d8	7567
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-entitlement-hardening/source-only-commits.txt	c4c7001463bb98290c085fa0bc1b045f9ee91463	293
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/changed-files.txt	14236f8036d11b33b03b9f2254e6ec631589c00a	135
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/comparison.txt	1a8c20696ccba960f575a306552abfe970c1dea9	1239
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/merge-tree.txt	5c327d61987235d74e7df1c9099b4ff5c9918f61	1051
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/source-file-inventory.txt	edb5a92a0a38d69805bb6551df587d3dae1a377f	7865
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/source-only-commits.txt	ded3b1bf28de4a3b49e384460748033e6f9b097f	540
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-super-owner-biometric-state-machine-2026-11-20/changed-files.txt	2a9e28141f426c343fe19b23a7473e3246c8ffd9	236
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-super-owner-biometric-state-machine-2026-11-20/comparison.txt	0c4f1bb575bf9f06e9048a2aa9c427c6dd0607c1	1621
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-super-owner-biometric-state-machine-2026-11-20/merge-tree.txt	5c0c3514903cc47d6712d5476ee38d8d6d8477ba	465
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-super-owner-biometric-state-machine-2026-11-20/source-file-inventory.txt	4f7370f3ceeb9d98be9962b09dd98bf21f597850	18139
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-super-owner-biometric-state-machine-2026-11-20/source-only-commits.txt	cf768b65fd57d91b2ba35a5a0063745e5f4a0296	898
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/changed-files.txt	c0319ed5d929acdbdb396a0e484fe66e79550b78	492
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/comparison.txt	f6adefdb0e531b93d6bd0ce24533d879070d2ba3	4426
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/merge-tree.txt	95a7e960ed381dfa25cf1375523bee671708dddf	2756
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/source-file-inventory.txt	e4fe61e276ef2f84a1e76e0d3590253b85a40cc2	8301
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/source-only-commits.txt	a1d26a4cca39e0ee452750169226ac3dd088b1c5	5313
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final-v2/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final-v2/comparison.txt	0bf4aa025ecdbfabfe8e0f675240d87528aa974b	529
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final-v2/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final-v2/source-file-inventory.txt	c4e70bee6a18db38380c477fc056628eca64a572	7074
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final-v2/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final-v3/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final-v3/comparison.txt	faa78cf730976d4a957f32ff05f5a0063983ebb6	529
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final-v3/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final-v3/source-file-inventory.txt	b25e62d6521ac73dc6842e1e65379912a82728a2	7408
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final-v3/source-only-commits.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final/changed-files.txt	901d5ace87caaac158a12a59cba4280704bd1f04	193
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final/comparison.txt	18614cc1df0efa45b94611af8a821ab033c98eb6	2112
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final/merge-tree.txt	0b77f94c3767d61f0292eb7518d6dada48f7f3dc	1838
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final/source-file-inventory.txt	c4e70bee6a18db38380c477fc056628eca64a572	7074
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-final/source-only-commits.txt	cfdeeed75bb5dcd1596c192a9b0bd2895227f8f1	2216
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-release/changed-files.txt	413ae1c30c293f7c4c6b740943cde102f18bd4e3	161
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-release/comparison.txt	7a309d4aa9d558072b05707c3d92601d8e3a0181	1285
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-release/merge-tree.txt	8874e99032ae5a389cf57faf046202f497f1022c	719
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-release/source-file-inventory.txt	36e27e86f5f141356a450466c9d88fc5b33538ca	7028
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-release/source-only-commits.txt	3feb4fbaa98e054e74929de214e3dd21d181643a	512
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/changed-files.txt	f8f68c3b4eded095e42de374123f86e248945a78	3211
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/comparison.txt	4a6e377788df6fdae932f753c608846c17bf8fe6	31937
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/merge-tree.txt	134abb86f9a34ed9a11eaaff108baae2b31bd85d	12713
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/source-file-inventory.txt	49fc85ea9c4a204175ae595e67dfa1f08104607c	16713
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/source-only-commits.txt	38a08b63b845265117ef860916ae81178527709e	46035
 docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_phase1-advertising-callable-auth-2026-11-20/changed-files.txt	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0
 docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_phase1-advertising-callable-auth-2026-11-20/comparison.txt	ae1b3fed59b1e783263598534588feee50dcf96a	548
 docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_phase1-advertising-callable-auth-2026-11-20/merge-tree.txt	33ee1c868bfb632df8226daaa963ab8bd25cedeb	41
@@ -735,49 +735,49 @@ docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/cod
 docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_featured-ads-secure-lifecycle-20261118.txt	53ecca56d0aad2f4151ed68baa9a61a6ac6262ff	20689
 docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_featured-ads-serving-foundation.txt	3e8efe0ac4e7f3b20caa3c25de727cb7c0c7b2c8	14443
 docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_governance-biometric-integration-2026-11-19.txt	3552184c252873bc7a809eaaba0d4403012ca2b7	10666
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawda-phase2-hardening.txt	6d954b146457d261da38a6aaefdd8554bb65a306	8087
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawda-unified-constitution-vision-2026-11-19.txt	06ecf966e09eda04d7119640c1f11063e58d1a28	18440
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-audit-archive-full.txt	9a5bf82aa8aa5a1a2e6643124fcb22688fb75312	293
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-audit-archive.txt	7b5744fb1cedcec4807d72a21a55b34b3b8255d5	1758
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-biometric-owner-review-policy-2026-11-20.txt	16b388106279ecb0d6b2ff171eb7103100424205	680
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-biometric-proof-gate-2026-11-20.txt	a91425a520c5d62f5bf76acfccb48d9f4a2adeef	2212
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-deep-audit-profile-store.txt	2f95677d91d74dcb594775a43d3906b19209783a	305
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-deep-governance-audit-2026-11-19.txt	66c217de343cd27646d26801ebcb020d6dcbc305	1219
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-economy-selective-port-2026-11-19.txt	3db5ff279fca1bef9ae801086d9020085453e8dc	1993
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-final-archive-v2.txt	25e27680d61ad06adb631dcddddee559c458968f	527
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-group-call-capacity-2026-11-20-r2.txt	ec9dcdacdcf6c01059e2b6355e7c89114aa2e17d	1167
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-group-call-capacity-2026-11-20.txt	1bf3d4ab4820396d269b8b9720185223ec6eed49	1244
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-independent-verification-cycles-2026-11-20.txt	7a94b6bb463d228fdb17009ecf657e2ce57caea3	2355
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-independent-verification-cycles-dev-2026-11-20.txt	a4ecf52b9154545f6681fd1af5e928c91affe0a2	2286
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox-rebased.txt	005715f123c35cf6cc64b88d683a5366cd887ec8	1634
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox.txt	ef5ec262f3655b8147110a3fa989aca04d33a4f0	1174
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-mfa-signin.txt	f1a8400714f1978f9ab33f63d8b236dd3dc32194	277
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-native-platform-scaffold.txt	4b890bdb848133c85e084ab95a773e73378fa7d7	305
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-phase1-phase2-hardening.txt	608d3b458af8b711f1d28fb2d70ba935961c63cb	510
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-phase1-unified-2026-11-19.txt	db7c77450f74765799ac97c0dbce27e5bd2bd02f	306
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-pr3-port.txt	13ce64cfb2624430da16f4703ee4672557fc4132	273
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-premium-effects.txt	ebda2e5351f11c101b55512b30fe9972cbc96ccd	1061
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-premium-features.txt	de841b8501aaf36101ad39ea7a0ffc65edff64e6	289
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-retention-approval-ci-repair-2026-11-19.txt	9f9993a62a890be525b78aaf402c782e34fce7e7	2666
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-role-callable-deny-regressions-2026-11-20.txt	c6173d12e65966b4406ea4879d3c3447496ad32c	605
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-role-capacity-after-retention-2026-11-19.txt	7bb00fbb7d2f144a28f649f4065dca20bd072c75	3246
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-role-capacity-consolidation-2026-11-19.txt	3a43974a375e30fdde47ff1fce32e3802d662046	1457
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-role-capacity-final-2026-11-19.txt	6c4ca8355814666629f95858811a2a9e46b6ce75	4903
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-room-audio-duration-enforcement.txt	f409a100ab63646b61dce55ea5f688c4c976df93	1789
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-room-events.txt	dbb1c615c86dc3d51077f6fecc9c262d82194c9e	1051
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-safety-ui.txt	1d885ee55de26ef3e113cc5d0970c9b906083093	275
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-step1-role-reconcile-2026-11-19.txt	553bf5a751a2c4daf7a29738e7b36b718410b16e	4523
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-store-entitlement-coverage.txt	599b35deda7b5512622899fe3b815b6ba8f19e7d	740
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-store-entitlement-hardening-v2.txt	27e16988c1693fffbdd4f991b12fb0878c8eb99a	571
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-store-entitlement-hardening.txt	777fcc5dc2b89f6c8ff1b778eb452631ff035dc5	755
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-store-wallet-entitlement-closure.txt	ae7314c1095847985e503e31d147763bca06c2c9	957
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-super-owner-biometric-state-machine-2026-11-20.txt	5949e9208a2bd46a8228a3b12c320f5e23470ddf	1339
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-test-account-system.txt	62ebb29105be0eef0b3f92332115b8dbcbe6eac6	4144
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-final-v2.txt	6a4a291dbb11bf2ae2fecccfbd516623ec97dcd7	289
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-final-v3.txt	30c06f7f277ca73d64cccc1cc6fe3bc17449f07d	289
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-final.txt	2381702175b8f8f0ab2d2d56009b735277c749b1	1830
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-release.txt	a0188219e127eafb4112eaec0e987d038b1e70c8	1003
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-test-2026-11-18.txt	a35bfc33b2818845f60ba8add5498b3e37c2cd3a	31406
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-phase2-hardening.txt	6d954b146457d261da38a6aaefdd8554bb65a306	8087
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-constitution-vision-2026-11-19.txt	06ecf966e09eda04d7119640c1f11063e58d1a28	18440
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-audit-archive-full.txt	9a5bf82aa8aa5a1a2e6643124fcb22688fb75312	293
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-audit-archive.txt	7b5744fb1cedcec4807d72a21a55b34b3b8255d5	1758
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-biometric-owner-review-policy-2026-11-20.txt	16b388106279ecb0d6b2ff171eb7103100424205	680
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-biometric-proof-gate-2026-11-20.txt	a91425a520c5d62f5bf76acfccb48d9f4a2adeef	2212
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-deep-audit-profile-store.txt	2f95677d91d74dcb594775a43d3906b19209783a	305
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-deep-governance-audit-2026-11-19.txt	66c217de343cd27646d26801ebcb020d6dcbc305	1219
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-economy-selective-port-2026-11-19.txt	3db5ff279fca1bef9ae801086d9020085453e8dc	1993
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-final-archive-v2.txt	25e27680d61ad06adb631dcddddee559c458968f	527
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-group-call-capacity-2026-11-20-r2.txt	ec9dcdacdcf6c01059e2b6355e7c89114aa2e17d	1167
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-group-call-capacity-2026-11-20.txt	1bf3d4ab4820396d269b8b9720185223ec6eed49	1244
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-independent-verification-cycles-2026-11-20.txt	7a94b6bb463d228fdb17009ecf657e2ce57caea3	2355
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-independent-verification-cycles-dev-2026-11-20.txt	a4ecf52b9154545f6681fd1af5e928c91affe0a2	2286
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-member-inbox-rebased.txt	005715f123c35cf6cc64b88d683a5366cd887ec8	1634
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-member-inbox.txt	ef5ec262f3655b8147110a3fa989aca04d33a4f0	1174
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-mfa-signin.txt	f1a8400714f1978f9ab33f63d8b236dd3dc32194	277
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-native-platform-scaffold.txt	4b890bdb848133c85e084ab95a773e73378fa7d7	305
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-phase1-phase2-hardening.txt	608d3b458af8b711f1d28fb2d70ba935961c63cb	510
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-phase1-unified-2026-11-19.txt	db7c77450f74765799ac97c0dbce27e5bd2bd02f	306
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-pr3-port.txt	13ce64cfb2624430da16f4703ee4672557fc4132	273
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-premium-effects.txt	ebda2e5351f11c101b55512b30fe9972cbc96ccd	1061
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-premium-features.txt	de841b8501aaf36101ad39ea7a0ffc65edff64e6	289
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-retention-approval-ci-repair-2026-11-19.txt	9f9993a62a890be525b78aaf402c782e34fce7e7	2666
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-role-callable-deny-regressions-2026-11-20.txt	c6173d12e65966b4406ea4879d3c3447496ad32c	605
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-role-capacity-after-retention-2026-11-19.txt	7bb00fbb7d2f144a28f649f4065dca20bd072c75	3246
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-role-capacity-consolidation-2026-11-19.txt	3a43974a375e30fdde47ff1fce32e3802d662046	1457
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-role-capacity-final-2026-11-19.txt	6c4ca8355814666629f95858811a2a9e46b6ce75	4903
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-room-audio-duration-enforcement.txt	f409a100ab63646b61dce55ea5f688c4c976df93	1789
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-room-events.txt	dbb1c615c86dc3d51077f6fecc9c262d82194c9e	1051
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-safety-ui.txt	1d885ee55de26ef3e113cc5d0970c9b906083093	275
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-step1-role-reconcile-2026-11-19.txt	553bf5a751a2c4daf7a29738e7b36b718410b16e	4523
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-store-entitlement-coverage.txt	599b35deda7b5512622899fe3b815b6ba8f19e7d	740
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-store-entitlement-hardening-v2.txt	27e16988c1693fffbdd4f991b12fb0878c8eb99a	571
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-store-entitlement-hardening.txt	777fcc5dc2b89f6c8ff1b778eb452631ff035dc5	755
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-store-wallet-entitlement-closure.txt	ae7314c1095847985e503e31d147763bca06c2c9	957
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-super-owner-biometric-state-machine-2026-11-20.txt	5949e9208a2bd46a8228a3b12c320f5e23470ddf	1339
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-test-account-system.txt	62ebb29105be0eef0b3f92332115b8dbcbe6eac6	4144
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-final-v2.txt	6a4a291dbb11bf2ae2fecccfbd516623ec97dcd7	289
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-final-v3.txt	30c06f7f277ca73d64cccc1cc6fe3bc17449f07d	289
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-final.txt	2381702175b8f8f0ab2d2d56009b735277c749b1	1830
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-release.txt	a0188219e127eafb4112eaec0e987d038b1e70c8	1003
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-test-2026-11-18.txt	a35bfc33b2818845f60ba8add5498b3e37c2cd3a	31406
 docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_phase1-advertising-callable-auth-2026-11-20.txt	1d277a9b00afc85974a7d67698dab96d0c722b97	328
 docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_phase1-branch-governance-audit-2026-11-20.txt	0700fcc973c5ef221cf1689f20d3aa6dc1025dda	577
 docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_phase1-ci-coverage-role-store-2026-11-20.txt	eec65078f721368a7beab07e53e6d77f57f51b99	496
@@ -814,19 +814,19 @@ docs/audit/termux/unified-integration/20261121T060105Z-termux/INTEGRATED-FILE-CH
 docs/audit/termux/unified-integration/20261121T060105Z-termux/INTEGRATION-STAT.txt	e2166f89c6701a3a9df9b3b0392a85a673423262	114
 docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_canonical-role-terminology-owner-confirmation-2026-11-19.log	0bfd8d3d80cd002a73933a242015a9d4406a9c31	282
 docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_economic-phase-controlled-integration-2026-11-19.log	73aa57fa4f4c3c141293e870bce5d8a31bd65d1f	684
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-audit-archive.log	97fb08a9b9aec425f2a8ee6989a6958218cf8f4a	629
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-biometric-owner-review-policy-2026-11-20.log	6c28aae1a03cbb02af1eea501d35c4854428c7b6	255
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-biometric-proof-gate-2026-11-20.log	ef22e409687eb70542f9a7bdcf165902c682db24	1004
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-deep-governance-audit-2026-11-19.log	da9f6b710b25104de7b6c484a16bce6c980d00b1	237
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-economy-selective-port-2026-11-19.log	8ec87ff34bcf6fb82e56a6b5ea847c66f29c60df	691
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-final-archive-v2.log	7859960a70da1db5c0ec522e029314207abadec9	34
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-phase1-phase2-hardening.log	eb822313918a0a41be3474aaa35392f53518da77	205
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-room-events.log	f302a645416c2d000ad7cb298421b2c756f842e1	70
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-store-wallet-entitlement-closure.log	e7092e7f8815c4e74dc623116b37acfb99b023a5	526
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-super-owner-biometric-state-machine-2026-11-20.log	78f6e0d5c42c1597133cc2542892ad1d81bcac95	253
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-test-account-system.log	cc75033c4d8d8355c6ff509a263725ff0aca08f1	1160
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-unified-final.log	5309339d577a52ca5fdbd517068ba7944dd8119c	687
-docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-unified-release.log	20a9a23b4661855a96cf9abdf7ade5bf86bb691f	278
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-audit-archive.log	97fb08a9b9aec425f2a8ee6989a6958218cf8f4a	629
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-biometric-owner-review-policy-2026-11-20.log	6c28aae1a03cbb02af1eea501d35c4854428c7b6	255
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-biometric-proof-gate-2026-11-20.log	ef22e409687eb70542f9a7bdcf165902c682db24	1004
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-deep-governance-audit-2026-11-19.log	da9f6b710b25104de7b6c484a16bce6c980d00b1	237
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-economy-selective-port-2026-11-19.log	8ec87ff34bcf6fb82e56a6b5ea847c66f29c60df	691
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-final-archive-v2.log	7859960a70da1db5c0ec522e029314207abadec9	34
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-phase1-phase2-hardening.log	eb822313918a0a41be3474aaa35392f53518da77	205
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-room-events.log	f302a645416c2d000ad7cb298421b2c756f842e1	70
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-store-wallet-entitlement-closure.log	e7092e7f8815c4e74dc623116b37acfb99b023a5	526
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-super-owner-biometric-state-machine-2026-11-20.log	78f6e0d5c42c1597133cc2542892ad1d81bcac95	253
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-test-account-system.log	cc75033c4d8d8355c6ff509a263725ff0aca08f1	1160
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-unified-final.log	5309339d577a52ca5fdbd517068ba7944dd8119c	687
+docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-unified-release.log	20a9a23b4661855a96cf9abdf7ade5bf86bb691f	278
 docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_phase1-branch-governance-audit-2026-11-20.log	7859960a70da1db5c0ec522e029314207abadec9	34
 docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_phase1-ci-coverage-role-store-2026-11-20.log	ab207f5de4facd5c46d0e308bbaf008a5e2c7430	179
 docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_phase1-ci-evidence-2026-11-20.log	47549e35dd34b1da29651b96acd16e1a2ff5e4ab	223
@@ -862,27 +862,27 @@ docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md	80b3502f6e96d6968405d98831b65
 docs/IMPLEMENTATION_TRACEABILITY.md	716003d5e98b804f2bb6445585c763fe24a9dd3d	143113
 docs/LEGAL_CONTRACT_ACCESS_AND_LIFECYCLE_GOVERNANCE_2026.md	6ce33fad2d82ec97ffc6f591fc1e87c7d7112bee	13071
 docs/LEGAL_GOVERNANCE_DOCUMENT_CONTROL_AUDIT_2026-11-19.md	ff0c12d0dc3fb3819127ba7fd7f22864cf1e4eb9	17128
-docs/legal-governance/MAWDDA_CONTRACTS_PACKAGE_APPROVAL_REGISTER_2026.md	119cb0eb1584ff22c1c1e3f3ca20702a05ccb6fb	9662
+docs/legal-governance/x_mood_CONTRACTS_PACKAGE_APPROVAL_REGISTER_2026.md	119cb0eb1584ff22c1c1e3f3ca20702a05ccb6fb	9662
 docs/LOCAL_BIOMETRIC_INTEGRATION.md	d99a230607707a022765ef76c741723fc527850b	7622
 docs/MAIN_HOME_NAVIGATION_AND_ADS_INTEGRATION_PLAN_2026-11-21.md	c27454ab0dd2f35d36ad1e117ce7965b5208faf8	10013
-docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md	9ee596af6be3ea7633054adae4d1e5557708a587	93911
-docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md	899ae7200dd547f30f4adb614278bf21381ea34d	28182
-docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md	7a8a2a4a489470c7ef2f6df6b122cbcdc94a5119	5087
-docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md	23a2b3784dafaac7c12a533fe7cb661709dc3081	42568
-docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md	a51e99309d9be3bdd4ee3497e4a1bc31d0a31fd9	15005
-docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md	12a079ef993bfcf18eb0fa4d5d6d75ed6ef0fffc	12921
-docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md	33322e6cc39fc8991d34256a7106af20d22f3bc8	61043
-docs/MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md	ab38004b66cb0602610004ad275ba90823262db4	22722
-docs/MAWADDA_PRODUCT_CONSTITUTION.md	32eb9e62943361fb609a4bf00c6f45148eaf48f4	108383
-docs/MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md	2e897d3a0d86d877302f4e319885ea21b33e464b	38103
-docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md	fffd3d2643e84e9a994f69e0ace62d73730c3add	41217
-docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md	e475647d96f1b028cd687e85720f5f0c77d0e200	15362
-docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md	01f19bb53e1528741ac7d5567b75c7203dd3ef69	12171
-docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md	2da82c63373e42628dc239d38c47bce36666c4f4	35514
-docs/MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md	5efbfae86d021c8d79cf6577326e65d07f419611	42070
-docs/MAWDDA_MINI_PLATFORM_PERSONA_JOURNEYS.md	09ef29d86d336de89d9661fd93d1a70f59b1b5c9	7162
-docs/MAWDDA_PLATFORM_STATUS_2026.md	7832aced80946dbc06ed071b658961f0915750a8	26765
-docs/MAWDDA_ZERO_COST_FIRST_LAUNCH_ECONOMY_PLAN.md	1b0dbd669aa7bded9b8f71a106acee52f84b1dc5	16282
+docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md	9ee596af6be3ea7633054adae4d1e5557708a587	93911
+docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md	899ae7200dd547f30f4adb614278bf21381ea34d	28182
+docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md	7a8a2a4a489470c7ef2f6df6b122cbcdc94a5119	5087
+docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md	23a2b3784dafaac7c12a533fe7cb661709dc3081	42568
+docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md	a51e99309d9be3bdd4ee3497e4a1bc31d0a31fd9	15005
+docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md	12a079ef993bfcf18eb0fa4d5d6d75ed6ef0fffc	12921
+docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md	33322e6cc39fc8991d34256a7106af20d22f3bc8	61043
+docs/x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md	ab38004b66cb0602610004ad275ba90823262db4	22722
+docs/x_mood_PRODUCT_CONSTITUTION.md	32eb9e62943361fb609a4bf00c6f45148eaf48f4	108383
+docs/x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md	2e897d3a0d86d877302f4e319885ea21b33e464b	38103
+docs/x_mood_UNIFIED_CONSTITUTION_2026.md	fffd3d2643e84e9a994f69e0ace62d73730c3add	41217
+docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md	e475647d96f1b028cd687e85720f5f0c77d0e200	15362
+docs/x_mood_ADVERTISING_AND_REWARDS_SPEC.md	01f19bb53e1528741ac7d5567b75c7203dd3ef69	12171
+docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md	2da82c63373e42628dc239d38c47bce36666c4f4	35514
+docs/x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md	5efbfae86d021c8d79cf6577326e65d07f419611	42070
+docs/x_mood_MINI_PLATFORM_PERSONA_JOURNEYS.md	09ef29d86d336de89d9661fd93d1a70f59b1b5c9	7162
+docs/x_mood_PLATFORM_STATUS_2026.md	7832aced80946dbc06ed071b658961f0915750a8	26765
+docs/x_mood_ZERO_COST_FIRST_LAUNCH_ECONOMY_PLAN.md	1b0dbd669aa7bded9b8f71a106acee52f84b1dc5	16282
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/00-local-state.txt	15103305b72461f1dd14a4157912b18b32a192c3	13753
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/01-all-branches.txt	99bbb597e7e85996b4f1c8e3fd64212e6f096dad	20493
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/02-project-inventory.txt	8d3a6f25012dd1147629a59651cf3a63ec463354	19934
@@ -903,49 +903,49 @@ docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_econo
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_featured-ads-secure-lifecycle-20261118.txt	f7fe415b34022d6e6f3f9d7278757dca34e43193	6260
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_featured-ads-serving-foundation.txt	f5676541a3c0d491ff6c94e219010b9e06de61bd	3550
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_governance-biometric-integration-2026-11-19.txt	c6236a4f7f61e43c0dbd8a3e4b4b244c826bf3ed	4347
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-phase2-hardening.txt	b53c201fc5455672fcf17fd6c965a8e33007c408	2410
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt	4e376a71d7667fc1ccfba75e6ee5c28a503c7b93	7247
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive-full.txt	c7871eac7af6966b920cdd9aed86cdf11ceeebda	188
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive.txt	58ec4957fe6039cdba9c0a1a67e63100742f6e0b	784
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-biometric-owner-review-policy-2026-11-20.txt	6da135bbd9fd823dc57f4ade8976f37433b9d376	395
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-biometric-proof-gate-2026-11-20.txt	d04b6a3e5dcf3aaad21e43a2e165ea0efefcbeeb	1300
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-audit-profile-store.txt	092b90d2fcd7490ec2f303760086493d4474d9f9	194
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt	79c0b68968ce8c845a33cda1deb6d1b7f9805e38	379
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-economy-selective-port-2026-11-19.txt	206aefb3e1b8932bae6f7e15985bc0ccab1007c6	1205
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-final-archive-v2.txt	70564bb8f1a907362074b6bcd8c423d4d60bfbd8	186
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-group-call-capacity-2026-11-20-r2.txt	38831931e165dd814f8c3785e1604405337093e8	690
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-group-call-capacity-2026-11-20.txt	0971b75d7b2ef8b35daa329fadf24eaa59ac0fd4	687
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-independent-verification-cycles-2026-11-20.txt	c39a0b801386cf1c884e2accf1007e54f7c93923	1313
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-independent-verification-cycles-dev-2026-11-20.txt	5009320c4370b50eb86eb40fa7f2e8a13961b679	1360
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox-rebased.txt	cda74b9f5a0a0b3226fac14cec39afd2d3853a75	993
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox.txt	c897d191f3965130a57b9f6d233aef2141f8a83c	757
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-mfa-signin.txt	a6247bae3e62725cdb26afd50b2bcc84ca734281	180
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-native-platform-scaffold.txt	442543c5d792530440ae2f28ed6d5e3a1dcd7262	194
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-phase1-phase2-hardening.txt	4330b62deb2eaded650333f33c944a06dc73f0a0	346
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-phase1-unified-2026-11-19.txt	a90c0005cadf77a8e2d1892f0edc9126f455a526	194
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-pr3-port.txt	eca4674c67a8e192819459c4d2da77f74a69e69b	178
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-premium-effects.txt	aaa108939dff8bc910d25b3940912fc42b7fb920	650
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-premium-features.txt	166c6ab4ca5ccb62a083f6731ed9af3ba911c908	186
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt	b9b5911f167e6de99701cbe53d46a46730f26c17	1409
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-callable-deny-regressions-2026-11-20.txt	a4c969d6da539931100c1c1c8665f9bdf3da08df	399
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-after-retention-2026-11-19.txt	d25c98acc8fdc8b45a3dc0fd6c4be6a7b6536290	1649
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-consolidation-2026-11-19.txt	0c912a509004d363d04245fb11d35c15a49f1235	928
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-final-2026-11-19.txt	49308e5f226b6b3eea2043f62c2d3054ce8a265a	2118
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-room-audio-duration-enforcement.txt	d6d092238209d100b5851275e6244bff9faa6748	1322
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-room-events.txt	e88e067fff8c36120f9b4175224ccc3fcd674c8b	599
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-safety-ui.txt	fe1c19e11a4f997eeb182317fb7eb88d00d93410	179
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-step1-role-reconcile-2026-11-19.txt	05edf2d3a90e27f57876e09e67ad795df2faa535	2313
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-entitlement-coverage.txt	c6efc7997e93a35fe25bf6d76c20a6c163cd807f	491
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-entitlement-hardening-v2.txt	58e18b6109c7d5d2eeacb749de10c8c4feb43608	377
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-entitlement-hardening.txt	83b552f7f0c63354e0578e9d1788354cdde68bf8	496
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-wallet-entitlement-closure.txt	a2009d74f571a359ed883c6189aa5094205e8915	594
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-super-owner-biometric-state-machine-2026-11-20.txt	0497eefa620ff5de85a98f863e20e8488d240a97	752
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-test-account-system.txt	564258874bb5cd8c0e2dbf44d2ef09d52a76dbca	1463
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-final-v2.txt	40030d4f241129b8bfc5e277089dd92b80934802	186
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-final-v3.txt	49dba7c446623ef1563174bbe0d1e09c0ee4d6e9	186
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-final.txt	16094f67b9d86d93f69bb944273a889a50f98972	772
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-release.txt	b62b58b2956386cf8b284080a8af54e1a07f7730	685
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-test-2026-11-18.txt	1696e9c160edc3f7a0e01063557cf9358ea82aee	8275
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-phase2-hardening.txt	b53c201fc5455672fcf17fd6c965a8e33007c408	2410
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt	4e376a71d7667fc1ccfba75e6ee5c28a503c7b93	7247
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-audit-archive-full.txt	c7871eac7af6966b920cdd9aed86cdf11ceeebda	188
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-audit-archive.txt	58ec4957fe6039cdba9c0a1a67e63100742f6e0b	784
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-biometric-owner-review-policy-2026-11-20.txt	6da135bbd9fd823dc57f4ade8976f37433b9d376	395
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-biometric-proof-gate-2026-11-20.txt	d04b6a3e5dcf3aaad21e43a2e165ea0efefcbeeb	1300
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-deep-audit-profile-store.txt	092b90d2fcd7490ec2f303760086493d4474d9f9	194
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-deep-governance-audit-2026-11-19.txt	79c0b68968ce8c845a33cda1deb6d1b7f9805e38	379
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-economy-selective-port-2026-11-19.txt	206aefb3e1b8932bae6f7e15985bc0ccab1007c6	1205
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-final-archive-v2.txt	70564bb8f1a907362074b6bcd8c423d4d60bfbd8	186
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-group-call-capacity-2026-11-20-r2.txt	38831931e165dd814f8c3785e1604405337093e8	690
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-group-call-capacity-2026-11-20.txt	0971b75d7b2ef8b35daa329fadf24eaa59ac0fd4	687
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-independent-verification-cycles-2026-11-20.txt	c39a0b801386cf1c884e2accf1007e54f7c93923	1313
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-independent-verification-cycles-dev-2026-11-20.txt	5009320c4370b50eb86eb40fa7f2e8a13961b679	1360
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-member-inbox-rebased.txt	cda74b9f5a0a0b3226fac14cec39afd2d3853a75	993
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-member-inbox.txt	c897d191f3965130a57b9f6d233aef2141f8a83c	757
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-mfa-signin.txt	a6247bae3e62725cdb26afd50b2bcc84ca734281	180
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-native-platform-scaffold.txt	442543c5d792530440ae2f28ed6d5e3a1dcd7262	194
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-phase1-phase2-hardening.txt	4330b62deb2eaded650333f33c944a06dc73f0a0	346
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-phase1-unified-2026-11-19.txt	a90c0005cadf77a8e2d1892f0edc9126f455a526	194
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-pr3-port.txt	eca4674c67a8e192819459c4d2da77f74a69e69b	178
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-premium-effects.txt	aaa108939dff8bc910d25b3940912fc42b7fb920	650
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-premium-features.txt	166c6ab4ca5ccb62a083f6731ed9af3ba911c908	186
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-retention-approval-ci-repair-2026-11-19.txt	b9b5911f167e6de99701cbe53d46a46730f26c17	1409
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-role-callable-deny-regressions-2026-11-20.txt	a4c969d6da539931100c1c1c8665f9bdf3da08df	399
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-role-capacity-after-retention-2026-11-19.txt	d25c98acc8fdc8b45a3dc0fd6c4be6a7b6536290	1649
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-role-capacity-consolidation-2026-11-19.txt	0c912a509004d363d04245fb11d35c15a49f1235	928
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-role-capacity-final-2026-11-19.txt	49308e5f226b6b3eea2043f62c2d3054ce8a265a	2118
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-room-audio-duration-enforcement.txt	d6d092238209d100b5851275e6244bff9faa6748	1322
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-room-events.txt	e88e067fff8c36120f9b4175224ccc3fcd674c8b	599
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-safety-ui.txt	fe1c19e11a4f997eeb182317fb7eb88d00d93410	179
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-step1-role-reconcile-2026-11-19.txt	05edf2d3a90e27f57876e09e67ad795df2faa535	2313
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-store-entitlement-coverage.txt	c6efc7997e93a35fe25bf6d76c20a6c163cd807f	491
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-store-entitlement-hardening-v2.txt	58e18b6109c7d5d2eeacb749de10c8c4feb43608	377
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-store-entitlement-hardening.txt	83b552f7f0c63354e0578e9d1788354cdde68bf8	496
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-store-wallet-entitlement-closure.txt	a2009d74f571a359ed883c6189aa5094205e8915	594
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-super-owner-biometric-state-machine-2026-11-20.txt	0497eefa620ff5de85a98f863e20e8488d240a97	752
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-test-account-system.txt	564258874bb5cd8c0e2dbf44d2ef09d52a76dbca	1463
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-final-v2.txt	40030d4f241129b8bfc5e277089dd92b80934802	186
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-final-v3.txt	49dba7c446623ef1563174bbe0d1e09c0ee4d6e9	186
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-final.txt	16094f67b9d86d93f69bb944273a889a50f98972	772
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-release.txt	b62b58b2956386cf8b284080a8af54e1a07f7730	685
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-test-2026-11-18.txt	1696e9c160edc3f7a0e01063557cf9358ea82aee	8275
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-advertising-callable-auth-2026-11-20.txt	22f650c3b96216309aa32b9b2ab8ab85decc4edc	205
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt	78a4995493e4f4f04b48032f1f302eac7285c7a0	376
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-ci-coverage-role-store-2026-11-20.txt	1b8b0648b5e0fa8f1857e082a40f12e2c1ebf4f6	311
@@ -985,50 +985,50 @@ docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_featured-ads-secure-lifecycle-20261118.txt	c8c9160fbb1e51c56efae090b7f585fbf3fe6040	16507
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_featured-ads-serving-foundation.txt	d616bb9995146d1b53f76f039bc095b0a77cbacd	15857
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_governance-biometric-integration-2026-11-19.txt	6e8d3a2b06380d6e1657000004cee1b96e8b3a8c	16352
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-full-platform-implementation.txt	37d5348dc0a504af41f591e91ddfac20f4805d94	19314
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt	fa6f318c582e4345547de12d85c0ee1a056c900c	4055
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt	b4dc7d3bfb62f0f6401f9a31ba17e42b8123e10b	17700
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive-full.txt	0a59f31bba1d1f7b730e5bf96c46c68810f457e9	7744
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive.txt	1931debf718e81f7406de391977e3740598260f9	7452
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-biometric-owner-review-policy-2026-11-20.txt	fdff0885dad59b7cdd4194605a59012d6eadc05a	18082
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-biometric-proof-gate-2026-11-20.txt	beaccca8c3ac18db3dfb1342700218e92ee28470	18004
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-audit-profile-store.txt	99b6f0a054babd5d36f64d5342e2d8d1850e5f12	7794
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt	b676f7be11876bcbeb5e8e4189dace927adb8d05	16444
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-economy-selective-port-2026-11-19.txt	5398aa245dde0e9dd8104923a6bbce76f25d2a0b	16935
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-final-archive-v2.txt	24d03c07e0a61669c68e4b5f911a5d6aafa79f75	7742
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-group-call-capacity-2026-11-20-r2.txt	205834050026908dbde923f551c105fadc28c945	18006
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-group-call-capacity-2026-11-20.txt	93c52b031f309fa452192507c0ab87304db36683	17949
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-independent-verification-cycles-2026-11-20.txt	951acda2240b5a70d8da8bc8015cde8e182b09a2	18099
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-independent-verification-cycles-dev-2026-11-20.txt	330e60f850203ae151dc72bdb3dd76e95fa3d516	17737
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox-rebased.txt	c0d483bbea40e8a9068323e2d5eef344e6a2dd53	7957
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox.txt	00e10ce0e7fc52b8e843ecd069461a7adfdfa777	7949
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-mfa-signin.txt	df773270d3e1cf4bf7a720965c776c08c5f4c8a4	7909
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-native-platform-scaffold.txt	93a5c0a4496545efe5156e59deeac8fe01413923	7878
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-phase1-phase2-hardening.txt	68b3694e51739df95ec26bcaa80e5aac70c8fb7e	7340
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-phase1-unified-2026-11-19.txt	bf57cc38fc075743d9eece3ff0aa4208733230fe	18432
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-pr3-port.txt	71e506acbe8d385861b236a8fdc955c98cdb8652	7191
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-premium-effects.txt	2d616ec6f645833b35c13384b9b1fb5833fcb96c	7336
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-premium-features.txt	e0544c40807017b5364c104ed8d713f31de1d95b	7296
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt	017d8bcf9d7382acb44496679e39ae25508a8067	16391
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-callable-deny-regressions-2026-11-20.txt	367f83078dcb2ca2132b23978f3f42d634260279	17960
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-after-retention-2026-11-19.txt	39a7aef8729eb2966a09bc2662b41b379e67563c	16555
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-consolidation-2026-11-19.txt	8f350a2520b83e9ecf36f701afdddf5ddf45f0f3	16553
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-final-2026-11-19.txt	06a99dfc7dddd6e488ea0faa87dd0695444092d0	16545
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-room-audio-duration-enforcement.txt	22a6a639330178ef1bcd12046e6914ddf3df85aa	11907
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-room-events.txt	559835df44b5b8af4bb8c8b9dd60770d18498510	7701
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-safety-ui.txt	ae7bb9fcb93ea8fcf5e817cf0d0437661c833e24	7192
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-step1-role-reconcile-2026-11-19.txt	6a4ca4f4e93daf38df03cf8404c36ef3d6a78399	16600
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-entitlement-coverage.txt	a8c37f4063cdf8b1fbe0ef3f27d84a752d408f30	7752
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-entitlement-hardening-v2.txt	926a95832777842348adbffec8169da1a54559e8	7720
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-entitlement-hardening.txt	b862f4e391f29e5c962f095c49860c27869165d7	7666
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-wallet-entitlement-closure.txt	966fa99edc0cdeada3c02c9a74be606c0726494b	7969
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-super-owner-biometric-state-machine-2026-11-20.txt	0b3536ba4aac5326818ccd37f1ea730655e1dd22	18257
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-test-account-system.txt	b6053075ca6d9725238845873c7800afb2355db5	8392
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-final-v2.txt	b4a3436200191fd1880cec97f8446967d7b93f52	7162
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-final-v3.txt	7031bffa81cad83ddd679f2a2785f56cb15d5381	7496
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-final.txt	0bc1fb673e08bd8f934dc59cc43fc1be1967b3f7	7159
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-release.txt	94d70623f6f9a5f601b18b428121a60f48d95067	7115
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-test-2026-11-18.txt	b92c815a97def35e5a82cda0426cb86477b1a4b4	16808
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-full-platform-implementation.txt	37d5348dc0a504af41f591e91ddfac20f4805d94	19314
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-phase2-hardening.txt	fa6f318c582e4345547de12d85c0ee1a056c900c	4055
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt	b4dc7d3bfb62f0f6401f9a31ba17e42b8123e10b	17700
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-audit-archive-full.txt	0a59f31bba1d1f7b730e5bf96c46c68810f457e9	7744
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-audit-archive.txt	1931debf718e81f7406de391977e3740598260f9	7452
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-biometric-owner-review-policy-2026-11-20.txt	fdff0885dad59b7cdd4194605a59012d6eadc05a	18082
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-biometric-proof-gate-2026-11-20.txt	beaccca8c3ac18db3dfb1342700218e92ee28470	18004
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-deep-audit-profile-store.txt	99b6f0a054babd5d36f64d5342e2d8d1850e5f12	7794
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-deep-governance-audit-2026-11-19.txt	b676f7be11876bcbeb5e8e4189dace927adb8d05	16444
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-economy-selective-port-2026-11-19.txt	5398aa245dde0e9dd8104923a6bbce76f25d2a0b	16935
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-final-archive-v2.txt	24d03c07e0a61669c68e4b5f911a5d6aafa79f75	7742
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-group-call-capacity-2026-11-20-r2.txt	205834050026908dbde923f551c105fadc28c945	18006
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-group-call-capacity-2026-11-20.txt	93c52b031f309fa452192507c0ab87304db36683	17949
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-independent-verification-cycles-2026-11-20.txt	951acda2240b5a70d8da8bc8015cde8e182b09a2	18099
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-independent-verification-cycles-dev-2026-11-20.txt	330e60f850203ae151dc72bdb3dd76e95fa3d516	17737
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-member-inbox-rebased.txt	c0d483bbea40e8a9068323e2d5eef344e6a2dd53	7957
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-member-inbox.txt	00e10ce0e7fc52b8e843ecd069461a7adfdfa777	7949
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-mfa-signin.txt	df773270d3e1cf4bf7a720965c776c08c5f4c8a4	7909
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-native-platform-scaffold.txt	93a5c0a4496545efe5156e59deeac8fe01413923	7878
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-phase1-phase2-hardening.txt	68b3694e51739df95ec26bcaa80e5aac70c8fb7e	7340
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-phase1-unified-2026-11-19.txt	bf57cc38fc075743d9eece3ff0aa4208733230fe	18432
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-pr3-port.txt	71e506acbe8d385861b236a8fdc955c98cdb8652	7191
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-premium-effects.txt	2d616ec6f645833b35c13384b9b1fb5833fcb96c	7336
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-premium-features.txt	e0544c40807017b5364c104ed8d713f31de1d95b	7296
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-retention-approval-ci-repair-2026-11-19.txt	017d8bcf9d7382acb44496679e39ae25508a8067	16391
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-role-callable-deny-regressions-2026-11-20.txt	367f83078dcb2ca2132b23978f3f42d634260279	17960
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-role-capacity-after-retention-2026-11-19.txt	39a7aef8729eb2966a09bc2662b41b379e67563c	16555
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-role-capacity-consolidation-2026-11-19.txt	8f350a2520b83e9ecf36f701afdddf5ddf45f0f3	16553
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-role-capacity-final-2026-11-19.txt	06a99dfc7dddd6e488ea0faa87dd0695444092d0	16545
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-room-audio-duration-enforcement.txt	22a6a639330178ef1bcd12046e6914ddf3df85aa	11907
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-room-events.txt	559835df44b5b8af4bb8c8b9dd60770d18498510	7701
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-safety-ui.txt	ae7bb9fcb93ea8fcf5e817cf0d0437661c833e24	7192
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-step1-role-reconcile-2026-11-19.txt	6a4ca4f4e93daf38df03cf8404c36ef3d6a78399	16600
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-store-entitlement-coverage.txt	a8c37f4063cdf8b1fbe0ef3f27d84a752d408f30	7752
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-store-entitlement-hardening-v2.txt	926a95832777842348adbffec8169da1a54559e8	7720
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-store-entitlement-hardening.txt	b862f4e391f29e5c962f095c49860c27869165d7	7666
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-store-wallet-entitlement-closure.txt	966fa99edc0cdeada3c02c9a74be606c0726494b	7969
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-super-owner-biometric-state-machine-2026-11-20.txt	0b3536ba4aac5326818ccd37f1ea730655e1dd22	18257
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-test-account-system.txt	b6053075ca6d9725238845873c7800afb2355db5	8392
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-final-v2.txt	b4a3436200191fd1880cec97f8446967d7b93f52	7162
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-final-v3.txt	7031bffa81cad83ddd679f2a2785f56cb15d5381	7496
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-final.txt	0bc1fb673e08bd8f934dc59cc43fc1be1967b3f7	7159
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-release.txt	94d70623f6f9a5f601b18b428121a60f48d95067	7115
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-test-2026-11-18.txt	b92c815a97def35e5a82cda0426cb86477b1a4b4	16808
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-advertising-callable-auth-2026-11-20.txt	e349a1bed7899d57507f55756602f7ee4ae704f7	17630
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt	1993cc34bd409fd56e920b59ce7819de27618c43	17830
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-ci-coverage-role-store-2026-11-20.txt	596d93dea488458b420aa696f58b8263a012993b	17627
@@ -1088,6 +1088,6 @@ docs/STEP1_SPECIALIZED_AUTHORIZATION_AUDIT_2026-11-19.md	bc04a33351fc8ce9be0acfc
 docs/STICKER_SYSTEM_IMPLEMENTATION_RECORD.md	2b062c72b2afd692f5b96c0593061c0b32981f46	2076
 docs/SYNTHETIC_PERSONA_LOAD_TESTING.md	dfa23a50c484ba5be2f9fdc89f681e2dc9529ae3	3012
 docs/TERMUX_EVIDENCE_REPORTING_POLICY.md	86a414aeebc53ead0dcc21ee363c3f9721365b5c	7516
-docs/testing/MAWADDA_TEST_CENTER_RUNBOOK.md	38fd82d43670078ccf6c3b8d703b05a85d6c4082	2577
-docs/testing/MAWDDA_GUEST_PREVIEW_TEST_PLAN.md	491c9d3d89cba7fab0d6001fcda8ab23bd225f1b	5198
+docs/testing/x_mood_TEST_CENTER_RUNBOOK.md	38fd82d43670078ccf6c3b8d703b05a85d6c4082	2577
+docs/testing/x_mood_GUEST_PREVIEW_TEST_PLAN.md	491c9d3d89cba7fab0d6001fcda8ab23bd225f1b	5198
 docs/UNIFIED_BRANCH_AUDIT_AND_MERGE_EXECUTION_DIRECTIVE.md	1d250ec1d56bef3c5eab1f12a9a6db9d271b7f83	13445

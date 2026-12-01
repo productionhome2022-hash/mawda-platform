@@ -174,11 +174,11 @@ index 803d72de..3c672577 100644
      "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
      "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-events \"node --test test/integration/room-events.integration.test.js\"",
      "test:emulator-backup-restore": "node scripts/test-emulator-backup-restore.cjs",
-     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-guest-session \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
-     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-personas \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
-     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=X-MOOD PLATFORM-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-load 'MAWDDA_LOAD_FIXTURE=X-MOOD PLATFORM-load-artifacts/personas.json MAWDDA_LOAD_REPORT=X-MOOD PLATFORM-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
+     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-guest-session \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
+     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-personas \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
+     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=X-MOOD PLATFORM-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-load 'x_mood_LOAD_FIXTURE=X-MOOD PLATFORM-load-artifacts/personas.json x_mood_LOAD_REPORT=X-MOOD PLATFORM-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
      "test:engagement-rewards-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-engagement-rewards \"node --test test/integration/engagement-rewards.integration.test.js\"",
-     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
+     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
      "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:media-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-entitlement-grants-integration && npm run test:wallet-store-integration && npm run test:featured-ad-finance-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:call-signaling-integration && npm run test:emulator-backup-restore && npm run test:push-token-integration && npm run test:biometric-integration && npm run test:engagement-rewards-integration && npm run test:email-renewal-integration && npm run test:safety-integration && npm run test:guest-privacy-integration && npm run test:guest-session-integration && npm run test:owner-audit-export-integration && npm run test:media-legal-hold-integration && npm run test:profile-media-integration && npm run test:premium-profile-integration && npm run test:message-legal-hold-integration && npm run test:specialized-role-capacity-integration && npm run test:store-gifting-integration",
      "test:owner-entitlement-grants-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-entitlement-grants \"node --test test/integration/owner-entitlement-grants.integration.test.js\"",
      "test:call-signaling-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-calls \"node --test test/integration/call-signaling.integration.test.js\"",
@@ -352,7 +352,7 @@ index 00000000..6061cde8
 +    // Never return this test-only URL in deployed Functions.
 +    const bucketName = mediaBucket().name;
 +    return "http://" + emulatorHost + "/v0/b/" + encodeURIComponent(bucketName) +
-+      "/o/" + encodeURIComponent(path) + "?mawddaEmulatorOnly=1&action=" + action;
++      "/o/" + encodeURIComponent(path) + "?x_moodEmulatorOnly=1&action=" + action;
 +  }
 +  const [url] = await mediaBucket().file(path).getSignedUrl({
 +    version: "v4", action, expires: Date.now() + ttlMs,
@@ -1504,12 +1504,12 @@ index 1cc1b463..5dad1243 100644
    return configuredName ? getStorage().bucket(configuredName) : getStorage().bucket();
  };
  
- const mediaScannerHmacSecret = defineSecret("MAWDA_MEDIA_SCANNER_HMAC_SECRET");
- const mediaScannerApiToken = defineSecret("MAWDA_MEDIA_SCANNER_API_TOKEN");
- const mediaBucketName = defineString("MAWDA_MEDIA_BUCKET_NAME", { default: "" });
- const mediaScannerUrl = defineString("MAWDA_MEDIA_SCANNER_URL", { default: "" });
- const mediaScannerCallbackUrl = defineString("MAWDA_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
- const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
+ const mediaScannerHmacSecret = defineSecret("x_mood_MEDIA_SCANNER_HMAC_SECRET");
+ const mediaScannerApiToken = defineSecret("x_mood_MEDIA_SCANNER_API_TOKEN");
+ const mediaBucketName = defineString("x_mood_MEDIA_BUCKET_NAME", { default: "" });
+ const mediaScannerUrl = defineString("x_mood_MEDIA_SCANNER_URL", { default: "" });
+ const mediaScannerCallbackUrl = defineString("x_mood_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
+ const mediaScannerProvider = defineString("x_mood_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
  
  /**
   * Permanently removes one message-linked chat media asset and every exact-name
@@ -2574,8 +2574,8 @@ index f5e5655f..9cda3ed9 100644
 +    const playback = await getOwnerBiometricEvidencePlayback.run(ownerRequest(ownerUid, {
 +      requestId: started.requestId,
 +    }));
-+    assert.match(playback.audioUrl, /mawddaEmulatorOnly=1/);
-+    assert.match(playback.videoUrl, /mawddaEmulatorOnly=1/);
++    assert.match(playback.audioUrl, /x_moodEmulatorOnly=1/);
++    assert.match(playback.videoUrl, /x_moodEmulatorOnly=1/);
 +    const decisions = await Promise.allSettled([1, 2].map(() =>
 +      decideBiometricVerificationRequest.run(ownerRequest(ownerUid, {
 +        requestId: started.requestId, decision: "accepted",

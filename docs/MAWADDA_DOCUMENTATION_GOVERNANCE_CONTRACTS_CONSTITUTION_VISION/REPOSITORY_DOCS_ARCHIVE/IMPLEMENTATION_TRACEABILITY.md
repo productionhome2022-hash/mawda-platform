@@ -3,8 +3,8 @@
 > **NOM-001 terminology note — 2026-11-21:** User-visible currency wording in this document is normalized to BetaCoins / بيتاكوينز. Technical identifiers, API fields, ledger keys, and historical schema names are intentionally preserved.
 
 **Status:** Active engineering control document  
-**Product authority:** `docs/MAWADDA_PRODUCT_CONSTITUTION.md`  
-**Experience authority:** `docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md`  
+**Product authority:** `docs/x_mood_PRODUCT_CONSTITUTION.md`  
+**Experience authority:** `docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md`  
 **Release gate:** `docs/RELEASE_READINESS_CHECKLIST.md`
 
 This matrix connects approved product decisions to implementation phases and objective release evidence. It is not a claim that roadmap items are complete. Update it whenever a requirement, implementation, test, risk, or release decision changes.
@@ -378,12 +378,12 @@ These additions are Phase 1/2 scope only. Phase 3 remains paused pending the own
 - The old Firebase Hosting deployment workflow is removed. Current development workflows are build/test/validation only; no production deployment is run.
 - The actual production Storage bucket remains unresolved because the historical owner-supplied config and current production Flutter options use different bucket suffixes. Do not enable media until the owner independently verifies the real bucket and non-production signed URL/CORS/IAM/deletion tests pass.
 - Android/iOS native build validation is separate from physical-device acceptance and release signing.
-- The latest evidence and current open gates are tracked in the canonical [Approved Decisions and Traceability Register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) and [Release Readiness Checklist](RELEASE_READINESS_CHECKLIST.md). Historical run IDs above remain historical evidence only.
+- The latest evidence and current open gates are tracked in the canonical [Approved Decisions and Traceability Register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) and [Release Readiness Checklist](RELEASE_READINESS_CHECKLIST.md). Historical run IDs above remain historical evidence only.
 
 
 ## Unified owner-approved commercial, retention and rewards workstream — 15 November 2026
 
-Source of truth: [Master Development Charter](MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md), [Product Constitution](MAWADDA_PRODUCT_CONSTITUTION.md), [Product Vision](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md), and [Approved Decisions Register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md).
+Source of truth: [Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md), [Product Constitution](x_mood_PRODUCT_CONSTITUTION.md), [Product Vision](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md), and [Approved Decisions Register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md).
 
 | Requirement ID | Required engineering surfaces | Required tests/evidence | Status rule |
 |---|---|---|---|
@@ -452,7 +452,7 @@ The Creator Content & Influencer Proposals route is an approved fifth Media Work
 
 حدود مهمة:
 - لم يتم بعد ربط قبول الطلب بتوقيع اتفاقية العضوية النهائية أو منح الدور والصلاحيات؛ تبقى هذه خطوات مستقلة ومقفلة.
-- التحقق من App Check يعتمد قائمة MAWDDA_LEGAL_PORTAL_APP_IDS الفارغة افتراضياً. لا يمكن تشغيل البوابة القانونية/المهنية قبل إضافة App IDs الموثقة لبوابة الويب وواجهة سطح المكتب المعتمدة في بيئة غير إنتاجية. لا تضف App IDs لتطبيق Android أو iOS.
+- التحقق من App Check يعتمد قائمة x_mood_LEGAL_PORTAL_APP_IDS الفارغة افتراضياً. لا يمكن تشغيل البوابة القانونية/المهنية قبل إضافة App IDs الموثقة لبوابة الويب وواجهة سطح المكتب المعتمدة في بيئة غير إنتاجية. لا تضف App IDs لتطبيق Android أو iOS.
 - تطبيق Android وiOS يبقيان خارج التسجيل المهني والعقود والمراسلات القانونية والتوقيع. يجب أن تبقى بقية وظائف التطبيقين مستقلة ومتاحة وفق صلاحياتها وسياساتها.
 - لم يُشغّل Flutter Analyze أو TypeScript build أو unit/emulator/integration tests في هذه الدفعة؛ لا يوجد ادعاء نجاح اختبار أو جاهزية إطلاق.
 
@@ -478,7 +478,7 @@ The Creator Content & Influencer Proposals route is an approved fifth Media Work
 
 - Static review confirmed that 13 web-only callable paths enforce Firebase App Check and the server-side approved-app allowlist.
 - The current client does not initialize App Check: no `firebase_app_check` entry exists in `pubspec.yaml` or `pubspec.lock`; `lib/main.dart` initializes Firebase Core only; `web/index.html` contains no App Check bootstrap.
-- `MAWDDA_LEGAL_PORTAL_APP_IDS` defaults to an empty string. This is correctly fail-closed, but it means no web App ID is currently authorized.
+- `x_mood_LEGAL_PORTAL_APP_IDS` defaults to an empty string. This is correctly fail-closed, but it means no web App ID is currently authorized.
 - Tracked as [Issue #19](https://github.com/productionhome2022-hash/x-mood-platform/issues/19). The portal callables are not yet proven operational. Do not weaken App Check or add Android/iOS IDs to the allowlist.
 - Next safe work: add a compatible FlutterFire App Check dependency and web initialization using an owner-provided Firebase-registered site key; update the lockfile with the pinned Flutter toolchain; then validate in a dedicated non-production Firebase app after explicit authorization. No production Firebase change is authorized.
 
@@ -555,7 +555,7 @@ Development-branch additions:
 - `functions/src/call-signaling.ts`: validates bounded call requests, SDP offer/answer payloads, ICE candidates, state transitions and server-side timing/sequence bounds.
 - `functions/src/index.ts`: `startCall`, `respondToCall`, `sendCallSignal`, `getCallSignals`, `endCall`, `getActiveCall`, `getCallIceConfiguration`, and `cleanupExpiredCallSignals`. The backend validates chat/room membership, account standing, age bands, mutual blocks, caller/callee signaling roles, recipient-scoped delivery, replay/sequence bounds and active-call member locks.
 - `functions/test/call-signaling.test.js` and `functions/test/integration/call-signaling.integration.test.js`: unit and emulator cases for direct calls, room peer isolation, busy-member locks, ICE authorization and participant departure.
-- `lib/screens/mawdda_call_screen.dart`: Flutter WebRTC media capture, peer connections, SDP/ICE signaling, audio/video controls and cleanup. Direct/room chat screens expose outgoing and incoming call flows; main user screen routes incoming-call FCM notifications to the corresponding chat.
+- `lib/screens/x_mood_call_screen.dart`: Flutter WebRTC media capture, peer connections, SDP/ICE signaling, audio/video controls and cleanup. Direct/room chat screens expose outgoing and incoming call flows; main user screen routes incoming-call FCM notifications to the corresponding chat.
 - `pubspec.yaml` and `pubspec.lock`: pinned `flutter_webrtc` dependency resolved using Flutter 3.47.9. Android camera/network permissions and iOS camera/microphone usage descriptions were added without changing application identifiers.
 - `functions/test/fixtures/feature-coverage-matrix.json`: added partial journey `CALL-001` and explicit release gates.
 
@@ -779,10 +779,10 @@ These clarifications are approved requirements, not completion evidence. Impleme
 The owner clarified that earlier approved permission options and advertising/production delegation rules must be reused, not replaced by a newly invented generic matrix. The authoritative sources reviewed on this branch are:
 
 - `docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md` — Sections 2, 3, 8, 9 and 14.
-- `docs/MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md` — Sections 1, 5–8, 13–14, 19–21.
-- `docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md` — canonical role separation and scopes.
-- `docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md` — separate appointment/contract types and revocable delegations.
-- `docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md` — advertising/production documents are mandatory implementation appendices.
+- `docs/x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md` — Sections 1, 5–8, 13–14, 19–21.
+- `docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md` — canonical role separation and scopes.
+- `docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md` — separate appointment/contract types and revocable delegations.
+- `docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md` — advertising/production documents are mandatory implementation appendices.
 
 ### Binding implementation interpretation
 
@@ -853,7 +853,7 @@ This is a source reconciliation and implementation instruction, not evidence tha
 
 ## 2026-11-21 — Supersession of historical 5,000-persona execution roadmap
 
-**Binding owner decision:** `GOV-SIM-5000-001` in `MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md` supersedes all earlier plans, stages, and wording in this document that suggest a 5,000-persona run may be started automatically after a SHA freeze, after repository unification, or as a routine next phase.
+**Binding owner decision:** `GOV-SIM-5000-001` in `x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md` supersedes all earlier plans, stages, and wording in this document that suggest a 5,000-persona run may be started automatically after a SHA freeze, after repository unification, or as a routine next phase.
 
 The following sections are historical evidence only and are not current execution instructions: the earlier lab roadmap in the 18 November exact-head section (including its lab PR/run references and execution-order item 3), the 19 November simulation hold/checkpoint, and any older coverage matrix that names a persona/load suite. No one may dispatch, rerun, modify, or otherwise operate the independent lab under those historical notes. The independent lab requires a separate, explicit owner commission. Static inspection of the primary repository is permitted; running the simulation to verify compliance is prohibited.
 

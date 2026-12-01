@@ -2,7 +2,7 @@
 
 - PLATFORM_REPORT_URL: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/mandate-verification/mandate_verify_20261127T214059Z/EXECUTIVE_VERIFICATION_REPORT_mandate_verify_20261127T214059Z.md
 - LAB_REPORT_URL: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/mandate-verification/mandate_verify_20261127T214059Z/EXECUTIVE_VERIFICATION_REPORT_mandate_verify_20261127T214059Z.md
-- LOCAL_OUTPUT_DIR: /data/data/com.termux/files/home/mawda_mandate_outputs/mandate_verify_20261127T214059Z
+- LOCAL_OUTPUT_DIR: /data/data/com.termux/files/home/x_mood_mandate_outputs/mandate_verify_20261127T214059Z
 
 ## Historical Docs Excerpts
 --- DOC: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/.git/refs/remotes/origin/codex/repair-firebase-workflow-guard-20261127 (lines: 1) ---
@@ -77,9 +77,9 @@ jobs:
 --- DOC: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/comprehensive-verification/full_exec_20261127T213518Z/EXECUTION_EVIDENCE_AND_WORKFLOW_LEDGER_full_exec_20261127T213518Z.md (lines: 772) ---
 # Execution Evidence and Workflow Ledger - full_exec_20261127T213518Z
 
-- PLATFORM_REPORT_URL: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/MAWDA_PLATFORM_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
-- LAB_REPORT_URL: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/MAWDDA_5000_LAB_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
-- LOCAL_REPORTS_DIR: /data/data/com.termux/files/home/mawda_exec_suite_reports/full_exec_20261127T213518Z
+- PLATFORM_REPORT_URL: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/x_mood_PLATFORM_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
+- LAB_REPORT_URL: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/x_mood_5000_LAB_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
+- LOCAL_REPORTS_DIR: /data/data/com.termux/files/home/x_mood_exec_suite_reports/full_exec_20261127T213518Z
 
 ## Lab GitHub Actions Runs Snapshot
 [{"conclusion":"success","createdAt":"2026-11-27T21:26:18Z","databaseId":46070302244,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"848734d61773044c18392fd9653336eb4b12333e","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T21:26:18Z","databaseId":46070302147,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"848734d61773044c18392fd9653336eb4b12333e","status":"completed","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T20:47:25Z","databaseId":46066004211,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"fee3325f4bdaf6f2b76c327739af596574b2bed2","status":"completed","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T20:47:25Z","databaseId":46066004202,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"fee3325f4bdaf6f2b76c327739af596574b2bed2","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"cancelled","createdAt":"2026-11-27T20:39:59Z","databaseId":46065170573,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"a40a82e0e696ab4c53b32dcf1e28391921cb8bf4","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T20:39:59Z","databaseId":46065170517,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"a40a82e0e696ab4c53b32dcf1e28391921cb8bf4","status":"completed","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T20:37:01Z","databaseId":46064846460,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"dbc86d3daeaa6fa304a120c7694d2d76b3638453","status":"completed","workflowName":"Economic phase verification"},{"conclusion":"cancelled","createdAt":"2026-11-27T20:37:01Z","databaseId":46064846371,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"dbc86d3daeaa6fa304a120c7694d2d76b3638453","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T20:28:26Z","databaseId":46063863182,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"44e62f0a3498ec32344baed812b4ff9e96a82cd1","status":"completed","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T20:28:26Z","databaseId":46063863173,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"44e62f0a3498ec32344baed812b4ff9e96a82cd1","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886289,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886137,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T19:20:14Z","databaseId":46055971553,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968826,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968725,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","workflowName":"Validate X-MOOD PLATFORM"}]
@@ -135,8 +135,8 @@ jobs:
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/CHANGE_AND_GUARDRAIL_LEDGER_verify_suite_20261127T212550Z.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/EXECUTION_EVIDENCE_verify_suite_20261127T212550Z.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/MAWDA_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/MAWDDA_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/x_mood_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/x_mood_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/TEST_AND_SCENARIO_LEDGER_verify_suite_20261127T212550Z.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/VERIFICATION_SUMMARY_verify_suite_20261127T212550Z.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
@@ -144,21 +144,21 @@ jobs:
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/CI_REGRESSION_REMEDIATION_2026-11-16.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/DEVELOPMENT_AND_SIMULATION_BOUNDARY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/AD_VIEWING_AND_OWNER_SOVEREIGN_ECONOMY_POLICY_2026-11-22.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/CI_REGRESSION_REMEDIATION_2026-11-16.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/DEVELOPMENT_AND_SIMULATION_BOUNDARY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_PRODUCT_CONSTITUTION.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWDDA_MINI_PLATFORM_PERSONA_JOURNEYS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MEDIA_ECONOMY_OPERATING_MODEL.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/AD_VIEWING_AND_OWNER_SOVEREIGN_ECONOMY_POLICY_2026-11-22.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/CI_REGRESSION_REMEDIATION_2026-11-16.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/DEVELOPMENT_AND_SIMULATION_BOUNDARY.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_PRODUCT_CONSTITUTION.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_UNIFIED_CONSTITUTION_2026.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_MINI_PLATFORM_PERSONA_JOURNEYS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MEDIA_ECONOMY_OPERATING_MODEL.md
 
---- DOC: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/comprehensive-verification/full_exec_20261127T213518Z/MAWDA_PLATFORM_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md (lines: 517) ---
+--- DOC: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/comprehensive-verification/full_exec_20261127T213518Z/x_mood_PLATFORM_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md (lines: 517) ---
 # X-MOOD PLATFORM 2026 - Comprehensive Platform & 5,000-Persona Integration Verification Report
 
 - RUN_ID: full_exec_20261127T213518Z
@@ -168,8 +168,8 @@ jobs:
 - TARGET_BRANCH: codex/X-MOOD PLATFORM-full-platform-implementation
 - MAIN_PLATFORM_REPO: productionhome2022-hash/x-mood-platform (SHA_BEFORE_DEPOSIT: adc2f1a347c60d6ed201763e92f5f6f95a37f4a6)
 - SIMULATION_LAB_REPO: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab (SHA_BEFORE_DEPOSIT: 848734d61773044c18392fd9653336eb4b12333e)
-- CROSS_REFERENCE_PLATFORM_REPORT: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/MAWDA_PLATFORM_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
-- CROSS_REFERENCE_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/MAWDDA_5000_LAB_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
+- CROSS_REFERENCE_PLATFORM_REPORT: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/x_mood_PLATFORM_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
+- CROSS_REFERENCE_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/x_mood_5000_LAB_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
 
 ## 1. Execution Times & Termux Runtime Environment
 RUN_ID: full_exec_20261127T213518Z
@@ -200,7 +200,7 @@ RECENT_COMMITS:
 adc2f1a347c60d6ed201763e92f5f6f95a37f4a6 | 2026-11-28T00:28:50+03:00 | X-MOOD PLATFORM Developer | Merge branch 'codex/X-MOOD PLATFORM-full-platform-implementation' of https://github.com/productionhome2022-hash/x-mood-platform into codex/X-MOOD PLATFORM-full-platform-implementation
 30b55af5a1da7add503e3390321c09cc7d389a09 | 2026-11-28T00:26:09+03:00 | X-MOOD PLATFORM Developer | docs(verify): deposit platform and 5000-persona verification reports (verify_suite_20261127T212550Z)
 
---- DOC: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/comprehensive-verification/full_exec_20261127T213518Z/MAWDDA_5000_LAB_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md (lines: 510) ---
+--- DOC: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/comprehensive-verification/full_exec_20261127T213518Z/x_mood_5000_LAB_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md (lines: 510) ---
 # X-MOOD PLATFORM 2026 - 5,000-Persona Simulation Lab Comprehensive Verification Report
 
 - RUN_ID: full_exec_20261127T213518Z
@@ -210,8 +210,8 @@ adc2f1a347c60d6ed201763e92f5f6f95a37f4a6 | 2026-11-28T00:28:50+03:00 | X-MOOD PL
 - TARGET_BRANCH: codex/X-MOOD PLATFORM-full-platform-implementation
 - SIMULATION_LAB_REPO: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab (SHA_BEFORE_DEPOSIT: 848734d61773044c18392fd9653336eb4b12333e)
 - MAIN_PLATFORM_REPO: productionhome2022-hash/x-mood-platform (SHA_BEFORE_DEPOSIT: adc2f1a347c60d6ed201763e92f5f6f95a37f4a6)
-- CROSS_REFERENCE_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/MAWDDA_5000_LAB_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
-- CROSS_REFERENCE_PLATFORM_REPORT: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/MAWDA_PLATFORM_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
+- CROSS_REFERENCE_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/x_mood_5000_LAB_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
+- CROSS_REFERENCE_PLATFORM_REPORT: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/x_mood_PLATFORM_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
 
 ## 1. Execution Times & Termux Runtime Environment
 RUN_ID: full_exec_20261127T213518Z
@@ -260,8 +260,8 @@ fee3325f4bdaf6f2b76c327739af596574b2bed2 | 2026-11-27T23:47:23+03:00 | productio
 - LAB_SHA_BEFORE_DEPOSIT: 848734d61773044c18392fd9653336eb4b12333e
 - PRESERVED_CLOSED_REGISTRY_ENTRIES: 364
 - LOCAL_ISOLATED_CHECK_STATUS: failed_or_blocked_in_termux_env
-- PLATFORM_REPORT_URL: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/MAWDA_PLATFORM_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
-- LAB_REPORT_URL: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/MAWDDA_5000_LAB_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
+- PLATFORM_REPORT_URL: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/x_mood_PLATFORM_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
+- LAB_REPORT_URL: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/comprehensive-verification/full_exec_20261127T213518Z/x_mood_5000_LAB_COMPREHENSIVE_VERIFICATION_REPORT_full_exec_20261127T213518Z.md
 
 --- DOC: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/CHANGE_AND_GUARDRAIL_LEDGER_verify_suite_20261127T212550Z.md (lines: 308) ---
 # Change and Guardrail Ledger - verify_suite_20261127T212550Z
@@ -283,38 +283,38 @@ clean
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/CI_REGRESSION_REMEDIATION_2026-11-16.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/DEVELOPMENT_AND_SIMULATION_BOUNDARY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/AD_VIEWING_AND_OWNER_SOVEREIGN_ECONOMY_POLICY_2026-11-22.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/CI_REGRESSION_REMEDIATION_2026-11-16.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/DEVELOPMENT_AND_SIMULATION_BOUNDARY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_PRODUCT_CONSTITUTION.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWDDA_MINI_PLATFORM_PERSONA_JOURNEYS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MEDIA_ECONOMY_OPERATING_MODEL.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MEDIA_OWNER_EXEMPTION_AND_CAPACITY_UI_2026-11-18.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/OWNER_SOVEREIGN_AUTHORITY_AND_DELEGATION_CONSTITUTION.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE1_PHASE2_FINAL_ACCEPTANCE.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE2_MEDIA_ACCEPTANCE_MATRIX.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE2_RETENTION_OPERATIONS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/SECURE_MEDIA_INTAKE.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/SYNTHETIC_PERSONA_LOAD_TESTING.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/TERMUX_EVIDENCE_REPORTING_POLICY.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/AD_VIEWING_AND_OWNER_SOVEREIGN_ECONOMY_POLICY_2026-11-22.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/CI_REGRESSION_REMEDIATION_2026-11-16.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/DEVELOPMENT_AND_SIMULATION_BOUNDARY.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_PRODUCT_CONSTITUTION.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_UNIFIED_CONSTITUTION_2026.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_MINI_PLATFORM_PERSONA_JOURNEYS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MEDIA_ECONOMY_OPERATING_MODEL.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MEDIA_OWNER_EXEMPTION_AND_CAPACITY_UI_2026-11-18.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/OWNER_SOVEREIGN_AUTHORITY_AND_DELEGATION_CONSTITUTION.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE1_PHASE2_FINAL_ACCEPTANCE.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE2_MEDIA_ACCEPTANCE_MATRIX.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE2_RETENTION_OPERATIONS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/SECURE_MEDIA_INTAKE.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/SYNTHETIC_PERSONA_LOAD_TESTING.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/TERMUX_EVIDENCE_REPORTING_POLICY.md
 
 --- DOC: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/EXECUTION_EVIDENCE_verify_suite_20261127T212550Z.md (lines: 7) ---
 # Execution Evidence - verify_suite_20261127T212550Z
 
-- PLATFORM_REPORT_URL: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/MAWDA_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
-- LAB_REPORT_URL: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/MAWDDA_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
-- LOCAL_OUTPUT_DIR: /data/data/com.termux/files/home/mawda_verify_suite_out/verify_suite_20261127T212550Z
+- PLATFORM_REPORT_URL: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/x_mood_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
+- LAB_REPORT_URL: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/x_mood_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
+- LOCAL_OUTPUT_DIR: /data/data/com.termux/files/home/x_mood_verify_suite_out/verify_suite_20261127T212550Z
 - Lab GitHub Actions Runs Snapshot:
 [{"conclusion":"success","createdAt":"2026-11-27T20:47:25Z","databaseId":46066004211,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"fee3325f4bdaf6f2b76c327739af596574b2bed2","status":"completed","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T20:47:25Z","databaseId":46066004202,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"fee3325f4bdaf6f2b76c327739af596574b2bed2","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"cancelled","createdAt":"2026-11-27T20:39:59Z","databaseId":46065170573,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"a40a82e0e696ab4c53b32dcf1e28391921cb8bf4","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T20:39:59Z","databaseId":46065170517,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"a40a82e0e696ab4c53b32dcf1e28391921cb8bf4","status":"completed","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T20:37:01Z","databaseId":46064846460,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"dbc86d3daeaa6fa304a120c7694d2d76b3638453","status":"completed","workflowName":"Economic phase verification"},{"conclusion":"cancelled","createdAt":"2026-11-27T20:37:01Z","databaseId":46064846371,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"dbc86d3daeaa6fa304a120c7694d2d76b3638453","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T20:28:26Z","databaseId":46063863182,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"44e62f0a3498ec32344baed812b4ff9e96a82cd1","status":"completed","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T20:28:26Z","databaseId":46063863173,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"44e62f0a3498ec32344baed812b4ff9e96a82cd1","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886289,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886137,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T19:20:14Z","databaseId":46055971553,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968826,"headBranch":"codex/X-MOOD PLATFORM-full-platform-implementation","headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","workflowName":"X-MOOD PLATFORM Test Center"}]
 
---- DOC: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/MAWDA_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md (lines: 316) ---
+--- DOC: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/x_mood_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md (lines: 316) ---
 # X-MOOD PLATFORM 2026 - Platform & 5,000-Persona Integration Verification Report
 
 - RUN_ID: verify_suite_20261127T212550Z
@@ -323,8 +323,8 @@ clean
 - TARGET_BRANCH: codex/X-MOOD PLATFORM-full-platform-implementation
 - MAIN_PLATFORM_REPO: productionhome2022-hash/x-mood-platform (PRE_SHA: c227e29612c640ef46e9e57e73c1f979b65ab43d)
 - SIMULATION_LAB_REPO: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab (PRE_SHA: fee3325f4bdaf6f2b76c327739af596574b2bed2)
-- CROSS_REF_PLATFORM_REPORT: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/MAWDA_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
-- CROSS_REF_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/MAWDDA_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
+- CROSS_REF_PLATFORM_REPORT: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/x_mood_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
+- CROSS_REF_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/x_mood_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
 
 ## 1. Environment & Termux Runtime
 RUN_ID=verify_suite_20261127T212550Z
@@ -356,7 +356,7 @@ SHA_PRE_DEPOSIT=c227e29612c640ef46e9e57e73c1f979b65ab43d
 
 --- LAST_12_COMMITS ---
 
---- DOC: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/MAWDDA_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md (lines: 312) ---
+--- DOC: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/x_mood_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md (lines: 312) ---
 # X-MOOD PLATFORM 2026 - 5,000-Persona Simulation Lab Verification Report
 
 - RUN_ID: verify_suite_20261127T212550Z
@@ -365,8 +365,8 @@ SHA_PRE_DEPOSIT=c227e29612c640ef46e9e57e73c1f979b65ab43d
 - TARGET_BRANCH: codex/X-MOOD PLATFORM-full-platform-implementation
 - SIMULATION_LAB_REPO: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab (PRE_SHA: fee3325f4bdaf6f2b76c327739af596574b2bed2)
 - MAIN_PLATFORM_REPO: productionhome2022-hash/x-mood-platform (PRE_SHA: c227e29612c640ef46e9e57e73c1f979b65ab43d)
-- CROSS_REF_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/MAWDDA_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
-- CROSS_REF_PLATFORM_REPORT: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/MAWDA_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
+- CROSS_REF_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/x_mood_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
+- CROSS_REF_PLATFORM_REPORT: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/x_mood_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
 
 ## 1. Environment & Termux Runtime
 RUN_ID=verify_suite_20261127T212550Z

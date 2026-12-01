@@ -45,7 +45,7 @@ Target branch: codex/X-MOOD PLATFORM-full-platform-implementation
  lib/screens/chat_room_screen.dart                  |   95 +-
  lib/screens/coin_purchase_screen.dart              |   67 +-
  lib/screens/economy_pricing_screen.dart            |  296 ++-
- lib/screens/mawdda_call_screen.dart                |  148 +-
+ lib/screens/x_mood_call_screen.dart                |  148 +-
  lib/screens/owner_coin_purchase_screen.dart        |   34 +-
  lib/screens/room_rental_pricing_screen.dart        |   19 +-
  lib/screens/shop_screen.dart                       |  170 +-
@@ -93,7 +93,7 @@ A	lib/screens/call_usage_policy_screen.dart
 M	lib/screens/chat_room_screen.dart
 M	lib/screens/coin_purchase_screen.dart
 M	lib/screens/economy_pricing_screen.dart
-M	lib/screens/mawdda_call_screen.dart
+M	lib/screens/x_mood_call_screen.dart
 M	lib/screens/owner_coin_purchase_screen.dart
 M	lib/screens/room_rental_pricing_screen.dart
 M	lib/screens/shop_screen.dart

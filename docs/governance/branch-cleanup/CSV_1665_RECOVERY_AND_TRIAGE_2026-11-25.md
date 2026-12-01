@@ -5,7 +5,7 @@
 - Repository: `productionhome2022-hash/x-mood-platform`
 - Target branch for review: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Source CSV Git blob: `296134e6de35b04304413a090469e79c3fb13388`
-- Source report: `docs/governance/branch-cleanup/MAWDDA_SECOND_STAGE_SHA_DEDUP_REVIEW_20261124.md`
+- Source report: `docs/governance/branch-cleanup/x_mood_SECOND_STAGE_SHA_DEDUP_REVIEW_20261124.md`
 - The CSV was retrieved by blob SHA from the repository and parsed with quoted-field-aware CSV parsing.
 
 ## Verified CSV totals

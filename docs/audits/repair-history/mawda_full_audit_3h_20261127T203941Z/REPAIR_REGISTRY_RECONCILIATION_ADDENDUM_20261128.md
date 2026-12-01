@@ -2,7 +2,7 @@
 
 - Addendum ID: `repair_registry_reconciliation_20261128T070000Z`
 - Recorded at: 2026-11-28 (UTC)
-- Applies to: `mawda_full_audit_3h_20261127T203941Z`
+- Applies to: `x_mood_full_audit_3h_20261127T203941Z`
 - Branch: `codex/X-MOOD PLATFORM-full-platform-implementation`
 - Purpose: clarify historical registry parsing, normalize the interpretation of 13 records, and record the latest non-production CI evidence.
 - Preservation: the original eleven-file historical bundle and its original `REPAIR_REGISTRY.csv` remain unchanged.
@@ -76,4 +76,4 @@ This addendum is documentation-only and is intended for the development branch. 
 The historical CSV is structurally valid. The new normalized registry provides an auditable mapping from each historical ID to its consolidated workstream and disposition. The original archive remains preserved, and the latest CI evidence above was rechecked directly from GitHub Actions.
 
 
-Superseding reference: `docs/governance/MAWDDA_16H_PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md` is the consolidated controlling record for the exact 16-hour review window and supersedes inconsistent prior status wording. Real-device and production acceptance are deferred to the experimental pilot launch.
+Superseding reference: `docs/governance/x_mood_16H_PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md` is the consolidated controlling record for the exact 16-hour review window and supersedes inconsistent prior status wording. Real-device and production acceptance are deferred to the experimental pilot launch.

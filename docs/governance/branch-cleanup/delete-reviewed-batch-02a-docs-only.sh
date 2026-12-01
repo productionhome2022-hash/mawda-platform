@@ -167,8 +167,8 @@ check_blob() {
   ACTUAL="$(git rev-parse "$REMOTE_RECOVERY:$1" 2>/dev/null || true)"
   [[ "$ACTUAL" == "$2" ]] || { log "ABORTED: destination evidence blob mismatch: $1"; exit 1; }
 }
-check_blob "docs/audit/forensic/MAWDA_COMPLETE_FORENSIC_2026-11-22_20261123-001313.md" "681b4ee7b87c8bdcca612ec05b8046e39805d57c"
-check_blob "docs/audit/forensic/MAWDA_FORENSIC_2026-11-22_20261122-235817.md" "7ea11a3ab4d2ad0b06d19d9d336376f228bb183b"
+check_blob "docs/audit/forensic/x_mood_COMPLETE_FORENSIC_2026-11-22_20261123-001313.md" "681b4ee7b87c8bdcca612ec05b8046e39805d57c"
+check_blob "docs/audit/forensic/x_mood_FORENSIC_2026-11-22_20261122-235817.md" "7ea11a3ab4d2ad0b06d19d9d336376f228bb183b"
 check_blob "docs/PHASE1_SPECIALIZED_CALLABLE_AUTH_AUDIT_2026-11-20.md" "2c7187d39d7b11a8e7620759700a6c98b434888e"
 check_blob "docs/phase1/GITHUB_BRANCH_GOVERNANCE_AUDIT_2026-11-20.md" "4e32d4588de228c4c46529f3f5b018ccad9177df"
 check_blob "docs/PHASE1_PHASE2_CLOSURE_MATRIX.md" "f339685dddf79cd5ba52b8edb95cb331b2648580"

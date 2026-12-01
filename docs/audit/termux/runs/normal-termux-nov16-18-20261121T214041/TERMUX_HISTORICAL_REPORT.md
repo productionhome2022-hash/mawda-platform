@@ -11,11 +11,11 @@ Linux localhost 5.10.237-android12-9-00014-gf82f7360927e-ab14119954 #1 SMP PREEM
 git version 2.54.0
 WARNING: linker: Warning: "/data/data/com.termux/files/home/flutter/bin/cache/dart-sdk/bin/dart" unused DT entry: DT_RPATH (type 0xf arg 0x2685) (ignoring)
 error: "/data/data/com.termux/files/home/flutter/bin/cache/dart-sdk/bin/dart": executable's TLS segment is underaligned: alignment is 8 (skew 0), needs to be at least 64 for ARM64 Bionic
-/data/data/com.termux/files/home/mawdda_publish_nov16_18.sh: line 78: 19349 Aborted                    flutter --version 2>&1
+/data/data/com.termux/files/home/x_mood_publish_nov16_18.sh: line 78: 19349 Aborted                    flutter --version 2>&1
      19350 Done                       | head -3
 WARNING: linker: Warning: "/data/data/com.termux/files/home/flutter/bin/cache/dart-sdk/bin/dart" unused DT entry: DT_RPATH (type 0xf arg 0x2685) (ignoring)
 error: "/data/data/com.termux/files/home/flutter/bin/cache/dart-sdk/bin/dart": executable's TLS segment is underaligned: alignment is 8 (skew 0), needs to be at least 64 for ARM64 Bionic
-/data/data/com.termux/files/home/mawdda_publish_nov16_18.sh: line 78: 19378 Aborted                    dart --version 2>&1
+/data/data/com.termux/files/home/x_mood_publish_nov16_18.sh: line 78: 19378 Aborted                    dart --version 2>&1
 
 ## Current repository identity
 4416ab336357c1bf95514d187ee205cd738a0abb
@@ -120,8 +120,8 @@ c4c64caf82516fc8f3aefad8bf6d0882553485d9 | 80bdfa593be92564c35e093b85663c83c5f55
 fe0b6ff0178433151637b621c101a5facdf646cc | f391908c4c58004b6cafd3d9b4abbd5785471be8 | 2026-11-17T16:14:21+03:00 | production home | fix: normalize configured APK download URL
 f391908c4c58004b6cafd3d9b4abbd5785471be8 | 41151ac2762d3800f63f14844196824772a3cb80 | 2026-11-17T16:14:01+03:00 | production home | docs: align execution plan with phased launch decision
 41151ac2762d3800f63f14844196824772a3cb80 | fd9cd145604bd955415786f35eb176789bb2c080 | 2026-11-17T16:13:46+03:00 | production home | docs: record phased launch gates in RELEASE_READINESS_CHECKLIST.md
-fd9cd145604bd955415786f35eb176789bb2c080 | eda27603b5108dddf0bd4b83d3d20601517deaf1 | 2026-11-17T16:13:44+03:00 | production home | docs: record phased launch gates in MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-eda27603b5108dddf0bd4b83d3d20601517deaf1 | b38fd97717c0ec3b2caeb6670219d38b63e934d2 | 2026-11-17T16:13:41+03:00 | production home | docs: record phased launch gates in MAWADDA_PRODUCT_CONSTITUTION.md
+fd9cd145604bd955415786f35eb176789bb2c080 | eda27603b5108dddf0bd4b83d3d20601517deaf1 | 2026-11-17T16:13:44+03:00 | production home | docs: record phased launch gates in x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+eda27603b5108dddf0bd4b83d3d20601517deaf1 | b38fd97717c0ec3b2caeb6670219d38b63e934d2 | 2026-11-17T16:13:41+03:00 | production home | docs: record phased launch gates in x_mood_PRODUCT_CONSTITUTION.md
 b38fd97717c0ec3b2caeb6670219d38b63e934d2 | 85d027fa945b42628a55833e42fc610133b4ad67 | 2026-11-17T16:13:20+03:00 | production home | docs: record approved phased launch and distribution plan
 85d027fa945b42628a55833e42fc610133b4ad67 | fa4543fd03e018c8f68fe191485c8803f5ef4552 | 2026-11-17T16:12:45+03:00 | production home | fix: restrict APK downloads to approved HTTPS hosts
 fa4543fd03e018c8f68fe191485c8803f5ef4552 | 3fe09d718879ba2b872cc5e479a5ca3a5ebed125 | 2026-11-17T16:12:43+03:00 | production home | test: cover approved Android download hosts
@@ -518,16 +518,16 @@ COMMIT 50f67ce4b69fa2c19c316e7284f5bb5b14b97c5e 2026-11-19 fix(step1): remove du
 M	functions/src/index.ts
 
 COMMIT a6bc6361e08e6628c6c98f79a59aa6fb876d0472 2026-11-19 docs(step1): reconcile economic phase execution controls
-M	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+M	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 
 COMMIT df0f053cb434d9aefb905cd466efa94bdad13417 2026-11-19 docs(step1): reconcile economic phase execution controls
-M	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
+M	docs/x_mood_UNIFIED_CONSTITUTION_2026.md
 
 COMMIT cfaf68ae205e8cbc4aa700e7e5ed208fbb601df8 2026-11-19 docs(step1): reconcile economic phase execution controls
-M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
 
 COMMIT 63ba9b10a11d8cf21c2e715f3605b01a0ecc5041 2026-11-19 docs(step1): reconcile economic phase execution controls
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 
 COMMIT a951169a265a4d930ffb707caba7859468929237 2026-11-19 docs(step1): add economic phase execution reference
 A	docs/LEGAL_GOVERNANCE_DOCUMENT_CONTROL_AUDIT_2026-11-19.md
@@ -545,22 +545,22 @@ COMMIT 70db60e1bdb381a4f7eca3f5342427409b4bf434 2026-11-19 docs(governance): rec
 M	docs/RELEASE_READINESS_CHECKLIST.md
 
 COMMIT 4f48a495dd1ce0425e7e0aadb392f3e856ee1b67 2026-11-19 docs(governance): reconcile owner-approved role hierarchy
-M	docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
+M	docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md
 
 COMMIT 6d047dd19293c209c8811fa905b558c72f9d4687 2026-11-19 docs(governance): reconcile owner-approved role hierarchy
-M	docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
+M	docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
 
 COMMIT 39a6c39a1aff6faafa7c8b9df1ea72cf0a1d5ff0 2026-11-19 docs(governance): reconcile owner-approved role hierarchy
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 
 COMMIT 3dc76082d88339ab0199d5326247aa8aa226656f 2026-11-19 docs(step1): reconcile approved retention and role decisions
-M	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+M	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 
 COMMIT 6ad016749c9db08adda6c25555cf32d6b7faee9b 2026-11-19 docs(step1): reconcile approved retention and role decisions
-M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
 
 COMMIT ba2c588009617f88a9deb953a85f743191c3a564 2026-11-19 docs(step1): reconcile approved retention and role decisions
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 
 COMMIT 599c54da0fd114f55b510d7cd9d0279c516b0b28 2026-11-19 docs(step1): reconcile approved retention and role decisions
 M	docs/IMPLEMENTATION_TRACEABILITY.md
@@ -617,16 +617,16 @@ COMMIT 7fa6c2c83fd8fb54eb74fd9cb8638913c78d273e 2026-11-19 docs: add phase 1 bra
 A	docs/PHASE1_BRANCH_AND_PULL_REQUEST_INTEGRATION_INVENTORY_2026-11-19.md
 
 COMMIT 946ead61208f5007299802c5293f31c329b7c2d2 2026-11-19 docs(governance): link approved legal contract lifecycle policy
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 
 COMMIT a6243be5f775191d6088c26a0f91ae805e013733 2026-11-19 docs(governance): link approved legal contract lifecycle policy
-M	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
+M	docs/x_mood_UNIFIED_CONSTITUTION_2026.md
 
 COMMIT f0375d761fa692eb6aa4058d7acd6ebf19dce73e 2026-11-19 docs(governance): link approved legal contract lifecycle policy
-M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
 
 COMMIT 10ad5e947e43af36362afbbb86f319881625730d 2026-11-19 docs(governance): link approved legal contract lifecycle policy
-M	docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
+M	docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
 
 COMMIT 116e9e40873324ea3049d6de59ea6ffd82376ef9 2026-11-19 docs(governance): record owner-approved legal contract lifecycle controls
 A	docs/LEGAL_CONTRACT_ACCESS_AND_LIFECYCLE_GOVERNANCE_2026.md
@@ -719,25 +719,25 @@ COMMIT 255613920d1eacf122fbec256b8e2bee3c9cb411 2026-11-19 docs: record cross-wo
 M	docs/PHASES_1_2_CLOSEOUT_STATUS.md
 
 COMMIT ca3c4516637f55e91223bcd9853d52a609daa904 2026-11-19 docs: add owner-approved X-MOOD PLATFORM contracts package register
-A	docs/legal-governance/MAWDDA_CONTRACTS_PACKAGE_APPROVAL_REGISTER_2026.md
+A	docs/legal-governance/x_mood_CONTRACTS_PACKAGE_APPROVAL_REGISTER_2026.md
 
 COMMIT e762e233c87ec13ec1462e0785b9c41097c67c7d 2026-11-19 docs: record owner-approved company logo and asset status
 M	docs/company-identity/PRODUCTION_HOME_COMPANY_IDENTITY_AND_CONTRACTS_2026.md
 
 COMMIT 0b0dea6345f630cced4d978897a0eb451bef5ea2 2026-11-19 docs(contracts): require full contact and office footer on every page
-M	docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
+M	docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md
 
 COMMIT b2192fd2f2b39781165dabc422ed12dd89d300e7 2026-11-19 docs(contracts): add official company identity and contract pack index
 A	docs/company-identity/PRODUCTION_HOME_COMPANY_IDENTITY_AND_CONTRACTS_2026.md
 
 COMMIT 49c51da1722ec23e025e0c1f391b973640ba2f5c 2026-11-19 docs(contracts): standardize company letterhead and official contact details
-M	docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
+M	docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md
 
 COMMIT 3fcafd5a78a192893833a13510b58682a26d697d 2026-11-19 docs(governance): add owner-confirmed company contact details
-M	docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
+M	docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
 
 COMMIT 2e0ff25006228cbbe3b02c44cc20fc6881da2dc3 2026-11-19 docs(governance): add approved Saudi and UAE office locations
-M	docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
+M	docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
 
 COMMIT d5217c8c2769854372feaedea6024334cb365c0d 2026-11-19 docs: reconcile media policy and permission editor status
 M	docs/IMPLEMENTATION_TRACEABILITY.md
@@ -770,7 +770,7 @@ COMMIT 6c965180b6666410576579304a21e3259f5b8f58 2026-11-19 docs: trace owner-app
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 
 COMMIT 3225d444f3fa5627055beff99b54d01d9ba8c897 2026-11-19 docs: record owner decisions for scoped roles refunds and media saver
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 
 COMMIT 657f3025496098cbc06d0e077e079617d783a5b6 2026-11-19 docs: record exact-head integration checkpoint and simulation hold
 M	docs/IMPLEMENTATION_TRACEABILITY.md
@@ -869,43 +869,43 @@ COMMIT 4a3800ee21f90438daec3233b5adfc614a2137c3 2026-11-19 fix: restrict store d
 M	functions/src/store-catalog.ts
 
 COMMIT 8a1c8d0b93ed43570c523ab2d8c2598648ddac0e 2026-11-19 docs: record divergent economy and governance branch sources
-M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
 
 COMMIT cf6c364c25613348c270efd4d005e9bc28338c57 2026-11-19 docs: include owner live-stream and manual coin request governance
-M	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
+M	docs/x_mood_UNIFIED_CONSTITUTION_2026.md
 
 COMMIT 2c178c1af2f22a9b725a032d29f7626bc0496ded 2026-11-19 docs: align unified vision with approved role and biometric workflow
-M	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+M	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 
 COMMIT b36f7887c2b9525f1765d731537482cb17bddf83 2026-11-19 docs: reconcile owner-reviewed biometric and canonical role decisions
-M	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
+M	docs/x_mood_UNIFIED_CONSTITUTION_2026.md
 
 COMMIT c9788e5fc94b41b332f5bd4268d7167d222a176c 2026-11-19 docs: connect contract governance register to unified references
-M	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
+M	docs/x_mood_UNIFIED_CONSTITUTION_2026.md
 
 COMMIT ce414f45c47ad10cafedf7242547aaa202159a12 2026-11-19 docs: connect contract governance register to unified references
-M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
 
 COMMIT e93fcf965f3f275495919b910196b516b1f49210 2026-11-19 docs: consolidate contracts and governance register
-A	docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
+A	docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
 
 COMMIT 2b02efc63cc82b6aee53c176bf5b4101ab543847 2026-11-19 docs: link unified constitution and vision references
-M	docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
+M	docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md
 
 COMMIT d22a38a1c2891f414f835d8ad62a8bbf566194ed 2026-11-19 docs: link unified constitution and vision references
-M	docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md
+M	docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md
 
 COMMIT f4f73dd357302930dbbc0c0a373a641cf0417df9 2026-11-19 docs: link unified constitution and vision references
-M	docs/MAWADDA_PRODUCT_CONSTITUTION.md
+M	docs/x_mood_PRODUCT_CONSTITUTION.md
 
 COMMIT d1b9fb47b7b5373ec5f1e95153d8e0a9c76bc3a4 2026-11-19 docs: add documentation consolidation index and source register
-A	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+A	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
 
 COMMIT 0bf6316df9f1a5b9399f503c6f854b91fb11f85f 2026-11-19 docs: add unified X-MOOD PLATFORM vision 2026
-A	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+A	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 
 COMMIT a8402d85d1bf757f318d25e9e1152e7919f7eafe 2026-11-19 docs: add consolidated X-MOOD PLATFORM constitution 2026
-A	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
+A	docs/x_mood_UNIFIED_CONSTITUTION_2026.md
 
 COMMIT 1e2131aa65e3658d0185589738aeb187614db39a 2026-11-19 economy: version owner-managed store catalogue items
 M	functions/test/store-catalog.test.js
@@ -929,7 +929,7 @@ COMMIT cb7f08a91e6fc89ba79707acbc358e1e8fc65485 2026-11-19 docs: record terminol
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 
 COMMIT 218ab555ebde7235c1d6d6d13be88dfc84499113 2026-11-19 docs: add canonical administrative terminology standard
-A	docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
+A	docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
 
 COMMIT 13e580847b58deff6470baf4cbd5c3402a2f6731 2026-11-19 docs: clarify featured-ad payment recording scope
 M	functions/src/economy-payment-policy.ts
@@ -956,16 +956,16 @@ COMMIT 0e34810502d1cd8d1d646632e5939726a6af2c2f 2026-11-19 docs: standardize Sup
 M	docs/SEVEN_PHASE_EXECUTION_PLAN.md
 
 COMMIT 16ebbc59c453549d247e62f3ce55edc1953bb63b 2026-11-19 docs: standardize Super Owner and Admin Media terminology
-M	docs/MAWADDA_PRODUCT_CONSTITUTION.md
+M	docs/x_mood_PRODUCT_CONSTITUTION.md
 
 COMMIT 178064b791549adf69b9f409b29d4c8035ca357d 2026-11-19 docs: standardize Super Owner and Admin Media terminology
-M	docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md
+M	docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md
 
 COMMIT a226dc8a7401603754f3a994dade00384f5a4e9d 2026-11-19 docs: standardize Super Owner and Admin Media terminology
-M	docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md
+M	docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md
 
 COMMIT dc174d12cfffe31d9212a03421719398373af603 2026-11-19 docs: standardize Super Owner and Admin Media terminology
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 
 COMMIT 23123d5ccf9dc03db470770a6984f77c19428880 2026-11-19 docs: standardize Super Owner and Admin Media terminology
 M	docs/IMPLEMENTATION_TRACEABILITY.md
@@ -1118,16 +1118,16 @@ COMMIT 0a697cba52484d922d8b95280062eefa18dd5f78 2026-11-19 docs: add controlled 
 A	docs/ECONOMIC_PHASE_CONTROLLED_INTEGRATION_AUDIT_2026-11-19.md
 
 COMMIT d561dc445ea352d94cd346a6b745e800a9114ee1 2026-11-19 docs: record company identity treatment for media workspace and ad viewing
-M	docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md
+M	docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md
 
 COMMIT 7fd1c6cd9b3810047bb0d87f1b6dd5d0dc8b4dd1 2026-11-18 docs: record exact-head validation and prioritized implementation gaps
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 
 COMMIT c759083e04ffd98616691c2e736207095aaf2dbc 2026-11-18 docs: reconcile call readiness with current signaling code
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 
 COMMIT 917a7cc61dd4f9f8fb3bffb160b407bf85130b85 2026-11-18 docs: trace featured advertising implementation gap
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 
 COMMIT 67afa6fb73a9054efba39c7f62f6f8aa437f4f46 2026-11-18 docs: record reward center discovery regression
 M	docs/IMPLEMENTATION_TRACEABILITY.md
@@ -1346,9 +1346,9 @@ M	tool/test_android_release_contract.py
 
 COMMIT 92ce92df10547a63d2bb0af53bda2bc72ed05da3 2026-11-17 docs(android): record production Firebase release gate
 M	docs/ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md
-M	docs/MAWADDA_PRODUCT_CONSTITUTION.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md
+M	docs/x_mood_PRODUCT_CONSTITUTION.md
 M	docs/RELEASE_READINESS_CHECKLIST.md
 M	docs/SEVEN_PHASE_EXECUTION_PLAN.md
 
@@ -1370,9 +1370,9 @@ COMMIT 68010b0e771b5c8005756baaedf9705a1c0b32b8 2026-11-17 feat(android): prepar
 M	.github/workflows/android-signed-release.yml
 M	.github/workflows/bootstrap-native-platforms.yml
 A	docs/ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md
-M	docs/MAWADDA_PRODUCT_CONSTITUTION.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md
+M	docs/x_mood_PRODUCT_CONSTITUTION.md
 M	docs/RELEASE_READINESS_CHECKLIST.md
 M	docs/SEVEN_PHASE_EXECUTION_PLAN.md
 A	tool/test_android_release_contract.py
@@ -1383,14 +1383,14 @@ M	docs/SEVEN_PHASE_EXECUTION_PLAN.md
 COMMIT 41151ac2762d3800f63f14844196824772a3cb80 2026-11-17 docs: record phased launch gates in RELEASE_READINESS_CHECKLIST.md
 M	docs/RELEASE_READINESS_CHECKLIST.md
 
-COMMIT fd9cd145604bd955415786f35eb176789bb2c080 2026-11-17 docs: record phased launch gates in MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+COMMIT fd9cd145604bd955415786f35eb176789bb2c080 2026-11-17 docs: record phased launch gates in x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 
-COMMIT eda27603b5108dddf0bd4b83d3d20601517deaf1 2026-11-17 docs: record phased launch gates in MAWADDA_PRODUCT_CONSTITUTION.md
-M	docs/MAWADDA_PRODUCT_CONSTITUTION.md
+COMMIT eda27603b5108dddf0bd4b83d3d20601517deaf1 2026-11-17 docs: record phased launch gates in x_mood_PRODUCT_CONSTITUTION.md
+M	docs/x_mood_PRODUCT_CONSTITUTION.md
 
 COMMIT b38fd97717c0ec3b2caeb6670219d38b63e934d2 2026-11-17 docs: record approved phased launch and distribution plan
-A	docs/MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md
+A	docs/x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md
 
 COMMIT fa4543fd03e018c8f68fe191485c8803f5ef4552 2026-11-17 test: cover approved Android download hosts
 A	test/policies/android_download_policy_test.dart
@@ -1443,7 +1443,7 @@ COMMIT 292573e676397af7ed048323baf645fd90c5d7da 2026-11-16 docs(traceability): r
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 
 COMMIT 2f5647d41fe479f37d1d37f2f96422db1355ce62 2026-11-16 docs(status): record WebRTC call implementation and remaining acceptance blockers
-M	docs/MAWDDA_PLATFORM_STATUS_2026.md
+M	docs/x_mood_PLATFORM_STATUS_2026.md
 
 COMMIT f1308b202163bb1fe6a1d5a7abce26b6dcea7e03 2026-11-16 docs(coverage): add explicit partial WebRTC call journey and release gates
 M	functions/test/fixtures/feature-coverage-matrix.json

@@ -24,8 +24,8 @@ index 9fa6ff35..80fee732 100644
          run: flutter test
        - name: Build web release
          env:
-           MAWDA_FCM_VAPID_KEY: ${{ vars.MAWDA_FCM_VAPID_KEY }}
-         run: flutter build web --release --dart-define=MAWDA_FCM_VAPID_KEY="$MAWDA_FCM_VAPID_KEY"
+           x_mood_FCM_VAPID_KEY: ${{ vars.x_mood_FCM_VAPID_KEY }}
+         run: flutter build web --release --dart-define=x_mood_FCM_VAPID_KEY="$x_mood_FCM_VAPID_KEY"
        - name: Upload validated web build artifact
          uses: actions/upload-artifact@v5
          with:
@@ -262,7 +262,7 @@ index 86c79758..72270115 100644
  const db = getFirestore();
  const TRANSFER_SETTINGS = db.doc("platformSettings/coinTransfers");
  const OWNER_REVIEW_AUDIT_HEAD = db.collection("adminAuditChainHeads").doc("ownerReview");
- const legalHoldExpiryEnabled = defineString("MAWDA_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
+ const legalHoldExpiryEnabled = defineString("x_mood_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
  
  /**
   * Append a hash-linked owner-review audit event. A Firestore transaction

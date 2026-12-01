@@ -50,24 +50,24 @@ docs/IMPLEMENTATION_TRACEABILITY.md
 docs/LEGAL_CONTRACT_ACCESS_AND_LIFECYCLE_GOVERNANCE_2026.md
 docs/LEGAL_GOVERNANCE_DOCUMENT_CONTROL_AUDIT_2026-11-19.md
 docs/LOCAL_BIOMETRIC_INTEGRATION.md
-docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md
-docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
-docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md
-docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
-docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
-docs/MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md
-docs/MAWADDA_PRODUCT_CONSTITUTION.md
-docs/MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md
-docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
-docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
-docs/MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md
-docs/MAWDDA_MINI_PLATFORM_PERSONA_JOURNEYS.md
-docs/MAWDDA_PLATFORM_STATUS_2026.md
-docs/MAWDDA_ZERO_COST_FIRST_LAUNCH_ECONOMY_PLAN.md
+docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md
+docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
+docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md
+docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
+docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
+docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md
+docs/x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md
+docs/x_mood_PRODUCT_CONSTITUTION.md
+docs/x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md
+docs/x_mood_UNIFIED_CONSTITUTION_2026.md
+docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
+docs/x_mood_ADVERTISING_AND_REWARDS_SPEC.md
+docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md
+docs/x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md
+docs/x_mood_MINI_PLATFORM_PERSONA_JOURNEYS.md
+docs/x_mood_PLATFORM_STATUS_2026.md
+docs/x_mood_ZERO_COST_FIRST_LAUNCH_ECONOMY_PLAN.md
 docs/MEDIA_ECONOMY_OPERATING_MODEL.md
 docs/ORGANIC_GROWTH_AND_LAUNCH_PLAYBOOK.md
 docs/OWNER_CONTROL_MASTER_AGREEMENT.md
@@ -98,7 +98,7 @@ docs/SYNTHETIC_PERSONA_LOAD_TESTING.md
 docs/TERMUX_EVIDENCE_REPORTING_POLICY.md
 docs/UNIFIED_BRANCH_AUDIT_AND_MERGE_EXECUTION_DIRECTIVE.md
 docs/company-identity/PRODUCTION_HOME_COMPANY_IDENTITY_AND_CONTRACTS_2026.md
-docs/legal-governance/MAWDDA_CONTRACTS_PACKAGE_APPROVAL_REGISTER_2026.md
+docs/legal-governance/x_mood_CONTRACTS_PACKAGE_APPROVAL_REGISTER_2026.md
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/00-local-state.txt
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/01-all-branches.txt
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/02-project-inventory.txt
@@ -121,49 +121,49 @@ docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_econo
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_featured-ads-secure-lifecycle-20261118.txt
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_featured-ads-serving-foundation.txt
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_governance-biometric-integration-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-phase2-hardening.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive-full.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-audit-archive.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-biometric-owner-review-policy-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-biometric-proof-gate-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-audit-profile-store.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-governance-audit-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-economy-selective-port-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-final-archive-v2.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-group-call-capacity-2026-11-20-r2.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-group-call-capacity-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-independent-verification-cycles-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-independent-verification-cycles-dev-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox-rebased.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-mfa-signin.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-native-platform-scaffold.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-phase1-phase2-hardening.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-phase1-unified-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-pr3-port.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-premium-effects.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-premium-features.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-callable-deny-regressions-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-after-retention-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-consolidation-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-final-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-room-audio-duration-enforcement.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-room-events.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-safety-ui.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-step1-role-reconcile-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-entitlement-coverage.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-entitlement-hardening-v2.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-entitlement-hardening.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-wallet-entitlement-closure.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-super-owner-biometric-state-machine-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-test-account-system.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-final-v2.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-final-v3.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-final.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-release.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-test-2026-11-18.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-phase2-hardening.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-audit-archive-full.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-audit-archive.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-biometric-owner-review-policy-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-biometric-proof-gate-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-deep-audit-profile-store.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-deep-governance-audit-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-economy-selective-port-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-final-archive-v2.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-group-call-capacity-2026-11-20-r2.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-group-call-capacity-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-independent-verification-cycles-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-independent-verification-cycles-dev-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-member-inbox-rebased.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-member-inbox.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-mfa-signin.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-native-platform-scaffold.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-phase1-phase2-hardening.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-phase1-unified-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-pr3-port.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-premium-effects.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-premium-features.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-retention-approval-ci-repair-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-role-callable-deny-regressions-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-role-capacity-after-retention-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-role-capacity-consolidation-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-role-capacity-final-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-room-audio-duration-enforcement.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-room-events.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-safety-ui.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-step1-role-reconcile-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-store-entitlement-coverage.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-store-entitlement-hardening-v2.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-store-entitlement-hardening.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-store-wallet-entitlement-closure.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-super-owner-biometric-state-machine-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-test-account-system.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-final-v2.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-final-v3.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-final.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-release.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-test-2026-11-18.txt
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-advertising-callable-auth-2026-11-20.txt
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-branch-governance-audit-2026-11-20.txt
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-ci-coverage-role-store-2026-11-20.txt
@@ -203,50 +203,50 @@ docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_featured-ads-secure-lifecycle-20261118.txt
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_featured-ads-serving-foundation.txt
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_governance-biometric-integration-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-full-platform-implementation.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive-full.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-audit-archive.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-biometric-owner-review-policy-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-biometric-proof-gate-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-audit-profile-store.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-governance-audit-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-economy-selective-port-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-final-archive-v2.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-group-call-capacity-2026-11-20-r2.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-group-call-capacity-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-independent-verification-cycles-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-independent-verification-cycles-dev-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox-rebased.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-mfa-signin.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-native-platform-scaffold.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-phase1-phase2-hardening.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-phase1-unified-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-pr3-port.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-premium-effects.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-premium-features.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-callable-deny-regressions-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-after-retention-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-consolidation-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-final-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-room-audio-duration-enforcement.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-room-events.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-safety-ui.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-step1-role-reconcile-2026-11-19.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-entitlement-coverage.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-entitlement-hardening-v2.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-entitlement-hardening.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-wallet-entitlement-closure.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-super-owner-biometric-state-machine-2026-11-20.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-test-account-system.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-final-v2.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-final-v3.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-final.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-release.txt
-docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-test-2026-11-18.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-full-platform-implementation.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-phase2-hardening.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-audit-archive-full.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-audit-archive.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-biometric-owner-review-policy-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-biometric-proof-gate-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-deep-audit-profile-store.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-deep-governance-audit-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-economy-selective-port-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-final-archive-v2.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-group-call-capacity-2026-11-20-r2.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-group-call-capacity-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-independent-verification-cycles-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-independent-verification-cycles-dev-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-member-inbox-rebased.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-member-inbox.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-mfa-signin.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-native-platform-scaffold.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-phase1-phase2-hardening.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-phase1-unified-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-pr3-port.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-premium-effects.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-premium-features.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-retention-approval-ci-repair-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-role-callable-deny-regressions-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-role-capacity-after-retention-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-role-capacity-consolidation-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-role-capacity-final-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-room-audio-duration-enforcement.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-room-events.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-safety-ui.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-step1-role-reconcile-2026-11-19.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-store-entitlement-coverage.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-store-entitlement-hardening-v2.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-store-entitlement-hardening.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-store-wallet-entitlement-closure.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-super-owner-biometric-state-machine-2026-11-20.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-test-account-system.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-final-v2.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-final-v3.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-final.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-release.txt
+docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-test-2026-11-18.txt
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-advertising-callable-auth-2026-11-20.txt
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-branch-governance-audit-2026-11-20.txt
 docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-ci-coverage-role-store-2026-11-20.txt
@@ -276,8 +276,8 @@ docs/phase1/BIOMETRIC_SUPER_OWNER_IMPLEMENTATION_GAPS_2026-11-20.md
 docs/phase1/BIOMETRIC_SUPER_OWNER_MANUAL_REVIEW_POLICY_2026-11-20.md
 docs/phase1/GITHUB_BRANCH_GOVERNANCE_AUDIT_2026-11-20.md
 docs/phase1/SPECIALIZED_CALLABLE_AUTHORIZATION_INVENTORY_2026-11-20.md
-docs/testing/MAWADDA_TEST_CENTER_RUNBOOK.md
-docs/testing/MAWDDA_GUEST_PREVIEW_TEST_PLAN.md
+docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
+docs/testing/x_mood_GUEST_PREVIEW_TEST_PLAN.md
 firebase.json
 firestore.indexes.json
 firestore.rules
@@ -537,7 +537,7 @@ lib/screens/guest_room_chat_screen.dart
 lib/screens/guest_session_screen.dart
 lib/screens/login_screen.dart
 lib/screens/main_user_screen.dart
-lib/screens/mawdda_call_screen.dart
+lib/screens/x_mood_call_screen.dart
 lib/screens/media_workspace_screen.dart
 lib/screens/member_entitlement_history_screen.dart
 lib/screens/my_contracts_screen.dart
@@ -577,7 +577,7 @@ lib/services/member_media_upload_service.dart
 lib/services/push_notification_service.dart
 lib/services/super_admin_security_service.dart
 lib/widgets/chat_audio_controls.dart
-lib/widgets/mawdda_app_downloads.dart
+lib/widgets/x_mood_app_downloads.dart
 lib/widgets/premium_profile_effects.dart
 lib/widgets/responsive_room_card.dart
 pubspec.lock
@@ -603,7 +603,7 @@ test/policies/android_download_policy_test.dart
 test/services/direct_message_page_test.dart
 test/services/local_biometric_service_test.dart
 test/services/media_status_polling_test.dart
-test/widgets/mawdda_app_downloads_test.dart
+test/widgets/x_mood_app_downloads_test.dart
 test/widgets/responsive_room_card_test.dart
 tool/configure_native_platforms.py
 tool/patch_android_plugin_compile_sdk.py

@@ -31,8 +31,8 @@ uniform bucket-level access, and public access prevention set to `enforced`.
 
 Set the Functions parameter values only after the bucket is locked:
 
-- `MAWDA_AUDIT_ARCHIVE_ENABLED=true`
-- `MAWDA_AUDIT_ARCHIVE_BUCKET=YOUR_BUCKET_NAME`
+- `x_mood_AUDIT_ARCHIVE_ENABLED=true`
+- `x_mood_AUDIT_ARCHIVE_BUCKET=YOUR_BUCKET_NAME`
 
 The runtime identity receives only object create/read and bucket metadata
 permissions. It does not receive object delete, bucket update, or retention

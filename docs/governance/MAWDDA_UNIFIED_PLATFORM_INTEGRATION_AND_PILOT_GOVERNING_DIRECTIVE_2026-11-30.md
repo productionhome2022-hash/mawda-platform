@@ -20,7 +20,7 @@
 يعتمد كل عمل على التسلسل التالي:
 
 1. دستور X-MOOD PLATFORM الموحد، اتفاقية سيادة المالك، والسياسات والقرارات التي اعتمدها المالك صراحةً: المرجع الأعلى للسلطة والسياسات.
-2. سجل القرارات المعتمدة `docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`، وفهرس الوثائق الرئيسي `docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md`: مرجع حالة القرار ومكان الوثائق.
+2. سجل القرارات المعتمدة `docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md`، وفهرس الوثائق الرئيسي `docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md`: مرجع حالة القرار ومكان الوثائق.
 3. سجلات وفهارس ما بعد 18 نوفمبر، بما فيها فهارس الميزات ومصفوفة التكامل وسجلات التتبع وتقارير المراحل ومحاضر الحوكمة: المرجع التشغيلي الأساسي لتحديد ما نُفذ وما بقي وما تقرر.
 4. وثائق ما قبل 18 نوفمبر: مرجع تاريخي إلزامي لفهم أصل المتطلبات والتصميم والكود والقرارات والسياق، لكنها لا تتقدم على قرار أحدث معتمد.
 5. الكود والاختبارات ونتائج CI الفعلية على الفرع وSHA الجاري: دليل الحالة التنفيذية، ولا يجوز استبداله بوصف وثائقي.
@@ -71,7 +71,7 @@
 - ربطها بالميزات التي تعتمد عليها أو تؤثر فيها، لا اختبارها كجزيرة مستقلة.
 - عدم وجود أزرار أو شاشات أو APIs شكلية توحي بوظيفة غير موجودة.
 
-تُستخدم `MAWDA_FEATURE_MASTER_INDEX_2026.md` وملفات `docs/features/F01...F33/` لتحديد نطاق كل ميزة وتاريخها واعتمادياتها واختباراتها وحالتها. وتُستخدم `MAWDA_F01_F33_INTEGRATION_MATRIX.md` لمصالحة روابط المصدر/الخدمة/البيانات/الواجهة/الاختبار. إذا ظهر اختلاف بين هذه المراجع والكود، يسجل كفجوة مصالحة ولا يُعدّل الفهرس لمجرد إخفاء الاختلاف.
+تُستخدم `x_mood_FEATURE_MASTER_INDEX_2026.md` وملفات `docs/features/F01...F33/` لتحديد نطاق كل ميزة وتاريخها واعتمادياتها واختباراتها وحالتها. وتُستخدم `x_mood_F01_F33_INTEGRATION_MATRIX.md` لمصالحة روابط المصدر/الخدمة/البيانات/الواجهة/الاختبار. إذا ظهر اختلاف بين هذه المراجع والكود، يسجل كفجوة مصالحة ولا يُعدّل الفهرس لمجرد إخفاء الاختلاف.
 
 ## 6. مسارات التنفيذ P02
 
@@ -183,13 +183,13 @@
 
 ## المراجع الأساسية في المستودع الرئيسي
 
-- `docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md`
-- `docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`
+- `docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md`
+- `docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md`
 - `docs/IMPLEMENTATION_TRACEABILITY.md`
-- `docs/architecture/MAWDA_FEATURE_MASTER_INDEX_2026.md`
-- `docs/architecture/MAWDA_F01_F33_INTEGRATION_MATRIX.md`
+- `docs/architecture/x_mood_FEATURE_MASTER_INDEX_2026.md`
+- `docs/architecture/x_mood_F01_F33_INTEGRATION_MATRIX.md`
 - `docs/reports/phase-02-p00-verification-plan-2026-11-29.md`
-- `docs/governance/MAWDDA_16H_PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md`
+- `docs/governance/x_mood_16H_PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md`
 - `docs/policies/RETENTION_AND_DELETION_GOVERNING_POLICY_2026-11-28.md`
 - `docs/policies/CHAT_ROOM_USER_SHARED_MEDIA_RETENTION_POLICY_2026-11-28.md`
 
@@ -262,7 +262,7 @@
 - المرجع التاريخي الثاني الذي حُذف: `codex/repair-firebase-workflow-guard-20261127`.
 - سبق الحذف التحقق من وجود الفرع المعتمد، وحفظ تقرير التدقيق على الفرع المعتمد ومطابقة محتواه، والتحقق من تطابق ملف `.github/workflows/firebase-hosting-merge.yml` بين الفرع المعتمد وفرع إصلاح Firebase.
 - أظهرت النتيجة النهائية في Termux: `SUCCESS: exactly one branch remains.` وأظهر تعداد الفروع النهائي الفرع المعتمد وحده.
-- سجل التنفيذ المحلي الظاهر في مخرجات Termux: `/data/data/com.termux/files/home/mawdda_single_branch_cleanup_20261130T103206Z.log`.
+- سجل التنفيذ المحلي الظاهر في مخرجات Termux: `/data/data/com.termux/files/home/x_mood_single_branch_cleanup_20261130T103206Z.log`.
 - تحقق المساعد من قائمة فروع المستودع عبر GitHub بعد العملية، وكانت النتيجة الوحيدة: `codex/X-MOOD PLATFORM-full-platform-implementation`.
 - الحذف طال مرجعي الفرعين فقط؛ لا يوجد في الأدلة ما يشير إلى حذف commits أو tags أو ملفات أو إعادة كتابة تاريخ Git.
 - لم يحدث دمج إلى `main` أو نشر أو تعديل Firebase الإنتاجي أو تشغيل مختبر 5000 شخصية ضمن عملية التنظيف.

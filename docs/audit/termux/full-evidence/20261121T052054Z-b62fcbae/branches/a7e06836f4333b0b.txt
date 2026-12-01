@@ -414,7 +414,7 @@ A	lib/screens/call_usage_policy_screen.dart
 M	lib/screens/chat_room_screen.dart
 M	lib/screens/coin_purchase_screen.dart
 M	lib/screens/economy_pricing_screen.dart
-M	lib/screens/mawdda_call_screen.dart
+M	lib/screens/x_mood_call_screen.dart
 M	lib/screens/owner_coin_purchase_screen.dart
 M	lib/screens/room_rental_pricing_screen.dart
 M	lib/screens/shop_screen.dart
@@ -461,7 +461,7 @@ M	lib/screens/super_admin_screen.dart
 78	17	lib/screens/chat_room_screen.dart
 59	8	lib/screens/coin_purchase_screen.dart
 230	66	lib/screens/economy_pricing_screen.dart
-141	7	lib/screens/mawdda_call_screen.dart
+141	7	lib/screens/x_mood_call_screen.dart
 22	12	lib/screens/owner_coin_purchase_screen.dart
 12	7	lib/screens/room_rental_pricing_screen.dart
 117	53	lib/screens/shop_screen.dart

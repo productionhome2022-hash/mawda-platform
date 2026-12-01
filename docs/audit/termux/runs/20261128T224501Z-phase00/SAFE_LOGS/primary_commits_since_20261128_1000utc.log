@@ -1013,7 +1013,7 @@ Date:   2026-11-28T18:44:21+03:00
 
     docs(retention): record purpose-specific cleanup cadence
 
- .../MAWDDA_16H_PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md          | 2 +-
+ .../x_mood_16H_PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md          | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 commit 48ce2602bc520dc7d2f56aed129884e175b42f85

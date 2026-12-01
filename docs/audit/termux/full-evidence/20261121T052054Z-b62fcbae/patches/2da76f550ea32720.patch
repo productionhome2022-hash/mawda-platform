@@ -386,12 +386,12 @@ index 72758426..064bf45e 100644
  - The old Firebase Hosting deployment workflow is removed. Current development workflows are build/test/validation only; no production deployment is run.
  - The actual production Storage bucket remains unresolved because the historical owner-supplied config and current production Flutter options use different bucket suffixes. Do not enable media until the owner independently verifies the real bucket and non-production signed URL/CORS/IAM/deletion tests pass.
  - Android/iOS native build validation is separate from physical-device acceptance and release signing.
- - The latest evidence and current open gates are tracked in the canonical [Approved Decisions and Traceability Register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) and [Release Readiness Checklist](RELEASE_READINESS_CHECKLIST.md). Historical run IDs above remain historical evidence only.
+ - The latest evidence and current open gates are tracked in the canonical [Approved Decisions and Traceability Register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) and [Release Readiness Checklist](RELEASE_READINESS_CHECKLIST.md). Historical run IDs above remain historical evidence only.
  
  
  ## Unified owner-approved commercial, retention and rewards workstream — 15 November 2026
  
- Source of truth: [Master Development Charter](MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md), [Product Constitution](MAWADDA_PRODUCT_CONSTITUTION.md), [Product Vision](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md), and [Approved Decisions Register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md).
+ Source of truth: [Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md), [Product Constitution](x_mood_PRODUCT_CONSTITUTION.md), [Product Vision](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md), and [Approved Decisions Register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md).
  
  | Requirement ID | Required engineering surfaces | Required tests/evidence | Status rule |
  |---|---|---|---|
@@ -461,7 +461,7 @@ index 72758426..064bf45e 100644
  
  حدود مهمة:
  - لم يتم بعد ربط قبول الطلب بتوقيع اتفاقية العضوية النهائية أو منح الدور والصلاحيات؛ تبقى هذه خطوات مستقلة ومقفلة.
- - التحقق من App Check يعتمد قائمة MAWDDA_LEGAL_PORTAL_APP_IDS الفارغة افتراضياً. لا يمكن تشغيل البوابة القانونية/المهنية قبل إضافة App IDs الموثقة لبوابة الويب وواجهة سطح المكتب المعتمدة في بيئة غير إنتاجية. لا تضف App IDs لتطبيق Android أو iOS.
+ - التحقق من App Check يعتمد قائمة x_mood_LEGAL_PORTAL_APP_IDS الفارغة افتراضياً. لا يمكن تشغيل البوابة القانونية/المهنية قبل إضافة App IDs الموثقة لبوابة الويب وواجهة سطح المكتب المعتمدة في بيئة غير إنتاجية. لا تضف App IDs لتطبيق Android أو iOS.
  - تطبيق Android وiOS يبقيان خارج التسجيل المهني والعقود والمراسلات القانونية والتوقيع. يجب أن تبقى بقية وظائف التطبيقين مستقلة ومتاحة وفق صلاحياتها وسياساتها.
  - لم يُشغّل Flutter Analyze أو TypeScript build أو unit/emulator/integration tests في هذه الدفعة؛ لا يوجد ادعاء نجاح اختبار أو جاهزية إطلاق.
  
@@ -487,7 +487,7 @@ index 72758426..064bf45e 100644
  
  - Static review confirmed that 13 web-only callable paths enforce Firebase App Check and the server-side approved-app allowlist.
  - The current client does not initialize App Check: no `firebase_app_check` entry exists in `pubspec.yaml` or `pubspec.lock`; `lib/main.dart` initializes Firebase Core only; `web/index.html` contains no App Check bootstrap.
- - `MAWDDA_LEGAL_PORTAL_APP_IDS` defaults to an empty string. This is correctly fail-closed, but it means no web App ID is currently authorized.
+ - `x_mood_LEGAL_PORTAL_APP_IDS` defaults to an empty string. This is correctly fail-closed, but it means no web App ID is currently authorized.
  - Tracked as [Issue #19](https://github.com/productionhome2022-hash/x-mood-platform/issues/19). The portal callables are not yet proven operational. Do not weaken App Check or add Android/iOS IDs to the allowlist.
  - Next safe work: add a compatible FlutterFire App Check dependency and web initialization using an owner-provided Firebase-registered site key; update the lockfile with the pinned Flutter toolchain; then validate in a dedicated non-production Firebase app after explicit authorization. No production Firebase change is authorized.
  
@@ -525,7 +525,7 @@ index 72758426..064bf45e 100644
  - `functions/src/call-signaling.ts`: validates bounded call requests, SDP offer/answer payloads, ICE candidates, state transitions and server-side timing/sequence bounds.
  - `functions/src/index.ts`: `startCall`, `respondToCall`, `sendCallSignal`, `getCallSignals`, `endCall`, `getActiveCall`, `getCallIceConfiguration`, and `cleanupExpiredCallSignals`. The backend validates chat/room membership, account standing, age bands, mutual blocks, caller/callee signaling roles, recipient-scoped delivery, replay/sequence bounds and active-call member locks.
  - `functions/test/call-signaling.test.js` and `functions/test/integration/call-signaling.integration.test.js`: unit and emulator cases for direct calls, room peer isolation, busy-member locks, ICE authorization and participant departure.
- - `lib/screens/mawdda_call_screen.dart`: Flutter WebRTC media capture, peer connections, SDP/ICE signaling, audio/video controls and cleanup. Direct/room chat screens expose outgoing and incoming call flows; main user screen routes incoming-call FCM notifications to the corresponding chat.
+ - `lib/screens/x_mood_call_screen.dart`: Flutter WebRTC media capture, peer connections, SDP/ICE signaling, audio/video controls and cleanup. Direct/room chat screens expose outgoing and incoming call flows; main user screen routes incoming-call FCM notifications to the corresponding chat.
  - `pubspec.yaml` and `pubspec.lock`: pinned `flutter_webrtc` dependency resolved using Flutter 3.47.9. Android camera/network permissions and iOS camera/microphone usage descriptions were added without changing application identifiers.
  - `functions/test/fixtures/feature-coverage-matrix.json`: added partial journey `CALL-001` and explicit release gates.
  
@@ -669,10 +669,10 @@ index 72758426..064bf45e 100644
 +- **Current branch head for this pass:** `933d2299c5ea9dc66806946e4e0a00bcd9bd25d6`.
 +- **Verification:** GitHub currently reports commit status `pending`, with zero check runs and zero workflow runs for this exact head. No Flutter analysis, TypeScript build, Firestore emulator integration, Storage emulator integration or widget test has been observed running for this head. The code is therefore implemented but unverified.
 +- PR #21 remains Draft, open, targeting `codex/X-MOOD PLATFORM-full-platform-implementation`. No merge to `main`, deployment, production Firebase mutation, paid-resource activation or live wallet mutation occurred.
-diff --git a/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md b/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+diff --git a/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md b/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 index a36bd583..755d9b03 100644
---- a/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-+++ b/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+--- a/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
++++ b/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 @@ -1,158 +1,159 @@
  # سجل القرارات المعتمدة وتتبع التنفيذ — X-MOOD PLATFORM 2026
  
@@ -689,9 +689,9 @@ index a36bd583..755d9b03 100644
  
  ## المراجع الرسمية
  
- 1. [الرؤية الشاملة](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md) — نطاق المنتج وتجربة المستخدم والأنظمة.
- 2. [الدستور](MAWADDA_PRODUCT_CONSTITUTION.md) — قواعد ملزمة للمنتج والأمن والاقتصاد والحوكمة.
- 3. [العلامة وتجربة المنتج](MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md) — الهوية والألوان والشعار والخلفيات.
+ 1. [الرؤية الشاملة](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md) — نطاق المنتج وتجربة المستخدم والأنظمة.
+ 2. [الدستور](x_mood_PRODUCT_CONSTITUTION.md) — قواعد ملزمة للمنتج والأمن والاقتصاد والحوكمة.
+ 3. [العلامة وتجربة المنتج](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md) — الهوية والألوان والشعار والخلفيات.
  4. [خطة المراحل السبع](SEVEN_PHASE_EXECUTION_PLAN.md) — ترتيب التسليم والمخرجات.
  5. [التتبع الهندسي التفصيلي](IMPLEMENTATION_TRACEABILITY.md) — المتطلبات الفنية والاختبارات.
  6. [قائمة قبول الإطلاق](RELEASE_READINESS_CHECKLIST.md) — بوابات القبول.
@@ -721,7 +721,7 @@ index a36bd583..755d9b03 100644
  | AI-001 | مساعد تقني وشخصيات اجتماعية AI مع وسم مرئي صغير، خصوصية، 18+ للرومانسي، ميزانيات وkill switches | رؤية معتمدة، غير منفذة كخدمة مكتملة | gateway، isolation، consent, moderation, safety, budget tests |
  
  | TEST-001 | مركز اختبارات يدوي ومحاكيات وشخصيات تجريبية معزولة | Workflow يدوي، seed محمي بمشاريع demo ومحاكيات فقط، كتالوج personas ومصفوفة تغطية الرحلات موجودة؛ تشغيل مختبر 5000 ما زال يحتاج نجاحاً كاملاً على SHA ثابت | تشغيل كامل exact-head، مراجعة عزل البيئة، ثم تقرير 5000 موثق |
- | SIM-5000 | مختبر منفصل لمحاكاة 5000 شخصية؛ المشروع الأساسي يحتفظ بكل الاختبارات العادية | المستودع الخاص أُنشئ ونُقلت إليه ملفات harness؛ تحقق syntax/safety CI نجح في run 43667179459؛ لم يُثبت تشغيل 5000 فعلياً بعد. يتطلب checkout للمستودع الأساسي السري Actions secret باسم MAWDDA_PLATFORM_READ_TOKEN بصلاحية Contents: read فقط | إضافة السر من إعدادات GitHub، ثم تشغيل يدوي على SHA محدد، تقرير 5000، مراجعة العزل والأداء |
+ | SIM-5000 | مختبر منفصل لمحاكاة 5000 شخصية؛ المشروع الأساسي يحتفظ بكل الاختبارات العادية | المستودع الخاص أُنشئ ونُقلت إليه ملفات harness؛ تحقق syntax/safety CI نجح في run 43667179459؛ لم يُثبت تشغيل 5000 فعلياً بعد. يتطلب checkout للمستودع الأساسي السري Actions secret باسم x_mood_PLATFORM_READ_TOKEN بصلاحية Contents: read فقط | إضافة السر من إعدادات GitHub، ثم تشغيل يدوي على SHA محدد، تقرير 5000، مراجعة العزل والأداء |
  | CI-001 | المشروع الأساسي يشغل analyze/unit/integration/security/build فقط؛ لا deploy ولا تغييرات Firebase حية من CI | شجرة التطوير تحتوي ثلاثة workflows للتحقق والبناء فقط؛ Hosting workflow محذوف، والـ native workflow يتحقق من إعدادات non-production الملتزمة دون Firebase CLI أو FIREBASE_TOKEN أو تعديل المشروع. أحدث تشغيل تحقق أساسي على SHA 3c6fdfdf9ad3445748708ac2aec409f95ddf9b9a اجتاز الوظائف الثلاث؛ Android native build اجتاز على التشغيل 43667249374، وiOS كان قيد البناء وقت تحرير هذا السجل | استمرار مراجعة scripts/terraform وملفات التشغيل؛ إثبات iOS native build و5000-persona lab على SHA ثابت؛ لا deploy |
  | COST-001 | البقاء على Firebase Spark/Emulator-first؛ لا Blaze أو موارد مدفوعة أو WORM/retention lock دون موافقة منفصلة | خطة التكلفة والدستور يثبتان عدم تفعيل موارد مدفوعة أو WORM؛ لا Terraform apply أو نشر موارد تم بواسطة هذه الأعمال | مراجعة تكلفة/قانون وموافقة مالك مستقلة قبل أي تفعيل |
  | REL-001 | لا دمج إلى main ولا نشر إنتاجي إلا بعد بوابات ناجحة وموافقة منفصلة | PR #2 Draft ومفتوح؛ لا دمج ولا نشر | exact-head green، 5000 lab pass، review، release checklist، موافقة مالك مستقلة |
@@ -740,7 +740,7 @@ index a36bd583..755d9b03 100644
  
  ## Approved owner amendments — 15 November 2026
  
- The following decisions are binding and are also specified in [the Master Development Charter](MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md). They must be linked to code, tests and evidence before their implementation status can be raised.
+ The following decisions are binding and are also specified in [the Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md). They must be linked to code, tests and evidence before their implementation status can be raised.
  
  | ID | Approved decision | Required implementation / acceptance gate | Status |
  |---|---|---|---|
@@ -907,14 +907,14 @@ index a36bd583..755d9b03 100644
  | ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع X-MOOD PLATFORM؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
  | LAUNCH-CLOUD-001 | عدم تفعيل Blaze أو خدمات/اشتراكات مدفوعة أو إجراء نشر/تغيير إنتاجي دون موافقة منفصلة وتقدير تكلفة وأهلية | قرار موثق؛ لم يتم تفعيل فوترة أو نشر إنتاجي ضمن هذا التغيير |
  
- **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
+ **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
  
  
  ## ANDROID-REL-004 — منع إصدار Android المرتبط ببيئة Firebase غير الإنتاجية (17 نوفمبر 2026)
  
- - إعداد Flutter الافتراضي `MAWDDA_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
- - يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `MAWDDA_FIREBASE_ENV=production` صراحة.
- - يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
+ - إعداد Flutter الافتراضي `x_mood_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
+ - يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `x_mood_FIREBASE_ENV=production` صراحة.
+ - يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `x_mood_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
  - أُضيف تحقق آلي لهويات Android وiOS الإنتاجية في `functions/scripts/validate-firebase-config.cjs` واختبارات لها. غياب ملف Google Services الإنتاجي أو عدم التطابق يمنع بناء الإصدار.
  - لم يُقدّم المالك بعد سر ملف Google Services الإنتاجي في هذه المراجعة، ولذلك لم يُشغّل workflow الموقّع ولم تُنتج حزم Release.
 +
@@ -1174,7 +1174,7 @@ index f996aee7..53fce04e 100644
 +import { AD_INTAKE_GEOGRAPHIES, validateAdvertisingIntake, advertisingIntakeAuditEventId, advertisingIntakeReviewAuditEventId, AdvertisingIntakeValidationError } from "./advertising-intake";
 +import { selectFeaturedAdShowcase, type FeaturedAdCampaignCandidate } from "./featured-advertising";
 +import { defaultFeaturedAdRewardPolicy, validateFeaturedAdRewardPolicy, decideFeaturedAdReward, type FeaturedAdRewardPolicy } from "./featured-ad-rewards";
-+import { getMawddaMediaBucket } from "./media";
++import { getx_moodMediaBucket } from "./media";
  import { validateProductionApplication, ProductionApplicationValidationError } from "./production-applications";
  import {
    applyContractSignature,
@@ -1204,12 +1204,12 @@ index f996aee7..53fce04e 100644
  const db = getFirestore();
  const TRANSFER_SETTINGS = db.doc("platformSettings/coinTransfers");
  const OWNER_REVIEW_AUDIT_HEAD = db.collection("adminAuditChainHeads").doc("ownerReview");
- const legalHoldExpiryEnabled = defineString("MAWDA_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
- const mawddaLegalPortalAppIds = defineString("MAWDDA_LEGAL_PORTAL_APP_IDS", { default: "" });
- const ownerAuditArchiveEnabled = defineString("MAWDA_AUDIT_ARCHIVE_ENABLED", { default: "false" });
- const ownerAuditArchiveBucketName = defineString("MAWDA_AUDIT_ARCHIVE_BUCKET", { default: "" });
- const mawddaTurnUrls = defineString("MAWDDA_TURN_URLS", { default: "" });
- const mawddaTurnSharedSecret = defineSecret("MAWDDA_TURN_SHARED_SECRET");
+ const legalHoldExpiryEnabled = defineString("x_mood_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
+ const x_moodLegalPortalAppIds = defineString("x_mood_LEGAL_PORTAL_APP_IDS", { default: "" });
+ const ownerAuditArchiveEnabled = defineString("x_mood_AUDIT_ARCHIVE_ENABLED", { default: "false" });
+ const ownerAuditArchiveBucketName = defineString("x_mood_AUDIT_ARCHIVE_BUCKET", { default: "" });
+ const x_moodTurnUrls = defineString("x_mood_TURN_URLS", { default: "" });
+ const x_moodTurnSharedSecret = defineSecret("x_mood_TURN_SHARED_SECRET");
  
  /**
   * Append a hash-linked owner-review audit event. A Firestore transaction
@@ -2431,7 +2431,7 @@ index f996aee7..53fce04e 100644
 +    if (path !== expectedPath || typeof generation !== "string" || Number(generation) <= 0) {
 +      throw new HttpsError("failed-precondition", "النسخة الآمنة للإعلان غير مكتملة.");
 +    }
-+    const file = getMawddaMediaBucket().file(expectedPath, { generation: Number(generation) });
++    const file = getx_moodMediaBucket().file(expectedPath, { generation: Number(generation) });
 +    const [metadata] = await file.getMetadata();
 +    const custom = metadata.metadata as Record<string, unknown> | undefined;
 +    const hash = isVideo ? asset.safeVideoSha256 : isGif ? asset.safeAnimationSha256 : asset.safePreviewSha256;
@@ -3218,16 +3218,16 @@ index 19e67209..290e716e 100644
  };
  
 +/** Shared secure media bucket accessor for server-authoritative ad delivery. */
-+export function getMawddaMediaBucket() {
++export function getx_moodMediaBucket() {
 +  return mediaBucket();
 +}
 +
- const mediaScannerHmacSecret = defineSecret("MAWDA_MEDIA_SCANNER_HMAC_SECRET");
- const mediaScannerApiToken = defineSecret("MAWDA_MEDIA_SCANNER_API_TOKEN");
- const mediaBucketName = defineString("MAWDA_MEDIA_BUCKET_NAME", { default: "" });
- const mediaScannerUrl = defineString("MAWDA_MEDIA_SCANNER_URL", { default: "" });
- const mediaScannerCallbackUrl = defineString("MAWDA_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
- const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
+ const mediaScannerHmacSecret = defineSecret("x_mood_MEDIA_SCANNER_HMAC_SECRET");
+ const mediaScannerApiToken = defineSecret("x_mood_MEDIA_SCANNER_API_TOKEN");
+ const mediaBucketName = defineString("x_mood_MEDIA_BUCKET_NAME", { default: "" });
+ const mediaScannerUrl = defineString("x_mood_MEDIA_SCANNER_URL", { default: "" });
+ const mediaScannerCallbackUrl = defineString("x_mood_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
+ const mediaScannerProvider = defineString("x_mood_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
  
  /**
   * Permanently removes one message-linked chat media asset and every exact-name
@@ -6159,7 +6159,7 @@ index 565c395e..5e48f06c 100644
 +        roomId: widget.chatId,
 +        mediaId: mediaId,
 +        messageId: messageId,
-+        suggestedName: 'mawdda_room_media',
++        suggestedName: 'x_mood_room_media',
 +      );
 +      if (!mounted) return;
 +      ScaffoldMessenger.of(context).showSnackBar(
@@ -6602,7 +6602,7 @@ index 153ebbf5..a94ff036 100644
 +        chatId: chatId,
 +        mediaId: mediaId,
 +        messageId: messageId,
-+        suggestedName: 'mawdda_media',
++        suggestedName: 'x_mood_media',
 +      );
 +      if (!mounted) return;
 +      ScaffoldMessenger.of(context).showSnackBar(
@@ -7684,10 +7684,10 @@ index 1498aa91..dc001b0e 100644
      );
    }
  }
-diff --git a/lib/screens/mawdda_call_screen.dart b/lib/screens/mawdda_call_screen.dart
+diff --git a/lib/screens/x_mood_call_screen.dart b/lib/screens/x_mood_call_screen.dart
 index 4f5b7912..bbbc8701 100644
---- a/lib/screens/mawdda_call_screen.dart
-+++ b/lib/screens/mawdda_call_screen.dart
+--- a/lib/screens/x_mood_call_screen.dart
++++ b/lib/screens/x_mood_call_screen.dart
 @@ -1,514 +1,621 @@
  import 'dart:async';
  import 'dart:convert';
@@ -7696,8 +7696,8 @@ index 4f5b7912..bbbc8701 100644
  import 'package:flutter/material.dart';
  import 'package:flutter_webrtc/flutter_webrtc.dart';
  
- class MawddaCallScreen extends StatefulWidget {
-   const MawddaCallScreen({
+ class x_moodCallScreen extends StatefulWidget {
+   const x_moodCallScreen({
      super.key,
      required this.callId,
      required this.scope,
@@ -7715,10 +7715,10 @@ index 4f5b7912..bbbc8701 100644
    final bool outgoing;
  
    @override
-   State<MawddaCallScreen> createState() => _MawddaCallScreenState();
+   State<x_moodCallScreen> createState() => _x_moodCallScreenState();
  }
  
- class _MawddaCallScreenState extends State<MawddaCallScreen> {
+ class _x_moodCallScreenState extends State<x_moodCallScreen> {
    final FirebaseFunctions _functions = FirebaseFunctions.instance;
    final RTCVideoRenderer _localRenderer = RTCVideoRenderer();
    final Map<String, RTCVideoRenderer> _remoteRenderers = {};
@@ -12068,9 +12068,9 @@ index 66fbeb47..574cee75 100644
 +      throw StateError('MEDIA_SAVER_CAPABILITY_INVALID');
 +    }
 +    final extension = _extensionForContentType(contentType);
-+    final safeName = (suggestedName ?? 'mawdda_media').replaceAll(RegExp(r'[^A-Za-z0-9._-]+'), '_');
++    final safeName = (suggestedName ?? 'x_mood_media').replaceAll(RegExp(r'[^A-Za-z0-9._-]+'), '_');
 +    return FileSaver.instance.saveFile(
-+      name: safeName.isEmpty ? 'mawdda_media' : safeName,
++      name: safeName.isEmpty ? 'x_mood_media' : safeName,
 +      link: LinkDetails(link: url),
 +      fileExtension: extension,
 +      mimeType: MimeType.custom,
@@ -12200,7 +12200,7 @@ index e83824a8..3d53c613 100644
 --- a/pubspec.yaml
 +++ b/pubspec.yaml
 @@ -1,37 +1,39 @@
- name: mawda_app
+ name: x_mood_app
  # CI refreshes pubspec.lock with the pinned Flutter SDK before strict validation.
  description: تطبيق X-MOOD PLATFORM للتعارف والصداقة والزواج
  publish_to: 'none'
@@ -12246,7 +12246,7 @@ index 8ae69e52..733eb832 100644
 @@ -1,30 +1,22 @@
  import 'package:flutter/material.dart';
  import 'package:flutter_test/flutter_test.dart';
- import 'package:mawda_app/screens/featured_ads_screen.dart';
+ import 'package:x_mood_app/screens/featured_ads_screen.dart';
  
  void main() {
 -  testWidgets('featured ads discovery shows honest empty state and approved geography', (tester) async {

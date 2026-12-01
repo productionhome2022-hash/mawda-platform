@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mawda_app/widgets/mawdda_app_downloads.dart';
+import 'package:x_mood_app/widgets/x_mood_app_downloads.dart';
 
 void main() {
   Widget harness() => const MaterialApp(
-        home: Scaffold(body: SingleChildScrollView(child: MawddaAppDownloads())),
+        home: Scaffold(body: SingleChildScrollView(child: x_moodAppDownloads())),
       );
 
   testWidgets('keeps Android download disabled until a signed release URL is configured',

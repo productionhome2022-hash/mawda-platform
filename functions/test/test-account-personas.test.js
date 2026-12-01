@@ -89,7 +89,7 @@ test("every persona has a complete, age-safe isolated profile fixture", () => {
       assert.ok(profile.interests.length >= 2);
     }
     if (persona.id === "owner-operator") assert.equal(profile.profileVisibility, "private");
-    handles.push(`${persona.id.replace(/[^a-z0-9]/g, "_")}_mawdda_test`);
+    handles.push(`${persona.id.replace(/[^a-z0-9]/g, "_")}_x_mood_test`);
   }
   assert.equal(new Set(handles).size, handles.length);
 });

@@ -57,7 +57,7 @@ class _PrivacyAcknowledgementScreenState
                         child: SingleChildScrollView(
                           padding: const EdgeInsets.all(16),
                           child: SelectableText(
-                            'الإصدار $mawdaPrivacyPolicyVersion\n\n$mawdaPrivacyNoticeArabic',
+                            'الإصدار $x_moodPrivacyPolicyVersion\n\n$x_moodPrivacyNoticeArabic',
                           ),
                         ),
                       ),

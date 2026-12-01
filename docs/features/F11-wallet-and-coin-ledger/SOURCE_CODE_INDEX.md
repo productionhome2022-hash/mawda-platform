@@ -11,27 +11,27 @@
 - `audits/mandate-verification/mandate_verify_20261127T214059Z/TEST_AND_SCENARIO_LEDGER_mandate_verify_20261127T214059Z.md`
 - `audits/mandate-verification/mandate_verify_20261127T214059Z/WORKFLOW_AND_CONSTITUTION_LEDGER_mandate_verify_20261127T214059Z.md`
 - `docs/ENGINEERING_WORK_HISTORY_AND_MERGE_LEDGER_2026.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/ENGINEERING_WORK_HISTORY_AND_MERGE_LEDGER_2026.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/recovery/E522_SOURCE_BRANCH_TRANSFER_LEDGER_2026-11-22.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/changed-files.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/comparison.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/merge-tree.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/source-file-inventory.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/source-only-commits.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-store-wallet-entitlement-closure.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-store-wallet-entitlement-closure.log`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-wallet-entitlement-closure.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-wallet-entitlement-closure.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/ENGINEERING_WORK_HISTORY_AND_MERGE_LEDGER_2026.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/recovery/E522_SOURCE_BRANCH_TRANSFER_LEDGER_2026-11-22.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/changed-files.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/comparison.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/merge-tree.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/source-file-inventory.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/source-only-commits.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-store-wallet-entitlement-closure.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-store-wallet-entitlement-closure.log`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-store-wallet-entitlement-closure.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-store-wallet-entitlement-closure.txt`
 - `docs/OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md`
 - `docs/audit/recovery/E522_SOURCE_BRANCH_TRANSFER_LEDGER_2026-11-22.md`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/changed-files.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/comparison.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/merge-tree.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/source-file-inventory.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-store-wallet-entitlement-closure/source-only-commits.txt`
-- `docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-store-wallet-entitlement-closure.txt`
-- `docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-store-wallet-entitlement-closure.log`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/changed-files.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/comparison.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/merge-tree.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/source-file-inventory.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-store-wallet-entitlement-closure/source-only-commits.txt`
+- `docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-store-wallet-entitlement-closure.txt`
+- `docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-store-wallet-entitlement-closure.log`
 - `docs/governance/E522_PLATFORM_BRANCH_RECONCILIATION_LEDGER_2026-11-23.md`
 - `docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_006_BETACOINS_LABELS_2026-11-25.md`
 - `docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_007_COIN_GIFTING_2026-11-25.md`
@@ -40,8 +40,8 @@
 - `docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_010_COIN_GIFT_INTEGRITY_2026-11-25.md`
 - `docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_014_HIDECOINS_TIMEDAD_CAPS_163_174_2026-11-25.md`
 - `docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_016_COIN_PRIVACY_CALL_PRICING_2026-11-25.md`
-- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-wallet-entitlement-closure.txt`
-- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-wallet-entitlement-closure.txt`
+- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-store-wallet-entitlement-closure.txt`
+- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-store-wallet-entitlement-closure.txt`
 - `functions/src/coin-math.ts`
 - `functions/src/coin-purchase-requests.ts`
 - `functions/src/wallet-ledger.ts`

@@ -40,9 +40,9 @@ RECENT_COMMITS:
 adc2f1a347c60d6ed201763e92f5f6f95a37f4a6 | 2026-11-28T00:28:50+03:00 | X-MOOD PLATFORM Developer | Merge branch 'codex/X-MOOD PLATFORM-full-platform-implementation' of https://github.com/productionhome2022-hash/x-mood-platform into codex/X-MOOD PLATFORM-full-platform-implementation
 30b55af5a1da7add503e3390321c09cc7d389a09 | 2026-11-28T00:26:09+03:00 | X-MOOD PLATFORM Developer | docs(verify): deposit platform and 5000-persona verification reports (verify_suite_20261127T212550Z)
 73530a4c76e6003f08a7a8caabbb27ec00c83d08 | 2026-11-27T23:47:21+03:00 | production home | docs(audit): freeze historical audit bundle and record acceptance scope
-37338bb73309709520a2637f130a750a92822bb5 | 2026-11-27T23:39:50+03:00 | X-MOOD PLATFORM Developer | docs(audit): full 3-hour repair and simulation engine history (mawda_full_audit_3h_20261127T203941Z)
-2b0e7e6bd8af42fd4484eabf9daad70999fc5e2f | 2026-11-27T23:36:50+03:00 | X-MOOD PLATFORM Developer | docs(audit): full 2-hour repair and simulation engine history (mawda_full_audit_2h_20261127T203641Z)
-6b9088ab9af0a8ade8bc435a87029614ffb42014 | 2026-11-27T23:28:12+03:00 | X-MOOD PLATFORM Developer | docs(audit): add complete repair and simulation engine history (mawda_audit_20261127T202803Z)
+37338bb73309709520a2637f130a750a92822bb5 | 2026-11-27T23:39:50+03:00 | X-MOOD PLATFORM Developer | docs(audit): full 3-hour repair and simulation engine history (x_mood_full_audit_3h_20261127T203941Z)
+2b0e7e6bd8af42fd4484eabf9daad70999fc5e2f | 2026-11-27T23:36:50+03:00 | X-MOOD PLATFORM Developer | docs(audit): full 2-hour repair and simulation engine history (x_mood_full_audit_2h_20261127T203641Z)
+6b9088ab9af0a8ade8bc435a87029614ffb42014 | 2026-11-27T23:28:12+03:00 | X-MOOD PLATFORM Developer | docs(audit): add complete repair and simulation engine history (x_mood_audit_20261127T202803Z)
 0f7b402fb0c5d5ec37e991577d1cac388fb59f38 | 2026-11-27T22:53:59+03:00 | X-MOOD PLATFORM Developer | docs(report): add detailed report for run 46055971553
 fefd4cd6264f447ab1affa45a46b617f2ef9077b | 2026-11-27T19:44:32+03:00 | X-MOOD PLATFORM Developer | docs(test): save CI run 46035610148 report
 df7a7601aebe6954de2d8f59f9c7352b62acd7af | 2026-11-27T19:29:41+03:00 | X-MOOD PLATFORM Developer | docs(test): 5000-persona integration report (0339dba67b52)
@@ -65,9 +65,9 @@ RECENT_COMMITS:
 47c88dcd88e50fd30057577b0da7c83a43b75787 | 2026-11-28T00:35:44+03:00 | X-MOOD PLATFORM Developer | docs(verify): full verification report bundle full_exec_20261127T213518Z
 848734d61773044c18392fd9653336eb4b12333e | 2026-11-28T00:26:13+03:00 | X-MOOD PLATFORM Developer | docs(verify): deposit 5000-persona simulation lab verification reports (verify_suite_20261127T212550Z)
 fee3325f4bdaf6f2b76c327739af596574b2bed2 | 2026-11-27T23:47:23+03:00 | production home | docs(audit): freeze historical audit bundle and record acceptance scope
-a40a82e0e696ab4c53b32dcf1e28391921cb8bf4 | 2026-11-27T23:39:54+03:00 | X-MOOD PLATFORM Developer | docs(audit): full 3-hour repair and simulation engine history (mawda_full_audit_3h_20261127T203941Z)
-dbc86d3daeaa6fa304a120c7694d2d76b3638453 | 2026-11-27T23:36:55+03:00 | X-MOOD PLATFORM Developer | docs(audit): full 2-hour repair and simulation engine history (mawda_full_audit_2h_20261127T203641Z)
-44e62f0a3498ec32344baed812b4ff9e96a82cd1 | 2026-11-27T23:28:22+03:00 | X-MOOD PLATFORM Developer | docs(audit): add complete repair and simulation engine history (mawda_audit_20261127T202803Z)
+a40a82e0e696ab4c53b32dcf1e28391921cb8bf4 | 2026-11-27T23:39:54+03:00 | X-MOOD PLATFORM Developer | docs(audit): full 3-hour repair and simulation engine history (x_mood_full_audit_3h_20261127T203941Z)
+dbc86d3daeaa6fa304a120c7694d2d76b3638453 | 2026-11-27T23:36:55+03:00 | X-MOOD PLATFORM Developer | docs(audit): full 2-hour repair and simulation engine history (x_mood_full_audit_2h_20261127T203641Z)
+44e62f0a3498ec32344baed812b4ff9e96a82cd1 | 2026-11-27T23:28:22+03:00 | X-MOOD PLATFORM Developer | docs(audit): add complete repair and simulation engine history (x_mood_audit_20261127T202803Z)
 99d8b9a55f9baed93bdd87f8a908525fc1f4d844 | 2026-11-27T22:53:53+03:00 | X-MOOD PLATFORM Developer | docs(report): add detailed report for run 46055971553
 896dd5ba40796b3ded04eac9c5d83de5938d6707 | 2026-11-27T22:20:09+03:00 | X-MOOD PLATFORM Developer | test(load): increase batch sizes across persona-load test and set 1500s timeout
 d256671abe6275ca0c4dda3bf8e791597c261328 | 2026-11-27T21:57:22+03:00 | X-MOOD PLATFORM Developer | ci(test): increase emulator exec timeout to 900s (15 minutes)
@@ -78,12 +78,12 @@ d256671abe6275ca0c4dda3bf8e791597c261328 | 2026-11-27T21:57:22+03:00 | X-MOOD PL
 ## 4. Protected Closed Repairs & Non-Reopening Rule
 - PRESERVED_CLOSED_REPAIR_ENTRIES: 364
 - CLOSED_REPAIR_SOURCES:
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/REPAIR_REGISTRY.csv | entries=3
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/REPAIR_REGISTRY.csv | entries=28
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/REPAIR_REGISTRY.csv | entries=151
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REPAIR_REGISTRY.csv | entries=3
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/REPAIR_REGISTRY.csv | entries=28
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/REPAIR_REGISTRY.csv | entries=151
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/REPAIR_REGISTRY.csv | entries=3
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/REPAIR_REGISTRY.csv | entries=28
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/REPAIR_REGISTRY.csv | entries=151
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/REPAIR_REGISTRY.csv | entries=3
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/REPAIR_REGISTRY.csv | entries=28
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/REPAIR_REGISTRY.csv | entries=151
 - Rule: Closed repairs and stable engine behavior are preserved without reopening unless a new reproducible failure, regression, or unmet acceptance criterion is proven.
 
 ## 5. 5,000-Persona Engine, Scenarios, Constitution & Workflow Audit
@@ -94,7 +94,7 @@ d256671abe6275ca0c4dda3bf8e791597c261328 | 2026-11-27T21:57:22+03:00 | X-MOOD PL
 LOAD_TEST_FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/test/persona-load.integration.test.js (lines: 671)
 17:const { getAuth } = require("firebase-admin/auth");
 20:const auth = getAuth();
-21:const fixturePath = process.env.MAWDDA_LOAD_FIXTURE || path.join(__dirname, "..", "artifacts", "personas.json");
+21:const fixturePath = process.env.x_mood_LOAD_FIXTURE || path.join(__dirname, "..", "artifacts", "personas.json");
 23:const personas = fixture.personas;
 26:const metrics = { createdUsers: 0, scenarios: [], personaCoverage: [], lifecycleCoverage: [], transactionRetries: 0 };
 39:async function retryAbortedTransaction(operation, maxAttempts = 7) {
@@ -141,7 +141,7 @@ LOAD_TEST_FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOO
 128:        profession: persona.profession,
 129:        interests: persona.interests,
 131:        accountState: "active-test-only",
-135:        testLabels: ["MAWDDA_TEST_ONLY", "LOAD_TEST", persona.personaId]
+135:        testLabels: ["x_mood_TEST_ONLY", "LOAD_TEST", persona.personaId]
 141:  metrics.createdUsers = personas.length;
 142:  console.log(`[persona-load] provisioned=${metrics.createdUsers}`);
 145:for (const count of [500, 1000, 2500, 5000]) {
@@ -369,7 +369,7 @@ LOAD_TEST_FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOO
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/test/persona-load.integration.test.js:653:  fs.writeFileSync(reportPath, JSON.stringify({
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/test/persona-load.integration.test.js:657:    scenario: "5000-persona-full-product-lifecycle",
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/test/persona-load.integration.test.js:669:  }, null, 2) + "\n", { mode: 0o600 });
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/test/audio_wav_encoder_test.dart:4:import 'package:mawda_app/services/audio_wav_encoder.dart';
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/test/audio_wav_encoder_test.dart:4:import 'package:x_mood_app/services/audio_wav_encoder.dart';
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/test/audio_wav_encoder_test.dart:18:      expect(header.getUint16(20, Endian.little), 1);
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/test/audio_wav_encoder_test.dart:32:      final wav = encodePcm16MonoToWav(pcm, sampleRate: 16000);
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/test/audio_wav_encoder_test.dart:35:      expect(header.getUint32(24, Endian.little), 16000);
@@ -478,7 +478,7 @@ WORKFLOW_FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD
 108:                username: "persona_" + pad,
 112:                region: regions[n % regions.length],
 113:                profession: professions[n % professions.length],
-128:            (cd ../platform && timeout 1500s firebase emulators:exec --only auth,firestore,storage "cd '${{ github.workspace }}/lab' && MAWDA_PLATFORM_ROOT='${{ github.workspace }}/platform' NODE_PATH='${{ github.workspace }}/platform/functions/node_modules' FIRESTORE_EMULATOR_HOST='127.0.0.1:8080' FIREBASE_AUTH_EMULATOR_HOST='127.0.0.1:9099' FIREBASE_STORAGE_EMULATOR_HOST='127.0.0.1:9199' node --test test/persona-load.integration.test.js") | tee -a ci_artifacts/persona_emulator.log
+128:            (cd ../platform && timeout 1500s firebase emulators:exec --only auth,firestore,storage "cd '${{ github.workspace }}/lab' && x_mood_PLATFORM_ROOT='${{ github.workspace }}/platform' NODE_PATH='${{ github.workspace }}/platform/functions/node_modules' FIRESTORE_EMULATOR_HOST='127.0.0.1:8080' FIREBASE_AUTH_EMULATOR_HOST='127.0.0.1:9099' FIREBASE_STORAGE_EMULATOR_HOST='127.0.0.1:9199' node --test test/persona-load.integration.test.js") | tee -a ci_artifacts/persona_emulator.log
 130:            node --test test/persona-load.integration.test.js | tee -a ci_artifacts/persona_emulator.log
 134:      - name: Run Flutter/Dart tests in lab
 135:        run: |

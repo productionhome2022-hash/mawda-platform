@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mawda_app/services/media_status_polling.dart';
+import 'package:x_mood_app/services/media_status_polling.dart';
 
 void main() {
   test('media status polling backs off quickly and then stays bounded', () {

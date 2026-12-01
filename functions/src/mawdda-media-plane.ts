@@ -10,14 +10,14 @@
  * Validate TURN URIs before returning them to clients. A malformed configured
  * endpoint must fail closed rather than silently degrading to STUN-only ICE.
  */
-export function validateMawddaTurnUrls(value: unknown): string[] {
+export function validatex_moodTurnUrls(value: unknown): string[] {
   if (typeof value !== "string" || value.length > 16_384) {
-    throw new Error("MAWDDA_TURN_URLS_INVALID");
+    throw new Error("x_mood_TURN_URLS_INVALID");
   }
   if (value.trim().length === 0) return [];
   const urls = value.split(",").map((entry) => entry.trim());
   if (urls.length < 1 || urls.length > 8 || urls.some((entry) => entry.length === 0)) {
-    throw new Error("MAWDDA_TURN_URLS_INVALID");
+    throw new Error("x_mood_TURN_URLS_INVALID");
   }
   const valid = urls.every((entry) => {
     if (/[\s\u0000-\u001f]/.test(entry)) return false;
@@ -35,12 +35,12 @@ export function validateMawddaTurnUrls(value: unknown): string[] {
     return !(match[1].toLowerCase() === "turns" && match[4]?.toLowerCase() === "udp");
   });
   if (!valid || new Set(urls.map((entry) => entry.toLowerCase())).size !== urls.length) {
-    throw new Error("MAWDDA_TURN_URLS_INVALID");
+    throw new Error("x_mood_TURN_URLS_INVALID");
   }
   return urls;
 }
 
-export interface MawddaMediaPlaneConfig {
+export interface x_moodMediaPlaneConfig {
   owner: "X-MOOD PLATFORM";
   deploymentId: string;
   sfuEndpoint: string;
@@ -49,7 +49,7 @@ export interface MawddaMediaPlaneConfig {
   enabled: boolean;
 }
 
-export interface MawddaMediaPlaneHealth {
+export interface x_moodMediaPlaneHealth {
   deploymentId: string;
   checkedAtMs: number;
   sfuReachable: boolean;
@@ -58,7 +58,7 @@ export interface MawddaMediaPlaneHealth {
   capacityAvailable: boolean;
 }
 
-export type MawddaMediaPlaneReadiness =
+export type x_moodMediaPlaneReadiness =
   | { ready: true; deploymentId: string; checkedAtMs: number }
   | {
       ready: false;
@@ -113,9 +113,9 @@ function isSecureMediaUrl(value: unknown, protocols: string[]): value is string 
 }
 
 /** Secrets are referenced, never embedded in configuration or health payloads. */
-export function validateMawddaMediaPlaneConfig(value: unknown): MawddaMediaPlaneConfig {
+export function validatex_moodMediaPlaneConfig(value: unknown): x_moodMediaPlaneConfig {
   if (!value || typeof value !== "object" || Array.isArray(value)) {
-    throw new Error("MAWDDA_MEDIA_PLANE_CONFIG_INVALID");
+    throw new Error("x_mood_MEDIA_PLANE_CONFIG_INVALID");
   }
   const input = value as Record<string, unknown>;
   if (input.owner !== "X-MOOD PLATFORM" ||
@@ -134,7 +134,7 @@ export function validateMawddaMediaPlaneConfig(value: unknown): MawddaMediaPlane
         segment.length === 0 || segment === "." || segment === "..") ||
       new Set((input.turnUrls as string[]).map((url) => url.toLowerCase())).size !== input.turnUrls.length ||
       typeof input.enabled !== "boolean") {
-    throw new Error("MAWDDA_MEDIA_PLANE_CONFIG_INVALID");
+    throw new Error("x_mood_MEDIA_PLANE_CONFIG_INVALID");
   }
   return {
     owner: "X-MOOD PLATFORM",
@@ -150,17 +150,17 @@ export function validateMawddaMediaPlaneConfig(value: unknown): MawddaMediaPlane
  * Readiness is fail-closed. A valid config alone never proves media transport;
  * health must be fresh, deployment-bound, and prove SFU, TURN, TLS and capacity.
  */
-export function evaluateMawddaMediaPlaneReadiness(args: {
+export function evaluatex_moodMediaPlaneReadiness(args: {
   config: unknown;
   health: unknown;
   nowMs: number;
-}): MawddaMediaPlaneReadiness {
+}): x_moodMediaPlaneReadiness {
   if (!Number.isSafeInteger(args.nowMs) || args.nowMs < 0) {
-    throw new Error("MAWDDA_MEDIA_PLANE_CLOCK_INVALID");
+    throw new Error("x_mood_MEDIA_PLANE_CLOCK_INVALID");
   }
-  let config: MawddaMediaPlaneConfig;
+  let config: x_moodMediaPlaneConfig;
   try {
-    config = validateMawddaMediaPlaneConfig(args.config);
+    config = validatex_moodMediaPlaneConfig(args.config);
   } catch {
     return {
       ready: false, deploymentId: null, checkedAtMs: null,
@@ -199,6 +199,6 @@ export function evaluateMawddaMediaPlaneReadiness(args: {
   return {
     ready: true,
     deploymentId: config.deploymentId,
-    checkedAtMs: (health as MawddaMediaPlaneHealth).checkedAtMs,
+    checkedAtMs: (health as x_moodMediaPlaneHealth).checkedAtMs,
   };
 }

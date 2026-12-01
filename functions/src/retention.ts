@@ -12,8 +12,8 @@ export { CHAT_MEDIA_RETENTION_MS } from "./chat-retention-policy";
 export const STICKER_MEDIA_RETENTION_MS = 60 * 60 * 1000;
 export const CHAT_TEXT_RETENTION_MS = 7 * 24 * 60 * 60 * 1000;
 const RETENTION_BATCH_SIZE = 150;
-const retentionJobsEnabled = defineString("MAWDA_RETENTION_JOBS_ENABLED", { default: "false" });
-const retentionProductionProjectId = defineString("MAWDA_RETENTION_PRODUCTION_PROJECT_ID", { default: "" });
+const retentionJobsEnabled = defineString("x_mood_RETENTION_JOBS_ENABLED", { default: "false" });
+const retentionProductionProjectId = defineString("x_mood_RETENTION_PRODUCTION_PROJECT_ID", { default: "" });
 
 /** Fail closed when a specific media asset is under a documented active hold. */
 export function shouldSuspendMediaDeletion(asset: Record<string, unknown>): boolean {
@@ -967,8 +967,8 @@ async function deleteExpiredMediaOperationalAudit(): Promise<number> {
 }
 
 function configuredMediaBucketName(): string | null {
-  if (typeof process.env.MAWDA_MEDIA_BUCKET_NAME === "string" && process.env.MAWDA_MEDIA_BUCKET_NAME.trim()) {
-    return process.env.MAWDA_MEDIA_BUCKET_NAME.trim();
+  if (typeof process.env.x_mood_MEDIA_BUCKET_NAME === "string" && process.env.x_mood_MEDIA_BUCKET_NAME.trim()) {
+    return process.env.x_mood_MEDIA_BUCKET_NAME.trim();
   }
   try {
     const config = JSON.parse(process.env.FIREBASE_CONFIG ?? "{}") as Record<string, unknown>;

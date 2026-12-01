@@ -17,7 +17,7 @@ Status: mode-aware code and emulator coverage exist on the development branch; *
 - The chat text worker reads the persisted direct-chat `retentionMode`: legacy/missing mode resolves to normal (7 days), important mode uses 30 days, and temporary mode is excluded from the per-message 7/30-day worker. Room text follows the normal seven-day path.
 - **Temporary full-conversation inactivity deletion is not complete/activated.** It requires a trusted immutable mode assignment, approved selection/consent semantics, server-recorded activity updates, participant notices, and complete deletion of text/media/derivatives. The text worker deliberately does not individually purge temporary-chat messages.
 - Operational media access audit events are stamped with a 90-day expiry and removed by a scheduled cleanup job.
-- Jobs are disabled by default through `MAWDA_RETENTION_JOBS_ENABLED=false`. Enabling is additionally refused unless the active Google Cloud project ID is explicitly named as test/staging/dev/demo/nonprod/sandbox and is not the production project `mawda-app-2026`.
+- Jobs are disabled by default through `x_mood_RETENTION_JOBS_ENABLED=false`. Enabling is additionally refused unless the active Google Cloud project ID is explicitly named as test/staging/dev/demo/nonprod/sandbox and is not the production project `mawda-app-2026`.
 - Each invocation is bounded to 10 batches of 150 records per collection/purpose. Failed object deletion leaves the tombstone for retry; failed text batches remain for retry. No bucket-wide prefix sweep is performed.
 
 ## Required non-production configuration before enabling

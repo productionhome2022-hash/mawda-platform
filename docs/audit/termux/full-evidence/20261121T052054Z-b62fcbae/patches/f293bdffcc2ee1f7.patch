@@ -156,8 +156,8 @@ index 5b1ebc0a..c0f1e251 100644
          id: build_web
          if: ${{ always() && steps.install_flutter_dependencies.outcome == 'success' }}
          env:
-           MAWDA_FCM_VAPID_KEY: ${{ vars.MAWDA_NONPROD_FCM_VAPID_KEY }}
-         run: flutter build web --release --dart-define=MAWDA_FCM_VAPID_KEY="$MAWDA_FCM_VAPID_KEY"
+           x_mood_FCM_VAPID_KEY: ${{ vars.x_mood_NONPROD_FCM_VAPID_KEY }}
+         run: flutter build web --release --dart-define=x_mood_FCM_VAPID_KEY="$x_mood_FCM_VAPID_KEY"
        - name: Upload validated web build artifact
          if: ${{ always() && steps.build_web.outcome == 'success' }}
          uses: actions/upload-artifact@v7.0.2
@@ -240,12 +240,12 @@ index 3fcd1dc5..ff7e0f11 100644
  - The old Firebase Hosting deployment workflow is removed. Current development workflows are build/test/validation only; no production deployment is run.
  - The actual production Storage bucket remains unresolved because the historical owner-supplied config and current production Flutter options use different bucket suffixes. Do not enable media until the owner independently verifies the real bucket and non-production signed URL/CORS/IAM/deletion tests pass.
  - Android/iOS native build validation is separate from physical-device acceptance and release signing.
- - The latest evidence and current open gates are tracked in the canonical [Approved Decisions and Traceability Register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) and [Release Readiness Checklist](RELEASE_READINESS_CHECKLIST.md). Historical run IDs above remain historical evidence only.
+ - The latest evidence and current open gates are tracked in the canonical [Approved Decisions and Traceability Register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) and [Release Readiness Checklist](RELEASE_READINESS_CHECKLIST.md). Historical run IDs above remain historical evidence only.
  
  
  ## Unified owner-approved commercial, retention and rewards workstream — 15 November 2026
  
- Source of truth: [Master Development Charter](MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md), [Product Constitution](MAWADDA_PRODUCT_CONSTITUTION.md), [Product Vision](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md), and [Approved Decisions Register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md).
+ Source of truth: [Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md), [Product Constitution](x_mood_PRODUCT_CONSTITUTION.md), [Product Vision](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md), and [Approved Decisions Register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md).
  
  | Requirement ID | Required engineering surfaces | Required tests/evidence | Status rule |
  |---|---|---|---|
@@ -315,7 +315,7 @@ index 3fcd1dc5..ff7e0f11 100644
  
  حدود مهمة:
  - لم يتم بعد ربط قبول الطلب بتوقيع اتفاقية العضوية النهائية أو منح الدور والصلاحيات؛ تبقى هذه خطوات مستقلة ومقفلة.
- - التحقق من App Check يعتمد قائمة MAWDDA_LEGAL_PORTAL_APP_IDS الفارغة افتراضياً. لا يمكن تشغيل البوابة القانونية/المهنية قبل إضافة App IDs الموثقة لبوابة الويب وواجهة سطح المكتب المعتمدة في بيئة غير إنتاجية. لا تضف App IDs لتطبيق Android أو iOS.
+ - التحقق من App Check يعتمد قائمة x_mood_LEGAL_PORTAL_APP_IDS الفارغة افتراضياً. لا يمكن تشغيل البوابة القانونية/المهنية قبل إضافة App IDs الموثقة لبوابة الويب وواجهة سطح المكتب المعتمدة في بيئة غير إنتاجية. لا تضف App IDs لتطبيق Android أو iOS.
  - تطبيق Android وiOS يبقيان خارج التسجيل المهني والعقود والمراسلات القانونية والتوقيع. يجب أن تبقى بقية وظائف التطبيقين مستقلة ومتاحة وفق صلاحياتها وسياساتها.
  - لم يُشغّل Flutter Analyze أو TypeScript build أو unit/emulator/integration tests في هذه الدفعة؛ لا يوجد ادعاء نجاح اختبار أو جاهزية إطلاق.
  
@@ -333,10 +333,10 @@ index 3fcd1dc5..ff7e0f11 100644
  
  - Corrected the production membership application form so consent to a possible non-commercial creative assessment remains optional and independent. Applicants must confirm the accuracy/rights declaration, but declining the creative-trial invitation no longer blocks submitting the membership application.
  - The server validator already accepts either boolean value for `creativeTrialConsent`; no server-side consent weakening was introduced.
-diff --git a/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md b/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+diff --git a/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md b/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 index 79ce868d..e2d4bcdd 100644
---- a/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-+++ b/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+--- a/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
++++ b/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 @@ -217,80 +217,90 @@ Current evidence boundary: repository source confirms the iOS FirebaseOptions id
  - **Status:** Owner-approved policy; catalog/backend/client/test reconciliation remains pending.
  
@@ -408,14 +408,14 @@ index 79ce868d..e2d4bcdd 100644
  | ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع X-MOOD PLATFORM؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
  | LAUNCH-CLOUD-001 | عدم تفعيل Blaze أو خدمات/اشتراكات مدفوعة أو إجراء نشر/تغيير إنتاجي دون موافقة منفصلة وتقدير تكلفة وأهلية | قرار موثق؛ لم يتم تفعيل فوترة أو نشر إنتاجي ضمن هذا التغيير |
  
- **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
+ **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
  
  
  ## ANDROID-REL-004 — منع إصدار Android المرتبط ببيئة Firebase غير الإنتاجية (17 نوفمبر 2026)
  
- - إعداد Flutter الافتراضي `MAWDDA_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
- - يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `MAWDDA_FIREBASE_ENV=production` صراحة.
- - يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
+ - إعداد Flutter الافتراضي `x_mood_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
+ - يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `x_mood_FIREBASE_ENV=production` صراحة.
+ - يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `x_mood_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
  - أُضيف تحقق آلي لهويات Android وiOS الإنتاجية في `functions/scripts/validate-firebase-config.cjs` واختبارات لها. غياب ملف Google Services الإنتاجي أو عدم التطابق يمنع بناء الإصدار.
  - لم يُقدّم المالك بعد سر ملف Google Services الإنتاجي في هذه المراجعة، ولذلك لم يُشغّل workflow الموقّع ولم تُنتج حزم Release.
 +
@@ -428,16 +428,16 @@ index 79ce868d..e2d4bcdd 100644
 +- This entry resolves any earlier documentation conflict between 30 and 90 days for important-chat text. The unified constitution, vision, decision register, implementation traceability, backend policy constants, scheduled worker and boundary tests must all remain aligned to 30 days.
 +- **Implementation status:** policy value is already represented as 30 days in the inspected constitution, RET-003, backend constant and unit/integration boundary tests. This approval does not certify full temporary-chat deletion, production activation, exact-head CI success, or release readiness.
 +- **Authority:** explicit owner confirmation in the project conversation dated 19 November 2026.
-diff --git a/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md b/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+diff --git a/docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md b/docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 index 5945a07e..710f8d13 100644
---- a/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-+++ b/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+--- a/docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
++++ b/docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 @@ -1,98 +1,98 @@
  # الرؤية الشاملة الموحدة لمنصة X-MOOD PLATFORM — X-MOOD PLATFORM Unified Platform Vision 2026
  
  **الإصدار:** 1.0 — 19 نوفمبر 2026  
  **الحالة:** تجميع مرجعي موحد للمراجعة؛ ليس قبولاً نهائياً للتنفيذ أو تفويضاً بالنشر.  
- **الدستور الحاكم:** [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md).
+ **الدستور الحاكم:** [دستور X-MOOD PLATFORM الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md).
  
  ## 1. التجربة والمنتج
  

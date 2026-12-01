@@ -21,8 +21,8 @@ This checklist is a release gate, not a statement that the listed work is comple
 - [ ] Re-run all checks against the final release candidate commit.
 
 ## 2. Firebase project configuration
-- [ ] Verify the production Android `google-services.json` from Firebase Console against production project `mawda-app-2026`, project number `697303475139`, Android App ID and package `com.X-MOOD PLATFORM.platform.app`; provision it as `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64` for signed Release builds.
-- [ ] Confirm every signed APK/AAB build explicitly uses `MAWDDA_FIREBASE_ENV=production`; retain `nonprod` only for debug/emulator builds.
+- [ ] Verify the production Android `google-services.json` from Firebase Console against production project `mawda-app-2026`, project number `697303475139`, Android App ID and package `com.X-MOOD PLATFORM.platform.app`; provision it as `x_mood_PRODUCTION_GOOGLE_SERVICES_JSON_B64` for signed Release builds.
+- [ ] Confirm every signed APK/AAB build explicitly uses `x_mood_FIREBASE_ENV=production`; retain `nonprod` only for debug/emulator builds.
 
 - [ ] Independently confirm the production Firebase project is `mawda-app-2026`.
 - [x] FlutterFire CLI found/registered Android (`com.X-MOOD PLATFORM.platform.app`), iOS (`com.X-MOOD PLATFORM.platform.app`), and Web apps in `mawda-app-2026` during native bootstrap run `43603789539`; independent Firebase Console review remains a production gate.
@@ -334,7 +334,7 @@ Latest exact-head automated validation: [run 43607804675](https://github.com/pro
 
 ### Firebase owner-side evidence request — read-only
 
-Before enabling live media, independently confirm the actual Storage bucket name(s) in Firebase Console / Google Cloud Storage for project `mawda-app-2026`. The historical owner-supplied configuration record lists `mawda-app-2026.appspot.com`; current FlutterFire-generated client configuration lists `mawda-app-2026.firebasestorage.app`. Record which bucket is the default Firebase Storage bucket, whether the other bucket exists and what purpose it serves, and the region. Then verify the non-production Functions runtime bucket, `MAWDA_MEDIA_TEST_BUCKET`, IAM and CORS. Do not test uploads or deletions against production data. Never paste access tokens, private keys, service-account JSON, or full credential files into chat.
+Before enabling live media, independently confirm the actual Storage bucket name(s) in Firebase Console / Google Cloud Storage for project `mawda-app-2026`. The historical owner-supplied configuration record lists `mawda-app-2026.appspot.com`; current FlutterFire-generated client configuration lists `mawda-app-2026.firebasestorage.app`. Record which bucket is the default Firebase Storage bucket, whether the other bucket exists and what purpose it serves, and the region. Then verify the non-production Functions runtime bucket, `x_mood_MEDIA_TEST_BUCKET`, IAM and CORS. Do not test uploads or deletions against production data. Never paste access tokens, private keys, service-account JSON, or full credential files into chat.
 
 
 ## Cross-platform installation and Android signing — owner-approved release gate (15 November 2026)
@@ -346,11 +346,11 @@ The public portal is a required product surface, not a marketing extra. It must 
 3. **iOS:** no native iOS app distribution during the current experimental launch. The iOS portal option opens a localized coming-soon notice and directs the user to the web version; Safari users receive Add to Home Screen guidance.
 
 Current implementation changes on the development branch:
-- Added public portal distribution controls to `lib/widgets/mawdda_app_downloads.dart`; Android remains disabled without a configured HTTPS release URL; iOS opens a coming-soon/web-fallback dialog; desktop/mobile web users receive installation guidance.
+- Added public portal distribution controls to `lib/widgets/x_mood_app_downloads.dart`; Android remains disabled without a configured HTTPS release URL; iOS opens a coming-soon/web-fallback dialog; desktop/mobile web users receive installation guidance.
 - Added widget tests for the disabled Android release gate, iOS notice and desktop/mobile browser installation guidance.
 - Updated `web/install-prompt.js` to capture the browser's install event, request installation only from a user action, detect standalone mode, and tailor fallback instructions for desktop, Android and iOS.
 - Updated the web manifest with explicit 192/512 SVG icon declarations and standalone display preferences; updated browser metadata for PWA and iOS home-screen behavior.
-- Added `.github/workflows/android-signed-release.yml`. It is manual-only, branch-scoped, expects the four previously agreed owner-provisioned GitHub Actions secrets (`MAWDDA_IDENTITY_KEY_B64`, `MAWDDA_STORE_PASSWORD`, `MAWDDA_KEY_PASSWORD`, `MAWDDA_KEY_ALIAS`), builds ABI-split Release APKs, verifies every APK with apksigner against the existing owner certificate fingerprint, and uploads a short-lived private workflow artifact. It does not publish or deploy.
+- Added `.github/workflows/android-signed-release.yml`. It is manual-only, branch-scoped, expects the four previously agreed owner-provisioned GitHub Actions secrets (`x_mood_IDENTITY_KEY_B64`, `x_mood_STORE_PASSWORD`, `x_mood_KEY_PASSWORD`, `x_mood_KEY_ALIAS`), builds ABI-split Release APKs, verifies every APK with apksigner against the existing owner certificate fingerprint, and uploads a short-lived private workflow artifact. It does not publish or deploy.
 - The workflow has **not** been run: the actual JKS was created locally in Termux at `~/X-MOOD PLATFORM-signing/X-MOOD PLATFORM-identity-key.jks`, but prior conversation evidence shows only terminal verification output was shared; the binary file was not attached or transferred to GitHub, and the four Actions secrets were not created. The owner previously required encrypted backups before any GitHub Secrets provisioning. Preserve that sequence; do not request the JKS/password in chat or commit them. Do not claim a signed APK exists.
 - The SVG icon assets and manifest changes still require actual browser installability checks. Verify generated Flutter service-worker output and privacy-safe cache behavior in the built Web artifact; no offline/private-data acceptance is implied by source changes alone.
 - The iOS native build/signing job is not a current experimental-launch deliverable. Keep the existing non-production unsigned build evidence historical only; do not advertise an iOS app download.
@@ -372,15 +372,15 @@ No merge to `main`, public APK release, production deployment, Firebase mutation
 
 ## Owner-approved Phase 1 launch and distribution gates — 17 November 2026
 
-Detailed requirements: [MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md).
+Detailed requirements: [x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md).
 
 - [x] Owner decision: no integrated payment gateway/automated collection in Phase 1; direct owner contact and individually agreed external payment method only.
 - [x] Owner decision: official X-MOOD PLATFORM website is the primary APK download channel, but approved alternative distribution channels are allowed.
 - [x] Owner decision: all official APK channels must distribute the same application identity and compatible X-MOOD PLATFORM signing identity/key lineage.
 - [x] Owner decision: Phase 1 includes browser-supported PWA installation on Android, iOS Safari and desktop; this is not a native iOS release or a promise of native installers for every desktop OS.
 - [x] Owner decision: Google Play and Apple App Store enrollment/release and their fees are deferred until the owner approves a later phase.
-- [x] Source guard: APK download URLs must use HTTPS and an exact hostname explicitly included in `MAWDDA_ANDROID_DOWNLOAD_ALLOWED_HOSTS`; wildcard hosts and unapproved hosts are rejected.
-- [ ] Set `MAWDDA_ANDROID_DOWNLOAD_URL` to the official X-MOOD PLATFORM website download endpoint and explicitly list the official host in the allow-list.
+- [x] Source guard: APK download URLs must use HTTPS and an exact hostname explicitly included in `x_mood_ANDROID_DOWNLOAD_ALLOWED_HOSTS`; wildcard hosts and unapproved hosts are rejected.
+- [ ] Set `x_mood_ANDROID_DOWNLOAD_URL` to the official X-MOOD PLATFORM website download endpoint and explicitly list the official host in the allow-list.
 - [ ] Add any alternate distribution host only after owner approval, security review and exact-host allow-listing.
 - [ ] Restore/verify the owner-controlled signing keystore from an encrypted backup; provision GitHub secrets only after the owner confirms backup safety.
 - [ ] Run the manual signed-release workflow on a pinned development commit; verify certificate fingerprint, SHA-256 and ABI outputs.

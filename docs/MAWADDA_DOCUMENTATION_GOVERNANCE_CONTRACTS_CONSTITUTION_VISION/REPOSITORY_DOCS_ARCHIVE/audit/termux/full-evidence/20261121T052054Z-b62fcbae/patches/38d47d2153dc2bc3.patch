@@ -263,10 +263,10 @@ index 00000000..e0b29323
 +- Owner-provided evidence references are audit pointers, not automatic external financial verification.
 +- Representative commission and payout accounting belongs to the separate Advertising Department contract workflow; it is not silently mixed into member Coins rewards.
 +- A full phase exit still requires exact-HEAD CI green, emulator proof, UI tests, review of Firestore indexes/rules, and an owner acceptance of the manual financial workflow and its legal/accounting semantics.
-diff --git a/docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md b/docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
+diff --git a/docs/x_mood_ADVERTISING_AND_REWARDS_SPEC.md b/docs/x_mood_ADVERTISING_AND_REWARDS_SPEC.md
 index 01f19bb5..1bdb5792 100644
---- a/docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
-+++ b/docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
+--- a/docs/x_mood_ADVERTISING_AND_REWARDS_SPEC.md
++++ b/docs/x_mood_ADVERTISING_AND_REWARDS_SPEC.md
 @@ -1,109 +1,121 @@
  # X-MOOD PLATFORM — Owner Advertising and Rewards Specification
  
@@ -562,8 +562,8 @@ index 216e1184..27916735 100644
  - [ ] Re-run all checks against the final release candidate commit.
  
  ## 2. Firebase project configuration
- - [ ] Verify the production Android `google-services.json` from Firebase Console against production project `mawda-app-2026`, project number `697303475139`, Android App ID and package `com.X-MOOD PLATFORM.platform.app`; provision it as `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64` for signed Release builds.
- - [ ] Confirm every signed APK/AAB build explicitly uses `MAWDDA_FIREBASE_ENV=production`; retain `nonprod` only for debug/emulator builds.
+ - [ ] Verify the production Android `google-services.json` from Firebase Console against production project `mawda-app-2026`, project number `697303475139`, Android App ID and package `com.X-MOOD PLATFORM.platform.app`; provision it as `x_mood_PRODUCTION_GOOGLE_SERVICES_JSON_B64` for signed Release builds.
+ - [ ] Confirm every signed APK/AAB build explicitly uses `x_mood_FIREBASE_ENV=production`; retain `nonprod` only for debug/emulator builds.
  
  - [ ] Independently confirm the production Firebase project is `mawda-app-2026`.
  - [x] FlutterFire CLI found/registered Android (`com.X-MOOD PLATFORM.platform.app`), iOS (`com.X-MOOD PLATFORM.platform.app`), and Web apps in `mawda-app-2026` during native bootstrap run `43603789539`; independent Firebase Console review remains a production gate.
@@ -1031,11 +1031,11 @@ index 469b43a6..9046b622 100644
      "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
      "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-events \"node --test test/integration/room-events.integration.test.js\"",
      "test:emulator-backup-restore": "node scripts/test-emulator-backup-restore.cjs",
-     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-guest-session \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
-     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-personas \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
-     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=X-MOOD PLATFORM-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-load 'MAWDDA_LOAD_FIXTURE=X-MOOD PLATFORM-load-artifacts/personas.json MAWDDA_LOAD_REPORT=X-MOOD PLATFORM-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
+     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-guest-session \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
+     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-personas \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
+     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=X-MOOD PLATFORM-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-load 'x_mood_LOAD_FIXTURE=X-MOOD PLATFORM-load-artifacts/personas.json x_mood_LOAD_REPORT=X-MOOD PLATFORM-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
      "test:engagement-rewards-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-engagement-rewards \"node --test test/integration/engagement-rewards.integration.test.js\"",
-     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
+     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
      "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:media-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-entitlement-grants-integration && npm run test:wallet-store-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:call-signaling-integration && npm run test:emulator-backup-restore && npm run test:push-token-integration && npm run test:biometric-integration && npm run test:engagement-rewards-integration && npm run test:email-renewal-integration && npm run test:safety-integration && npm run test:guest-privacy-integration && npm run test:guest-session-integration && npm run test:owner-audit-export-integration && npm run test:media-legal-hold-integration && npm run test:profile-media-integration && npm run test:premium-profile-integration && npm run test:message-legal-hold-integration",
      "test:owner-entitlement-grants-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-entitlement-grants \"node --test test/integration/owner-entitlement-grants.integration.test.js\"",
      "test:call-signaling-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-calls \"node --test test/integration/call-signaling.integration.test.js\""
@@ -2070,12 +2070,12 @@ index f996aee7..d72a925c 100644
  const db = getFirestore();
  const TRANSFER_SETTINGS = db.doc("platformSettings/coinTransfers");
  const OWNER_REVIEW_AUDIT_HEAD = db.collection("adminAuditChainHeads").doc("ownerReview");
- const legalHoldExpiryEnabled = defineString("MAWDA_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
- const mawddaLegalPortalAppIds = defineString("MAWDDA_LEGAL_PORTAL_APP_IDS", { default: "" });
- const ownerAuditArchiveEnabled = defineString("MAWDA_AUDIT_ARCHIVE_ENABLED", { default: "false" });
- const ownerAuditArchiveBucketName = defineString("MAWDA_AUDIT_ARCHIVE_BUCKET", { default: "" });
- const mawddaTurnUrls = defineString("MAWDDA_TURN_URLS", { default: "" });
- const mawddaTurnSharedSecret = defineSecret("MAWDDA_TURN_SHARED_SECRET");
+ const legalHoldExpiryEnabled = defineString("x_mood_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
+ const x_moodLegalPortalAppIds = defineString("x_mood_LEGAL_PORTAL_APP_IDS", { default: "" });
+ const ownerAuditArchiveEnabled = defineString("x_mood_AUDIT_ARCHIVE_ENABLED", { default: "false" });
+ const ownerAuditArchiveBucketName = defineString("x_mood_AUDIT_ARCHIVE_BUCKET", { default: "" });
+ const x_moodTurnUrls = defineString("x_mood_TURN_URLS", { default: "" });
+ const x_moodTurnSharedSecret = defineSecret("x_mood_TURN_SHARED_SECRET");
  
  /**
   * Append a hash-linked owner-review audit event. A Firestore transaction
@@ -2141,7 +2141,7 @@ index f996aee7..d72a925c 100644
      const response = await getMessaging().sendEachForMulticast({
        tokens: tokenDocs.map((doc) => doc.data().token as string),
        notification: { title, body }, data,
-       android: { priority: "high", notification: { channelId: "mawda_messages" } },
+       android: { priority: "high", notification: { channelId: "x_mood_messages" } },
        webpush: { headers: { TTL: "60" } },
      });
 @@ -5116,160 +5131,203 @@ export const cancelRoomEventRsvp = onCall(async (request) => {
@@ -4712,12 +4712,12 @@ index 19e67209..4ec8d794 100644
    return configuredName ? getStorage().bucket(configuredName) : getStorage().bucket();
  };
  
- const mediaScannerHmacSecret = defineSecret("MAWDA_MEDIA_SCANNER_HMAC_SECRET");
- const mediaScannerApiToken = defineSecret("MAWDA_MEDIA_SCANNER_API_TOKEN");
- const mediaBucketName = defineString("MAWDA_MEDIA_BUCKET_NAME", { default: "" });
- const mediaScannerUrl = defineString("MAWDA_MEDIA_SCANNER_URL", { default: "" });
- const mediaScannerCallbackUrl = defineString("MAWDA_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
- const mediaScannerProvider = defineString("MAWDA_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
+ const mediaScannerHmacSecret = defineSecret("x_mood_MEDIA_SCANNER_HMAC_SECRET");
+ const mediaScannerApiToken = defineSecret("x_mood_MEDIA_SCANNER_API_TOKEN");
+ const mediaBucketName = defineString("x_mood_MEDIA_BUCKET_NAME", { default: "" });
+ const mediaScannerUrl = defineString("x_mood_MEDIA_SCANNER_URL", { default: "" });
+ const mediaScannerCallbackUrl = defineString("x_mood_MEDIA_SCANNER_CALLBACK_URL", { default: "" });
+ const mediaScannerProvider = defineString("x_mood_MEDIA_SCANNER_PROVIDER", { default: "clamav-X-MOOD PLATFORM-gateway" });
  
  /**
   * Permanently removes one message-linked chat media asset and every exact-name
@@ -11093,12 +11093,12 @@ index 565c395e..cced8193 100644
  import 'package:url_launcher/url_launcher.dart';
  import 'package:uuid/uuid.dart';
  import '../services/member_media_upload_service.dart';
-+import '../widgets/mawdda_sticker_widgets.dart';
++import '../widgets/x_mood_sticker_widgets.dart';
  import '../policies/chat_audio_policy.dart';
  import '../widgets/chat_audio_controls.dart';
  import '../services/super_admin_security_service.dart';
  import 'room_events_screen.dart';
- import 'mawdda_call_screen.dart';
+ import 'x_mood_call_screen.dart';
  
  class ChatRoomScreen extends StatefulWidget {
    final String chatId;
@@ -11257,7 +11257,7 @@ index 565c395e..cced8193 100644
  
 +  Future<void> _pickAndSendSticker() async {
 +    if (_sending) return;
-+    final selected = await showMawddaStickerPicker(context: context, service: _mediaService);
++    final selected = await showx_moodStickerPicker(context: context, service: _mediaService);
 +    if (selected == null || !mounted) return;
 +    setState(() => _sending = true);
 +    try {
@@ -11439,7 +11439,7 @@ index 565c395e..cced8193 100644
                                  ),
                                  const SizedBox(height: 4),
 +                                if (message['type'] == 'sticker')
-+                                  MawddaStickerMessage(
++                                  x_moodStickerMessage(
 +                                    service: _mediaService,
 +                                    packId: message['stickerPackId'] as String? ?? '',
 +                                    stickerId: message['stickerId'] as String? ?? '',
@@ -11622,12 +11622,12 @@ index 153ebbf5..ab3b2063 100644
  import 'package:url_launcher/url_launcher.dart';
  
  import '../services/member_media_upload_service.dart';
-+import '../widgets/mawdda_sticker_widgets.dart';
++import '../widgets/x_mood_sticker_widgets.dart';
  import '../services/direct_message_page.dart';
  import '../policies/chat_audio_policy.dart';
  import '../widgets/chat_audio_controls.dart';
  import 'safety_center_screen.dart';
- import 'mawdda_call_screen.dart';
+ import 'x_mood_call_screen.dart';
  
  class DirectChatScreen extends StatefulWidget {
    const DirectChatScreen({
@@ -11868,7 +11868,7 @@ index 153ebbf5..ab3b2063 100644
  
 +  Future<void> _pickAndSendSticker() async {
 +    if (_sending || _resolvedPeerUid.isEmpty) return;
-+    final selected = await showMawddaStickerPicker(context: context, service: _mediaService);
++    final selected = await showx_moodStickerPicker(context: context, service: _mediaService);
 +    if (selected == null || !mounted) return;
 +    setState(() => _sending = true);
 +    try {
@@ -12050,7 +12050,7 @@ index 153ebbf5..ab3b2063 100644
                      ),
                    ),
 +                if (message['type'] == 'sticker')
-+                  MawddaStickerMessage(
++                  x_moodStickerMessage(
 +                    service: _mediaService,
 +                    packId: message['stickerPackId'] as String? ?? '',
 +                    stickerId: message['stickerId'] as String? ?? '',
@@ -15198,17 +15198,17 @@ index 66fbeb47..2f81ddd0 100644
 +
    void close() => _client.close();
  }
-diff --git a/lib/widgets/mawdda_sticker_widgets.dart b/lib/widgets/mawdda_sticker_widgets.dart
+diff --git a/lib/widgets/x_mood_sticker_widgets.dart b/lib/widgets/x_mood_sticker_widgets.dart
 new file mode 100644
 index 00000000..18b694c7
 --- /dev/null
-+++ b/lib/widgets/mawdda_sticker_widgets.dart
++++ b/lib/widgets/x_mood_sticker_widgets.dart
 @@ -0,0 +1,249 @@
 +import 'package:flutter/material.dart';
 +
 +import '../services/member_media_upload_service.dart';
 +
-+Future<Map<String, dynamic>?> showMawddaStickerPicker({
++Future<Map<String, dynamic>?> showx_moodStickerPicker({
 +  required BuildContext context,
 +  required MemberMediaUploadService service,
 +}) {
@@ -15216,20 +15216,20 @@ index 00000000..18b694c7
 +    context: context,
 +    isScrollControlled: true,
 +    useSafeArea: true,
-+    builder: (_) => _MawddaStickerPicker(service: service),
++    builder: (_) => _x_moodStickerPicker(service: service),
 +  );
 +}
 +
-+class _MawddaStickerPicker extends StatefulWidget {
-+  const _MawddaStickerPicker({required this.service});
++class _x_moodStickerPicker extends StatefulWidget {
++  const _x_moodStickerPicker({required this.service});
 +
 +  final MemberMediaUploadService service;
 +
 +  @override
-+  State<_MawddaStickerPicker> createState() => _MawddaStickerPickerState();
++  State<_x_moodStickerPicker> createState() => _x_moodStickerPickerState();
 +}
 +
-+class _MawddaStickerPickerState extends State<_MawddaStickerPicker> {
++class _x_moodStickerPickerState extends State<_x_moodStickerPicker> {
 +  late Future<List<Map<String, dynamic>>> _catalogFuture;
 +  final Map<String, Future<String>> _assetUrlFutures = {};
 +  String? _selectedPackId;
@@ -15381,8 +15381,8 @@ index 00000000..18b694c7
 +  }
 +}
 +
-+class MawddaStickerMessage extends StatefulWidget {
-+  const MawddaStickerMessage({
++class x_moodStickerMessage extends StatefulWidget {
++  const x_moodStickerMessage({
 +    super.key,
 +    required this.service,
 +    required this.packId,
@@ -15394,10 +15394,10 @@ index 00000000..18b694c7
 +  final String stickerId;
 +
 +  @override
-+  State<MawddaStickerMessage> createState() => _MawddaStickerMessageState();
++  State<x_moodStickerMessage> createState() => _x_moodStickerMessageState();
 +}
 +
-+class _MawddaStickerMessageState extends State<MawddaStickerMessage> {
++class _x_moodStickerMessageState extends State<x_moodStickerMessage> {
 +  late Future<String> _urlFuture;
 +
 +  @override
@@ -15409,7 +15409,7 @@ index 00000000..18b694c7
 +  }
 +
 +  @override
-+  void didUpdateWidget(covariant MawddaStickerMessage oldWidget) {
++  void didUpdateWidget(covariant x_moodStickerMessage oldWidget) {
 +    super.didUpdateWidget(oldWidget);
 +    if (oldWidget.packId != widget.packId || oldWidget.stickerId != widget.stickerId) {
 +      _urlFuture = widget.service.getStickerAssetUrl(
@@ -16507,7 +16507,7 @@ index 8ae69e52..acc3ba8e 100644
 @@ -1,30 +1,26 @@
  import 'package:flutter/material.dart';
  import 'package:flutter_test/flutter_test.dart';
- import 'package:mawda_app/screens/featured_ads_screen.dart';
+ import 'package:x_mood_app/screens/featured_ads_screen.dart';
  
  void main() {
 -  testWidgets('featured ads discovery shows honest empty state and approved geography', (tester) async {

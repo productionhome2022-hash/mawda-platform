@@ -95,7 +95,7 @@
 - تم تحديث الفرع الموحد تحديثاً غير إجباري إلى SHA `e12897ad7dc5f383501d997117fb1211c67632e7`.
 - أُعيدت المقارنة وأصبحت النتيجة متطابقة: 0 ahead / 0 behind.
 - أُغلق PR #47 بوصفه سطح دمج مكرراً بعد وصول كامل تاريخه إلى الفرع الموحد.
-- نجحت على SHA الموحد عمليات Validate X-MOOD PLATFORM وMawdda domain regression؛ وظائف Flutter analysis/tests/web build وClamAV scanner tests/image build وCloud Functions compile/unit tests وRetention/room reservation emulator regression وFlutter UI/widget tests جميعها أظهرت success.
+- نجحت على SHA الموحد عمليات Validate X-MOOD PLATFORM وx_mood domain regression؛ وظائف Flutter analysis/tests/web build وClamAV scanner tests/image build وCloud Functions compile/unit tests وRetention/room reservation emulator regression وFlutter UI/widget tests جميعها أظهرت success.
 - هذا يثبت توحيد ذلك الفرع المحدد واجتياز هذه الوظائف فقط؛ ولا يثبت مصالحة كل الفروع الأخرى أو قبول المشروع كاملاً.
 - لم يحدث دمج إلى `main` أو نشر أو تعديل Firebase الإنتاجي أو تفعيل فوترة.
 

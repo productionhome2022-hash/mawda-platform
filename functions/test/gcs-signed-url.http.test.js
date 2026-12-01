@@ -2,11 +2,11 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { randomUUID } = require("node:crypto");
 
-const bucketName = process.env.MAWDA_GCS_HTTP_TEST_BUCKET;
+const bucketName = process.env.x_mood_GCS_HTTP_TEST_BUCKET;
 const enabled = Boolean(bucketName);
 
 test("real Cloud Storage signed URLs enforce HTTP upload, generation precondition, read and expiry", {
-  skip: !enabled ? "Set MAWDA_GCS_HTTP_TEST_BUCKET in an isolated non-production GCS project." : false,
+  skip: !enabled ? "Set x_mood_GCS_HTTP_TEST_BUCKET in an isolated non-production GCS project." : false,
   timeout: 30_000,
 }, async () => {
   const { initializeApp, getApps } = require("firebase-admin/app");

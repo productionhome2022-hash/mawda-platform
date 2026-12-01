@@ -37,9 +37,9 @@ M	scanner/test/security.test.js
 ### codex/biometric-video-duration-validation-2026-11-20 (be9b8109c8ae4b62a0b17e9b70a851307a3294f6)
 
 ### codex/canonical-role-terminology-owner-confirmation-2026-11-19 (64ccc7b20445e7be15d6ec4d0be0e329f0250f11)
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
-M	docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
+M	docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md
 M	docs/RELEASE_READINESS_CHECKLIST.md
 
 ### codex/economic-phase-completion-2026-11-18 (0914885232ff8bcfb64536c6655e7bff01b78361)
@@ -83,7 +83,7 @@ A	lib/screens/call_usage_policy_screen.dart
 M	lib/screens/chat_room_screen.dart
 M	lib/screens/coin_purchase_screen.dart
 M	lib/screens/economy_pricing_screen.dart
-M	lib/screens/mawdda_call_screen.dart
+M	lib/screens/x_mood_call_screen.dart
 M	lib/screens/owner_coin_purchase_screen.dart
 M	lib/screens/room_rental_pricing_screen.dart
 M	lib/screens/shop_screen.dart
@@ -94,17 +94,17 @@ A	docs/ECONOMIC_PHASE_EXECUTION_AND_INTEGRATION_PLAN_2026-11-19.md
 A	docs/ECONOMIC_PHASE_EXECUTION_CHECKLIST_AND_STAGE_CLOSURE_2026-11-19.md
 M	docs/IMPLEMENTATION_TRACEABILITY.md
 A	docs/LEGAL_GOVERNANCE_DOCUMENT_CONTROL_AUDIT_2026-11-19.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-M	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-M	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
+M	docs/x_mood_UNIFIED_CONSTITUTION_2026.md
+M	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 
 ### codex/economic-phase1-closeout-2026-11-18 (10564784494310761bb4249d703d646020209e35)
 A	docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md
 A	docs/ECONOMIC_PHASE_COMPLETE_AUDIT_2026-11-18.md
 A	docs/ECONOMIC_PHASE_REMAINING_WORK_REGISTER_2026-11-18.md
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 M	functions/src/call-signaling.ts
 M	functions/src/coin-purchase-requests.ts
 M	functions/src/engagement-rewards.ts
@@ -155,11 +155,11 @@ A	docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
 A	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 A	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 M	docs/OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md
 A	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
-A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+A	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+A	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 M	firestore.indexes.json
 M	functions/package.json
 M	functions/src/advertising-intake.ts
@@ -225,7 +225,7 @@ M	lib/screens/direct_chat_screen.dart
 M	lib/screens/economy_pricing_screen.dart
 M	lib/screens/featured_ads_screen.dart
 A	lib/screens/gift_coins_screen.dart
-M	lib/screens/mawdda_call_screen.dart
+M	lib/screens/x_mood_call_screen.dart
 M	lib/screens/media_workspace_screen.dart
 A	lib/screens/member_gift_history_screen.dart
 M	lib/screens/owner_advertising_intake_screen.dart
@@ -241,7 +241,7 @@ M	lib/screens/super_admin_screen.dart
 M	lib/screens/wallet_screen.dart
 M	lib/services/member_media_upload_service.dart
 M	lib/services/super_admin_security_service.dart
-A	lib/widgets/mawdda_sticker_widgets.dart
+A	lib/widgets/x_mood_sticker_widgets.dart
 M	pubspec.lock
 M	pubspec.yaml
 M	scanner/README.md
@@ -257,7 +257,7 @@ M	test/media_workspace_screen_test.dart
 M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 A	docs/CALL_ENTITLEMENT_IMPLEMENTATION_RECORD.md
 A	docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md
-M	docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md
+M	docs/x_mood_ADVERTISING_AND_REWARDS_SPEC.md
 A	docs/MEDIA_OWNER_EXEMPTION_AND_CAPACITY_UI_2026-11-18.md
 M	docs/RELEASE_READINESS_CHECKLIST.md
 A	docs/STICKER_SYSTEM_IMPLEMENTATION_RECORD.md
@@ -305,7 +305,7 @@ A	lib/screens/owner_featured_ads_screen.dart
 A	lib/screens/owner_sticker_packs_screen.dart
 M	lib/screens/super_admin_screen.dart
 M	lib/services/member_media_upload_service.dart
-A	lib/widgets/mawdda_sticker_widgets.dart
+A	lib/widgets/x_mood_sticker_widgets.dart
 M	scanner/processors.js
 M	scanner/security.js
 M	scanner/server.js
@@ -317,7 +317,7 @@ M	test/featured_ads_screen_test.dart
 M	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
 A	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 M	firestore.indexes.json
 M	functions/src/default-store-catalog.ts
 M	functions/src/index.ts
@@ -333,7 +333,7 @@ M	functions/test/store-catalog.test.js
 M	lib/screens/chat_room_screen.dart
 M	lib/screens/direct_chat_screen.dart
 M	lib/screens/featured_ads_screen.dart
-M	lib/screens/mawdda_call_screen.dart
+M	lib/screens/x_mood_call_screen.dart
 M	lib/screens/media_workspace_screen.dart
 M	lib/screens/owner_advertising_intake_screen.dart
 M	lib/screens/owner_advertising_rewards_screen.dart
@@ -352,11 +352,11 @@ M	.github/workflows/validate.yml
 M	README.md
 M	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md
-A	docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
-M	docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md
-M	docs/MAWADDA_PRODUCT_CONSTITUTION.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md
+A	docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
+M	docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md
+M	docs/x_mood_PRODUCT_CONSTITUTION.md
 M	docs/SEVEN_PHASE_EXECUTION_PLAN.md
 A	docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md
 M	firestore.rules
@@ -417,20 +417,20 @@ M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 A	docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
-M	docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
-A	docs/MAWADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
-M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-A	docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
-M	docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
-A	docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md
-M	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-M	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-M	docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
+M	docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
+A	docs/x_mood_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
+M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
+A	docs/x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
+M	docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md
+A	docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md
+M	docs/x_mood_UNIFIED_CONSTITUTION_2026.md
+M	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
+M	docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md
 A	docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md
-A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+A	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+A	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 M	firestore.rules
 M	functions/package.json
 M	functions/src/advertising-governance.ts
@@ -593,8 +593,8 @@ A	lib/widgets/premium_profile_effects.dart
 M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 M	functions/src/index.ts
 M	functions/test/integration/featured-ad-finance.integration.test.js
 M	functions/test/integration/owner-entitlement-grants.integration.test.js
@@ -608,9 +608,9 @@ M	functions/test/integration/specialized-role-capacity.integration.test.js
 M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-M	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
+M	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 M	functions/src/index.ts
 A	functions/src/platform-role-identities.ts
 M	functions/test/integration/owner-entitlement-grants.integration.test.js
@@ -630,9 +630,9 @@ A	functions/test/platform-role-identities.test.js
 M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-M	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
+M	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 M	functions/src/advertising-governance.ts
 M	functions/src/index.ts
 A	functions/src/platform-role-identities.ts
@@ -670,9 +670,9 @@ M	infra/audit-archive/README.md
 M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-M	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
+M	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 A	docs/STEP1_ROLE_PR42_VALIDATION_TRIGGER_2026-11-19.md
 M	functions/package.json
 M	functions/src/advertising-governance.ts
@@ -711,8 +711,8 @@ M	functions/test/integration/email-verification-renewal.integration.test.js
 ### codex/X-MOOD PLATFORM-test-account-system (d89d30a623369e5b687525297b97257192a27462)
 A	.github/workflows/X-MOOD PLATFORM-test-center.yml
 M	.gitignore
-A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+A	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+A	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 M	functions/package.json
 A	functions/scripts/seed-test-accounts.cjs
 A	functions/test/feature-coverage-matrix.test.js
@@ -744,10 +744,10 @@ A	docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
 A	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 A	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 A	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
-A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+A	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+A	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 M	firestore.indexes.json
 M	functions/package.json
 A	functions/src/capacity-media-management.ts
@@ -794,7 +794,7 @@ M	lib/screens/direct_chat_screen.dart
 M	lib/screens/economy_pricing_screen.dart
 M	lib/screens/featured_ads_screen.dart
 A	lib/screens/gift_coins_screen.dart
-M	lib/screens/mawdda_call_screen.dart
+M	lib/screens/x_mood_call_screen.dart
 M	lib/screens/media_workspace_screen.dart
 A	lib/screens/member_gift_history_screen.dart
 M	lib/screens/owner_advertising_intake_screen.dart
@@ -808,7 +808,7 @@ M	lib/screens/shop_screen.dart
 M	lib/screens/super_admin_screen.dart
 M	lib/screens/wallet_screen.dart
 M	lib/services/member_media_upload_service.dart
-A	lib/widgets/mawdda_sticker_widgets.dart
+A	lib/widgets/x_mood_sticker_widgets.dart
 M	pubspec.yaml
 M	scanner/processors.js
 M	scanner/security.js
@@ -890,11 +890,11 @@ M	functions/test/integration/store-gifting.integration.test.js
 M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 M	README.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md
-A	docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
-M	docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md
-M	docs/MAWADDA_PRODUCT_CONSTITUTION.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md
+A	docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
+M	docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md
+M	docs/x_mood_PRODUCT_CONSTITUTION.md
 M	docs/SEVEN_PHASE_EXECUTION_PLAN.md
 A	docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md
 M	firestore.rules

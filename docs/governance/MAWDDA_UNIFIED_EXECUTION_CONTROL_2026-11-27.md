@@ -206,7 +206,7 @@
 - مراجعة `docs/audits/platform-closure-review-2026-11-27.md` مبنية على SHA أقدم `dc335e3386fc2241cc16a4c36eeea55f4c6ed6d4`، ونتائج CI الواردة فيها تخص ذلك SHA فقط؛ تحفظ كدليل تاريخي ولا تنسب إلى HEAD اللاحق.
 - سجل المكالمات `docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-25.md` تم تحديثه بمتابعة على SHA `b0f7c4af1ad739295e3778925c68134a0c7977bb`. هذا التحديث تجاوز الملاحظات القديمة عن غياب طلب الانضمام والموافقة المالية، لكنه أبقى فجوات الوسائط الموثوقة والتسوية والـSFU/TURN.
 - سجل الإعلانات `docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md` تم تحديثه في commit `331bfe37874cf989adb220d96fffdb6c2969eb51` لتسجيل أحدث المتابعة، ولا يثبت وحده اكتمال دورة الإعلان المميز.
-- runs `45961078664` و`45961078669` نجحت على SHA سابق `b0f7c4af1ad739295e3778925c68134a0c7977bb`، وتغطي Economic phase verification وMawdda economy regression على الترتيب.
+- runs `45961078664` و`45961078669` نجحت على SHA سابق `b0f7c4af1ad739295e3778925c68134a0c7977bb`، وتغطي Economic phase verification وx_mood economy regression على الترتيب.
 - في وقت التوثيق، كان بعض jobs في `45961078680` و`45961078701` لا يزال جارياً؛ لا يجوز وصف workflow كاملاً بالنجاح النهائي اعتماداً على نجاح بعض الوظائف فقط.
 - أي نجاح CI تاريخي يثبت فقط الاختبارات التي شغلت على SHA الخاص به، ولا يثبت تشغيل البنية الخارجية أو القبول النهائي أو محاكاة 5000 شخصية.
 
@@ -247,7 +247,7 @@
 
 هذه الوثيقة تجمع ولا تمحو التاريخ. تظل الوثائق التالية محفوظة كما هي لأغراض التتبع والتدقيق، وتُقرأ مع هذه الوثيقة بوصفها مصادر الأدلة والتفاصيل التاريخية:
 - `docs/FULL_PLATFORM_ISSUE_SUPERSESSION_REGISTER_2026-11-26.md` — سجل استبدال المهام القديمة وتوجيهات المالك وملحق معالجة فشل media-plane.
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/CURRENT_PLATFORM_GAP_REGISTER_2026-11-26.md` — فجوات المنصة وتوجيه المالك الموحد.
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/CURRENT_PLATFORM_GAP_REGISTER_2026-11-26.md` — فجوات المنصة وتوجيه المالك الموحد.
 - `docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-25.md` — التدقيق الأصلي ومتابعة انضمام المكالمات والموافقة والفجوات المتبقية.
 - `docs/FEATURED_ADVERTISING_SECURE_LIFECYCLE_IMPLEMENTATION.md` — سجل دورة الإعلانات المميزة والتحديثات الفنية.
 - `docs/audits/platform-closure-review-2026-11-27.md` — لقطة تدقيق تاريخية على SHA أقدم.

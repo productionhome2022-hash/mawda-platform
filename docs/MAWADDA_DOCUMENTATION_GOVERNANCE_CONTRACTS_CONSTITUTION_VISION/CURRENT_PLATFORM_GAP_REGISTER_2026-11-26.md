@@ -135,7 +135,7 @@ This owner-approved addendum is the controlling direction for the listed domains
 
 ## Owner clarification superseding the former retention-consent gap — 2026-11-28
 
-The previous statement that retention-mode selection and bilateral participant consent remained an unresolved owner decision is superseded by the explicit owner clarification recorded in `MAWDDA_16H_PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md` and `RET-006`.
+The previous statement that retention-mode selection and bilateral participant consent remained an unresolved owner decision is superseded by the explicit owner clarification recorded in `x_mood_16H_PHASE_TRANSITION_GOVERNING_RECORD_2026-11-28.md` and `RET-006`.
 
 - No bilateral consent, second-participant approval or veto is required for the platform retention policy or the sender's authorized delete-for-everyone action.
 - Recipient local saving remains permitted subject to entitlement and server-side security checks; the sender cannot veto it. Local saving does not extend server retention.

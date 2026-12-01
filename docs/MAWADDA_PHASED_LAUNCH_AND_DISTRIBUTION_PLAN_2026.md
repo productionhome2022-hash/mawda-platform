@@ -31,8 +31,8 @@
 - يمنع نشر APK تجريبي أو Debug أو غير موقع أو موقع بمفتاح مختلف على أنه إصدار رسمي.
 - لا يُسمح بروابط تنزيل HTTPS عشوائية. يجب إدراج اسم المضيف exact hostname في قائمة سماح build-time؛ لا تقبل النطاقات wildcard ولا روابط HTTP ولا نطاقات غير معتمدة.
 - متغيرات البناء:
-  - `MAWDDA_ANDROID_DOWNLOAD_URL`: رابط القناة الأساسية، ويجب أن يشير إلى صفحة/ملف التنزيل الرسمي على موقع X-MOOD PLATFORM.
-  - `MAWDDA_ANDROID_DOWNLOAD_ALLOWED_HOSTS`: قائمة مفصولة بفواصل لأسماء المضيفين الدقيقة المسموح بها، وتشمل نطاق موقع X-MOOD PLATFORM وأي مرآة وافق عليها المالك صراحة.
+  - `x_mood_ANDROID_DOWNLOAD_URL`: رابط القناة الأساسية، ويجب أن يشير إلى صفحة/ملف التنزيل الرسمي على موقع X-MOOD PLATFORM.
+  - `x_mood_ANDROID_DOWNLOAD_ALLOWED_HOSTS`: قائمة مفصولة بفواصل لأسماء المضيفين الدقيقة المسموح بها، وتشمل نطاق موقع X-MOOD PLATFORM وأي مرآة وافق عليها المالك صراحة.
 - زر التنزيل في التطبيق لا يظهر كقابل للاستخدام ما لم يجتز الرابط سياسة HTTPS وقائمة المضيفين المعتمدة.
 - لا يُحفظ ملف APK الثنائي في Git كمصدر للكود. ينشر ملف الإصدار من خلال مسار إصدار مضبوط، مع حفظ الأدلة والـ checksums وسجل الإصدار.
 - تعرض صفحة التنزيل: رقم الإصدار/build، تاريخ الإصدار، حجم الملف، الحد الأدنى لنظام Android، سجل التغييرات، بصمة SHA-256، وبصمة شهادة التوقيع، وروابط القنوات المعتمدة.
@@ -54,8 +54,8 @@
 
 ### 2.2.2 بوابة إعداد Firebase الإنتاجي لنسخ Android
 
-- يظل `lib/main.dart` مضبوطاً افتراضياً على `nonprod` لحماية التطوير والمحاكيات؛ يجب أن يمرر كل بناء APK/AAB للإصدار `--dart-define=MAWDDA_FIREBASE_ENV=production` صراحة.
-- يجب أن يحقن خط الإصدار `google-services.json` الإنتاجي من سر GitHub Actions `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، وألا يستخدم ملف الاختبار الموجود في المستودع عند بناء Release.
+- يظل `lib/main.dart` مضبوطاً افتراضياً على `nonprod` لحماية التطوير والمحاكيات؛ يجب أن يمرر كل بناء APK/AAB للإصدار `--dart-define=x_mood_FIREBASE_ENV=production` صراحة.
+- يجب أن يحقن خط الإصدار `google-services.json` الإنتاجي من سر GitHub Actions `x_mood_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، وألا يستخدم ملف الاختبار الموجود في المستودع عند بناء Release.
 - قبل البناء، يتحقق workflow من تطابق project ID ورقم المشروع وAndroid App ID وPackage ID وAPI key وStorage bucket مع `lib/firebase_options.dart` للإنتاج. أي غياب أو اختلاف يمنع إنتاج APK/AAB.
 - يجب ألا يؤدي هذا الإجراء إلى تغيير Firebase أو تفعيل Billing أو تعديل مشروع الإنتاج؛ إنه تحقق من ملف الإعداد الذي يقدمه المالك فقط.
 
@@ -128,7 +128,7 @@
 
 ## 5. الحالة المثبتة في المستودع عند إضافة هذا القرار
 
-- توجد واجهة خيارات تنزيل عامة في `lib/widgets/mawdda_app_downloads.dart`.
+- توجد واجهة خيارات تنزيل عامة في `lib/widgets/x_mood_app_downloads.dart`.
 - توجد أساسيات PWA/manifest وإرشادات التثبيت للمتصفحات، لكن قبول installability الفعلي عبر كل الأجهزة المستهدفة لم يثبت بعد.
 - يوجد workflow يدوي لبناء Universal APK وملفات ABI وAAB موقّعة بمفتاح X-MOOD PLATFORM، مع اشتراط إعداد Firebase Android الإنتاجي واختيار بيئة production صراحة، مع تحقق بصمة الشهادة وتوقيع كل حزمة وتسجيل SHA-256؛ لا ينشر علناً ويتطلب أسرار المالك، ولم يُشغّل بعد بهذه الأسرار.
 - زر APK يبقى مغلقاً حتى ضبط الرابط والنطاقات المسموح بها.
@@ -140,8 +140,8 @@
 
 - [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md)
 
-- [دستور منتج X-MOOD PLATFORM](MAWADDA_PRODUCT_CONSTITUTION.md)
-- [سجل القرارات والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md)
+- [دستور منتج X-MOOD PLATFORM](x_mood_PRODUCT_CONSTITUTION.md)
+- [سجل القرارات والتتبع](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md)
 - [قائمة جاهزية الإصدار](RELEASE_READINESS_CHECKLIST.md)
 - [تقرير إغلاق المرحلتين الأولى والثانية](PHASES_1_2_CLOSEOUT_STATUS.md)
 

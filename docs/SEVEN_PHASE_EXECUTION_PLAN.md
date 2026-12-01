@@ -3,7 +3,7 @@
 الفرع: `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 ## مرجعية الخطة
-هذه الوثيقة توحّد الخطة الاستراتيجية ذات المراحل السبع التي سبق اعتمادها في محادثات المشروع. لم أجد في سجل المشروع المتاح ما يثبت نسبة هذه الخطة إلى شخص باسم «آلفا بها عبد الغني»؛ لذلك لا أنسبها إلى مؤلف غير موثق. المرجع الوظيفي المعتمد هو دستور X-MOOD PLATFORM `docs/MAWADDA_PRODUCT_CONSTITUTION.md` ومصفوفة التتبع `docs/IMPLEMENTATION_TRACEABILITY.md`.
+هذه الوثيقة توحّد الخطة الاستراتيجية ذات المراحل السبع التي سبق اعتمادها في محادثات المشروع. لم أجد في سجل المشروع المتاح ما يثبت نسبة هذه الخطة إلى شخص باسم «آلفا بها عبد الغني»؛ لذلك لا أنسبها إلى مؤلف غير موثق. المرجع الوظيفي المعتمد هو دستور X-MOOD PLATFORM `docs/x_mood_PRODUCT_CONSTITUTION.md` ومصفوفة التتبع `docs/IMPLEMENTATION_TRACEABILITY.md`.
 
 ## قواعد تنفيذ ملزمة
 1. دستور المنتج وتعديلاته المعتمدة هو المرجع الأعلى؛ أي تعارض بين الكود والدستور يوقف التسليم حتى يُصحح.
@@ -117,7 +117,7 @@
 
 ## Owner-approved consolidated amendments — 15 November 2026
 
-The [Master Development Charter](MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md) is mandatory for all seven phases. Add the following work to the existing phase scopes without dropping any earlier approved scope:
+The [Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md) is mandatory for all seven phases. Add the following work to the existing phase scopes without dropping any earlier approved scope:
 
 - **Phase 1 — foundation/security:** establish the central configurable catalog/reward/grant data contracts and server authorization boundaries before building dependent UI. Keep all financial and privilege-changing operations server-side and idempotent.
 - **Phase 2 — identity/profile/guest:** preserve the existing verified email, privacy acknowledgement, profile and guest restrictions. Do not let the new rewards system bypass age, privacy, identity or guest capability rules.
@@ -299,7 +299,7 @@ The phase status remains evidence-based. This amendment does not mark any new fe
 
 ## ملحق معتمد — بوابة الإطلاق المرحلي والتوزيع (17 نوفمبر 2026)
 
-تُطبق خطة [MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md) على المرحلة الثالثة (المزامنة السحابية والنشر والإطلاق) وتفصل الإطلاق إلى:
+تُطبق خطة [x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md) على المرحلة الثالثة (المزامنة السحابية والنشر والإطلاق) وتفصل الإطلاق إلى:
 
 1. **إطلاق تجريبي أول:** الموقع وPWA القابل للتثبيت على Android وSafari iOS ومتصفحات سطح المكتب المدعومة، مع APK رسمي موقّع يكون موقع X-MOOD PLATFORM قناته الأساسية. يسمح بقنوات تنزيل موثوقة إضافية بموافقة المالك، مع نفس هوية التطبيق والتوقيع وسجل الإصدار. لا بوابة دفع مدمجة، ولا تسجيل Play Console أو Apple Developer، ولا تفعيل خدمات مدفوعة دون موافقة مستقلة.
 2. **توسع لاحق:** بعد نجاح التجربة وموافقة المالك، تجهز حزم المتاجر المناسبة (Android AAB لـ Google Play وفق المتطلبات السارية وقتها، وتطبيق iOS أصلي لـ App Store)، مع اختبار تحديثات التوقيع والأهلية القانونية والخصوصية وسياسات المتاجر. تفعيل الدفع الآلي قرار مستقل وليس شرطاً تلقائياً لهذه المرحلة.
@@ -319,5 +319,5 @@ The phase status remains evidence-based. This amendment does not mark any new fe
 ### بوابة Firebase لنسخ Android الإنتاجية
 
 - تظل إعدادات Firebase غير الإنتاجية هي الافتراضية لبناء Debug والمحاكيات.
-- يجب أن تستخدم APK وAAB الإنتاجية `MAWDDA_FIREBASE_ENV=production` وأن تحقن `google-services.json` الإنتاجي من سر المالك وتتحقق من تطابقه مع FlutterFire options ومعرّف الحزمة قبل أي بناء.
+- يجب أن تستخدم APK وAAB الإنتاجية `x_mood_FIREBASE_ENV=production` وأن تحقن `google-services.json` الإنتاجي من سر المالك وتتحقق من تطابقه مع FlutterFire options ومعرّف الحزمة قبل أي بناء.
 - لا تُعتبر حزمة Android جاهزة للإطلاق إذا كانت تشير إلى مشروع غير الإنتاج أو إذا لم تتوفر أدلة مطابقة هوية Android الإنتاجية.

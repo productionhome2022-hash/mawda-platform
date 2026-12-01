@@ -61,8 +61,8 @@ class _PrivacyAcknowledgementGateState
         .call();
     final data = Map<String, dynamic>.from(response.data as Map);
     return data['acknowledged'] == true &&
-        data['policyVersion'] == mawdaPrivacyPolicyVersion &&
-        data['policyHash'] == mawdaPrivacyPolicyHash;
+        data['policyVersion'] == x_moodPrivacyPolicyVersion &&
+        data['policyHash'] == x_moodPrivacyPolicyHash;
   }
 
   Future<void> _accept() async {
@@ -76,11 +76,11 @@ class _PrivacyAcknowledgementGateState
       await FirebaseFunctions.instance
           .httpsCallable('recordPrivacyAcknowledgement')
           .call({
-        'policyVersion': mawdaPrivacyPolicyVersion,
-        'policyHash': mawdaPrivacyPolicyHash,
+        'policyVersion': x_moodPrivacyPolicyVersion,
+        'policyHash': x_moodPrivacyPolicyHash,
         'locale': ['ar', 'en', 'fr', 'es'].contains(locale) ? locale : 'ar',
         'actorType': widget.actorType,
-        'appVersion': mawdaAppVersion,
+        'appVersion': x_moodAppVersion,
       });
       if (!mounted) return;
       setState(() => _status = Future<bool>.value(true));

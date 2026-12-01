@@ -61,7 +61,7 @@ Full Platform has owner pricing controls, entitlement gates, room/rental/capacit
 Reviewed and updated against development-branch source at `b0f7c4af1ad739295e3778925c68134a0c7977bb`.
 
 ### Implemented since the original audit
-- The room-call join-request lifecycle is now present in `functions/src/index.ts`: `requestRoomCallJoin`, `respondToRoomCallJoinRequest`, `getRoomCallJoinRequestStatus`, and `consentToRoomCallBilling`. The member client invokes the request/status/decision flow from `lib/screens/mawdda_call_screen.dart`.
+- The room-call join-request lifecycle is now present in `functions/src/index.ts`: `requestRoomCallJoin`, `respondToRoomCallJoinRequest`, `getRoomCallJoinRequestStatus`, and `consentToRoomCallBilling`. The member client invokes the request/status/decision flow from `lib/screens/x_mood_call_screen.dart`.
 - Financial consent is stored against the immutable call pricing policy ID and version. When an owner-configured test policy is active, creator and requester consent are independently required before approval.
 - Late-join approval now re-reads the creator's and requester's active audio/video entitlements inside the same Firestore transaction. If either entitlement is absent or expired, the participant list and member lock are not changed.
 - Added an emulator regression that proves approval fails before entitlements are granted, leaves the requester unlocked, and succeeds after both participants have valid entitlements.

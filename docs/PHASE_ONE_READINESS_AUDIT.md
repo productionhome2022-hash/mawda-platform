@@ -56,13 +56,13 @@ Required closure:
 ### P0.4 — Download URLs and public distribution are not ready
 
 Evidence:
-- `lib/widgets/mawdda_app_downloads.dart` exposes Android and iOS choices on the active login screen.
+- `lib/widgets/x_mood_app_downloads.dart` exposes Android and iOS choices on the active login screen.
 - URLs are intentionally empty by default; buttons remain disabled until signed, installable builds are published.
 - The web PWA prompt is separate from native app downloads.
 
 Required closure:
 - Supply a stable HTTPS APK release URL and a TestFlight/App Store URL after signing and approval.
-- Inject the URLs through `MAWDDA_ANDROID_DOWNLOAD_URL` and `MAWDDA_IOS_DOWNLOAD_URL` at build time.
+- Inject the URLs through `x_mood_ANDROID_DOWNLOAD_URL` and `x_mood_IOS_DOWNLOAD_URL` at build time.
 - Validate downloads on actual Android/iOS devices and ensure old builds can be retired safely.
 
 ## P1 — Required before broad rollout

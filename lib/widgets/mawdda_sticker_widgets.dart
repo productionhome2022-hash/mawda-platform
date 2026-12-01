@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../services/member_media_upload_service.dart';
 
-Future<Map<String, dynamic>?> showMawddaStickerPicker({
+Future<Map<String, dynamic>?> showx_moodStickerPicker({
   required BuildContext context,
   required MemberMediaUploadService service,
 }) {
@@ -10,20 +10,20 @@ Future<Map<String, dynamic>?> showMawddaStickerPicker({
     context: context,
     isScrollControlled: true,
     useSafeArea: true,
-    builder: (_) => _MawddaStickerPicker(service: service),
+    builder: (_) => _x_moodStickerPicker(service: service),
   );
 }
 
-class _MawddaStickerPicker extends StatefulWidget {
-  const _MawddaStickerPicker({required this.service});
+class _x_moodStickerPicker extends StatefulWidget {
+  const _x_moodStickerPicker({required this.service});
 
   final MemberMediaUploadService service;
 
   @override
-  State<_MawddaStickerPicker> createState() => _MawddaStickerPickerState();
+  State<_x_moodStickerPicker> createState() => _x_moodStickerPickerState();
 }
 
-class _MawddaStickerPickerState extends State<_MawddaStickerPicker> {
+class _x_moodStickerPickerState extends State<_x_moodStickerPicker> {
   late Future<List<Map<String, dynamic>>> _catalogFuture;
   final Map<String, Future<String>> _assetUrlFutures = {};
   String? _selectedPackId;
@@ -175,8 +175,8 @@ class _MawddaStickerPickerState extends State<_MawddaStickerPicker> {
   }
 }
 
-class MawddaStickerMessage extends StatefulWidget {
-  const MawddaStickerMessage({
+class x_moodStickerMessage extends StatefulWidget {
+  const x_moodStickerMessage({
     super.key,
     required this.service,
     required this.packId,
@@ -188,10 +188,10 @@ class MawddaStickerMessage extends StatefulWidget {
   final String stickerId;
 
   @override
-  State<MawddaStickerMessage> createState() => _MawddaStickerMessageState();
+  State<x_moodStickerMessage> createState() => _x_moodStickerMessageState();
 }
 
-class _MawddaStickerMessageState extends State<MawddaStickerMessage> {
+class _x_moodStickerMessageState extends State<x_moodStickerMessage> {
   late Future<String> _urlFuture;
 
   @override
@@ -203,7 +203,7 @@ class _MawddaStickerMessageState extends State<MawddaStickerMessage> {
   }
 
   @override
-  void didUpdateWidget(covariant MawddaStickerMessage oldWidget) {
+  void didUpdateWidget(covariant x_moodStickerMessage oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (oldWidget.packId != widget.packId || oldWidget.stickerId != widget.stickerId) {
       _urlFuture = widget.service.getStickerAssetUrl(

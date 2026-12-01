@@ -373,10 +373,10 @@ class MemberMediaUploadService {
       throw StateError('MEDIA_SAVER_CAPABILITY_INVALID');
     }
     final extension = _extensionForContentType(contentType);
-    final safeName = (suggestedName ?? 'mawdda_media')
+    final safeName = (suggestedName ?? 'x_mood_media')
         .replaceAll(RegExp(r'[^A-Za-z0-9._-]+'), '_');
     return FileSaver.instance.saveFile(
-      name: safeName.isEmpty ? 'mawdda_media' : safeName,
+      name: safeName.isEmpty ? 'x_mood_media' : safeName,
       link: LinkDetails(link: url),
       fileExtension: extension,
       mimeType: MimeType.custom,

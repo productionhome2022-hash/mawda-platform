@@ -5,28 +5,28 @@
 **الفرع الذي أُنشئت عليه هذه النسخة:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 ## الملفات المركزية الجديدة
-- [سجل العقود والحوكمة الموحد](MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
-- [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md)
-- [الرؤية الشاملة الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md)
-- [سجل القرارات والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
+- [سجل العقود والحوكمة الموحد](x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
+- [دستور X-MOOD PLATFORM الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md)
+- [الرؤية الشاملة الموحدة](x_mood_UNIFIED_PLATFORM_VISION_2026.md)
+- [سجل القرارات والتتبع](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
 
 ## ترتيب المصادر المحفوظة
 
 | المجال | المرجع الأصلي | طريقة التعامل |
 |---|---|---|
-| الدستور | MAWADDA_PRODUCT_CONSTITUTION.md | مصدر محفوظ؛ النسخة الموحدة تجمعه ولا تحذفه |
-| الرؤية | MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md | مصدر محفوظ |
-| الميثاق الهندسي | MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md | مرجع تنفيذ تفصيلي |
-| القرارات | MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md | المرجع الرسمي لحالة القرار |
+| الدستور | x_mood_PRODUCT_CONSTITUTION.md | مصدر محفوظ؛ النسخة الموحدة تجمعه ولا تحذفه |
+| الرؤية | x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md | مصدر محفوظ |
+| الميثاق الهندسي | x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md | مرجع تنفيذ تفصيلي |
+| القرارات | x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md | المرجع الرسمي لحالة القرار |
 | الحوكمة | OWNER_CONTROL_MASTER_AGREEMENT.md | اتفاقية سيادة مرجعية؛ لا تستبدل توقيعاً قانونياً |
-| الإعلانات والإنتاج | MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md | مرجع المجال |
-| العقود | MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md | نماذج منفصلة، لا تدمج في عقد واحد |
+| الإعلانات والإنتاج | x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md | مرجع المجال |
+| العقود | x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md | نماذج منفصلة، لا تدمج في عقد واحد |
 | اتفاقية العمولة | ADVERTISING_MODERATOR_COMMISSION_AGREEMENT.md | نموذج مستقل |
-| المسميات | MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md | قاموس المصطلحات |
+| المسميات | x_mood_CANONICAL_ADMIN_TERMINOLOGY.md | قاموس المصطلحات |
 | البيومتري | LOCAL_BIOMETRIC_INTEGRATION.md | مواصفة محلية؛ امتيازات الخادم معطلة حتى الإثبات |
 | الاقتصاد | ECONOMIC_PHASE_CONTROLLED_INTEGRATION_AUDIT_2026-11-19.md | تقرير فجوات لا شهادة اكتمال |
-| الهوية | MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md | مرجع الهوية والخلفيات |
-| الإعلانات والمكافآت | MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md | سياسة المنتج ومراحل التنفيذ |
+| الهوية | x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md | مرجع الهوية والخلفيات |
+| الإعلانات والمكافآت | x_mood_ADVERTISING_AND_REWARDS_SPEC.md | سياسة المنتج ومراحل التنفيذ |
 | مساحة العمل | ADVERTISING_MEDIA_WORKSPACE_SPEC.md | تدفقات وصلاحيات ومسارات |
 | الاقتصاد الإعلامي | MEDIA_ECONOMY_OPERATING_MODEL.md | مرجع التشغيل الاقتصادي |
 | الأسعار والغرف | ROOMS_AND_ECONOMY_PRICING.md | لا تُستبدل الأسعار دون قرار المالك |
@@ -69,5 +69,5 @@
 
 ## Canonical administrative terminology appendix
 
-- MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md is the specialist terminology appendix for role names, capacity boundaries, separation of authority, and unresolved fixed-seat numbering policy governed by the unified constitution.
+- x_mood_CANONICAL_ADMIN_TERMINOLOGY.md is the specialist terminology appendix for role names, capacity boundaries, separation of authority, and unresolved fixed-seat numbering policy governed by the unified constitution.
 - The unified constitution remains the canonical policy authority; this appendix is an implementation and localization reference, not a competing source of policy.

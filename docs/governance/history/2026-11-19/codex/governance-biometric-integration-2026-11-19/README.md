@@ -36,12 +36,12 @@ npm test
 
 - [Structural governance and biometric verification requirements](docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md)
 
-- [Canonical administrative terminology and role glossary](docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md)
+- [Canonical administrative terminology and role glossary](docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md)
 
-- [Comprehensive X-MOOD PLATFORM 2026 vision](docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md)
-- [X-MOOD PLATFORM Product Constitution — highest-level approved rules](docs/MAWADDA_PRODUCT_CONSTITUTION.md)
-- [Approved decisions and implementation traceability register](docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md)
-- [Brand and product experience specification](docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md)
+- [Comprehensive X-MOOD PLATFORM 2026 vision](docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md)
+- [X-MOOD PLATFORM Product Constitution — highest-level approved rules](docs/x_mood_PRODUCT_CONSTITUTION.md)
+- [Approved decisions and implementation traceability register](docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md)
+- [Brand and product experience specification](docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md)
 - [Seven-phase execution plan](docs/SEVEN_PHASE_EXECUTION_PLAN.md)
 - [Development and 5,000-persona lab boundary](docs/DEVELOPMENT_AND_SIMULATION_BOUNDARY.md)
 - [Firebase project configuration record](docs/FIREBASE_PROJECT_CONFIGURATION.md)
@@ -116,7 +116,7 @@ The approved baseline is a minimum age of 16 for friendship and non-romantic soc
 
 ## Canonical product constitution and governance
 
-`docs/MAWADDA_PRODUCT_CONSTITUTION.md` is the highest-level approved product, design, safety, and engineering reference. All implementation plans, feature work, data models, UI flows, security rules, tests, and release decisions must align with it and its approved amendments. `docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md` contains the detailed brand and experience specification; `docs/RELEASE_READINESS_CHECKLIST.md` contains evidence-based release gates. A requirement documented in any of these files is not considered implemented until code, tests, and review demonstrate it.
+`docs/x_mood_PRODUCT_CONSTITUTION.md` is the highest-level approved product, design, safety, and engineering reference. All implementation plans, feature work, data models, UI flows, security rules, tests, and release decisions must align with it and its approved amendments. `docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md` contains the detailed brand and experience specification; `docs/RELEASE_READINESS_CHECKLIST.md` contains evidence-based release gates. A requirement documented in any of these files is not considered implemented until code, tests, and review demonstrate it.
 
 ## Approved biometric link entitlement
 

@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mawda_app/policies/android_download_policy.dart';
+import 'package:x_mood_app/policies/android_download_policy.dart';
 
 void main() {
   const allowed = 'X-MOOD PLATFORM.example,downloads.X-MOOD PLATFORM.example';

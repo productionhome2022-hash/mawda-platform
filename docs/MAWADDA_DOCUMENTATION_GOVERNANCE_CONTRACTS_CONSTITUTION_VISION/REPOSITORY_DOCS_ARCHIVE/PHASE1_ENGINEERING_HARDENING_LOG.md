@@ -103,7 +103,7 @@ No production Firebase resource, production data, billing setting, `main` branch
 - Removed the duplicate authenticated FCM bootstrap from `AuthGate`; the member home remains the single owner of the push-notification lifecycle. Opened push notifications now route to the notification center, while incoming-call notifications retain their dedicated routing.
 - Removed the second push initialization from member-profile refresh, avoiding concurrent/redundant token registration and listener replacement when profile completion refreshes the home screen.
 - Made the completed-member home panel scrollable so its existing functional shortcuts remain reachable on short mobile and desktop browser viewports. No colors, backgrounds, visual identity assets or theme styling were changed.
-- Added a production-configured Web release-candidate build and artifact to CI. The workflow passes the exact `MAWDDA_FIREBASE_ENV=production` define consumed by `lib/main.dart`; this is build-only and does not deploy or contact production services.
+- Added a production-configured Web release-candidate build and artifact to CI. The workflow passes the exact `x_mood_FIREBASE_ENV=production` define consumed by `lib/main.dart`; this is build-only and does not deploy or contact production services.
 
 **Commits on development branch:**
 - `4088e97d2cb62d3cf6c9115659294cbe437a7b1b` — web push icon path.
@@ -156,7 +156,7 @@ No production Firebase resource, production data, billing setting, `main` branch
 - Confirmed server callables exist for starting/responding to calls, active-call lookup, ICE configuration, signaling read/write and termination. The current backend performs participant, account-state, block, age and active-call-lock checks.
 - The current call session starts in `ringing` and uses a 45-second ring expiry. The inspected call lifecycle does not persist a server-confirmed connected timestamp, enforce the approved five-minute connected-duration ceiling, or implement the approved rolling 24-hour limits of five audio attempts and three video attempts.
 - The inspected call lifecycle does not consume the approved 24-hour / 7-day / 30-day call entitlements, implement paid continuation, or post the associated economic ledger entries. The paid-continuation rounding/billing unit remains an explicit owner-decision blocker and must not be guessed.
-- TURN is optional in code and depends on `MAWDDA_TURN_URLS` plus the `MAWDDA_TURN_SHARED_SECRET`; the existing call integration test explicitly asserts `turnConfigured === false`. This is not evidence of TURN readiness for real browser networks.
+- TURN is optional in code and depends on `x_mood_TURN_URLS` plus the `x_mood_TURN_SHARED_SECRET`; the existing call integration test explicitly asserts `turnConfigured === false`. This is not evidence of TURN readiness for real browser networks.
 - The Flutter call screen contains WebRTC media/signaling flows, but the owner-directed live browser/device acceptance tests remain deferred. Do not claim calls are operational or enable their UI as an accepted product until the server policy and non-live tests are complete and the later live acceptance gate passes.
 
 **Featured advertising — UI/backend integration gap confirmed:**

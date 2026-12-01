@@ -199,7 +199,7 @@
 
 ## متابعة تنفيذ — تدقيق تقني لدورة المكالمات وإصلاح fixture — 2026-11-18
 
-- أُعيد فحص `startCall` و`respondToCall` و`markCallConnected` و`sendCallSignal` و`getCallSignals` و`getActiveCall` وواجهة `MawddaCallScreen` ومصدر استحقاقات المتجر.
+- أُعيد فحص `startCall` و`respondToCall` و`markCallConnected` و`sendCallSignal` و`getCallSignals` و`getActiveCall` وواجهة `x_moodCallScreen` ومصدر استحقاقات المتجر.
 - تأكد أن `startCall` ما زال يختار أعضاء الغرفة تلقائياً باستخدام `members.limit(6)` ويشترط 2–5؛ وأن الخادم يسمح بالعروض من منشئ المكالمة فقط، بينما المستقبل يتصل بالمرسل فقط. هذا لا يحقق طلب الانضمام بموافقة المرسل ولا رؤية جميع المشاركين بعضهم لبعض.
 - تأكد أن مسار المكالمات لا يتحقق من `users/{uid}/entitlements/{itemId}` ولا يسجل موافقة مالية مستقلة، ولا يملك قياساً موثوقاً لكل مشارك أو تسوية جماعية إلى المحفظة.
 - تبين أن اختبار تكامل الغرف كان ينشئ غرفة عامة غير مستأجرة، خلاف شرط `startCall` الحالي. تم تصحيح fixture إلى غرفة خاصة مستأجرة مع سجل إيجار مطابق وتنظيف سجل quota.

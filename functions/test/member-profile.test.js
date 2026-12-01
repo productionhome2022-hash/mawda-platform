@@ -4,7 +4,7 @@ const { normalizeUsername, validateMemberProfile } = require("../lib/member-prof
 
 const valid = {
   fullName: "Member Name",
-  username: "Mawda_2026",
+  username: "x_mood_2026",
   age: 25,
   profession: "Engineer",
   country: "Jordan",
@@ -17,7 +17,7 @@ const valid = {
 };
 
 test("normalizes usernames consistently", () => {
-  assert.equal(normalizeUsername("Mawda_2026"), "mawda_2026");
+  assert.equal(normalizeUsername("x_mood_2026"), "x_mood_2026");
 });
 
 test("rejects usernames outside the safe registry format", () => {
@@ -48,7 +48,7 @@ test("allows social and dating goals from 16 while restricting marriage to adult
 
 test("validates profile fields and age policy", () => {
   const profile = validateMemberProfile(valid, 16);
-  assert.equal(profile.username, "mawda_2026");
+  assert.equal(profile.username, "x_mood_2026");
   assert.equal(profile.age, 25);
   assert.deepEqual(profile.interests, ["Reading", "Travel"]);
   assert.deepEqual(profile.goals, ["friendship"]);

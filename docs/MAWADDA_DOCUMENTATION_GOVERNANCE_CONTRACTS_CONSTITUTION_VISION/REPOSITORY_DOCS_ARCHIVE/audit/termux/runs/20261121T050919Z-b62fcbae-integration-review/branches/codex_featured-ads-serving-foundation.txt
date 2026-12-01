@@ -11,7 +11,7 @@ MERGE BASE: 7fd1c6cd9b3810047bb0d87f1b6dd5d0dc8b4dd1
 M	docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
 A	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 M	firestore.indexes.json
 M	functions/src/default-store-catalog.ts
 M	functions/src/index.ts
@@ -27,7 +27,7 @@ M	functions/test/store-catalog.test.js
 M	lib/screens/chat_room_screen.dart
 M	lib/screens/direct_chat_screen.dart
 M	lib/screens/featured_ads_screen.dart
-M	lib/screens/mawdda_call_screen.dart
+M	lib/screens/x_mood_call_screen.dart
 M	lib/screens/media_workspace_screen.dart
 M	lib/screens/owner_advertising_intake_screen.dart
 M	lib/screens/owner_advertising_rewards_screen.dart
@@ -44,7 +44,7 @@ M	test/featured_ads_screen_test.dart
  docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md           |  20 +-
  docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md          | 116 +++
  docs/IMPLEMENTATION_TRACEABILITY.md                |  56 +-
- .../MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md |   9 +-
+ .../x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md |   9 +-
  firestore.indexes.json                             |  32 +
  functions/src/default-store-catalog.ts             |   3 +-
  functions/src/index.ts                             | 819 ++++++++++++++++++++-
@@ -60,7 +60,7 @@ M	test/featured_ads_screen_test.dart
  lib/screens/chat_room_screen.dart                  |  96 ++-
  lib/screens/direct_chat_screen.dart                |  99 ++-
  lib/screens/featured_ads_screen.dart               | 573 +++++++++++---
- lib/screens/mawdda_call_screen.dart                | 171 ++++-
+ lib/screens/x_mood_call_screen.dart                | 171 ++++-
  lib/screens/media_workspace_screen.dart            |  20 +-
  lib/screens/owner_advertising_intake_screen.dart   |  12 +-
  lib/screens/owner_advertising_rewards_screen.dart  |  38 +-

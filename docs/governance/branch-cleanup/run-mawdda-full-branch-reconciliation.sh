@@ -13,7 +13,7 @@ REMOTE="https://github.com/${REPO}.git"
 
 mkdir -p "$BASE" "$REPORT_DIR"
 rm -rf "$WORK"
-echo "MAWDDA_RECONCILIATION_START=$STAMP"
+echo "x_mood_RECONCILIATION_START=$STAMP"
 
 if ! GIT_TERMINAL_PROMPT=0 git clone --quiet --no-single-branch "$REMOTE" "$WORK"; then
   echo "STOP=CLONE_FAILED"

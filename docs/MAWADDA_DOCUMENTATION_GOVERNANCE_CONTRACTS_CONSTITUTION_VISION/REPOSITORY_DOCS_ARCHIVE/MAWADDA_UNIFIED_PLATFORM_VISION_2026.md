@@ -2,9 +2,9 @@
 
 **الإصدار:** 2.0 — تنقيح وتجميع شامل بتاريخ 21 نوفمبر 2026  
 **الحالة:** الرؤية المرجعية الموحدة للمنتج بعد جمع المصادر والتعديلات المعروفة؛ بانتظار اعتماد المالك النهائي. توثيق الميزة لا يعني تنفيذها أو قبولها أو جاهزيتها للإطلاق.  
-**الدستور الحاكم:** [دستور X-MOOD PLATFORM الموحد الشامل](MAWADDA_UNIFIED_CONSTITUTION_2026.md).  
-**سجل التعديلات:** [سجل توحيد الدستور والرؤية والتعديلات](MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md).  
-**سجل القرارات:** [القرارات المعتمدة وتتبع التنفيذ](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md).
+**الدستور الحاكم:** [دستور X-MOOD PLATFORM الموحد الشامل](x_mood_UNIFIED_CONSTITUTION_2026.md).  
+**سجل التعديلات:** [سجل توحيد الدستور والرؤية والتعديلات](x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md).  
+**سجل القرارات:** [القرارات المعتمدة وتتبع التنفيذ](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md).
 
 ## 1. السيادة والملكية العليا لـSuper Owner
 
@@ -51,7 +51,7 @@ X-MOOD PLATFORM منصة اجتماعية مترابطة وليست مجموعة
 
 تدعم المنصة المكالمات الصوتية والمرئية وفق الاستحقاق والحصص وسياسات الاتصال. التسجيل الصوتي الحي حد أقصى 60 ثانية في جميع المحادثات والغرف؛ وهو منفصل عن ملف صوتي مسجل/مرفق وعن مدة المكالمة الحية. المكالمات المفتوحة المدفوعة لا تفعّل حتى اكتمال القياس والتوزيع وموافقة الأطراف والخصم الذري والاختبارات.
 
-## 7. الوسائط وMawdda Media Saver
+## 7. الوسائط وx_mood Media Saver
 
 منظومة وسائط موحدة للرفع والعرض والتحويل والحجر والفحص والحفظ المحلي والاحتفاظ. الحدود القصوى: الصور 3 MiB؛ GIF ‏3 MiB و20 ثانية و50 إطاراً؛ الصوت 5 MiB و60 ثانية؛ الفيديو الأصلي 25 MiB؛ مشتق الفيديو الآمن 15 MiB وحتى 90 ثانية؛ PDF للمالك المثبت 20 MiB.
 
@@ -122,11 +122,11 @@ Flutter/Dart، Firebase Authentication، Firestore، Storage، Cloud Functions،
 ## 19. مصادر الرؤية وتاريخها
 
 هذه الرؤية توحد وتحيل إلى:
-- `MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md` — الرؤية الأصلية التفصيلية.
-- `MAWADDA_UNIFIED_PLATFORM_VISION_2026.md` — النسخة الموحدة السابقة.
-- `MAWADDA_PRODUCT_CONSTITUTION.md` و`MAWADDA_UNIFIED_CONSTITUTION_2026.md`.
-- `MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`.
-- `MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md` ومواصفات المجالات.
+- `x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md` — الرؤية الأصلية التفصيلية.
+- `x_mood_UNIFIED_PLATFORM_VISION_2026.md` — النسخة الموحدة السابقة.
+- `x_mood_PRODUCT_CONSTITUTION.md` و`x_mood_UNIFIED_CONSTITUTION_2026.md`.
+- `x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md`.
+- `x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md` ومواصفات المجالات.
 - `IMPLEMENTATION_TRACEABILITY.md` وتقارير التدقيق والمصالحة وملفات الاختبار.
 
 تفاصيل كل مجال تبقى في مواصفته المتخصصة، ولا تنشئ سلطة منافسة لهذه الرؤية. سجل التعديلات يوضح ما جُمّع وما بقي بوابة أو قراراً معلقاً.

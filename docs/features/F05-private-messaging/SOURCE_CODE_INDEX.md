@@ -7,56 +7,56 @@
 - `android/app/src/main/AndroidManifest.xml`
 - `android/app/src/profile/AndroidManifest.xml`
 - `audit-reports/merged-pr-audit-20261126T173723Z/README.txt`
-- `docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/PRODUCT_IDENTITY_AND_CROSS_PLATFORM_INTERFACES/01_EXTERNAL_LANDING_AND_USER_ACCESS/README.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/PRODUCT_IDENTITY_AND_CROSS_PLATFORM_INTERFACES/README.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/README.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/changed-files.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/comparison.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/merge-tree.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/source-file-inventory.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/source-only-commits.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/changed-files.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/comparison.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/merge-tree.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/source-file-inventory.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/source-only-commits.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/README.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox-rebased.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/README.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox-rebased.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox-rebased.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox.txt`
-- `docs/_archive/recovery-conflict-snapshots-2026-11-24/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/changed-files.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/comparison.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/merge-tree.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/source-file-inventory.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/source-only-commits.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/changed-files.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/comparison.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/merge-tree.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/source-file-inventory.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/source-only-commits.txt`
+- `docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/PRODUCT_IDENTITY_AND_CROSS_PLATFORM_INTERFACES/01_EXTERNAL_LANDING_AND_USER_ACCESS/README.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/PRODUCT_IDENTITY_AND_CROSS_PLATFORM_INTERFACES/README.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/README.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/changed-files.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/comparison.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/merge-tree.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/source-file-inventory.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/source-only-commits.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/changed-files.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/comparison.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/merge-tree.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/source-file-inventory.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/source-only-commits.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/README.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-member-inbox-rebased.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-member-inbox.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/README.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-member-inbox-rebased.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-member-inbox.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-member-inbox-rebased.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-member-inbox.txt`
+- `docs/_archive/recovery-conflict-snapshots-2026-11-24/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/changed-files.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/comparison.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/merge-tree.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/source-file-inventory.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/source-only-commits.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/changed-files.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/comparison.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/merge-tree.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/source-file-inventory.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/source-only-commits.txt`
 - `docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/README.txt`
-- `docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox-rebased.txt`
-- `docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox.txt`
+- `docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-member-inbox-rebased.txt`
+- `docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-member-inbox.txt`
 - `docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/README.md`
 - `docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_015_TIMEDAD_AND_ECONOMY_AMENDMENTS_175_180_2026-11-25.md`
 - `docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_026_ROOM_CALL_ADMISSION_CATALOG_241_252_2026-11-25.md`
 - `docs/governance/history/2026-11-14/codex/X-MOOD PLATFORM-audit-archive/infra/audit-archive/README.md`
 - `docs/governance/history/2026-11-18/codex/structural-governance-biometric-roles-2026-11-19/README.md`
-- `docs/governance/history/2026-11-18/codex/structural-governance-biometric-roles-2026-11-19/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md`
+- `docs/governance/history/2026-11-18/codex/structural-governance-biometric-roles-2026-11-19/docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md`
 - `docs/governance/history/2026-11-19/codex/governance-biometric-integration-2026-11-19/README.md`
-- `docs/governance/history/2026-11-19/codex/governance-biometric-integration-2026-11-19/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md`
-- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox-rebased.txt`
-- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox.txt`
-- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox-rebased.txt`
-- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox.txt`
+- `docs/governance/history/2026-11-19/codex/governance-biometric-integration-2026-11-19/docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md`
+- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-member-inbox-rebased.txt`
+- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-member-inbox.txt`
+- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-member-inbox-rebased.txt`
+- `docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-member-inbox.txt`
 - `functions/README.md`
 - `functions/src/direct-message-receipts.ts`
 - `functions/src/direct-message.ts`

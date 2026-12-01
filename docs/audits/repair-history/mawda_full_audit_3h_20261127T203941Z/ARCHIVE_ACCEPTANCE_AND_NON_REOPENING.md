@@ -1,6 +1,6 @@
 # Historical Audit Bundle — Acceptance and Non-Reopening Record
 
-- Bundle: `mawda_full_audit_3h_20261127T203941Z`
+- Bundle: `x_mood_full_audit_3h_20261127T203941Z`
 - Generated: `2026-11-27T20:39:41Z`
 - Scope: historical evidence for the three-hour engineering window only
 - Branch: `codex/X-MOOD PLATFORM-full-platform-implementation`

@@ -88,8 +88,8 @@ d6b622280d15e8d190b4e05c56b2e92b740ff22b Add X-MOOD PLATFORM test-account system
 === FILE STATUS ===
 A	.github/workflows/X-MOOD PLATFORM-test-center.yml
 M	.gitignore
-A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+A	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+A	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 M	functions/package.json
 A	functions/scripts/seed-test-accounts.cjs
 A	functions/test/feature-coverage-matrix.test.js
@@ -101,8 +101,8 @@ A	functions/test/test-account-personas.test.js
 === NUMSTAT ===
 69	0	.github/workflows/X-MOOD PLATFORM-test-center.yml
 5	0	.gitignore
-59	0	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-84	0	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+59	0	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+84	0	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 5	2	functions/package.json
 194	0	functions/scripts/seed-test-accounts.cjs
 103	0	functions/test/feature-coverage-matrix.test.js

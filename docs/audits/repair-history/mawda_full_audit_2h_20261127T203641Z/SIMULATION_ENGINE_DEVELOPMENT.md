@@ -12,20 +12,20 @@ index d0c6c4d..17d0687 100644
            ' | tee -a ci_artifacts/persona_emulator.log
  
            if [ -f ../platform/firebase.json ]; then
--            (cd ../platform && timeout 600s firebase emulators:exec --only auth,firestore,storage "cd '${{ github.workspace }}/lab' && MAWDA_PLATFORM_ROOT='${{ github.workspace }}/platform' NODE_PATH='${{ github.workspace }}/platform/functions/node_modules' FIRESTORE_EMULATOR_HOST='127.0.0.1:8080' FIREBASE_AUTH_EMULATOR_HOST='127.0.0.1:9099' FIREBASE_STORAGE_EMULATOR_HOST='127.0.0.1:9199' node --test test/persona-load.integration.test.js") | tee -a ci_artifacts/persona_emulator.log
-+            (cd ../platform && timeout 1500s firebase emulators:exec --only auth,firestore,storage "cd '${{ github.workspace }}/lab' && MAWDA_PLATFORM_ROOT='${{ github.workspace }}/platform' NODE_PATH='${{ github.workspace }}/platform/functions/node_modules' FIRESTORE_EMULATOR_HOST='127.0.0.1:8080' FIREBASE_AUTH_EMULATOR_HOST='127.0.0.1:9099' FIREBASE_STORAGE_EMULATOR_HOST='127.0.0.1:9199' node --test test/persona-load.integration.test.js") | tee -a ci_artifacts/persona_emulator.log
+-            (cd ../platform && timeout 600s firebase emulators:exec --only auth,firestore,storage "cd '${{ github.workspace }}/lab' && x_mood_PLATFORM_ROOT='${{ github.workspace }}/platform' NODE_PATH='${{ github.workspace }}/platform/functions/node_modules' FIRESTORE_EMULATOR_HOST='127.0.0.1:8080' FIREBASE_AUTH_EMULATOR_HOST='127.0.0.1:9099' FIREBASE_STORAGE_EMULATOR_HOST='127.0.0.1:9199' node --test test/persona-load.integration.test.js") | tee -a ci_artifacts/persona_emulator.log
++            (cd ../platform && timeout 1500s firebase emulators:exec --only auth,firestore,storage "cd '${{ github.workspace }}/lab' && x_mood_PLATFORM_ROOT='${{ github.workspace }}/platform' NODE_PATH='${{ github.workspace }}/platform/functions/node_modules' FIRESTORE_EMULATOR_HOST='127.0.0.1:8080' FIREBASE_AUTH_EMULATOR_HOST='127.0.0.1:9099' FIREBASE_STORAGE_EMULATOR_HOST='127.0.0.1:9199' node --test test/persona-load.integration.test.js") | tee -a ci_artifacts/persona_emulator.log
            else
              node --test test/persona-load.integration.test.js | tee -a ci_artifacts/persona_emulator.log
            fi
-diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMMIT_AND_EVIDENCE_INDEX.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMMIT_AND_EVIDENCE_INDEX.md
+diff --git a/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/COMMIT_AND_EVIDENCE_INDEX.md b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/COMMIT_AND_EVIDENCE_INDEX.md
 new file mode 100644
 index 0000000..cb96eaa
 --- /dev/null
-+++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMMIT_AND_EVIDENCE_INDEX.md
++++ b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/COMMIT_AND_EVIDENCE_INDEX.md
 @@ -0,0 +1,116 @@
 +# Commit and Evidence Index
 +
-+- **Bundle ID:** `mawda_audit_20261127T202803Z`
++- **Bundle ID:** `x_mood_audit_20261127T202803Z`
 +- **Simulation Lab (`X-MOOD PLATFORM-5000-simulation-lab`):** Start `d256671abe6275ca0c4dda3bf8e791597c261328` -> Pre-Audit HEAD `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`
 +- **Main Platform (`x-mood-platform`):** Start `fefd4cd6264f447ab1affa45a46b617f2ef9077b` -> Pre-Audit HEAD `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`
 +- **Successful Run:** Run `#46055971553` (`CONCLUSION=success`)
@@ -89,65 +89,65 @@ index 0000000..cb96eaa
 +/data/data/com.termux/files/home/exec_step7.sh
 +/data/data/com.termux/files/home/exec_step8.sh
 +/data/data/com.termux/files/home/exec_step9.sh
-+/data/data/com.termux/files/home/mawda_ci_20261127T163816Z/o/report.md
-+/data/data/com.termux/files/home/mawda_d_20261127T162859Z/o/report.md
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46048630996_full.log
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46050254882_full.log
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46053231523_full.log
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/o/evidence/run_46055971553_full.log
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
++/data/data/com.termux/files/home/x_mood_ci_20261127T163816Z/o/report.md
++/data/data/com.termux/files/home/x_mood_d_20261127T162859Z/o/report.md
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/run_46048630996_full.log
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/run_46050254882_full.log
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/run_46053231523_full.log
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/o/evidence/run_46055971553_full.log
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 +
 +=== Lab Workflows ===
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/android-signed-release.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/biometric-platform-smoke.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/bootstrap-native-platforms.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/deploy-nonproduction-media-scanner.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economic-phase-verification.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/economy-regression.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/flutter-ci.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-test-center.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/nonproduction-media-verification.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/refresh-flutter-lock.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/resolve-flutter-lock.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/run-persona-simulation.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/validate-lab.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/l/.github/workflows/validate.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/android-signed-release.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/biometric-platform-smoke.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/bootstrap-native-platforms.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/deploy-nonproduction-media-scanner.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/economic-phase-verification.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/economy-regression.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/flutter-ci.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/X-MOOD PLATFORM-test-center.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/nonproduction-media-verification.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/refresh-flutter-lock.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/resolve-flutter-lock.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/run-persona-simulation.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/validate-lab.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/l/.github/workflows/validate.yml
 +
 +=== Platform Workflows ===
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/android-signed-release.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/biometric-platform-smoke.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/bootstrap-native-platforms.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/deploy-nonproduction-media-scanner.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/economic-phase-verification.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/economy-regression.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/firebase-hosting-merge.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/flutter-ci.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/live-nonproduction-validation.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-test-center.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/nonproduction-media-verification.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/refresh-flutter-lock.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/resolve-flutter-lock.yml
-+/data/data/com.termux/files/home/mawda_exec_20261127T164957Z/p/.github/workflows/validate.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/android-signed-release.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/biometric-platform-smoke.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/bootstrap-native-platforms.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/deploy-nonproduction-media-scanner.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/economic-phase-verification.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/economy-regression.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/firebase-hosting-merge.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/flutter-ci.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/live-nonproduction-validation.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-domain-regression.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/X-MOOD PLATFORM-test-center.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/nonproduction-media-verification.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/refresh-flutter-lock.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/resolve-flutter-lock.yml
++/data/data/com.termux/files/home/x_mood_exec_20261127T164957Z/p/.github/workflows/validate.yml
 +```
 +
 +## GitHub Actions Runs Snapshot
 +```text
 +[{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886137,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T19:55:12Z","workflowName":"Economic phase verification"},{"conclusion":"success","createdAt":"2026-11-27T19:53:58Z","databaseId":46059886289,"headSha":"99d8b9a55f9baed93bdd87f8a908525fc1f4d844","status":"completed","updatedAt":"2026-11-27T20:01:37Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:14Z","databaseId":46055971553,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:47:35Z","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968725,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:35:12Z","workflowName":"Validate X-MOOD PLATFORM"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968826,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:25:50Z","workflowName":"X-MOOD PLATFORM Test Center"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968624,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:20:30Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T19:20:13Z","databaseId":46055968513,"headSha":"896dd5ba40796b3ded04eac9c5d83de5938d6707","status":"completed","updatedAt":"2026-11-27T19:21:09Z","workflowName":"Economic phase verification"},{"conclusion":"failure","createdAt":"2026-11-27T18:57:32Z","databaseId":46053231523,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T19:14:50Z","workflowName":"X-MOOD PLATFORM 5000 Emulator & Flutter Integration"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230508,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:57:50Z","workflowName":"Validate simulation lab harness"},{"conclusion":"success","createdAt":"2026-11-27T18:57:31Z","databaseId":46053230153,"headSha":"d256671abe6275ca0c4dda3bf8e791597c261328","status":"completed","updatedAt":"2026-11-27T18:58:47Z","workflowName":"Economic phase verification"}]
 +```
-diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
+diff --git a/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
 new file mode 100644
 index 0000000..7fdd219
 --- /dev/null
-+++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
++++ b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
 @@ -0,0 +1,44 @@
 +# X-MOOD PLATFORM 2026 — Complete Repair and Simulation Engine History
 +
-+- **Bundle ID:** `mawda_audit_20261127T202803Z`
++- **Bundle ID:** `x_mood_audit_20261127T202803Z`
 +- **Generated At (UTC):** `2026-11-27T20:28:03Z`
 +- **Target Branch:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 +- **Simulation Lab Repo:** `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` (Start: `d256671abe6275ca0c4dda3bf8e791597c261328` | Pre-Audit HEAD: `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`)
@@ -189,63 +189,63 @@ index 0000000..7fdd219
 +- `TEST_AND_SIMULATION_RESULTS.md`
 +- `REMAINING_GAPS.md`
 +- `COMMIT_AND_EVIDENCE_INDEX.md`
-diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/LAB_GAP_CLOSURE_REPORT.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/LAB_GAP_CLOSURE_REPORT.md
+diff --git a/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/LAB_GAP_CLOSURE_REPORT.md b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/LAB_GAP_CLOSURE_REPORT.md
 new file mode 100644
 index 0000000..21831ca
 --- /dev/null
-+++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/LAB_GAP_CLOSURE_REPORT.md
++++ b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/LAB_GAP_CLOSURE_REPORT.md
 @@ -0,0 +1,4 @@
 +# Simulation Lab Gap Closure Report
 +
 +- **5,000-Persona Full Lifecycle Completion:** Closed by passing `expectedVersion: 0`, increasing batch sizes, raising timeout to `1500s`, and reaching `5000` across lifecycle stages in run `#46055971553`.
 +- **Run Report Archival & Publishing:** Closed by generating detailed reports from run logs, saving locally, and pushing to target branches on GitHub.
-diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/PLATFORM_INTEGRATION_REPORT.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/PLATFORM_INTEGRATION_REPORT.md
+diff --git a/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/PLATFORM_INTEGRATION_REPORT.md b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/PLATFORM_INTEGRATION_REPORT.md
 new file mode 100644
 index 0000000..701e450
 --- /dev/null
-+++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/PLATFORM_INTEGRATION_REPORT.md
++++ b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/PLATFORM_INTEGRATION_REPORT.md
 @@ -0,0 +1,5 @@
 +# X-MOOD PLATFORM Integration Report
 +
 +- **Main Platform Repository:** `productionhome2022-hash/x-mood-platform` on branch `codex/X-MOOD PLATFORM-full-platform-implementation` (Ref: `0f7b402fb0c5d5ec37e991577d1cac388fb59f38`).
 +- **Simulation Lab Repository:** `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` on branch `codex/X-MOOD PLATFORM-full-platform-implementation` (Ref: `99d8b9a55f9baed93bdd87f8a908525fc1f4d844`).
 +- **Integration Mechanism:** Dispatches `platform_sha` to `X-MOOD PLATFORM-5000-emulator-integration.yml` and runs Cloud Functions and integration tests against Firebase emulators.
-diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/POLICY_COMPLIANCE_REPORT.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/POLICY_COMPLIANCE_REPORT.md
+diff --git a/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/POLICY_COMPLIANCE_REPORT.md b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/POLICY_COMPLIANCE_REPORT.md
 new file mode 100644
 index 0000000..2a6fee8
 --- /dev/null
-+++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/POLICY_COMPLIANCE_REPORT.md
++++ b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/POLICY_COMPLIANCE_REPORT.md
 @@ -0,0 +1,5 @@
 +# Policy & Constitution Compliance Report
 +
 +- **Naming & Language:** Uses English identifiers, file names, and technical keys; uses the official platform name **X-MOOD PLATFORM**.
 +- **Emulator Isolation:** Runs 5,000-persona simulation workloads against Firebase emulators with synthetic test fixtures isolated from production Firebase.
 +- **Execution Guardrails:** No merge to `main`, no production deployment, no billing/Blaze changes, no deletion of prior reports, and no secrets committed.
-diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REMAINING_GAPS.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REMAINING_GAPS.md
+diff --git a/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/REMAINING_GAPS.md b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/REMAINING_GAPS.md
 new file mode 100644
 index 0000000..620d699
 --- /dev/null
-+++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REMAINING_GAPS.md
++++ b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/REMAINING_GAPS.md
 @@ -0,0 +1,4 @@
 +# Remaining Gaps & Out-of-Scope Items
 +
 +1. **Live Production Environment Execution:** Verified runs executed against Firebase emulators, not live production Firebase infrastructure.
 +2. **Live Media / Calling / Physical Hardware Flows:** Automated emulator tests cover service and logic boundaries; real-world calling, media, and hardware edge cases require dedicated additional environments.
-diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REPAIR_REGISTRY.csv b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REPAIR_REGISTRY.csv
+diff --git a/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/REPAIR_REGISTRY.csv b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/REPAIR_REGISTRY.csv
 new file mode 100644
 index 0000000..0b9b88d
 --- /dev/null
-+++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REPAIR_REGISTRY.csv
++++ b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/REPAIR_REGISTRY.csv
 @@ -0,0 +1,4 @@
 +repair_id,category_type,title,module_area,root_cause,files_affected,fix_description,commit_sha,verification_test,actual_result,status
 +"FIX-001","simulation_engine_improvement","Generate and publish simulation run reports across repositories","Reporting & Evidence Pipeline","Need to archive verified 5000-persona run outputs and expose them on target branches","reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md","Generate detailed markdown report from run logs, save locally, and push to target branch","99d8b9a55f9baed93bdd87f8a908525fc1f4d844","Run #46055971553 evidence & git push verification","Report saved locally and pushed to remote branch","verified"
 +"FIX-002","workflow_and_engine_fix","Resolve exit code 124 / SIGTERM timeouts and increase 5000-persona batch throughput","Simulation Engine & GitHub Actions Workflow","Emulator execution timeout limits and small inBatches sizes relative to 5000-persona lifecycle steps","test/persona-load.integration.test.js; .github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml","Increase batch sizes in inBatches and raise emulator execution timeout to 1500s","896dd5ba40796b3ded04eac9c5d83de5938d6707","GitHub Actions Run #46055971553","Run #46055971553 completed with CONCLUSION=success and 8/8 load/integration tests passing","verified"
 +"FIX-003","platform_alignment","Platform commit: docs(report): add detailed report for run 46055971553","X-MOOD PLATFORM Core","Platform alignment and documentation for persona lifecycle and backend services","x-mood-platform","docs(report): add detailed report for run 46055971553","0f7b402fb0c5d5ec37e991577d1cac388fb59f38","Cloud Functions & Platform Integration Suite","Recorded on codex/X-MOOD PLATFORM-full-platform-implementation","verified"
-diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/ROOT_CAUSE_ANALYSIS.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/ROOT_CAUSE_ANALYSIS.md
+diff --git a/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/ROOT_CAUSE_ANALYSIS.md b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/ROOT_CAUSE_ANALYSIS.md
 new file mode 100644
 index 0000000..badf091
 --- /dev/null
-+++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/ROOT_CAUSE_ANALYSIS.md
++++ b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/ROOT_CAUSE_ANALYSIS.md
 @@ -0,0 +1,11 @@
 +# Root Cause Analysis
 +
@@ -258,11 +258,11 @@ index 0000000..badf091
 +- **Symptom:** Emulator step terminated before completing all 5,000-persona stages in prior runs (`46048630996`, `46050254882`, `46053231523`).
 +- **Root Cause:** Repeated batch loops (`inBatches`) across 5,000 personas exceeded previous timeout windows.
 +- **Resolution:** Increased batch sizes in `test/persona-load.integration.test.js` and increased emulator execution timeout to `1500s` in `.github/workflows/X-MOOD PLATFORM-5000-emulator-integration.yml`, succeeding in run `#46055971553`.
-diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/SIMULATION_ENGINE_DEVELOPMENT.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/SIMULATION_ENGINE_DEVELOPMENT.md
+diff --git a/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/SIMULATION_ENGINE_DEVELOPMENT.md b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/SIMULATION_ENGINE_DEVELOPMENT.md
 new file mode 100644
 index 0000000..99ce210
 --- /dev/null
-+++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/SIMULATION_ENGINE_DEVELOPMENT.md
++++ b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/SIMULATION_ENGINE_DEVELOPMENT.md
 @@ -0,0 +1,20 @@
 +# Simulation Engine Development History
 +
@@ -284,11 +284,11 @@ index 0000000..99ce210
 +.../X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md  | 147 +++++++++++++++++++++
 + 1 file changed, 147 insertions(+)
 +```
-diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/TEST_AND_SIMULATION_RESULTS.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/TEST_AND_SIMULATION_RESULTS.md
+diff --git a/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/TEST_AND_SIMULATION_RESULTS.md b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/TEST_AND_SIMULATION_RESULTS.md
 new file mode 100644
 index 0000000..d82ea9f
 --- /dev/null
-+++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/TEST_AND_SIMULATION_RESULTS.md
++++ b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/TEST_AND_SIMULATION_RESULTS.md
 @@ -0,0 +1,7 @@
 +# Test & Simulation Results
 +
@@ -297,11 +297,11 @@ index 0000000..d82ea9f
 +- **Transient Retry Tests:** `pass 4`, `fail 0`.
 +- **5,000-Persona Load & Integration Tests:** `ok 1` through `ok 8` (`pass 8`, `fail 0`).
 +- **Flutter/Dart Tests:** `FLUTTER_STATUS=passed`.
-diff --git a/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/WORKFLOW_REPAIR_HISTORY.md b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/WORKFLOW_REPAIR_HISTORY.md
+diff --git a/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/WORKFLOW_REPAIR_HISTORY.md b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/WORKFLOW_REPAIR_HISTORY.md
 new file mode 100644
 index 0000000..d5028e9
 --- /dev/null
-+++ b/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/WORKFLOW_REPAIR_HISTORY.md
++++ b/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/WORKFLOW_REPAIR_HISTORY.md
 @@ -0,0 +1,5 @@
 +# GitHub Actions Workflow Repair History
 +

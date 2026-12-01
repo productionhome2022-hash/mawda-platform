@@ -97,8 +97,8 @@ d30ab3e020fe11cc3e6de15cae999f6c2ad1b1f7 docs: reconcile unified reference with 
 7997c974c70b4fc255cb67de3ab50fd2eb0176de feat/test: port server call entitlement policy functions/src/call-entitlements.ts
 36f3bb8aecbf8794c936036c33477f93bae09a62 docs: remove duplicate crosswalk in favor of canonical master register
 fba9c3bacc67cb06d0c10be1a37699623f7d523a docs: add decision contract and governance crosswalk
-9bef43c20c433aad651dc03e3b009a37a63f7a06 docs: port isolated test center runbook docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
-d6a5ee44991b7f880f2f7d612ee61f6f81e6a787 docs: port isolated test center runbook docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
+9bef43c20c433aad651dc03e3b009a37a63f7a06 docs: port isolated test center runbook docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
+d6a5ee44991b7f880f2f7d612ee61f6f81e6a787 docs: port isolated test center runbook docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
 2b2fceff8fcfa3fe70d5ba671904f0096cb1156e docs: update integration snapshot with selective code ports and blockers
 1337116a1b9be0013924f16be4e1804e03cbefab test: port owner-reviewed biometric workflow emulator coverage
 fdf06a308714844ac04dc56163990028686c6f59 docs: reconcile 19 November governance and economic decision conflicts
@@ -203,8 +203,8 @@ a70f75345bb2a5db617725e2bb8896d5a722ae2c docs: add unified governance and branch
 + fdf06a308714844ac04dc56163990028686c6f59 docs: reconcile 19 November governance and economic decision conflicts
 + 1337116a1b9be0013924f16be4e1804e03cbefab test: port owner-reviewed biometric workflow emulator coverage
 + 2b2fceff8fcfa3fe70d5ba671904f0096cb1156e docs: update integration snapshot with selective code ports and blockers
-+ d6a5ee44991b7f880f2f7d612ee61f6f81e6a787 docs: port isolated test center runbook docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-+ 9bef43c20c433aad651dc03e3b009a37a63f7a06 docs: port isolated test center runbook docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
++ d6a5ee44991b7f880f2f7d612ee61f6f81e6a787 docs: port isolated test center runbook docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
++ 9bef43c20c433aad651dc03e3b009a37a63f7a06 docs: port isolated test center runbook docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 + fba9c3bacc67cb06d0c10be1a37699623f7d523a docs: add decision contract and governance crosswalk
 + 36f3bb8aecbf8794c936036c33477f93bae09a62 docs: remove duplicate crosswalk in favor of canonical master register
 + 7997c974c70b4fc255cb67de3ab50fd2eb0176de feat/test: port server call entitlement policy functions/src/call-entitlements.ts
@@ -300,20 +300,20 @@ M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 A	docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
-M	docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
-A	docs/MAWADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
-M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-A	docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
-M	docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
-A	docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md
-M	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-M	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-M	docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
+M	docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
+A	docs/x_mood_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
+M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
+A	docs/x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
+M	docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md
+A	docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md
+M	docs/x_mood_UNIFIED_CONSTITUTION_2026.md
+M	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
+M	docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md
 A	docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md
-A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+A	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+A	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 M	firestore.rules
 M	functions/package.json
 M	functions/src/advertising-governance.ts
@@ -366,20 +366,20 @@ M	storage.rules
 5	0	.github/workflows/validate.yml
 58	0	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 54	0	docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md
-35	0	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-1	1	docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
-17	2	docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
-187	0	docs/MAWADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
-27	2	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-10	0	docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
-11	6	docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
-179	0	docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md
-24	19	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-17	1	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-4	2	docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
+35	0	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+1	1	docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
+17	2	docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
+187	0	docs/x_mood_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
+27	2	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
+10	0	docs/x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
+11	6	docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md
+179	0	docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md
+24	19	docs/x_mood_UNIFIED_CONSTITUTION_2026.md
+17	1	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
+4	2	docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md
 149	0	docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md
-59	0	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-84	0	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+59	0	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+84	0	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 6	0	firestore.rules
 5	3	functions/package.json
 61	16	functions/src/advertising-governance.ts
@@ -428,17 +428,17 @@ M	storage.rules
 24	4	storage.rules
 
 === DIFF CHECK ===
-docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md:9: trailing whitespace.
+docs/x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md:9: trailing whitespace.
 +**فرع التجميع:** `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`  
-docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:3: trailing whitespace.
+docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md:3: trailing whitespace.
 +**تاريخ اللقطة:** 19 نوفمبر 2026  
-docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:4: trailing whitespace.
+docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md:4: trailing whitespace.
 +**الفترة المطلوب حصرها:** 16–19 نوفمبر 2026  
-docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:5: trailing whitespace.
+docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md:5: trailing whitespace.
 +**فرع التجميع:** `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`  
-docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:6: trailing whitespace.
+docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md:6: trailing whitespace.
 +**الفرع الأم الذي بُنيت عليه اللقطة:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
-docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:7: trailing whitespace.
+docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md:7: trailing whitespace.
 +**SHA الأساس عند إنشاء فرع التجميع:** `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`  
 docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md:3: trailing whitespace.
 +**Decision date:** 2026-11-19  

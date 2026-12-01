@@ -7,7 +7,7 @@
 - DURATION_SEC: 13
 - REPOSITORY: productionhome2022-hash/x-mood-platform
 - BRANCH: codex/X-MOOD PLATFORM-full-platform-implementation
-- CORRESPONDING_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/persona-5000-lifecycle/verify_5000_20261128T063646Z/MAWDDA_5000_LAB_LIFECYCLE_REPORT_verify_5000_20261128T063646Z.md
+- CORRESPONDING_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/persona-5000-lifecycle/verify_5000_20261128T063646Z/x_mood_5000_LAB_LIFECYCLE_REPORT_verify_5000_20261128T063646Z.md
 
 ## Mandatory Guardrails
 - Strictly no Firebase production execution, no app/hosting deployments, no merges to main, no Blaze/billing activation, and no live production data mutation or physical side effects.
@@ -30,11 +30,11 @@ completed	success	docs(load-5000): record emulator jar diagnostic load_5000_emu_
 completed	cancelled	docs(load-5000): record direct emulator check load_5000_direct_202611…	X-MOOD PLATFORM Test Center	codex/X-MOOD PLATFORM-full-platform-implementation	push	46074099702	8m5s	2026-11-27T22:02:16Z
 completed	success	docs(load-5000): record direct emulator check load_5000_direct_202611…	Economic phase verification	codex/X-MOOD PLATFORM-full-platform-implementation	push	46074099683	59s	2026-11-27T22:02:16Z
 completed	cancelled	docs(load-5000): record emulator --cwd check load_5000_cwd_20261127T2…	X-MOOD PLATFORM Test Center	codex/X-MOOD PLATFORM-full-platform-implementation	push	46073613700	4m54s	2026-11-27T21:57:41Z
-error downloading X-MOOD PLATFORM-5000-simulation-46115183044: error extracting zip archive: error extracting "report.json": open /data/data/com.termux/files/home/mawda_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/X-MOOD PLATFORM-5000-simulation-46115183044/report.json: file exists
+error downloading X-MOOD PLATFORM-5000-simulation-46115183044: error extracting zip archive: error extracting "report.json": open /data/data/com.termux/files/home/x_mood_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/X-MOOD PLATFORM-5000-simulation-46115183044/report.json: file exists
 Downloaded/collected files:
-/data/data/com.termux/files/home/mawda_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/dl.log
-/data/data/com.termux/files/home/mawda_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/X-MOOD PLATFORM-5000-simulation-46115183044/report.json
-/data/data/com.termux/files/home/mawda_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/metrics_tail.txt
+/data/data/com.termux/files/home/x_mood_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/dl.log
+/data/data/com.termux/files/home/x_mood_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/X-MOOD PLATFORM-5000-simulation-46115183044/report.json
+/data/data/com.termux/files/home/x_mood_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/metrics_tail.txt
 Build pinned X-MOOD PLATFORM source and simulate 5,000 personas	Run the isolated 5,000-persona emulator lifecycle	2026-11-28T06:29:13.5476404Z # Subtest: emit machine-readable load-test report
 Build pinned X-MOOD PLATFORM source and simulate 5,000 personas	Run the isolated 5,000-persona emulator lifecycle	2026-11-28T06:29:13.5477310Z ok 8 - emit machine-readable load-test report
 Build pinned X-MOOD PLATFORM source and simulate 5,000 personas	Run the isolated 5,000-persona emulator lifecycle	2026-11-28T06:29:13.5477865Z   ---
@@ -116,8 +116,8 @@ Build pinned X-MOOD PLATFORM source and simulate 5,000 personas	Post Check out s
 Build pinned X-MOOD PLATFORM source and simulate 5,000 personas	Post Check out simulation lab	2026-11-28T06:29:16.8446851Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
 Build pinned X-MOOD PLATFORM source and simulate 5,000 personas	Complete job	﻿2026-11-28T06:29:16.8994197Z Cleaning up orphan processes
 === 3. ARTIFACT & REPO METRICS SCAN ===
---- File: /data/data/com.termux/files/home/mawda_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/dl.log ---
---- File: /data/data/com.termux/files/home/mawda_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/X-MOOD PLATFORM-5000-simulation-46115183044/report.json ---
+--- File: /data/data/com.termux/files/home/x_mood_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/dl.log ---
+--- File: /data/data/com.termux/files/home/x_mood_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/X-MOOD PLATFORM-5000-simulation-46115183044/report.json ---
   "scenario": "5000-persona-full-product-lifecycle",
   "durationMs": 1236112,
   "provisionedPersonas": 5000,
@@ -148,7 +148,7 @@ Build pinned X-MOOD PLATFORM source and simulate 5,000 personas	Complete job	﻿
       "walletTransferCompleted": true,
       "walletLedgerReconciled": true,
       "personaId": "load-0009",
---- File: /data/data/com.termux/files/home/mawda_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/metrics_tail.txt ---
+--- File: /data/data/com.termux/files/home/x_mood_verify_5000/verify_5000_20261128T063646Z/artifacts_46115183044/metrics_tail.txt ---
 Build pinned X-MOOD PLATFORM source and simulate 5,000 personas	Upload synthetic simulation report	2026-11-28T06:29:14.4545756Z ##[endgroup]
 Build pinned X-MOOD PLATFORM source and simulate 5,000 personas	Upload synthetic simulation report	2026-11-28T06:29:14.5809611Z With the provided path, there will be 1 file uploaded
 Build pinned X-MOOD PLATFORM source and simulate 5,000 personas	Upload synthetic simulation report	2026-11-28T06:29:14.5826170Z Artifact name is valid!

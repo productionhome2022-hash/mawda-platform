@@ -23,26 +23,26 @@
 ### Matching Docs / Report Paths
 
 ```text
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/ECONOMIC_PHASE_EXECUTION_CHECKLIST_AND_STAGE_CLOSURE_2026-11-19.md
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/ECONOMIC_PHASE_EXECUTION_CHECKLIST_AND_STAGE_CLOSURE_2026-11-19.md
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE1_PHASE2_CLOSURE_MATRIX.md
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE2_VALIDATION_AND_CLOSURE_PROGRESS.md
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-policy-drift-closure-2026-11-20.txt
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-wallet-entitlement-closure.txt
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-policy-drift-closure-2026-11-20.txt
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-wallet-entitlement-closure.txt
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/PHASE1_PHASE2_CLOSURE_MATRIX.md
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/PHASE2_VALIDATION_AND_CLOSURE_PROGRESS.md
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-store-wallet-entitlement-closure.log
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/audits/platform-closure-review-2026-11-27.md
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/LAB_GAP_CLOSURE_REPORT.md
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/LAB_GAP_CLOSURE_REPORT.md
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/LAB_GAP_CLOSURE_REPORT.md
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-policy-drift-closure-2026-11-20.txt
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-store-wallet-entitlement-closure.txt
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-policy-drift-closure-2026-11-20.txt
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-store-wallet-entitlement-closure.txt
-/data/data/com.termux/files/home/mawdda_phase00_audit/x-mood-platform/docs/reports/appcheck-closure-report-2026-11-28.md
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/ECONOMIC_PHASE_EXECUTION_CHECKLIST_AND_STAGE_CLOSURE_2026-11-19.md
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/ECONOMIC_PHASE_EXECUTION_CHECKLIST_AND_STAGE_CLOSURE_2026-11-19.md
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE1_PHASE2_CLOSURE_MATRIX.md
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE2_VALIDATION_AND_CLOSURE_PROGRESS.md
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-policy-drift-closure-2026-11-20.txt
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-store-wallet-entitlement-closure.txt
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-policy-drift-closure-2026-11-20.txt
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-store-wallet-entitlement-closure.txt
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/PHASE1_PHASE2_CLOSURE_MATRIX.md
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/PHASE2_VALIDATION_AND_CLOSURE_PROGRESS.md
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-store-wallet-entitlement-closure.log
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/audits/platform-closure-review-2026-11-27.md
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/LAB_GAP_CLOSURE_REPORT.md
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/LAB_GAP_CLOSURE_REPORT.md
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/LAB_GAP_CLOSURE_REPORT.md
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-policy-drift-closure-2026-11-20.txt
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-store-wallet-entitlement-closure.txt
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-policy-drift-closure-2026-11-20.txt
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-store-wallet-entitlement-closure.txt
+/data/data/com.termux/files/home/x_mood_phase00_audit/x-mood-platform/docs/reports/appcheck-closure-report-2026-11-28.md
 ```
 
 ## 3. Verification & Guardrails

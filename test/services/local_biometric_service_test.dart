@@ -1,6 +1,6 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mawda_app/services/local_biometric_service.dart';
+import 'package:x_mood_app/services/local_biometric_service.dart';
 
 class FakeBiometricAdapter implements LocalBiometricAdapter {
   bool authenticationResult = true;

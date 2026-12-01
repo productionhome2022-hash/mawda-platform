@@ -12,7 +12,7 @@ import '../services/member_media_upload_service.dart';
 import '../services/direct_message_page.dart';
 import '../widgets/chat_audio_controls.dart';
 import 'safety_center_screen.dart';
-import 'mawdda_call_screen.dart';
+import 'x_mood_call_screen.dart';
 
 class DirectChatScreen extends StatefulWidget {
   const DirectChatScreen({
@@ -138,7 +138,7 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
       });
       if (accepted == true && mounted) {
         await Navigator.of(context).push(MaterialPageRoute(
-          builder: (_) => MawddaCallScreen(
+          builder: (_) => x_moodCallScreen(
             callId: callId,
             scope: 'direct',
             targetId: chatId,
@@ -160,7 +160,7 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
     final chatId = (_currentMessageData?['chatId'] as String?) ?? widget.chatId ?? '';
     if (chatId.isEmpty || _peerBlocked || _loadingBlockStatus) return;
     await Navigator.of(context).push(MaterialPageRoute(
-      builder: (_) => MawddaCallScreen(
+      builder: (_) => x_moodCallScreen(
         callId: const Uuid().v4(),
         scope: 'direct',
         targetId: chatId,
@@ -608,7 +608,7 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
         chatId: chatId,
         mediaId: mediaId,
         messageId: messageId,
-        suggestedName: 'mawdda_media',
+        suggestedName: 'x_mood_media',
       );
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(

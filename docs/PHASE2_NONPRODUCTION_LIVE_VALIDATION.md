@@ -22,7 +22,7 @@ Configure a dedicated non-production environment with:
 - A private Cloud Run scanner service built from `scanner/`, with authenticated invocation required (no unauthenticated access).
 - The Functions runtime service identity permitted to invoke that Cloud Run service and to access the dedicated test bucket and required Firestore collections.
 - Scanner runtime configuration: `SCANNER_API_TOKEN`, `SCANNER_HMAC_SECRET`, `GCS_BUCKET`, `SCANNER_CALLBACK_URL`, and `SCANNER_PROVIDER`.
-- Functions configuration: `MAWDA_MEDIA_SCANNER_API_TOKEN`, `MAWDA_MEDIA_SCANNER_HMAC_SECRET`, `MAWDA_MEDIA_BUCKET_NAME`, `MAWDA_MEDIA_SCANNER_URL`, `MAWDA_MEDIA_SCANNER_CALLBACK_URL`, and the same provider identifier.
+- Functions configuration: `x_mood_MEDIA_SCANNER_API_TOKEN`, `x_mood_MEDIA_SCANNER_HMAC_SECRET`, `x_mood_MEDIA_BUCKET_NAME`, `x_mood_MEDIA_SCANNER_URL`, `x_mood_MEDIA_SCANNER_CALLBACK_URL`, and the same provider identifier.
 - A recent ClamAV signature database. The service must fail closed when signatures are stale.
 - An operator identity with Application Default Credentials that can create/read/delete the test fixture documents and create/read/delete exact object generations in the dedicated test bucket.
 
@@ -34,10 +34,10 @@ From the repository root, after selecting the non-production project and authent
 
 ```sh
 cd functions
-MAWDA_MEDIA_LIVE_SCANNER_E2E=1 \
+x_mood_MEDIA_LIVE_SCANNER_E2E=1 \
 GOOGLE_CLOUD_PROJECT=<non-production-project-id> \
-MAWDA_MEDIA_TEST_BUCKET=<non-production-bucket-name> \
-MAWDA_MEDIA_TEST_CALLBACK_URL=<non-production-receiveMediaScanVerdict-https-url> \
+x_mood_MEDIA_TEST_BUCKET=<non-production-bucket-name> \
+x_mood_MEDIA_TEST_CALLBACK_URL=<non-production-receiveMediaScanVerdict-https-url> \
 npm run test:media-scanner-live-e2e
 ```
 
@@ -54,9 +54,9 @@ This test is intentionally destructive to its uniquely named temporary object an
 
 ```sh
 cd functions
-MAWDA_RETENTION_GCS_TEST=1 \
+x_mood_RETENTION_GCS_TEST=1 \
 GOOGLE_CLOUD_PROJECT=<non-production-project-id> \
-MAWDA_MEDIA_TEST_BUCKET=<non-production-bucket-name> \
+x_mood_MEDIA_TEST_BUCKET=<non-production-bucket-name> \
 npm run test:retention-gcs
 ```
 
@@ -88,8 +88,8 @@ Before dispatching it:
 
 1. Create/protect the GitHub Environment named `X-MOOD PLATFORM-nonproduction`; require an authorized reviewer if the repository plan/settings support environment approvals.
 2. Add these non-secret environment variables to that environment:
-   - `MAWDA_NONPROD_WIF_PROVIDER`: full Workload Identity Provider resource name.
-   - `MAWDA_NONPROD_SERVICE_ACCOUNT`: dedicated test operator service-account email.
+   - `x_mood_NONPROD_WIF_PROVIDER`: full Workload Identity Provider resource name.
+   - `x_mood_NONPROD_SERVICE_ACCOUNT`: dedicated test operator service-account email.
 3. Configure Workload Identity Federation to trust only this repository and the intended workflow/ref. Do not use a downloadable service-account key.
 4. Grant the operator identity only the permissions needed for this test: Firestore fixture read/write/delete in the non-production project and object metadata/read/write/delete on the dedicated test bucket. Do not grant project Owner or Editor.
 5. Provision the private Cloud Run scanner and deploy the Firebase Functions from the exact commit being validated. Confirm Cloud Run IAM grants invocation only to the Functions runtime identity, not `allUsers`.

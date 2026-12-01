@@ -1,4 +1,4 @@
-> **المرجع المركزي المحدّث:** انتقل مدخل التوثيق والحوكمة والعقود والدستور والرؤية الشاملة إلى [القسم المركزي الجديد](MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md)، ويحتوي على سجل مصادر كامل لملفات `docs/` وروابطها. هذه الوثيقة محفوظة كفهرس تاريخي بنطاقها الأصلي ولا تُحذف. تم توحيد تسمية العملة الظاهرة هنا إلى بيتاكوينز / BetaCoins وفق NOM-001 دون تغيير المعنى التاريخي للقرارات.
+> **المرجع المركزي المحدّث:** انتقل مدخل التوثيق والحوكمة والعقود والدستور والرؤية الشاملة إلى [القسم المركزي الجديد](x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md)، ويحتوي على سجل مصادر كامل لملفات `docs/` وروابطها. هذه الوثيقة محفوظة كفهرس تاريخي بنطاقها الأصلي ولا تُحذف. تم توحيد تسمية العملة الظاهرة هنا إلى بيتاكوينز / BetaCoins وفق NOM-001 دون تغيير المعنى التاريخي للقرارات.
 
 ---
 
@@ -10,32 +10,32 @@
 **فرع توحيد خطة المرحلة الاقتصادية:** `codex/economic-phase-controlled-integration-2026-11-19`
 
 ## الملفات المركزية الجديدة
-- [سجل العقود والحوكمة الموحد](MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
-- [سجل المسميات القياسية والهوية الإدارية والعملة NOM-001](MAWADDA_CANONICAL_NOMENCLATURE_AND_ROLE_CATALOG_2026.md)
+- [سجل العقود والحوكمة الموحد](x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
+- [سجل المسميات القياسية والهوية الإدارية والعملة NOM-001](x_mood_CANONICAL_NOMENCLATURE_AND_ROLE_CATALOG_2026.md)
 - [اتفاقية سيادة Super Owner والتفويض](OWNER_SOVEREIGN_AUTHORITY_AND_DELEGATION_CONSTITUTION.md)
-- [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md)
-- [الرؤية الشاملة الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md)
-- [سجل القرارات والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
+- [دستور X-MOOD PLATFORM الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md)
+- [الرؤية الشاملة الموحدة](x_mood_UNIFIED_PLATFORM_VISION_2026.md)
+- [سجل القرارات والتتبع](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
 
 ## ترتيب المصادر المحفوظة
 
 | المجال | المرجع الأصلي | طريقة التعامل |
 |---|---|---|
-| الدستور | MAWADDA_PRODUCT_CONSTITUTION.md | مصدر محفوظ؛ النسخة الموحدة تجمعه ولا تحذفه |
-| الرؤية | MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md | مصدر محفوظ |
-| الميثاق الهندسي | MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md | مرجع تنفيذ تفصيلي |
-| القرارات | MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md | المرجع الرسمي لحالة القرار |
+| الدستور | x_mood_PRODUCT_CONSTITUTION.md | مصدر محفوظ؛ النسخة الموحدة تجمعه ولا تحذفه |
+| الرؤية | x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md | مصدر محفوظ |
+| الميثاق الهندسي | x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md | مرجع تنفيذ تفصيلي |
+| القرارات | x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md | المرجع الرسمي لحالة القرار |
 | الحوكمة | OWNER_CONTROL_MASTER_AGREEMENT.md | اتفاقية سيادة مرجعية؛ لا تستبدل توقيعاً قانونياً |
-| الإعلانات والإنتاج | MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md | مرجع المجال |
-| العقود | MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md | نماذج منفصلة، لا تدمج في عقد واحد |
+| الإعلانات والإنتاج | x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md | مرجع المجال |
+| العقود | x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md | نماذج منفصلة، لا تدمج في عقد واحد |
 | اتفاقية العمولة | ADVERTISING_MODERATOR_COMMISSION_AGREEMENT.md | نموذج مستقل |
-| المسميات | MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md | قاموس المصطلحات |
+| المسميات | x_mood_CANONICAL_ADMIN_TERMINOLOGY.md | قاموس المصطلحات |
 | البيومتري | LOCAL_BIOMETRIC_INTEGRATION.md | مواصفة محلية؛ امتيازات الخادم معطلة حتى الإثبات |
 | الاقتصاد | ECONOMIC_PHASE_CONTROLLED_INTEGRATION_AUDIT_2026-11-19.md | تقرير فجوات لا شهادة اكتمال |
 | ضبط الوثائق القانونية والحوكمة | LEGAL_GOVERNANCE_DOCUMENT_CONTROL_AUDIT_2026-11-19.md | تدقيق أولي للخصوصية والعقود والتفويض والاحتفاظ؛ ليس رأياً قانونياً أو اعتماداً للنشر |
 | خطة المرحلة الاقتصادية | ECONOMIC_PHASE_EXECUTION_AND_INTEGRATION_PLAN_2026-11-19.md | الخطة الإجرائية الحاكمة للتجميع والدمج الانتقائي والاختبارات والإغلاق؛ لا تعني اكتمال التنفيذ |
-| الهوية | MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md | مرجع الهوية والخلفيات |
-| الإعلانات والمكافآت | MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md | سياسة المنتج ومراحل التنفيذ |
+| الهوية | x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md | مرجع الهوية والخلفيات |
+| الإعلانات والمكافآت | x_mood_ADVERTISING_AND_REWARDS_SPEC.md | سياسة المنتج ومراحل التنفيذ |
 | مساحة العمل | ADVERTISING_MEDIA_WORKSPACE_SPEC.md | تدفقات وصلاحيات ومسارات |
 | الاقتصاد الإعلامي | MEDIA_ECONOMY_OPERATING_MODEL.md | مرجع التشغيل الاقتصادي |
 | الأسعار والغرف | ROOMS_AND_ECONOMY_PRICING.md | لا تُستبدل الأسعار دون قرار المالك |
@@ -87,7 +87,7 @@
 
 ## Canonical administrative terminology appendix
 
-- MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md is the specialist terminology appendix for role names, capacity boundaries, separation of authority, and unresolved fixed-seat numbering policy governed by the unified constitution.
+- x_mood_CANONICAL_ADMIN_TERMINOLOGY.md is the specialist terminology appendix for role names, capacity boundaries, separation of authority, and unresolved fixed-seat numbering policy governed by the unified constitution.
 - The unified constitution remains the canonical policy authority; this appendix is an implementation and localization reference, not a competing source of policy.
 
 ## مرجع حوكمة العقود ودورة حياة الوثائق — تحديث 19 نوفمبر 2026
@@ -99,13 +99,13 @@
 
 ## سياسة الفرع المرجعي الموحد — قرار ملزم 20 نوفمبر 2026
 
-- [سياسة فرع التطوير الموحد الواحد وخطة المصالحة والتنفيذ](MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md) — GOV-DEV-001. المرجع الإلزامي لهيكل Git، وإدارة التطوير، ونقل الأعمال القديمة، والبناء والاختبار، وبوابات الانتقال إلى الإنتاج. الفرع الوحيد: `codex/X-MOOD PLATFORM-full-platform-implementation`. `main` للإنتاج فقط.
+- [سياسة فرع التطوير الموحد الواحد وخطة المصالحة والتنفيذ](x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md) — GOV-DEV-001. المرجع الإلزامي لهيكل Git، وإدارة التطوير، ونقل الأعمال القديمة، والبناء والاختبار، وبوابات الانتقال إلى الإنتاج. الفرع الوحيد: `codex/X-MOOD PLATFORM-full-platform-implementation`. `main` للإنتاج فقط.
 - هذه السياسة تتقدم على أي خطة أو مستند أقدم يقترح فرع تكامل أو فرع تطوير موازياً. تبقى المستندات التاريخية محفوظة بوصفها سجلاً للحالة السابقة، ولا تنشئ سلطة تشغيلية منافسة.
 
 
 ## سياسة الفحص والتدقيق العميق — GOV-QA-001 (20 نوفمبر 2026)
 
-- أُضيفت إلى [سياسة فرع التطوير الموحد الواحد وخطة المصالحة والتنفيذ](MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md)، القسم 11، قاعدة ملزمة تلزم بفحص وتدقيق واختبار كل عمل تقني على exact SHA، مع الاستفادة من جميع وسائل GitHub المجانية ذات الصلة ضمن الحصص والصلاحيات الفعلية.
+- أُضيفت إلى [سياسة فرع التطوير الموحد الواحد وخطة المصالحة والتنفيذ](x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md)، القسم 11، قاعدة ملزمة تلزم بفحص وتدقيق واختبار كل عمل تقني على exact SHA، مع الاستفادة من جميع وسائل GitHub المجانية ذات الصلة ضمن الحصص والصلاحيات الفعلية.
 - جرى ربط القاعدة بالميثاق الهندسي وسجل القرارات. لا تجاوز للحصص ولا تشغيل موارد مدفوعة أو إنتاجية دون موافقة مستقلة. الاختبارات غير المنفذة تسجل كقيود وبوابات مفتوحة ولا توصف بالنجاح.
  
 
@@ -113,20 +113,20 @@
 
 ## مرجع التوثيق المركزي المنقح — 21 نوفمبر 2026
 
-أصبحت النسخة المركزية المحدثة في [قسم التوثيق والحوكمة والعقود والدستور والرؤية الشاملة](MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md).
+أصبحت النسخة المركزية المحدثة في [قسم التوثيق والحوكمة والعقود والدستور والرؤية الشاملة](x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md).
 
-- [دستور X-MOOD PLATFORM الموحد الشامل — الإصدار 2.0](MAWADDA_UNIFIED_CONSTITUTION_2026.md): المرجع الموحد للسياسات والحوكمة والحدود.
-- [الرؤية الشاملة الموحدة لX-MOOD PLATFORM — الإصدار 2.0](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md): المرجع الموحد لتجربة المنتج ونطاق المنصة.
-- [سجل توحيد الدستور والرؤية والتعديلات](MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md): سجل زمني ومصفوفة مصادر وفجوات.
-- [سجل المصادر الكامل](MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/MASTER_SOURCE_INVENTORY.tsv): 1,133 مساراً في لقطة الجرد، مع تصنيف أولي وروابط أصلية.
+- [دستور X-MOOD PLATFORM الموحد الشامل — الإصدار 2.0](x_mood_UNIFIED_CONSTITUTION_2026.md): المرجع الموحد للسياسات والحوكمة والحدود.
+- [الرؤية الشاملة الموحدة لX-MOOD PLATFORM — الإصدار 2.0](x_mood_UNIFIED_PLATFORM_VISION_2026.md): المرجع الموحد لتجربة المنتج ونطاق المنصة.
+- [سجل توحيد الدستور والرؤية والتعديلات](x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md): سجل زمني ومصفوفة مصادر وفجوات.
+- [سجل المصادر الكامل](x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/MASTER_SOURCE_INVENTORY.tsv): 1,133 مساراً في لقطة الجرد، مع تصنيف أولي وروابط أصلية.
 
 **حالة الإصدار:** الدستور والرؤية منقحان ومجمعان في إصدار 2.0، لكنهما ينتظران اعتماد المالك النهائي. تبقى الوثائق الأصلية محفوظة. لا يعني ذلك نقل جميع أعمال الكود أو إثبات تنفيذ الميزات أو نجاح الاختبارات.
 
 
 ## المصالحة الدلالية والسياسات والاختبارات — 21 نوفمبر 2026
 
-- [سجل المصالحة الدلالية والسياسات والاختبارات DOC-RECON-001](MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/SEMANTIC_RECONCILIATION_REGISTER_2026.md) يربط GOV-DEV-001 وGOV-QA-001 وقواعد البناء والاختبار والقبول والحوكمة مع سجل القرارات.
-- [خريطة المصادر ذات المعرفات الثابتة](MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/MASTER_SOURCE_RECONCILIATION.tsv) تشمل 1,133 مساراً من لقطة الجرد. المراجعة الدلالية الفردية لكل هذه المصادر ما زالت جارية؛ لا تستنتج حالة الاعتماد من وجود الملف.
+- [سجل المصالحة الدلالية والسياسات والاختبارات DOC-RECON-001](x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/SEMANTIC_RECONCILIATION_REGISTER_2026.md) يربط GOV-DEV-001 وGOV-QA-001 وقواعد البناء والاختبار والقبول والحوكمة مع سجل القرارات.
+- [خريطة المصادر ذات المعرفات الثابتة](x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/MASTER_SOURCE_RECONCILIATION.tsv) تشمل 1,133 مساراً من لقطة الجرد. المراجعة الدلالية الفردية لكل هذه المصادر ما زالت جارية؛ لا تستنتج حالة الاعتماد من وجود الملف.
 - تم توثيق التعارضات المحسومة والمفتوحة، بما فيها GOV-DEV-001، GOV-QA-001، BIO-001/002، RET-003، وحالة اعتماد الدستور والرؤية 2.0.
 
 
@@ -144,7 +144,7 @@
 ## ملحق التدقيق الزمني والمصالحة — 21 نوفمبر 2026
 
 - [تقرير التدقيق الزمني ومطابقة GitHub Actions والـ commits والفهرس والرؤية والدستور](audit/2026-11-21/CHRONOLOGICAL_DOCUMENTATION_RECONCILIATION_AUDIT_2026-11-21.md).
-- [ملحق التسلسل الزمني للـ commits بعد لقطة 8bc](MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/POST_SNAPSHOT_COMMIT_CHRONOLOGY_2026-11-21.tsv).
+- [ملحق التسلسل الزمني للـ commits بعد لقطة 8bc](x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/POST_SNAPSHOT_COMMIT_CHRONOLOGY_2026-11-21.tsv).
 - أحدث إجمالي جرد موثق: 1,133 مساراً. هذا لا يعني مراجعتها دلالياً؛ 1,109 ما زالت بانتظار المراجعة الفردية.
 
 ## نقل وثائق Recovery إلى Full Platform — 2026-11-24
@@ -182,7 +182,7 @@ The older historical scope statements in this index (including restrictions on o
  
 ## توجيه حاكم لتوحيد المنصة ومصالحة ما بعد 18 نوفمبر — 2026-11-30
 
-- [X-MOOD PLATFORM — الوثيقة الحاكمة لتوحيد المنصة ومصالحة ما بعد 18 نوفمبر وبوابات الإطلاق التجريبي](governance/MAWDDA_UNIFIED_PLATFORM_INTEGRATION_AND_PILOT_GOVERNING_DIRECTIVE_2026-11-30.md).
+- [X-MOOD PLATFORM — الوثيقة الحاكمة لتوحيد المنصة ومصالحة ما بعد 18 نوفمبر وبوابات الإطلاق التجريبي](governance/x_mood_UNIFIED_PLATFORM_INTEGRATION_AND_PILOT_GOVERNING_DIRECTIVE_2026-11-30.md).
 - معرّف الوثيقة: `X-MOOD PLATFORM-GOV-UNIFIED-PLATFORM-PILOT-2026-11-30`، الإصدار 1.0.
 - تضبط الوثيقة ترتيب المرجعيات الزمنية، وتوحيد F01–F33، ومسارات P02-A إلى P02-D، وسجل الفجوات، وأدلة الاختبار وبوابات الإطلاق التجريبي.
 - المستودع الرئيسي هو مصدر حقيقة كود المنتج؛ نسخة المختبر مرآة توثيقية لهذه الوثيقة ولا تنقل ملكية تنفيذ المنتج إلى المختبر.
@@ -192,11 +192,11 @@ The older historical scope statements in this index (including restrictions on o
 
 ## تحديث حاكم — الإغلاق النهائي لمراجع الفروع الإضافية والحظر المطلق — 2026-11-30
 
-- تم تحديث [الوثيقة الحاكمة لتوحيد المنصة وبوابات الإطلاق التجريبي](governance/MAWDDA_UNIFIED_PLATFORM_INTEGRATION_AND_PILOT_GOVERNING_DIRECTIVE_2026-11-30.md)، وإضافة الملحق 1.2 بالمعرّف `X-MOOD PLATFORM-GOV-ABSOLUTE-SINGLE-BRANCH-2026-11-30`.
+- تم تحديث [الوثيقة الحاكمة لتوحيد المنصة وبوابات الإطلاق التجريبي](governance/x_mood_UNIFIED_PLATFORM_INTEGRATION_AND_PILOT_GOVERNING_DIRECTIVE_2026-11-30.md)، وإضافة الملحق 1.2 بالمعرّف `X-MOOD PLATFORM-GOV-ABSOLUTE-SINGLE-BRANCH-2026-11-30`.
 - يفرض الملحق حظراً مطلقاً على إنشاء أو فتح أو إعادة إنشاء أو استخدام أي فرع آخر لأي عمل يخص X-MOOD PLATFORM، بما في ذلك التطوير والبناء والإصلاح والاختبار والتكامل والمراجعة والتوثيق والأتمتة، ويلزم جميع الفرق والأشخاص والمساعدين والأدوات وCI.
 - جسم المنصة الوحيد ومكان جميع تغييرات المنتج هو `productionhome2022-hash/x-mood-platform` على `codex/X-MOOD PLATFORM-full-platform-implementation`. لا فروع ميزات أو إصلاح أو تجربة أو PR أو فروع مؤقتة أو آلية.
 - اكتملت عملية حذف مرجعي `audit/execution-report-20261127T104649Z` و`codex/repair-firebase-workflow-guard-20261127` بعد حفظ المحتوى الفريد والتحقق منه. أظهرت مخرجات Termux `SUCCESS: exactly one branch remains.` وأكد فحص GitHub اللاحق وجود الفرع المعتمد وحده.
-- [سجل مصالحة الفروع المحدث](governance/MAWDDA_SINGLE_PRODUCT_BRANCH_RECONCILIATION_2026-11-30.md) يوثق الفحص والنقل والحذف والتحقق وحدود العملية.
+- [سجل مصالحة الفروع المحدث](governance/x_mood_SINGLE_PRODUCT_BRANCH_RECONCILIATION_2026-11-30.md) يوثق الفحص والنقل والحذف والتحقق وحدود العملية.
 - Commit تحديث الوثيقة الحاكمة: `9b7b6481b611a9435bbbed5c35119febce62749c`.
 - Commit تحديث سجل المصالحة: `82f17ba46b781d0a6ec77009f1dbd75b604dfad8`.
 - هذا الإغلاق يثبت حصرية فرع التطوير وتنظيف المراجع فقط؛ لا يثبت اكتمال الميزات أو اجتياز الاختبارات أو جاهزية الإطلاق التجريبي. لا دمج إلى `main` أو نشر أو تعديل إنتاج/Firebase أو تشغيل المختبر.

@@ -141,7 +141,7 @@ At the initial audit snapshot, native Android/iOS projects were absent. Follow-u
 
 ### Audit archive
 - Hash-linked owner audit chain, archive serialization/verification, scheduled archive worker, bucket retention-policy validation and additional collection archive worker exist in code.
-- Archive is disabled by default through `MAWDA_AUDIT_ARCHIVE_ENABLED=false`.
+- Archive is disabled by default through `x_mood_AUDIT_ARCHIVE_ENABLED=false`.
 - No evidence in this audit that a real GCS bucket has a locked minimum-24-month retention policy, uniform bucket-level access and public-access prevention, or that a live archive/checkpoint/restore drill passed.
 - Therefore immutable 24-month WORM retention is **not accepted as complete**.
 

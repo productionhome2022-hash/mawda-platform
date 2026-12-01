@@ -12,8 +12,8 @@ df4d2ff0f66297a27573b99c20034253f0aa0b54
 --- Changed files relative to common ancestor ---
 A	.github/workflows/X-MOOD PLATFORM-test-center.yml
 M	.gitignore
-A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+A	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+A	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 M	functions/package.json
 A	functions/scripts/seed-test-accounts.cjs
 A	functions/test/feature-coverage-matrix.test.js
@@ -25,8 +25,8 @@ A	functions/test/test-account-personas.test.js
 --- Diff statistics ---
  .github/workflows/X-MOOD PLATFORM-test-center.yml           |  69 ++++
  .gitignore                                         |   5 +
- docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md         |  59 +++
- docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md         |  84 +++++
+ docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md         |  59 +++
+ docs/testing/x_mood_TEST_CENTER_RUNBOOK.md         |  84 +++++
  functions/package.json                             |   7 +-
  functions/scripts/seed-test-accounts.cjs           | 194 ++++++++++
  functions/test/feature-coverage-matrix.test.js     | 103 +++++

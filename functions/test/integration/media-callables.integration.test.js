@@ -11,10 +11,10 @@ const testScannerSecret = "scanner-callback-test-secret-".padEnd(48, "x");
 const testScannerProvider = "clamav-X-MOOD PLATFORM-gateway";
 // defineString defaults are deployment configuration; explicitly seed the
 // emulator test process so the callback exercises the same provider identity.
-process.env.MAWDA_MEDIA_SCANNER_HMAC_SECRET = testScannerSecret;
-process.env.MAWDA_MEDIA_SCANNER_PROVIDER = testScannerProvider;
-if (process.env.MAWDA_MEDIA_SCANNER_HMAC_SECRET !== testScannerSecret ||
-    process.env.MAWDA_MEDIA_SCANNER_PROVIDER !== testScannerProvider) {
+process.env.x_mood_MEDIA_SCANNER_HMAC_SECRET = testScannerSecret;
+process.env.x_mood_MEDIA_SCANNER_PROVIDER = testScannerProvider;
+if (process.env.x_mood_MEDIA_SCANNER_HMAC_SECRET !== testScannerSecret ||
+    process.env.x_mood_MEDIA_SCANNER_PROVIDER !== testScannerProvider) {
   throw new Error("SCANNER_CALLBACK_TEST_CONFIGURATION_MISSING");
 }
 const { EventEmitter } = require("node:events");

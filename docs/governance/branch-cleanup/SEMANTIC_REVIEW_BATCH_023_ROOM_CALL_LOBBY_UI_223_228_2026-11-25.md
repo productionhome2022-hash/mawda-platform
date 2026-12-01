@@ -8,7 +8,7 @@ Scope: unique UNMATCHED candidates 223–228 (6 commits).
 
 | Candidate SHA | Change | Current Full Platform evidence | Disposition |
 |---|---|---|---|
-| f67c797901ddb8ffbc2371e133586aa9ec2408ca | Retry creator join-request processing after transient errors | Current MawddaCallScreen has no room join-request lobby or pending-request processor. | Dependent UI fix cannot be ported before lobby/backend flow |
+| f67c797901ddb8ffbc2371e133586aa9ec2408ca | Retry creator join-request processing after transient errors | Current x_moodCallScreen has no room join-request lobby or pending-request processor. | Dependent UI fix cannot be ported before lobby/backend flow |
 | 42c9b74ba831da921d8508d50afa4da7d68b75e1 | Resume approved room-call joins without duplicate requests | Current ChatRoomScreen does not read approved join-request state or resume a creator-approved participant session. | Missing dependent join-request flow |
 | effbb5d89f514c9200a300668529f6360ead55c6 | Retain creator billing consent across room join approvals | Current Full Platform has no consentToRoomCallBilling callable or creator join-approval UI. | Missing dependent consent/lobby flow |
 | 69d583bc0964c72b0c6f77ff27a8d3592a812c8c | Add creator room-call lobby and approval flow | Current Full Platform does not export listRoomCallJoinRequests/getActiveRoomCall and does not have creator lobby state. | Missing dependent backend/API flow |

@@ -253,9 +253,9 @@ index 1cf826ab..97d27312 100644
  const db = getFirestore();
  const TRANSFER_SETTINGS = db.doc("platformSettings/coinTransfers");
  const OWNER_REVIEW_AUDIT_HEAD = db.collection("adminAuditChainHeads").doc("ownerReview");
- const legalHoldExpiryEnabled = defineString("MAWDA_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
- const ownerAuditArchiveEnabled = defineString("MAWDA_AUDIT_ARCHIVE_ENABLED", { default: "false" });
- const ownerAuditArchiveBucketName = defineString("MAWDA_AUDIT_ARCHIVE_BUCKET", { default: "" });
+ const legalHoldExpiryEnabled = defineString("x_mood_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
+ const ownerAuditArchiveEnabled = defineString("x_mood_AUDIT_ARCHIVE_ENABLED", { default: "false" });
+ const ownerAuditArchiveBucketName = defineString("x_mood_AUDIT_ARCHIVE_BUCKET", { default: "" });
  
  /**
   * Append a hash-linked owner-review audit event. A Firestore transaction
@@ -384,7 +384,7 @@ index 1cf826ab..97d27312 100644
 +  async () => {
 +    if (ownerAuditArchiveEnabled.value().trim().toLowerCase() !== "true") return;
 +    const bucketName = ownerAuditArchiveBucketName.value().trim();
-+    if (!bucketName) throw new Error("MAWDA_AUDIT_ARCHIVE_BUCKET_REQUIRED");
++    if (!bucketName) throw new Error("x_mood_AUDIT_ARCHIVE_BUCKET_REQUIRED");
 +    const bucket = getStorage().bucket(bucketName);
 +    const [bucketMetadata] = await bucket.getMetadata();
 +    validateLockedAuditArchiveBucket(bucketMetadata);
@@ -769,8 +769,8 @@ index e587d918..482cd132 100644
  
  Set the Functions parameter values only after the bucket is locked:
  
- - `MAWDA_AUDIT_ARCHIVE_ENABLED=true`
- - `MAWDA_AUDIT_ARCHIVE_BUCKET=YOUR_BUCKET_NAME`
+ - `x_mood_AUDIT_ARCHIVE_ENABLED=true`
+ - `x_mood_AUDIT_ARCHIVE_BUCKET=YOUR_BUCKET_NAME`
  
  The runtime identity receives only object create/read and bucket metadata
  permissions. It does not receive object delete, bucket update, or retention

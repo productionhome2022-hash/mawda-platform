@@ -2,7 +2,7 @@
 
 **التاريخ:** 19 نوفمبر 2026  
 **الحالة:** سجل تجميعي للمراجعة؛ لا يُنشئ عقداً موقعاً ولا تفويضاً جديداً ولا يعتمد الصياغة القانونية نهائياً.  
-**المرجع الأعلى:** [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md).
+**المرجع الأعلى:** [دستور X-MOOD PLATFORM الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md).
 
 ## 1. القاعدة الحاكمة
 
@@ -98,13 +98,13 @@
 
 ## 9. مصادر GitHub الأصلية المحفوظة
 
-- `docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md`
+- `docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md`
 - `docs/ADVERTISING_MODERATOR_COMMISSION_AGREEMENT.md`
-- `docs/MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md`
+- `docs/x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md`
 - `docs/OWNER_CONTROL_MASTER_AGREEMENT.md`
-- `docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md`
+- `docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md`
 - `docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md`
-- `docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`
+- `docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md`
 
 هذه الملفات تبقى محفوظة كمصادر منفصلة ولا تُحذف أو تُستبدل بهذا السجل.
 

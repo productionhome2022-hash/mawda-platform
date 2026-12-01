@@ -16,8 +16,8 @@
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/CHANGE_AND_GUARDRAIL_LEDGER_verify_suite_20261127T212550Z.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/EXECUTION_EVIDENCE_verify_suite_20261127T212550Z.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/MAWDA_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/MAWDDA_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/x_mood_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/x_mood_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/TEST_AND_SCENARIO_LEDGER_verify_suite_20261127T212550Z.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/audits/full-verification/verify_suite_20261127T212550Z/VERIFICATION_SUMMARY_verify_suite_20261127T212550Z.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
@@ -25,56 +25,56 @@
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/CI_REGRESSION_REMEDIATION_2026-11-16.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/DEVELOPMENT_AND_SIMULATION_BOUNDARY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/AD_VIEWING_AND_OWNER_SOVEREIGN_ECONOMY_POLICY_2026-11-22.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/CI_REGRESSION_REMEDIATION_2026-11-16.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/DEVELOPMENT_AND_SIMULATION_BOUNDARY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_PRODUCT_CONSTITUTION.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MAWDDA_MINI_PLATFORM_PERSONA_JOURNEYS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MEDIA_ECONOMY_OPERATING_MODEL.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MEDIA_OWNER_EXEMPTION_AND_CAPACITY_UI_2026-11-18.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/OWNER_SOVEREIGN_AUTHORITY_AND_DELEGATION_CONSTITUTION.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE1_PHASE2_FINAL_ACCEPTANCE.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE2_MEDIA_ACCEPTANCE_MATRIX.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE2_RETENTION_OPERATIONS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/SECURE_MEDIA_INTAKE.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/SYNTHETIC_PERSONA_LOAD_TESTING.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/TERMUX_EVIDENCE_REPORTING_POLICY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/recovery/INTERNAL_GITHUB_ACCEPTANCE_SCOPE_2026-11-22.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-owner-policy-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-policy-drift-closure-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-biometric-owner-review-policy-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-after-retention-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-direct-delivery-denials-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-hold-delete-race-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-scanner-replay-regression-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-scanner-verdict-tests-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-owner-policy-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-policy-drift-closure-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-biometric-owner-review-policy-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-after-retention-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-direct-delivery-denials-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-hold-delete-race-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-scanner-replay-regression-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-scanner-verdict-tests-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/phase1/BIOMETRIC_FINAL_OWNER_POLICY_2026-11-20.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/phase1/BIOMETRIC_SUPER_OWNER_MANUAL_REVIEW_POLICY_2026-11-20.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/policies/STICKER_RETENTION_POLICY_2026-11-22.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_PRODUCT_CONSTITUTION.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWDDA_MINI_PLATFORM_PERSONA_JOURNEYS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MAWDDA_SINGLE_SOURCE_OF_TRUTH_AND_CONSOLIDATION_POLICY_2026.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/ADVERTISING_MEDIA_WORKSPACE_SPEC.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/AD_VIEWING_AND_OWNER_SOVEREIGN_ECONOMY_POLICY_2026-11-22.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/CI_REGRESSION_REMEDIATION_2026-11-16.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/DEVELOPMENT_AND_SIMULATION_BOUNDARY.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_PRODUCT_CONSTITUTION.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_UNIFIED_CONSTITUTION_2026.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/x_mood_MINI_PLATFORM_PERSONA_JOURNEYS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MEDIA_ECONOMY_OPERATING_MODEL.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/MEDIA_OWNER_EXEMPTION_AND_CAPACITY_UI_2026-11-18.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/OWNER_SOVEREIGN_AUTHORITY_AND_DELEGATION_CONSTITUTION.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE1_PHASE2_FINAL_ACCEPTANCE.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE2_MEDIA_ACCEPTANCE_MATRIX.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/PHASE2_RETENTION_OPERATIONS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/SECURE_MEDIA_INTAKE.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/SYNTHETIC_PERSONA_LOAD_TESTING.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/TERMUX_EVIDENCE_REPORTING_POLICY.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/recovery/INTERNAL_GITHUB_ACCEPTANCE_SCOPE_2026-11-22.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-owner-policy-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-policy-drift-closure-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-biometric-owner-review-policy-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-retention-approval-ci-repair-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-role-capacity-after-retention-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-direct-delivery-denials-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-hold-delete-race-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-scanner-replay-regression-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-scanner-verdict-tests-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-owner-policy-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-policy-drift-closure-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-biometric-owner-review-policy-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-retention-approval-ci-repair-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-role-capacity-after-retention-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-direct-delivery-denials-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-hold-delete-race-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-scanner-replay-regression-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-scanner-verdict-tests-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/phase1/BIOMETRIC_FINAL_OWNER_POLICY_2026-11-20.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/phase1/BIOMETRIC_SUPER_OWNER_MANUAL_REVIEW_POLICY_2026-11-20.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/policies/STICKER_RETENTION_POLICY_2026-11-22.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_PRODUCT_CONSTITUTION.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_UNIFIED_CONSTITUTION_2026.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_MINI_PLATFORM_PERSONA_JOURNEYS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/x_mood_SINGLE_SOURCE_OF_TRUTH_AND_CONSOLIDATION_POLICY_2026.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MEDIA_ECONOMY_OPERATING_MODEL.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/MEDIA_OWNER_EXEMPTION_AND_CAPACITY_UI_2026-11-18.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/OWNER_SOVEREIGN_AUTHORITY_AND_DELEGATION_CONSTITUTION.md
@@ -85,7 +85,7 @@
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/SYNTHETIC_PERSONA_LOAD_TESTING.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/TERMUX_EVIDENCE_REPORTING_POLICY.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/_archive/recovery-conflict-snapshots-2026-11-24/AD_VIEWING_AND_OWNER_SOVEREIGN_ECONOMY_POLICY_2026-11-22.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/_archive/recovery-conflict-snapshots-2026-11-24/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/_archive/recovery-conflict-snapshots-2026-11-24/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/_archive/recovery-conflict-snapshots-2026-11-24/audit/recovery/INTERNAL_GITHUB_ACCEPTANCE_SCOPE_2026-11-22.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/_archive/recovery-conflict-snapshots-2026-11-25/BIOMETRIC_FINAL_OWNER_POLICY_2026-11-20.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/recovery/INTERNAL_GITHUB_ACCEPTANCE_SCOPE_2026-11-22.md
@@ -151,18 +151,18 @@
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/simulation-81.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/simulation-9.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/termux/unified-integration/20261121T060105Z-termux/CONSTITUTION-REVIEW.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-biometric-owner-review-policy-2026-11-20.log
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-complete-recovery-20261121T191525Z_docs_mawdda-comprehensive-audit-20261121T042744Z_comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-complete-recovery-20261121T191525Z_docs_mawdda-comprehensive-audit-20261121T042744Z_manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-forensic-nov16-18-20261121T191045Z_docs_mawdda-comprehensive-audit-20261121T042744Z_comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-forensic-nov16-18-20261121T191045Z_docs_mawdda-comprehensive-audit-20261121T042744Z_manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-historical-audit-20261121T194610Z_worktree_docs_mawdda-comprehensive-audit-20261121T042744Z_comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-historical-audit-20261121T194610Z_worktree_docs_mawdda-comprehensive-audit-20261121T042744Z_manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-historical-audit-20261121T195054Z_worktree_docs_mawdda-comprehensive-audit-20261121T042744Z_comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-historical-audit-20261121T195054Z_worktree_docs_mawdda-comprehensive-audit-20261121T042744Z_manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-nov17-ubuntu-replay-20261121T193041Z_report_logs_functions_test_media-integration.log
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-ubuntu-historical-20261121T190749Z_docs_mawdda-comprehensive-audit-20261121T042744Z_comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_mawda-ubuntu-historical-20261121T190749Z_docs_mawdda-comprehensive-audit-20261121T042744Z_manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-biometric-owner-review-policy-2026-11-20.log
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_x_mood-complete-recovery-20261121T191525Z_docs_x_mood-comprehensive-audit-20261121T042744Z_comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_x_mood-complete-recovery-20261121T191525Z_docs_x_mood-comprehensive-audit-20261121T042744Z_manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_x_mood-forensic-nov16-18-20261121T191045Z_docs_x_mood-comprehensive-audit-20261121T042744Z_comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_x_mood-forensic-nov16-18-20261121T191045Z_docs_x_mood-comprehensive-audit-20261121T042744Z_manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_x_mood-historical-audit-20261121T194610Z_worktree_docs_x_mood-comprehensive-audit-20261121T042744Z_comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_x_mood-historical-audit-20261121T194610Z_worktree_docs_x_mood-comprehensive-audit-20261121T042744Z_manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_x_mood-historical-audit-20261121T195054Z_worktree_docs_x_mood-comprehensive-audit-20261121T042744Z_comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_x_mood-historical-audit-20261121T195054Z_worktree_docs_x_mood-comprehensive-audit-20261121T042744Z_manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_x_mood-nov17-ubuntu-replay-20261121T193041Z_report_logs_functions_test_media-integration.log
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_x_mood-ubuntu-historical-20261121T190749Z_docs_x_mood-comprehensive-audit-20261121T042744Z_comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/local-logs/_tmp_x_mood-ubuntu-historical-20261121T190749Z_docs_x_mood-comprehensive-audit-20261121T042744Z_manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/workflow-44183645018-errors.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/workflow-44183645018-jobs-errors.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audit/ubuntu-local-history-nov17-18-2026-20261121T195517Z/raw/workflow-44183645018-jobs.json
@@ -170,50 +170,50 @@
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/platform-closure-review-2026-11-27.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/COMMIT_AND_EVIDENCE_INDEX.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/LAB_GAP_CLOSURE_REPORT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/PLATFORM_INTEGRATION_REPORT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/POLICY_COMPLIANCE_REPORT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/REMAINING_GAPS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/REPAIR_REGISTRY.csv
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/ROOT_CAUSE_ANALYSIS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/SIMULATION_ENGINE_DEVELOPMENT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/TEST_AND_SIMULATION_RESULTS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_audit_20261127T202803Z/WORKFLOW_REPAIR_HISTORY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/COMMIT_AND_EVIDENCE_INDEX.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/LAB_GAP_CLOSURE_REPORT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/PLATFORM_INTEGRATION_REPORT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/POLICY_COMPLIANCE_REPORT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/REMAINING_GAPS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/REPAIR_REGISTRY.csv
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/ROOT_CAUSE_ANALYSIS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/SIMULATION_ENGINE_DEVELOPMENT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/TEST_AND_SIMULATION_RESULTS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/WORKFLOW_REPAIR_HISTORY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/ARCHIVE_ACCEPTANCE_AND_NON_REOPENING.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/COMMIT_AND_EVIDENCE_INDEX.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/LAB_GAP_CLOSURE_REPORT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/PLATFORM_INTEGRATION_REPORT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/POLICY_COMPLIANCE_REPORT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/REMAINING_GAPS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/REPAIR_REGISTRY.csv
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/ROOT_CAUSE_ANALYSIS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/SIMULATION_ENGINE_DEVELOPMENT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/TEST_AND_SIMULATION_RESULTS.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/WORKFLOW_REPAIR_HISTORY.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/COMMIT_AND_EVIDENCE_INDEX.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/LAB_GAP_CLOSURE_REPORT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/PLATFORM_INTEGRATION_REPORT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/POLICY_COMPLIANCE_REPORT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/REMAINING_GAPS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/REPAIR_REGISTRY.csv
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/ROOT_CAUSE_ANALYSIS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/SIMULATION_ENGINE_DEVELOPMENT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/TEST_AND_SIMULATION_RESULTS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_audit_20261127T202803Z/WORKFLOW_REPAIR_HISTORY.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/COMMIT_AND_EVIDENCE_INDEX.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/LAB_GAP_CLOSURE_REPORT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/PLATFORM_INTEGRATION_REPORT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/POLICY_COMPLIANCE_REPORT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/REMAINING_GAPS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/REPAIR_REGISTRY.csv
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/ROOT_CAUSE_ANALYSIS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/SIMULATION_ENGINE_DEVELOPMENT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/TEST_AND_SIMULATION_RESULTS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/WORKFLOW_REPAIR_HISTORY.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/ARCHIVE_ACCEPTANCE_AND_NON_REOPENING.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/COMMIT_AND_EVIDENCE_INDEX.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/LAB_GAP_CLOSURE_REPORT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/PLATFORM_INTEGRATION_REPORT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/POLICY_COMPLIANCE_REPORT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/REMAINING_GAPS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/REPAIR_REGISTRY.csv
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/ROOT_CAUSE_ANALYSIS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/SIMULATION_ENGINE_DEVELOPMENT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/TEST_AND_SIMULATION_RESULTS.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/WORKFLOW_REPAIR_HISTORY.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/governance/DEPLOYMENT_APPROVAL_POLICY.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/governance/FULL_PLATFORM_BRANCH_UNIFICATION_PHASE8_BIOMETRIC_SCANNER_POLICY_2026-11-26.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/governance/FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/governance/FULL_PLATFORM_FINAL_CONSTITUTION_LOCK.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/governance/FULL_PLATFORM_WORKFLOW_FAILURE_REPAIR_PHASE7_2026-11-26.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/governance/branch-cleanup/BATCH_003_BIOMETRIC_MEDIA_AND_RETRY_TRIAGE_2026-11-25.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/governance/branch-cleanup/MAWDDA_FULL_PLATFORM_BRANCH_CONSOLIDATION_POLICY_20261124.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/governance/branch-cleanup/x_mood_FULL_PLATFORM_BRANCH_CONSOLIDATION_POLICY_20261124.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/governance/branch-cleanup/SEMANTIC_BATCH_002_BIOMETRIC_MEDIA_SCANNER_REVIEW_2026-11-25.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/governance/branch-cleanup/SEMANTIC_BATCH_004_BIOMETRIC_POLICY_AND_CALL_ECONOMY_REVIEW_2026-11-25.md
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/governance/branch-cleanup/SEMANTIC_REVIEW_BATCH_012_STORE_GIFT_SECURITY_2026-11-25.md
@@ -227,20 +227,20 @@
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/governance/history/2026-11-20/codex/X-MOOD PLATFORM-biometric-owner-review-policy-2026-11-20
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-owner-policy-2026-11-20.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_biometric-final-policy-drift-closure-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-biometric-owner-review-policy-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-role-capacity-after-retention-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-biometric-owner-review-policy-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-retention-approval-ci-repair-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-role-capacity-after-retention-2026-11-19.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-direct-delivery-denials-2026-11-20.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-hold-delete-race-2026-11-20.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-scanner-replay-regression-2026-11-20.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_phase1-media-scanner-verdict-tests-2026-11-20.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-owner-policy-2026-11-20.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_biometric-final-policy-drift-closure-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-unified-constitution-vision-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-biometric-owner-review-policy-2026-11-20.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-retention-approval-ci-repair-2026-11-19.txt
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-role-capacity-after-retention-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-constitution-vision-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-biometric-owner-review-policy-2026-11-20.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-retention-approval-ci-repair-2026-11-19.txt
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-role-capacity-after-retention-2026-11-19.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-direct-delivery-denials-2026-11-20.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-hold-delete-race-2026-11-20.txt
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_phase1-media-scanner-replay-regression-2026-11-20.txt
@@ -326,7 +326,7 @@
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/services/media_status_polling.dart
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/services/member_media_upload_service.dart
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/services/super_admin_security_service.dart
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/widgets/mawdda_app_downloads.dart
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/widgets/x_mood_app_downloads.dart
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/scanner/security.js
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/scanner/test/security.test.js
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/storage.rules
@@ -334,7 +334,7 @@
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/test/media_workspace_screen_test.dart
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/test/policies/android_download_policy_test.dart
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/test/services/media_status_polling_test.dart
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/test/widgets/mawdda_app_downloads_test.dart
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/test/widgets/x_mood_app_downloads_test.dart
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/tool/test_native_workflow_contract.py
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/.git/refs/remotes/origin/codex/integrate-5000-simulation-harness-20261127
@@ -352,8 +352,8 @@
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/5000-persona-simulation/X-MOOD PLATFORM-5000-simulation-026b3ae0efad-20261127T150820Z/simulation.log
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits
 /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/mawda_audit_20261127T202803Z
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMMIT_AND_EVIDENCE_INDEX.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/LAB_GAP_CLOSURE_REPORT.md
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/PLATFORM_INTEGRATION_REPORT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/COMMIT_AND_EVIDENCE_INDEX.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/COMPLETE_REPAIR_AND_DEVELOPMENT_HISTORY.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/LAB_GAP_CLOSURE_REPORT.md
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/PLATFORM_INTEGRATION_REPORT.md

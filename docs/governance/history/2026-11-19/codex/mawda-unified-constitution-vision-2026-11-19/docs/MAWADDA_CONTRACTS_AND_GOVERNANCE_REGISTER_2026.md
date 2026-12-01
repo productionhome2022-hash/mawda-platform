@@ -1,11 +1,11 @@
 # سجل العقود والحوكمة الموحد — X-MOOD PLATFORM 2026
 
-**ملف المصالحة المرجعي:** [حصر المرجعيات ومصالحة الفروع 19 نوفمبر 2026](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) — يوضح مصادر الوثائق والعقود، وما نُقل من فرع الحوكمة، وما بقي في فروع مستقلة، ولا يغيّر حالة اعتماد أو تنفيذ أي بند.
+**ملف المصالحة المرجعي:** [حصر المرجعيات ومصالحة الفروع 19 نوفمبر 2026](x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md) — يوضح مصادر الوثائق والعقود، وما نُقل من فرع الحوكمة، وما بقي في فروع مستقلة، ولا يغيّر حالة اعتماد أو تنفيذ أي بند.
 
 
 **التاريخ:** 19 نوفمبر 2026  
 **الحالة:** سجل تجميعي للمراجعة؛ لا يُنشئ عقداً موقعاً ولا تفويضاً جديداً ولا يعتمد الصياغة القانونية نهائياً.  
-**المرجع الأعلى:** [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md).
+**المرجع الأعلى:** [دستور X-MOOD PLATFORM الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md).
 
 ## 1. القاعدة الحاكمة
 
@@ -85,23 +85,23 @@
 
 ## 8. مصادر GitHub الأصلية المحفوظة
 
-- `docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md`
+- `docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md`
 - `docs/ADVERTISING_MODERATOR_COMMISSION_AGREEMENT.md`
-- `docs/MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md`
+- `docs/x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md`
 - `docs/OWNER_CONTROL_MASTER_AGREEMENT.md`
-- `docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md`
+- `docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md`
 - `docs/ADVERTISING_MEDIA_WORKSPACE_SPEC.md`
-- `docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md`
+- `docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md`
 
 هذه الملفات تبقى محفوظة كمصادر منفصلة ولا تُحذف أو تُستبدل بهذا السجل.
 
 
-**سجل المطابقة التفصيلي:** [مطابقة القرارات والعقود ومصالحة التغييرات 19 نوفمبر 2026](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md). يحدد مصدر كل نموذج، حالة الاعتماد، التعارضات المفتوحة، وحدود التنفيذ والاختبار.
+**سجل المطابقة التفصيلي:** [مطابقة القرارات والعقود ومصالحة التغييرات 19 نوفمبر 2026](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md). يحدد مصدر كل نموذج، حالة الاعتماد، التعارضات المفتوحة، وحدود التنفيذ والاختبار.
 
 
 ## تحديث المطابقة — 19 نوفمبر 2026
 
-- يعتمد [سجل مطابقة القرارات والعقود ومصالحة التغييرات](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) مرجعاً تفصيلياً لحالة كل نموذج وتعارضاته.
+- يعتمد [سجل مطابقة القرارات والعقود ومصالحة التغييرات](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) مرجعاً تفصيلياً لحالة كل نموذج وتعارضاته.
 - C-04 عنوانه التشغيلي الموحد هو تكليف Admin Media 1–5؛ لا يعامل كفئة مشرف عام إضافية منفصلة عن المقاعد الخمسة.
 - C-05 وC-11 من عائلة اتفاقية العمولة نفسها؛ الملف المستقل نسخة مصدرية تفصيلية وليس نوعاً تعاقدياً ثانياً.
 - OCA-001 إطار سيادة/حوكمة مدرج للمراجعة القانونية، ولا ينشئ عقود عمل أو تفويضاً للغير.

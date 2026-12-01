@@ -151,8 +151,8 @@ test("approved phrase, ClamAV-approved safe derivatives, owner review and exactl
     const playback = await getOwnerBiometricEvidencePlayback.run(ownerRequest(ownerUid, {
       requestId: started.requestId,
     }));
-    assert.match(playback.audioUrl, /mawddaEmulatorOnly=1/);
-    assert.match(playback.videoUrl, /mawddaEmulatorOnly=1/);
+    assert.match(playback.audioUrl, /x_moodEmulatorOnly=1/);
+    assert.match(playback.videoUrl, /x_moodEmulatorOnly=1/);
     const decisions = await Promise.allSettled([1, 2].map(() =>
       decideBiometricVerificationRequest.run(ownerRequest(ownerUid, {
         requestId: started.requestId, decision: "accepted", evidenceReviewed: true,

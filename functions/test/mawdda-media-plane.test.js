@@ -1,14 +1,14 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const {
-  validateMawddaMediaPlaneConfig,
-  validateMawddaTurnUrls,
-  evaluateMawddaMediaPlaneReadiness,
+  validatex_moodMediaPlaneConfig,
+  validatex_moodTurnUrls,
+  evaluatex_moodMediaPlaneReadiness,
 } = require("../lib/X-MOOD PLATFORM-media-plane");
 
 const config = {
   owner: "X-MOOD PLATFORM",
-  deploymentId: "mawdda_sfu_2026",
+  deploymentId: "x_mood_sfu_2026",
   sfuEndpoint: "wss://media.X-MOOD PLATFORM.example/sfu",
   turnUrls: ["turns:turn.X-MOOD PLATFORM.example:5349"],
   turnCredentialSecretRef: "secret-manager/X-MOOD PLATFORM-turn",
@@ -24,31 +24,31 @@ const health = {
 };
 
 test("accepts only X-MOOD PLATFORM-owned secure SFU/TURN configuration with secret references", () => {
-  assert.equal(validateMawddaMediaPlaneConfig(config).owner, "X-MOOD PLATFORM");
-  assert.throws(() => validateMawddaMediaPlaneConfig({
+  assert.equal(validatex_moodMediaPlaneConfig(config).owner, "X-MOOD PLATFORM");
+  assert.throws(() => validatex_moodMediaPlaneConfig({
     ...config, sfuEndpoint: "http://media.example/sfu",
-  }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
-  assert.throws(() => validateMawddaMediaPlaneConfig({
+  }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
+  assert.throws(() => validatex_moodMediaPlaneConfig({
     ...config, turnUrls: ["turn:turn.example:3478"],
-  }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
-  assert.throws(() => validateMawddaMediaPlaneConfig({
+  }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
+  assert.throws(() => validatex_moodMediaPlaneConfig({
     ...config, turnUrls: ["turns:turn.example:0"],
-  }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
-  assert.throws(() => validateMawddaMediaPlaneConfig({
+  }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
+  assert.throws(() => validatex_moodMediaPlaneConfig({
     ...config, turnUrls: ["turns:turn.example:65536"],
-  }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
-  assert.throws(() => validateMawddaMediaPlaneConfig({
+  }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
+  assert.throws(() => validatex_moodMediaPlaneConfig({
     ...config, turnUrls: ["turns:bad..example:5349"],
-  }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
-  assert.equal(validateMawddaMediaPlaneConfig({
+  }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
+  assert.equal(validatex_moodMediaPlaneConfig({
     ...config, turnUrls: ["turns:turn.example:65535?transport=tcp"],
   }).turnUrls[0], "turns:turn.example:65535?transport=tcp");
-  assert.throws(() => validateMawddaMediaPlaneConfig({
+  assert.throws(() => validatex_moodMediaPlaneConfig({
     ...config, sfuEndpoint: "wss://user:password@media.example/sfu",
-  }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
-  assert.throws(() => validateMawddaMediaPlaneConfig({
+  }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
+  assert.throws(() => validatex_moodMediaPlaneConfig({
     ...config, turnCredentialSecretRef: "plain-secret-value",
-  }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
+  }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
   for (const secretRef of [
     "/secret-manager/X-MOOD PLATFORM-turn",
     "secret-manager/X-MOOD PLATFORM-turn/",
@@ -56,24 +56,24 @@ test("accepts only X-MOOD PLATFORM-owned secure SFU/TURN configuration with secr
     "secret-manager/../X-MOOD PLATFORM-turn",
     "secret-manager/./X-MOOD PLATFORM-turn",
   ]) {
-    assert.throws(() => validateMawddaMediaPlaneConfig({
+    assert.throws(() => validatex_moodMediaPlaneConfig({
       ...config, turnCredentialSecretRef: secretRef,
-    }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
+    }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
   }
-  assert.throws(() => validateMawddaMediaPlaneConfig({
+  assert.throws(() => validatex_moodMediaPlaneConfig({
     ...config, turnUrls: [config.turnUrls[0], config.turnUrls[0]],
-  }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
-  assert.throws(() => validateMawddaMediaPlaneConfig({
+  }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
+  assert.throws(() => validatex_moodMediaPlaneConfig({
     ...config, turnUrls: [config.turnUrls[0], "TURNS:TURN.X-MOOD PLATFORM.EXAMPLE:5349"],
-  }), /MAWDDA_MEDIA_PLANE_CONFIG_INVALID/);
+  }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
 });
 
 test("validates TURN ICE URLs without accepting whitespace, malformed endpoints or silent fallback", () => {
-  assert.deepEqual(validateMawddaTurnUrls("turn:turn.example:3478?transport=udp, turns:us-east.turn.example:5349?transport=tcp"), [
+  assert.deepEqual(validatex_moodTurnUrls("turn:turn.example:3478?transport=udp, turns:us-east.turn.example:5349?transport=tcp"), [
     "turn:turn.example:3478?transport=udp",
     "turns:us-east.turn.example:5349?transport=tcp",
   ]);
-  assert.deepEqual(validateMawddaTurnUrls(""), []);
+  assert.deepEqual(validatex_moodTurnUrls(""), []);
   for (const value of [
     "turn:turn.example:0",
     "turn:turn.example:65536",
@@ -83,12 +83,12 @@ test("validates TURN ICE URLs without accepting whitespace, malformed endpoints 
     "turn:turn.example:3478,",
     "turn:turn.example:3478,turn:turn.example:3478",
   ]) {
-    assert.throws(() => validateMawddaTurnUrls(value), /MAWDDA_TURN_URLS_INVALID/);
+    assert.throws(() => validatex_moodTurnUrls(value), /x_mood_TURN_URLS_INVALID/);
   }
 });
 
 test("does not declare readiness from configuration without live health evidence", () => {
-  const result = evaluateMawddaMediaPlaneReadiness({
+  const result = evaluatex_moodMediaPlaneReadiness({
     config, health: null, nowMs: 100_000,
   });
   assert.equal(result.ready, false);
@@ -96,12 +96,12 @@ test("does not declare readiness from configuration without live health evidence
 });
 
 test("requires fresh deployment-bound SFU, TURN, TLS and capacity health", () => {
-  assert.deepEqual(evaluateMawddaMediaPlaneReadiness({
+  assert.deepEqual(evaluatex_moodMediaPlaneReadiness({
     config, health, nowMs: 110_000,
   }), {
     ready: true, deploymentId: config.deploymentId, checkedAtMs: 100_000,
   });
-  const failed = evaluateMawddaMediaPlaneReadiness({
+  const failed = evaluatex_moodMediaPlaneReadiness({
     config,
     health: { ...health, turnReachable: false, certificateValid: false },
     nowMs: 110_000,
@@ -117,7 +117,7 @@ test("rejects stale, future-dated and cross-deployment health evidence", () => {
     { ...health, checkedAtMs: 100_001 },
     { ...health, deploymentId: "another_sfu_2026" },
   ]) {
-    const result = evaluateMawddaMediaPlaneReadiness({
+    const result = evaluatex_moodMediaPlaneReadiness({
       config, health: altered, nowMs: 100_000,
     });
     assert.equal(result.ready, false);
@@ -125,7 +125,7 @@ test("rejects stale, future-dated and cross-deployment health evidence", () => {
 });
 
 test("disabled media plane remains unavailable even when every health check passes", () => {
-  const result = evaluateMawddaMediaPlaneReadiness({
+  const result = evaluatex_moodMediaPlaneReadiness({
     config: { ...config, enabled: false }, health, nowMs: 100_000,
   });
   assert.equal(result.ready, false);

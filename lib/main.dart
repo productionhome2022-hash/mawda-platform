@@ -9,9 +9,9 @@ import 'screens/auth_gate.dart';
 
 FirebaseOptions _firebaseOptionsForBuild() {
   // Safe default for development/emulators. Production release workflows must
-  // explicitly pass --dart-define=MAWDDA_FIREBASE_ENV=production.
+  // explicitly pass --dart-define=x_mood_FIREBASE_ENV=production.
   const environment = String.fromEnvironment(
-    'MAWDDA_FIREBASE_ENV',
+    'x_mood_FIREBASE_ENV',
     defaultValue: 'nonprod',
   );
   switch (environment) {
@@ -28,11 +28,11 @@ FirebaseOptions _firebaseOptionsForBuild() {
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(const MawdaPlatformApp());
+  runApp(const x_moodPlatformApp());
 }
 
-class MawdaPlatformApp extends StatelessWidget {
-  const MawdaPlatformApp({super.key});
+class x_moodPlatformApp extends StatelessWidget {
+  const x_moodPlatformApp({super.key});
 
   @override
   Widget build(BuildContext context) => MaterialApp(
@@ -84,17 +84,17 @@ class _FirebaseBootstrapScreenState extends State<_FirebaseBootstrapScreen> {
       }
 
       const environment = String.fromEnvironment(
-        'MAWDDA_FIREBASE_ENV',
+        'x_mood_FIREBASE_ENV',
         defaultValue: 'nonprod',
       );
       if (kIsWeb) {
         const siteKey = String.fromEnvironment(
-          'MAWDDA_APP_CHECK_WEB_SITE_KEY',
+          'x_mood_APP_CHECK_WEB_SITE_KEY',
           defaultValue: '',
         );
         if (siteKey.isEmpty) {
           throw StateError(
-            'MAWDDA_APP_CHECK_WEB_SITE_KEY is required for Web App Check.',
+            'x_mood_APP_CHECK_WEB_SITE_KEY is required for Web App Check.',
           );
         }
         await FirebaseAppCheck.instance.activate(

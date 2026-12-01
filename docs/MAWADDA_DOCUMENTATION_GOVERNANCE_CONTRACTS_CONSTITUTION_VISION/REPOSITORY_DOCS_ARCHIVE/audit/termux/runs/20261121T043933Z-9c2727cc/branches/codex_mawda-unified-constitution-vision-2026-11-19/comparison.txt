@@ -14,20 +14,20 @@ M	.github/workflows/X-MOOD PLATFORM-domain-regression.yml
 M	.github/workflows/validate.yml
 A	docs/ECONOMIC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md
 A	docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-M	docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
-M	docs/MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
-A	docs/MAWADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
-M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-A	docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
-M	docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md
-A	docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md
-M	docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-M	docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-M	docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
+M	docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md
+A	docs/x_mood_DECISION_CONTRACT_CROSSWALK_2026-11-19.md
+M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
+A	docs/x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md
+M	docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md
+A	docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md
+M	docs/x_mood_UNIFIED_CONSTITUTION_2026.md
+M	docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
+M	docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md
 A	docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md
-A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+A	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+A	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 M	firestore.rules
 M	functions/package.json
 M	functions/src/advertising-governance.ts
@@ -80,20 +80,20 @@ M	storage.rules
  .github/workflows/validate.yml                     |    5 +
  ...IC_PHASE_GITHUB_INTEGRATION_AUDIT_2026-11-18.md |   58 +
  docs/GROUP_CALL_P0_ENGINEERING_AUDIT_2026-11-19.md |   54 +
- .../MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md |   35 +
- docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md        |    2 +-
+ .../x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md |   35 +
+ docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md        |    2 +-
  ...WADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md |   19 +-
  ...WADDA_DECISION_CONTRACT_CROSSWALK_2026-11-19.md |  187 +++
- docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md    |   29 +-
+ docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md    |   29 +-
  ...ER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md |   10 +
- docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md    |   17 +-
- docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md    |  179 +++
- docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md          |   43 +-
- docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md       |   18 +-
- docs/MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md |    6 +-
+ docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md    |   17 +-
+ docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md    |  179 +++
+ docs/x_mood_UNIFIED_CONSTITUTION_2026.md          |   43 +-
+ docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md       |   18 +-
+ docs/x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md |    6 +-
  ...RNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md |  149 +++
- docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md         |   59 +
- docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md         |   84 ++
+ docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md         |   59 +
+ docs/testing/x_mood_TEST_CENTER_RUNBOOK.md         |   84 ++
  firestore.rules                                    |    6 +
  functions/package.json                             |    8 +-
  functions/src/advertising-governance.ts            |   77 +-
@@ -143,17 +143,17 @@ M	storage.rules
  64 files changed, 4761 insertions(+), 261 deletions(-)
 
 --- Whitespace / patch validation ---
-docs/MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md:9: trailing whitespace.
+docs/x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md:9: trailing whitespace.
 +**فرع التجميع:** `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`  
-docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:3: trailing whitespace.
+docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md:3: trailing whitespace.
 +**تاريخ اللقطة:** 19 نوفمبر 2026  
-docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:4: trailing whitespace.
+docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md:4: trailing whitespace.
 +**الفترة المطلوب حصرها:** 16–19 نوفمبر 2026  
-docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:5: trailing whitespace.
+docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md:5: trailing whitespace.
 +**فرع التجميع:** `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`  
-docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:6: trailing whitespace.
+docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md:6: trailing whitespace.
 +**الفرع الأم الذي بُنيت عليه اللقطة:** `codex/X-MOOD PLATFORM-full-platform-implementation`  
-docs/MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md:7: trailing whitespace.
+docs/x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md:7: trailing whitespace.
 +**SHA الأساس عند إنشاء فرع التجميع:** `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`  
 docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md:3: trailing whitespace.
 +**Decision date:** 2026-11-19  
@@ -249,8 +249,8 @@ d30ab3e0 docs: reconcile unified reference with owner decisions and PR evidence
 7997c974 feat/test: port server call entitlement policy functions/src/call-entitlements.ts
 36f3bb8a docs: remove duplicate crosswalk in favor of canonical master register
 fba9c3ba docs: add decision contract and governance crosswalk
-9bef43c2 docs: port isolated test center runbook docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
-d6a5ee44 docs: port isolated test center runbook docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
+9bef43c2 docs: port isolated test center runbook docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
+d6a5ee44 docs: port isolated test center runbook docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
 2b2fceff docs: update integration snapshot with selective code ports and blockers
 1337116a test: port owner-reviewed biometric workflow emulator coverage
 fdf06a30 docs: reconcile 19 November governance and economic decision conflicts

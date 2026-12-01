@@ -23,7 +23,7 @@ Do not label a capability production-ready based only on source files, CI succes
 ## Environment separation
 
 - Development and automated tests use the non-production Firebase project or isolated demo-* emulator project IDs.
-- Production builds must explicitly select MAWDA_FIREBASE_ENV=production.
+- Production builds must explicitly select x_mood_FIREBASE_ENV=production.
 - Never infer production from a missing environment variable. The safe default remains non-production.
 - Never use production member, wallet, message, media, retention, or payment data in integration tests.
 - Destructive tests must refuse production project IDs and production buckets.

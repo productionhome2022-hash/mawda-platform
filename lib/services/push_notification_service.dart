@@ -7,7 +7,7 @@ import 'package:flutter/foundation.dart';
 /// Registers device tokens only after an authenticated member session exists.
 /// Web push remains disabled until the owner supplies the Firebase Web VAPID key.
 class PushNotificationService {
-  static const _webVapidKey = String.fromEnvironment('MAWDA_FCM_VAPID_KEY');
+  static const _webVapidKey = String.fromEnvironment('x_mood_FCM_VAPID_KEY');
   StreamSubscription<String>? _tokenSubscription;
   StreamSubscription<RemoteMessage>? _foregroundSubscription;
   StreamSubscription<RemoteMessage>? _openedSubscription;
@@ -29,7 +29,7 @@ class PushNotificationService {
     void Function(RemoteMessage message)? onOpenedMessage,
   }) async {
     if (kIsWeb && _webVapidKey.isEmpty) {
-      debugPrint('X-MOOD PLATFORM push notifications are disabled: MAWDA_FCM_VAPID_KEY is not configured.');
+      debugPrint('X-MOOD PLATFORM push notifications are disabled: x_mood_FCM_VAPID_KEY is not configured.');
       return;
     }
     try {

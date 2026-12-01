@@ -1533,12 +1533,12 @@ index f996aee7..3a9e0bb4 100644
  const db = getFirestore();
  const TRANSFER_SETTINGS = db.doc("platformSettings/coinTransfers");
  const OWNER_REVIEW_AUDIT_HEAD = db.collection("adminAuditChainHeads").doc("ownerReview");
- const legalHoldExpiryEnabled = defineString("MAWDA_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
- const mawddaLegalPortalAppIds = defineString("MAWDDA_LEGAL_PORTAL_APP_IDS", { default: "" });
- const ownerAuditArchiveEnabled = defineString("MAWDA_AUDIT_ARCHIVE_ENABLED", { default: "false" });
- const ownerAuditArchiveBucketName = defineString("MAWDA_AUDIT_ARCHIVE_BUCKET", { default: "" });
- const mawddaTurnUrls = defineString("MAWDDA_TURN_URLS", { default: "" });
- const mawddaTurnSharedSecret = defineSecret("MAWDDA_TURN_SHARED_SECRET");
+ const legalHoldExpiryEnabled = defineString("x_mood_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
+ const x_moodLegalPortalAppIds = defineString("x_mood_LEGAL_PORTAL_APP_IDS", { default: "" });
+ const ownerAuditArchiveEnabled = defineString("x_mood_AUDIT_ARCHIVE_ENABLED", { default: "false" });
+ const ownerAuditArchiveBucketName = defineString("x_mood_AUDIT_ARCHIVE_BUCKET", { default: "" });
+ const x_moodTurnUrls = defineString("x_mood_TURN_URLS", { default: "" });
+ const x_moodTurnSharedSecret = defineSecret("x_mood_TURN_SHARED_SECRET");
  
  /**
   * Append a hash-linked owner-review audit event. A Firestore transaction
@@ -5908,7 +5908,7 @@ index f996aee7..3a9e0bb4 100644
  
  
  export const getCallIceConfiguration = onCall(
-   { secrets: [mawddaTurnSharedSecret] },
+   { secrets: [x_moodTurnSharedSecret] },
    async (request) => {
      const uid = requireAuthenticatedUid(request.auth?.uid);
      const callId = request.data?.callId;
@@ -5954,10 +5954,10 @@ index f996aee7..3a9e0bb4 100644
      const iceServers: Array<Record<string, unknown>> = [
        { urls: ["stun:stun.l.google.com:19302"] },
      ];
-     const urls = mawddaTurnUrls.value().split(",").map((value) => value.trim())
+     const urls = x_moodTurnUrls.value().split(",").map((value) => value.trim())
        .filter((value) => /^(turn|turns):[^\\s]+$/.test(value));
      if (urls.length > 0) {
-       const sharedSecret = mawddaTurnSharedSecret.value();
+       const sharedSecret = x_moodTurnSharedSecret.value();
        if (sharedSecret.length < 32) {
          throw new HttpsError("failed-precondition", "إعدادات خادم TURN غير مكتملة.");
        }
@@ -10269,7 +10269,7 @@ index 565c395e..62cfc80f 100644
  import '../widgets/chat_audio_controls.dart';
  import '../services/super_admin_security_service.dart';
  import 'room_events_screen.dart';
- import 'mawdda_call_screen.dart';
+ import 'x_mood_call_screen.dart';
  
  class ChatRoomScreen extends StatefulWidget {
    final String chatId;
@@ -10351,7 +10351,7 @@ index 565c395e..62cfc80f 100644
 +      if (priorRequestStatus == 'requested' || priorRequestStatus == 'rejected') return;
 +      if (priorRequestStatus == 'approved') {
 +        await Navigator.of(context).push(MaterialPageRoute(
-+          builder: (_) => MawddaCallScreen(
++          builder: (_) => x_moodCallScreen(
 +            callId: callId,
 +            scope: 'room',
 +            targetId: widget.chatId,
@@ -10446,7 +10446,7 @@ index 565c395e..62cfc80f 100644
 +      if (!mounted) return;
 +      if (approved) {
          await Navigator.of(context).push(MaterialPageRoute(
-           builder: (_) => MawddaCallScreen(
+           builder: (_) => x_moodCallScreen(
              callId: callId,
              scope: 'room',
              targetId: widget.chatId,
@@ -10471,7 +10471,7 @@ index 565c395e..62cfc80f 100644
  
    Future<void> _openRoomCall(String mode) async {
      await Navigator.of(context).push(MaterialPageRoute(
-       builder: (_) => MawddaCallScreen(
+       builder: (_) => x_moodCallScreen(
          callId: const Uuid().v4(),
          scope: 'room',
          targetId: widget.chatId,
@@ -11144,10 +11144,10 @@ index f266b557..36ecb7b1 100644
      ),
    );
  }
-diff --git a/lib/screens/mawdda_call_screen.dart b/lib/screens/mawdda_call_screen.dart
+diff --git a/lib/screens/x_mood_call_screen.dart b/lib/screens/x_mood_call_screen.dart
 index 4f5b7912..1ab8c142 100644
---- a/lib/screens/mawdda_call_screen.dart
-+++ b/lib/screens/mawdda_call_screen.dart
+--- a/lib/screens/x_mood_call_screen.dart
++++ b/lib/screens/x_mood_call_screen.dart
 @@ -1,353 +1,487 @@
  import 'dart:async';
  import 'dart:convert';
@@ -11156,8 +11156,8 @@ index 4f5b7912..1ab8c142 100644
  import 'package:flutter/material.dart';
  import 'package:flutter_webrtc/flutter_webrtc.dart';
  
- class MawddaCallScreen extends StatefulWidget {
-   const MawddaCallScreen({
+ class x_moodCallScreen extends StatefulWidget {
+   const x_moodCallScreen({
      super.key,
      required this.callId,
      required this.scope,
@@ -11175,10 +11175,10 @@ index 4f5b7912..1ab8c142 100644
    final bool outgoing;
  
    @override
-   State<MawddaCallScreen> createState() => _MawddaCallScreenState();
+   State<x_moodCallScreen> createState() => _x_moodCallScreenState();
  }
  
- class _MawddaCallScreenState extends State<MawddaCallScreen> {
+ class _x_moodCallScreenState extends State<x_moodCallScreen> {
    final FirebaseFunctions _functions = FirebaseFunctions.instance;
    final RTCVideoRenderer _localRenderer = RTCVideoRenderer();
    final Map<String, RTCVideoRenderer> _remoteRenderers = {};

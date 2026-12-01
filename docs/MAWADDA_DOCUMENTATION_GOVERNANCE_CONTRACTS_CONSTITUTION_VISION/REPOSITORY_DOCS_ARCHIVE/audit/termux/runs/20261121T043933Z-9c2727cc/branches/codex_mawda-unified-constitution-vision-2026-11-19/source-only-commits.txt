@@ -87,8 +87,8 @@ d30ab3e020fe11cc3e6de15cae999f6c2ad1b1f7	production home	2026-11-19T09:10:23+03:
 7997c974c70b4fc255cb67de3ab50fd2eb0176de	production home	2026-11-19T09:10:02+03:00	feat/test: port server call entitlement policy functions/src/call-entitlements.ts
 36f3bb8aecbf8794c936036c33477f93bae09a62	production home	2026-11-19T09:10:00+03:00	docs: remove duplicate crosswalk in favor of canonical master register
 fba9c3bacc67cb06d0c10be1a37699623f7d523a	production home	2026-11-19T09:09:35+03:00	docs: add decision contract and governance crosswalk
-9bef43c20c433aad651dc03e3b009a37a63f7a06	production home	2026-11-19T09:08:35+03:00	docs: port isolated test center runbook docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
-d6a5ee44991b7f880f2f7d612ee61f6f81e6a787	production home	2026-11-19T09:08:32+03:00	docs: port isolated test center runbook docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
+9bef43c20c433aad651dc03e3b009a37a63f7a06	production home	2026-11-19T09:08:35+03:00	docs: port isolated test center runbook docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
+d6a5ee44991b7f880f2f7d612ee61f6f81e6a787	production home	2026-11-19T09:08:32+03:00	docs: port isolated test center runbook docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
 2b2fceff8fcfa3fe70d5ba671904f0096cb1156e	production home	2026-11-19T09:08:17+03:00	docs: update integration snapshot with selective code ports and blockers
 1337116a1b9be0013924f16be4e1804e03cbefab	production home	2026-11-19T09:08:05+03:00	test: port owner-reviewed biometric workflow emulator coverage
 fdf06a308714844ac04dc56163990028686c6f59	production home	2026-11-19T09:07:45+03:00	docs: reconcile 19 November governance and economic decision conflicts

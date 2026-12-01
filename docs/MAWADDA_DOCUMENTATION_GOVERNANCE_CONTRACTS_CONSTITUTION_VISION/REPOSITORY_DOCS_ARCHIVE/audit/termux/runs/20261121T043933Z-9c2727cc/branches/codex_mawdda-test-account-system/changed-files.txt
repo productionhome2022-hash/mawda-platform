@@ -1,7 +1,7 @@
 A	.github/workflows/X-MOOD PLATFORM-test-center.yml
 M	.gitignore
-A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+A	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+A	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 M	functions/package.json
 A	functions/scripts/seed-test-accounts.cjs
 A	functions/test/feature-coverage-matrix.test.js

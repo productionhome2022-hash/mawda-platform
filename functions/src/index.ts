@@ -5,7 +5,7 @@ import { validateGroupCallEntitlementPolicy, isGroupCallBillingCollectionEnabled
 import { assertPlatformRoleCapacity, platformRoleCapacity, PLATFORM_ROLE_CAPACITY, type NumberedPlatformRole } from "./platform-role-identities";
 import { getApps, initializeApp } from "firebase-admin/app";
 import { validateCallRequest, validateCallSignal, canTransitionCall, isCallMemberBusyInSession, CALL_RING_TIMEOUT_MS, CALL_SIGNAL_MAX_AGE_MS, CALL_SIGNAL_MAX_PER_CALLER } from "./call-signaling";
-import { validateMawddaTurnUrls } from "./X-MOOD PLATFORM-media-plane";
+import { validatex_moodTurnUrls } from "./X-MOOD PLATFORM-media-plane";
 import { getAuth, type UserRecord } from "firebase-admin/auth";
 import { getMessaging } from "firebase-admin/messaging";
 import { getStorage } from "firebase-admin/storage";
@@ -171,12 +171,12 @@ const CALL_USAGE_POLICY = db.doc("platformSettings/callUsagePolicy");
 const FEATURED_AD_REWARD_POLICY_SETTINGS = db.doc("platformSettings/featuredAdRewardPolicy");
 const TRANSFER_SETTINGS = db.doc("platformSettings/coinTransfers");
 const OWNER_REVIEW_AUDIT_HEAD = db.collection("adminAuditChainHeads").doc("ownerReview");
-const legalHoldExpiryEnabled = defineString("MAWDA_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
-const mawddaLegalPortalAppIds = defineString("MAWDDA_LEGAL_PORTAL_APP_IDS", { default: "" });
-const ownerAuditArchiveEnabled = defineString("MAWDA_AUDIT_ARCHIVE_ENABLED", { default: "false" });
-const ownerAuditArchiveBucketName = defineString("MAWDA_AUDIT_ARCHIVE_BUCKET", { default: "" });
-const mawddaTurnUrls = defineString("MAWDDA_TURN_URLS", { default: "" });
-const mawddaTurnSharedSecret = defineSecret("MAWDDA_TURN_SHARED_SECRET");
+const legalHoldExpiryEnabled = defineString("x_mood_LEGAL_HOLD_EXPIRY_ENABLED", { default: "false" });
+const x_moodLegalPortalAppIds = defineString("x_mood_LEGAL_PORTAL_APP_IDS", { default: "" });
+const ownerAuditArchiveEnabled = defineString("x_mood_AUDIT_ARCHIVE_ENABLED", { default: "false" });
+const ownerAuditArchiveBucketName = defineString("x_mood_AUDIT_ARCHIVE_BUCKET", { default: "" });
+const x_moodTurnUrls = defineString("x_mood_TURN_URLS", { default: "" });
+const x_moodTurnSharedSecret = defineSecret("x_mood_TURN_SHARED_SECRET");
 
 /**
  * Append a hash-linked owner-review audit event. A Firestore transaction
@@ -275,7 +275,7 @@ async function sendPushToMember(
     const response = await getMessaging().sendEachForMulticast({
       tokens: tokenDocs.map((doc) => doc.data().token as string),
       notification: { title, body }, data,
-      android: { priority: "high", notification: { channelId: "mawda_messages" } },
+      android: { priority: "high", notification: { channelId: "x_mood_messages" } },
       webpush: { headers: { TTL: "60" } },
     });
     const batch = db.batch();
@@ -293,7 +293,7 @@ async function sendPushToMember(
   }
 }
 function requireWebPortalAccess(request: { app?: { appId?: string } | null }): void {
-  if (!isAllowedLegalPortalAppId(request.app?.appId, mawddaLegalPortalAppIds.value())) {
+  if (!isAllowedLegalPortalAppId(request.app?.appId, x_moodLegalPortalAppIds.value())) {
     throw new HttpsError(
       "failed-precondition",
       "هذه الخدمة متاحة حصراً عبر بوابة X-MOOD PLATFORM على الويب.",
@@ -4825,7 +4825,7 @@ export const archiveOwnerReviewAuditLogs = onSchedule(
     }
     const bucketName = ownerAuditArchiveBucketName.value().trim();
     if (!bucketName) {
-      throw new Error("MAWDA_AUDIT_ARCHIVE_BUCKET_REQUIRED");
+      throw new Error("x_mood_AUDIT_ARCHIVE_BUCKET_REQUIRED");
     }
 
     const bucket = getStorage().bucket(bucketName);
@@ -5062,7 +5062,7 @@ export const archiveAdditionalAuditCollections = onSchedule(
   async () => {
     if (ownerAuditArchiveEnabled.value().trim().toLowerCase() !== "true") return;
     const bucketName = ownerAuditArchiveBucketName.value().trim();
-    if (!bucketName) throw new Error("MAWDA_AUDIT_ARCHIVE_BUCKET_REQUIRED");
+    if (!bucketName) throw new Error("x_mood_AUDIT_ARCHIVE_BUCKET_REQUIRED");
     const bucket = getStorage().bucket(bucketName);
     const [bucketMetadata] = await bucket.getMetadata();
     validateLockedAuditArchiveBucket(bucketMetadata);
@@ -12085,7 +12085,7 @@ export const endCall = onCall(async (request) => {
 
 
 export const getCallIceConfiguration = onCall(
-  { secrets: [mawddaTurnSharedSecret] },
+  { secrets: [x_moodTurnSharedSecret] },
   async (request) => {
     const uid = requireAuthenticatedUid(request.auth?.uid);
     const callId = request.data?.callId;
@@ -12133,12 +12133,12 @@ export const getCallIceConfiguration = onCall(
     ];
     let urls: string[];
     try {
-      urls = validateMawddaTurnUrls(mawddaTurnUrls.value());
+      urls = validatex_moodTurnUrls(x_moodTurnUrls.value());
     } catch {
       throw new HttpsError("failed-precondition", "إعدادات TURN غير صالحة؛ تعذر إعداد الاتصال.");
     }
     if (urls.length > 0) {
-      const sharedSecret = mawddaTurnSharedSecret.value();
+      const sharedSecret = x_moodTurnSharedSecret.value();
       if (sharedSecret.length < 32) {
         throw new HttpsError("failed-precondition", "إعدادات خادم TURN غير مكتملة.");
       }

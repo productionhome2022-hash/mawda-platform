@@ -31,9 +31,9 @@
 
 ## المراجع الرسمية
 
-1. [الرؤية الشاملة](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md) — نطاق المنتج وتجربة المستخدم والأنظمة.
-2. [الدستور](MAWADDA_PRODUCT_CONSTITUTION.md) — قواعد ملزمة للمنتج والأمن والاقتصاد والحوكمة.
-3. [العلامة وتجربة المنتج](MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md) — الهوية والألوان والشعار والخلفيات.
+1. [الرؤية الشاملة](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md) — نطاق المنتج وتجربة المستخدم والأنظمة.
+2. [الدستور](x_mood_PRODUCT_CONSTITUTION.md) — قواعد ملزمة للمنتج والأمن والاقتصاد والحوكمة.
+3. [العلامة وتجربة المنتج](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md) — الهوية والألوان والشعار والخلفيات.
 4. [خطة المراحل السبع](SEVEN_PHASE_EXECUTION_PLAN.md) — ترتيب التسليم والمخرجات.
 5. [التتبع الهندسي التفصيلي](IMPLEMENTATION_TRACEABILITY.md) — المتطلبات الفنية والاختبارات.
 6. [قائمة قبول الإطلاق](RELEASE_READINESS_CHECKLIST.md) — بوابات القبول.
@@ -133,7 +133,7 @@
 
 ## Approved owner amendments — 15 November 2026
 
-The following decisions are binding and are also specified in [the Master Development Charter](MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md). They must be linked to code, tests and evidence before their implementation status can be raised.
+The following decisions are binding and are also specified in [the Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md). They must be linked to code, tests and evidence before their implementation status can be raised.
 
 | ID | Approved decision | Required implementation / acceptance gate | Status |
 |---|---|---|---|
@@ -227,11 +227,11 @@ The following decisions are binding and are also specified in [the Master Develo
 
 The owner reaffirmed that desktop PWA installation and usable experiences across conventional operating systems, screen sizes and input methods are foundational launch requirements, equivalent in priority to Android APK availability.
 
-- Public pre-authentication login portal: `lib/widgets/mawdda_app_downloads.dart` now exposes Android release status, desktop/mobile web install guidance, and an iOS coming-soon dialog with a web fallback. Android remains disabled unless a release URL is explicitly configured.
+- Public pre-authentication login portal: `lib/widgets/x_mood_app_downloads.dart` now exposes Android release status, desktop/mobile web install guidance, and an iOS coming-soon dialog with a web fallback. Android remains disabled unless a release URL is explicitly configured.
 - Browser install experience: `web/install-prompt.js` captures `beforeinstallprompt`, defers the native prompt until a user click, detects standalone mode, hides after `appinstalled`, and supplies platform-specific fallback guidance for desktop browsers, Android and iOS Safari.
 - PWA shell: `web/manifest.json` declares standalone display, 192/512 SVG icons and display fallbacks; `web/index.html` carries PWA metadata and iOS home-screen metadata. These source declarations are not yet proof of installability on every target browser.
 - iOS native app: explicitly deferred for the current experimental launch. The portal must not expose an iOS download URL; pressing iOS opens the coming-soon/web-fallback notice.
-- Tests added: `test/widgets/mawdda_app_downloads_test.dart` covers the Android disabled state, iOS notice and web-install guidance. These tests have not yet been executed on the current head.
+- Tests added: `test/widgets/x_mood_app_downloads_test.dart` covers the Android disabled state, iOS notice and web-install guidance. These tests have not yet been executed on the current head.
 - Remaining acceptance: exact-head Flutter CI; built Web artifact inspection; Chrome/Edge/Firefox/Safari installability matrix; Windows/macOS/Linux PWA install smoke tests; Android Chrome install smoke test; iPhone/iPad Safari Add to Home Screen smoke test; icon validation; service-worker/offline/update checks; private-data cache isolation; responsive, touch, keyboard, accessibility and localization acceptance.
 - Android signing: `.github/workflows/android-signed-release.yml` provides a manual, development-branch-only signed Release build that expects the owner's existing JKS and passwords as GitHub Actions secrets and checks the APK signer fingerprint. It has not been run and no signed APK is currently evidenced. The keystore remains local to the owner's Termux environment; only verification output was shared. The owner-required encrypted backups and explicit secret-provisioning approval remain prerequisites. No keystore or password is committed or modified.
 
@@ -353,14 +353,14 @@ This amendment records policy approval only. It does not establish that code, te
 | ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع X-MOOD PLATFORM؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
 | LAUNCH-CLOUD-001 | عدم تفعيل Blaze أو خدمات/اشتراكات مدفوعة أو إجراء نشر/تغيير إنتاجي دون موافقة منفصلة وتقدير تكلفة وأهلية | قرار موثق؛ لم يتم تفعيل فوترة أو نشر إنتاجي ضمن هذا التغيير |
 
-**مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
+**مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
 
 
 ## ANDROID-REL-004 — منع إصدار Android المرتبط ببيئة Firebase غير الإنتاجية (17 نوفمبر 2026)
 
-- إعداد Flutter الافتراضي `MAWDDA_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
-- يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `MAWDDA_FIREBASE_ENV=production` صراحة.
-- يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
+- إعداد Flutter الافتراضي `x_mood_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
+- يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `x_mood_FIREBASE_ENV=production` صراحة.
+- يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `x_mood_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
 - أُضيف تحقق آلي لهويات Android وiOS الإنتاجية في `functions/scripts/validate-firebase-config.cjs` واختبارات لها. غياب ملف Google Services الإنتاجي أو عدم التطابق يمنع بناء الإصدار.
 - لم يُقدّم المالك بعد سر ملف Google Services الإنتاجي في هذه المراجعة، ولذلك لم يُشغّل workflow الموقّع ولم تُنتج حزم Release.
 
@@ -449,7 +449,7 @@ The owner has explicitly clarified the following binding implementation requirem
 
 **بوابة القبول الهندسي:** كل بناء واختبار يسجل SHA وworkflow/run IDs ونتائج الوظائف. نجاح CI لا يساوي قبول الأجهزة أو التشغيل الحي أو الجاهزية للإطلاق. لا نشر أو تعديل إنتاج أو تفعيل فوترة بموجب هذا القرار.
 
-**المرجع التنفيذي:** [سياسة فرع التطوير الموحد الواحد وخطة المصالحة والتنفيذ](MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md).
+**المرجع التنفيذي:** [سياسة فرع التطوير الموحد الواحد وخطة المصالحة والتنفيذ](x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md).
 
 
 ## GOV-QA-001 — الفحص العميق والتدقيق والاختبار عبر GitHub (20 نوفمبر 2026)
@@ -460,7 +460,7 @@ The owner has explicitly clarified the following binding implementation requirem
 
 **بوابة القبول:** لا قبول كامل عند وجود فشل أو اختبار إلزامي غير منفذ أو تحذير أمني جوهري غير محسوم. تُسجل قيود الحصص المجانية وتستخدم البدائل المجانية؛ لا تجاوز للحصص ولا تفعيل billing أو خدمات/runner مدفوعة أو موارد إنتاجية دون موافقة مستقلة. لا يُدّعى تنفيذ اختبار غير مشغّل فعلياً، ولا تحل CI محل اختبارات الأجهزة الحقيقية أو المراجعة البشرية المتخصصة.
 
-**الارتباط:** هذا القرار مكمل لـGOV-DEV-001، ويلزم الفرع الموحد الوحيد `codex/X-MOOD PLATFORM-full-platform-implementation`. المرجع التفصيلي: `docs/MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md`، القسم 11.
+**الارتباط:** هذا القرار مكمل لـGOV-DEV-001، ويلزم الفرع الموحد الوحيد `codex/X-MOOD PLATFORM-full-platform-implementation`. المرجع التفصيلي: `docs/x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md`، القسم 11.
 
 **الحالة:** قاعدة حوكمة معتمدة وموثقة؛ لا تمثل بحد ذاتها شهادة أن جميع مكونات المنصة قد اجتازت هذه الاختبارات.
 
@@ -472,9 +472,9 @@ The owner has explicitly clarified the following binding implementation requirem
 - نُقل دليل CI الفريد لتوسعة Validate X-MOOD PLATFORM، وأُغلقت PRs #26 و#30 و#34 و#35 و#55 كطلبات مكررة/متجاوزة بعد توثيق سبب الإغلاق، مع إبقاء فروعها وتاريخها.
 - PR #85 أعيد إلى Draft بعد فشل الاختبارات على SHA المصدر؛ فشل scanner callback test وفشل biometric emulator test. لا دمج حتى إصلاح الفشل وإعادة التحقق.
 - PR #31 لتسعير المكالمات الجماعية، وPRs #32/#33 للحوكمة والبيومتري، وPR #39 للخطة الوثائقية، ومصادر الاقتصاد والإعلانات والملصقات، ما زالت تحتاج مصالحة دلالية واختبارات/قرارات محددة؛ لا تُعد مدمجة.
-- على SHA `3d4c3d7d0c2a239fa9fab47e8aadee26f349f154` نجح Validate X-MOOD PLATFORM run `44795349191` وMawdda domain regression run `44795349255`. هذا دليل exact-head لذلك SHA، لا شهادة اكتمال كل المنصة.
+- على SHA `3d4c3d7d0c2a239fa9fab47e8aadee26f349f154` نجح Validate X-MOOD PLATFORM run `44795349191` وx_mood domain regression run `44795349255`. هذا دليل exact-head لذلك SHA، لا شهادة اكتمال كل المنصة.
 - لا دمج إلى `main` أو نشر أو تعديل Firebase الإنتاجي أو تفعيل فوترة. لا حذف فروع أو force-push.
-- **الحالة العامة:** المصالحة الشاملة مستمرة وغير مكتملة؛ مرجع التنفيذ الوحيد يبقى `codex/X-MOOD PLATFORM-full-platform-implementation`. التفاصيل وقوائم الفروع والموانع في القسم 12 من `MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md`.
+- **الحالة العامة:** المصالحة الشاملة مستمرة وغير مكتملة؛ مرجع التنفيذ الوحيد يبقى `codex/X-MOOD PLATFORM-full-platform-implementation`. التفاصيل وقوائم الفروع والموانع في القسم 12 من `x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md`.
 
 
 ### BIO-002 — Owner reaffirmation and supersession of biometric proof conflicts (2026-11-20)
@@ -530,10 +530,10 @@ The owner has explicitly clarified the following binding implementation requirem
 
 **نوع السجل:** إجراء توثيقي/تحريري على فرع التطوير؛ لا يغير بذاته حالة أي قرار منتج ولا يمنح موافقة قانونية أو تشغيلية جديدة.
 
-- نُقح [دستور X-MOOD PLATFORM الموحد الشامل](MAWADDA_UNIFIED_CONSTITUTION_2026.md) إلى الإصدار 2.0، مع فصل السياسات عن وصف المنتج، وتوحيد المصطلحات، وإظهار المسائل المعلقة وحدود الصلاحيات.
-- نُقحت [الرؤية الشاملة الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md) إلى الإصدار 2.0 لتكون مرجع نطاق المنتج وتجربة العضو وتكامل المجالات.
-- أُنشئ [سجل توحيد الدستور والرؤية والتعديلات](MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md) لربط التواريخ والمصادر والتعديلات وحالاتها.
-- حُدّث [قسم التوثيق المركزي](MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md) والفهرس الرئيسي وسجل المصادر.
+- نُقح [دستور X-MOOD PLATFORM الموحد الشامل](x_mood_UNIFIED_CONSTITUTION_2026.md) إلى الإصدار 2.0، مع فصل السياسات عن وصف المنتج، وتوحيد المصطلحات، وإظهار المسائل المعلقة وحدود الصلاحيات.
+- نُقحت [الرؤية الشاملة الموحدة](x_mood_UNIFIED_PLATFORM_VISION_2026.md) إلى الإصدار 2.0 لتكون مرجع نطاق المنتج وتجربة العضو وتكامل المجالات.
+- أُنشئ [سجل توحيد الدستور والرؤية والتعديلات](x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md) لربط التواريخ والمصادر والتعديلات وحالاتها.
+- حُدّث [قسم التوثيق المركزي](x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md) والفهرس الرئيسي وسجل المصادر.
 - بقيت الدساتير والرؤى الأصلية محفوظة كمصادر تاريخية؛ ولم تُحذف أو تُستبدل العقود أو النسخ الموقعة.
 
 **الحالة:** تنقيح وثائقي منفذ على فرع التطوير؛ الإصداران 2.0 ينتظران اعتماد المالك. لا يثبت هذا السجل اكتمال تنفيذ أي ميزة أو نجاح اختبار.
@@ -542,8 +542,8 @@ The owner has explicitly clarified the following binding implementation requirem
 ## DOC-RECON-001 — المصالحة الدلالية والسياسات والاختبارات (2026-11-21)
 
 - **النوع:** إجراء توثيقي ومصالحة مرجعية؛ لا ينشئ قرار منتج جديداً ولا يرفع المقترحات إلى قرارات معتمدة.
-- **المصادر:** `MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md`، `MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md`، `IMPLEMENTATION_TRACEABILITY.md`، `DEVELOPMENT_AND_SIMULATION_BOUNDARY.md`، `RELEASE_READINESS_CHECKLIST.md`، `SEVEN_PHASE_EXECUTION_PLAN.md`، هذا السجل، والقسم المركزي.
-- **المخرجات:** `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/SEMANTIC_RECONCILIATION_REGISTER_2026.md` و`MASTER_SOURCE_RECONCILIATION.tsv`؛ خريطة معرفات ثابتة لـ1,133 مساراً في لقطة الجرد الحالية، مع فصل المراجع المركزية التي خضعت للمصالحة عن المصادر التي لم تكتمل مراجعتها الفردية.
+- **المصادر:** `x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md`، `x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md`، `IMPLEMENTATION_TRACEABILITY.md`، `DEVELOPMENT_AND_SIMULATION_BOUNDARY.md`، `RELEASE_READINESS_CHECKLIST.md`، `SEVEN_PHASE_EXECUTION_PLAN.md`، هذا السجل، والقسم المركزي.
+- **المخرجات:** `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/SEMANTIC_RECONCILIATION_REGISTER_2026.md` و`MASTER_SOURCE_RECONCILIATION.tsv`؛ خريطة معرفات ثابتة لـ1,133 مساراً في لقطة الجرد الحالية، مع فصل المراجع المركزية التي خضعت للمصالحة عن المصادر التي لم تكتمل مراجعتها الفردية.
 - **الحالة:** منفذ توثيقياً على فرع التطوير؛ المصالحة الدلالية الشاملة لكل مصدر لم تُغلق بعد. لا اختبارات برمجية شُغلت في هذه الجولة.
 - **الحدود:** لا دمج إلى `main`، ولا نشر، ولا تعديل إنتاج/Firebase أو فوترة أو حذف مصادر. يبقى اعتماد الدستور والرؤية 2.0 بيد المالك.
 
@@ -612,7 +612,7 @@ The owner has explicitly clarified the following binding implementation requirem
 
 تم توحيد نص قرار المصدر الوحيد للحقيقة، وحدود مستودع المحاكاة، وسياسة اختبارات GitHub الداخلية، ومعايير جاهزية Full Platform للدمج مع `main`، وخطة التنفيذ والحذف، في الوثيقة الحاكمة الوحيدة:
 
-[`MAWDDA_SINGLE_SOURCE_OF_TRUTH_AND_CONSOLIDATION_POLICY_2026.md`](MAWDDA_SINGLE_SOURCE_OF_TRUTH_AND_CONSOLIDATION_POLICY_2026.md).
+[`x_mood_SINGLE_SOURCE_OF_TRUTH_AND_CONSOLIDATION_POLICY_2026.md`](x_mood_SINGLE_SOURCE_OF_TRUTH_AND_CONSOLIDATION_POLICY_2026.md).
 
 هذا السجل يحتفظ بمعرّفي القرار لأغراض التتبع فقط؛ النص التنفيذي الكامل والمرجع الواجب تطبيقه موجود في الوثيقة الموحدة. عند أي تعديل لاحق، تُحدّث الوثيقة الموحدة أولاً ويُحدّث هذا المرجع المختصر معها، ولا تُنشأ نسخة سياسة موازية.
 ## GOV-OWNER-003 — Final Super Owner sovereignty and implementation alignment (2026-11-27)

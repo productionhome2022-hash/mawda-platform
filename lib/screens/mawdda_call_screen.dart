@@ -5,8 +5,8 @@ import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_webrtc/flutter_webrtc.dart';
 
-class MawddaCallScreen extends StatefulWidget {
-  const MawddaCallScreen({
+class x_moodCallScreen extends StatefulWidget {
+  const x_moodCallScreen({
     super.key,
     required this.callId,
     required this.scope,
@@ -24,10 +24,10 @@ class MawddaCallScreen extends StatefulWidget {
   final bool outgoing;
 
   @override
-  State<MawddaCallScreen> createState() => _MawddaCallScreenState();
+  State<x_moodCallScreen> createState() => _x_moodCallScreenState();
 }
 
-class _MawddaCallScreenState extends State<MawddaCallScreen> {
+class _x_moodCallScreenState extends State<x_moodCallScreen> {
   final FirebaseFunctions _functions = FirebaseFunctions.instance;
   final RTCVideoRenderer _localRenderer = RTCVideoRenderer();
   final Map<String, RTCVideoRenderer> _remoteRenderers = {};

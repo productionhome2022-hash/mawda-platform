@@ -205,7 +205,7 @@ This section supersedes earlier "latest" references above when they identify an 
 - Do not mark the phases complete based only on emulator/CI success.
 
 ### Owner-side Firebase evidence still required
-The next owner-side read-only verification is to reconcile the Storage bucket identity. The repository's historical owner-supplied configuration record lists `mawda-app-2026.appspot.com`, while the current FlutterFire-generated Android/iOS/Web options and Android services file name `mawda-app-2026.firebasestorage.app`. Neither value should be silently substituted for the other. Confirm the actual bucket(s) in Firebase Console / Google Cloud Storage, then validate Functions runtime default bucket, `MAWDA_MEDIA_BUCKET_NAME`, bucket IAM, CORS and a disposable non-production upload/finalize/read/delete journey. No production bucket mutation is authorized by this checklist.
+The next owner-side read-only verification is to reconcile the Storage bucket identity. The repository's historical owner-supplied configuration record lists `mawda-app-2026.appspot.com`, while the current FlutterFire-generated Android/iOS/Web options and Android services file name `mawda-app-2026.firebasestorage.app`. Neither value should be silently substituted for the other. Confirm the actual bucket(s) in Firebase Console / Google Cloud Storage, then validate Functions runtime default bucket, `x_mood_MEDIA_BUCKET_NAME`, bucket IAM, CORS and a disposable non-production upload/finalize/read/delete journey. No production bucket mutation is authorized by this checklist.
 
 ### Work still required before Phase 1/2 closure
 - Live non-production GCS signed URL, object generation, CORS, expiry/replay and deletion tests.
@@ -238,7 +238,7 @@ This is a verified baseline only. It predates later Flutter owner/member ad UI, 
 - Member reward center and locked viewer; session restoration and short-lived signed delivery for approved image/GIF derivatives.
 - Video campaign publishing is intentionally blocked until the in-app player and device lifecycle acceptance exist. Home placement is intentionally blocked until its member UI exists.
 - No external ad provider is connected. Platform-managed campaigns remain provider-independent.
-- Exact code/test details and limits are recorded in `docs/MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md`.
+- Exact code/test details and limits are recorded in `docs/x_mood_ADVERTISING_AND_REWARDS_SPEC.md`.
 
 ### Latest validation state
 - The full validation run for the new owner/member screens, media-purpose policy, creative binding and updated heartbeat rules was queued as run `43630952416` on commit `eac5801d59c68f0b02312b0ed8c780cf210d2495`.

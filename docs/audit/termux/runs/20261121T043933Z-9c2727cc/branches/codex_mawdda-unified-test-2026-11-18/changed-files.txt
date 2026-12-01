@@ -3,10 +3,10 @@ A	docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md
 A	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 A	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 M	docs/IMPLEMENTATION_TRACEABILITY.md
-M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 A	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
-A	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-A	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+A	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+A	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 M	firestore.indexes.json
 M	functions/package.json
 A	functions/src/capacity-media-management.ts
@@ -53,7 +53,7 @@ M	lib/screens/direct_chat_screen.dart
 M	lib/screens/economy_pricing_screen.dart
 M	lib/screens/featured_ads_screen.dart
 A	lib/screens/gift_coins_screen.dart
-M	lib/screens/mawdda_call_screen.dart
+M	lib/screens/x_mood_call_screen.dart
 M	lib/screens/media_workspace_screen.dart
 A	lib/screens/member_gift_history_screen.dart
 M	lib/screens/owner_advertising_intake_screen.dart
@@ -67,7 +67,7 @@ M	lib/screens/shop_screen.dart
 M	lib/screens/super_admin_screen.dart
 M	lib/screens/wallet_screen.dart
 M	lib/services/member_media_upload_service.dart
-A	lib/widgets/mawdda_sticker_widgets.dart
+A	lib/widgets/x_mood_sticker_widgets.dart
 M	pubspec.yaml
 M	scanner/processors.js
 M	scanner/security.js

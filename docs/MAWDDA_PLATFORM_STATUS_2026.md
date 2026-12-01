@@ -147,7 +147,7 @@ Code review of the proposed room-join mitigation confirms:
 - `joinRoom` is idempotent for an already-created membership: its transaction checks the membership document and returns before incrementing `memberCount`. This makes retry after an ambiguous transient failure safe against duplicate membership/count increments.
 - Progress is logged every 250 room joins.
 
-No further code change was justified by this review. The mitigation is **reviewed and unit-tested**, not yet proven by a full end-to-end 5,000-persona run. The lab's `Run 5,000-persona simulation` workflow is manual-dispatch only and requires the private read-only `MAWDDA_PLATFORM_READ_TOKEN` secret. The available GitHub connection can read workflow runs but does not expose a workflow-dispatch action, so this audit did not start the full simulation.
+No further code change was justified by this review. The mitigation is **reviewed and unit-tested**, not yet proven by a full end-to-end 5,000-persona run. The lab's `Run 5,000-persona simulation` workflow is manual-dispatch only and requires the private read-only `x_mood_PLATFORM_READ_TOKEN` secret. The available GitHub connection can read workflow runs but does not expose a workflow-dispatch action, so this audit did not start the full simulation.
 
 The next acceptance evidence must be a successful manual lab run pinned to the immutable primary-platform SHA `040c8c383e58b7a41b3a3d88d9cfb88231881aae`, with its run ID, elapsed time, complete 5,000/5,000 lifecycle coverage and uploaded report recorded. Keep lab PR #2 Draft/unmerged until the owner-authorized review/merge process is completed. No merge, deployment, live Firebase mutation, billing activation or production operation is authorized by this audit.
 
@@ -245,7 +245,7 @@ Implemented in source:
 - Authenticated call creation, acceptance/rejection, cancellation/end, active-call lookup, ring expiry and scheduled stale-signal cleanup.
 - Server-side membership checks for direct chats and rooms, account standing, age-band compatibility, mutual block checks, and atomic per-member active-call locks to prevent overlapping calls.
 - Caller-only SDP offers, recipient-only SDP answers, recipient-scoped ICE signaling, per-peer monotonic sequence numbers, bounded payloads, replay protection and participant leave handling.
-- Per-call ICE configuration with public STUN and optional short-lived TURN REST credentials generated from the `MAWDDA_TURN_SHARED_SECRET` secret and `MAWDDA_TURN_URLS` parameter.
+- Per-call ICE configuration with public STUN and optional short-lived TURN REST credentials generated from the `x_mood_TURN_SHARED_SECRET` secret and `x_mood_TURN_URLS` parameter.
 - Flutter WebRTC audio/video UI, local media controls, targeted peer connections for room calls, incoming-call notification routing, and Android/iOS camera/microphone permissions.
 - Unit and Firestore-emulator integration coverage, including direct calls, room peer isolation, active-member locking, and participant departure. The explicit coverage journey is `CALL-001` in `functions/test/fixtures/feature-coverage-matrix.json`.
 

@@ -8,11 +8,11 @@ import 'package:image_picker/image_picker.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:uuid/uuid.dart';
 import '../services/member_media_upload_service.dart';
-import '../widgets/mawdda_sticker_widgets.dart';
+import '../widgets/x_mood_sticker_widgets.dart';
 import '../widgets/chat_audio_controls.dart';
 import '../services/super_admin_security_service.dart';
 import 'room_events_screen.dart';
-import 'mawdda_call_screen.dart';
+import 'x_mood_call_screen.dart';
 
 class ChatRoomScreen extends StatefulWidget {
   final String chatId;
@@ -116,7 +116,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
       });
       if (accepted == true && mounted) {
         await Navigator.of(context).push(MaterialPageRoute(
-          builder: (_) => MawddaCallScreen(
+          builder: (_) => x_moodCallScreen(
             callId: callId,
             scope: 'room',
             targetId: widget.chatId,
@@ -136,7 +136,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
 
   Future<void> _openRoomCall(String mode) async {
     await Navigator.of(context).push(MaterialPageRoute(
-      builder: (_) => MawddaCallScreen(
+      builder: (_) => x_moodCallScreen(
         callId: const Uuid().v4(),
         scope: 'room',
         targetId: widget.chatId,
@@ -218,7 +218,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
 
   Future<void> _pickAndSendSticker() async {
     if (_sending) return;
-    final selected = await showMawddaStickerPicker(context: context, service: _mediaService);
+    final selected = await showx_moodStickerPicker(context: context, service: _mediaService);
     if (selected == null || !mounted) return;
     setState(() => _sending = true);
     try {
@@ -300,7 +300,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
         roomId: widget.chatId,
         mediaId: mediaId,
         messageId: messageId,
-        suggestedName: 'mawdda_room_media',
+        suggestedName: 'x_mood_room_media',
       );
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
@@ -537,7 +537,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
                                 ),
                                 const SizedBox(height: 4),
                                 if (message['type'] == 'sticker')
-                  MawddaStickerMessage(
+                  x_moodStickerMessage(
                     service: _mediaService,
                     packId: message['stickerPackId'] as String? ?? '',
                     stickerId: message['stickerId'] as String? ?? '',

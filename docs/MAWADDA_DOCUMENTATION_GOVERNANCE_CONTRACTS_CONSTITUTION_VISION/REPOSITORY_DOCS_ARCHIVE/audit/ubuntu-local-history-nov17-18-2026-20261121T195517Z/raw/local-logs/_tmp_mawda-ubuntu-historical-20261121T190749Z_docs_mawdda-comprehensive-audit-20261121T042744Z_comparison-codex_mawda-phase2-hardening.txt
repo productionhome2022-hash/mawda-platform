@@ -1,4 +1,4 @@
-SOURCE: /tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawda-phase2-hardening.txt
+SOURCE: /tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-phase2-hardening.txt
 MODIFIED: 2026-11-21 22:08:07.530225316 +0300
 Compared branch: codex/X-MOOD PLATFORM-phase2-hardening
 Target branch: codex/X-MOOD PLATFORM-full-platform-implementation

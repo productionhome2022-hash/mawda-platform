@@ -12,7 +12,7 @@
 
 1. من Firebase Console للمشروع التجريبي، افتح Project settings ثم Cloud Messaging ثم Web Push certificates.
 2. أنشئ أو انسخ مفتاح Web Push public key (VAPID).
-3. أضف المفتاح في GitHub Repository Variables بالاسم `MAWDA_FCM_VAPID_KEY`.
+3. أضف المفتاح في GitHub Repository Variables بالاسم `x_mood_FCM_VAPID_KEY`.
 4. أعد بناء تطبيق الويب عبر GitHub Actions. لا تضع المفتاح الخاص أو بيانات خدمة في ملفات المستودع.
 5. اختبر السماح بالإشعارات في متصفح يدعم FCM، ثم أرسل رسالة اختبار بين حسابين تجريبيين.
 

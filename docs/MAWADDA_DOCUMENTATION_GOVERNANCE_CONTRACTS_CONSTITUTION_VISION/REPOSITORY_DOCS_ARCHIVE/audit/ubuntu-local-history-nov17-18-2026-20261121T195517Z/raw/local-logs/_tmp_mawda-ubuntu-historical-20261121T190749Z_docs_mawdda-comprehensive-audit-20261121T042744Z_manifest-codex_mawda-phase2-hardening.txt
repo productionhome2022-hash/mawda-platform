@@ -1,4 +1,4 @@
-SOURCE: /tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawda-phase2-hardening.txt
+SOURCE: /tmp/X-MOOD PLATFORM-ubuntu-historical-20261121T190749Z/docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-phase2-hardening.txt
 MODIFIED: 2026-11-21 22:08:07.746225316 +0300
 Branch: codex/X-MOOD PLATFORM-phase2-hardening
 Commit: f8abd722ececc988c555f0400cc7b558e762ae5a
@@ -12,8 +12,8 @@ README.md
 assets/.gitkeep
 docs/FIREBASE_PROJECT_CONFIGURATION.md
 docs/IMPLEMENTATION_TRACEABILITY.md
-docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md
-docs/MAWADDA_PRODUCT_CONSTITUTION.md
+docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md
+docs/x_mood_PRODUCT_CONSTITUTION.md
 docs/PRIVACY_NOTICE_AR.md
 docs/RELEASE_READINESS_CHECKLIST.md
 docs/SECURE_MEDIA_INTAKE.md

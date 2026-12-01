@@ -7,16 +7,16 @@ docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_featured-ads-sec
 docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_featured-ads-secure-lifecycle-20261118/merge-tree.txt
 docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_featured-ads-secure-lifecycle-20261118/source-file-inventory.txt
 docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_featured-ads-secure-lifecycle-20261118/source-only-commits.txt
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/changed-files.txt
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/comparison.txt
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/merge-tree.txt
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/source-file-inventory.txt
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/source-only-commits.txt
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/changed-files.txt
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/comparison.txt
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/merge-tree.txt
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/source-file-inventory.txt
-docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/source-only-commits.txt
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/changed-files.txt
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/comparison.txt
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/merge-tree.txt
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/source-file-inventory.txt
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/source-only-commits.txt
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/changed-files.txt
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/comparison.txt
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/merge-tree.txt
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/source-file-inventory.txt
+docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/source-only-commits.txt
 docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_phase1-media-scanner-verdict-tests-2026-11-20/changed-files.txt
 docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_phase1-media-scanner-verdict-tests-2026-11-20/comparison.txt
 docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_phase1-media-scanner-verdict-tests-2026-11-20/merge-tree.txt
@@ -48,49 +48,49 @@ docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/cod
 docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_featured-ads-secure-lifecycle-20261118.txt
 docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_featured-ads-serving-foundation.txt
 docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_governance-biometric-integration-2026-11-19.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawda-phase2-hardening.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawda-unified-constitution-vision-2026-11-19.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-audit-archive-full.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-audit-archive.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-biometric-owner-review-policy-2026-11-20.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-biometric-proof-gate-2026-11-20.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-deep-audit-profile-store.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-deep-governance-audit-2026-11-19.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-economy-selective-port-2026-11-19.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-final-archive-v2.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-group-call-capacity-2026-11-20-r2.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-group-call-capacity-2026-11-20.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-independent-verification-cycles-2026-11-20.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-independent-verification-cycles-dev-2026-11-20.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox-rebased.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-mfa-signin.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-native-platform-scaffold.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-phase1-phase2-hardening.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-phase1-unified-2026-11-19.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-pr3-port.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-premium-effects.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-premium-features.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-retention-approval-ci-repair-2026-11-19.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-role-callable-deny-regressions-2026-11-20.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-role-capacity-after-retention-2026-11-19.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-role-capacity-consolidation-2026-11-19.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-role-capacity-final-2026-11-19.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-room-audio-duration-enforcement.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-room-events.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-safety-ui.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-step1-role-reconcile-2026-11-19.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-store-entitlement-coverage.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-store-entitlement-hardening-v2.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-store-entitlement-hardening.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-store-wallet-entitlement-closure.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-super-owner-biometric-state-machine-2026-11-20.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-test-account-system.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-final-v2.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-final-v3.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-final.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-release.txt
-docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-test-2026-11-18.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-phase2-hardening.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-constitution-vision-2026-11-19.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-audit-archive-full.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-audit-archive.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-biometric-owner-review-policy-2026-11-20.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-biometric-proof-gate-2026-11-20.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-deep-audit-profile-store.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-deep-governance-audit-2026-11-19.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-economy-selective-port-2026-11-19.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-final-archive-v2.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-group-call-capacity-2026-11-20-r2.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-group-call-capacity-2026-11-20.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-independent-verification-cycles-2026-11-20.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-independent-verification-cycles-dev-2026-11-20.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-member-inbox-rebased.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-member-inbox.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-mfa-signin.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-native-platform-scaffold.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-phase1-phase2-hardening.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-phase1-unified-2026-11-19.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-pr3-port.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-premium-effects.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-premium-features.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-retention-approval-ci-repair-2026-11-19.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-role-callable-deny-regressions-2026-11-20.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-role-capacity-after-retention-2026-11-19.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-role-capacity-consolidation-2026-11-19.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-role-capacity-final-2026-11-19.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-room-audio-duration-enforcement.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-room-events.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-safety-ui.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-step1-role-reconcile-2026-11-19.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-store-entitlement-coverage.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-store-entitlement-hardening-v2.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-store-entitlement-hardening.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-store-wallet-entitlement-closure.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-super-owner-biometric-state-machine-2026-11-20.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-test-account-system.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-final-v2.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-final-v3.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-final.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-release.txt
+docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-test-2026-11-18.txt
 docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_phase1-advertising-callable-auth-2026-11-20.txt
 docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_phase1-branch-governance-audit-2026-11-20.txt
 docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_phase1-ci-coverage-role-store-2026-11-20.txt
@@ -134,28 +134,28 @@ HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:373:docs/audit/t
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:374:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_economy-recovery-2026-11-18/merge-tree.txt	67afa7881531da84856a96ae01f7d0c0515a6339	18083
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:375:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_economy-recovery-2026-11-18/source-file-inventory.txt	efa71c1299f4ba68a78fac6a43a6a5a687b3f33a	17100
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:376:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_economy-recovery-2026-11-18/source-only-commits.txt	86f5fdda22411ede66399599a6d5a4cddf782965	90132
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:602:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/changed-files.txt	f8f68c3b4eded095e42de374123f86e248945a78	3211
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:603:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/comparison.txt	4a6e377788df6fdae932f753c608846c17bf8fe6	31937
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:604:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/merge-tree.txt	134abb86f9a34ed9a11eaaff108baae2b31bd85d	12713
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:605:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/source-file-inventory.txt	49fc85ea9c4a204175ae595e67dfa1f08104607c	16713
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:606:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/source-only-commits.txt	38a08b63b845265117ef860916ae81178527709e	46035
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:602:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/changed-files.txt	f8f68c3b4eded095e42de374123f86e248945a78	3211
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:603:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/comparison.txt	4a6e377788df6fdae932f753c608846c17bf8fe6	31937
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:604:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/merge-tree.txt	134abb86f9a34ed9a11eaaff108baae2b31bd85d	12713
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:605:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/source-file-inventory.txt	49fc85ea9c4a204175ae595e67dfa1f08104607c	16713
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:606:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/source-only-commits.txt	38a08b63b845265117ef860916ae81178527709e	46035
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:730:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_economic-phase-completion-2026-11-18.txt	9aebbec2c807b97c82e2e6a84695033d95d5af7b	18242
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:732:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_economic-phase1-closeout-2026-11-18.txt	025744bd347f4235512a2aef17c600e992d38227	12175
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:733:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_economy-official-port-2026-11-18.txt	856380d67809a1bd06849ffeb7007c6a23ae0096	3148
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:734:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_economy-recovery-2026-11-18.txt	6884794845668501ed2a2d2849c5641c5497ca1c	55778
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:780:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-test-2026-11-18.txt	a35bfc33b2818845f60ba8add5498b3e37c2cd3a	31406
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:780:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-test-2026-11-18.txt	a35bfc33b2818845f60ba8add5498b3e37c2cd3a	31406
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:849:docs/CI_REGRESSION_REMEDIATION_2026-11-16.md	05c3ae00abae02b5f867bef167f955dc159fa951	5131
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:858:docs/EXECUTION_BASELINE_2026-11-16.md	9e12b1a722bb7554adaa798aa65d0f4cc245cbb0	45595
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:898:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase-completion-2026-11-18.txt	856c2a9460ff51ce30091fad7a60226577434be7	4966
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:900:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase1-closeout-2026-11-18.txt	b744014fcc86f6928fd1938c2f315e476e4df255	3827
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:901:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economy-official-port-2026-11-18.txt	9a1203c62272743867fd06c35429dfdd9ef0ba96	1269
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:902:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economy-recovery-2026-11-18.txt	4275ebb6a57bc584fc359ffec418840e06b1260e	11270
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:948:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-test-2026-11-18.txt	1696e9c160edc3f7a0e01063557cf9358ea82aee	8275
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:948:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-test-2026-11-18.txt	1696e9c160edc3f7a0e01063557cf9358ea82aee	8275
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:980:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase-completion-2026-11-18.txt	f26571c670b8c55369bc1603c972f301281e4eda	16643
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:982:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase1-closeout-2026-11-18.txt	749e2d070a11dc0c82fb968078172d8b8154d560	16195
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:983:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy-official-port-2026-11-18.txt	1d3f751a78119b651ffdd4e82fa4374c74542014	15763
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:984:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy-recovery-2026-11-18.txt	4efa0c6ca5a50fe1799e719744e8d18acb3ceaa8	17192
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:1031:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-test-2026-11-18.txt	b92c815a97def35e5a82cda0426cb86477b1a4b4	16808
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY.tsv:1031:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-test-2026-11-18.txt	b92c815a97def35e5a82cda0426cb86477b1a4b4	16808
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:354:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_economic-phase-completion-2026-11-18/changed-files.txt	24a976d72a126060c5c63725570ef12bfdc4c991	1910
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:355:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_economic-phase-completion-2026-11-18/comparison.txt	d543b1c38f529811b762902f99af2e35838f7362	18524
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:356:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_economic-phase-completion-2026-11-18/merge-tree.txt	8e0a27ef277e2324f87514573ca828eaa38a0613	6406
@@ -176,28 +176,28 @@ HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:375:docs
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:376:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_economy-recovery-2026-11-18/merge-tree.txt	67afa7881531da84856a96ae01f7d0c0515a6339	18083
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:377:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_economy-recovery-2026-11-18/source-file-inventory.txt	efa71c1299f4ba68a78fac6a43a6a5a687b3f33a	17100
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:378:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_economy-recovery-2026-11-18/source-only-commits.txt	86f5fdda22411ede66399599a6d5a4cddf782965	90132
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:604:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/changed-files.txt	f8f68c3b4eded095e42de374123f86e248945a78	3211
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:605:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/comparison.txt	4a6e377788df6fdae932f753c608846c17bf8fe6	31937
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:606:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/merge-tree.txt	134abb86f9a34ed9a11eaaff108baae2b31bd85d	12713
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:607:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/source-file-inventory.txt	49fc85ea9c4a204175ae595e67dfa1f08104607c	16713
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:608:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-unified-test-2026-11-18/source-only-commits.txt	38a08b63b845265117ef860916ae81178527709e	46035
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:604:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/changed-files.txt	f8f68c3b4eded095e42de374123f86e248945a78	3211
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:605:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/comparison.txt	4a6e377788df6fdae932f753c608846c17bf8fe6	31937
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:606:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/merge-tree.txt	134abb86f9a34ed9a11eaaff108baae2b31bd85d	12713
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:607:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/source-file-inventory.txt	49fc85ea9c4a204175ae595e67dfa1f08104607c	16713
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:608:docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-unified-test-2026-11-18/source-only-commits.txt	38a08b63b845265117ef860916ae81178527709e	46035
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:732:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_economic-phase-completion-2026-11-18.txt	9aebbec2c807b97c82e2e6a84695033d95d5af7b	18242
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:734:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_economic-phase1-closeout-2026-11-18.txt	025744bd347f4235512a2aef17c600e992d38227	12175
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:735:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_economy-official-port-2026-11-18.txt	856380d67809a1bd06849ffeb7007c6a23ae0096	3148
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:736:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_economy-recovery-2026-11-18.txt	6884794845668501ed2a2d2849c5641c5497ca1c	55778
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:782:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-unified-test-2026-11-18.txt	a35bfc33b2818845f60ba8add5498b3e37c2cd3a	31406
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:782:docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-unified-test-2026-11-18.txt	a35bfc33b2818845f60ba8add5498b3e37c2cd3a	31406
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:851:docs/CI_REGRESSION_REMEDIATION_2026-11-16.md	05c3ae00abae02b5f867bef167f955dc159fa951	5131
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:860:docs/EXECUTION_BASELINE_2026-11-16.md	9e12b1a722bb7554adaa798aa65d0f4cc245cbb0	45595
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:900:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase-completion-2026-11-18.txt	856c2a9460ff51ce30091fad7a60226577434be7	4966
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:902:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economic-phase1-closeout-2026-11-18.txt	b744014fcc86f6928fd1938c2f315e476e4df255	3827
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:903:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economy-official-port-2026-11-18.txt	9a1203c62272743867fd06c35429dfdd9ef0ba96	1269
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:904:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_economy-recovery-2026-11-18.txt	4275ebb6a57bc584fc359ffec418840e06b1260e	11270
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:950:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-unified-test-2026-11-18.txt	1696e9c160edc3f7a0e01063557cf9358ea82aee	8275
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:950:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-unified-test-2026-11-18.txt	1696e9c160edc3f7a0e01063557cf9358ea82aee	8275
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:982:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase-completion-2026-11-18.txt	f26571c670b8c55369bc1603c972f301281e4eda	16643
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:984:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economic-phase1-closeout-2026-11-18.txt	749e2d070a11dc0c82fb968078172d8b8154d560	16195
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:985:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy-official-port-2026-11-18.txt	1d3f751a78119b651ffdd4e82fa4374c74542014	15763
 HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:986:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_economy-recovery-2026-11-18.txt	4efa0c6ca5a50fe1799e719744e8d18acb3ceaa8	17192
-HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:1033:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-unified-test-2026-11-18.txt	b92c815a97def35e5a82cda0426cb86477b1a4b4	16808
+HEAD:docs/audit/2026-11-11_to_2026-11-21/DOCUMENT_INVENTORY_CURRENT.tsv:1033:docs/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-unified-test-2026-11-18.txt	b92c815a97def35e5a82cda0426cb86477b1a4b4	16808
 HEAD:docs/audit/2026-11-21/CHRONOLOGICAL_DOCUMENTATION_RECONCILIATION_AUDIT_2026-11-21.md:29:- `docs/BRANCH_UNIFICATION_REGISTER_2026-11-18.md`
 HEAD:docs/audit/2026-11-21/CHRONOLOGICAL_DOCUMENTATION_RECONCILIATION_AUDIT_2026-11-21.md:30:- `docs/CALLS_EXECUTION_AUDIT_AND_REMEDIATION_2026-11-18.md`
 HEAD:docs/audit/2026-11-21/CHRONOLOGICAL_DOCUMENTATION_RECONCILIATION_AUDIT_2026-11-21.md:32:- `docs/ECONOMIC_PHASE_COMPLETE_AUDIT_2026-11-18.md`
@@ -868,7 +868,7 @@ HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.t
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:66:codex/economic-phase-completion-2026-11-18	lib/screens/chat_room_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:67:codex/economic-phase-completion-2026-11-18	lib/screens/coin_purchase_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:68:codex/economic-phase-completion-2026-11-18	lib/screens/economy_pricing_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:69:codex/economic-phase-completion-2026-11-18	lib/screens/mawdda_call_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:69:codex/economic-phase-completion-2026-11-18	lib/screens/x_mood_call_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:70:codex/economic-phase-completion-2026-11-18	lib/screens/owner_coin_purchase_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:71:codex/economic-phase-completion-2026-11-18	lib/screens/room_rental_pricing_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:72:codex/economic-phase-completion-2026-11-18	lib/screens/shop_screen.dart
@@ -877,7 +877,7 @@ HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.t
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:83:codex/economic-phase1-closeout-2026-11-18	docs/ECONOMIC_PHASE_COMPLETE_AUDIT_2026-11-18.md
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:84:codex/economic-phase1-closeout-2026-11-18	docs/ECONOMIC_PHASE_REMAINING_WORK_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:85:codex/economic-phase1-closeout-2026-11-18	docs/IMPLEMENTATION_TRACEABILITY.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:86:codex/economic-phase1-closeout-2026-11-18	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:86:codex/economic-phase1-closeout-2026-11-18	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:87:codex/economic-phase1-closeout-2026-11-18	functions/src/call-signaling.ts
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:88:codex/economic-phase1-closeout-2026-11-18	functions/src/coin-purchase-requests.ts
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:89:codex/economic-phase1-closeout-2026-11-18	functions/src/engagement-rewards.ts
@@ -924,11 +924,11 @@ HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.t
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:130:codex/economy-recovery-2026-11-18	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:131:codex/economy-recovery-2026-11-18	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:132:codex/economy-recovery-2026-11-18	docs/IMPLEMENTATION_TRACEABILITY.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:133:codex/economy-recovery-2026-11-18	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:133:codex/economy-recovery-2026-11-18	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:134:codex/economy-recovery-2026-11-18	docs/OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:135:codex/economy-recovery-2026-11-18	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:136:codex/economy-recovery-2026-11-18	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:137:codex/economy-recovery-2026-11-18	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:136:codex/economy-recovery-2026-11-18	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:137:codex/economy-recovery-2026-11-18	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:138:codex/economy-recovery-2026-11-18	firestore.indexes.json
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:139:codex/economy-recovery-2026-11-18	functions/package.json
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:140:codex/economy-recovery-2026-11-18	functions/src/advertising-intake.ts
@@ -994,7 +994,7 @@ HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.t
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:200:codex/economy-recovery-2026-11-18	lib/screens/economy_pricing_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:201:codex/economy-recovery-2026-11-18	lib/screens/featured_ads_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:202:codex/economy-recovery-2026-11-18	lib/screens/gift_coins_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:203:codex/economy-recovery-2026-11-18	lib/screens/mawdda_call_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:203:codex/economy-recovery-2026-11-18	lib/screens/x_mood_call_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:204:codex/economy-recovery-2026-11-18	lib/screens/media_workspace_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:205:codex/economy-recovery-2026-11-18	lib/screens/member_gift_history_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:206:codex/economy-recovery-2026-11-18	lib/screens/owner_advertising_intake_screen.dart
@@ -1010,7 +1010,7 @@ HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.t
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:216:codex/economy-recovery-2026-11-18	lib/screens/wallet_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:217:codex/economy-recovery-2026-11-18	lib/services/member_media_upload_service.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:218:codex/economy-recovery-2026-11-18	lib/services/super_admin_security_service.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:219:codex/economy-recovery-2026-11-18	lib/widgets/mawdda_sticker_widgets.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:219:codex/economy-recovery-2026-11-18	lib/widgets/x_mood_sticker_widgets.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:220:codex/economy-recovery-2026-11-18	pubspec.lock
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:221:codex/economy-recovery-2026-11-18	pubspec.yaml
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:222:codex/economy-recovery-2026-11-18	scanner/README.md
@@ -1028,10 +1028,10 @@ HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.t
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:627:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:628:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/ECONOMY_PHASE1_EXECUTION_CLOSEOUT.md
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:629:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/IMPLEMENTATION_TRACEABILITY.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:630:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:630:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:631:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/UNIFIED_BRANCH_INTEGRATION_REGISTER_2026-11-18.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:632:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:633:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/testing/MAWDDA_TEST_CENTER_RUNBOOK.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:632:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:633:codex/X-MOOD PLATFORM-unified-test-2026-11-18	docs/testing/x_mood_TEST_CENTER_RUNBOOK.md
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:634:codex/X-MOOD PLATFORM-unified-test-2026-11-18	firestore.indexes.json
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:635:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/package.json
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:636:codex/X-MOOD PLATFORM-unified-test-2026-11-18	functions/src/capacity-media-management.ts
@@ -1078,7 +1078,7 @@ HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.t
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:677:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/economy_pricing_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:678:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/featured_ads_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:679:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/gift_coins_screen.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:680:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/mawdda_call_screen.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:680:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/x_mood_call_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:681:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/media_workspace_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:682:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/member_gift_history_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:683:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/owner_advertising_intake_screen.dart
@@ -1092,7 +1092,7 @@ HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.t
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:691:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/super_admin_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:692:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/screens/wallet_screen.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:693:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/services/member_media_upload_service.dart
-HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:694:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/widgets/mawdda_sticker_widgets.dart
+HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:694:codex/X-MOOD PLATFORM-unified-test-2026-11-18	lib/widgets/x_mood_sticker_widgets.dart
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:695:codex/X-MOOD PLATFORM-unified-test-2026-11-18	pubspec.yaml
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:696:codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/processors.js
 HEAD:docs/audit/termux/merge-rehearsal/20261121T054052Z-ac201c9a/CHANGED-FILES.tsv:697:codex/X-MOOD PLATFORM-unified-test-2026-11-18	scanner/security.js

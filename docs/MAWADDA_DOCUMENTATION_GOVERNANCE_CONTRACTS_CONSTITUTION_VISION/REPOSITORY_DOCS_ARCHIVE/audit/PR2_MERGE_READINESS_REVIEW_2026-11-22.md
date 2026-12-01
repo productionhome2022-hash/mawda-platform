@@ -46,8 +46,8 @@ Cancelled runs on earlier intermediate SHAs are not failures of the current SHA.
 
 Source inspection confirms the intended environment split:
 
-- `lib/main.dart` defaults `MAWDDA_FIREBASE_ENV` to `nonprod`.
-- Production options are selected only when a build explicitly passes `--dart-define=MAWDDA_FIREBASE_ENV=production`.
+- `lib/main.dart` defaults `x_mood_FIREBASE_ENV` to `nonprod`.
+- Production options are selected only when a build explicitly passes `--dart-define=x_mood_FIREBASE_ENV=production`.
 - `lib/firebase_options.dart` contains production options for project `mawda-app-2026`, sender ID `697303475139`, including the production Android/iOS app option entries.
 - `lib/firebase_options_nonprod.dart`, Android `google-services.json`, and iOS `GoogleService-Info.plist` are the non-production build configuration for `mawda-platform-nonprod-2026`.
 - Android application ID and iOS bundle ID remain `com.X-MOOD PLATFORM.platform.app`.

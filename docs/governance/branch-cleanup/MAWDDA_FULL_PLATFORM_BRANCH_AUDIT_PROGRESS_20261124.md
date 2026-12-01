@@ -2,7 +2,7 @@
 - التاريخ: 2026-11-24
 - المستودع: `productionhome2022-hash/x-mood-platform`
 - الهدف: `codex/X-MOOD PLATFORM-full-platform-implementation`
-- مرجع السياسة: [MAWDDA_FULL_PLATFORM_BRANCH_CONSOLIDATION_POLICY_20261124.md](MAWDDA_FULL_PLATFORM_BRANCH_CONSOLIDATION_POLICY_20261124.md)
+- مرجع السياسة: [x_mood_FULL_PLATFORM_BRANCH_CONSOLIDATION_POLICY_20261124.md](x_mood_FULL_PLATFORM_BRANCH_CONSOLIDATION_POLICY_20261124.md)
 - هذا سجل جرد ومقارنة أولي، وليس إقراراً باكتمال المطابقة أو النقل.
 
 ## 1. نطاق الجرد

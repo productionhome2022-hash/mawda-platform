@@ -6,8 +6,8 @@
 - TARGET_BRANCH: codex/X-MOOD PLATFORM-full-platform-implementation
 - MAIN_PLATFORM_REPO: productionhome2022-hash/x-mood-platform (PRE_SHA: c227e29612c640ef46e9e57e73c1f979b65ab43d)
 - SIMULATION_LAB_REPO: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab (PRE_SHA: fee3325f4bdaf6f2b76c327739af596574b2bed2)
-- CROSS_REF_PLATFORM_REPORT: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/MAWDA_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
-- CROSS_REF_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/MAWDDA_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
+- CROSS_REF_PLATFORM_REPORT: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/x_mood_PLATFORM_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
+- CROSS_REF_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/full-verification/verify_suite_20261127T212550Z/x_mood_5000_LAB_VERIFICATION_REPORT_verify_suite_20261127T212550Z.md
 
 ## 1. Environment & Termux Runtime
 RUN_ID=verify_suite_20261127T212550Z
@@ -65,9 +65,9 @@ SHA_PRE_DEPOSIT=fee3325f4bdaf6f2b76c327739af596574b2bed2
 
 --- LAST_12_COMMITS ---
 fee3325f4bdaf6f2b76c327739af596574b2bed2 | 2026-11-27T23:47:23+03:00 | production home | docs(audit): freeze historical audit bundle and record acceptance scope
-a40a82e0e696ab4c53b32dcf1e28391921cb8bf4 | 2026-11-27T23:39:54+03:00 | X-MOOD PLATFORM Developer | docs(audit): full 3-hour repair and simulation engine history (mawda_full_audit_3h_20261127T203941Z)
-dbc86d3daeaa6fa304a120c7694d2d76b3638453 | 2026-11-27T23:36:55+03:00 | X-MOOD PLATFORM Developer | docs(audit): full 2-hour repair and simulation engine history (mawda_full_audit_2h_20261127T203641Z)
-44e62f0a3498ec32344baed812b4ff9e96a82cd1 | 2026-11-27T23:28:22+03:00 | X-MOOD PLATFORM Developer | docs(audit): add complete repair and simulation engine history (mawda_audit_20261127T202803Z)
+a40a82e0e696ab4c53b32dcf1e28391921cb8bf4 | 2026-11-27T23:39:54+03:00 | X-MOOD PLATFORM Developer | docs(audit): full 3-hour repair and simulation engine history (x_mood_full_audit_3h_20261127T203941Z)
+dbc86d3daeaa6fa304a120c7694d2d76b3638453 | 2026-11-27T23:36:55+03:00 | X-MOOD PLATFORM Developer | docs(audit): full 2-hour repair and simulation engine history (x_mood_full_audit_2h_20261127T203641Z)
+44e62f0a3498ec32344baed812b4ff9e96a82cd1 | 2026-11-27T23:28:22+03:00 | X-MOOD PLATFORM Developer | docs(audit): add complete repair and simulation engine history (x_mood_audit_20261127T202803Z)
 99d8b9a55f9baed93bdd87f8a908525fc1f4d844 | 2026-11-27T22:53:53+03:00 | X-MOOD PLATFORM Developer | docs(report): add detailed report for run 46055971553
 896dd5ba40796b3ded04eac9c5d83de5938d6707 | 2026-11-27T22:20:09+03:00 | X-MOOD PLATFORM Developer | test(load): increase batch sizes across persona-load test and set 1500s timeout
 d256671abe6275ca0c4dda3bf8e791597c261328 | 2026-11-27T21:57:22+03:00 | X-MOOD PLATFORM Developer | ci(test): increase emulator exec timeout to 900s (15 minutes)
@@ -80,9 +80,9 @@ d256671abe6275ca0c4dda3bf8e791597c261328 | 2026-11-27T21:57:22+03:00 | X-MOOD PL
 ## 4. Protected Closed Fixes & Non-Reopening Policy
 - PRESERVED_CLOSED_REGISTRY_ENTRIES: 182
 - Sources:
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/mawda_audit_20261127T202803Z/REPAIR_REGISTRY.csv (3 rows)
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/mawda_full_audit_2h_20261127T203641Z/REPAIR_REGISTRY.csv (28 rows)
-/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/mawda_full_audit_3h_20261127T203941Z/REPAIR_REGISTRY.csv (151 rows)
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/x_mood_audit_20261127T202803Z/REPAIR_REGISTRY.csv (3 rows)
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/x_mood_full_audit_2h_20261127T203641Z/REPAIR_REGISTRY.csv (28 rows)
+/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/artifacts/audits/repair-history/x_mood_full_audit_3h_20261127T203941Z/REPAIR_REGISTRY.csv (151 rows)
 - Closed repairs and stable simulation engine behavior are preserved without reopening unless a new reproducible failure or regression is proven.
 
 ## 5. Platform Scenarios, Policies & Guardrails Scope
@@ -92,7 +92,7 @@ d256671abe6275ca0c4dda3bf8e791597c261328 | 2026-11-27T21:57:22+03:00 | X-MOOD PL
 LOAD_TEST_FILE=/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/test/persona-load.integration.test.js
 10:const { getFirestore, FieldValue, Timestamp } = require("firebase-admin/firestore");
 19:const db = getFirestore();
-21:const fixturePath = process.env.MAWDDA_LOAD_FIXTURE || path.join(__dirname, "..", "artifacts", "personas.json");
+21:const fixturePath = process.env.x_mood_LOAD_FIXTURE || path.join(__dirname, "..", "artifacts", "personas.json");
 23:const personas = fixture.personas;
 26:const metrics = { createdUsers: 0, scenarios: [], personaCoverage: [], lifecycleCoverage: [], transactionRetries: 0 };
 28:  "premiumEntitlementsProvisioned", "storePurchaseCompleted", "storeReceiptAndLedgerVerified",
@@ -143,7 +143,7 @@ LOAD_TEST_FILE=/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD
 128:        profession: persona.profession,
 129:        interests: persona.interests,
 134:        walletFixture: { coins: 10000, mode: "sandbox" },
-135:        testLabels: ["MAWDDA_TEST_ONLY", "LOAD_TEST", persona.personaId]
+135:        testLabels: ["x_mood_TEST_ONLY", "LOAD_TEST", persona.personaId]
 141:  metrics.createdUsers = personas.length;
 142:  console.log(`[persona-load] provisioned=${metrics.createdUsers}`);
 145:for (const count of [500, 1000, 2500, 5000]) {
@@ -304,7 +304,7 @@ LOAD_TEST_FILE=/data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD
 88:          node --test test/firestore-transient-retry.test.js | tee ci_artifacts/firestore_retry.log
 105:                testOnly: true,
 106:                email: personaId + "@test.X-MOOD PLATFORM.invalid",
-128:            (cd ../platform && timeout 1500s firebase emulators:exec --only auth,firestore,storage "cd '${{ github.workspace }}/lab' && MAWDA_PLATFORM_ROOT='${{ github.workspace }}/platform' NODE_PATH='${{ github.workspace }}/platform/functions/node_modules' FIRESTORE_EMULATOR_HOST='127.0.0.1:8080' FIREBASE_AUTH_EMULATOR_HOST='127.0.0.1:9099' FIREBASE_STORAGE_EMULATOR_HOST='127.0.0.1:9199' node --test test/persona-load.integration.test.js") | tee -a ci_artifacts/persona_emulator.log
+128:            (cd ../platform && timeout 1500s firebase emulators:exec --only auth,firestore,storage "cd '${{ github.workspace }}/lab' && x_mood_PLATFORM_ROOT='${{ github.workspace }}/platform' NODE_PATH='${{ github.workspace }}/platform/functions/node_modules' FIRESTORE_EMULATOR_HOST='127.0.0.1:8080' FIREBASE_AUTH_EMULATOR_HOST='127.0.0.1:9099' FIREBASE_STORAGE_EMULATOR_HOST='127.0.0.1:9199' node --test test/persona-load.integration.test.js") | tee -a ci_artifacts/persona_emulator.log
 130:            node --test test/persona-load.integration.test.js | tee -a ci_artifacts/persona_emulator.log
 134:      - name: Run Flutter/Dart tests in lab
 138:          flutter pub get

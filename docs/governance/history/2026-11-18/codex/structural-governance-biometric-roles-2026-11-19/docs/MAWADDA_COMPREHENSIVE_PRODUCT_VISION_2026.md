@@ -2,9 +2,9 @@
 
 **الحالة:** المرجع الوصفي الشامل للمنتج والرحلة التشغيلية. توثيق الميزة لا يعني أنها منفذة أو جاهزة للإطلاق.
 **الاسم العربي:** X-MOOD PLATFORM | **الاسم الإنجليزي:** X-MOOD PLATFORM (بحرفي D) | **اسم الإصدار:** X-MOOD PLATFORM 2026
-**الدستور الأعلى:** [دستور X-MOOD PLATFORM](MAWADDA_PRODUCT_CONSTITUTION.md)
-**الهوية والتجربة:** [مواصفات العلامة وتجربة المنتج](MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md)
-**القرارات والحالة:** [سجل القرارات والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md)
+**الدستور الأعلى:** [دستور X-MOOD PLATFORM](x_mood_PRODUCT_CONSTITUTION.md)
+**الهوية والتجربة:** [مواصفات العلامة وتجربة المنتج](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md)
+**القرارات والحالة:** [سجل القرارات والتتبع](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md)
 
 ---
 
@@ -234,11 +234,11 @@ X-MOOD PLATFORM منصة اجتماعية عربية متعددة اللغات �
 هذه الملفات أجزاء مكملة للرؤية وليست مشاريع منفصلة أو بدائل للدستور. يجب مراجعتها عند تطوير المجال المرتبط بها، مع تحديث سجل القرارات وحالة التنفيذ:
 
 - [خطة كفاءة التكلفة والتوسع العالمي](COST_EFFICIENCY_AND_GLOBAL_SCALE_PLAN.md) — ضبط موارد Firebase/GCP والتكلفة والتوسع.
-- [مواصفات الإعلانات والمكافآت](MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md)
-- [النظام التنفيذي والسياسة الإعلانية وصُنّاع X-MOOD PLATFORM](MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md) — الأدوار المتخصصة، الاستهداف الجغرافي، الإنتاج، المشغلات، مركز العقود والحوكمة.
-- [نماذج العقود والاتفاقيات](MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md) — نماذج المعلنين والمؤثرين والمندوبين والمشرفين والمستشارين القانونيين وإشعارات الإنهاء.
+- [مواصفات الإعلانات والمكافآت](x_mood_ADVERTISING_AND_REWARDS_SPEC.md)
+- [النظام التنفيذي والسياسة الإعلانية وصُنّاع X-MOOD PLATFORM](x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md) — الأدوار المتخصصة، الاستهداف الجغرافي، الإنتاج، المشغلات، مركز العقود والحوكمة.
+- [نماذج العقود والاتفاقيات](x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md) — نماذج المعلنين والمؤثرين والمندوبين والمشرفين والمستشارين القانونيين وإشعارات الإنهاء.
  — الحملات، الإكمال، الأهلية ومكافحة الاحتيال.
-- [رحلات الشخصيات التجريبية المصغرة](MAWDDA_MINI_PLATFORM_PERSONA_JOURNEYS.md) — سيناريوهات العضو والضيف والتفاعل.
+- [رحلات الشخصيات التجريبية المصغرة](x_mood_MINI_PLATFORM_PERSONA_JOURNEYS.md) — سيناريوهات العضو والضيف والتفاعل.
 - [البث المباشر وطلبات شراء الكوينز اليدوية](OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md) — تواصل المالك، تعليمات الدفع، التحقق والاعتماد.
 - [دليل النمو العضوي والإطلاق](ORGANIC_GROWTH_AND_LAUNCH_PLAYBOOK.md) — النمو والتدرج وخطة الإطلاق.
 - [إشعار الخصوصية العربي](PRIVACY_NOTICE_AR.md) — نص الخصوصية المعتمد للمراجعة والتوطين.
@@ -247,7 +247,7 @@ X-MOOD PLATFORM منصة اجتماعية عربية متعددة اللغات �
 - [التحقق الحي في بيئة non-production](PHASE2_NONPRODUCTION_LIVE_VALIDATION.md) — إجراءات التحقق غير الإنتاجي.
 - [عمليات الاحتفاظ بالوسائط](PHASE2_RETENTION_OPERATIONS.md) — الحذف والاحتفاظ وإعادة المحاولة.
 - [إعداد FCM](FCM_SETUP.md) — تسجيل رموز الإشعارات وإبطالها وإعدادها.
-- [خطة اختبار معاينة الضيف](testing/MAWDDA_GUEST_PREVIEW_TEST_PLAN.md) — قيود الضيف وسيناريوهات التحقق.
+- [خطة اختبار معاينة الضيف](testing/x_mood_GUEST_PREVIEW_TEST_PLAN.md) — قيود الضيف وسيناريوهات التحقق.
 - [قبول المرحلتين الأولى والثانية](PHASE1_PHASE2_FINAL_ACCEPTANCE.md) و[قائمة جاهزية الإطلاق](RELEASE_READINESS_CHECKLIST.md) — بوابات القبول والإطلاق.
 - [حدود التطوير ومحاكاة 5000 شخصية](DEVELOPMENT_AND_SIMULATION_BOUNDARY.md) و[مواصفات اختبار الشخصيات الاصطناعية](SYNTHETIC_PERSONA_LOAD_TESTING.md) — فصل المختبر عن كود المنصة والاختبارات اليومية.
 
@@ -284,7 +284,7 @@ The same Super Owner control plane governs all store and feature prices, duratio
 - Canonical media size unit is MiB (1 MiB = 1,048,576 bytes), enforced as exact byte ceilings: images 3,145,728; GIF 3,145,728; uploaded audio 5,242,880; original video 26,214,400; safe video derivative 15,728,640; owner-verified PDF 20,971,520. Existing duration, frame-count and owner-only restrictions remain unchanged.
 - “One month” in the shared commercial/entitlement system means exactly 30 days, not a calendar month. Existing 24-hour and 7-day durations remain unchanged.
 - Direct-chat retention-mode selection authority and whether both participants must consent remain unresolved by explicit owner deferral. Destructive production deletion dependent on that policy remains disabled pending a further explicit decision.
-- These are approved policy clarifications, not evidence of implementation or release acceptance. See [the constitution](MAWADDA_PRODUCT_CONSTITUTION.md) and [decision traceability register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md).
+- These are approved policy clarifications, not evidence of implementation or release acceptance. See [the constitution](x_mood_PRODUCT_CONSTITUTION.md) and [decision traceability register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md).
 
 
 ## معيار المصطلحات والهوية الإدارية الموحد — إلزامي على مستوى المنصة والوثائق

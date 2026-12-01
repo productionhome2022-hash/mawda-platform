@@ -4,9 +4,9 @@ const { randomUUID } = require("node:crypto");
 const { isExplicitNonProductionTarget } = require("../lib/nonproduction-target");
 
 const projectId = process.env.GOOGLE_CLOUD_PROJECT;
-const bucketName = process.env.MAWDA_MEDIA_TEST_BUCKET;
-if (process.env.MAWDA_RETENTION_GCS_TEST !== "1" || !projectId || !bucketName) {
-  throw new Error("Set MAWDA_RETENTION_GCS_TEST=1, GOOGLE_CLOUD_PROJECT and MAWDA_MEDIA_TEST_BUCKET.");
+const bucketName = process.env.x_mood_MEDIA_TEST_BUCKET;
+if (process.env.x_mood_RETENTION_GCS_TEST !== "1" || !projectId || !bucketName) {
+  throw new Error("Set x_mood_RETENTION_GCS_TEST=1, GOOGLE_CLOUD_PROJECT and x_mood_MEDIA_TEST_BUCKET.");
 }
 if (projectId === "mawda-app-2026" ||
     !isExplicitNonProductionTarget(projectId, ["test", "staging", "dev", "demo", "nonprod", "sandbox"]) ||

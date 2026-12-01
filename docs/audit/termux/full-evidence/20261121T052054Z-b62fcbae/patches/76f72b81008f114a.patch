@@ -609,16 +609,16 @@ index 00000000..ff0c12d0
 +
 +| الوثيقة | دورها | الحالة/الإجراء |
 +|---|---|---|
-+| `MAWADDA_UNIFIED_CONSTITUTION_2026.md` | قواعد المنتج والسيادة والخصوصية والاقتصاد والأمن | مرجع تجميعي هندسي؛ يحتاج موافقة إصدار صريحة ومراجعة قانونية قبل وصفه كوثيقة ملزمة لطرف ثالث |
-+| `MAWADDA_UNIFIED_PLATFORM_VISION_2026.md` | الرؤية وتجربة المنتج والنطاق | مرجع منتج؛ يجب أن يتطابق مع الدستور وسجل القرارات |
-+| `MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md` | مصدر حالة القرارات والموافقات | سجل الحالة المركزي؛ كل قرار يحتاج ID ومصدر وتاريخ وتنفيذ واختبار وSHA |
++| `x_mood_UNIFIED_CONSTITUTION_2026.md` | قواعد المنتج والسيادة والخصوصية والاقتصاد والأمن | مرجع تجميعي هندسي؛ يحتاج موافقة إصدار صريحة ومراجعة قانونية قبل وصفه كوثيقة ملزمة لطرف ثالث |
++| `x_mood_UNIFIED_PLATFORM_VISION_2026.md` | الرؤية وتجربة المنتج والنطاق | مرجع منتج؛ يجب أن يتطابق مع الدستور وسجل القرارات |
++| `x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md` | مصدر حالة القرارات والموافقات | سجل الحالة المركزي؛ كل قرار يحتاج ID ومصدر وتاريخ وتنفيذ واختبار وSHA |
 +| `IMPLEMENTATION_TRACEABILITY.md` | الربط من القرار إلى الكود والاختبار | مصدر الحالة الهندسية؛ لا يرفع الحالة دون دليل |
-+| `MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md` | فهرس الوثائق ومصادرها | فهرس مركزي؛ يمنع حذف المصادر التاريخية ويحدد المرجع الحالي |
-+| `MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md` | فهرس أنواع العقود والتفويضات والعلاقات | سجل تجميعي؛ لا يدمج النماذج المختلفة ولا ينشئ عقداً موقعاً |
++| `x_mood_DOCUMENTATION_MASTER_INDEX_2026.md` | فهرس الوثائق ومصادرها | فهرس مركزي؛ يمنع حذف المصادر التاريخية ويحدد المرجع الحالي |
++| `x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md` | فهرس أنواع العقود والتفويضات والعلاقات | سجل تجميعي؛ لا يدمج النماذج المختلفة ولا ينشئ عقداً موقعاً |
 +| `OWNER_CONTROL_MASTER_AGREEMENT.md` | ميثاق سيادة وتعاون المالك | مسودة حوكمة؛ ينص على أنه لا ينشئ وكالة أو علاقة عمل أو التزاماً لطرف ثالث دون انضمام/توقيع مستقل |
-+| `MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md` | قوالب اتفاقيات العضوية والإنتاج والإعلان والعمولة والتفويض والإنهاء | مسودات تشغيلية؛ تحتاج مراجعة محامٍ في بلد الشركة وبلد الطرف وتعبئة الحقول الموثقة |
++| `x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md` | قوالب اتفاقيات العضوية والإنتاج والإعلان والعمولة والتفويض والإنهاء | مسودات تشغيلية؛ تحتاج مراجعة محامٍ في بلد الشركة وبلد الطرف وتعبئة الحقول الموثقة |
 +| `ADVERTISING_MODERATOR_COMMISSION_AGREEMENT.md` | اتفاقية مستقلة للعمولة | مسودة غير مفعلة؛ لا نسبة عامة، والعمولة لكل حملة وملحقها وقبولها |
-+| `MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md` | هيكل الإعلان والإنتاج والأدوار ومسارات العمل | مواصفة تشغيلية؛ لا تمنح توقيعاً أو صلاحية مالية بمجرد المسمى |
++| `x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md` | هيكل الإعلان والإنتاج والأدوار ومسارات العمل | مواصفة تشغيلية؛ لا تمنح توقيعاً أو صلاحية مالية بمجرد المسمى |
 +| `PRIVACY_NOTICE_AR.md` | إشعار الخصوصية الموجه للأعضاء | مسودة تقنية أولية وغير جاهزة للنشر؛ بها حقول قانونية ومدد ومعالجات ناقصة |
 +| `PHASE2_RETENTION_OPERATIONS.md` | قواعد الاحتفاظ والتنظيف والحذف والقيود التشغيلية | مرجع تشغيل؛ يجب تحديثه مع قرار المالك الأخير والقبول التقني |
 +| `LOCAL_BIOMETRIC_INTEGRATION.md` | حد الثقة في المصادقة المحلية | يقرر أن local_auth لا يكفي لمكافأة خادمية وأن المكافأة معطلة حتى الإثبات التشفيري |
@@ -716,10 +716,10 @@ index 00000000..ff0c12d0
 +## 8. حدود هذا التدقيق
 +
 +تمت مراجعة النصوص والمراجع المتاحة في فرع التطوير. لم يتم التحقق من سجلات الشركات الحكومية أو تقديم رأي قانوني أو مراجعة محامٍ أو التحقق من صحة توقيع إلكتروني أمام محكمة. لذلك هذا تقرير ضبط وثائق ومخاطر، وليس شهادة امتثال قانوني.
-diff --git a/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md b/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+diff --git a/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md b/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 index 79ce868d..445238d0 100644
---- a/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-+++ b/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+--- a/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
++++ b/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 @@ -217,80 +217,115 @@ Current evidence boundary: repository source confirms the iOS FirebaseOptions id
  - **Status:** Owner-approved policy; catalog/backend/client/test reconciliation remains pending.
  
@@ -791,14 +791,14 @@ index 79ce868d..445238d0 100644
  | ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع X-MOOD PLATFORM؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
  | LAUNCH-CLOUD-001 | عدم تفعيل Blaze أو خدمات/اشتراكات مدفوعة أو إجراء نشر/تغيير إنتاجي دون موافقة منفصلة وتقدير تكلفة وأهلية | قرار موثق؛ لم يتم تفعيل فوترة أو نشر إنتاجي ضمن هذا التغيير |
  
- **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
+ **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
  
  
  ## ANDROID-REL-004 — منع إصدار Android المرتبط ببيئة Firebase غير الإنتاجية (17 نوفمبر 2026)
  
- - إعداد Flutter الافتراضي `MAWDDA_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
- - يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `MAWDDA_FIREBASE_ENV=production` صراحة.
- - يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
+ - إعداد Flutter الافتراضي `x_mood_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
+ - يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `x_mood_FIREBASE_ENV=production` صراحة.
+ - يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `x_mood_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
  - أُضيف تحقق آلي لهويات Android وiOS الإنتاجية في `functions/scripts/validate-firebase-config.cjs` واختبارات لها. غياب ملف Google Services الإنتاجي أو عدم التطابق يمنع بناء الإصدار.
  - لم يُقدّم المالك بعد سر ملف Google Services الإنتاجي في هذه المراجعة، ولذلك لم يُشغّل workflow الموقّع ولم تُنتج حزم Release.
 +
@@ -836,10 +836,10 @@ index 79ce868d..445238d0 100644
 +- **التنفيذ:** تُطبق البوابات فوراً على جميع الأعمال الجارية، ويبدأ التنفيذ العملي بالمرحلة 1 (الجرد الشامل). لا يُغلق أي بند لمجرد اعتماده أو توثيقه.
 +- **المرجع:** [سجل الإغلاق التنفيذي المرحلي](ECONOMIC_PHASE_EXECUTION_CHECKLIST_AND_STAGE_CLOSURE_2026-11-19.md).
 +- **الحالة:** معتمد؛ جميع المراحل مفتوحة ما عدا نجاحات الاختبار الجزئية المسجلة كأدلة، ولا تُعتبر إغلاقاً للمراحل.
-diff --git a/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md b/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+diff --git a/docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md b/docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
 index 00619459..d38dc209 100644
---- a/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
-+++ b/docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md
+--- a/docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
++++ b/docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md
 @@ -1,67 +1,79 @@
  # فهرس الوثائق ومصالحة المصادر — X-MOOD PLATFORM 2026
  
@@ -850,30 +850,30 @@ index 00619459..d38dc209 100644
 +**فرع توحيد خطة المرحلة الاقتصادية:** `codex/economic-phase-controlled-integration-2026-11-19`
  
  ## الملفات المركزية الجديدة
- - [سجل العقود والحوكمة الموحد](MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
- - [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md)
- - [الرؤية الشاملة الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md)
- - [سجل القرارات والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
+ - [سجل العقود والحوكمة الموحد](x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
+ - [دستور X-MOOD PLATFORM الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md)
+ - [الرؤية الشاملة الموحدة](x_mood_UNIFIED_PLATFORM_VISION_2026.md)
+ - [سجل القرارات والتتبع](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
  
  ## ترتيب المصادر المحفوظة
  
  | المجال | المرجع الأصلي | طريقة التعامل |
  |---|---|---|
- | الدستور | MAWADDA_PRODUCT_CONSTITUTION.md | مصدر محفوظ؛ النسخة الموحدة تجمعه ولا تحذفه |
- | الرؤية | MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md | مصدر محفوظ |
- | الميثاق الهندسي | MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md | مرجع تنفيذ تفصيلي |
- | القرارات | MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md | المرجع الرسمي لحالة القرار |
+ | الدستور | x_mood_PRODUCT_CONSTITUTION.md | مصدر محفوظ؛ النسخة الموحدة تجمعه ولا تحذفه |
+ | الرؤية | x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md | مصدر محفوظ |
+ | الميثاق الهندسي | x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md | مرجع تنفيذ تفصيلي |
+ | القرارات | x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md | المرجع الرسمي لحالة القرار |
  | الحوكمة | OWNER_CONTROL_MASTER_AGREEMENT.md | اتفاقية سيادة مرجعية؛ لا تستبدل توقيعاً قانونياً |
- | الإعلانات والإنتاج | MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md | مرجع المجال |
- | العقود | MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md | نماذج منفصلة، لا تدمج في عقد واحد |
+ | الإعلانات والإنتاج | x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md | مرجع المجال |
+ | العقود | x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md | نماذج منفصلة، لا تدمج في عقد واحد |
  | اتفاقية العمولة | ADVERTISING_MODERATOR_COMMISSION_AGREEMENT.md | نموذج مستقل |
- | المسميات | MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md | قاموس المصطلحات |
+ | المسميات | x_mood_CANONICAL_ADMIN_TERMINOLOGY.md | قاموس المصطلحات |
  | البيومتري | LOCAL_BIOMETRIC_INTEGRATION.md | مواصفة محلية؛ امتيازات الخادم معطلة حتى الإثبات |
  | الاقتصاد | ECONOMIC_PHASE_CONTROLLED_INTEGRATION_AUDIT_2026-11-19.md | تقرير فجوات لا شهادة اكتمال |
 +| ضبط الوثائق القانونية والحوكمة | LEGAL_GOVERNANCE_DOCUMENT_CONTROL_AUDIT_2026-11-19.md | تدقيق أولي للخصوصية والعقود والتفويض والاحتفاظ؛ ليس رأياً قانونياً أو اعتماداً للنشر |
 +| خطة المرحلة الاقتصادية | ECONOMIC_PHASE_EXECUTION_AND_INTEGRATION_PLAN_2026-11-19.md | الخطة الإجرائية الحاكمة للتجميع والدمج الانتقائي والاختبارات والإغلاق؛ لا تعني اكتمال التنفيذ |
- | الهوية | MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md | مرجع الهوية والخلفيات |
- | الإعلانات والمكافآت | MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md | سياسة المنتج ومراحل التنفيذ |
+ | الهوية | x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md | مرجع الهوية والخلفيات |
+ | الإعلانات والمكافآت | x_mood_ADVERTISING_AND_REWARDS_SPEC.md | سياسة المنتج ومراحل التنفيذ |
  | مساحة العمل | ADVERTISING_MEDIA_WORKSPACE_SPEC.md | تدفقات وصلاحيات ومسارات |
  | الاقتصاد الإعلامي | MEDIA_ECONOMY_OPERATING_MODEL.md | مرجع التشغيل الاقتصادي |
  | الأسعار والغرف | ROOMS_AND_ECONOMY_PRICING.md | لا تُستبدل الأسعار دون قرار المالك |
@@ -921,10 +921,10 @@ index 00619459..d38dc209 100644
 +- تدقيق ضبط الوثائق القانونية والحوكمة: `LEGAL_GOVERNANCE_DOCUMENT_CONTROL_AUDIT_2026-11-19.md` يثبت الوثائق المصدرية والتعارضات والحقول القانونية المفتوحة؛ لا يحل محل مراجعة محامٍ أو مستندات الشركة.
 +
 +- سجل الإغلاق التنفيذي المرحلي وبوابات الفحص الشامل (ECON-PHASE-003): `ECONOMIC_PHASE_EXECUTION_CHECKLIST_AND_STAGE_CLOSURE_2026-11-19.md` — المرجع الملزم للمراحل الأربع عشرة، ومصفوفة الاختبارات، والأدلة، وسجل الإغلاق؛ المرحلة 1 ما زالت مفتوحة.
-diff --git a/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md b/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
+diff --git a/docs/x_mood_UNIFIED_CONSTITUTION_2026.md b/docs/x_mood_UNIFIED_CONSTITUTION_2026.md
 index 879604b0..32420edf 100644
---- a/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
-+++ b/docs/MAWADDA_UNIFIED_CONSTITUTION_2026.md
+--- a/docs/x_mood_UNIFIED_CONSTITUTION_2026.md
++++ b/docs/x_mood_UNIFIED_CONSTITUTION_2026.md
 @@ -138,80 +138,93 @@ X-MOOD PLATFORM Media Saver منتج موحد لحفظ الوسائط محلياً في 
  - المكاتب التابعة: حلب، سوريا؛ غازي عنتاب، كهرمان مرعاش، أنطاكيا، إسطنبول، تركيا؛ الجزائر العاصمة ووهران، الجزائر؛ القاهرة، مصر.
  - بيانات البريد والهاتف الرسمية لا تكتب أو تُخمن من ذاكرة غير موثقة؛ تؤخذ من سجل بيانات الشركة المعتمد والوثيقة المصدرية.
@@ -994,7 +994,7 @@ index 879604b0..32420edf 100644
  لا تمنح المرحلة الأولى أو الثانية تفويضاً تلقائياً للمرحلة الثالثة.
  
  ## 20. سجل الشركة والمواقع والملحقات
- سجل النماذج والاتفاقيات والحوكمة التعاقدية التفصيلي: [سجل العقود والحوكمة الموحد](MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md). تبقى كل وثيقة عقد مستقلة عن الأخرى.
+ سجل النماذج والاتفاقيات والحوكمة التعاقدية التفصيلي: [سجل العقود والحوكمة الموحد](x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md). تبقى كل وثيقة عقد مستقلة عن الأخرى.
  
  
  المكاتب والمقرات الواردة في القسم 13 سجلها المالك صراحة في المحادثة بتاريخ 19 نوفمبر 2026. وتبقى العقود الأصلية، الشعار الأصلي، بيانات الاتصال الرسمية، والنسخ الموقعة محفوظة كأصول/وثائق مصدرية منفصلة مرتبطة بهذا الدستور.
@@ -1019,10 +1019,10 @@ index 879604b0..32420edf 100644
 +GitHub Actions and Firebase Emulator tests are used for the local/isolated validation that the repository supports; device and live non-production acceptance must be reported separately and never inferred from CI. No merge to `main`, production deployment, live Firebase mutation, billing activation, paid infrastructure or real-money collection is authorized by this amendment. Each requires separate explicit owner approval.
 +
 +The controlling execution procedure is `docs/ECONOMIC_PHASE_EXECUTION_AND_INTEGRATION_PLAN_2026-11-19.md`; legal/governance document control is tracked in `docs/LEGAL_GOVERNANCE_DOCUMENT_CONTROL_AUDIT_2026-11-19.md`. Approval of this procedure does not certify any feature as complete or close the economic phase.
-diff --git a/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md b/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+diff --git a/docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md b/docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 index 5945a07e..575feadc 100644
---- a/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
-+++ b/docs/MAWADDA_UNIFIED_PLATFORM_VISION_2026.md
+--- a/docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
++++ b/docs/x_mood_UNIFIED_PLATFORM_VISION_2026.md
 @@ -19,80 +19,85 @@
  - دعم RTL/LTR، قارئات الشاشة، التباين، reduced motion، الهاتف واللوحي والويب وسطح المكتب، وحالات التحميل والفراغ والخطأ والانقطاع وانتهاء الاستحقاق.
  

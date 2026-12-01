@@ -1,7 +1,7 @@
 {
   "generated_at_utc": "2026-11-27 15:09:13 UTC",
   "platform_sha": "026b3ae0efad58e987adfe3858a450db0da58593",
-  "lab_dir": "/data/data/com.termux/files/usr/tmp/mawda_sim_20261127T150820Z/lab",
+  "lab_dir": "/data/data/com.termux/files/usr/tmp/x_mood_sim_20261127T150820Z/lab",
   "total_personas_configured": 5000,
   "batch_size": 500,
   "max_concurrent_batches_in_runner": 1,

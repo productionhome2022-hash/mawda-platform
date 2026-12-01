@@ -41,7 +41,7 @@ Log-level evidence:
 - Flutter analyzer: `No issues found`.
 - Flutter tests: `32 tests passed`.
 - Emulator job: 27 Node test result blocks, 592 tests total, 591 passed, 0 failed, 1 skipped.
-- The one skipped test is the real Cloud Storage signed-URL HTTP test. Its own skip reason requires `MAWDA_GCS_HTTP_TEST_BUCKET` in an isolated non-production GCS project. It was not run and is not represented as passed.
+- The one skipped test is the real Cloud Storage signed-URL HTTP test. Its own skip reason requires `x_mood_GCS_HTTP_TEST_BUCKET` in an isolated non-production GCS project. It was not run and is not represented as passed.
 - The Flutter Web release build artifact was produced by CI. This is an internal build artifact, not a deployment or external acceptance.
 
 ### Run 44944086768

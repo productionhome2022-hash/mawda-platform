@@ -6,8 +6,8 @@
 - TARGET_BRANCH: codex/X-MOOD PLATFORM-full-platform-implementation
 - MAIN_PLATFORM_REPO: productionhome2022-hash/x-mood-platform (PRE_SHA: 4970c7dd9c0a59da86e73cf9d4d6502c58ce5575)
 - SIMULATION_LAB_REPO: productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab (PRE_SHA: 41cb66c5504a7f34b6aa01bb7edbcaa44539a758)
-- CROSS_REF_PLATFORM_REPORT: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/practical-execution/practical_exec_20261127T214527Z/MAWDA_PLATFORM_PRACTICAL_VERIFICATION_practical_exec_20261127T214527Z.md
-- CROSS_REF_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/practical-execution/practical_exec_20261127T214527Z/MAWDDA_5000_LAB_PRACTICAL_VERIFICATION_practical_exec_20261127T214527Z.md
+- CROSS_REF_PLATFORM_REPORT: https://github.com/productionhome2022-hash/x-mood-platform/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/practical-execution/practical_exec_20261127T214527Z/x_mood_PLATFORM_PRACTICAL_VERIFICATION_practical_exec_20261127T214527Z.md
+- CROSS_REF_LAB_REPORT: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/blob/codex/X-MOOD PLATFORM-full-platform-implementation/audits/practical-execution/practical_exec_20261127T214527Z/x_mood_5000_LAB_PRACTICAL_VERIFICATION_practical_exec_20261127T214527Z.md
 
 ## 1. Environment & Resource Measurements
 - HAS_NODE=1 | HAS_NPM=1 | HAS_JAVA=1 | HAS_FIREBASE_CLI=1 | HAS_GH=1
@@ -1040,8 +1040,8 @@
 11:export const STICKER_MEDIA_RETENTION_MS = 60 * 60 * 1000;
 12:export const CHAT_TEXT_RETENTION_MS = 7 * 24 * 60 * 60 * 1000;
 13:const RETENTION_BATCH_SIZE = 150;
-15:const retentionJobsEnabled = defineString("MAWDA_RETENTION_JOBS_ENABLED", { default: "false" });
-16:const retentionProductionProjectId = defineString("MAWDA_RETENTION_PRODUCTION_PROJECT_ID", { default: "" });
+15:const retentionJobsEnabled = defineString("x_mood_RETENTION_JOBS_ENABLED", { default: "false" });
+16:const retentionProductionProjectId = defineString("x_mood_RETENTION_PRODUCTION_PROJECT_ID", { default: "" });
 23:export function retentionDeadline(createdAtMs: number, lifetimeMs: number): number {
 33:  return retentionDeadline(createdAtMs, lifetimeMs) <= nowMs;
 44:  return projectId !== "mawda-app-2026" &&
@@ -1689,7 +1689,7 @@
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/functions/test/legal-portal-access.test.js ---
 5:const WEB_APP_ID = "1:697303475139:web:8869603bda6f1a3c3ed376";
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/functions/test/X-MOOD PLATFORM-media-plane.test.js ---
-11:  deploymentId: "mawdda_sfu_2026",
+11:  deploymentId: "x_mood_sfu_2026",
 118:    { ...health, deploymentId: "another_sfu_2026" },
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/functions/test/media-controls.test.js ---
 25:  const expected = { provider: "X-MOOD PLATFORM-clamav-gateway", objectGeneration: "17", sha256: "a".repeat(64), nowMs: 1_800_000_000_000 };
@@ -1786,10 +1786,10 @@
 105:    viewerUid: "owner-uid", targetUid: "member-1", targetCoins: 9000,
 107:  }), { visible: true, hiddenByPrivacy: false, balance: 9000 });
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/functions/test/member-profile.test.js ---
-7:  username: "Mawda_2026",
+7:  username: "x_mood_2026",
 8:  age: 25,
-20:  assert.equal(normalizeUsername("Mawda_2026"), "mawda_2026");
-51:  assert.equal(profile.username, "mawda_2026");
+20:  assert.equal(normalizeUsername("x_mood_2026"), "x_mood_2026");
+51:  assert.equal(profile.username, "x_mood_2026");
 52:  assert.equal(profile.age, 25);
 55:  assert.throws(() => validateMemberProfile({ ...valid, age: 15 }, 16), /AGE_POLICY_NOT_MET/);
 58:  assert.throws(() => validateMemberProfile({ ...valid, bio: "x".repeat(501) }, 18));
@@ -1845,7 +1845,7 @@
 26:  assert.equal(policy.noCostPlanningBaselines.firestore.documentReadsPerDay, 50_000);
 27:  assert.equal(policy.noCostPlanningBaselines.firestore.documentWritesPerDay, 20_000);
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/functions/test/platform-terminology-docs.test.js ---
-9:  'docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md',
+9:  'docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md',
 13:  'docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md',
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/functions/test/privacy-acknowledgement.test.js ---
 8:  PRIVACY_POLICY_SHA256,
@@ -2059,7 +2059,7 @@
 2:/// The trusted backend and scanner independently enforce the same 60-second limit.
 3:const int maxLiveChatAudioRecordingSeconds = 60;
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/privacy_policy.dart ---
-1:const mawdaPrivacyPolicyVersion = '2026-11-14.1';
+1:const x_moodPrivacyPolicyVersion = '2026-11-14.1';
 3:    '3af7c404337db26a806031864f979f54e15a74495818fb24e0eff58a1a267c93';
 16:مدة دورة المكافأة البيومترية 30 يوماً، وتُمنح 1,500 كوين مرة واحدة في الدورة بعد نجاح نافذة المصادقة المحلية في تطبيق Android أو iOS، ثم قبول طلب المكافأة من الخادم. يفرض الخادم اكتمال العضوية وصلاحية الحساب والفاصل الزمني ويضيف المكافأة وسجل المحفظة داخل معاملة واحدة لمنع التكرار. هذا المسار يعتمد على مطالبة التطبيق بنجاح نافذة نظام التشغيل؛ ولا يقدم إثباتاً تشفيرياً بأن عميلاً معدلاً لم يتجاوز النافذة، ولذلك فالمكافأة تشجيعية على المصادقة المحلية وليست إثبات هوية مدنية أو أساساً منفرداً لمنح صلاحيات أمنية حساسة. لا تلتقط X-MOOD PLATFORM الكاميرا أو الميكروفون ولا تسجل صوتاً لهذا الغرض.
 18:تستهدف X-MOOD PLATFORM دورة تحقق حديث للبريد كل 90 يوماً ومكافأة 500 كوين مرة واحدة لكل دورة مؤهلة. يجب أن يعتمد صرف هذه المكافأة على إثبات حديث لامتلاك صندوق البريد مرتبط بالدورة الخادمية، لا على بقاء علامة emailVerified القديمة وحدها؛ وتظل المكافأة غير مفعلة إلى أن يكتمل مسار إعادة التحقق واختباره.
@@ -2187,7 +2187,7 @@
 466:                const Text('تُمنح مكافأة 500 كوين بعد نجاح التحقق وإكمال العضوية وفق سياسة العمر المعتمدة.',
 489:            constraints: const BoxConstraints(maxWidth: 520),
 500:              const SizedBox(height: 20),
---- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/screens/mawdda_call_screen.dart ---
+--- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/screens/x_mood_call_screen.dart ---
 146:      _pollTimer = Timer.periodic(const Duration(milliseconds: 900), (_) {
 601:              top: 16, right: 16, width: 112, height: 160,
 609:            left: 20, right: 20, bottom: 36,
@@ -2371,9 +2371,9 @@
 246:        width: 260,
 257:                      width: 20,
 258:                      height: 20,
---- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/widgets/mawdda_app_downloads.dart ---
+--- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/widgets/x_mood_app_downloads.dart ---
 140:              style: TextStyle(color: Colors.white60, fontSize: 11, height: 1.5),
---- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/widgets/mawdda_sticker_widgets.dart ---
+--- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/widgets/x_mood_sticker_widgets.dart ---
 142:                                            width: 20,
 143:                                            height: 20,
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/x-mood-platform/lib/widgets/member_activity_meter.dart ---
@@ -2901,8 +2901,8 @@
 11:export const STICKER_MEDIA_RETENTION_MS = 60 * 60 * 1000;
 12:export const CHAT_TEXT_RETENTION_MS = 7 * 24 * 60 * 60 * 1000;
 13:const RETENTION_BATCH_SIZE = 150;
-15:const retentionJobsEnabled = defineString("MAWDA_RETENTION_JOBS_ENABLED", { default: "false" });
-16:const retentionProductionProjectId = defineString("MAWDA_RETENTION_PRODUCTION_PROJECT_ID", { default: "" });
+15:const retentionJobsEnabled = defineString("x_mood_RETENTION_JOBS_ENABLED", { default: "false" });
+16:const retentionProductionProjectId = defineString("x_mood_RETENTION_PRODUCTION_PROJECT_ID", { default: "" });
 23:export function retentionDeadline(createdAtMs: number, lifetimeMs: number): number {
 33:  return retentionDeadline(createdAtMs, lifetimeMs) <= nowMs;
 44:  return projectId !== "mawda-app-2026" &&
@@ -3550,7 +3550,7 @@
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/functions/test/legal-portal-access.test.js ---
 5:const WEB_APP_ID = "1:697303475139:web:8869603bda6f1a3c3ed376";
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/functions/test/X-MOOD PLATFORM-media-plane.test.js ---
-11:  deploymentId: "mawdda_sfu_2026",
+11:  deploymentId: "x_mood_sfu_2026",
 118:    { ...health, deploymentId: "another_sfu_2026" },
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/functions/test/media-controls.test.js ---
 25:  const expected = { provider: "X-MOOD PLATFORM-clamav-gateway", objectGeneration: "17", sha256: "a".repeat(64), nowMs: 1_800_000_000_000 };
@@ -3647,10 +3647,10 @@
 105:    viewerUid: "owner-uid", targetUid: "member-1", targetCoins: 9000,
 107:  }), { visible: true, hiddenByPrivacy: false, balance: 9000 });
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/functions/test/member-profile.test.js ---
-7:  username: "Mawda_2026",
+7:  username: "x_mood_2026",
 8:  age: 25,
-20:  assert.equal(normalizeUsername("Mawda_2026"), "mawda_2026");
-51:  assert.equal(profile.username, "mawda_2026");
+20:  assert.equal(normalizeUsername("x_mood_2026"), "x_mood_2026");
+51:  assert.equal(profile.username, "x_mood_2026");
 52:  assert.equal(profile.age, 25);
 55:  assert.throws(() => validateMemberProfile({ ...valid, age: 15 }, 16), /AGE_POLICY_NOT_MET/);
 58:  assert.throws(() => validateMemberProfile({ ...valid, bio: "x".repeat(501) }, 18));
@@ -3706,7 +3706,7 @@
 26:  assert.equal(policy.noCostPlanningBaselines.firestore.documentReadsPerDay, 50_000);
 27:  assert.equal(policy.noCostPlanningBaselines.firestore.documentWritesPerDay, 20_000);
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/functions/test/platform-terminology-docs.test.js ---
-9:  'docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md',
+9:  'docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md',
 13:  'docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md',
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/functions/test/privacy-acknowledgement.test.js ---
 8:  PRIVACY_POLICY_SHA256,
@@ -3920,7 +3920,7 @@
 2:/// The trusted backend and scanner independently enforce the same 60-second limit.
 3:const int maxLiveChatAudioRecordingSeconds = 60;
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/lib/privacy_policy.dart ---
-1:const mawdaPrivacyPolicyVersion = '2026-11-14.1';
+1:const x_moodPrivacyPolicyVersion = '2026-11-14.1';
 3:    '3af7c404337db26a806031864f979f54e15a74495818fb24e0eff58a1a267c93';
 16:مدة دورة المكافأة البيومترية 30 يوماً، وتُمنح 1,500 كوين مرة واحدة في الدورة بعد نجاح نافذة المصادقة المحلية في تطبيق Android أو iOS، ثم قبول طلب المكافأة من الخادم. يفرض الخادم اكتمال العضوية وصلاحية الحساب والفاصل الزمني ويضيف المكافأة وسجل المحفظة داخل معاملة واحدة لمنع التكرار. هذا المسار يعتمد على مطالبة التطبيق بنجاح نافذة نظام التشغيل؛ ولا يقدم إثباتاً تشفيرياً بأن عميلاً معدلاً لم يتجاوز النافذة، ولذلك فالمكافأة تشجيعية على المصادقة المحلية وليست إثبات هوية مدنية أو أساساً منفرداً لمنح صلاحيات أمنية حساسة. لا تلتقط X-MOOD PLATFORM الكاميرا أو الميكروفون ولا تسجل صوتاً لهذا الغرض.
 18:تستهدف X-MOOD PLATFORM دورة تحقق حديث للبريد كل 90 يوماً ومكافأة 500 كوين مرة واحدة لكل دورة مؤهلة. يجب أن يعتمد صرف هذه المكافأة على إثبات حديث لامتلاك صندوق البريد مرتبط بالدورة الخادمية، لا على بقاء علامة emailVerified القديمة وحدها؛ وتظل المكافأة غير مفعلة إلى أن يكتمل مسار إعادة التحقق واختباره.
@@ -4048,7 +4048,7 @@
 466:                const Text('تُمنح مكافأة 500 كوين بعد نجاح التحقق وإكمال العضوية وفق سياسة العمر المعتمدة.',
 489:            constraints: const BoxConstraints(maxWidth: 520),
 500:              const SizedBox(height: 20),
---- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/lib/screens/mawdda_call_screen.dart ---
+--- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/lib/screens/x_mood_call_screen.dart ---
 146:      _pollTimer = Timer.periodic(const Duration(milliseconds: 900), (_) {
 601:              top: 16, right: 16, width: 112, height: 160,
 609:            left: 20, right: 20, bottom: 36,
@@ -4232,9 +4232,9 @@
 246:        width: 260,
 257:                      width: 20,
 258:                      height: 20,
---- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/lib/widgets/mawdda_app_downloads.dart ---
+--- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/lib/widgets/x_mood_app_downloads.dart ---
 140:              style: TextStyle(color: Colors.white60, fontSize: 11, height: 1.5),
---- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/lib/widgets/mawdda_sticker_widgets.dart ---
+--- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/lib/widgets/x_mood_sticker_widgets.dart ---
 142:                                            width: 20,
 143:                                            height: 20,
 --- POLICY FILE: /data/data/com.termux/files/home/X-MOOD PLATFORM-Workspace/X-MOOD PLATFORM-5000-simulation-lab/lib/widgets/member_activity_meter.dart ---

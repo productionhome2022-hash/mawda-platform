@@ -22,13 +22,13 @@ The repository already contains:
 - `BRANCH_DELETION_REPORT_20261123T174507Z.md`: records 18 branch deletions.
 - `TWO_BRANCH_DELETION_REPORT_20261123T191956Z.md`: records 2 branch deletions and independent absence verification.
 - `ELEVEN_BRANCH_DELETION_REPORT_20261123T202054Z.md`: records 11 branch deletions and independent absence verification.
-- `MAWDDA_CURRENT_BRANCH_INVENTORY_20261124.csv`: historical inventory, superseded by the live GitHub inventory above.
+- `x_mood_CURRENT_BRANCH_INVENTORY_20261124.csv`: historical inventory, superseded by the live GitHub inventory above.
 
 The 18-branch report contains blank per-branch result names despite claiming 18 successes. It is not sufficient as a name-by-name deletion manifest. The 11- and 2-branch reports do contain explicit names and verified outcomes. Current live refs are authoritative for present existence.
 
 ## 3. SHA-deduplicated recovery ledger
 
-The report `MAWDDA_SECOND_STAGE_SHA_DEDUP_REVIEW_20261124.md` and paired CSV `MAWDDA_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv` are present in the canonical development tree with the same blob SHAs as on `main`:
+The report `x_mood_SECOND_STAGE_SHA_DEDUP_REVIEW_20261124.md` and paired CSV `x_mood_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv` are present in the canonical development tree with the same blob SHAs as on `main`:
 - Review blob: `f32e351cae37d2d25ab98f7cbceca20720adc60f`.
 - CSV blob: `ddbcac03162de6aa40d1602bfbcbaa1f77288a50`.
 

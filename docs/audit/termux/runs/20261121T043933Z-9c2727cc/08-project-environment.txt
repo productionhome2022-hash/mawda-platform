@@ -314,7 +314,7 @@ test/policies/android_download_policy_test.dart
 test/services/direct_message_page_test.dart
 test/services/local_biometric_service_test.dart
 test/services/media_status_polling_test.dart
-test/widgets/mawdda_app_downloads_test.dart
+test/widgets/x_mood_app_downloads_test.dart
 test/widgets/responsive_room_card_test.dart
 
 --- Available local tools ---

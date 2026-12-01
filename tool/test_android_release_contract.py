@@ -23,9 +23,9 @@ class AndroidReleaseContractTests(unittest.TestCase):
     def test_release_workflow_builds_apk_and_aab(self):
         self.assertIn("flutter build apk --release", WORKFLOW)
         self.assertIn("flutter build apk --release --split-per-abi", WORKFLOW)
-        self.assertIn("flutter build appbundle --release --dart-define=MAWDDA_FIREBASE_ENV=production", WORKFLOW)
-        self.assertIn("MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64", WORKFLOW)
-        self.assertEqual(WORKFLOW.count("--dart-define=MAWDDA_FIREBASE_ENV=production"), 3)
+        self.assertIn("flutter build appbundle --release --dart-define=x_mood_FIREBASE_ENV=production", WORKFLOW)
+        self.assertIn("x_mood_PRODUCTION_GOOGLE_SERVICES_JSON_B64", WORKFLOW)
+        self.assertEqual(WORKFLOW.count("--dart-define=x_mood_FIREBASE_ENV=production"), 3)
         self.assertIn("X-MOOD PLATFORM-google-play-release.aab", WORKFLOW)
         self.assertIn("X-MOOD PLATFORM-universal-release.apk", WORKFLOW)
 
@@ -66,10 +66,10 @@ class AndroidReleaseContractTests(unittest.TestCase):
     def test_signing_material_is_excluded_from_source_control(self):
         self.assertIn("key.properties", ANDROID_GITIGNORE)
         self.assertIn("**/*.jks", ANDROID_GITIGNORE)
-        self.assertIn("MAWDDA_IDENTITY_KEY_B64", WORKFLOW)
-        self.assertIn("MAWDDA_STORE_PASSWORD", WORKFLOW)
-        self.assertIn("MAWDDA_KEY_ALIAS", WORKFLOW)
-        self.assertIn("MAWDDA_KEY_PASSWORD", WORKFLOW)
+        self.assertIn("x_mood_IDENTITY_KEY_B64", WORKFLOW)
+        self.assertIn("x_mood_STORE_PASSWORD", WORKFLOW)
+        self.assertIn("x_mood_KEY_ALIAS", WORKFLOW)
+        self.assertIn("x_mood_KEY_PASSWORD", WORKFLOW)
 
     def test_workflow_is_manual_and_does_not_publish_to_google_play(self):
         self.assertIn("workflow_dispatch:", WORKFLOW)

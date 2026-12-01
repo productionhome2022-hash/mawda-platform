@@ -119,8 +119,8 @@ A successful malware verdict does not by itself authorize member delivery. Only 
 A manual workflow is now available at `.github/workflows/nonproduction-media-verification.yml`. It runs only on `workflow_dispatch`, refuses the production Firebase project and bucket names, and authenticates with GitHub OIDC (no service-account JSON key).
 
 Before running it, configure these repository variables:
-- `MAWDA_WIF_PROVIDER`: Workload Identity Federation provider resource name.
-- `MAWDA_NONPROD_TEST_SERVICE_ACCOUNT`: dedicated non-production test service account email.
+- `x_mood_WIF_PROVIDER`: Workload Identity Federation provider resource name.
+- `x_mood_NONPROD_TEST_SERVICE_ACCOUNT`: dedicated non-production test service account email.
 
 The selected service account needs `roles/storage.objectAdmin` on the dedicated test bucket, permission to read bucket metadata, and `roles/iam.serviceAccountTokenCreator` on itself so the signed URL HTTP tests can call signBlob. Dispatch the workflow with a project ID and bucket name containing an explicit marker such as `test`, `staging`, `dev`, `nonprod`, `sandbox` or `qa`. The scripts independently reject production-like targets, bucket soft-delete retention and bucket retention policies, and verify signed PUT replay (412), size rejection (400), GET/PUT expiry, uniform bucket-level access, public access prevention and exact-generation purge.
 
@@ -129,7 +129,7 @@ The selected service account needs `roles/storage.objectAdmin` on the dedicated 
 ## Delete-for-me notification and explicit bucket configuration (13 November 2026)
 
 - Direct delete-for-me removes the requester's direct-message notification atomically with the per-user hide marker; it does not delete the message or media object for the peer.
-- `MAWDA_MEDIA_BUCKET_NAME` is now an explicit Functions parameter. The non-production scanner deployment workflow writes the same bucket into the project-specific Functions environment, preventing the scanner and Firebase Functions from silently targeting different default buckets.
+- `x_mood_MEDIA_BUCKET_NAME` is now an explicit Functions parameter. The non-production scanner deployment workflow writes the same bucket into the project-specific Functions environment, preventing the scanner and Firebase Functions from silently targeting different default buckets.
 - Full CI passed on `912f48a86a90eee851dc212d84c65c05628cb75b` in [run 43392935983](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/43392935983).
 
 ## Live non-production ClamAV deployment and Firebase connection workflow
@@ -142,14 +142,14 @@ A manual workflow `.github/workflows/deploy-nonproduction-media-scanner.yml` now
 5. Runs the real GCS signed PUT/GET expiry, replay and size-limit test plus exact-generation purge/bucket-safeguard test before deployment. It writes the non-production bucket/scanner URL/callback/provider parameters into a temporary project-specific Functions env file, deploys Functions only to the selected non-production Firebase project, then runs a live clean-PNG plus EICAR end-to-end scan through Firebase trigger → private Cloud Run → signed callback. The E2E test also reuses the still-live signed PUT URL after manual deletion and malware rejection, and verifies the Storage-finalized trigger removes the newly created exact generation.
 
 Required repository variables:
-- `MAWDA_WIF_PROVIDER`
-- `MAWDA_NONPROD_DEPLOY_SERVICE_ACCOUNT`
+- `x_mood_WIF_PROVIDER`
+- `x_mood_NONPROD_DEPLOY_SERVICE_ACCOUNT`
 
 Required pre-created Secret Manager secrets in the selected project:
-- `MAWDA_MEDIA_SCANNER_API_TOKEN`
-- `MAWDA_MEDIA_SCANNER_HMAC_SECRET`
+- `x_mood_MEDIA_SCANNER_API_TOKEN`
+- `x_mood_MEDIA_SCANNER_HMAC_SECRET`
 
-The deployer service account needs Artifact Registry, Cloud Run, API enablement, Secret Manager IAM, service-account IAM, Firebase Functions deployment and Eventarc permissions. For the real GCS signed-URL and purge tests it also needs `roles/storage.objectAdmin` on the dedicated non-production test bucket and `roles/iam.serviceAccountTokenCreator` on itself (for signBlob). For the live E2E fixture it additionally needs Firestore data read/write (for example `roles/datastore.owner` on the dedicated non-production project). These elevated test permissions must not be granted in production. The scanner runtime service account receives only Secret Accessor plus object-create on the `processed/` managed folder. The Functions runtime service account receives object-admin only on the `quarantine/` and `processed/` managed folders (for signed uploads, safe preview reads, exact-generation deletion and retention), plus signBlob permission on itself. The workflow explicitly configures `MAWDA_MEDIA_BUCKET_NAME` so the Functions and scanner runtimes target the same bucket. The Functions runtime service account must be the actual runtime identity configured for that non-production Firebase project.
+The deployer service account needs Artifact Registry, Cloud Run, API enablement, Secret Manager IAM, service-account IAM, Firebase Functions deployment and Eventarc permissions. For the real GCS signed-URL and purge tests it also needs `roles/storage.objectAdmin` on the dedicated non-production test bucket and `roles/iam.serviceAccountTokenCreator` on itself (for signBlob). For the live E2E fixture it additionally needs Firestore data read/write (for example `roles/datastore.owner` on the dedicated non-production project). These elevated test permissions must not be granted in production. The scanner runtime service account receives only Secret Accessor plus object-create on the `processed/` managed folder. The Functions runtime service account receives object-admin only on the `quarantine/` and `processed/` managed folders (for signed uploads, safe preview reads, exact-generation deletion and retention), plus signBlob permission on itself. The workflow explicitly configures `x_mood_MEDIA_BUCKET_NAME` so the Functions and scanner runtimes target the same bucket. The Functions runtime service account must be the actual runtime identity configured for that non-production Firebase project.
 
 **Not yet executed or dispatchable:** the workflow is staged on the development branch and requires an approved merge to the default branch before GitHub will allow manual dispatch. No GCP/WIF credentials or non-production Firebase project are available in this session. No merge or deployment has been performed; deployment and live EICAR callback remain unverified.
 

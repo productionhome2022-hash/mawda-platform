@@ -5,28 +5,28 @@
 **الفرع الذي أُنشئت عليه هذه النسخة:** `codex/X-MOOD PLATFORM-full-platform-implementation`
 
 ## الملفات المركزية الجديدة
-- [سجل العقود والحوكمة الموحد](MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
-- [دستور X-MOOD PLATFORM الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md)
-- [الرؤية الشاملة الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md)
-- [سجل القرارات والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
+- [سجل العقود والحوكمة الموحد](x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md)
+- [دستور X-MOOD PLATFORM الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md)
+- [الرؤية الشاملة الموحدة](x_mood_UNIFIED_PLATFORM_VISION_2026.md)
+- [سجل القرارات والتتبع](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) — يبقى سجل الحالة الرسمي.
 
 ## ترتيب المصادر المحفوظة
 
 | المجال | المرجع الأصلي | طريقة التعامل |
 |---|---|---|
-| الدستور | MAWADDA_PRODUCT_CONSTITUTION.md | مصدر محفوظ؛ النسخة الموحدة تجمعه ولا تحذفه |
-| الرؤية | MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md | مصدر محفوظ |
-| الميثاق الهندسي | MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md | مرجع تنفيذ تفصيلي |
-| القرارات | MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md | المرجع الرسمي لحالة القرار |
+| الدستور | x_mood_PRODUCT_CONSTITUTION.md | مصدر محفوظ؛ النسخة الموحدة تجمعه ولا تحذفه |
+| الرؤية | x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md | مصدر محفوظ |
+| الميثاق الهندسي | x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md | مرجع تنفيذ تفصيلي |
+| القرارات | x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md | المرجع الرسمي لحالة القرار |
 | الحوكمة | OWNER_CONTROL_MASTER_AGREEMENT.md | اتفاقية سيادة مرجعية؛ لا تستبدل توقيعاً قانونياً |
-| الإعلانات والإنتاج | MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md | مرجع المجال |
-| العقود | MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md | نماذج منفصلة، لا تدمج في عقد واحد |
+| الإعلانات والإنتاج | x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md | مرجع المجال |
+| العقود | x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md | نماذج منفصلة، لا تدمج في عقد واحد |
 | اتفاقية العمولة | ADVERTISING_MODERATOR_COMMISSION_AGREEMENT.md | نموذج مستقل |
-| المسميات | MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md | قاموس المصطلحات |
+| المسميات | x_mood_CANONICAL_ADMIN_TERMINOLOGY.md | قاموس المصطلحات |
 | البيومتري | LOCAL_BIOMETRIC_INTEGRATION.md | مواصفة محلية؛ امتيازات الخادم معطلة حتى الإثبات |
 | الاقتصاد | ECONOMIC_PHASE_CONTROLLED_INTEGRATION_AUDIT_2026-11-19.md | تقرير فجوات لا شهادة اكتمال |
-| الهوية | MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md | مرجع الهوية والخلفيات |
-| الإعلانات والمكافآت | MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md | سياسة المنتج ومراحل التنفيذ |
+| الهوية | x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md | مرجع الهوية والخلفيات |
+| الإعلانات والمكافآت | x_mood_ADVERTISING_AND_REWARDS_SPEC.md | سياسة المنتج ومراحل التنفيذ |
 | مساحة العمل | ADVERTISING_MEDIA_WORKSPACE_SPEC.md | تدفقات وصلاحيات ومسارات |
 | الاقتصاد الإعلامي | MEDIA_ECONOMY_OPERATING_MODEL.md | مرجع التشغيل الاقتصادي |
 | الأسعار والغرف | ROOMS_AND_ECONOMY_PRICING.md | لا تُستبدل الأسعار دون قرار المالك |
@@ -69,24 +69,24 @@
 
 ## ملف المصالحة الموحد — 19 نوفمبر 2026
 
-- [ملف توحيد المرجعيات ومصالحة الفروع](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) — حصر العقود والحوكمة والإضافات 16–19 نوفمبر، وتحديد حالة الفروع وطلبات الدمج وفجوات الدمج الانتقائي.
+- [ملف توحيد المرجعيات ومصالحة الفروع](x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md) — حصر العقود والحوكمة والإضافات 16–19 نوفمبر، وتحديد حالة الفروع وطلبات الدمج وفجوات الدمج الانتقائي.
 - [المواصفة الهيكلية للحوكمة والتوثيق البيومتري](STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md) — من فرع الحوكمة PR #33، منقول كمرجع وثائقي فقط؛ لا يعني دمج الكود أو قبول الاختبارات.
-- [قاموس المسميات الإدارية المعتمد](MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md) — من فرع الحوكمة PR #33، مرجع تسميات لا يمنح صلاحيات ولا يثبت اكتمال إسقاطها في كل الواجهات.
+- [قاموس المسميات الإدارية المعتمد](x_mood_CANONICAL_ADMIN_TERMINOLOGY.md) — من فرع الحوكمة PR #33، مرجع تسميات لا يمنح صلاحيات ولا يثبت اكتمال إسقاطها في كل الواجهات.
 
 فرع التجميع الحالي: `codex/X-MOOD PLATFORM-unified-constitution-vision-2026-11-19`. أُنشئ من رأس فرع التطوير الرسمي `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`. لا دمج برمجي شامل لفروع PR #30 أو #31 أو #33؛ تفاصيل التباعد والاختيار الآمن موثقة في ملف المصالحة.
 
 ## سجل المطابقة الشامل — 19 نوفمبر 2026
 
-- [سجل مطابقة القرارات والعقود ومصالحة التغييرات](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) — يربط كل نموذج بعائلته القرارّية، ويكشف التكرار والتعارضات وبوابات نقل الكود والاختبارات.
+- [سجل مطابقة القرارات والعقود ومصالحة التغييرات](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) — يربط كل نموذج بعائلته القرارّية، ويكشف التكرار والتعارضات وبوابات نقل الكود والاختبارات.
 
 
 ## سجل المصالحة والحوكمة التفصيلي — 19 نوفمبر 2026
 
-- [سجل مطابقة القرارات والعقود ومصالحة التغييرات](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) — المرجع التفصيلي الحاكم لمطابقة العقود والقرارات والفروع وما نُقل وما بقي مفتوحاً.
-- [الدستور الموحد](MAWADDA_UNIFIED_CONSTITUTION_2026.md) — السياسات الملزمة وحدود السلطة.
-- [الرؤية الموحدة](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md) — نطاق المنتج وتجربة المنصة.
-- [سجل العقود والحوكمة](MAWADDA_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md) — فهرسة أنواع الاتفاقيات وحالتها.
-- [ملف توحيد المرجعيات ومصالحة الفروع](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) — أرقام التباعد والأدلة المرجعية.
+- [سجل مطابقة القرارات والعقود ومصالحة التغييرات](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) — المرجع التفصيلي الحاكم لمطابقة العقود والقرارات والفروع وما نُقل وما بقي مفتوحاً.
+- [الدستور الموحد](x_mood_UNIFIED_CONSTITUTION_2026.md) — السياسات الملزمة وحدود السلطة.
+- [الرؤية الموحدة](x_mood_UNIFIED_PLATFORM_VISION_2026.md) — نطاق المنتج وتجربة المنصة.
+- [سجل العقود والحوكمة](x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md) — فهرسة أنواع الاتفاقيات وحالتها.
+- [ملف توحيد المرجعيات ومصالحة الفروع](x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md) — أرقام التباعد والأدلة المرجعية.
 
 
-**ملاحظة:** القياسات أعلاه تخص مقارنة الفروع المتخصصة مع الفرع الرسمي، ولا تعني أن جميع commits فريدة لازمة للنقل. راجع [ملف المصالحة](MAWADDA_UNIFICATION_SNAPSHOT_2026-11-19.md) و[سجل المطابقة التفصيلي](MAWADDA_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) قبل أي عملية نقل.
+**ملاحظة:** القياسات أعلاه تخص مقارنة الفروع المتخصصة مع الفرع الرسمي، ولا تعني أن جميع commits فريدة لازمة للنقل. راجع [ملف المصالحة](x_mood_UNIFICATION_SNAPSHOT_2026-11-19.md) و[سجل المطابقة التفصيلي](x_mood_MASTER_DECISION_CONTRACT_TRACEABILITY_2026-11-19.md) قبل أي عملية نقل.

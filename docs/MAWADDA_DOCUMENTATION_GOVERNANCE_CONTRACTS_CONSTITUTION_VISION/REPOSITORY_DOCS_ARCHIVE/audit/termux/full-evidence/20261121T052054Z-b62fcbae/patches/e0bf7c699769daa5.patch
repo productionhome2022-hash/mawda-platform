@@ -154,8 +154,8 @@ index 376ee388..05249b40 100644
          id: build_web
          if: ${{ always() && steps.install_flutter_dependencies.outcome == 'success' }}
          env:
-           MAWDA_FCM_VAPID_KEY: ${{ vars.MAWDA_NONPROD_FCM_VAPID_KEY }}
-         run: flutter build web --release --dart-define=MAWDA_FCM_VAPID_KEY="$MAWDA_FCM_VAPID_KEY"
+           x_mood_FCM_VAPID_KEY: ${{ vars.x_mood_NONPROD_FCM_VAPID_KEY }}
+         run: flutter build web --release --dart-define=x_mood_FCM_VAPID_KEY="$x_mood_FCM_VAPID_KEY"
        - name: Upload validated web build artifact
          if: ${{ always() && steps.build_web.outcome == 'success' }}
          uses: actions/upload-artifact@v7.0.2
@@ -205,12 +205,12 @@ index e0232ffb..960fff31 100644
  
  ## Canonical product documents
  
-+- [Canonical administrative terminology and role glossary](docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md)
++- [Canonical administrative terminology and role glossary](docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md)
 +
- - [Comprehensive X-MOOD PLATFORM 2026 vision](docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md)
- - [X-MOOD PLATFORM Product Constitution — highest-level approved rules](docs/MAWADDA_PRODUCT_CONSTITUTION.md)
- - [Approved decisions and implementation traceability register](docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md)
- - [Brand and product experience specification](docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md)
+ - [Comprehensive X-MOOD PLATFORM 2026 vision](docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md)
+ - [X-MOOD PLATFORM Product Constitution — highest-level approved rules](docs/x_mood_PRODUCT_CONSTITUTION.md)
+ - [Approved decisions and implementation traceability register](docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md)
+ - [Brand and product experience specification](docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md)
  - [Seven-phase execution plan](docs/SEVEN_PHASE_EXECUTION_PLAN.md)
  - [Development and 5,000-persona lab boundary](docs/DEVELOPMENT_AND_SIMULATION_BOUNDARY.md)
  - [Firebase project configuration record](docs/FIREBASE_PROJECT_CONFIGURATION.md)
@@ -285,12 +285,12 @@ index e0232ffb..960fff31 100644
  
  ## Canonical product constitution and governance
  
- `docs/MAWADDA_PRODUCT_CONSTITUTION.md` is the highest-level approved product, design, safety, and engineering reference. All implementation plans, feature work, data models, UI flows, security rules, tests, and release decisions must align with it and its approved amendments. `docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md` contains the detailed brand and experience specification; `docs/RELEASE_READINESS_CHECKLIST.md` contains evidence-based release gates. A requirement documented in any of these files is not considered implemented until code, tests, and review demonstrate it.
+ `docs/x_mood_PRODUCT_CONSTITUTION.md` is the highest-level approved product, design, safety, and engineering reference. All implementation plans, feature work, data models, UI flows, security rules, tests, and release decisions must align with it and its approved amendments. `docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md` contains the detailed brand and experience specification; `docs/RELEASE_READINESS_CHECKLIST.md` contains evidence-based release gates. A requirement documented in any of these files is not considered implemented until code, tests, and review demonstrate it.
  
-diff --git a/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md b/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+diff --git a/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md b/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 index a36bd583..e7b3f2fc 100644
---- a/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
-+++ b/docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md
+--- a/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
++++ b/docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md
 @@ -1,158 +1,158 @@
  # سجل القرارات المعتمدة وتتبع التنفيذ — X-MOOD PLATFORM 2026
  
@@ -307,9 +307,9 @@ index a36bd583..e7b3f2fc 100644
  
  ## المراجع الرسمية
  
- 1. [الرؤية الشاملة](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md) — نطاق المنتج وتجربة المستخدم والأنظمة.
- 2. [الدستور](MAWADDA_PRODUCT_CONSTITUTION.md) — قواعد ملزمة للمنتج والأمن والاقتصاد والحوكمة.
- 3. [العلامة وتجربة المنتج](MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md) — الهوية والألوان والشعار والخلفيات.
+ 1. [الرؤية الشاملة](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md) — نطاق المنتج وتجربة المستخدم والأنظمة.
+ 2. [الدستور](x_mood_PRODUCT_CONSTITUTION.md) — قواعد ملزمة للمنتج والأمن والاقتصاد والحوكمة.
+ 3. [العلامة وتجربة المنتج](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md) — الهوية والألوان والشعار والخلفيات.
  4. [خطة المراحل السبع](SEVEN_PHASE_EXECUTION_PLAN.md) — ترتيب التسليم والمخرجات.
  5. [التتبع الهندسي التفصيلي](IMPLEMENTATION_TRACEABILITY.md) — المتطلبات الفنية والاختبارات.
  6. [قائمة قبول الإطلاق](RELEASE_READINESS_CHECKLIST.md) — بوابات القبول.
@@ -340,7 +340,7 @@ index a36bd583..e7b3f2fc 100644
  | AI-001 | مساعد تقني وشخصيات اجتماعية AI مع وسم مرئي صغير، خصوصية، 18+ للرومانسي، ميزانيات وkill switches | رؤية معتمدة، غير منفذة كخدمة مكتملة | gateway، isolation، consent, moderation, safety, budget tests |
  
  | TEST-001 | مركز اختبارات يدوي ومحاكيات وشخصيات تجريبية معزولة | Workflow يدوي، seed محمي بمشاريع demo ومحاكيات فقط، كتالوج personas ومصفوفة تغطية الرحلات موجودة؛ تشغيل مختبر 5000 ما زال يحتاج نجاحاً كاملاً على SHA ثابت | تشغيل كامل exact-head، مراجعة عزل البيئة، ثم تقرير 5000 موثق |
- | SIM-5000 | مختبر منفصل لمحاكاة 5000 شخصية؛ المشروع الأساسي يحتفظ بكل الاختبارات العادية | المستودع الخاص أُنشئ ونُقلت إليه ملفات harness؛ تحقق syntax/safety CI نجح في run 43667179459؛ لم يُثبت تشغيل 5000 فعلياً بعد. يتطلب checkout للمستودع الأساسي السري Actions secret باسم MAWDDA_PLATFORM_READ_TOKEN بصلاحية Contents: read فقط | إضافة السر من إعدادات GitHub، ثم تشغيل يدوي على SHA محدد، تقرير 5000، مراجعة العزل والأداء |
+ | SIM-5000 | مختبر منفصل لمحاكاة 5000 شخصية؛ المشروع الأساسي يحتفظ بكل الاختبارات العادية | المستودع الخاص أُنشئ ونُقلت إليه ملفات harness؛ تحقق syntax/safety CI نجح في run 43667179459؛ لم يُثبت تشغيل 5000 فعلياً بعد. يتطلب checkout للمستودع الأساسي السري Actions secret باسم x_mood_PLATFORM_READ_TOKEN بصلاحية Contents: read فقط | إضافة السر من إعدادات GitHub، ثم تشغيل يدوي على SHA محدد، تقرير 5000، مراجعة العزل والأداء |
  | CI-001 | المشروع الأساسي يشغل analyze/unit/integration/security/build فقط؛ لا deploy ولا تغييرات Firebase حية من CI | شجرة التطوير تحتوي ثلاثة workflows للتحقق والبناء فقط؛ Hosting workflow محذوف، والـ native workflow يتحقق من إعدادات non-production الملتزمة دون Firebase CLI أو FIREBASE_TOKEN أو تعديل المشروع. أحدث تشغيل تحقق أساسي على SHA 3c6fdfdf9ad3445748708ac2aec409f95ddf9b9a اجتاز الوظائف الثلاث؛ Android native build اجتاز على التشغيل 43667249374، وiOS كان قيد البناء وقت تحرير هذا السجل | استمرار مراجعة scripts/terraform وملفات التشغيل؛ إثبات iOS native build و5000-persona lab على SHA ثابت؛ لا deploy |
  | COST-001 | البقاء على Firebase Spark/Emulator-first؛ لا Blaze أو موارد مدفوعة أو WORM/retention lock دون موافقة منفصلة | خطة التكلفة والدستور يثبتان عدم تفعيل موارد مدفوعة أو WORM؛ لا Terraform apply أو نشر موارد تم بواسطة هذه الأعمال | مراجعة تكلفة/قانون وموافقة مالك مستقلة قبل أي تفعيل |
  | REL-001 | لا دمج إلى main ولا نشر إنتاجي إلا بعد بوابات ناجحة وموافقة منفصلة | PR #2 Draft ومفتوح؛ لا دمج ولا نشر | exact-head green، 5000 lab pass، review، release checklist، موافقة مالك مستقلة |
@@ -359,7 +359,7 @@ index a36bd583..e7b3f2fc 100644
  
  ## Approved owner amendments — 15 November 2026
  
- The following decisions are binding and are also specified in [the Master Development Charter](MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md). They must be linked to code, tests and evidence before their implementation status can be raised.
+ The following decisions are binding and are also specified in [the Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md). They must be linked to code, tests and evidence before their implementation status can be raised.
  
  | ID | Approved decision | Required implementation / acceptance gate | Status |
  |---|---|---|---|
@@ -543,14 +543,14 @@ index a36bd583..e7b3f2fc 100644
  | ANDROID-REL-003 | تجهيز APK المباشر وAAB للمتجر معاً من الالتزام نفسه وبهوية توقيع X-MOOD PLATFORM؛ لا يجوز أن يكسر إعداد Play App Signing تحديث نسخ APK المثبتة خارج المتجر | أُضيف workflow يدوي يبني Universal/ABI APK وAAB ويفحص توقيعاتها وشهادتها وSHA-256؛ لم يُشغّل بأسرار المالك بعد، ولم يُرفع أي artifact إلى المتجر أو الموقع |
  | LAUNCH-CLOUD-001 | عدم تفعيل Blaze أو خدمات/اشتراكات مدفوعة أو إجراء نشر/تغيير إنتاجي دون موافقة منفصلة وتقدير تكلفة وأهلية | قرار موثق؛ لم يتم تفعيل فوترة أو نشر إنتاجي ضمن هذا التغيير |
  
- **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
+ **مراجع التنفيذ التفصيلية:** [خطة الإطلاق المرحلي والتوزيع الرسمي](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md)؛ [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). التوثيق أو نجاح CI لا يثبت وحده جاهزية الإطلاق ولا يمنح إذناً بالنشر.
  
  
  ## ANDROID-REL-004 — منع إصدار Android المرتبط ببيئة Firebase غير الإنتاجية (17 نوفمبر 2026)
  
- - إعداد Flutter الافتراضي `MAWDDA_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
- - يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `MAWDDA_FIREBASE_ENV=production` صراحة.
- - يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `MAWDDA_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
+ - إعداد Flutter الافتراضي `x_mood_FIREBASE_ENV=nonprod` مقصود لاختبارات التطوير والمحاكيات فقط.
+ - يجب أن تمرر جميع أوامر بناء APK/AAB الموقّعة `x_mood_FIREBASE_ENV=production` صراحة.
+ - يجب أن يحقن workflow ملف `google-services.json` الإنتاجي من سر `x_mood_PRODUCTION_GOOGLE_SERVICES_JSON_B64`، ثم يطابق project ID ورقم المشروع وApp ID واسم الحزمة ومفتاح API وStorage bucket مع FlutterFire production options.
  - أُضيف تحقق آلي لهويات Android وiOS الإنتاجية في `functions/scripts/validate-firebase-config.cjs` واختبارات لها. غياب ملف Google Services الإنتاجي أو عدم التطابق يمنع بناء الإصدار.
  - لم يُقدّم المالك بعد سر ملف Google Services الإنتاجي في هذه المراجعة، ولذلك لم يُشغّل workflow الموقّع ولم تُنتج حزم Release.
 +
@@ -582,10 +582,10 @@ index a36bd583..e7b3f2fc 100644
 +- يُعتمد الشعار أيضاً كأصل خلفية/هوية مرئي ضمن قسم مشاهدة الإعلانات وMedia Workspace، على أن يكون التنفيذ اللاحق عبر نظام الأصول والخلفيات المعتمد: نسخة محسّنة ومهيأة للأحجام المختلفة، خلفية لا تحجب المحتوى، وتوزيع هندسي واضح للأزرار والبطاقات مع تباين وإتاحة جيدين. لا يُستبدل الشعار أو يُنشر أصل معدل قبل مراجعة واعتماد المالك.
 +- الملف المرفق في محادثة المالك هو المرجع البصري الأولي. إدراجه الفعلي كملف binary داخل المستودع، وإنشاء نسخ شفافة/عالية الدقة أو مؤثرات بصرية، وتنفيذ خلفيات التطبيق والعقود هي أعمال أصول وتصميم وتنفيذ لاحقة؛ لا تدّعي هذه الوثيقة أنها أُنجزت بمجرد اعتماد المرجع.
 +- لا يُسمح باستخدام الشعار في إعلانات أو عقود منشورة خارج المنصة أو توزيعها فعلياً دون مراجعة المالك وموافقته على النسخة النهائية.
-diff --git a/docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md b/docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md
+diff --git a/docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md b/docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md
 index 2f7b4653..c634636b 100644
---- a/docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md
-+++ b/docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md
+--- a/docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md
++++ b/docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md
 @@ -129,117 +129,146 @@ These are approved product directions and staged roadmap items. They must not be
  - Keep the Firebase project configuration blocker unresolved until actual Firebase app registrations are verified. Never fabricate API keys or app identifiers.
  - Report separately what is specified, implemented, CI-tested, emulator-tested, and verified against real Firebase/devices.
@@ -736,11 +736,11 @@ index 2f7b4653..c634636b 100644
 +- يُعتمد الشعار أيضاً كأصل خلفية/هوية مرئي ضمن قسم مشاهدة الإعلانات وMedia Workspace، على أن يكون التنفيذ اللاحق عبر نظام الأصول والخلفيات المعتمد: نسخة محسّنة ومهيأة للأحجام المختلفة، خلفية لا تحجب المحتوى، وتوزيع هندسي واضح للأزرار والبطاقات مع تباين وإتاحة جيدين. لا يُستبدل الشعار أو يُنشر أصل معدل قبل مراجعة واعتماد المالك.
 +- الملف المرفق في محادثة المالك هو المرجع البصري الأولي. إدراجه الفعلي كملف binary داخل المستودع، وإنشاء نسخ شفافة/عالية الدقة أو مؤثرات بصرية، وتنفيذ خلفيات التطبيق والعقود هي أعمال أصول وتصميم وتنفيذ لاحقة؛ لا تدّعي هذه الوثيقة أنها أُنجزت بمجرد اعتماد المرجع.
 +- لا يُسمح باستخدام الشعار في إعلانات أو عقود منشورة خارج المنصة أو توزيعها فعلياً دون مراجعة المالك وموافقته على النسخة النهائية.
-diff --git a/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md b/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
+diff --git a/docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md b/docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
 new file mode 100644
 index 00000000..509ec688
 --- /dev/null
-+++ b/docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md
++++ b/docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md
 @@ -0,0 +1,52 @@
 +# X-MOOD PLATFORM 2026 — Canonical Administrative Terminology
 +
@@ -794,18 +794,18 @@ index 00000000..509ec688
 +- يُعتمد الشعار أيضاً كأصل خلفية/هوية مرئي ضمن قسم مشاهدة الإعلانات وMedia Workspace، على أن يكون التنفيذ اللاحق عبر نظام الأصول والخلفيات المعتمد: نسخة محسّنة ومهيأة للأحجام المختلفة، خلفية لا تحجب المحتوى، وتوزيع هندسي واضح للأزرار والبطاقات مع تباين وإتاحة جيدين. لا يُستبدل الشعار أو يُنشر أصل معدل قبل مراجعة واعتماد المالك.
 +- الملف المرفق في محادثة المالك هو المرجع البصري الأولي. إدراجه الفعلي كملف binary داخل المستودع، وإنشاء نسخ شفافة/عالية الدقة أو مؤثرات بصرية، وتنفيذ خلفيات التطبيق والعقود هي أعمال أصول وتصميم وتنفيذ لاحقة؛ لا تدّعي هذه الوثيقة أنها أُنجزت بمجرد اعتماد المرجع.
 +- لا يُسمح باستخدام الشعار في إعلانات أو عقود منشورة خارج المنصة أو توزيعها فعلياً دون مراجعة المالك وموافقته على النسخة النهائية.
-diff --git a/docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md b/docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md
+diff --git a/docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md b/docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md
 index 0b3982b5..827faed3 100644
---- a/docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md
-+++ b/docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md
+--- a/docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md
++++ b/docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md
 @@ -1,287 +1,316 @@
  # الرؤية الشاملة لمنصة X-MOOD PLATFORM | X-MOOD PLATFORM 2026
  
  **الحالة:** المرجع الوصفي الشامل للمنتج والرحلة التشغيلية. توثيق الميزة لا يعني أنها منفذة أو جاهزة للإطلاق.
  **الاسم العربي:** X-MOOD PLATFORM | **الاسم الإنجليزي:** X-MOOD PLATFORM (بحرفي D) | **اسم الإصدار:** X-MOOD PLATFORM 2026
- **الدستور الأعلى:** [دستور X-MOOD PLATFORM](MAWADDA_PRODUCT_CONSTITUTION.md)
- **الهوية والتجربة:** [مواصفات العلامة وتجربة المنتج](MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md)
- **القرارات والحالة:** [سجل القرارات والتتبع](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md)
+ **الدستور الأعلى:** [دستور X-MOOD PLATFORM](x_mood_PRODUCT_CONSTITUTION.md)
+ **الهوية والتجربة:** [مواصفات العلامة وتجربة المنتج](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md)
+ **القرارات والحالة:** [سجل القرارات والتتبع](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md)
  
  ---
  
@@ -1038,11 +1038,11 @@ index 0b3982b5..827faed3 100644
  هذه الملفات أجزاء مكملة للرؤية وليست مشاريع منفصلة أو بدائل للدستور. يجب مراجعتها عند تطوير المجال المرتبط بها، مع تحديث سجل القرارات وحالة التنفيذ:
  
  - [خطة كفاءة التكلفة والتوسع العالمي](COST_EFFICIENCY_AND_GLOBAL_SCALE_PLAN.md) — ضبط موارد Firebase/GCP والتكلفة والتوسع.
- - [مواصفات الإعلانات والمكافآت](MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md)
- - [النظام التنفيذي والسياسة الإعلانية وصُنّاع X-MOOD PLATFORM](MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md) — الأدوار المتخصصة، الاستهداف الجغرافي، الإنتاج، المشغلات، مركز العقود والحوكمة.
- - [نماذج العقود والاتفاقيات](MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md) — نماذج المعلنين والمؤثرين والمندوبين والمشرفين والمستشارين القانونيين وإشعارات الإنهاء.
+ - [مواصفات الإعلانات والمكافآت](x_mood_ADVERTISING_AND_REWARDS_SPEC.md)
+ - [النظام التنفيذي والسياسة الإعلانية وصُنّاع X-MOOD PLATFORM](x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md) — الأدوار المتخصصة، الاستهداف الجغرافي، الإنتاج، المشغلات، مركز العقود والحوكمة.
+ - [نماذج العقود والاتفاقيات](x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md) — نماذج المعلنين والمؤثرين والمندوبين والمشرفين والمستشارين القانونيين وإشعارات الإنهاء.
   — الحملات، الإكمال، الأهلية ومكافحة الاحتيال.
- - [رحلات الشخصيات التجريبية المصغرة](MAWDDA_MINI_PLATFORM_PERSONA_JOURNEYS.md) — سيناريوهات العضو والضيف والتفاعل.
+ - [رحلات الشخصيات التجريبية المصغرة](x_mood_MINI_PLATFORM_PERSONA_JOURNEYS.md) — سيناريوهات العضو والضيف والتفاعل.
  - [البث المباشر وطلبات شراء الكوينز اليدوية](OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md) — تواصل المالك، تعليمات الدفع، التحقق والاعتماد.
  - [دليل النمو العضوي والإطلاق](ORGANIC_GROWTH_AND_LAUNCH_PLAYBOOK.md) — النمو والتدرج وخطة الإطلاق.
  - [إشعار الخصوصية العربي](PRIVACY_NOTICE_AR.md) — نص الخصوصية المعتمد للمراجعة والتوطين.
@@ -1051,7 +1051,7 @@ index 0b3982b5..827faed3 100644
  - [التحقق الحي في بيئة non-production](PHASE2_NONPRODUCTION_LIVE_VALIDATION.md) — إجراءات التحقق غير الإنتاجي.
  - [عمليات الاحتفاظ بالوسائط](PHASE2_RETENTION_OPERATIONS.md) — الحذف والاحتفاظ وإعادة المحاولة.
  - [إعداد FCM](FCM_SETUP.md) — تسجيل رموز الإشعارات وإبطالها وإعدادها.
- - [خطة اختبار معاينة الضيف](testing/MAWDDA_GUEST_PREVIEW_TEST_PLAN.md) — قيود الضيف وسيناريوهات التحقق.
+ - [خطة اختبار معاينة الضيف](testing/x_mood_GUEST_PREVIEW_TEST_PLAN.md) — قيود الضيف وسيناريوهات التحقق.
  - [قبول المرحلتين الأولى والثانية](PHASE1_PHASE2_FINAL_ACCEPTANCE.md) و[قائمة جاهزية الإطلاق](RELEASE_READINESS_CHECKLIST.md) — بوابات القبول والإطلاق.
  - [حدود التطوير ومحاكاة 5000 شخصية](DEVELOPMENT_AND_SIMULATION_BOUNDARY.md) و[مواصفات اختبار الشخصيات الاصطناعية](SYNTHETIC_PERSONA_LOAD_TESTING.md) — فصل المختبر عن كود المنصة والاختبارات اليومية.
  
@@ -1090,7 +1090,7 @@ index 0b3982b5..827faed3 100644
  - Canonical media size unit is MiB (1 MiB = 1,048,576 bytes), enforced as exact byte ceilings: images 3,145,728; GIF 3,145,728; uploaded audio 5,242,880; original video 26,214,400; safe video derivative 15,728,640; owner-verified PDF 20,971,520. Existing duration, frame-count and owner-only restrictions remain unchanged.
  - “One month” in the shared commercial/entitlement system means exactly 30 days, not a calendar month. Existing 24-hour and 7-day durations remain unchanged.
  - Direct-chat retention-mode selection authority and whether both participants must consent remain unresolved by explicit owner deferral. Destructive production deletion dependent on that policy remains disabled pending a further explicit decision.
- - These are approved policy clarifications, not evidence of implementation or release acceptance. See [the constitution](MAWADDA_PRODUCT_CONSTITUTION.md) and [decision traceability register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md).
+ - These are approved policy clarifications, not evidence of implementation or release acceptance. See [the constitution](x_mood_PRODUCT_CONSTITUTION.md) and [decision traceability register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md).
 +
 +
 +## معيار المصطلحات والهوية الإدارية الموحد — إلزامي على مستوى المنصة والوثائق
@@ -1120,10 +1120,10 @@ index 0b3982b5..827faed3 100644
 +- يُعتمد الشعار أيضاً كأصل خلفية/هوية مرئي ضمن قسم مشاهدة الإعلانات وMedia Workspace، على أن يكون التنفيذ اللاحق عبر نظام الأصول والخلفيات المعتمد: نسخة محسّنة ومهيأة للأحجام المختلفة، خلفية لا تحجب المحتوى، وتوزيع هندسي واضح للأزرار والبطاقات مع تباين وإتاحة جيدين. لا يُستبدل الشعار أو يُنشر أصل معدل قبل مراجعة واعتماد المالك.
 +- الملف المرفق في محادثة المالك هو المرجع البصري الأولي. إدراجه الفعلي كملف binary داخل المستودع، وإنشاء نسخ شفافة/عالية الدقة أو مؤثرات بصرية، وتنفيذ خلفيات التطبيق والعقود هي أعمال أصول وتصميم وتنفيذ لاحقة؛ لا تدّعي هذه الوثيقة أنها أُنجزت بمجرد اعتماد المرجع.
 +- لا يُسمح باستخدام الشعار في إعلانات أو عقود منشورة خارج المنصة أو توزيعها فعلياً دون مراجعة المالك وموافقته على النسخة النهائية.
-diff --git a/docs/MAWADDA_PRODUCT_CONSTITUTION.md b/docs/MAWADDA_PRODUCT_CONSTITUTION.md
+diff --git a/docs/x_mood_PRODUCT_CONSTITUTION.md b/docs/x_mood_PRODUCT_CONSTITUTION.md
 index 0c8c17a7..bfa68420 100644
---- a/docs/MAWADDA_PRODUCT_CONSTITUTION.md
-+++ b/docs/MAWADDA_PRODUCT_CONSTITUTION.md
+--- a/docs/x_mood_PRODUCT_CONSTITUTION.md
++++ b/docs/x_mood_PRODUCT_CONSTITUTION.md
 @@ -1,641 +1,670 @@
  # دستور X-MOOD PLATFORM | X-MOOD PLATFORM Product Constitution
  
@@ -1134,7 +1134,7 @@ index 0c8c17a7..bfa68420 100644
  
  This document is the highest-level product and engineering reference for X-MOOD PLATFORM. Every feature, UI flow, backend service, data model, security rule, test, operational procedure, and release decision must align with this constitution and the approved amendments recorded in the project. If an implementation conflicts with it, stop and reconcile the conflict before shipping. A documented requirement is not proof of implementation.
  
- The companion [Comprehensive Product Vision](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md) describes the complete product experience and system scope. The [Approved Decisions and Traceability Register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) records the source decision, current implementation state, and acceptance gate for each major requirement. The [Brand and Product Experience Specification](MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md) governs visual identity and experience. These documents are complementary and must be reconciled together whenever an approved decision changes. The constitution prevails for binding policy; the latest explicit owner-approved amendment prevails over superseded draft wording.
+ The companion [Comprehensive Product Vision](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md) describes the complete product experience and system scope. The [Approved Decisions and Traceability Register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) records the source decision, current implementation state, and acceptance gate for each major requirement. The [Brand and Product Experience Specification](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md) governs visual identity and experience. These documents are complementary and must be reconciled together whenever an approved decision changes. The constitution prevails for binding policy; the latest explicit owner-approved amendment prevails over superseded draft wording.
  
  ## 1. Mission and product principles
  
@@ -1614,7 +1614,7 @@ index 0c8c17a7..bfa68420 100644
  
  ## Approved amendment — unified commercial controls, retention modes, Media Saver, rewards and owner grants (2026-11-15)
  
- This amendment is part of the binding constitution and supersedes inconsistent older draft wording. It is also consolidated in [Master Development Charter](MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md).
+ This amendment is part of the binding constitution and supersedes inconsistent older draft wording. It is also consolidated in [Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md).
  
  ### A. Global duration and pricing engine
  - Every current and future store, product, paid feature, membership, title, badge, medal, avatar frame, animated/colored name, theme, profile enhancement, room rental and other purchasable entitlement must use one central owner-configurable commercial/catalog engine.
@@ -1697,7 +1697,7 @@ index 0c8c17a7..bfa68420 100644
  
  ## GOV-005 — Financial and employment status of AI assistants
  
- The project adopts GOV-005 as recorded in `docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md` and OCA-001 section 26. Use of ChatGPT or Gemini through a free or paid subscription does not, by itself, make either assistant an employee or contractor of the owner or create a salary, wage, commission, profit-share, equity, or employment-benefit obligation owed by the owner. Subscription fees are payable to the relevant provider. Human workers require separate agreements. This internal project rule does not bind or release OpenAI, Google, or any other third party from its own legal or contractual obligations.
+ The project adopts GOV-005 as recorded in `docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md` and OCA-001 section 26. Use of ChatGPT or Gemini through a free or paid subscription does not, by itself, make either assistant an employee or contractor of the owner or create a salary, wage, commission, profit-share, equity, or employment-benefit obligation owed by the owner. Subscription fees are payable to the relevant provider. Human workers require separate agreements. This internal project rule does not bind or release OpenAI, Google, or any other third party from its own legal or contractual obligations.
  
  ## Implementation-aligned product amendments — 15 November 2026
  
@@ -1755,7 +1755,7 @@ index 0c8c17a7..bfa68420 100644
  
  ## 20. Owner-approved amendment — phased experimental launch, direct payments, and multi-channel app distribution (17 November 2026)
  
- This amendment records the owner's explicit launch decision and is binding over any conflicting draft launch assumptions. The detailed operating and acceptance requirements are in [MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md).
+ This amendment records the owner's explicit launch decision and is binding over any conflicting draft launch assumptions. The detailed operating and acceptance requirements are in [x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md).
  
 -- **Phase 1 payments:** no integrated payment gateway, card checkout, or automated collection. A member contacts the single Owner/Super Admin directly; price, quantity and payment method are agreed individually. Coins or entitlements are issued only after the owner verifies the external payment and performs an audited server-side manual approval. No screenshot or member declaration is sufficient.
 +- **Phase 1 payments:** no integrated payment gateway, card checkout, or automated collection. A member contacts the single Owner/Super Owner directly; price, quantity and payment method are agreed individually. Coins or entitlements are issued only after the owner verifies the external payment and performs an audited server-side manual approval. No screenshot or member declaration is sufficient.
@@ -1782,7 +1782,7 @@ index 0c8c17a7..bfa68420 100644
  ## 22. بوابة Firebase الإنتاجية لحزم Android (اعتماد تنفيذي، 17 نوفمبر 2026)
  
  - إعداد Firebase الافتراضي `nonprod` مخصص للتطوير والمحاكيات، ولا يجوز استخدامه في APK/AAB العامة.
- - يجب أن يمرر بناء Release `MAWDDA_FIREBASE_ENV=production` صراحة، ويحقن ملف Android `google-services.json` الإنتاجي الذي يقدمه المالك عبر سر GitHub Actions.
+ - يجب أن يمرر بناء Release `x_mood_FIREBASE_ENV=production` صراحة، ويحقن ملف Android `google-services.json` الإنتاجي الذي يقدمه المالك عبر سر GitHub Actions.
  - يجب التحقق آلياً من project ID ورقم المشروع وAndroid App ID وPackage ID وAPI key وStorage bucket مقابل إعدادات FlutterFire الإنتاجية. أي نقص أو اختلاف يوقف البناء.
  - لا يُعدل Firebase production ولا تُفعّل الفوترة ولا تُنشر الموارد نتيجة هذا التحقق؛ إنه شرط قبول للحزمة فقط.
 +
@@ -1824,7 +1824,7 @@ index 157bb910..d52369ba 100644
  الفرع: `codex/X-MOOD PLATFORM-full-platform-implementation`
  
  ## مرجعية الخطة
- هذه الوثيقة توحّد الخطة الاستراتيجية ذات المراحل السبع التي سبق اعتمادها في محادثات المشروع. لم أجد في سجل المشروع المتاح ما يثبت نسبة هذه الخطة إلى شخص باسم «آلفا بها عبد الغني»؛ لذلك لا أنسبها إلى مؤلف غير موثق. المرجع الوظيفي المعتمد هو دستور X-MOOD PLATFORM `docs/MAWADDA_PRODUCT_CONSTITUTION.md` ومصفوفة التتبع `docs/IMPLEMENTATION_TRACEABILITY.md`.
+ هذه الوثيقة توحّد الخطة الاستراتيجية ذات المراحل السبع التي سبق اعتمادها في محادثات المشروع. لم أجد في سجل المشروع المتاح ما يثبت نسبة هذه الخطة إلى شخص باسم «آلفا بها عبد الغني»؛ لذلك لا أنسبها إلى مؤلف غير موثق. المرجع الوظيفي المعتمد هو دستور X-MOOD PLATFORM `docs/x_mood_PRODUCT_CONSTITUTION.md` ومصفوفة التتبع `docs/IMPLEMENTATION_TRACEABILITY.md`.
  
  ## قواعد تنفيذ ملزمة
  1. دستور المنتج وتعديلاته المعتمدة هو المرجع الأعلى؛ أي تعارض بين الكود والدستور يوقف التسليم حتى يُصحح.
@@ -1940,7 +1940,7 @@ index 157bb910..d52369ba 100644
  
  ## Owner-approved consolidated amendments — 15 November 2026
  
- The [Master Development Charter](MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md) is mandatory for all seven phases. Add the following work to the existing phase scopes without dropping any earlier approved scope:
+ The [Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md) is mandatory for all seven phases. Add the following work to the existing phase scopes without dropping any earlier approved scope:
  
  - **Phase 1 — foundation/security:** establish the central configurable catalog/reward/grant data contracts and server authorization boundaries before building dependent UI. Keep all financial and privilege-changing operations server-side and idempotent.
  - **Phase 2 — identity/profile/guest:** preserve the existing verified email, privacy acknowledgement, profile and guest restrictions. Do not let the new rewards system bypass age, privacy, identity or guest capability rules.
@@ -2126,7 +2126,7 @@ index 157bb910..d52369ba 100644
  
  ## ملحق معتمد — بوابة الإطلاق المرحلي والتوزيع (17 نوفمبر 2026)
  
- تُطبق خطة [MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md) على المرحلة الثالثة (المزامنة السحابية والنشر والإطلاق) وتفصل الإطلاق إلى:
+ تُطبق خطة [x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md) على المرحلة الثالثة (المزامنة السحابية والنشر والإطلاق) وتفصل الإطلاق إلى:
  
  1. **إطلاق تجريبي أول:** الموقع وPWA القابل للتثبيت على Android وSafari iOS ومتصفحات سطح المكتب المدعومة، مع APK رسمي موقّع يكون موقع X-MOOD PLATFORM قناته الأساسية. يسمح بقنوات تنزيل موثوقة إضافية بموافقة المالك، مع نفس هوية التطبيق والتوقيع وسجل الإصدار. لا بوابة دفع مدمجة، ولا تسجيل Play Console أو Apple Developer، ولا تفعيل خدمات مدفوعة دون موافقة مستقلة.
  2. **توسع لاحق:** بعد نجاح التجربة وموافقة المالك، تجهز حزم المتاجر المناسبة (Android AAB لـ Google Play وفق المتطلبات السارية وقتها، وتطبيق iOS أصلي لـ App Store)، مع اختبار تحديثات التوقيع والأهلية القانونية والخصوصية وسياسات المتاجر. تفعيل الدفع الآلي قرار مستقل وليس شرطاً تلقائياً لهذه المرحلة.
@@ -2146,7 +2146,7 @@ index 157bb910..d52369ba 100644
  ### بوابة Firebase لنسخ Android الإنتاجية
  
  - تظل إعدادات Firebase غير الإنتاجية هي الافتراضية لبناء Debug والمحاكيات.
- - يجب أن تستخدم APK وAAB الإنتاجية `MAWDDA_FIREBASE_ENV=production` وأن تحقن `google-services.json` الإنتاجي من سر المالك وتتحقق من تطابقه مع FlutterFire options ومعرّف الحزمة قبل أي بناء.
+ - يجب أن تستخدم APK وAAB الإنتاجية `x_mood_FIREBASE_ENV=production` وأن تحقن `google-services.json` الإنتاجي من سر المالك وتتحقق من تطابقه مع FlutterFire options ومعرّف الحزمة قبل أي بناء.
  - لا تُعتبر حزمة Android جاهزة للإطلاق إذا كانت تشير إلى مشروع غير الإنتاج أو إذا لم تتوفر أدلة مطابقة هوية Android الإنتاجية.
 +
 +
@@ -2406,11 +2406,11 @@ index 469b43a6..37827896 100644
      "test:premium-profile-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-premium-profile \"node --test test/integration/premium-profile.integration.test.js\"",
      "test:room-events-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-room-events \"node --test test/integration/room-events.integration.test.js\"",
      "test:emulator-backup-restore": "node scripts/test-emulator-backup-restore.cjs",
-     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-guest-session \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
-     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-personas \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
-     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=X-MOOD PLATFORM-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-load 'MAWDDA_LOAD_FIXTURE=X-MOOD PLATFORM-load-artifacts/personas.json MAWDDA_LOAD_REPORT=X-MOOD PLATFORM-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
+     "test:guest-session-integration": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-guest-session \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/guest-session.integration.test.js\"",
+     "test:seeded-persona-interaction": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-personas \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs && node --test test/integration/test-persona-interaction.integration.test.js\"",
+     "test:persona-load": "node scripts/generate-persona-load-fixtures.cjs --count=5000 --output=X-MOOD PLATFORM-load-artifacts/personas.json && firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-persona-load 'x_mood_LOAD_FIXTURE=X-MOOD PLATFORM-load-artifacts/personas.json x_mood_LOAD_REPORT=X-MOOD PLATFORM-load-artifacts/report.json node --test test/integration/persona-load.integration.test.js'",
      "test:engagement-rewards-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-engagement-rewards \"node --test test/integration/engagement-rewards.integration.test.js\"",
-     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"MAWDDA_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
+     "test:seed-accounts": "firebase emulators:exec --config ../firebase.json --only auth,firestore --project demo-X-MOOD PLATFORM-test-accounts \"x_mood_ALLOW_TEST_SEED=1 node scripts/seed-test-accounts.cjs\"",
 -    "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:media-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-entitlement-grants-integration && npm run test:wallet-store-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:call-signaling-integration && npm run test:emulator-backup-restore && npm run test:push-token-integration && npm run test:biometric-integration && npm run test:engagement-rewards-integration && npm run test:email-renewal-integration && npm run test:safety-integration && npm run test:guest-privacy-integration && npm run test:guest-session-integration && npm run test:owner-audit-export-integration && npm run test:media-legal-hold-integration && npm run test:profile-media-integration && npm run test:premium-profile-integration && npm run test:message-legal-hold-integration",
 +    "test:all": "npm test && npm run test:seed-accounts && npm run test:seeded-persona-interaction && npm run test:rules && npm run test:media-integration && npm run test:retention-integration && npm run test:message-deletion-integration && npm run test:owner-entitlement-grants-integration && npm run test:role-capacity-integration && npm run test:wallet-store-integration && npm run test:room-rental-integration && npm run test:room-events-integration && npm run test:call-signaling-integration && npm run test:emulator-backup-restore && npm run test:push-token-integration && npm run test:biometric-integration && npm run test:engagement-rewards-integration && npm run test:email-renewal-integration && npm run test:safety-integration && npm run test:guest-privacy-integration && npm run test:guest-session-integration && npm run test:owner-audit-export-integration && npm run test:media-legal-hold-integration && npm run test:profile-media-integration && npm run test:premium-profile-integration && npm run test:message-legal-hold-integration",
      "test:owner-entitlement-grants-integration": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-X-MOOD PLATFORM-owner-entitlement-grants \"node --test test/integration/owner-entitlement-grants.integration.test.js\"",
@@ -5475,13 +5475,13 @@ index 00000000..7524fc39
 +
 +const repoRoot = path.resolve(__dirname, '../..');
 +const canonicalDocs = [
-+  'docs/MAWADDA_PRODUCT_CONSTITUTION.md',
-+  'docs/MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md',
-+  'docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md',
-+  'docs/MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md',
++  'docs/x_mood_PRODUCT_CONSTITUTION.md',
++  'docs/x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md',
++  'docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md',
++  'docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md',
 +  'docs/SEVEN_PHASE_EXECUTION_PLAN.md',
 +  'docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md',
-+  'docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md',
++  'docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md',
 +];
 +const legacyOwnerLabels = [/Super Admin Owner/i, /Super Admin/i, /السوبر أدمن/i, /سوبر أدمن/i, /السوبر اونر/i, /سوبر اونر/i];
 +
@@ -5505,7 +5505,7 @@ index 00000000..7524fc39
 +
 +test('README links the canonical administrative terminology source', () => {
 +  const readme = fs.readFileSync(path.join(repoRoot, 'README.md'), 'utf8');
-+  assert.match(readme, /docs\/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY\.md/);
++  assert.match(readme, /docs\/x_mood_CANONICAL_ADMIN_TERMINOLOGY\.md/);
 +});
 diff --git a/functions/test/rules/firestore.rules.test.js b/functions/test/rules/firestore.rules.test.js
 index 66534fc7..c3c878ff 100644

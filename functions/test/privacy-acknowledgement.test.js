@@ -56,14 +56,14 @@ test("Flutter privacy notice version and body hash match the backend policy cons
     path.join(__dirname, "../../lib/privacy_policy.dart"),
     "utf8",
   );
-  const versionMarker = "const mawdaPrivacyPolicyVersion = '";
+  const versionMarker = "const x_moodPrivacyPolicyVersion = '";
   const versionStart = frontendSource.indexOf(versionMarker);
   const versionEnd = frontendSource.indexOf("';", versionStart);
-  const hashMarker = "const mawdaPrivacyPolicyHash =";
+  const hashMarker = "const x_moodPrivacyPolicyHash =";
   const hashMarkerIndex = frontendSource.indexOf(hashMarker);
   const hashStart = frontendSource.indexOf("'", hashMarkerIndex) + 1;
   const hashEnd = frontendSource.indexOf("'", hashStart);
-  const bodyMarker = "const mawdaPrivacyNoticeArabic = '''";
+  const bodyMarker = "const x_moodPrivacyNoticeArabic = '''";
   const bodyMarkerIndex = frontendSource.indexOf(bodyMarker);
   const bodyStart = bodyMarkerIndex + bodyMarker.length;
   const bodyEnd = frontendSource.indexOf("'''", bodyStart);

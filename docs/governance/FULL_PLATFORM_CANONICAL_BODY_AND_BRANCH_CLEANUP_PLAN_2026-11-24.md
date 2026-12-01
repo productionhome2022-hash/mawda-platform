@@ -55,8 +55,8 @@
 - سجل Recovery ما زال يحمل تاريخاً متباعداً؛ لا يُدمج تاريخه بالكامل في Full Platform. تُنقل الوثائق المرجعية المعتمدة فقط عند الحاجة، مع الحفاظ على الأرشيف والتسلسل الزمني.
 
 تُحفظ وثيقتا تدقيق SHA الفريدتين اللتان ظهرتا على `main` داخل فرع Recovery:
-- `MAWDDA_SECOND_STAGE_SHA_DEDUP_REVIEW_20261124.md`
-- `MAWDDA_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv`
+- `x_mood_SECOND_STAGE_SHA_DEDUP_REVIEW_20261124.md`
+- `x_mood_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv`
 
 ## 5. نتائج جرد الفروع الحالية
 

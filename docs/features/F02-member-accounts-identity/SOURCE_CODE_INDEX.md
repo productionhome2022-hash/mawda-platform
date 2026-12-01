@@ -3,62 +3,62 @@
 > Note: Source files may be shared across multiple features; verify cross-feature usage in `DEPENDENCY_REGISTER.md`.
 
 - `android/app/src/profile/AndroidManifest.xml`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/PRODUCT_IDENTITY_AND_CROSS_PLATFORM_INTERFACES/01_EXTERNAL_LANDING_AND_USER_ACCESS/README.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/PRODUCT_IDENTITY_AND_CROSS_PLATFORM_INTERFACES/README.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/changed-files.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/comparison.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/merge-tree.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/source-file-inventory.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/source-only-commits.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/changed-files.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/comparison.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/merge-tree.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/source-file-inventory.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/source-only-commits.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/changed-files.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/comparison.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/merge-tree.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/source-file-inventory.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/source-only-commits.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/changed-files.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/comparison.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/merge-tree.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/source-file-inventory.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/source-only-commits.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-deep-audit-profile-store.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox-rebased.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-test-account-system.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_mawdda-test-account-system.log`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/company-identity/PRODUCTION_HOME_COMPANY_IDENTITY_AND_CONTRACTS_2026.md`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-deep-audit-profile-store.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox-rebased.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-member-inbox.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_mawdda-test-account-system.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-deep-audit-profile-store.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox-rebased.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-member-inbox.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_mawdda-test-account-system.txt`
-- `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/testing/MAWDDA_TEST_ACCOUNT_SYSTEM.md`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/changed-files.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/comparison.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/merge-tree.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/source-file-inventory.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-deep-audit-profile-store/source-only-commits.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/changed-files.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/comparison.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/merge-tree.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/source-file-inventory.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox-rebased/source-only-commits.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/changed-files.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/comparison.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/merge-tree.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/source-file-inventory.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-member-inbox/source-only-commits.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/changed-files.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/comparison.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/merge-tree.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/source-file-inventory.txt`
-- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_mawdda-test-account-system/source-only-commits.txt`
-- `docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-deep-audit-profile-store.txt`
-- `docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_mawdda-member-inbox-rebased.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/PRODUCT_IDENTITY_AND_CROSS_PLATFORM_INTERFACES/01_EXTERNAL_LANDING_AND_USER_ACCESS/README.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/PRODUCT_IDENTITY_AND_CROSS_PLATFORM_INTERFACES/README.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/changed-files.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/comparison.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/merge-tree.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/source-file-inventory.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/source-only-commits.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/changed-files.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/comparison.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/merge-tree.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/source-file-inventory.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/source-only-commits.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/changed-files.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/comparison.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/merge-tree.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/source-file-inventory.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/source-only-commits.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/changed-files.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/comparison.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/merge-tree.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/source-file-inventory.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/source-only-commits.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-deep-audit-profile-store.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-member-inbox-rebased.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-member-inbox.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-test-account-system.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/audit/termux/unified-integration/20261121T060105Z-termux/merge-20261121T060105Z-termux-codex_x_mood-test-account-system.log`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/company-identity/PRODUCTION_HOME_COMPANY_IDENTITY_AND_CONTRACTS_2026.md`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-deep-audit-profile-store.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-member-inbox-rebased.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-member-inbox.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/comparison-codex_x_mood-test-account-system.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-deep-audit-profile-store.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-member-inbox-rebased.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-member-inbox.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/X-MOOD PLATFORM-comprehensive-audit-20261121T042744Z/manifest-codex_x_mood-test-account-system.txt`
+- `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/REPOSITORY_DOCS_ARCHIVE/testing/x_mood_TEST_ACCOUNT_SYSTEM.md`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/changed-files.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/comparison.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/merge-tree.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/source-file-inventory.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-deep-audit-profile-store/source-only-commits.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/changed-files.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/comparison.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/merge-tree.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/source-file-inventory.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox-rebased/source-only-commits.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/changed-files.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/comparison.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/merge-tree.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/source-file-inventory.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-member-inbox/source-only-commits.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/changed-files.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/comparison.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/merge-tree.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/source-file-inventory.txt`
+- `docs/audit/termux/runs/20261121T043933Z-9c2727cc/branches/codex_x_mood-test-account-system/source-only-commits.txt`
+- `docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-deep-audit-profile-store.txt`
+- `docs/audit/termux/runs/20261121T050919Z-b62fcbae-integration-review/branches/codex_x_mood-member-inbox-rebased.txt`

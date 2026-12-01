@@ -64,7 +64,7 @@ The following are separate role families and must not inherit permissions from o
 7. **Legal/Administrative Contract Supervisors** — contract/legal-administrative workflow scope only.
 8. **Other specialist roles** — each requires an owner-approved catalogue and explicit scope before any permission is granted.
 
-The advertising/production role families must follow `docs/MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md` and the canonical terminology register. Production workflow order, room roster limits, evidence integrity and publication gates remain unchanged by this authority clarification.
+The advertising/production role families must follow `docs/x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md` and the canonical terminology register. Production workflow order, room roster limits, evidence integrity and publication gates remain unchanged by this authority clarification.
 
 ## 4. Additional permissions and extensions
 

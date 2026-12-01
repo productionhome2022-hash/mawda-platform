@@ -1,7 +1,7 @@
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mawda_app/services/audio_wav_encoder.dart';
+import 'package:x_mood_app/services/audio_wav_encoder.dart';
 
 void main() {
   group('encodePcm16MonoToWav', () {

@@ -73,7 +73,7 @@ The earlier figure 2,145 is branch-row appearances, not distinct commits. SHA de
 - `M	docs/ECONOMIC_PHASE_VERIFICATION_REGISTER_2026-11-18.md` — 36
 - `M	functions/test/integration/engagement-rewards.integration.test.js` — 34
 - `M	functions/src/biometric-lifecycle.ts` — 29
-- `M	docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md` — 29
+- `M	docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md` — 29
 - `M	functions/test/integration/media-callables.integration.test.js` — 26
 - `M	lib/screens/economy_pricing_screen.dart` — 26
 - `M	lib/screens/featured_ads_screen.dart` — 23
@@ -94,8 +94,8 @@ The earlier figure 2,145 is branch-row appearances, not distinct commits. SHA de
 - `M	lib/services/member_media_upload_service.dart` — 12
 - `M	functions/package.json` — 12
 - `M	functions/test/group-call-economy.test.js` — 11
-- `M	docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md` — 11
-- `M	lib/screens/mawdda_call_screen.dart` — 10
+- `M	docs/x_mood_DOCUMENTATION_MASTER_INDEX_2026.md` — 11
+- `M	lib/screens/x_mood_call_screen.dart` — 10
 - `M	functions/test/advertising-governance.test.js` — 10
 - `M	lib/screens/coin_purchase_screen.dart` — 9
 - `M	functions/src/coin-purchase-requests.ts` — 9
