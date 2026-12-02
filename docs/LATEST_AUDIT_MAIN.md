@@ -53,3 +53,15 @@ The Flutter CI, domain-regression, and scanner-regression workflow files declare
 6. Preserve separate acceptance for real-device behavior, real GCS signed-URL checks, and any 5,000-persona simulation. No such simulation was run in this audit.
 
 No production mutation, live Firebase operation, deployment, billing action, signing change, destructive data operation, or 5,000-persona simulation occurred.
+
+
+## Current verification correction — 2026-12-02T180200Z
+
+This section supersedes the earlier statement above that no workflow run or status check was returned for `bbf90243`. Current GitHub evidence confirms:
+- [Domain regression run 46934094643](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46934094643) passed on `bbf90243b00680e13c2c6ee7c3f04813a313f934`.
+- [Economy regression run 46934094638](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46934094638) passed on the same source SHA.
+- [Flutter CI run 46934069590](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46934069590) passed on `550b08e9b5cd0ad368411eec67d73dd460d3da1d`; later platform source changes did not modify Flutter application files.
+- [Scanner regression run 46917618411](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46917618411) passed on `e4109d41ddcfdfaa3b3737e786c09869e925c16b`; scanner files are unchanged through the current source baseline.
+- [Current-HEAD CodeQL run 46934492004](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46934492004) passed both analysis jobs on `98a23c4801cf5fc98f9de3249cf9098696c50c5b`.
+
+The earlier exact-head CI gap is superseded by these later successful records. The canonical full cross-repository reconciliation is [2026-12-02T180200Z report](reports/2026-12-02T180200Z_cross-repo_actions_gmail-source-reconciliation.md).
