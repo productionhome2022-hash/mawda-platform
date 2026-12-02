@@ -1,15 +1,15 @@
-> ** — 21 2026:** . [ X-MOOD PLATFORM — 2.0](x_mood_UNIFIED_PLATFORM_VISION_2026.md) [ ](x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md) . .
+> ** — 21 2026:** . [ X-MOOD PLATFORM — 2.0](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md) [ ](MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md) . .
 
 ---
 
 # X-MOOD PLATFORM | X-MOOD PLATFORM 2026
 
-> ** 19 2026:** [ ](x_mood_UNIFIED_PLATFORM_VISION_2026.md) [ X-MOOD PLATFORM ](x_mood_UNIFIED_CONSTITUTION_2026.md) [ ](x_mood_DOCUMENTATION_MASTER_INDEX_2026.md). .
+> ** 19 2026:** [ ](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md) [ X-MOOD PLATFORM ](MAWADDA_UNIFIED_CONSTITUTION_2026.md) [ ](MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md). .
 
 ** :** X-MOOD PLATFORM | ** :** X-MOOD PLATFORM ( D) | ** :** X-MOOD PLATFORM 2026
-** :** [ X-MOOD PLATFORM](x_mood_PRODUCT_CONSTITUTION.md)
-** :** [ ](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md)
-** :** [ ](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md)
+** :** [ X-MOOD PLATFORM](MAWADDA_PRODUCT_CONSTITUTION.md)
+** :** [ ](MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md)
+** :** [ ](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md)
 
 ---
 
@@ -188,10 +188,10 @@ SHA Workflow Run .
 ## 17.
 
 - [ ](COST_EFFICIENCY_AND_GLOBAL_SCALE_PLAN.md) — Firebase/GCP .
-- [ ](x_mood_ADVERTISING_AND_REWARDS_SPEC.md)
-- [ X-MOOD PLATFORM](x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md) — .
-- [ ](x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md) — .
-- [ ](x_mood_MINI_PLATFORM_PERSONA_JOURNEYS.md) — .
+- [ ](MAWDDA_ADVERTISING_AND_REWARDS_SPEC.md)
+- [ X-MOOD PLATFORM](MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md) — .
+- [ ](MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md) — .
+- [ ](MAWDDA_MINI_PLATFORM_PERSONA_JOURNEYS.md) — .
 - [ ](OWNER_LIVE_STREAM_AND_MANUAL_COIN_REQUESTS.md) — Super Owner .
 - [ ](ORGANIC_GROWTH_AND_LAUNCH_PLAYBOOK.md) — .
 - [ ](PRIVACY_NOTICE_AR.md) — .
@@ -200,7 +200,7 @@ SHA Workflow Run .
 - [ non-production](PHASE2_NONPRODUCTION_LIVE_VALIDATION.md) — .
 - [ ](PHASE2_RETENTION_OPERATIONS.md) — .
 - [ FCM](FCM_SETUP.md) — .
-- [ ](testing/x_mood_GUEST_PREVIEW_TEST_PLAN.md) — .
+- [ ](testing/MAWDDA_GUEST_PREVIEW_TEST_PLAN.md) — .
 - [ ](PHASE1_PHASE2_FINAL_ACCEPTANCE.md) [ ](RELEASE_READINESS_CHECKLIST.md) — .
 - [ 5000 ](DEVELOPMENT_AND_SIMULATION_BOUNDARY.md) [ ](SYNTHETIC_PERSONA_LOAD_TESTING.md) — .
 
@@ -233,4 +233,4 @@ The same Super Owner control plane governs all store and feature prices, duratio
 - Canonical media size unit is MiB (1 MiB = 1,048,576 bytes), enforced as exact byte ceilings: images 3,145,728; GIF 3,145,728; uploaded audio 5,242,880; original video 26,214,400; safe video derivative 15,728,640; owner-verified PDF 20,971,520. Existing duration, frame-count and owner-only restrictions remain unchanged.
 - “One month” in the shared commercial/entitlement system means exactly 30 days, not a calendar month. Existing 24-hour and 7-day durations remain unchanged.
 - Direct-chat retention-mode selection authority and whether both participants must consent remain unresolved by explicit owner deferral. Destructive production deletion dependent on that policy remains disabled pending a further explicit decision.
-- These are approved policy clarifications, not evidence of implementation or release acceptance. See [the constitution](x_mood_PRODUCT_CONSTITUTION.md) and [decision traceability register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md).
+- These are approved policy clarifications, not evidence of implementation or release acceptance. See [the constitution](MAWADDA_PRODUCT_CONSTITUTION.md) and [decision traceability register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md).
