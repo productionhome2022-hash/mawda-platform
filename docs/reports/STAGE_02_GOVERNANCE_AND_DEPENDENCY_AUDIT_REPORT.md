@@ -63,3 +63,18 @@ Remaining:
 1. Owner acceptance of Phase 02/pilot criteria remains separate from this audit.
 2. Required branch-protection checks remain unverified because of the HTTP 403 read restriction.
 3. Any future 5,000-persona run remains gated by exact per-run owner approval.
+
+
+## Evidence links
+
+- [Platform canonical dependency audit — run 46746575784](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46746575784)
+- [Platform dependency-remediation candidate — run 46741365516](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46741365516)
+- [Platform domain regression — run 46747156727](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46747156727)
+- [Platform economy regression — run 46747156651](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46747156651)
+- [Platform Flutter CI — run 46746261028](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46746261028)
+- [Lab Flutter-safe regression — run 46746298170](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46746298170)
+- [Lab media/emulator regression — run 46747190592](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46747190592)
+- [Lab dependency candidate before retirement — run 46744216585](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46744216585)
+- [Platform Firebase SDK upgrade commit](https://github.com/productionhome2022-hash/x-mood-platform/commit/887d616838fc1e3e9ea3035d18628204fdbd3762)
+- [Platform patched lockfile commit](https://github.com/productionhome2022-hash/x-mood-platform/commit/dc8b6adb014be8997b8b6a362749e0c99864dc9b)
+- [Lab patched lockfile commit](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/commit/2faaaf46fd22fd003a60e0b06f27af77b499a7c9)
