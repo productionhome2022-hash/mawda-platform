@@ -6798,8 +6798,9 @@ export const giftStoreItem = onCall(async (request) => {
   const itemRef = db.collection("storeCatalog").doc(itemId);
   const catalogVersionRef = db.collection("storeCatalogVersions").doc(itemId)
     .collection("versions").doc(String(expectedCatalogVersion));
+  // Persisted idempotency namespace: keep stable across display-brand changes.
   const giftId = createHash("sha256").update(
-    `X-Mood-Platform-store-gift-v1:${senderUid}:${requestId}`,
+    `X-MOOD PLATFORM-store-gift-v1:${senderUid}:${requestId}`,
   ).digest("hex");
   const giftRef = db.collection("storeGifts").doc(giftId);
   const ledgerRef = senderRef.collection("walletLedger").doc(`store_gift_${giftId}`);
@@ -7178,7 +7179,8 @@ async function executeOwnerEntitlementGrant(
   requestId: string,
   reason: string,
 ): Promise<Record<string, unknown>> {
-  const grantId = createHash("sha256").update(`X-Mood-Platform-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
+  // Persisted idempotency namespace: keep stable across display-brand changes.
+  const grantId = createHash("sha256").update(`X-MOOD PLATFORM-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
   const memberRef = db.collection("users").doc(targetUid);
   const itemRef = db.collection("storeCatalog").doc(itemId);
   const entitlementRef = memberRef.collection("entitlements").doc(itemId);
