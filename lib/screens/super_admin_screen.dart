@@ -1564,17 +1564,17 @@ class _SuperAdminScreenState extends State<SuperAdminScreen> {
                     icon: const Icon(Icons.emoji_emotions_outlined),
                     label: const Text('إدارة حزم الملصقات الثابتة والمتحركة'),
                   ),
-            const SizedBox(height: 8),
-            SizedBox(
-              width: double.infinity,
-              child: OutlinedButton.icon(
-                onPressed: () => Navigator.of(context).push(
-                  MaterialPageRoute<void>(builder: (_) => const OwnerBiometricReviewScreen()),
                 ),
-                icon: const Icon(Icons.verified_user_outlined),
-                label: const Text('مراجعة التحقق البيومتري للمالك'),
-              ),
-            ),
+                const SizedBox(height: 8),
+                SizedBox(
+                  width: double.infinity,
+                  child: OutlinedButton.icon(
+                    onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(builder: (_) => const OwnerBiometricReviewScreen()),
+                    ),
+                    icon: const Icon(Icons.verified_user_outlined),
+                    label: const Text('مراجعة التحقق البيومتري للمالك'),
+                  ),
                 ),
                 const SizedBox(height: 8),
                 SizedBox(

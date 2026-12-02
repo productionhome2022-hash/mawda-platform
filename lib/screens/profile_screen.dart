@@ -1820,7 +1820,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
           );
         },
       ),
-    ,
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () => Navigator.of(context).push(
           MaterialPageRoute<void>(builder: (_) => const BiometricVerificationScreen()),
