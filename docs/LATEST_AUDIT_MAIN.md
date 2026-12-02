@@ -91,3 +91,12 @@ The two regression workflows that were still running at the preceding status upd
 - [Economy regression run 46957136920](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46957136920): success. The inspected emulator job log reports 34 tests passed and 0 failed across wallet/store, featured-ad finance/reward policy/settlement, room rental, email verification rewards, owner audit export, and Firestore/Storage rules.
 
 The earlier non-fatal emulator metadata lookup and expected negative-path permission/error logs remain visible; no test failure was recorded. These results close the exact-SHA domain and economy regression checks for the lockfile-only repair. They do not constitute a Web release build, physical-device acceptance, production readiness, or a 5,000-persona simulation.
+
+
+## Featured-ad reward result propagation — 2026-12-02T201643Z
+
+- Source commit: `0c4262509a16a6001e51f13446571e4eb3268f50` on `main`.
+- Root cause: `FeaturedAdPlayerScreen` returned the server settlement map, but the parent awaited `Navigator.push<void>` and discarded it. The parent now consumes `rewarded`/`amountCoins` from the server and presents the result; no client-side reward calculation or wallet write was added.
+- Tests: [Flutter CI 46961183767](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46961183767) passed Flutter Analyze, all 40 Flutter tests (including the two new featured-ad result tests), PWA contract checks, and `flutter build web --release` (`Built build/web`). [CodeQL 46961182901](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46961182901) passed both analysis jobs.
+- The traceability findings now mark this result-discard defect closed; chat media, wallet/store, room lifecycle, guest restrictions, real-device acceptance, GCS, and TURN/WebRTC remain open gates.
+- The paired report is mirrored and indexed in both repositories: `docs/reports/2026-12-02T201643Z_platform_ui-integration_featured-ad-reward-result.md`.
