@@ -3,7 +3,7 @@
 > **NOM-001 terminology note — 2026-11-21:** User-visible currency wording in this document is normalized to BetaCoins / . Technical identifiers, API fields, ledger keys, and historical schema names are intentionally preserved.
 
 **Status:** Active engineering control document  
-**Product authority:** `docs/x_mood_PRODUCT_CONSTITUTION.md`  
+**Product authority:** `docs/MAWADDA_PRODUCT_CONSTITUTION.md`  
 **Experience authority:** `docs/x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md`  
 **Release gate:** `docs/RELEASE_READINESS_CHECKLIST.md`
 
@@ -360,11 +360,11 @@ These additions are Phase 1/2 scope only. Phase 3 remains paused pending the own
 - The old Firebase Hosting deployment workflow is removed. Current development workflows are build/test/validation only; no production deployment is run.
 - The actual production Storage bucket remains unresolved because the historical owner-supplied config and current production Flutter options use different bucket suffixes. Do not enable media until the owner independently verifies the real bucket and non-production signed URL/CORS/IAM/deletion tests pass.
 - Android/iOS native build validation is separate from physical-device acceptance and release signing.
-- The latest evidence and current open gates are tracked in the canonical [Approved Decisions and Traceability Register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) and [Release Readiness Checklist](RELEASE_READINESS_CHECKLIST.md). Historical run IDs above remain historical evidence only.
+- The latest evidence and current open gates are tracked in the canonical [Approved Decisions and Traceability Register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) and [Release Readiness Checklist](RELEASE_READINESS_CHECKLIST.md). Historical run IDs above remain historical evidence only.
 
 ## Unified owner-approved commercial, retention and rewards workstream — 15 November 2026
 
-Source of truth: [Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md), [Product Constitution](x_mood_PRODUCT_CONSTITUTION.md), [Product Vision](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md), and [Approved Decisions Register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md).
+Source of truth: [Master Development Charter](MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md), [Product Constitution](MAWADDA_PRODUCT_CONSTITUTION.md), [Product Vision](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md), and [Approved Decisions Register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md).
 
 | Requirement ID | Required engineering surfaces | Required tests/evidence | Status rule |
 |---|---|---|---|
@@ -745,7 +745,7 @@ The owner clarified that earlier approved permission options and advertising/pro
 - `docs/x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md` — Sections 1, 5–8, 13–14, 19–21.
 - `docs/x_mood_CANONICAL_ADMIN_TERMINOLOGY.md` — canonical role separation and scopes.
 - `docs/x_mood_CONTRACTS_AND_GOVERNANCE_REGISTER_2026.md` — separate appointment/contract types and revocable delegations.
-- `docs/x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md` — advertising/production documents are mandatory implementation appendices.
+- `docs/MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md` — advertising/production documents are mandatory implementation appendices.
 
 ### Binding implementation interpretation
 
@@ -811,7 +811,7 @@ This is a source reconciliation and implementation instruction, not evidence tha
 
 ## 2026-11-21 — Supersession of historical 5,000-persona execution roadmap
 
-**Binding owner decision:** `GOV-SIM-5000-001` in `x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md` supersedes all earlier plans, stages, and wording in this document that suggest a 5,000-persona run may be started automatically after a SHA freeze, after repository unification, or as a routine next phase.
+**Binding owner decision:** `GOV-SIM-5000-001` in `MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md` supersedes all earlier plans, stages, and wording in this document that suggest a 5,000-persona run may be started automatically after a SHA freeze, after repository unification, or as a routine next phase.
 
 The following sections are historical evidence only and are not current execution instructions: the earlier lab roadmap in the 18 November exact-head section (including its lab PR/run references and execution-order item 3), the 19 November simulation hold/checkpoint, and any older coverage matrix that names a persona/load suite. No one may dispatch, rerun, modify, or otherwise operate the independent lab under those historical notes. The independent lab requires a separate, explicit owner commission. Static inspection of the primary repository is permitted; running the simulation to verify compliance is prohibited.
 
