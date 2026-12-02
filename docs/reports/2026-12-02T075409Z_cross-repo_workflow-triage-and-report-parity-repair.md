@@ -5,13 +5,13 @@
 - Scope: cross-repo
 - Status: PARTIALLY_VERIFIED — report parity repaired; current-head safe checks pass; one candidate-workflow verification gap and owner decisions remain.
 - Platform repository: productionhome2022-hash/x-mood-platform
-- Platform branch / HEAD before this report: main / f34e7b5a94aef05bc3b756c0f363bc0262fa044f
+- Platform branch / HEAD before final report update: main / 96c90dc6f51a106e3cee24938973fcee9a863452
 - Lab repository: productionhome2022-hash/x-mood-5000-simulation-lab
-- Lab branch / HEAD before this report: main / 586b6345eefc8b6c30e00e8069ba3a0b0399ec71
+- Lab branch / HEAD before final report update: main / aa2c27aed5e0ee34db8e4013de07af9ceba52eee
 - Platform code-validation SHA: 8f0320fa29e965980682c947a99b5e531625b32e
 - Lab Flutter-validation SHA: df924951e592ec42a78ea63db538f79a35798fa6
 - Lab media/emulator-validation SHA: a5100daa0325409592680d8a8d3142f2a5dfff86
-- Affected documentation commits: lab P02 mirror repair 586b6345eefc8b6c30e00e8069ba3a0b0399ec71; platform INDEX update d967a7ccbb807b84ce651492e860485482534695; lab INDEX update 61183e6f18fe93303b2230aabff7f24ae7106b5e
+- Affected documentation commits: lab P02 byte-exact mirror aa2c27aed5e0ee34db8e4013de07af9ceba52eee; platform INDEX update d967a7ccbb807b84ce651492e860485482534695; lab INDEX update 61183e6f18fe93303b2230aabff7f24ae7106b5e
 
 ## Executive result
 
@@ -25,7 +25,7 @@ The 50 latest Gmail threads were reviewed. Nine current-repository GitHub failur
 
 ### Canonical platform
 
-- The pre-report main HEAD was f34e7b5a94aef05bc3b756c0f363bc0262fa044f.
+- GitHub compare from the platform validation SHA 8f0320f to pre-final-report HEAD 96c90dc shows only report/index documentation changes after the validated source run.
 - Domain regression run 46830888275 on source SHA 8f0320fa29e965980682c947a99b5e531625b32e succeeded. Backend unit tests: 525 total, 524 passed, 0 failed, 1 skipped. All subsequent retention, Firestore/Storage export-restore, media upload/import, direct-message deletion, media legal-hold, profile-media, privacy acknowledgement, room-seat reservation, owner-grant replay, role-capacity, store-gifting, call-lifecycle, and timed-ad integration steps succeeded. Flutter analysis and widget/unit test steps also succeeded.
 - Economy regression run 46830888278 on the same source SHA succeeded across wallet/store atomicity, featured-ad rewards, room-rental wallet replay, email-verification reward cycles, owner audit export, and Firestore/Storage security rules.
 - CodeQL run 46832075894 on current HEAD f34e7b5 succeeded for JavaScript/TypeScript and GitHub Actions.
@@ -33,7 +33,7 @@ The 50 latest Gmail threads were reviewed. Nine current-repository GitHub failur
 
 ### Supporting lab
 
-- The lab Flutter validation source SHA was df924951e592ec42a78ea63db538f79a35798fa6; the later documentation-only P02 mirror commit is 586b6345eefc8b6c30e00e8069ba3a0b0399ec71.
+- The lab Flutter validation source SHA was df924951e592ec42a78ea63db538f79a35798fa6; subsequent commits through pre-final-report HEAD aa2c27a are documentation-only. GitHub compare from media-validation SHA a5100daa to df924951 shows only two Flutter test files changed after the media run.
 - Lab Flutter safe regression run 46830974556 on df924951 succeeded: Flutter analyze reported no issues and all 34 unit/widget tests passed. The workflow explicitly ran without simulation.
 - Media/emulator regression run 46830950627 on a5100daa0325409592680d8a8d3142f2a5dfff86 succeeded. The focused media/privacy/emulator suite passed 23/23; media upload/import passed 39/39; retention passed 10/10; direct-message deletion passed 14/14; legal hold passed 2/2; profile media passed 6/6; privacy acknowledgement passed 2/2; and the Firestore/Storage export-restore smoke test succeeded. Every job step completed successfully.
 - GitHub compare confirms that a5100daa is an ancestor of current lab HEAD df924951 and that the only later changes in that range are two Flutter test files. No media, privacy, retention, or Functions source changed after the successful media/emulator run.
@@ -68,7 +68,7 @@ The report docs/reports/2026-12-02T061948Z_cross-repo_gap-closure-and-p02-integr
 Root cause: report publication and index maintenance were not completed in the same work pass. The subsequent platform-only reconciliation corrected the platform copy but did not copy the canonical report to the lab or add the report to either index.
 
 Correction performed:
-- Replaced the lab P02 report with the exact canonical platform content at lab commit 586b6345eefc8b6c30e00e8069ba3a0b0399ec71.
+- Replaced the lab P02 report with the exact canonical platform content at lab commit aa2c27aed5e0ee34db8e4013de07af9ceba52eee.
 - Added the P02 report entry and this cycle's report entry to both docs/reports/INDEX.md files.
 - Re-read both report copies and both indexes and compared their content/blob SHAs after the writes. After the paired report and index updates, both repositories contain 87 report files under docs/reports/. The final tree comparison verified identical report paths and blob SHAs; both INDEX.md files have the same content blob SHA cd755a1b7a816269742ade2958b4e2737f0aa4ce and include both the P02 and current-cycle entries.
 
