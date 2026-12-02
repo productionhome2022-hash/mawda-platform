@@ -4,6 +4,19 @@ import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:video_player/video_player.dart';
 
+typedef FeaturedAdCompletionAction = Future<Map<String, dynamic>> Function(String sessionId);
+
+String featuredAdCompletionNotice(Map<String, dynamic> result) {
+  if (result['rewarded'] == true) {
+    final amountCoins = (result['amountCoins'] as num?)?.toInt() ?? 0;
+    if (amountCoins > 0) {
+      return 'تم تأكيد المشاهدة وإضافة $amountCoins كوين إلى محفظتك.';
+    }
+    return 'تم تأكيد أهلية المشاهدة خادمياً. راجع سجل المكافآت للتفاصيل.';
+  }
+  return 'انتهت جلسة العرض دون مكافأة؛ لا تُمنح المكافأة إلا بعد التحقق الخادمي.';
+}
+
 class FeaturedAdsScreen extends StatefulWidget {
   const FeaturedAdsScreen({super.key});
 
@@ -23,6 +36,7 @@ class _FeaturedAdsScreenState extends State<FeaturedAdsScreen> {
   bool _rewardsEnabled = false;
   int _rewardCoins = 0;
   String? _error;
+  String? _notice;
 
   @override
   void initState() {
@@ -54,7 +68,7 @@ class _FeaturedAdsScreenState extends State<FeaturedAdsScreen> {
   Future<void> _load() async {
     if (!mounted) return;
     _rotationTimer?.cancel();
-    setState(() { _loading = true; _error = null; });
+    setState(() { _loading = true; _error = null; _notice = null; });
     try {
       final response = await FirebaseFunctions.instance.httpsCallable('getFeaturedAdShowcase').call();
       final data = Map<String, dynamic>.from(response.data as Map);
@@ -93,7 +107,7 @@ class _FeaturedAdsScreenState extends State<FeaturedAdsScreen> {
 
   Future<void> _start(Map<String, dynamic> campaign) async {
     if (_starting) return;
-    setState(() { _starting = true; _error = null; });
+    setState(() { _starting = true; _error = null; _notice = null; });
     String? sessionId;
     try {
       final started = await FirebaseFunctions.instance.httpsCallable('startFeaturedAdViewingSession').call({
@@ -116,17 +130,22 @@ class _FeaturedAdsScreenState extends State<FeaturedAdsScreen> {
         await _cancelSessionQuietly(sessionId);
         return;
       }
-      await Navigator.of(context).push<void>(MaterialPageRoute<void>(
-        builder: (_) => FeaturedAdPlayerScreen(
-          sessionId: sessionId!,
-          mediaUrl: url ?? '',
-          creativeType: creativeType,
-          title: session['title']?.toString() ?? campaign['title']?.toString() ?? '',
-          sponsorLabel: session['sponsorLabel']?.toString() ?? campaign['sponsorLabel']?.toString() ?? '',
-          body: session['body']?.toString() ?? campaign['body']?.toString() ?? '',
+      final result = await Navigator.of(context).push<Map<String, dynamic>>(
+        MaterialPageRoute<Map<String, dynamic>>(
+          builder: (_) => FeaturedAdPlayerScreen(
+            sessionId: sessionId!,
+            mediaUrl: url ?? '',
+            creativeType: creativeType,
+            title: session['title']?.toString() ?? campaign['title']?.toString() ?? '',
+            sponsorLabel: session['sponsorLabel']?.toString() ?? campaign['sponsorLabel']?.toString() ?? '',
+            body: session['body']?.toString() ?? campaign['body']?.toString() ?? '',
+          ),
         ),
-      ));
+      );
       await _load();
+      if (mounted && result != null) {
+        setState(() => _notice = featuredAdCompletionNotice(result));
+      }
     } on FirebaseFunctionsException catch (error) {
       if (sessionId != null) await _cancelSessionQuietly(sessionId);
       if (mounted) setState(() => _error = error.message ?? 'تعذر بدء مشاهدة الإعلان.');
@@ -191,6 +210,11 @@ class _FeaturedAdsScreenState extends State<FeaturedAdsScreen> {
                     Padding(
                       padding: const EdgeInsets.symmetric(vertical: 10),
                       child: Text(_error!, style: TextStyle(color: theme.colorScheme.error)),
+                    ),
+                  if (_notice != null)
+                    Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 10),
+                      child: Text(_notice!, style: TextStyle(color: theme.colorScheme.primary)),
                     ),
                   if (_campaigns.isEmpty)
                     const Card(
@@ -269,6 +293,7 @@ class FeaturedAdPlayerScreen extends StatefulWidget {
     required this.title,
     required this.sponsorLabel,
     required this.body,
+    this.completeSession,
     super.key,
   });
 
@@ -278,6 +303,7 @@ class FeaturedAdPlayerScreen extends StatefulWidget {
   final String title;
   final String sponsorLabel;
   final String body;
+  final FeaturedAdCompletionAction? completeSession;
 
   @override
   State<FeaturedAdPlayerScreen> createState() => _FeaturedAdPlayerScreenState();
@@ -369,12 +395,17 @@ class _FeaturedAdPlayerScreenState extends State<FeaturedAdPlayerScreen>
       _error = null;
     });
     try {
-      final response = await FirebaseFunctions.instance
-          .httpsCallable('completeFeaturedAdViewingSession')
-          .call({'sessionId': widget.sessionId});
-      final data = response.data is Map
-          ? Map<String, dynamic>.from(response.data as Map)
-          : <String, dynamic>{};
+      final Map<String, dynamic> data;
+      if (widget.completeSession != null) {
+        data = await widget.completeSession!(widget.sessionId);
+      } else {
+        final response = await FirebaseFunctions.instance
+            .httpsCallable('completeFeaturedAdViewingSession')
+            .call({'sessionId': widget.sessionId});
+        data = response.data is Map
+            ? Map<String, dynamic>.from(response.data as Map)
+            : <String, dynamic>{};
+      }
       if (!mounted) return;
       Navigator.of(context).pop(data);
     } on FirebaseFunctionsException catch (error) {
@@ -469,7 +500,7 @@ class _FeaturedAdPlayerScreenState extends State<FeaturedAdPlayerScreen>
             child: Column(
               children: [
                 const Text(
-                  'هذه جلسة عرض ومعاينة. مكافآت المشاهدة غير مفعلة حتى يكتمل التحقق الخادمي المستقل من الظهور والتشغيل.',
+                  'تُحتسب مكافآت المشاهدة وفق تحقق الخادم المستقل من الظهور والتشغيل؛ فتح الشاشة أو المعاينة وحدهما لا يمنحان مكافأة.',
                   textAlign: TextAlign.center,
                 ),
                 const SizedBox(height: 14),

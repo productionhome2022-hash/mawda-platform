@@ -14,7 +14,8 @@
 ## Remaining integration evidence gaps
 - The 53-screen matrix proves static name parity, not complete runtime integration. It does not prove every button's navigation, payload correctness, server authorization, Firestore/Storage mutation, or UI loading/empty/error/success states.
 - Direct Firestore stream screens (for example, `wallet_screen.dart`) intentionally use repository/Firestore reads and screen navigation rather than a callable for every read. Their access control must be validated through Firestore rules and widget/emulator integration tests; absence of a direct callable is not by itself a defect.
-- Full Flutter UI-to-backend end-to-end coverage remains incomplete. Add exact-head integration tests for high-risk user journeys, including featured-ad playback completion and reward presentation, chat media send/receive, wallet/store flows, room lifecycle, and guest restrictions.
+- Featured-ad completion now propagates the server settlement result from the player route to the parent screen and presents the server-reported reward amount or no-reward outcome. Widget tests cover the player route result and notice mapping; backend integration tests continue to cover atomic settlement and replay. This closes the result-discard defect, but full device-level playback and UI-to-wallet acceptance remain separate gates.
+- Full Flutter UI-to-backend end-to-end coverage remains incomplete for chat media send/receive, wallet/store flows, room lifecycle, and guest restrictions. Add exact-head integration tests for those journeys.
 - Physical Android/iOS/Web acceptance, real GCS signed-URL wire verification, and production readiness remain separate gates and are not established by source-level mapping or emulator tests.
 
 ## Audit interpretation
