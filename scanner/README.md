@@ -2,6 +2,13 @@
 
 This service is the isolated scanning worker called by the Firebase Functions dispatcher. It is not deployed automatically by the Flutter/Firebase Hosting workflow.
 
+## Reproducible dependency installation
+
+- `package-lock.json` is committed and is the dependency source for both CI and the container image.
+- Use `npm ci` for local installs; the Dockerfile uses `npm ci --omit=dev`.
+- When changing scanner dependencies, update `package.json` and `package-lock.json` together, then verify `npm ci`, `npm audit`, and `npm test` before committing.
+- Keep the Google Storage client on its declared compatible dependency tree. The scanner retains `gaxios@6.7.1` for the v7 Storage client and pins `uuid@11.1.1` for the patched UUID implementation; do not replace the gaxios 6.x dependency with a 7.x major override.
+
 ## Security model
 
 - Cloud Run must be deployed with IAM authentication enabled (no unauthenticated invoker). Firebase Functions obtains a Google-signed identity token for the Cloud Run service audience; Cloud Run IAM validates it before the request reaches this container. The container also requires a separate high-entropy `x-x-mood-platform-scanner-token` (minimum 32 bytes).
