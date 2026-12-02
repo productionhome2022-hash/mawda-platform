@@ -12,7 +12,7 @@ void main() {
 
       expect(find.text('عقودي واتفاقياتي'), findsOneWidget);
       expect(find.text('انضم كمندوب إعلاني معتمد'), findsOneWidget);
-      expect(find.text('انضم إلى صُنّاع X-MOOD PLATFORM'), findsOneWidget);
+      expect(find.text('انضم إلى صُنّاع X-Mood-Platform'), findsOneWidget);
       expect(find.text('الإعلان المباشر'), findsOneWidget);
       expect(find.text('عروض المؤثرين وصنّاع المحتوى'), findsOneWidget);
       expect(find.text('مراسلة المشرفين العامين'), findsOneWidget);

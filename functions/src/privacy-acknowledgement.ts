@@ -1,6 +1,6 @@
 export const PRIVACY_POLICY_VERSION = "2026-11-14.1";
 export const PRIVACY_POLICY_SHA256 =
-  "cc15a4719aa6607f2ad14d56828990c36bb3c8f3bef35da6410084b612682daa";
+  "94a81b97e71404685564117e8b930026ccf894eafc0cabfdc165b7e308c59122";
 export const PRIVACY_POLICY_HASH = PRIVACY_POLICY_SHA256;
 
 export type PrivacyAcknowledgement = {
