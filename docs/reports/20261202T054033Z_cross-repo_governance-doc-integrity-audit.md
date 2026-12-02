@@ -21,7 +21,7 @@ A material governance-document integrity gap remains: the current 2026-11-30 uni
 - Queried up to 500 platform Actions run summaries and all 84 lab run summaries; opened relevant failing jobs, steps, logs, and available artifacts.
 - Both repositories have only the main branch. Both branch objects report protected=true. Reads of /branches/main/protection and /rules/branches returned HTTP 403, so required-check enforcement could not be verified. No protection rule was changed or bypassed.
 - Open GitHub Issues: 0 in each repository. Open Pull Requests: 0 in each repository.
-- Before this report, both repositories contained 83 paired report files; all report paths and blob SHAs matched, and both INDEX.md files were byte-identical.
+- At the time of the initial review, 81 report/evidence files were mirrored and both INDEX.md files were byte-identical. This report added the 82nd. A separate Stage 02 report was then created in both repositories under the same path with divergent contents and invalid pre-report SHAs; this cycle reconciled that report byte-for-byte and indexed it. The resulting total is 83 paired report/evidence files. docs/reports/README.md is directory guidance, not a report entry.
 - A read-only relative-Markdown-link scan covered 106 links in seven mirrored core documents. It found zero broken relative links in each repository.
 - Source-code comparisons show that the platform source revision 19034e6 and lab source revision 6565a3a were unchanged by the subsequent report/index-only commits. The current HEADs are later documentation-only revisions; the lab did not run a new source workflow on its documentation-only HEAD.
 
@@ -56,6 +56,10 @@ The related docs/governance/VISION_AND_PLATFORM_GUIDE.md also lost its Arabic co
 The current OWNER_MAIN_ONLY_EXECUTION_AUTHORIZATION_2026-12-01.md and SUPER_OWNER_LOCK.md are present and identical in both repositories. They establish main as the only authorized branch, direct commits without PR branches, mandatory root-cause repair, English-only governance/technical documentation, and a strict approval gate before any 5,000-persona engine or simulation-specific test execution. Their current branch and simulation rules supersede conflicting older wording in the 2026-11-30 directive.
 
 No historical content was overwritten or reconstructed in this cycle. The original full documents remain recoverable from the cited Git commits. A translation or replacement of a governing document was not attempted because it could change the meaning of approved policy.
+
+## Follow-up: Stage 02 report parity reconciliation
+
+The Stage 02 report was independently created after this report under the same path in both repositories, but the two drafts had different blobs and were absent from INDEX.md. The draft pre-report SHAs did not resolve, and the dependency snapshot was stale relative to the current committed manifests and lockfiles. The two drafts have now been replaced with one cross-repository report, with valid parent SHAs, current dependency versions, the canonical zero-advisory audit result, and a matching index entry. Both copies are byte-identical.
 
 ## Tests and validation actually performed
 
