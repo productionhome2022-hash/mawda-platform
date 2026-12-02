@@ -215,6 +215,6 @@ export function timedAdMemberCounterId(uid: string, campaignId: string): string 
     throw new Error("TIMED_AD_COUNTER_ID_INVALID");
   }
   return createHash("sha256")
-    .update("X-Mood-Platform-timed-ad-member-counter-v1:" + uid + ":" + campaignId)
+    .update("X-MOOD PLATFORM-timed-ad-member-counter-v1:" + uid + ":" + campaignId)
     .digest("hex");
 }
