@@ -38,11 +38,8 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends ffmpeg poppler-utils python3 python3-img2pdf python3-reportlab
 
-      - name: Generate a locked scanner dependency tree
-        run: npm install --package-lock-only --ignore-scripts --no-audit --no-fund
-
-      - name: Install the generated locked dependency tree
-        run: npm ci --no-audit --no-fund
+      - name: Install scanner dependencies and generate the lockfile
+        run: npm install --no-audit --no-fund
 
       - name: Audit scanner dependencies
         id: audit
