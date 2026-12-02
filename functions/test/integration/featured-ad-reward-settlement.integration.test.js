@@ -190,7 +190,7 @@ test("featured-ad sessions are serialized per member, recover expired locks, and
     assert.equal((await activeRef.get()).exists, false);
     const [user, ledger, claim, completedSession] = await Promise.all([
       userRef.get(),
-      userRef.collection("walletLedger").doc(`featured_ad_reward_${recovered.sessionId}`).get(),
+      db.collection("walletLedger").doc(`featured_ad_reward_${recovered.sessionId}`).get(),
       db.collection("featuredAdRewardClaims").doc(recovered.sessionId).get(),
       recoveredRef.get(),
     ]);
@@ -203,7 +203,7 @@ test("featured-ad sessions are serialized per member, recover expired locks, and
     await Promise.all([
       ...sessions.docs.map((doc) => doc.ref.delete().catch(() => undefined)),
       ...sessionIds.map((id) => Promise.all([
-        userRef.collection("walletLedger").doc(`featured_ad_reward_${id}`).delete().catch(() => undefined),
+        db.collection("walletLedger").doc(`featured_ad_reward_${id}`).delete().catch(() => undefined),
         db.collection("featuredAdRewardClaims").doc(id).delete().catch(() => undefined),
       ])),
       activeRef.delete().catch(() => undefined),
