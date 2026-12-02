@@ -122,8 +122,16 @@ class _MainUserScreenState extends State<MainUserScreen> {
   }
 
   Future<bool> _hasCompletedProfile() async {
-    final snapshot = await FirebaseFirestore.instance.collection('users').doc(widget.userId).get();
-    return snapshot.data()?['profileCompleted'] == true;
+    final uid = widget.userId.trim();
+    if (uid.isEmpty) return false;
+    try {
+      final snapshot =
+          await FirebaseFirestore.instance.collection('users').doc(uid).get();
+      if (!snapshot.exists) return false;
+      return snapshot.data()?['profileCompleted'] == true;
+    } catch (_) {
+      return false;
+    }
   }
 
   void _refreshProfile() {
