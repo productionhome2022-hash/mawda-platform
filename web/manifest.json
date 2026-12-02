@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "X-MOOD PLATFORM 2026",
-  "short_name": "X-MOOD PLATFORM",
-  "description": "منصة X-MOOD PLATFORM للتعارف والصداقة والزواج",
+  "name": "X-Mood-Platform 2026",
+  "short_name": "X-Mood-Platform",
+  "description": "منصة X-Mood-Platform للتعارف والصداقة والزواج",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "/",

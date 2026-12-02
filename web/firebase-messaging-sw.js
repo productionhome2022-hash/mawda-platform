@@ -8,18 +8,18 @@ if (firebase.apps.length > 0 && firebase.messaging) {
     if (!supported) return;
     const messaging = firebase.messaging();
     messaging.onBackgroundMessage((payload) => {
-      const title = payload.notification?.title || 'إشعار جديد من X-MOOD PLATFORM';
+      const title = payload.notification?.title || 'إشعار جديد من X-Mood-Platform';
       const options = {
-        body: payload.notification?.body || 'لديك تحديث جديد. افتح X-MOOD PLATFORM لمتابعته.',
+        body: payload.notification?.body || 'لديك تحديث جديد. افتح X-Mood-Platform لمتابعته.',
         icon: '/icons/x-mood-192.svg',
         data: payload.data || {},
-        tag: payload.data?.messageId || payload.data?.roomId || 'X-MOOD PLATFORM-notification',
+        tag: payload.data?.messageId || payload.data?.roomId || 'x-mood-platform-notification',
         renotify: false,
       };
       self.registration.showNotification(title, options);
     });
   }).catch((error) => {
-    console.warn('X-MOOD PLATFORM background messaging is unavailable', error);
+    console.warn('X-Mood-Platform background messaging is unavailable', error);
   });
 }
 
