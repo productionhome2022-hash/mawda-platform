@@ -141,7 +141,7 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
   Future<void> _upgrade() async {
     if (_busy) return;
     final active = _status['active'] == true;
-    final hasProfile = _status['hasActiveProfile'] == true;
+    final hasProfile = _status['hasProfile'] == true;
     if (!active && !hasProfile) {
       setState(() => _message = 'لا توجد جلسة ضيف نشطة للترقية.');
       return;
@@ -149,8 +149,8 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
     final email = _email.text.trim();
     final password = _password.text;
     final validEmail = RegExp(r'^[^\s@]+@[^\s@]+\.[^\s@]+$').hasMatch(email);
-    if (!validEmail || password.length < 6) {
-      setState(() => _message = 'أدخل بريدًا إلكترونيًا صحيحًا وكلمة مرور من 6 أحرف على الأقل.');
+    if (!validEmail || password.length < 8) {
+      setState(() => _message = 'أدخل بريدًا إلكترونيًا صحيحًا وكلمة مرور من 8 أحرف على الأقل.');
       return;
     }
     setState(() {
@@ -158,13 +158,14 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
       _message = null;
     });
     try {
-      final result = await _auth.linkGuestWithEmailAndPassword(
-        email: email,
-        password: password,
-      );
-      if (result.user != null) {
-        if (mounted) setState(() => _message = 'تمت ترقية الحساب بنجاح.');
-        await _loadStatus();
+      final result = await _auth.linkGuestWithEmail(email: email, password: password);
+      if (result.user == null) {
+        throw FirebaseAuthException(code: 'link-failed', message: 'تعذر ربط جلسة الضيف بالحساب.');
+      }
+      _sessionTicker?.cancel();
+      await _auth.sendEmailVerification();
+      if (mounted) {
+        setState(() => _message = 'تم ربط جلسة الضيف بالبريد الإلكتروني. تحقق من بريدك، ثم أكمل بيانات العضو والتوثيق.');
       }
     } on FirebaseAuthException catch (e) {
       if (mounted) setState(() => _message = e.message ?? 'تعذر ترقية الحساب.');

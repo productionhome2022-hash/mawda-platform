@@ -102,16 +102,28 @@ class _FeaturedAdsScreenState extends State<FeaturedAdsScreen> {
       final session = Map<String, dynamic>.from(started.data as Map);
       sessionId = session['sessionId'] as String?;
       final url = session['url'] as String?;
-      if (sessionId == null || sessionId.isEmpty || url == null || url.isEmpty) {
-        if (sessionId != null) await _cancelSessionQuietly(sessionId);
+      final creativeType = session['creativeType']?.toString() ?? '';
+      final isTextCreative = creativeType == 'text';
+      final supportedCreative = const {'text', 'image', 'video'}.contains(creativeType);
+      final parsedMediaUrl = url == null ? null : Uri.tryParse(url);
+      final validMediaUrl = isTextCreative ||
+          (parsedMediaUrl != null && parsedMediaUrl.scheme == 'https' && parsedMediaUrl.host.isNotEmpty);
+      if (sessionId == null || sessionId.isEmpty || !supportedCreative || !validMediaUrl) {
+        if (sessionId != null && sessionId.isNotEmpty) await _cancelSessionQuietly(sessionId);
         throw StateError('لا تتوفر مادة عرض آمنة لهذه الحملة.');
       }
-      if (!mounted) return;
+      if (!mounted) {
+        await _cancelSessionQuietly(sessionId);
+        return;
+      }
       await Navigator.of(context).push<void>(MaterialPageRoute<void>(
         builder: (_) => FeaturedAdPlayerScreen(
           sessionId: sessionId!,
-          mediaUrl: url,
-          creativeType: session['creativeType']?.toString() ?? 'image',
+          mediaUrl: url ?? '',
+          creativeType: creativeType,
+          title: session['title']?.toString() ?? campaign['title']?.toString() ?? '',
+          sponsorLabel: session['sponsorLabel']?.toString() ?? campaign['sponsorLabel']?.toString() ?? '',
+          body: session['body']?.toString() ?? campaign['body']?.toString() ?? '',
         ),
       ));
       await _load();
@@ -158,7 +170,7 @@ class _FeaturedAdsScreenState extends State<FeaturedAdsScreen> {
                           Text('عروض مميزة من الشركات والمؤسسات',
                               style: theme.textTheme.titleLarge),
                           const SizedBox(height: 8),
-                          const Text('المعاينة لا تمنح كوينز. تبدأ جلسة المكافأة فقط عند اختيار الإعلان وبدء مشاهدته في المشغل المخصص.'),
+                          const Text('المعاينة لا تمنح كوينز. تبدأ جلسة العرض فقط عند اختيار الإعلان في المشغل المخصص.'),
                           const SizedBox(height: 8),
                           Text(_rewardsEnabled && _rewardCoins > 0
                               ? 'المكافأة الحالية المعتمدة خادمياً: $_rewardCoins كوين للمشاهدة المؤهلة.'
@@ -254,12 +266,18 @@ class FeaturedAdPlayerScreen extends StatefulWidget {
     required this.sessionId,
     required this.mediaUrl,
     required this.creativeType,
+    required this.title,
+    required this.sponsorLabel,
+    required this.body,
     super.key,
   });
 
   final String sessionId;
   final String mediaUrl;
   final String creativeType;
+  final String title;
+  final String sponsorLabel;
+  final String body;
 
   @override
   State<FeaturedAdPlayerScreen> createState() => _FeaturedAdPlayerScreenState();
@@ -377,6 +395,11 @@ class _FeaturedAdPlayerScreenState extends State<FeaturedAdPlayerScreen>
   }
 
   Future<void> _endAndExit() async {
+    if (_sending || _canExit) return;
+    setState(() {
+      _sending = true;
+      _error = null;
+    });
     try {
       await FirebaseFunctions.instance.httpsCallable('endFeaturedAdViewingSession').call({
         'sessionId': widget.sessionId,
@@ -385,14 +408,54 @@ class _FeaturedAdPlayerScreenState extends State<FeaturedAdPlayerScreen>
       // The server expires abandoned sessions; no client-side reward is issued.
     }
     if (!mounted) return;
-    setState(() => _canExit = true);
+    setState(() {
+      _sending = false;
+      _canExit = true;
+    });
     Navigator.of(context).pop();
+  }
+
+  Widget _buildTextCreative(BuildContext context) {
+    final theme = Theme.of(context);
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(24),
+      decoration: BoxDecoration(
+        color: theme.colorScheme.surfaceContainerHighest,
+        borderRadius: BorderRadius.circular(16),
+      ),
+      child: SingleChildScrollView(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+            if (widget.sponsorLabel.isNotEmpty) ...[
+              Text(widget.sponsorLabel, style: theme.textTheme.labelLarge),
+              const SizedBox(height: 12),
+            ],
+            Text(
+              widget.title.isEmpty ? 'إعلان مميز' : widget.title,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.headlineSmall,
+            ),
+            const SizedBox(height: 16),
+            Text(
+              widget.body,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.bodyLarge,
+            ),
+          ],
+        ),
+      ),
+    );
   }
 
   @override
   Widget build(BuildContext context) {
     final video = _videoController;
     final isVideo = widget.creativeType == 'video';
+    final isImage = widget.creativeType == 'image';
+    final isText = widget.creativeType == 'text';
     return PopScope(
       canPop: _canExit,
       child: Scaffold(
@@ -421,17 +484,21 @@ class _FeaturedAdPlayerScreenState extends State<FeaturedAdPlayerScreen>
                                   child: VideoPlayer(video),
                                 )
                               : const CircularProgressIndicator())
-                          : Image.network(
-                              widget.mediaUrl,
-                              fit: BoxFit.contain,
-                              width: double.infinity,
-                              loadingBuilder: (context, child, progress) => progress == null
-                                  ? child
-                                  : const Center(child: CircularProgressIndicator()),
-                              errorBuilder: (context, error, stack) => const Center(
-                                child: Text('تعذر تحميل مادة الإعلان الآمنة.'),
-                              ),
-                            ),
+                          : isImage
+                              ? Image.network(
+                                  widget.mediaUrl,
+                                  fit: BoxFit.contain,
+                                  width: double.infinity,
+                                  loadingBuilder: (context, child, progress) => progress == null
+                                      ? child
+                                      : const Center(child: CircularProgressIndicator()),
+                                  errorBuilder: (context, error, stack) => const Center(
+                                    child: Text('تعذر تحميل مادة الإعلان الآمنة.'),
+                                  ),
+                                )
+                              : isText
+                                  ? _buildTextCreative(context)
+                                  : const Center(child: Text('نوع المادة الإعلانية غير مدعوم.')),
                     ),
                   ),
                 ),
@@ -445,9 +512,16 @@ class _FeaturedAdPlayerScreenState extends State<FeaturedAdPlayerScreen>
                   ),
                 const SizedBox(height: 12),
                 FilledButton(
-                  onPressed: _canExit ? () => Navigator.pop(context) : _endAndExit,
-                  child: Text(_canExit ? 'العودة' : 'إنهاء العرض'),
+                  onPressed: _canExit
+                      ? () => Navigator.pop(context)
+                      : (_sending ? null : _completeAndExit),
+                  child: Text(_canExit ? 'العودة' : _sending ? 'جارٍ الإنهاء...' : 'إنهاء المعاينة'),
                 ),
+                if (!_canExit)
+                  TextButton(
+                    onPressed: _sending ? null : _endAndExit,
+                    child: const Text('إلغاء الجلسة'),
+                  ),
               ],
             ),
           ),

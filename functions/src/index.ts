@@ -13118,11 +13118,16 @@ export const setFeaturedAdCampaignStatus = onCall(async (request) => {
     }
     const paymentConfirmed = current.paymentConfirmed === true;
     if (next === "approved" || next === "published") {
-      if (current.ownerWithdrawn === true || !paymentConfirmed || !current.mediaId ||
-          current.creativeApproved !== true) {
+      const isTextOnlyCreative = current.creativeType === "text" &&
+        (current.mediaId === undefined || current.mediaId === null || current.mediaId === "");
+      if (current.ownerWithdrawn === true || !paymentConfirmed ||
+          current.creativeApproved !== true ||
+          (!isTextOnlyCreative && (typeof current.mediaId !== "string" || !current.mediaId.trim()))) {
         throw new HttpsError("failed-precondition", "لا يمكن اعتماد أو نشر الحملة قبل تأكيد الدفع واعتماد المادة الإعلانية.");
       }
-      await validateFeaturedAdCreativeForOwner(String(current.mediaId), actorUid);
+      if (!isTextOnlyCreative) {
+        await validateFeaturedAdCreativeForOwner(String(current.mediaId), actorUid);
+      }
     }
     transaction.update(ref, {
       status: next,
@@ -13335,8 +13340,14 @@ export const reviewFeaturedAdCreative = onCall(async (request) => {
       throw new HttpsError("failed-precondition", "لا يمكن مراجعة مادة حملة منشورة أو مسحوبة.");
     }
     if (approved) {
-      if (!campaign.mediaId) throw new HttpsError("failed-precondition", "اربط مادة إعلانية آمنة قبل اعتمادها.");
-      await validateFeaturedAdCreativeForOwner(String(campaign.mediaId), actorUid);
+      const isTextOnlyCreative = campaign.creativeType === "text" &&
+        (campaign.mediaId === undefined || campaign.mediaId === null || campaign.mediaId === "");
+      if (!isTextOnlyCreative) {
+        if (typeof campaign.mediaId !== "string" || !campaign.mediaId.trim()) {
+          throw new HttpsError("failed-precondition", "اربط مادة إعلانية آمنة قبل اعتمادها.");
+        }
+        await validateFeaturedAdCreativeForOwner(String(campaign.mediaId), actorUid);
+      }
     }
     transaction.update(ref, {
       creativeApproved: approved,
@@ -13402,6 +13413,7 @@ export const startFeaturedAdViewingSession = onCall(async (request) => {
   const now = Date.now();
   if (campaign.status !== "published" || campaign.ownerWithdrawn === true || campaign.ownerApproved !== true ||
       campaign.paymentConfirmed !== true || campaign.creativeApproved !== true ||
+      !Number.isSafeInteger(campaign.startsAtMs) || !Number.isSafeInteger(campaign.endsAtMs) ||
       campaign.startsAtMs > now || campaign.endsAtMs <= now) {
     throw new HttpsError("failed-precondition", "الحملة غير مؤهلة للمشاهدة حالياً.");
   }
@@ -13416,9 +13428,16 @@ export const startFeaturedAdViewingSession = onCall(async (request) => {
   }
   const sessionId = randomUUID();
   const sessionRef = db.collection("featuredAdViewingSessions").doc(sessionId);
-  const creativeType = campaign.creativeType === "video" ? "video" : campaign.creativeType === "image" ? "image" : "text";
+  const creativeType = campaign.creativeType === "video" ? "video" :
+    campaign.creativeType === "image" ? "image" :
+      campaign.creativeType === "text" ? "text" : "";
+  if (!creativeType || (creativeType === "text" && campaign.mediaId) ||
+      (creativeType !== "text" && !campaign.mediaId)) {
+    throw new HttpsError("failed-precondition", "نوع المادة الإعلانية أو ارتباطها بالحملة غير صالح.");
+  }
   const sessionData = {
     uid, campaignId, creativeType, status: "active", startedAtMs: now, lastHeartbeatAtMs: now,
+    expiresAtMs: now + 30 * 60 * 1000,
     // Client heartbeat data is telemetry only. No trusted playback/visibility
     // attestation provider is connected, so settlement must remain fail-closed.
     visibleMs: 0, continuousVisibleMs: 0, progressPercent: 0, foregroundVisible: true,
@@ -13465,24 +13484,64 @@ export const startFeaturedAdViewingSession = onCall(async (request) => {
     const [url] = await file.getSignedUrl({ version: "v4", action: "read", expires: expiresAt, responseType: expectedType, responseDisposition: "inline" });
     media = { url, creativeType: isVideo ? "video" : isGif ? "gif" : "image", contentType: expectedType, expiresAt };
   }
-  // Re-read the campaign and create the session atomically after all media
-  // checks. A concurrent owner withdrawal must win before a new session exists.
+  // Re-read the campaign and bind one active session per member atomically
+  // after all media checks. Stale locks are recovered without permitting
+  // concurrent active viewing sessions.
   const sessionNow = Date.now();
+  const activeRef = db.collection("activeFeaturedAdViewingSessions").doc(uid);
   sessionData.startedAtMs = sessionNow;
   sessionData.lastHeartbeatAtMs = sessionNow;
-  await db.runTransaction(async (transaction) => {
-    const latestCampaign = await transaction.get(featuredAdCampaignRef(campaignId));
+  const presentation = await db.runTransaction(async (transaction) => {
+    const [latestCampaign, activeSnapshot] = await Promise.all([
+      transaction.get(featuredAdCampaignRef(campaignId)),
+      transaction.get(activeRef),
+    ]);
     const latest = latestCampaign.data() ?? {};
+    if (activeSnapshot.exists) {
+      const activeSessionId = activeSnapshot.data()?.sessionId;
+      if (typeof activeSessionId === "string" && /^[0-9a-f-]{36}$/i.test(activeSessionId)) {
+        const activeSessionRef = db.collection("featuredAdViewingSessions").doc(activeSessionId);
+        const activeSessionSnapshot = await transaction.get(activeSessionRef);
+        const activeSession = activeSessionSnapshot.data() ?? {};
+        const activeExpiresAtMs = Number(activeSession.expiresAtMs ?? activeSnapshot.data()?.expiresAtMs ?? 0);
+        if (activeSessionSnapshot.exists && activeSession.uid === uid &&
+            activeSession.status === "active" && Number.isSafeInteger(activeExpiresAtMs) &&
+            activeExpiresAtMs > sessionNow) {
+          throw new HttpsError("already-exists", "لديك جلسة مشاهدة إعلان مميزة مفتوحة بالفعل.");
+        }
+        if (activeSessionSnapshot.exists && activeSession.uid === uid && activeSession.status === "active") {
+          transaction.update(activeSessionRef, {
+            status: "expired", endedAtMs: sessionNow, updatedAt: FieldValue.serverTimestamp(),
+          });
+        }
+      }
+      transaction.delete(activeRef);
+    }
     if (!latestCampaign.exists || latest.status !== "published" || latest.ownerWithdrawn === true ||
         latest.ownerApproved !== true || latest.paymentConfirmed !== true || latest.creativeApproved !== true ||
+        !Number.isSafeInteger(latest.startsAtMs) || !Number.isSafeInteger(latest.endsAtMs) ||
         sessionNow < latest.startsAtMs || sessionNow >= latest.endsAtMs ||
-        latest.mediaId !== campaign.mediaId) {
+        latest.mediaId !== campaign.mediaId || latest.creativeType !== campaign.creativeType ||
+        latest.version !== campaign.version) {
       throw new HttpsError("failed-precondition", "تم إيقاف الحملة أو تغيرت أثناء بدء جلسة المشاهدة.");
     }
+    const expiresAtMs = Math.min(Number(latest.endsAtMs), sessionNow + 30 * 60 * 1000);
+    if (!Number.isSafeInteger(expiresAtMs) || expiresAtMs <= sessionNow) {
+      throw new HttpsError("failed-precondition", "انتهت صلاحية الحملة قبل بدء جلسة العرض.");
+    }
+    sessionData.expiresAtMs = expiresAtMs;
     transaction.create(sessionRef, sessionData);
+    transaction.set(activeRef, {
+      sessionId, campaignId, expiresAtMs, updatedAt: FieldValue.serverTimestamp(),
+    });
+    return {
+      title: typeof latest.title === "string" ? latest.title : "",
+      sponsorLabel: typeof latest.sponsorLabel === "string" ? latest.sponsorLabel : "",
+      body: typeof latest.body === "string" ? latest.body : "",
+    };
   });
   return {
-    sessionId, campaignId, serverNonce: sessionData.serverNonce, ...media, creativeType,
+    sessionId, campaignId, serverNonce: sessionData.serverNonce, ...media, creativeType, ...presentation,
     rewardRequirements: {
       enabled: false,
       configuredByOwner: rewardPolicy.enabled,
@@ -13502,15 +13561,23 @@ export const heartbeatFeaturedAdViewingSession = onCall(async (request) => {
     throw new HttpsError("invalid-argument", "نبضة المشاهدة غير صالحة.");
   }
   const ref = db.collection("featuredAdViewingSessions").doc(sessionId);
+  const activeRef = db.collection("activeFeaturedAdViewingSessions").doc(uid);
   const now = Date.now();
   return db.runTransaction(async (transaction) => {
-    const snapshot = await transaction.get(ref);
-    if (!snapshot.exists || snapshot.data()?.uid !== uid || snapshot.data()?.status !== "active") {
-      throw new HttpsError("permission-denied", "جلسة المشاهدة غير صالحة.");
+    const [snapshot, activeSnapshot] = await Promise.all([
+      transaction.get(ref),
+      transaction.get(activeRef),
+    ]);
+    if (!snapshot.exists || snapshot.data()?.uid !== uid || snapshot.data()?.status !== "active" ||
+        activeSnapshot.data()?.sessionId !== sessionId) {
+      throw new HttpsError("permission-denied", "جلسة المشاهدة غير صالحة أو لم تعد الجلسة النشطة لهذا العضو.");
     }
     const session = snapshot.data()!;
-    if (now - Number(session.startedAtMs) > 30 * 60 * 1000) {
-      transaction.update(ref, { status: "expired", updatedAt: FieldValue.serverTimestamp() });
+    const expiresAtMs = Number(session.expiresAtMs ?? Number(session.startedAtMs) + 30 * 60 * 1000);
+    if (!Number.isSafeInteger(expiresAtMs) || expiresAtMs <= now ||
+        now - Number(session.startedAtMs) > 30 * 60 * 1000) {
+      transaction.update(ref, { status: "expired", endedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
       return { expired: true, foregroundVisible: false, visibleMs: Number(session.visibleMs) || 0, continuousVisibleMs: 0, progressPercent: Number(session.progressPercent) || 0 };
     }
     const campaignRef = featuredAdCampaignRef(String(session.campaignId));
@@ -13520,18 +13587,26 @@ export const heartbeatFeaturedAdViewingSession = onCall(async (request) => {
     ]);
     const campaign = campaignSnapshot.data() ?? {};
     if (!userSnapshot.exists || !isMemberAccountInGoodStanding(userSnapshot.data())) {
-      transaction.update(ref, { status: "member_revoked", updatedAt: FieldValue.serverTimestamp() });
+      transaction.update(ref, { status: "member_revoked", endedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
       return { revoked: true, foregroundVisible: false, visibleMs: Number(session.visibleMs) || 0, continuousVisibleMs: 0, progressPercent: Number(session.progressPercent) || 0 };
     }
     if (!campaignSnapshot.exists || campaign.status !== "published" || campaign.ownerWithdrawn === true ||
-        campaign.ownerApproved !== true || campaign.paymentConfirmed !== true || campaign.creativeApproved !== true) {
-      transaction.update(ref, { status: "campaign_revoked", updatedAt: FieldValue.serverTimestamp() });
+        campaign.ownerApproved !== true || campaign.paymentConfirmed !== true || campaign.creativeApproved !== true ||
+        !Number.isSafeInteger(campaign.startsAtMs) || !Number.isSafeInteger(campaign.endsAtMs) ||
+        now < campaign.startsAtMs || now >= campaign.endsAtMs) {
+      transaction.update(ref, { status: "campaign_revoked", endedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
       return { revoked: true, foregroundVisible: false, visibleMs: Number(session.visibleMs) || 0, continuousVisibleMs: 0, progressPercent: Number(session.progressPercent) || 0 };
     }
-    const last = Number(session.lastHeartbeatAtMs);
-    const elapsed = Math.max(0, Math.min(now - last, 15_000));
-    const visibleMs = Number(session.visibleMs) + (foregroundVisible ? elapsed : 0);
-    const continuousVisibleMs = foregroundVisible ? Number(session.continuousVisibleMs || 0) + elapsed : 0;
+    const lastHeartbeatAtMs = Number(session.lastHeartbeatAtMs);
+    const elapsed = Number.isSafeInteger(lastHeartbeatAtMs)
+      ? Math.max(0, Math.min(now - lastHeartbeatAtMs, 15_000))
+      : 0;
+    const previousVisibleMs = Number.isSafeInteger(session.visibleMs) ? session.visibleMs : 0;
+    const previousContinuousVisibleMs = Number.isSafeInteger(session.continuousVisibleMs) ? session.continuousVisibleMs : 0;
+    const visibleMs = previousVisibleMs + (foregroundVisible ? elapsed : 0);
+    const continuousVisibleMs = foregroundVisible ? previousContinuousVisibleMs + elapsed : 0;
     const maxProgress = Math.max(Number(session.progressPercent) || 0, progressPercent);
     transaction.update(ref, { lastHeartbeatAtMs: now, visibleMs, continuousVisibleMs, progressPercent: maxProgress, foregroundVisible, updatedAt: FieldValue.serverTimestamp() });
     return { visibleMs, continuousVisibleMs, progressPercent: maxProgress, foregroundVisible };
@@ -13545,15 +13620,22 @@ export const endFeaturedAdViewingSession = onCall(async (request) => {
     throw new HttpsError("invalid-argument", "معرف جلسة المشاهدة غير صالح.");
   }
   const ref = db.collection("featuredAdViewingSessions").doc(sessionId);
+  const activeRef = db.collection("activeFeaturedAdViewingSessions").doc(uid);
   return db.runTransaction(async (transaction) => {
-    const snapshot = await transaction.get(ref);
+    const [snapshot, activeSnapshot] = await Promise.all([
+      transaction.get(ref),
+      transaction.get(activeRef),
+    ]);
     if (!snapshot.exists || snapshot.data()?.uid !== uid) {
       throw new HttpsError("permission-denied", "جلسة المشاهدة غير مملوكة لهذا العضو.");
     }
+    const lockMatches = activeSnapshot.data()?.sessionId === sessionId;
     if (snapshot.data()?.status === "active") {
       transaction.update(ref, { status: "abandoned", endedAtMs: Date.now(), updatedAt: FieldValue.serverTimestamp() });
+      if (lockMatches) transaction.delete(activeRef);
       return { ended: true };
     }
+    if (lockMatches) transaction.delete(activeRef);
     return { ended: false, status: snapshot.data()?.status ?? "unknown" };
   });
 });
@@ -13563,6 +13645,7 @@ export const completeFeaturedAdViewingSession = onCall(async (request) => {
   const sessionId = typeof request.data?.sessionId === "string" ? request.data.sessionId : "";
   if (!/^[0-9a-f-]{36}$/i.test(sessionId)) throw new HttpsError("invalid-argument", "معرف جلسة المشاهدة غير صالح.");
   const sessionRef = db.collection("featuredAdViewingSessions").doc(sessionId);
+  const activeRef = db.collection("activeFeaturedAdViewingSessions").doc(uid);
   const now = Date.now();
   return db.runTransaction(async (transaction) => {
     const sessionSnapshot = await transaction.get(sessionRef);
@@ -13573,8 +13656,8 @@ export const completeFeaturedAdViewingSession = onCall(async (request) => {
     const ledgerId = "featured_ad_reward_" + sessionId;
     const ledgerRef = userRef.collection("walletLedger").doc(ledgerId);
     const claimRef = db.collection("featuredAdRewardClaims").doc(sessionId);
-    const [existingLedger, existingClaim] = await Promise.all([
-      transaction.get(ledgerRef), transaction.get(claimRef),
+    const [existingLedger, existingClaim, activeSnapshot] = await Promise.all([
+      transaction.get(ledgerRef), transaction.get(claimRef), transaction.get(activeRef),
     ]);
     if (session.rewardClaimed === true || existingLedger.exists || existingClaim.exists) {
       const ledger = existingLedger.data() ?? {};
@@ -13613,20 +13696,35 @@ export const completeFeaturedAdViewingSession = onCall(async (request) => {
           updatedAt: FieldValue.serverTimestamp(),
         });
       }
+      if (activeSnapshot.data()?.sessionId === sessionId) transaction.delete(activeRef);
       return { rewarded: true, idempotentReplay: true, amountCoins: amount, ledgerId };
     }
-    if (session.status !== "active") throw new HttpsError("failed-precondition", "جلسة المشاهدة ليست نشطة.");
+    if (session.status !== "active" || activeSnapshot.data()?.sessionId !== sessionId) {
+      throw new HttpsError("failed-precondition", "جلسة المشاهدة ليست الجلسة النشطة لهذا العضو.");
+    }
+    const sessionExpiresAtMs = Number(session.expiresAtMs ?? Number(session.startedAtMs) + 30 * 60 * 1000);
+    if (!Number.isSafeInteger(sessionExpiresAtMs) || sessionExpiresAtMs <= now ||
+        now - Number(session.startedAtMs) > 30 * 60 * 1000) {
+      transaction.update(sessionRef, { status: "expired", endedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
+      return { rewarded: false, idempotentReplay: false, amountCoins: 0, reason: "session_expired" };
+    }
     const dayRef = userRef.collection("featuredAdRewardDays").doc(featuredAdRewardDayKey(now));
     const campaignMemberRef = db.collection("featuredAdCampaignMembers").doc(uid + "_" + String(session.campaignId));
     const [campaignSnapshot, userSnapshot, policySnapshot, daySnapshot, campaignMemberSnapshot] = await Promise.all([
       transaction.get(campaignRef), transaction.get(userRef), transaction.get(FEATURED_AD_REWARD_POLICY),
       transaction.get(dayRef), transaction.get(campaignMemberRef),
     ]);
-    if (!campaignSnapshot.exists || !userSnapshot.exists) throw new HttpsError("failed-precondition", "الحملة أو العضو غير موجود.");
+    if (!campaignSnapshot.exists || !userSnapshot.exists) {
+      transaction.update(sessionRef, { status: "completed_no_reward", rewardReason: "campaign_or_member_missing", completedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
+      return { rewarded: false, idempotentReplay: false, amountCoins: 0, reason: "campaign_or_member_missing" };
+    }
     const campaign = campaignSnapshot.data()!;
     const user = userSnapshot.data()!;
     if (user.profileCompleted !== true || !isMemberAccountInGoodStanding(user)) {
       transaction.update(sessionRef, { status: "member_ineligible", rewardReason: "member_ineligible", completedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
       return { rewarded: false, idempotentReplay: false, amountCoins: 0, reason: "member_ineligible" };
     }
     const policy: FeaturedAdRewardPolicy = policySnapshot.exists ? validateFeaturedAdRewardPolicy(policySnapshot.data()?.policy) : defaultFeaturedAdRewardPolicy();
@@ -13651,8 +13749,8 @@ export const completeFeaturedAdViewingSession = onCall(async (request) => {
     const sameCampaignRewardedViewsToday = retainedCampaignRewardTimestamps.filter((value) =>
       value >= utcDayStartMs).length;
     const decision = decideFeaturedAdReward(effectivePolicy, {
-      nowMs: now, campaignEligible: campaignRewardConfigured &&
-        campaign.status === "published" && campaign.ownerWithdrawn !== true &&
+      nowMs: now, campaignEligible: (session.creativeType === "image" || session.creativeType === "video") &&
+        campaignRewardConfigured && campaign.status === "published" && campaign.ownerWithdrawn !== true &&
         campaign.ownerApproved === true && campaign.paymentConfirmed === true && campaign.creativeApproved === true &&
         now >= campaign.startsAtMs && now < campaign.endsAtMs &&
         true,
@@ -13675,6 +13773,7 @@ export const completeFeaturedAdViewingSession = onCall(async (request) => {
     });
     if (!decision.eligible) {
       transaction.update(sessionRef, { status: "completed_no_reward", rewardReason: decision.reason, completedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
       return { rewarded: false, idempotentReplay: false, amountCoins: 0, reason: decision.reason };
     }
     const amount = decision.amountCoins;
@@ -13699,6 +13798,7 @@ export const completeFeaturedAdViewingSession = onCall(async (request) => {
     transaction.set(campaignMemberRef, { rewardedViews: (Number(member.rewardedViews) || 0) + 1, rewardTimestampsMs: [...retainedCampaignRewardTimestamps, now].slice(-1000), lastRewardAtMs: now, updatedAt: FieldValue.serverTimestamp() }, { merge: true });
     transaction.update(campaignRef, { spentRewardCoins: FieldValue.increment(amount), updatedAt: FieldValue.serverTimestamp() });
     transaction.update(sessionRef, { rewardClaimed: true, status: "rewarded", rewardCoins: amount, rewardLedgerId: ledgerId, completedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+    transaction.delete(activeRef);
     return { rewarded: true, idempotentReplay: false, amountCoins: amount, ledgerId };
   });
 });

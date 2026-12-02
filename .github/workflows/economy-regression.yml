@@ -40,8 +40,12 @@ jobs:
         run: npm run build
       - name: Run wallet and store atomicity regressions
         run: npm run test:wallet-store-integration
-      - name: Run featured-ad reward policy regressions
+      - name: Run featured-ad financial governance regressions
         run: npm run test:featured-ad-finance-integration
+      - name: Run featured-ad reward policy regressions
+        run: npm run test:featured-ad-reward-policy-integration
+      - name: Run featured-ad session and reward settlement regressions
+        run: npm run test:featured-ad-reward-settlement-integration
       - name: Run room-rental wallet and replay regressions
         run: npm run test:room-rental-integration
       - name: Run email verification reward-cycle regressions

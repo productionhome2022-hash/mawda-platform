@@ -14,6 +14,30 @@ void main() {
     expect(find.text('لبنان وفلسطين'), findsNothing);
   });
 
+
+  testWidgets('text-only featured player renders approved copy without a media URL', (tester) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: FeaturedAdPlayerScreen(
+          sessionId: '11111111-1111-4111-8111-111111111111',
+          mediaUrl: '',
+          creativeType: 'text',
+          title: 'عنوان الحملة النصية',
+          sponsorLabel: 'الراعي المعتمد',
+          body: 'نص الإعلان المعتمد للعرض داخل المنصة.',
+        ),
+      ),
+    );
+
+    expect(find.text('عنوان الحملة النصية'), findsOneWidget);
+    expect(find.text('الراعي المعتمد'), findsOneWidget);
+    expect(find.text('نص الإعلان المعتمد للعرض داخل المنصة.'), findsOneWidget);
+    expect(find.text('إنهاء المعاينة'), findsOneWidget);
+    expect(find.text('إلغاء الجلسة'), findsOneWidget);
+    expect(find.byType(Image), findsNothing);
+    expect(find.textContaining('مكافآت المشاهدة غير مفعلة'), findsOneWidget);
+  });
+
   testWidgets('featured reward page does not promise a reward for opening the screen', (tester) async {
     await tester.pumpWidget(const MaterialApp(home: FeaturedAdRewardsScreen()));
 

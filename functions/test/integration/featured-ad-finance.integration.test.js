@@ -2,7 +2,10 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { getFirestore } = require("firebase-admin/firestore");
 const {
-  setTimedAdCampaign, recordFeaturedAdFinancialEvent,
+  setTimedAdCampaign,
+  recordFeaturedAdFinancialEvent,
+  reviewFeaturedAdCreative,
+  setFeaturedAdCampaignStatus,
 } = require("../../lib/index");
 
 const db = getFirestore();
@@ -202,5 +205,80 @@ test("advertiser financial events are owner-only, immutable, multi-receipt and i
     ]);
     if (previousEconomyData) await economyRef.set(previousEconomyData);
     else await economyRef.delete().catch(() => undefined);
+  }
+});
+
+test("text-only featured creatives pass owner review and publication gates without media uploads", async () => {
+  assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
+  const tag = suffix();
+  const ownerUid = `text_featured_owner_${tag}`;
+  const campaignId = `text_featured_campaign_${tag}`;
+  const campaignRef = db.collection("featuredAdCampaigns").doc(campaignId);
+  const auditHeadRef = db.collection("adminAuditChainHeads").doc("ownerReview");
+  const priorAuditHead = await auditHeadRef.get();
+  const priorAuditHeadData = priorAuditHead.exists ? priorAuditHead.data() : null;
+  const now = Date.now();
+  await campaignRef.set({
+    campaignId,
+    title: "حملة نصية معتمدة",
+    sponsorLabel: "الراعي التجريبي",
+    body: "نص إعلاني آمن من دون ملف وسائط.",
+    creativeType: "text",
+    mediaId: null,
+    geographicTargets: ["all_arab_countries"],
+    featuredPlacement: "rotation",
+    startsAtMs: now - 60_000,
+    endsAtMs: now + 60 * 60 * 1000,
+    rewardCoinsPerView: 0,
+    rewardBudgetCoins: 0,
+    spentRewardCoins: 0,
+    ownerApproved: false,
+    ownerWithdrawn: false,
+    paymentConfirmed: false,
+    creativeApproved: false,
+    creativeReviewStatus: "pending",
+    status: "draft",
+    version: 1,
+    createdBy: ownerUid,
+  });
+  try {
+    const reviewed = await reviewFeaturedAdCreative.run(ownerRequest(ownerUid, {
+      campaignId,
+      approved: true,
+      reviewNote: "نص تجريبي اجتاز مراجعة المحتوى.",
+      expectedVersion: 1,
+    }));
+    assert.equal(reviewed.approved, true);
+    assert.equal(reviewed.version, 2);
+    const reviewedCampaign = await campaignRef.get();
+    assert.equal(reviewedCampaign.data().creativeType, "text");
+    assert.equal(reviewedCampaign.data().creativeApproved, true);
+    assert.equal(reviewedCampaign.data().mediaId, null);
+
+    await assert.rejects(
+      () => setFeaturedAdCampaignStatus.run(ownerRequest(ownerUid, {
+        campaignId, status: "approved", expectedVersion: 2,
+      })),
+      (error) => error && error.code === "failed-precondition",
+    );
+    await campaignRef.update({ paymentConfirmed: true });
+    const approved = await setFeaturedAdCampaignStatus.run(ownerRequest(ownerUid, {
+      campaignId, status: "approved", expectedVersion: 2,
+    }));
+    assert.equal(approved.status, "approved");
+    assert.equal(approved.version, 3);
+    const published = await setFeaturedAdCampaignStatus.run(ownerRequest(ownerUid, {
+      campaignId, status: "published", expectedVersion: 3,
+    }));
+    assert.equal(published.status, "published");
+    assert.equal(published.version, 4);
+  } finally {
+    const auditEvents = await db.collection("adminAuditLogs").where("campaignId", "==", campaignId).get();
+    await Promise.all([
+      ...auditEvents.docs.map((doc) => doc.ref.delete().catch(() => undefined)),
+      campaignRef.delete().catch(() => undefined),
+    ]);
+    if (priorAuditHead.exists) await auditHeadRef.set(priorAuditHeadData);
+    else await auditHeadRef.delete().catch(() => undefined);
   }
 });
