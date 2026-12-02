@@ -106,9 +106,18 @@ A separate non-GitHub Gmail search returned one promotional message and no new o
 ## 7. Counts and safety disposition
 
 - Source-code repairs performed in this cycle: **0**.
-- Documentation defects repaired in this cycle: **1 root cause** (the missing dual-report index update), with the stale callable-verification statement corrected in the platform traceability audit.
+- Documentation corrections in this cycle: **3** (two missing report-index entries, for the 19:58 and 13:11 reports, plus the stale callable-verification statement in the platform traceability audit).
 - Historical failures superseded by later successful evidence in the latest 50-run windows: **16/16**.
 - Active workflow failures on the latest verified source baselines: **0**.
 - Outstanding verification/access gates: Web release build on the exact platform source SHA; owner/Gemini governance and branch-protection review; non-production TURN/GCS and real-device acceptance; incomplete end-to-end journey coverage.
 
 No deployment, production mutation, live Firebase/Firestore/Storage/Cloud Functions operation, billing activation, paid-resource creation, financial transaction, destructive data/resource operation, live retention change, signing-identity change, secret change, or 5,000-persona simulation occurred.
+
+
+## 8. Full report-register parity scan — 2026-12-02T201032Z
+
+A second, complete tree-based inventory was run after the 19:58 entry was restored. Each repository contained 97 files under `docs/reports/`: 95 report Markdown files plus the supporting `INDEX.md` and `README.md`. The index contained 94 unique report paths at that point. Every indexed path existed in both repositories and every corresponding report blob SHA matched, but one additional report file was not indexed: `2026-12-02T131105Z_comprehensive_main_operations_report.md` (identical blob SHA `e09dc54c61a9e50edfd20bac46741bbe4521fad2`).
+
+The missing 13:11 report records the earlier GroupCallPricingScreen wiring and scanner-regression workflow hardening. Its two copies were already byte-identical; only its index entry was missing. The entry has now been added to both indexes. The `README.md` is a supporting folder guide, not a report, and was left unchanged.
+
+After this correction, the expected register is 95 report paths in each index, all present in both repositories with identical blob content. Final read-back and tree comparison are required before this reporting correction is considered closed.
