@@ -69,4 +69,4 @@ The screen rows above capture direct screen-level callable references. This inve
 | `lib/services/push_notification_service.dart` | `main_user_screen.dart`, `super_admin_screen.dart` | registerPushToken, unregisterPushToken |
 | `lib/widgets/member_activity_meter.dart` | `auth_gate.dart` | recordMemberActivity |
 
-**Source inventory summary:** `TOTAL_LIB_CALLABLES=163`; `MISSING_IN_MATRIX=0`; `MISSING_IN_INDEX=0`.
+**Source inventory summary:** `TOTAL_LIB_CALLABLES=184`; `MISSING_IN_MATRIX=0`; `MISSING_IN_INDEX=0`.
