@@ -80,18 +80,45 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
 
   Future<void> _start() async {
     if (_busy) return;
-    setState(() { _busy = true; _message = null; });
-    try {
-      final response = await _functions.httpsCallable('startGuestSession').call({
-        'username': _username.text.trim(), 'country': _country.text.trim(), 'gender': _gender,
+    final cleanUsername = _username.text.trim();
+    final cleanCountry = _country.text.trim();
+    if (cleanUsername.isEmpty || cleanCountry.isEmpty) {
+      setState(() {
+        _message = 'يرجى إدخال اسم المستخدم والبلد أولاً.';
       });
-      if ((response.data as Map)['active'] != true) throw StateError('Guest session not active');
+      return;
+    }
+    setState(() {
+      _busy = true;
+      _message = null;
+    });
+    try {
+      final response = await _functions
+          .httpsCallable('startGuestSession')
+          .call({
+        'username': cleanUsername,
+        'country': cleanCountry,
+        'gender': _gender,
+      });
+      final data = response.data is Map
+          ? Map<String, dynamic>.from(response.data as Map)
+          : <String, dynamic>{};
+      if (data['active'] != true) {
+        if (mounted) {
+          setState(() {
+            _message = 'تعذر تفعيل جلسة الضيف، يرجى المحاولة مرة أخرى.';
+          });
+        }
+        return;
+      }
       await _loadStatus();
     } on FirebaseFunctionsException catch (e) {
-      if (mounted) setState(() => _message = e.message ?? 'تعذر بدء جلسة الزائر.');
+      if (mounted) setState(() => _message = e.message ?? 'تعذر بدء جلسة الضيف.');
     } catch (_) {
-      if (mounted) setState(() => _message = 'تعذر بدء الجلسة. راجع البيانات وحاول مجدداً.');
-    } finally { if (mounted) setState(() => _busy = false); }
+      if (mounted) setState(() => _message = 'تعذر بدء جلسة الضيف حالياً.');
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
   }
 
   Future<void> _endSession() async {
@@ -112,19 +139,40 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
   }
 
   Future<void> _upgrade() async {
-    if (_busy || !_email.text.trim().contains('@') || _password.text.length < 8) {
-      setState(() => _message = 'أدخل بريداً صحيحاً وكلمة مرور من 8 أحرف على الأقل.'); return;
+    if (_busy) return;
+    final active = _status['active'] == true;
+    final hasProfile = _status['hasActiveProfile'] == true;
+    if (!active && !hasProfile) {
+      setState(() => _message = 'لا توجد جلسة ضيف نشطة للترقية.');
+      return;
     }
-    setState(() { _busy = true; _message = null; });
+    final email = _email.text.trim();
+    final password = _password.text;
+    final validEmail = RegExp(r'^[^\s@]+@[^\s@]+\.[^\s@]+$').hasMatch(email);
+    if (!validEmail || password.length < 6) {
+      setState(() => _message = 'أدخل بريدًا إلكترونيًا صحيحًا وكلمة مرور من 6 أحرف على الأقل.');
+      return;
+    }
+    setState(() {
+      _busy = true;
+      _message = null;
+    });
     try {
-      final result = await _auth.linkGuestWithEmail(email: _email.text, password: _password.text);
-      await result.user?.sendEmailVerification();
-      if (mounted) setState(() => _message = 'تم ربط الجلسة بحساب العضوية. تحقق من بريدك، ثم أكمل بيانات العضو والتوثيق.');
+      final result = await _auth.linkGuestWithEmailAndPassword(
+        email: email,
+        password: password,
+      );
+      if (result.user != null) {
+        if (mounted) setState(() => _message = 'تمت ترقية الحساب بنجاح.');
+        await _loadStatus();
+      }
     } on FirebaseAuthException catch (e) {
-      if (mounted) setState(() => _message = e.message ?? 'تعذر ترقية جلسة الضيف.');
+      if (mounted) setState(() => _message = e.message ?? 'تعذر ترقية الحساب.');
     } catch (_) {
-      if (mounted) setState(() => _message = 'تعذر ترقية الجلسة. لم تُحذف بياناتك.');
-    } finally { if (mounted) setState(() => _busy = false); }
+      if (mounted) setState(() => _message = 'تعذر ترقية الحساب حالياً.');
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
   }
 
   String _expiryText() {
