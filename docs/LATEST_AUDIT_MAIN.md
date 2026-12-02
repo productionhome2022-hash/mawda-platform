@@ -22,6 +22,8 @@ The platform advanced from f14f587 to the screenshot-referenced commit 751eface 
 
 No workflow run or status check for bbf90243 was returned by the connected GitHub interface. Therefore the current source revision is not verified by an exact-head CI result. The new tests in the changed files have not been proven to pass on this revision.
 
+The active Flutter CI, domain-regression, and scanner-regression YAML files include push path filters matching the changed `lib/`, `test/`, `functions/`, and `scanner/` areas. Because no run was found for the reviewed source head, the reason those expected checks are absent is unresolved and is tracked as a CI trigger/execution gap; it must not be treated as a passing or harmless skipped check.
+
 The Flutter CI, domain-regression, and scanner-regression workflow files declare workflow_dispatch. The connected GitHub action interface available for this review does not expose a workflow-dispatch operation. No workflow was dispatched or old-SHA run rerun.
 
 ## Callable and UI traceability corrections
