@@ -41,14 +41,14 @@ The Flutter CI, domain-regression, and scanner-regression workflow files declare
 - scanner/Dockerfile and scanner-regression.yml use npm ci against the committed lockfile.
 - scanner/test/dependency-lock.test.js checks manifest/lockfile consistency and the Docker npm ci contract.
 - This is a source-level correction to the previously reported missing-lockfile reproducibility defect. A successful scanner run on the current platform revision has not been verified.
-- The latest recorded Functions dependency audit found 0 critical, 0 high, and 20 moderate advisories. The Functions dependency manifests were not changed in the reviewed post-f14f587 range, but a fresh audit on bbf90243 was not run.
+- The earlier 20-moderate Functions advisory count is historical and is superseded by the exact-head Dependency Security Audit run 46957136884 on `77639f45f06f0022fb591b8c3a26dde186c6ded6`; that run passed with zero critical, high, moderate, low, and total advisories.
 
 ## Outstanding verification gates
 
 1. Run Flutter analyze, Flutter tests, and Web release build on the exact current main SHA.
 2. Run Functions compilation, unit tests, and all non-production Firestore/Storage emulator integration and rules suites on the exact current main SHA.
 3. Run scanner npm ci, dependency audit, media/security tests, and container build on the exact current main SHA.
-4. Reconcile the 20 moderate Functions dependency advisories through compatibility-led remediation; do not force major dependency changes.
+4. Dependency advisory gate: satisfied on `77639f45f06f0022fb591b8c3a26dde186c6ded6` (run 46957136884, zero advisories); continue monitoring only when dependency manifests or lockfiles change.
 5. Add or complete Flutter UI-to-backend integration coverage for screen actions, loading/error/success states, featured-ad playback completion, and media send/receive.
 6. Preserve separate acceptance for real-device behavior, real GCS signed-URL checks, and any 5,000-persona simulation. No such simulation was run in this audit.
 
@@ -65,3 +65,19 @@ This section supersedes the earlier statement above that no workflow run or stat
 - [Current-HEAD CodeQL run 46934492004](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46934492004) passed both analysis jobs on `98a23c4801cf5fc98f9de3249cf9098696c50c5b`.
 
 The earlier exact-head CI gap is superseded by these later successful records. The canonical full cross-repository reconciliation is [2026-12-02T180200Z report](reports/2026-12-02T180200Z_cross-repo_actions_gmail-source-reconciliation.md).
+
+
+## Current verification correction — 2026-12-02T195600Z
+
+This section supersedes the prior dependency-advisory count and records the exact-head lockfile verification.
+
+- Reviewed platform source/test SHA: `77639f45f06f0022fb591b8c3a26dde186c6ded6`.
+- Commit `77639f45f06f0022fb591b8c3a26dde186c6ded6` changed only `functions/package-lock.json`. It removed four unreferenced package entries: `@isaacs/fs-minipass`, `chownr`, `minizlib`, and `tar/node_modules/yallist`. No dependency manifest, package version, or referenced package was changed. The lockfile package map decreased from 735 to 731 entries.
+- [Dependency Security Audit run 46957136884](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46957136884) passed on the exact SHA. `npm ci`, dependency compatibility checks, `npm audit`, zero-advisory enforcement, and the non-breaking remediation preview all succeeded. The audit artifact reports critical 0, high 0, moderate 0, low 0, total 0 (artifact 15646002965).
+- [Read-only dependency candidate run 46957136927](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46957136927) passed on the same SHA. Its generated candidate changed zero package entries; the candidate audit also reported zero advisories. The Functions unit suite reported 526 passed, 0 failed, 1 skipped; wallet/store 14/14, call-signaling 8/8, retention 10/10, featured-ad finance 2/2, reward policy 1/1, and store-gifting 1/1 passed (artifact 15646599259).
+- [Economy regression run 46957136920](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46957136920) completed successfully on the same SHA.
+- [Domain regression run 46957137127](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46957137127) was still in progress at this status update. Its Flutter Analyze and widget/unit-test job passed; backend unit tests and emulator export/restore passed; remaining emulator integration steps had not all completed. Do not treat the domain workflow as closed until its final conclusion is successful.
+- The current scanner tree contains a committed `scanner/package-lock.json`; `scanner/Dockerfile` and `scanner-regression.yml` use `npm ci`. The earlier scanner lockfile reproducibility finding is closed in the current tree; the last scanner regression passed on the previously reviewed scanner source SHA and no scanner files changed afterward.
+- Non-fatal environment/runtime warnings remain visible (Node deprecation warnings, module-type warnings, and Firebase emulator metadata lookup warnings). They were not suppressed and did not fail the completed runs.
+
+No deployment, production mutation, live Firebase/Firestore/Storage/Cloud Functions operation, billing change, financial transaction, signing change, secret change, destructive retention action, or 5,000-persona simulation was performed.
