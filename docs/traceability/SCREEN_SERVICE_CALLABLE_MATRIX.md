@@ -15,7 +15,7 @@
 | `direct_chat_screen.dart` | 4 | direct_message_page, member_media_upload_service | getActiveCall, getDirectMessages, getMyBlockedUsers, markDirectChatRead, respondToCall, sendDirectMessage, setMemberBlock | OK (100%) |
 | `discovery_screen.dart` | 2 | - | discoverMembers | OK (100%) |
 | `economy_pricing_screen.dart` | 1 | - | getOwnerEconomyPricing, setOwnerEconomyPricing | OK (100%) |
-| `featured_ads_screen.dart` | 3 | - | endFeaturedAdViewingSession, getFeaturedAdShowcase, getMyFeaturedAdRewardHistory, heartbeatFeaturedAdViewingSession, startFeaturedAdViewingSession | OK (100%) |
+| `featured_ads_screen.dart` | 3 | - | completeFeaturedAdViewingSession, endFeaturedAdViewingSession, getFeaturedAdShowcase, getMyFeaturedAdRewardHistory, heartbeatFeaturedAdViewingSession, startFeaturedAdViewingSession | OK (100%) |
 | `gift_coins_screen.dart` | 1 | coin_system_service | createCoinPurchaseRequest, getAvailableCoinPackages | OK (100%) |
 | `group_call_pricing_screen.dart` | 1 | - | getOwnerGroupCallPricingPolicy, setOwnerGroupCallPricingPolicy | OK (100%) |
 | `guest_room_chat_screen.dart` | 1 | audio_wav_encoder, member_media_upload_service | getRoomMessages, sendRoomMessage | OK (100%) |
