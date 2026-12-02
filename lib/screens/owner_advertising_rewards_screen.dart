@@ -5,6 +5,8 @@ import 'package:file_picker/file_picker.dart';
 import 'package:http/http.dart' as http;
 import 'package:flutter/material.dart';
 
+import '../policies/media_upload_policy.dart';
+
 class OwnerAdvertisingRewardsScreen extends StatefulWidget {
   const OwnerAdvertisingRewardsScreen({super.key});
 
@@ -160,9 +162,7 @@ class _OwnerAdvertisingRewardsScreenState extends State<OwnerAdvertisingRewardsS
         _ => '',
       };
       if (contentType.isEmpty) throw StateError('صيغة الملف غير مدعومة.');
-      final maximumBytes = contentType.startsWith('video/')
-          ? 100 * 1024 * 1024
-          : 5 * 1024 * 1024;
+      final maximumBytes = MediaUploadPolicy.maxOriginalUploadBytesForContentType(contentType);
       if (bytes.length > maximumBytes) {
         throw StateError('حجم الملف يتجاوز الحد المسموح لهذا النوع.');
       }
