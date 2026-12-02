@@ -77,6 +77,33 @@ test("every literal Flutter callable resolves to a Cloud Functions entrypoint", 
 });
 
 
+test("screen-service-callable matrix includes every literal Flutter callable", () => {
+  const repositoryRoot = path.resolve(__dirname, "../..");
+  const libRoot = path.join(repositoryRoot, "lib");
+  const matrixPath = path.join(repositoryRoot, "docs", "traceability", "SCREEN_SERVICE_CALLABLE_MATRIX.md");
+  assert.ok(fs.existsSync(matrixPath), "the screen-service-callable matrix must exist");
+  const matrix = fs.readFileSync(matrixPath, "utf8");
+  const clientCallables = new Set();
+  const callablePattern = /\bhttpsCallable(?:\s*<[^>]+>)?\s*\(\s*(['"])([A-Za-z_$][A-Za-z0-9_]*)\1/g;
+
+  for (const filePath of listDartFiles(libRoot)) {
+    const source = stripComments(fs.readFileSync(filePath, "utf8"));
+    for (const match of source.matchAll(callablePattern)) {
+      clientCallables.add(match[2]);
+    }
+  }
+
+  const missing = [...clientCallables]
+    .filter((name) => !new RegExp("\\b" + name + "\\b").test(matrix))
+    .sort();
+  assert.deepEqual(
+    missing,
+    [],
+    "every literal Flutter httpsCallable name must be listed in the screen-service-callable matrix",
+  );
+});
+
+
 test("owner console fails closed for featured campaigns on the timed-ad write path", () => {
   const repositoryRoot = path.resolve(__dirname, "../..");
   const screenPath = path.join(repositoryRoot, "lib", "screens", "owner_advertising_rewards_screen.dart");
