@@ -126,4 +126,4 @@ The current group-call source still uses HMAC-SHA256 for TURN REST credentials. 
 
 The previous report `2026-12-02T131105Z_comprehensive_main_operations_report.md` described the separate `GroupCallPricingScreen` as wired into the application. Source review showed that the helper was never called and the existing inline `CallUsagePolicyScreen` already provided the pricing UI. The separate screen was removed as dead duplicate code. This report is the authoritative correction.
 
-The prior `docs/reports/INDEX.md` files differed in one description line for that report. This work normalizes that entry and adds this report to both indexes. Byte-for-byte read-back verification of both report copies and both indexes is required before this reporting task is considered complete.
+The prior `docs/reports/INDEX.md` files differed in one description line for that report. This work normalizes that entry and adds this report to both indexes. After both destination commits, the report copies were read back and confirmed byte-for-byte identical; both `INDEX.md` files were also read back and confirmed byte-for-byte identical.
