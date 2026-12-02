@@ -80,3 +80,17 @@ The Stage 02 report was independently created after this report under the same p
 ## Change and safety statement
 
 This report is documentation-only. No application code, simulation engine, simulation test, workflow, branch-protection rule, production resource, Firebase resource, billing setting, signing identity, or live retention/deletion policy was changed. No deployment, merge, financial transaction, or 5,000-persona simulation was performed.
+
+
+## Evidence links
+
+- [Platform latest main CodeQL scan — run 46819497793, in progress at last check](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46819497793)
+- [Platform Flutter CI failure — run 46744355784](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46744355784) · [later passing run 46746261028](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46746261028)
+- [Platform domain regression failure — run 46685571518](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46685571518) · [later passing run 46747156727](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46747156727)
+- [Platform dependency audit pass — run 46746575784](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46746575784)
+- [Lab Flutter-safe failure — run 46741486042](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46741486042) · [later passing run 46746298170](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46746298170)
+- [Lab media/emulator failure — run 46745600633](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46745600633) · [later passing run 46747190592](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46747190592)
+- [Historical 5,000-persona run 43769264292](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/43769264292) · [historical run 43691324361](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/43691324361)
+- [Platform 2026-11-30 directive before content reduction](https://github.com/productionhome2022-hash/x-mood-platform/commit/fd66a0f207060bb8b416134e1e74d61b4c834b5a) · [lab source commit](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/commit/66a60299726c7617220383ca3ed4719d62fe9e5b)
+- [Platform content-reduction commit 9f7da78](https://github.com/productionhome2022-hash/x-mood-platform/commit/9f7da78c9e47326dbf3c8d458f7f3997236dff15) · [lab content-reduction commit 605771f](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/commit/605771f5b034e269a1e2d88139fc0a89ee7e8280)
+- [Current main-only authorization](https://github.com/productionhome2022-hash/x-mood-platform/blob/main/docs/governance/OWNER_MAIN_ONLY_EXECUTION_AUTHORIZATION_2026-12-01.md) · [current Super Owner Lock](https://github.com/productionhome2022-hash/x-mood-platform/blob/main/docs/governance/SUPER_OWNER_LOCK.md)
