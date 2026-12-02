@@ -10,6 +10,7 @@ import 'owner_chat_participation_screen.dart';
 import 'owner_coin_purchase_screen.dart';
 import 'owner_entitlement_grants_screen.dart';
 import 'owner_sticker_packs_screen.dart';
+import 'owner_biometric_review_screen.dart';
 import 'owner_room_live_stream_screen.dart';
 import 'safety_review_screen.dart';
 import 'room_rental_pricing_screen.dart';
@@ -1563,6 +1564,17 @@ class _SuperAdminScreenState extends State<SuperAdminScreen> {
                     icon: const Icon(Icons.emoji_emotions_outlined),
                     label: const Text('إدارة حزم الملصقات الثابتة والمتحركة'),
                   ),
+            const SizedBox(height: 8),
+            SizedBox(
+              width: double.infinity,
+              child: OutlinedButton.icon(
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(builder: (_) => const OwnerBiometricReviewScreen()),
+                ),
+                icon: const Icon(Icons.verified_user_outlined),
+                label: const Text('مراجعة التحقق البيومتري للمالك'),
+              ),
+            ),
                 ),
                 const SizedBox(height: 8),
                 SizedBox(

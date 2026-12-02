@@ -1,3 +1,4 @@
+import 'biometric_verification_screen.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
@@ -1819,6 +1820,13 @@ class _ProfileScreenState extends State<ProfileScreen> {
           );
         },
       ),
-    );
+    ,
+      floatingActionButton: FloatingActionButton.extended(
+        onPressed: () => Navigator.of(context).push(
+          MaterialPageRoute<void>(builder: (_) => const BiometricVerificationScreen()),
+        ),
+        icon: const Icon(Icons.fingerprint),
+        label: const Text('التحقق البيومتري'),
+      ));
   }
 }
