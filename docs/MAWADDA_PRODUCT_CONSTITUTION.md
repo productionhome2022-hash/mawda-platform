@@ -1,10 +1,10 @@
-> ** — 21 2026:** . [ X-MOOD PLATFORM — 2.0](x_mood_UNIFIED_CONSTITUTION_2026.md) [ ](x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md). Super Owner .
+> ** — 21 2026:** . [ X-MOOD PLATFORM — 2.0](MAWADDA_UNIFIED_CONSTITUTION_2026.md) [ ](MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md). Super Owner .
 
 ---
 
 # X-MOOD PLATFORM | X-MOOD PLATFORM Product Constitution
 
-**Unified reference (19 Nov 2026):** [Unified Constitution](x_mood_UNIFIED_CONSTITUTION_2026.md) · [Unified Platform Vision](x_mood_UNIFIED_PLATFORM_VISION_2026.md) · [Documentation Master Index](x_mood_DOCUMENTATION_MASTER_INDEX_2026.md). The original source documents remain preserved; the unified files are consolidation drafts pending explicit Owner review and do not supersede signed agreements or unresolved decisions.
+**Unified reference (19 Nov 2026):** [Unified Constitution](MAWADDA_UNIFIED_CONSTITUTION_2026.md) · [Unified Platform Vision](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md) · [Documentation Master Index](MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md). The original source documents remain preserved; the unified files are consolidation drafts pending explicit Owner review and do not supersede signed agreements or unresolved decisions.
 
 **Status:** Approved product baseline; implementation and release readiness are tracked separately.
 **Product name:** X-MOOD PLATFORM | X-MOOD PLATFORM
@@ -13,7 +13,7 @@
 
 This document is the highest-level product and engineering reference for X-MOOD PLATFORM. Every feature, UI flow, backend service, data model, security rule, test, operational procedure, and release decision must align with this constitution and the approved amendments recorded in the project. If an implementation conflicts with it, stop and reconcile the conflict before shipping. A documented requirement is not proof of implementation.
 
-The companion [Comprehensive Product Vision](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md) describes the complete product experience and system scope. The [Approved Decisions and Traceability Register](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) records the source decision, current implementation state, and acceptance gate for each major requirement. The [Brand and Product Experience Specification](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md) governs visual identity and experience. These documents are complementary and must be reconciled together whenever an approved decision changes. The constitution prevails for binding policy; the latest explicit owner-approved amendment prevails over superseded draft wording.
+The companion [Comprehensive Product Vision](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md) describes the complete product experience and system scope. The [Approved Decisions and Traceability Register](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) records the source decision, current implementation state, and acceptance gate for each major requirement. The [Brand and Product Experience Specification](MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md) governs visual identity and experience. These documents are complementary and must be reconciled together whenever an approved decision changes. The constitution prevails for binding policy; the latest explicit owner-approved amendment prevails over superseded draft wording.
 
 ## 1. Mission and product principles
 
@@ -465,7 +465,7 @@ Immediately before an open call, replace the generic disclosure with the exact p
 
 ## Approved amendment — unified commercial controls, retention modes, Media Saver, rewards and owner grants (2026-11-15)
 
-This amendment is part of the binding constitution and supersedes inconsistent older draft wording. It is also consolidated in [Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md).
+This amendment is part of the binding constitution and supersedes inconsistent older draft wording. It is also consolidated in [Master Development Charter](MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md).
 
 ### A. Global duration and pricing engine
 - Every current and future store, product, paid feature, membership, title, badge, medal, avatar frame, animated/colored name, theme, profile enhancement, room rental and other purchasable entitlement must use one central owner-configurable commercial/catalog engine.
@@ -541,7 +541,7 @@ The project adopts `docs/OWNER_CONTROL_MASTER_AGREEMENT.md` (OCA-001) as the cro
 
 ## GOV-005 — Financial and employment status of AI assistants
 
-The project adopts GOV-005 as recorded in `docs/x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md` and OCA-001 section 26. Use of ChatGPT or Gemini through a free or paid subscription does not, by itself, make either assistant an employee or contractor of the owner or create a salary, wage, commission, profit-share, equity, or employment-benefit obligation owed by the owner. Subscription fees are payable to the relevant provider. Human workers require separate agreements. This internal project rule does not bind or release OpenAI, Google, or any other third party from its own legal or contractual obligations.
+The project adopts GOV-005 as recorded in `docs/MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md` and OCA-001 section 26. Use of ChatGPT or Gemini through a free or paid subscription does not, by itself, make either assistant an employee or contractor of the owner or create a salary, wage, commission, profit-share, equity, or employment-benefit obligation owed by the owner. Subscription fees are payable to the relevant provider. Human workers require separate agreements. This internal project rule does not bind or release OpenAI, Google, or any other third party from its own legal or contractual obligations.
 
 ## Implementation-aligned product amendments — 15 November 2026
 
@@ -595,7 +595,7 @@ These approvals do not authorize merge to `main`, deployment, production Firebas
 
 ## 20. Owner-approved amendment — phased experimental launch, direct payments, and multi-channel app distribution (17 November 2026)
 
-This amendment records the owner's explicit launch decision and is binding over any conflicting draft launch assumptions. The detailed operating and acceptance requirements are in [x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md).
+This amendment records the owner's explicit launch decision and is binding over any conflicting draft launch assumptions. The detailed operating and acceptance requirements are in [MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md).
 
 - **Phase 1 payments:** no integrated payment gateway, card checkout, or automated collection. A member contacts the single Super Owner directly; price, quantity and payment method are agreed individually. Coins or entitlements are issued only after the owner verifies the external payment and performs an audited server-side manual approval. No screenshot or member declaration is sufficient.
 - **Android distribution:** the official X-MOOD PLATFORM website is the primary and recommended APK download channel, but it is not exclusive. Additional trusted distribution channels are permitted when explicitly approved and allow-listed. Every channel must distribute the same official application identity and compatible owner-controlled signing certificate/key lineage. No debug, unsigned, or differently signed APK may be presented as official.
