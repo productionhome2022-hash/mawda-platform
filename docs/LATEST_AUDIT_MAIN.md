@@ -1,7 +1,7 @@
 # Current Main Audit and Verification Status
 
 - Branch: main
-- Latest observed platform commit: bbf90243b00680e13c2c6ee7c3f04813a313f934
+- Latest reviewed source-code baseline before this report-only update: bbf90243b00680e13c2c6ee7c3f04813a313f934
 - Screenshot-referenced report commit: 751eface052f5f7b314f9d89524c468b2c9b631b
 - Review type: read-only source, commit, workflow, and test-evidence audit; this report update changes documentation only.
 - Guardrails: no production or live Firebase changes, no billing, no signing changes, no destructive retention actions, and no 5,000-persona simulation.
