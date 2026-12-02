@@ -77,6 +77,16 @@ test("every literal Flutter callable resolves to a Cloud Functions entrypoint", 
 });
 
 
+test("owner console fails closed for featured campaigns on the timed-ad write path", () => {
+  const repositoryRoot = path.resolve(__dirname, "../..");
+  const screenPath = path.join(repositoryRoot, "lib", "screens", "owner_advertising_rewards_screen.dart");
+  const source = stripComments(fs.readFileSync(screenPath, "utf8"));
+
+  assert.match(source, /DropdownMenuItem\\(value: 'featured', enabled: false/);
+  assert.ok(source.includes("لا يمكن حفظ الإعلان المميز عبر مسار الحملات العادية"));
+  assert.ok(source.includes("لن يُرسل هذا النموذج طلب حفظ لهذا النوع."));
+});
+
 test("featured ads use the unified owner advertising and reward engine", () => {
   const repositoryRoot = path.resolve(__dirname, "../..");
   const screenPath = path.join(repositoryRoot, "lib", "screens", "owner_advertising_rewards_screen.dart");
