@@ -4,7 +4,7 @@
 
 # — X-MOOD PLATFORM 2026
 
-> ** — 19 2026:** [ ](x_mood_UNIFIED_CONSTITUTION_2026.md) [ ](x_mood_UNIFIED_PLATFORM_VISION_2026.md) [ ](x_mood_DOCUMENTATION_MASTER_INDEX_2026.md). .
+> ** — 19 2026:** [ ](MAWADDA_UNIFIED_CONSTITUTION_2026.md) [ ](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md) [ ](MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md). .
 
 ** :** Super Owner 15 2026.
 ** :** `codex/X-MOOD PLATFORM-full-platform-implementation`
@@ -15,10 +15,10 @@
 
 ## 1.
 
-1. [ X-MOOD PLATFORM](x_mood_PRODUCT_CONSTITUTION.md) — .
-2. [ ](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md) — .
-3. [ ](x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md) — .
-4. [ ](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md) — .
+1. [ X-MOOD PLATFORM](MAWADDA_PRODUCT_CONSTITUTION.md) — .
+2. [ ](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md) — .
+3. [ ](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md) — .
+4. [ ](MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md) — .
 5. [ ](SEVEN_PHASE_EXECUTION_PLAN.md) — .
 6. [ ](IMPLEMENTATION_TRACEABILITY.md) — .
 7. [ ](RELEASE_READINESS_CHECKLIST.md) — .
@@ -310,7 +310,7 @@ Apply GOV-005 as recorded in the decision register and OCA-001 section 26: AI as
 
 ## 2.1 — 16 2026
 
-[ X-MOOD PLATFORM](x_mood_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md) [ ](x_mood_ADVERTISING_CONTRACT_TEMPLATES_2026.md) . . .
+[ X-MOOD PLATFORM](MAWDDA_ADVERTISING_PRODUCTION_GOVERNANCE_2026.md) [ ](MAWDDA_ADVERTISING_CONTRACT_TEMPLATES_2026.md) . . .
 
 ---
 
@@ -324,7 +324,7 @@ Apply GOV-005 as recorded in the decision register and OCA-001 section 26: AI as
 
 : workflows job SHA . workflows . CI .
 
-[ ](x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md) . .
+[ ](MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md) . .
 
 ** :** `codex/X-MOOD PLATFORM-phase1-unified-2026-11-19` SHA `e12897ad7dc5f383501d997117fb1211c67632e7` PR #47 . Validate X-MOOD PLATFORM x_mood domain regression . .
 
@@ -336,7 +336,7 @@ Apply GOV-005 as recorded in the decision register and OCA-001 section 26: AI as
 
 exact SHA run IDs . SHA . . runners billing Super Owner. .
 
-GOV-DEV-001: `codex/X-MOOD PLATFORM-full-platform-implementation` SHA . [ ](x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md) 11.
+GOV-DEV-001: `codex/X-MOOD PLATFORM-full-platform-implementation` SHA . [ ](MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md) 11.
 
 ## 28. BUILD-001 — Standardized change batches and staged validation
 
