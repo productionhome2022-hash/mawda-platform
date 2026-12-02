@@ -196,6 +196,11 @@ class _OwnerAdvertisingRewardsScreenState extends State<OwnerAdvertisingRewardsS
   }
 
   Future<void> _createCampaign() async {
+    if (_adType == 'featured') {
+      setState(() => _error =
+          'لا يمكن حفظ الإعلان المميز عبر مسار الحملات العادية. أُوقف الحفظ هنا حتى يُحسم مسار الإدارة المعتمد.');
+      return;
+    }
     final duration = int.tryParse(_duration.text.trim());
     final reward = int.tryParse(_reward.text.trim());
     final budget = int.tryParse(_budget.text.trim());
@@ -550,7 +555,7 @@ class _OwnerAdvertisingRewardsScreenState extends State<OwnerAdvertisingRewardsS
               decoration: const InputDecoration(labelText: 'نوع الإعلان', border: OutlineInputBorder()),
               items: const [
                 DropdownMenuItem(value: 'standard', child: Text('إعلان تجاري عادي')),
-                DropdownMenuItem(value: 'featured', child: Text('إعلان تجاري مميز')),
+                DropdownMenuItem(value: 'featured', enabled: false, child: Text('إعلان تجاري مميز — موقوف مؤقتاً')),
               ],
               onChanged: _saving ? null : (value) => setState(() {
                 _adType = value ?? 'standard';
@@ -573,6 +578,13 @@ class _OwnerAdvertisingRewardsScreenState extends State<OwnerAdvertisingRewardsS
                   DropdownMenuItem(value: 'asia_middle_east', child: Text('آسيا والشرق الأوسط')),
                 ],
                 onChanged: _saving ? null : (value) => setState(() => _geographicTarget = value ?? _geographicTarget),
+              ),
+            if (_adType == 'featured')
+              const Padding(
+                padding: EdgeInsets.only(top: 8),
+                child: Text(
+                  'إدارة الإعلانات المميزة غير متاحة في نموذج الحملات العادية حتى يُحسم مسار التكامل المعتمد. لن يُرسل هذا النموذج طلب حفظ لهذا النوع.',
+                ),
               ),
             if (_adType == 'featured') ...[
               DropdownButtonFormField<String>(
