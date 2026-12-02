@@ -81,3 +81,13 @@ This section supersedes the prior dependency-advisory count and records the exac
 - Non-fatal environment/runtime warnings remain visible (Node deprecation warnings, module-type warnings, and Firebase emulator metadata lookup warnings). They were not suppressed and did not fail the completed runs.
 
 No deployment, production mutation, live Firebase/Firestore/Storage/Cloud Functions operation, billing change, financial transaction, signing change, secret change, destructive retention action, or 5,000-persona simulation was performed.
+
+
+## Final post-commit regression completion — 2026-12-02T195800Z
+
+The two regression workflows that were still running at the preceding status update have now completed successfully on the exact lockfile-repair SHA `77639f45f06f0022fb591b8c3a26dde186c6ded6`:
+
+- [Domain regression run 46957137127](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46957137127): success. Backend unit and emulator integration log totals: 625 tests, 624 passed, 0 failed, 1 skipped. The separate Flutter job passed Analyze and widget/unit tests. Firestore/Storage emulator export/restore, media upload/import, direct-message deletion, legal hold, profile media, privacy acknowledgement, room events, owner grants, specialized role capacity, store gifting, call lifecycle, and timed advertising/reward-ledger suites completed successfully.
+- [Economy regression run 46957136920](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46957136920): success. The inspected emulator job log reports 34 tests passed and 0 failed across wallet/store, featured-ad finance/reward policy/settlement, room rental, email verification rewards, owner audit export, and Firestore/Storage rules.
+
+The earlier non-fatal emulator metadata lookup and expected negative-path permission/error logs remain visible; no test failure was recorded. These results close the exact-SHA domain and economy regression checks for the lockfile-only repair. They do not constitute a Web release build, physical-device acceptance, production readiness, or a 5,000-persona simulation.
