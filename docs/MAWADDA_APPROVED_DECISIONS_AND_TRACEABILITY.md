@@ -21,9 +21,9 @@ Super Owner . . « » .
 - ** / :** non-production .
 - ** :** Super Owner . CI.
 
-1. [ ](x_mood_COMPREHENSIVE_PRODUCT_VISION_2026.md) — .
-2. [ ](x_mood_PRODUCT_CONSTITUTION.md) — .
-3. [ ](x_mood_BRAND_AND_PRODUCT_EXPERIENCE.md) — .
+1. [ ](MAWADDA_COMPREHENSIVE_PRODUCT_VISION_2026.md) — .
+2. [ ](MAWADDA_PRODUCT_CONSTITUTION.md) — .
+3. [ ](MAWADDA_BRAND_AND_PRODUCT_EXPERIENCE.md) — .
 4. [ ](SEVEN_PHASE_EXECUTION_PLAN.md) — .
 5. [ ](IMPLEMENTATION_TRACEABILITY.md) — .
 6. [ ](RELEASE_READINESS_CHECKLIST.md) — .
@@ -110,7 +110,7 @@ Super Owner . . « » .
 
 ## Approved owner amendments — 15 November 2026
 
-The following decisions are binding and are also specified in [the Master Development Charter](x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md). They must be linked to code, tests and evidence before their implementation status can be raised.
+The following decisions are binding and are also specified in [the Master Development Charter](MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md). They must be linked to code, tests and evidence before their implementation status can be raised.
 
 | ID | Approved decision | Required implementation / acceptance gate | Status |
 |---|---|---|---|
@@ -315,7 +315,7 @@ This amendment records policy approval only. It does not establish that code, te
 | ANDROID-REL-003 | APK AAB X-MOOD PLATFORM Play App Signing APK | workflow Universal/ABI APK AAB SHA-256 Super Owner artifact |
 | LAUNCH-CLOUD-001 | Blaze / / | |
 
-** :** [ ](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md) [ Android Google Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). CI .
+** :** [ ](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md) [ Android Google Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md). CI .
 
 ## ANDROID-REL-004 — Android Firebase (17 2026)
 
@@ -399,7 +399,7 @@ The owner has explicitly clarified the following binding implementation requirem
 
 ** :** SHA workflow/run IDs . CI . .
 
-** :** [ ](x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md).
+** :** [ ](MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md).
 
 ## GOV-QA-001 — GitHub (20 2026)
 
@@ -409,7 +409,7 @@ The owner has explicitly clarified the following binding implementation requirem
 
 ** :** . billing /runner . CI .
 
-** :** GOV-DEV-001 `codex/X-MOOD PLATFORM-full-platform-implementation`. : `docs/x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md` 11.
+** :** GOV-DEV-001 `codex/X-MOOD PLATFORM-full-platform-implementation`. : `docs/MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md` 11.
 
 ## GOV-DEV-001 / GOV-QA-001 — (20 2026)
 
@@ -420,7 +420,7 @@ The owner has explicitly clarified the following binding implementation requirem
 - PR #31 PRs #32/#33 PR #39 / .
 - SHA `3d4c3d7d0c2a239fa9fab47e8aadee26f349f154` Validate X-MOOD PLATFORM run `44795349191` x_mood domain regression run `44795349255`. exact-head SHA .
 - `main` Firebase . force-push.
-- ** :** `codex/X-MOOD PLATFORM-full-platform-implementation`. 12 `x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md`.
+- ** :** `codex/X-MOOD PLATFORM-full-platform-implementation`. 12 `MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md`.
 
 ### BIO-002 — Owner reaffirmation and supersession of biometric proof conflicts (2026-11-20)
 - **Direct owner decision, reaffirmed in this conversation:** Super Owner's personal review of the submitted evidence and explicit approval alone are sufficient to accept biometric verification. No independent cryptographic device proof, Play Integrity, App Attest, provider/device attestation, automated face/voice matching score, or automated classification is required as a condition of approval.
@@ -466,16 +466,16 @@ The owner has explicitly clarified the following binding implementation requirem
 
 ## DOC-GOV-002 — (2026-11-21)
 
-- [ X-MOOD PLATFORM ](x_mood_UNIFIED_CONSTITUTION_2026.md) 2.0 .
-- [ ](x_mood_UNIFIED_PLATFORM_VISION_2026.md) 2.0 .
-- [ ](x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md) .
-- [ ](x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md) .
+- [ X-MOOD PLATFORM ](MAWADDA_UNIFIED_CONSTITUTION_2026.md) 2.0 .
+- [ ](MAWADDA_UNIFIED_PLATFORM_VISION_2026.md) 2.0 .
+- [ ](MAWADDA_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md) .
+- [ ](MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md) .
 
 ** :** 2.0 Super Owner. .
 
 ## DOC-RECON-001 — (2026-11-21)
 
-- ** :** `x_mood_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md` `x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md` `IMPLEMENTATION_TRACEABILITY.md` `DEVELOPMENT_AND_SIMULATION_BOUNDARY.md` `RELEASE_READINESS_CHECKLIST.md` `SEVEN_PHASE_EXECUTION_PLAN.md` .
+- ** :** `MAWADDA_SINGLE_DEVELOPMENT_BRANCH_POLICY_2026-11-20.md` `MAWADDA_MASTER_DEVELOPMENT_CHARTER_2026.md` `IMPLEMENTATION_TRACEABILITY.md` `DEVELOPMENT_AND_SIMULATION_BOUNDARY.md` `RELEASE_READINESS_CHECKLIST.md` `SEVEN_PHASE_EXECUTION_PLAN.md` .
 - ** :** `docs/x_mood_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/SEMANTIC_RECONCILIATION_REGISTER_2026.md` `MASTER_SOURCE_RECONCILIATION.tsv` 1,133 .
 - ** :** `main` /Firebase . 2.0 Super Owner.
 
@@ -535,7 +535,7 @@ Super Owner 00:00 . Super Owner .
 
 GitHub Full Platform `main` :
 
-[`x_mood_SINGLE_SOURCE_OF_TRUTH_AND_CONSOLIDATION_POLICY_2026.md`](x_mood_SINGLE_SOURCE_OF_TRUTH_AND_CONSOLIDATION_POLICY_2026.md).
+[`MAWDDA_SINGLE_SOURCE_OF_TRUTH_AND_CONSOLIDATION_POLICY_2026.md`](MAWDDA_SINGLE_SOURCE_OF_TRUTH_AND_CONSOLIDATION_POLICY_2026.md).
 
 ## GOV-OWNER-003 — Final Super Owner sovereignty and implementation alignment (2026-11-27)
 
