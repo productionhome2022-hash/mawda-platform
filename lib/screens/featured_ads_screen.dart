@@ -344,6 +344,38 @@ class _FeaturedAdPlayerScreenState extends State<FeaturedAdPlayerScreen>
     }
   }
 
+  Future<void> _completeAndExit() async {
+    if (_sending) return;
+    setState(() {
+      _sending = true;
+      _error = null;
+    });
+    try {
+      final response = await FirebaseFunctions.instance
+          .httpsCallable('completeFeaturedAdViewingSession')
+          .call({'sessionId': widget.sessionId});
+      final data = response.data is Map
+          ? Map<String, dynamic>.from(response.data as Map)
+          : <String, dynamic>{};
+      if (!mounted) return;
+      Navigator.of(context).pop(data);
+    } on FirebaseFunctionsException catch (error) {
+      if (!mounted) return;
+      setState(() {
+        _error = error.message ?? 'تعذر إتمام جلسة المشاهدة.';
+      });
+    } catch (_) {
+      if (!mounted) return;
+      setState(() {
+        _error = 'تعذر إتمام جلسة المشاهدة حالياً.';
+      });
+    } finally {
+      if (mounted) {
+        setState(() => _sending = false);
+      }
+    }
+  }
+
   Future<void> _endAndExit() async {
     try {
       await FirebaseFunctions.instance.httpsCallable('endFeaturedAdViewingSession').call({
