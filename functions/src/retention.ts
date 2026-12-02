@@ -244,7 +244,7 @@ export async function runChatMediaRetentionSweep(
         }
         if (shouldSuspendMediaDeletion(asset)) {
           // Legal preservation does not extend the member-facing custom-image
-          // lifetime: switch the profile to the X-MOOD PLATFORM default at expiry, but
+          // lifetime: switch the profile to the X-Mood-Platform default at expiry, but
           // retain the held object until the hold is released.
           if (purpose === "avatar_cover" && !asset.defaultFallbackAppliedAt) {
             const userRef = ownerUid ? db.collection("users").doc(ownerUid) : null;

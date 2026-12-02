@@ -31,7 +31,7 @@ export function createBiometricVerificationCycle(input: {
     throw new Error("INVALID_BIOMETRIC_CYCLE_INPUT");
   }
   const cycleId = createHash("sha256")
-    .update("X-MOOD PLATFORM-biometric-local-prompt-v1|" + uid + "|" + input.sequence)
+    .update("x-mood-platform-biometric-local-prompt-v1|" + uid + "|" + input.sequence)
     .digest("hex");
   return {
     cycleId,

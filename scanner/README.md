@@ -1,10 +1,10 @@
-# X-MOOD PLATFORM private media scanner gateway
+# X-Mood-Platform private media scanner gateway
 
 This service is the isolated scanning worker called by the Firebase Functions dispatcher. It is not deployed automatically by the Flutter/Firebase Hosting workflow.
 
 ## Security model
 
-- Cloud Run must be deployed with IAM authentication enabled (no unauthenticated invoker). Firebase Functions obtains a Google-signed identity token for the Cloud Run service audience; Cloud Run IAM validates it before the request reaches this container. The container also requires a separate high-entropy `x-X-MOOD PLATFORM-scanner-token` (minimum 32 bytes).
+- Cloud Run must be deployed with IAM authentication enabled (no unauthenticated invoker). Firebase Functions obtains a Google-signed identity token for the Cloud Run service audience; Cloud Run IAM validates it before the request reaches this container. The container also requires a separate high-entropy `x-x-mood-platform-scanner-token` (minimum 32 bytes).
 - Request validation binds a UUID media ID, exact quarantine object path, generation, provider and a Google Cloud Storage HTTPS signed-read URL. Redirects and non-GCS hosts are rejected.
 - Downloads are bounded to 25 MiB and streamed to a private temporary file. The signed URL, token and file contents are never written to logs.
 - ClamAV runs with explicit archive recursion, file-count, scan-size and file-size limits. Any timeout, parser limit, incomplete scan or scanner error is a failure, never a clean verdict.
@@ -19,7 +19,7 @@ Set these as Cloud Run secrets/environment values; never commit them:
 - `SCANNER_API_TOKEN`: same value as Firebase secret `x_mood_MEDIA_SCANNER_API_TOKEN`, at least 32 random bytes.
 - `SCANNER_HMAC_SECRET`: same value as Firebase secret `x_mood_MEDIA_SCANNER_HMAC_SECRET`, at least 32 random bytes.
 - `SCANNER_CALLBACK_URL`: HTTPS URL of the deployed `receiveMediaScanVerdict` function.
-- `SCANNER_PROVIDER`: same as Firebase parameter `x_mood_MEDIA_SCANNER_PROVIDER` (default `clamav-X-MOOD PLATFORM-gateway`).
+- `SCANNER_PROVIDER`: same as Firebase parameter `x_mood_MEDIA_SCANNER_PROVIDER` (default `clamav-x-mood-platform-gateway`).
 - `GCS_BUCKET`: exact quarantine bucket name.
 
 The Cloud Run runtime service account needs object-create permission for the `processed/` prefix (or a custom role scoped to the bucket). It does not need bucket-wide admin or permission to change bucket IAM. Firebase Functions needs to read the scanner URL/API token configuration and sign generation-pinned read URLs.

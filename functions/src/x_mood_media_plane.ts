@@ -1,5 +1,5 @@
 /**
- * X-MOOD PLATFORM-owned real-time media-plane contract.
+ * X-Mood-Platform-owned real-time media-plane contract.
  *
  * This module validates the control-plane configuration and health evidence
  * for a self-managed SFU/TURN deployment. It does not pretend that signaling
@@ -41,7 +41,7 @@ export function validatex_moodTurnUrls(value: unknown): string[] {
 }
 
 export interface x_moodMediaPlaneConfig {
-  owner: "X-MOOD PLATFORM";
+  owner: "X-Mood-Platform";
   deploymentId: string;
   sfuEndpoint: string;
   turnUrls: string[];
@@ -118,7 +118,7 @@ export function validatex_moodMediaPlaneConfig(value: unknown): x_moodMediaPlane
     throw new Error("x_mood_MEDIA_PLANE_CONFIG_INVALID");
   }
   const input = value as Record<string, unknown>;
-  if (input.owner !== "X-MOOD PLATFORM" ||
+  if (input.owner !== "X-Mood-Platform" ||
       typeof input.deploymentId !== "string" ||
       !/^[A-Za-z0-9_-]{8,100}$/.test(input.deploymentId) ||
       !isSecureMediaUrl(input.sfuEndpoint, ["wss:"]) ||
@@ -137,7 +137,7 @@ export function validatex_moodMediaPlaneConfig(value: unknown): x_moodMediaPlane
     throw new Error("x_mood_MEDIA_PLANE_CONFIG_INVALID");
   }
   return {
-    owner: "X-MOOD PLATFORM",
+    owner: "X-Mood-Platform",
     deploymentId: input.deploymentId,
     sfuEndpoint: input.sfuEndpoint,
     turnUrls: [...input.turnUrls] as string[],

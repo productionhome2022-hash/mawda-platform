@@ -289,14 +289,14 @@ async function sendPushToMember(
     });
     if (staleTokens > 0) await batch.commit();
   } catch (error) {
-    logger.warn("X-MOOD PLATFORM push notification delivery failed", { recipientUid: uid, error });
+    logger.warn("X-Mood-Platform push notification delivery failed", { recipientUid: uid, error });
   }
 }
 function requireWebPortalAccess(request: { app?: { appId?: string } | null }): void {
   if (!isAllowedLegalPortalAppId(request.app?.appId, x_moodLegalPortalAppIds.value())) {
     throw new HttpsError(
       "failed-precondition",
-      "هذه الخدمة متاحة حصراً عبر بوابة X-MOOD PLATFORM على الويب.",
+      "هذه الخدمة متاحة حصراً عبر بوابة X-Mood-Platform على الويب.",
     );
   }
 }
@@ -863,7 +863,7 @@ export const getPrivacyAcknowledgementStatus = onCall(async (request) => {
 
 
 /**
- * Completes a verified member's X-MOOD PLATFORM profile.
+ * Completes a verified member's X-Mood-Platform profile.
  * The profile, unique username reservation, 500-coin email reward and
  * immutable wallet ledger entry are created atomically by the trusted server.
  * Registration is closed until the owner explicitly configures minimumAge at
@@ -1547,7 +1547,7 @@ export const setMemberProfileMedia = onCall(async (request) => {
 });
 
 
-/** Reverts one selected custom profile image to the built-in X-MOOD PLATFORM default. */
+/** Reverts one selected custom profile image to the built-in X-Mood-Platform default. */
 export const resetMemberProfileMedia = onCall(async (request) => {
   const uid = requireAuthenticatedUid(request.auth?.uid);
   const slot = request.data?.slot;
@@ -1698,7 +1698,7 @@ export const listMemberStories = onCall(async (request) => {
     return [{
       storyId: doc.id,
       ownerUid,
-      displayName: typeof owner.displayName === "string" ? owner.displayName : "X-MOOD PLATFORM Member",
+      displayName: typeof owner.displayName === "string" ? owner.displayName : "X-Mood-Platform Member",
       mediaId: data.mediaId,
       createdAt: data.createdAt instanceof Timestamp ? data.createdAt.toMillis() : null,
       expiresAt: data.expiresAt instanceof Timestamp ? data.expiresAt.toMillis() : null,
@@ -2565,9 +2565,9 @@ export const sendOwnerLiveStream = onCall(async (request) => {
       recipientUid = peer;
       transaction.create(messageRef, {
         messageId, chatId: input.targetId, senderUid: actorUid, recipientUid: peer,
-        text: input.title || "بث مباشر من مالك منصة X-MOOD PLATFORM",
+        text: input.title || "بث مباشر من مالك منصة X-Mood-Platform",
         type: "live_stream", liveStream, isPlatformOwnerMessage: true,
-        senderLabel: "إدارة منصة X-MOOD PLATFORM", createdAt: now,
+        senderLabel: "إدارة منصة X-Mood-Platform", createdAt: now,
       });
       transaction.set(chatRef, {
         lastMessageAt: now, lastMessageId: messageId, lastMessageSenderUid: actorUid,
@@ -2577,7 +2577,7 @@ export const sendOwnerLiveStream = onCall(async (request) => {
       transaction.create(notificationRef, {
         notificationId: "live_" + messageId, type: "owner_live_stream",
         senderUid: actorUid, chatId: input.targetId, messageId,
-        title: "بث مباشر من مالك X-MOOD PLATFORM",
+        title: "بث مباشر من مالك X-Mood-Platform",
         body: "أرسل مالك المنصة رابط بث مباشر في محادثتك.",
         isRead: false, createdAt: now,
       });
@@ -2616,9 +2616,9 @@ export const sendOwnerLiveStream = onCall(async (request) => {
       roomId = input.targetId;
       transaction.create(messageRef, {
         messageId, senderUid: actorUid,
-        content: input.title || "بث مباشر من مالك منصة X-MOOD PLATFORM",
+        content: input.title || "بث مباشر من مالك منصة X-Mood-Platform",
         type: "live_stream", liveStream, isPlatformOwnerMessage: true,
-        senderLabel: "إدارة منصة X-MOOD PLATFORM", isDeleted: false, createdAt: now,
+        senderLabel: "إدارة منصة X-Mood-Platform", isDeleted: false, createdAt: now,
       });
     }
     transaction.create(auditRef, {
@@ -2631,7 +2631,7 @@ export const sendOwnerLiveStream = onCall(async (request) => {
   });
   if (!result.idempotentReplay) {
     if (recipientUid) {
-      await sendPushToMember(recipientUid, "بث مباشر من مالك X-MOOD PLATFORM",
+      await sendPushToMember(recipientUid, "بث مباشر من مالك X-Mood-Platform",
         "أرسل مالك المنصة رابط بث مباشر في محادثتك.",
         { type: "owner_live_stream", chatId: input.targetId, messageId });
     } else if (roomId !== null) {
@@ -2639,7 +2639,7 @@ export const sendOwnerLiveStream = onCall(async (request) => {
       try {
         const members = await db.collection("rooms").doc(broadcastRoomId).collection("members").limit(1000).get();
         await Promise.all(members.docs.map((member) =>
-          sendPushToMember(member.id, "بث مباشر من مالك X-MOOD PLATFORM",
+          sendPushToMember(member.id, "بث مباشر من مالك X-Mood-Platform",
             "أرسل مالك المنصة بثاً مباشراً في غرفتك.",
             { type: "owner_live_stream", roomId: broadcastRoomId, messageId })));
       } catch (error) {
@@ -2785,14 +2785,14 @@ export const sendDirectMessage = onCall(async (request) => {
         chatId,
         messageId,
         title: "رسالة جديدة",
-        body: "لديك رسالة جديدة. افتح X-MOOD PLATFORM لقراءتها.",
+        body: "لديك رسالة جديدة. افتح X-Mood-Platform لقراءتها.",
         isRead: false,
         createdAt,
       });
       return { chatId, messageId, replayed: false };
     });
     if (!result.replayed) {
-      await sendPushToMember(recipientUid, "رسالة جديدة في X-MOOD PLATFORM", "لديك رسالة جديدة. افتح X-MOOD PLATFORM لقراءتها.",
+      await sendPushToMember(recipientUid, "رسالة جديدة في X-Mood-Platform", "لديك رسالة جديدة. افتح X-Mood-Platform لقراءتها.",
         { type: "direct_message", chatId, messageId });
     }
     return result;
@@ -3050,7 +3050,7 @@ export const getDirectMessages = onCall(async (request) => {
         deletedForRequester: Array.isArray(data.deletedForUids) && data.deletedForUids.includes(uid),
         mediaDeletedForRequester: mediaHiddenForRequester,
         senderLabel: data.isPlatformOwnerMessage === true
-          ? (typeof data.senderLabel === "string" ? data.senderLabel : "إدارة منصة X-MOOD PLATFORM")
+          ? (typeof data.senderLabel === "string" ? data.senderLabel : "إدارة منصة X-Mood-Platform")
           : null,
         isPlatformOwnerMessage: data.isPlatformOwnerMessage === true,
         liveStream: data.liveStream ?? null,
@@ -3137,7 +3137,7 @@ export const getMyDirectChats = onCall(async (request) => {
       peer.displayName,
       peer.fullName,
       peer.username,
-    ].find((value) => typeof value === "string" && value.trim().length > 0) ?? "عضو X-MOOD PLATFORM";
+    ].find((value) => typeof value === "string" && value.trim().length > 0) ?? "عضو X-Mood-Platform";
     return [{
       chatId: chat.document.id,
       peerUid: chat.peerUid,
@@ -3518,7 +3518,7 @@ export const sendOwnerDirectChatMessage = onCall(async (request) => {
     throw new HttpsError("invalid-argument", "بيانات مشاركة المالك أو تسمية الظهور غير صالحة.");
   }
   const labels = {
-    platform_admin: "إدارة منصة X-MOOD PLATFORM",
+    platform_admin: "إدارة منصة X-Mood-Platform",
     super_admin: "Super Owner (مالك المنصة)",
     anonymous: "مجهول",
   } as const;
@@ -3611,7 +3611,7 @@ export const sendOwnerDirectChatMessage = onCall(async (request) => {
         chatId: input.chatId,
         messageId,
         title: senderLabel,
-        body: "لديك رسالة جديدة من إدارة X-MOOD PLATFORM. افتح X-MOOD PLATFORM لقراءتها.",
+        body: "لديك رسالة جديدة من إدارة X-Mood-Platform. افتح X-Mood-Platform لقراءتها.",
         isRead: false,
         createdAt,
       });
@@ -3696,7 +3696,7 @@ export const announceOwnerDirectChatReview = onCall(async (request) => {
     throw new HttpsError("failed-precondition", "المحادثة ليست محادثة ثنائية صالحة للإعلان.");
   }
   const participantUids = [...initialParticipants] as string[];
-  const senderLabel = "إدارة منصة X-MOOD PLATFORM";
+  const senderLabel = "إدارة منصة X-Mood-Platform";
   const messageId = createHash("sha256")
     .update("owner-review-announcement:" + actorUid + ":" + input.chatId + ":" + input.requestId)
     .digest("hex");
@@ -3747,8 +3747,8 @@ export const announceOwnerDirectChatReview = onCall(async (request) => {
             senderLabel,
             chatId: input.chatId,
             messageId,
-            title: "إشعار إداري من X-MOOD PLATFORM",
-            body: "تم نشر إشعار إداري في محادثتك. افتح X-MOOD PLATFORM للاطلاع عليه.",
+            title: "إشعار إداري من X-Mood-Platform",
+            body: "تم نشر إشعار إداري في محادثتك. افتح X-Mood-Platform للاطلاع عليه.",
             isRead: false,
             createdAt: FieldValue.serverTimestamp(),
           });
@@ -3790,8 +3790,8 @@ export const announceOwnerDirectChatReview = onCall(async (request) => {
         senderLabel,
         chatId: input.chatId,
         messageId,
-        title: "إشعار إداري من X-MOOD PLATFORM",
-        body: "تم نشر إشعار إداري في محادثتك. افتح X-MOOD PLATFORM للاطلاع عليه.",
+        title: "إشعار إداري من X-Mood-Platform",
+        body: "تم نشر إشعار إداري في محادثتك. افتح X-Mood-Platform للاطلاع عليه.",
         isRead: false,
         createdAt,
       });
@@ -4074,7 +4074,7 @@ export const getOwnerDirectChatMessages = onCall(async (request) => {
       isDeleted: deleted,
       isPlatformOwnerMessage: data.isPlatformOwnerMessage === true,
       senderLabel: data.isPlatformOwnerMessage === true
-        ? (typeof data.senderLabel === "string" ? data.senderLabel : "إدارة منصة X-MOOD PLATFORM")
+        ? (typeof data.senderLabel === "string" ? data.senderLabel : "إدارة منصة X-Mood-Platform")
         : null,
       type: data.type ?? "text",
       liveStream: data.liveStream ?? null,
@@ -5683,7 +5683,7 @@ export const sendRoomMessage = onCall(async (request) => {
     try {
       const members = await roomRef.collection("members").limit(1000).get();
       await Promise.all(members.docs.filter((member) => member.id !== uid).map((member) =>
-        sendPushToMember(member.id, "رسالة جديدة في غرفة X-MOOD PLATFORM", "هناك رسالة جديدة في إحدى غرفك. افتح X-MOOD PLATFORM لمتابعتها.",
+        sendPushToMember(member.id, "رسالة جديدة في غرفة X-Mood-Platform", "هناك رسالة جديدة في إحدى غرفك. افتح X-Mood-Platform لمتابعتها.",
           { type: "room_message", roomId, messageId })));
     } catch (error) {
       logger.warn("Room push fan-out failed", { roomId, error });
@@ -6493,7 +6493,7 @@ export const listRoomMembers = onCall(async (request) => {
     const moderator = related[count + index]?.data() ?? {};
     return {
       uid: membership.id,
-      displayName: typeof user.displayName === "string" ? user.displayName : "عضو X-MOOD PLATFORM",
+      displayName: typeof user.displayName === "string" ? user.displayName : "عضو X-Mood-Platform",
       username: typeof user.username === "string" ? user.username : "",
       role: membership.data().role ?? "member",
       mutedUntil: membership.data().mutedUntil?.toMillis?.() ?? null,
@@ -6703,7 +6703,7 @@ export const listMemberRooms = onCall(async (request) => {
       (room.data()?.ownerUid === uid && room.data()?.status === "frozen")))
     .map((room) => ({
       roomId: room.id,
-      name: room.data()?.name ?? "غرفة X-MOOD PLATFORM",
+      name: room.data()?.name ?? "غرفة X-Mood-Platform",
       kind: room.data()?.kind ?? "public",
       audience: room.data()?.audience ?? "unknown",
       memberCount: room.data()?.memberCount ?? 0,
@@ -6738,7 +6738,7 @@ export const listMemberRooms = onCall(async (request) => {
       const data = room.data();
       return {
         roomId: room.id,
-        name: data.name ?? "غرفة X-MOOD PLATFORM",
+        name: data.name ?? "غرفة X-Mood-Platform",
         kind: "public",
         audience: data.audience ?? "unknown",
         memberCount: data.memberCount ?? 0,
@@ -6799,7 +6799,7 @@ export const giftStoreItem = onCall(async (request) => {
   const catalogVersionRef = db.collection("storeCatalogVersions").doc(itemId)
     .collection("versions").doc(String(expectedCatalogVersion));
   const giftId = createHash("sha256").update(
-    `X-MOOD PLATFORM-store-gift-v1:${senderUid}:${requestId}`,
+    `X-Mood-Platform-store-gift-v1:${senderUid}:${requestId}`,
   ).digest("hex");
   const giftRef = db.collection("storeGifts").doc(giftId);
   const ledgerRef = senderRef.collection("walletLedger").doc(`store_gift_${giftId}`);
@@ -7178,7 +7178,7 @@ async function executeOwnerEntitlementGrant(
   requestId: string,
   reason: string,
 ): Promise<Record<string, unknown>> {
-  const grantId = createHash("sha256").update(`X-MOOD PLATFORM-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
+  const grantId = createHash("sha256").update(`X-Mood-Platform-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
   const memberRef = db.collection("users").doc(targetUid);
   const itemRef = db.collection("storeCatalog").doc(itemId);
   const entitlementRef = memberRef.collection("entitlements").doc(itemId);
@@ -8268,13 +8268,13 @@ export const setCoinPurchasePaymentInstructions = onCall(async (request) => {
           "\nالسعر: " + (input.agreedPriceMinor / Math.pow(10, input.currencyExponent)).toFixed(input.currencyExponent) + " " + input.currency +
           "\nالتعليمات: " + input.instructions,
         type: "text", isPlatformOwnerMessage: true,
-        senderLabel: "إدارة منصة X-MOOD PLATFORM", adminMessageType: "coin_purchase_payment_instructions",
+        senderLabel: "إدارة منصة X-Mood-Platform", adminMessageType: "coin_purchase_payment_instructions",
         createdAt: now,
       });
     }
     transaction.set(notificationRef, {
       notificationId, type: "coin_purchase_payment_instructions", senderUid: actorUid,
-      chatId, messageId, title: "تعليمات دفع من مالك X-MOOD PLATFORM",
+      chatId, messageId, title: "تعليمات دفع من مالك X-Mood-Platform",
       body: "أرسل مالك المنصة تعليمات الدفع لطلب BetaCoins. افتح المحادثة للاطلاع عليها.",
       isRead: false, createdAt: now,
     });
@@ -8298,7 +8298,7 @@ export const setCoinPurchasePaymentInstructions = onCall(async (request) => {
       chatId, messageId, instructionsVersion: nextVersion, createdAt: now,
     });
   });
-  await sendPushToMember(requesterUid, "تعليمات دفع من مالك X-MOOD PLATFORM",
+  await sendPushToMember(requesterUid, "تعليمات دفع من مالك X-Mood-Platform",
     "أرسل مالك المنصة تعليمات الدفع لطلب BetaCoins. افتح المحادثة للاطلاع عليها.",
     { type: "coin_purchase_payment_instructions", chatId, messageId });
   return { requestId: input.requestId, status: "payment_instructions_sent", chatId, messageId };
@@ -10179,7 +10179,7 @@ export const submitCreatorProposal = onCall(
 );
 
 
-// Web-only intake for X-MOOD PLATFORM Visual & Advertising Production membership.
+// Web-only intake for X-Mood-Platform Visual & Advertising Production membership.
 // Submission is an application only; it never grants a role or room-creation permission.
 const PRODUCTION_APPLICATIONS = db.collection("productionApplications");
 
@@ -10189,7 +10189,7 @@ export const submitProductionApplication = onCall(
     requireWebPortalAccess(request);
     const actorUid = requireAuthenticatedUid(request.auth?.uid);
     if (request.auth?.token.email_verified !== true) {
-      throw new HttpsError("permission-denied", "يجب توثيق البريد الإلكتروني قبل تقديم طلب صُنّاع X-MOOD PLATFORM.");
+      throw new HttpsError("permission-denied", "يجب توثيق البريد الإلكتروني قبل تقديم طلب صُنّاع X-Mood-Platform.");
     }
     let payload;
     try {
@@ -10283,7 +10283,7 @@ export const reviewOwnerProductionApplication = onCall(
         !Number.isSafeInteger(expectedVersion) || (expectedVersion as number) < 1 ||
         typeof nextStatus !== "string" || !allowed.includes(nextStatus) ||
         note.length < 5 || note.length > 1500) {
-      throw new HttpsError("invalid-argument", "بيانات مراجعة طلب صُنّاع X-MOOD PLATFORM غير مكتملة.");
+      throw new HttpsError("invalid-argument", "بيانات مراجعة طلب صُنّاع X-Mood-Platform غير مكتملة.");
     }
     const ref = PRODUCTION_APPLICATIONS.doc(applicationId);
     const result = await db.runTransaction(async (transaction) => {
@@ -11659,7 +11659,7 @@ export const startCall = onCall(async (request) => {
   if (!result.idempotentReplay) {
     await Promise.all(recipientUids.map((uid) => sendPushToMember(
       uid, input.mode === "video" ? "مكالمة مرئية واردة" : "مكالمة صوتية واردة",
-      "لديك مكالمة واردة في X-MOOD PLATFORM.",
+      "لديك مكالمة واردة في X-Mood-Platform.",
       { type: "incoming_call", callId: input.callId, scope: input.scope, targetId: input.targetId },
     )));
   }
@@ -12647,7 +12647,7 @@ export const giftStoreEntitlement = onCall(async (request) => {
   const recipientRef = db.collection("users").doc(recipientUid);
   const itemRef = db.collection("storeCatalog").doc(itemId);
   const giftId = createHash("sha256")
-    .update("X-MOOD PLATFORM-store-gift-v1:" + senderUid + ":" + requestId)
+    .update("X-Mood-Platform-store-gift-v1:" + senderUid + ":" + requestId)
     .digest("hex");
   const giftRef = db.collection("storeGifts").doc(giftId);
   const senderLedgerRef = senderRef.collection("walletLedger").doc("gift_" + giftId);
@@ -12803,7 +12803,7 @@ export const giftStoreEntitlement = onCall(async (request) => {
     transaction.create(recipientNotificationRef, {
       notificationId: "gift_" + giftId, type: "store_gift_received",
       senderUid, giftId, itemId, itemName: item.name,
-      title: "وصلتك هدية من متجر X-MOOD PLATFORM",
+      title: "وصلتك هدية من متجر X-Mood-Platform",
       body: "أهداك أحد الأعضاء ميزة: " + item.name,
       isRead: false, createdAt,
     });
