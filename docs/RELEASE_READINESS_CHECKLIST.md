@@ -358,7 +358,7 @@ No merge to `main`, public APK release, production deployment, Firebase mutation
 
 ## Owner-approved Phase 1 launch and distribution gates — 17 November 2026
 
-Detailed requirements: [x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md).
+Detailed requirements: [MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](MAWADDA_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md).
 
 - [x] Owner decision: no integrated payment gateway/automated collection in Phase 1; direct owner contact and individually agreed external payment method only.
 - [x] Owner decision: official X-MOOD PLATFORM website is the primary APK download channel, but approved alternative distribution channels are allowed.
