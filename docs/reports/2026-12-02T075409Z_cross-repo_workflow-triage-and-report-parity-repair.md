@@ -5,9 +5,9 @@
 - Scope: cross-repo
 - Status: PARTIALLY_VERIFIED — report parity repaired; current-head safe checks pass; one candidate-workflow verification gap and owner decisions remain.
 - Platform repository: productionhome2022-hash/x-mood-platform
-- Platform branch / HEAD before final report update: main / 96c90dc6f51a106e3cee24938973fcee9a863452
+- Platform branch / HEAD before final report update: main / 5a4e7ec1f4db8e9f8c23386e7ca76ad7a4f84992
 - Lab repository: productionhome2022-hash/x-mood-5000-simulation-lab
-- Lab branch / HEAD before final report update: main / aa2c27aed5e0ee34db8e4013de07af9ceba52eee
+- Lab branch / HEAD before final report update: main / fbd0860e54fb0deae17bb7942a23d4ab8c3b1559
 - Platform code-validation SHA: 8f0320fa29e965980682c947a99b5e531625b32e
 - Lab Flutter-validation SHA: df924951e592ec42a78ea63db538f79a35798fa6
 - Lab media/emulator-validation SHA: a5100daa0325409592680d8a8d3142f2a5dfff86
@@ -17,7 +17,7 @@
 
 No application-code defect remains on the latest verified source revisions in the inspected paths. This cycle made one documentation-parity repair and no application, workflow, dependency, Firebase, production, billing, release, or signing changes.
 
-The latest 50 Actions runs were reviewed in each current repository (100 runs total). The platform window contained 24 successes, 24 cancellations, and 2 failures. The lab window contained 16 successes, 19 cancellations, and 15 failures. None of the 17 failed runs in those two windows is a failure on the current main HEAD. Sixteen are superseded by later successful runs of the same workflow; one candidate-workflow run remains un-reexecuted on the current SHA, although its failing source tests passed in later domain/economy regressions.
+The latest 50 Actions runs were reviewed in each current repository (100 runs total). The platform window contained 23 successes, 24 cancellations, 2 failures, and 1 in-progress run. The lab window contained 16 successes, 19 cancellations, and 15 failures. None of the 17 failed runs in those two windows is a failure on the current main HEAD. Sixteen are superseded by later successful runs of the same workflow; one candidate-workflow run remains un-reexecuted on the current SHA, although its failing source tests passed in later domain/economy regressions.
 
 The 50 latest Gmail threads were reviewed. Nine current-repository GitHub failure notifications were matched to exact Actions run records. The remaining threads primarily refer to the legacy mawdda-5000-simulation-lab repository and non-authorized historical branches, plus unrelated account notices. No legacy branch or workflow was acted on.
 
@@ -28,7 +28,7 @@ The 50 latest Gmail threads were reviewed. Nine current-repository GitHub failur
 - GitHub compare from the platform validation SHA 8f0320f to pre-final-report HEAD 96c90dc shows only report/index documentation changes after the validated source run.
 - Domain regression run 46830888275 on source SHA 8f0320fa29e965980682c947a99b5e531625b32e succeeded. Backend unit tests: 525 total, 524 passed, 0 failed, 1 skipped. All subsequent retention, Firestore/Storage export-restore, media upload/import, direct-message deletion, media legal-hold, profile-media, privacy acknowledgement, room-seat reservation, owner-grant replay, role-capacity, store-gifting, call-lifecycle, and timed-ad integration steps succeeded. Flutter analysis and widget/unit test steps also succeeded.
 - Economy regression run 46830888278 on the same source SHA succeeded across wallet/store atomicity, featured-ad rewards, room-rental wallet replay, email-verification reward cycles, owner audit export, and Firestore/Storage security rules.
-- CodeQL run 46832075894 on current HEAD f34e7b5 succeeded for JavaScript/TypeScript and GitHub Actions.
+- CodeQL run 46832075894 on pre-report HEAD f34e7b5 succeeded for JavaScript/TypeScript and GitHub Actions. Documentation-only pushes then automatically triggered CodeQL runs 46838354953, 46838434169, and 46838499048, all successful; run 46838641062 on pre-final-report HEAD 5a4e7ec is still in progress. The active jobs contain CodeQL analysis only.
 - GitHub compare confirms that f34e7b5 differs from the validated source SHA 8f0320f only by the historical P02 report file. The application source tested by the domain/economy runs is therefore unchanged on current HEAD.
 
 ### Supporting lab
@@ -79,7 +79,7 @@ Correction performed:
 - The current 2026-12-01 main-only authorization, SUPER_OWNER_LOCK.md, and DUAL_REPOSITORY_REPORTING_POLICY.md are present and byte-identical in both repositories.
 - The existing governance integrity report 20261202T054033Z_cross-repo_governance-doc-integrity-audit.md remains open: MAWDDA_UNIFIED_PLATFORM_INTEGRATION_AND_PILOT_GOVERNING_DIRECTIVE_2026-11-30.md and VISION_AND_PLATFORM_GUIDE.md have incomplete English content. Their intact historical versions are recoverable, but translation or supersession requires the Super Owner's decision. No governance wording was invented or changed.
 - Branch-protection verification also remains blocked by the 403 response; owner/admin visibility is required.
-- A GitHub email dated 2026-11-28 reported 90% usage of the 2,000 included Actions minutes and a reset on 2026-12-01. That warning predates the reset and is historical; no current usage figure was available from the reviewed evidence. No workflow was triggered or rerun in this cycle.
+- A GitHub email dated 2026-11-28 reported 90% usage of the 2,000 included Actions minutes and a reset on 2026-12-01. That warning predates the reset and is historical; no current usage figure was available from the reviewed evidence. No workflow was manually dispatched or rerun. GitHub automatically triggered the safe CodeQL Push on main workflow after documentation commits; three runs completed successfully and the current-head run 46838641062 was still in progress at the final status read.
 - No production deployment, live Firebase/Firestore/Storage/Cloud Functions mutation, billing change, signing change, irreversible data operation, or 5,000-persona simulation occurred.
 
 ## Remaining work and decisions
@@ -94,7 +94,8 @@ Correction performed:
 
 - Platform domain regression: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46830888275
 - Platform economy regression: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46830888278
-- Platform CodeQL on current HEAD: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46832075894
+- Platform CodeQL on pre-report HEAD: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46832075894
+- Platform CodeQL on pre-final-report HEAD (in progress at final read): https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46838641062
 - Platform domain failure: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46828198591
 - Platform dependency candidate failure: https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/46828198415
 - Lab Flutter safe regression: https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/actions/runs/46830974556
