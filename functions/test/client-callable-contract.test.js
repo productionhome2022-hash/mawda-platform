@@ -50,6 +50,7 @@ test("every literal Flutter callable resolves to a Cloud Functions entrypoint", 
   const exportedNames = exportedNamesFromEntrypoint(fs.readFileSync(entrypointPath, "utf8"));
   const clientReferences = new Map();
 
+  // Scan all Dart files under lib/, including shared services and widgets.
   for (const filePath of listDartFiles(libRoot)) {
     const source = stripComments(fs.readFileSync(filePath, "utf8"));
     const callablePattern = /\bhttpsCallable(?:\s*<[^>]+>)?\s*\(\s*(['"])([A-Za-z_$][A-Za-z0-9_]*)\1/g;
@@ -100,6 +101,13 @@ test("screen-service-callable matrix includes every literal Flutter callable", (
     missing,
     [],
     "every literal Flutter httpsCallable name must be listed in the screen-service-callable matrix",
+  );
+  const totalMatch = matrix.match(/TOTAL_LIB_CALLABLES=(\\d+)/);
+  assert.ok(totalMatch, "the matrix must publish TOTAL_LIB_CALLABLES");
+  assert.equal(
+    Number(totalMatch[1]),
+    clientCallables.size,
+    "TOTAL_LIB_CALLABLES must match the unique literal callables in lib/",
   );
 });
 
