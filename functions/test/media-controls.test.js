@@ -22,7 +22,7 @@ test("upload-intent expiry is deterministic", () => {
 });
 
 test("only a fresh, generation-bound scanner verdict is accepted", () => {
-  const expected = { provider: "X-MOOD PLATFORM-clamav-gateway", objectGeneration: "17", sha256: "a".repeat(64), nowMs: 1_800_000_000_000 };
+  const expected = { provider: "x-mood-platform-clamav-gateway", objectGeneration: "17", sha256: "a".repeat(64), nowMs: 1_800_000_000_000 };
   const verdict = { ...expected, verdict: "clean", scannedAtMs: expected.nowMs };
   assert.equal(assertTrustedScannerVerdict(verdict, expected), true);
   assert.equal(assertTrustedScannerVerdict({ ...verdict, objectGeneration: "16" }, expected), false);

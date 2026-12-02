@@ -9,7 +9,7 @@ const storageEmulatorHost = rawStorageEmulatorHost.replace("https://", "").repla
 process.env.STORAGE_EMULATOR_HOST = `http://${storageEmulatorHost}`;
 const MEDIA_TEST_PROJECT_ID = "demo-x-mood-platform-media";
 const testScannerSecret = "scanner-callback-test-secret-".padEnd(48, "x");
-const testScannerProvider = "clamav-X-MOOD PLATFORM-gateway";
+const testScannerProvider = "clamav-x-mood-platform-gateway";
 // defineString defaults are deployment configuration; explicitly seed the
 // emulator test process so the callback exercises the same provider identity.
 process.env.x_mood_MEDIA_SCANNER_HMAC_SECRET = testScannerSecret;
@@ -465,7 +465,7 @@ test("owner receives only a hash-verified WebP derivative and never a Storage UR
       metadata: {
         mediaId,
         sourceGeneration,
-        scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
+        scannerProvider: "clamav-x-mood-platform-gateway",
         processing: "sharp-decode-reencode-v1",
       },
     },
@@ -479,7 +479,7 @@ test("owner receives only a hash-verified WebP derivative and never a Storage UR
     objectPath,
     storageGeneration: sourceGeneration,
     status: "security_approved",
-    scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
+    scannerProvider: "clamav-x-mood-platform-gateway",
     detectedContentType: "image/png",
     safePreviewPath: previewPath,
     safePreviewGeneration: String(previewMetadata.generation),
@@ -508,14 +508,14 @@ test("safe preview rejects stale generations and never falls back to original qu
       metadata: {
         mediaId,
         sourceGeneration: "10",
-        scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
+        scannerProvider: "clamav-x-mood-platform-gateway",
       },
     },
   });
   await db.collection("mediaAssets").doc(mediaId).create({
     mediaId, ownerUid: "uploader", objectPath: `quarantine/uploader/${mediaId}`,
     storageGeneration: "10", status: "security_approved",
-    scannerProvider: "clamav-X-MOOD PLATFORM-gateway", detectedContentType: "image/png",
+    scannerProvider: "clamav-x-mood-platform-gateway", detectedContentType: "image/png",
     safePreviewPath: previewPath, safePreviewGeneration: "1",
     safePreviewSha256: "a".repeat(64), safePreviewContentType: "image/webp",
   });
@@ -700,7 +700,7 @@ async function createReadyChatImage({ uid, purpose = "chat", mediaId = randomUUI
       contentType: "image/webp",
       metadata: {
         mediaId, sourceGeneration, sourceSha256,
-        scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
+        scannerProvider: "clamav-x-mood-platform-gateway",
         processing: "sharp-decode-reencode-v1",
       },
     },
@@ -713,7 +713,7 @@ async function createReadyChatImage({ uid, purpose = "chat", mediaId = randomUUI
     status: "security_approved", processingStatus: "safe_raster_derivative_ready",
     processingPipelineVersion: "sharp-decode-reencode-v1",
     storageGeneration: sourceGeneration, scannerSha256: sourceSha256,
-    scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
+    scannerProvider: "clamav-x-mood-platform-gateway",
     safePreviewPath: objectPath, safePreviewGeneration: String(stored.generation),
     safePreviewSha256, safePreviewContentType: "image/webp",
     safePreviewSizeBytes: bytes.length, retentionExpiresAt: Timestamp.fromMillis(Date.now() + 4 * 60 * 60 * 1000),
@@ -742,7 +742,7 @@ async function createReadyTypedChatMedia({ uid, category, purpose = "chat", medi
       contentType: spec.output,
       metadata: {
         mediaId, sourceGeneration, sourceSha256,
-        scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
+        scannerProvider: "clamav-x-mood-platform-gateway",
         processing: spec.pipeline,
       },
     },
@@ -754,7 +754,7 @@ async function createReadyTypedChatMedia({ uid, category, purpose = "chat", medi
     detectedContentType: spec.source, status: "security_approved",
     processingStatus: spec.status, processingPipelineVersion: spec.pipeline,
     storageGeneration: sourceGeneration, scannerSha256: sourceSha256,
-    scannerProvider: "clamav-X-MOOD PLATFORM-gateway",
+    scannerProvider: "clamav-x-mood-platform-gateway",
     [spec.path]: objectPath, [spec.generation]: String(stored.generation), [spec.hash]: digest,
     retentionExpiresAt: Timestamp.fromMillis(Date.now() + 4 * 60 * 60 * 1000),
     legalHoldStatus: "none", deliveryState: "pending",
