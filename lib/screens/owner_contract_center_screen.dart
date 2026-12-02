@@ -17,7 +17,7 @@ class _OwnerContractCenterScreenState extends State<OwnerContractCenterScreen> {
   String? _error;
 
   static const _types = <String, String>{
-    'creator_membership': 'عضوية صُنّاع X-MOOD PLATFORM',
+    'creator_membership': 'عضوية صُنّاع X-Mood-Platform',
     'production_supervisor': 'تكليف مشرف إنتاج',
     'production_general_supervisor': 'تكليف المشرف العام للإنتاج',
     'advertising_general_supervisor': 'تكليف المشرف العام للإعلانات',
@@ -229,7 +229,7 @@ class _OwnerContractCenterScreenState extends State<OwnerContractCenterScreen> {
         add('ready_to_send', 'اعتماد النسخة للإرسال');
         break;
       case 'ready_to_send':
-        add('awaiting_counterparty_signature', 'إتاحة العقد للطرف للتوقيع داخل X-MOOD PLATFORM');
+        add('awaiting_counterparty_signature', 'إتاحة العقد للطرف للتوقيع داخل X-Mood-Platform');
         break;
       case 'awaiting_company_signature':
         actions.add(FilledButton(

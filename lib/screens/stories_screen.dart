@@ -139,7 +139,7 @@ class _StoriesScreenState extends State<StoriesScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('قصص X-MOOD PLATFORM'),
+        title: const Text('قصص X-Mood-Platform'),
         actions: [
           IconButton(
             tooltip: 'تحديث القصص',
@@ -212,7 +212,7 @@ class _StoriesScreenState extends State<StoriesScreen> {
                         child: Center(child: Icon(Icons.hourglass_empty)),
                       ),
                     ListTile(
-                      title: Text(story['displayName'] as String? ?? 'عضو X-MOOD PLATFORM'),
+                      title: Text(story['displayName'] as String? ?? 'عضو X-Mood-Platform'),
                       subtitle: Text(expiresAt == null
                           ? 'قصة نشطة'
                           : 'تنتهي في ${MaterialLocalizations.of(context).formatMediumDate(expiresAt)} • ${TimeOfDay.fromDateTime(expiresAt).format(context)}'),
@@ -270,7 +270,7 @@ class _StoryViewerState extends State<_StoryViewer> {
       appBar: AppBar(
         backgroundColor: Colors.black,
         foregroundColor: Colors.white,
-        title: Text(story['displayName'] as String? ?? 'عضو X-MOOD PLATFORM'),
+        title: Text(story['displayName'] as String? ?? 'عضو X-Mood-Platform'),
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(3),
           child: LinearProgressIndicator(

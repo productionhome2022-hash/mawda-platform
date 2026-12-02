@@ -112,7 +112,7 @@ class _MemberEntitlementHistoryScreenState
                         ? 'دائم' : '${entry['durationDays']} يوماً';
                     final title = isCoinPackage
                         ? entry['packageName'] as String? ?? 'باقة BetaCoins'
-                        : entry['itemName'] as String? ?? 'هدية من متجر X-MOOD PLATFORM';
+                        : entry['itemName'] as String? ?? 'هدية من متجر X-Mood-Platform';
                     final detail = isCoinPackage
                         ? 'هدية باقة بقيمة ${entry['coins'] ?? 0} BetaCoins\n'
                           'تاريخ الاستلام: ${_formatTime(entry['createdAtMs'])}'

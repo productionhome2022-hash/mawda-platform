@@ -7,7 +7,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>X-MOOD PLATFORM 2026</string>
+	<string>X-Mood-Platform 2026</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -67,10 +67,10 @@
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>X-MOOD PLATFORM uses the microphone only when you explicitly record a voice message, submit the 20-second maximum biometric verification voice sample, or start an audio or video call. Recording is never started in the background.</string>
+	<string>X-Mood-Platform uses the microphone only when you explicitly record a voice message, submit the 20-second maximum biometric verification voice sample, or start an audio or video call. Recording is never started in the background.</string>
 	<key>NSCameraUsageDescription</key>
-	<string>X-MOOD PLATFORM uses the camera only when you explicitly capture profile media, submit the 3–5 second biometric verification video, or start or join a video call.</string>
+	<string>X-Mood-Platform uses the camera only when you explicitly capture profile media, submit the 3–5 second biometric verification video, or start or join a video call.</string>
 	<key>NSFaceIDUsageDescription</key>
-	<string>X-MOOD PLATFORM uses Face ID only when you explicitly choose local device authentication. Biometric data remains on your Apple device and is never collected by X-MOOD PLATFORM.</string>
+	<string>X-Mood-Platform uses Face ID only when you explicitly choose local device authentication. Biometric data remains on your Apple device and is never collected by X-Mood-Platform.</string>
 </dict>
 </plist>

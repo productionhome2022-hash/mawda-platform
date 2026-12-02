@@ -119,7 +119,7 @@ class WalletScreen extends StatelessWidget {
                   : type == 'coin_transfer_received'
                       ? 'إهداء BetaCoins وارد'
                       : type == 'store_purchase'
-                          ? 'شراء من متجر X-MOOD PLATFORM'
+                          ? 'شراء من متجر X-Mood-Platform'
                           : type.replaceAll('_', ' ');
               // Ledger amounts are signed by the trusted backend: debits are
               // negative and credits are positive, including store purchases.

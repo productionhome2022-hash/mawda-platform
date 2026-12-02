@@ -50,7 +50,7 @@ class _OwnerProductionApplicationsScreenState extends State<OwnerProductionAppli
     final note = await showDialog<String>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('قرار مراجعة طلب صُنّاع X-MOOD PLATFORM'),
+        title: const Text('قرار مراجعة طلب صُنّاع X-Mood-Platform'),
         content: TextField(
           controller: controller,
           minLines: 3,
@@ -88,7 +88,7 @@ class _OwnerProductionApplicationsScreenState extends State<OwnerProductionAppli
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
-      title: const Text('طلبات صُنّاع X-MOOD PLATFORM'),
+      title: const Text('طلبات صُنّاع X-Mood-Platform'),
       actions: [IconButton(onPressed: _loading ? null : _load, icon: const Icon(Icons.refresh))],
     ),
     body: Column(children: [

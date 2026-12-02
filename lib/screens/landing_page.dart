@@ -88,7 +88,7 @@ class _LandingPageState extends State<LandingPage> {
                         ),
                         const SizedBox(height: 10),
                         const Text(
-                          'منصة X-MOOD PLATFORM / X-MOOD PLATFORM',
+                          'منصة X-Mood-Platform / X-Mood-Platform',
                           textAlign: TextAlign.center,
                           style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold, color: Colors.white),
                         ),

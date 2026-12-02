@@ -49,7 +49,7 @@ class _ConversationsScreenState extends State<ConversationsScreen> {
 
   Future<void> _openConversation(Map<String, dynamic> item) async {
     final peerUid = item['peerUid'] as String? ?? '';
-    final peerName = item['peerName'] as String? ?? 'عضو X-MOOD PLATFORM';
+    final peerName = item['peerName'] as String? ?? 'عضو X-Mood-Platform';
     final chatId = item['chatId'] as String? ?? '';
     if (peerUid.isEmpty || chatId.isEmpty) return;
     await Navigator.of(context).push(
@@ -127,7 +127,7 @@ class _ConversationsScreenState extends State<ConversationsScreen> {
                   ),
                   const SizedBox(height: 8),
                   const Text(
-                    'اكتشف أعضاء X-MOOD PLATFORM وابدأ محادثة جديدة. ستظهر محادثاتك هنا تلقائياً.',
+                    'اكتشف أعضاء X-Mood-Platform وابدأ محادثة جديدة. ستظهر محادثاتك هنا تلقائياً.',
                     textAlign: TextAlign.center,
                   ),
                   const SizedBox(height: 20),
@@ -157,7 +157,7 @@ class _ConversationsScreenState extends State<ConversationsScreen> {
               separatorBuilder: (_, __) => const Divider(height: 1, indent: 76),
               itemBuilder: (context, index) {
                 final item = items[index];
-                final name = item['peerName'] as String? ?? 'عضو X-MOOD PLATFORM';
+                final name = item['peerName'] as String? ?? 'عضو X-Mood-Platform';
                 final preview = item['lastMessagePreview'] as String? ?? '';
                 final hasUnread = item['hasUnread'] == true;
                 final time = _formatTimestamp(item['lastMessageAt']);
@@ -173,7 +173,7 @@ class _ConversationsScreenState extends State<ConversationsScreen> {
                     style: TextStyle(fontWeight: hasUnread ? FontWeight.bold : FontWeight.w500),
                   ),
                   subtitle: Text(
-                    preview.isEmpty ? 'محادثة X-MOOD PLATFORM' : preview,
+                    preview.isEmpty ? 'محادثة X-Mood-Platform' : preview,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(

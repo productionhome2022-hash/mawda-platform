@@ -22,7 +22,7 @@ class _LandingPageScreenState extends State<LandingPageScreen> {
   // قاموس النصوص متعدد اللغات
   final Map<String, Map<String, String>> _localizedTexts = {
     'ar': {
-      'title': 'منصة X-MOOD PLATFORM',
+      'title': 'منصة X-Mood-Platform',
       'subtitle': 'مفترق الطرق السيادي للتعارف والزواج الآمن',
       'verifiedLogin': 'دخول الأعضاء الموثقين',
       'visitorLogin': 'دخول الزوار (وضع الاستكشاف)',
@@ -40,7 +40,7 @@ class _LandingPageScreenState extends State<LandingPageScreen> {
       'legalNotice': '© 2026 جميع الحقوق القانونية والتجارية والتقنية محفوظة لصالح مجموعة Production Home Company 2022. يُمنع نسخ أو إعادة استخدام أو استغلال أو تعديل أي جزء من المنصة أو هويتها أو محتواها دون إذن كتابي مسبق من أصحاب الحقوق.',
     },
     'en': {
-      'title': 'X-MOOD PLATFORM',
+      'title': 'X-Mood-Platform',
       'subtitle': 'The Sovereign Crossroads for Safe Matchmaking & Marriage',
       'verifiedLogin': 'Verified Members Login',
       'visitorLogin': 'Visitor Login (Explore Mode)',
@@ -58,7 +58,7 @@ class _LandingPageScreenState extends State<LandingPageScreen> {
       'legalNotice': '© 2026 All legal, commercial and technical rights are reserved in favor of Production Home Company 2022 Group. No part of this platform, its identity or content may be copied, reused, exploited or modified without prior written permission from the rights holders.',
     },
     'fr': {
-      'title': 'Plateforme X-MOOD PLATFORM',
+      'title': 'Plateforme X-Mood-Platform',
       'subtitle': 'Le Carrefour Souverain pour le Mariage et la Rencontre Sécurisée',
       'verifiedLogin': 'Connexion Membres Vérifiés',
       'visitorLogin': 'Connexion Visiteur (Mode Exploration)',
@@ -76,7 +76,7 @@ class _LandingPageScreenState extends State<LandingPageScreen> {
       'legalNotice': '© 2026 Tous les droits juridiques, commerciaux et techniques sont réservés au profit du groupe Production Home Company 2022. Toute copie, réutilisation, exploitation ou modification de la plateforme, de son identité ou de son contenu nécessite une autorisation écrite préalable des ayants droit.',
     },
     'es': {
-      'title': 'Plataforma X-MOOD PLATFORM',
+      'title': 'Plataforma X-Mood-Platform',
       'subtitle': 'La Encrucijada Soberana para el Matrimonio y Emparejamiento Seguro',
       'verifiedLogin': 'Inicio de Sesión de Miembros Verificados',
       'visitorLogin': 'Inicio de Sesión de Visitantes (Modo Exploración)',

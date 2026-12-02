@@ -479,7 +479,7 @@ class _OwnerAdvertisingRewardsScreenState extends State<OwnerAdvertisingRewardsS
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
-      title: const Text('إعلانات X-MOOD PLATFORM ومكافآت الأعضاء'),
+      title: const Text('إعلانات X-Mood-Platform ومكافآت الأعضاء'),
       actions: [IconButton(onPressed: _loading ? null : _load, icon: const Icon(Icons.refresh))],
     ),
     body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(

@@ -75,7 +75,7 @@ class _NotificationCenterScreenState extends State<NotificationCenterScreen> {
                   return Card(
                     child: ListTile(
                       leading: Icon(read ? Icons.notifications_none : Icons.notifications_active_outlined),
-                      title: Text(item['title'] as String? ?? 'إشعار من X-MOOD PLATFORM'),
+                      title: Text(item['title'] as String? ?? 'إشعار من X-Mood-Platform'),
                       subtitle: Text(item['body'] as String? ?? ''),
                       trailing: read
                           ? const Icon(Icons.done, size: 18)

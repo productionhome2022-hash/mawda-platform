@@ -54,7 +54,7 @@ class _x_moodStickerPickerState extends State<_x_moodStickerPicker> {
             Row(
               children: [
                 const Expanded(
-                  child: Text('ملصقات X-MOOD PLATFORM', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
+                  child: Text('ملصقات X-Mood-Platform', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
                 ),
                 IconButton(
                   tooltip: 'إغلاق',

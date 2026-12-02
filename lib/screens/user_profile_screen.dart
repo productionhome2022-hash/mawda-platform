@@ -60,7 +60,7 @@ class UserProfileScreen extends StatelessWidget {
               children: const [
                 Icon(Icons.verified, color: Colors.pink, size: 18),
                 SizedBox(width: 5),
-                Text('X-MOOD PLATFORM VIP Member', style: TextStyle(color: Colors.grey)),
+                Text('X-Mood-Platform VIP Member', style: TextStyle(color: Colors.grey)),
               ],
             ),
             const SizedBox(height: 15),

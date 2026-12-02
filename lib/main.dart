@@ -21,7 +21,7 @@ FirebaseOptions _firebaseOptionsForBuild() {
       return nonproduction_firebase.DefaultFirebaseOptions.currentPlatform;
     default:
       throw UnsupportedError(
-        'Unsupported X-MOOD PLATFORM Firebase environment. Use nonprod or production.',
+        'Unsupported X-Mood-Platform Firebase environment. Use nonprod or production.',
       );
   }
 }
@@ -36,7 +36,7 @@ class x_moodPlatformApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-        title: 'X-MOOD PLATFORM | X-MOOD PLATFORM 2026',
+        title: 'X-Mood-Platform | X-Mood-Platform 2026',
         debugShowCheckedModeBanner: false,
         theme: ThemeData(
           colorScheme: ColorScheme.fromSeed(
@@ -131,7 +131,7 @@ class _FirebaseBootstrapScreenState extends State<_FirebaseBootstrapScreen> {
             children: [
               CircularProgressIndicator(),
               SizedBox(height: 16),
-              Text('جارٍ تهيئة خدمات X-MOOD PLATFORM بأمان...'),
+              Text('جارٍ تهيئة خدمات X-Mood-Platform بأمان...'),
             ],
           ),
         ),

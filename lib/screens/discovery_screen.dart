@@ -39,7 +39,7 @@ class _DiscoveryScreenState extends State<DiscoveryScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('اكتشف أعضاء X-MOOD PLATFORM'),
+        title: const Text('اكتشف أعضاء X-Mood-Platform'),
         actions: [
           IconButton(
             tooltip: 'تحديث',
@@ -78,7 +78,7 @@ class _DiscoveryScreenState extends State<DiscoveryScreen> {
               itemBuilder: (context, index) {
                 final member = members[index];
                 final uid = member['uid'] as String? ?? member['userId'] as String? ?? '';
-                final name = member['displayName'] as String? ?? 'عضو X-MOOD PLATFORM';
+                final name = member['displayName'] as String? ?? 'عضو X-Mood-Platform';
                 final username = member['username'] as String? ?? '';
                 final avatarUrl = member['avatarUrl'] as String?;
                 final boosted = member['isBoosted'] == true;

@@ -139,7 +139,7 @@ class _CoinPurchaseScreenState extends State<CoinPurchaseScreen> {
     body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
       padding: const EdgeInsets.all(16), children: [
         const Card(child: Padding(padding: EdgeInsets.all(14), child: Text(
-          'تُنفذ الطلبات بالتواصل المباشر مع مالك X-MOOD PLATFORM. لا يتم إصدار أي كوينز عند تقديم الطلب أو إرسال التعليمات؛ يضيفها الخادم فقط بعد تحقق المالك من وصول الدفعة الخارجية.',
+          'تُنفذ الطلبات بالتواصل المباشر مع مالك X-Mood-Platform. لا يتم إصدار أي كوينز عند تقديم الطلب أو إرسال التعليمات؛ يضيفها الخادم فقط بعد تحقق المالك من وصول الدفعة الخارجية.',
         ))),
         if (_error != null) Text(_error!, style: TextStyle(color: Theme.of(context).colorScheme.error)),
         Text('الباقات المتاحة', style: Theme.of(context).textTheme.titleLarge),
@@ -193,7 +193,7 @@ class _CoinPurchaseScreenState extends State<CoinPurchaseScreen> {
                     builder: (_) => DirectChatScreen(
                       chatId: item['chatId'] as String,
                       currentUserId: FirebaseAuth.instance.currentUser!.uid,
-                      peerName: 'إدارة منصة X-MOOD PLATFORM',
+                      peerName: 'إدارة منصة X-Mood-Platform',
                     ),
                   )),
                   icon: const Icon(Icons.chat_outlined),

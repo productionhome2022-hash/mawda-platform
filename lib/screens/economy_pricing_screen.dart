@@ -217,7 +217,7 @@ class _EconomyPricingScreenState extends State<EconomyPricingScreen> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('اقتصاد X-MOOD PLATFORM والأسعار'),
+    appBar: AppBar(title: const Text('اقتصاد X-Mood-Platform والأسعار'),
       actions: [IconButton(onPressed: _loading || _saving ? null : _load, icon: const Icon(Icons.refresh))]),
     body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
       padding: const EdgeInsets.all(16),

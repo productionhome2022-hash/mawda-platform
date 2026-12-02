@@ -44,10 +44,10 @@ class x_moodAppDownloads extends StatelessWidget {
       context: context,
       builder: (dialogContext) => AlertDialog(
         icon: const Icon(Icons.phone_iphone, size: 34),
-        title: const Text('تطبيق X-MOOD PLATFORM لنظام iOS'),
+        title: const Text('تطبيق X-Mood-Platform لنظام iOS'),
         content: const Text(
           'تطبيق iOS الأصلي قيد التجهيز والتجربة حالياً، ولا يتوفر تنزيله بعد. '
-          'يمكنك استخدام X-MOOD PLATFORM الآن من نسخة الويب، وإضافتها إلى الشاشة الرئيسية من Safari '
+          'يمكنك استخدام X-Mood-Platform الآن من نسخة الويب، وإضافتها إلى الشاشة الرئيسية من Safari '
           'عبر زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».',
           textAlign: TextAlign.center,
         ),
@@ -67,10 +67,10 @@ class x_moodAppDownloads extends StatelessWidget {
       context: context,
       builder: (dialogContext) => AlertDialog(
         icon: const Icon(Icons.install_desktop, size: 34),
-        title: const Text('ثبّت X-MOOD PLATFORM كتطبيق مستقل'),
+        title: const Text('ثبّت X-Mood-Platform كتطبيق مستقل'),
         content: const Text(
-          'إذا ظهر شريط التثبيت أعلى الصفحة، اضغط «تثبيت تطبيق X-MOOD PLATFORM» ثم وافق في نافذة المتصفح. '
-          'وإذا لم يظهر، افتح قائمة المتصفح (⋮ أو …) وابحث عن «Install app» أو «تثبيت X-MOOD PLATFORM». '
+          'إذا ظهر شريط التثبيت أعلى الصفحة، اضغط «تثبيت تطبيق X-Mood-Platform» ثم وافق في نافذة المتصفح. '
+          'وإذا لم يظهر، افتح قائمة المتصفح (⋮ أو …) وابحث عن «Install app» أو «تثبيت X-Mood-Platform». '
           'في Safari على macOS استخدم File ثم Add to Dock. '
           'على iPhone وiPad افتح قائمة المشاركة في Safari ثم «إضافة إلى الشاشة الرئيسية». '
           'قد تختلف الخيارات حسب المتصفح وإصدار نظام التشغيل. بعض المتصفحات تضيف اختصاراً فقط '
@@ -104,7 +104,7 @@ class x_moodAppDownloads extends StatelessWidget {
                 SizedBox(width: 8),
                 Flexible(
                   child: Text(
-                    'استخدم X-MOOD PLATFORM على جميع أجهزتك',
+                    'استخدم X-Mood-Platform على جميع أجهزتك',
                     textAlign: TextAlign.center,
                     style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
                   ),
@@ -123,7 +123,7 @@ class x_moodAppDownloads extends StatelessWidget {
             FilledButton.icon(
               onPressed: () => _showWebInstallHelp(context),
               icon: const Icon(Icons.install_desktop),
-              label: const Text('تثبيت X-MOOD PLATFORM كتطبيق مستقل على الجهاز'),
+              label: const Text('تثبيت X-Mood-Platform كتطبيق مستقل على الجهاز'),
             ),
             const SizedBox(height: 8),
             OutlinedButton.icon(
@@ -135,7 +135,7 @@ class x_moodAppDownloads extends StatelessWidget {
             const Text(
               'تظهر نافذة تثبيت المتصفح تلقائياً عندما يسمح المتصفح بذلك. '
               'إذا لم تكن مدعومة، ستجد إرشادات التثبيت المناسبة أعلاه. '
-              'لن نعرض رابط APK قبل التحقق من توقيعه بمفتاح X-MOOD PLATFORM الأصلي.',
+              'لن نعرض رابط APK قبل التحقق من توقيعه بمفتاح X-Mood-Platform الأصلي.',
               textAlign: TextAlign.center,
               style: TextStyle(color: Colors.white60, fontSize: 11, height: 1.5),
             ),
