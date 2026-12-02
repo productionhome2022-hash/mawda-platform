@@ -82,7 +82,7 @@ test("owner console fails closed for featured campaigns on the timed-ad write pa
   const screenPath = path.join(repositoryRoot, "lib", "screens", "owner_advertising_rewards_screen.dart");
   const source = stripComments(fs.readFileSync(screenPath, "utf8"));
 
-  assert.match(source, /DropdownMenuItem\\(value: 'featured', enabled: false/);
+  assert.ok(source.includes("DropdownMenuItem(value: 'featured', enabled: false"));
   assert.ok(source.includes("لا يمكن حفظ الإعلان المميز عبر مسار الحملات العادية"));
   assert.ok(source.includes("لن يُرسل هذا النموذج طلب حفظ لهذا النوع."));
 });
@@ -141,7 +141,7 @@ test("remaining legacy featured-ad dashboard route delegates to the canonical ow
   assert.equal(fs.existsSync(retiredScreenPath), false, "the retired duplicate owner screen must remain absent");
   const staleReferences = listDartFiles(libRoot).flatMap((filePath) => {
     const source = stripComments(fs.readFileSync(filePath, "utf8"));
-    return /owner_featured_ads_screen\\.dart|OwnerFeaturedAdsScreen/.test(source)
+    return source.includes("owner_featured_ads_screen.dart") || source.includes("OwnerFeaturedAdsScreen")
       ? [path.relative(repositoryRoot, filePath)]
       : [];
   });
