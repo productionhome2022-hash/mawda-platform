@@ -111,16 +111,29 @@ test("featured ads use the unified owner advertising and reward engine", () => {
   }
 });
 
-test("legacy featured-ad owner routes delegate to the canonical owner console", () => {
+test("remaining legacy featured-ad dashboard route delegates to the canonical owner console", () => {
   const repositoryRoot = path.resolve(__dirname, "../..");
-  for (const [file, widget] of [
-    ["owner_featured_ads_screen.dart", "OwnerFeaturedAdsScreen"],
-    ["owner_featured_ads_dashboard_screen.dart", "OwnerFeaturedAdsDashboardScreen"],
-  ]) {
-    const screenPath = path.join(repositoryRoot, "lib", "screens", file);
-    const source = stripComments(fs.readFileSync(screenPath, "utf8"));
-    assert.ok(source.includes(`class ${widget} extends StatelessWidget`));
-    assert.ok(source.includes("OwnerAdvertisingRewardsScreen()"));
-    assert.equal(source.includes("httpsCallable("), false, `${file} must not maintain a parallel API client`);
-  }
+  const libRoot = path.join(repositoryRoot, "lib");
+  const dashboardPath = path.join(libRoot, "screens", "owner_featured_ads_dashboard_screen.dart");
+  const dashboardSource = stripComments(fs.readFileSync(dashboardPath, "utf8"));
+
+  assert.ok(dashboardSource.includes("class OwnerFeaturedAdsDashboardScreen extends StatelessWidget"));
+  assert.ok(dashboardSource.includes("OwnerAdvertisingRewardsScreen()"));
+  assert.equal(
+    dashboardSource.includes("httpsCallable("),
+    false,
+    "the dashboard compatibility route must not maintain a parallel API client",
+  );
+
+  // owner_featured_ads_screen.dart was intentionally removed as unreferenced duplicate UI.
+  // Keep the test aligned with that canonical-tree decision and reject dangling imports/usages.
+  const retiredScreenPath = path.join(libRoot, "screens", "owner_featured_ads_screen.dart");
+  assert.equal(fs.existsSync(retiredScreenPath), false, "the retired duplicate owner screen must remain absent");
+  const staleReferences = listDartFiles(libRoot).flatMap((filePath) => {
+    const source = stripComments(fs.readFileSync(filePath, "utf8"));
+    return /owner_featured_ads_screen\\.dart|OwnerFeaturedAdsScreen/.test(source)
+      ? [path.relative(repositoryRoot, filePath)]
+      : [];
+  });
+  assert.deepEqual(staleReferences, [], "active Dart sources must not reference the retired owner screen");
 });
