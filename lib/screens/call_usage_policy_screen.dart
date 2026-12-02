@@ -294,3 +294,17 @@ class _CallUsagePolicyScreenState extends State<CallUsagePolicyScreen> {
     ),
   );
 }
+
+
+Widget buildGroupCallPricingAction(BuildContext context) {
+  return Padding(
+    padding: const EdgeInsets.symmetric(vertical: 8),
+    child: OutlinedButton.icon(
+      onPressed: () => Navigator.of(context).push(
+        MaterialPageRoute<void>(builder: (_) => const GroupCallPricingScreen()),
+      ),
+      icon: const Icon(Icons.price_change_outlined),
+      label: const Text('تسعير المكالمات الجماعية'),
+    ),
+  );
+}
