@@ -153,10 +153,11 @@ The latest 50 Gmail threads were reviewed:
 
 All 44 in-scope repository workflow notifications were matched to GitHub run records by repository, commit SHA, and workflow name. Gmail was not used as the source of truth for run status.
 
-Three GitHub account-security emails were also present, all on 2026-12-01:
+Three GitHub account-security threads containing four messages were also present, all on 2026-12-01:
 
 - `Please set your password` — 04:54:48 UTC.
 - `Your password was reset` — 04:56:01 UTC.
+- `Your password was reset` — 04:58:34 UTC (second message in the same thread).
 - `Please reset your password` — 04:57:50 UTC.
 
 No reset link was opened or copied, and no credential or account setting was changed. The repository integration does not expose the user's GitHub account security log/session inventory, so the initiator cannot be confirmed from this audit. The owner should verify the GitHub security log, active sessions, 2FA/passkeys, and revoke any unrecognized sessions or tokens. If this sequence was not owner-initiated, treat it as a possible account-security incident.
