@@ -56,8 +56,8 @@ The next safe verification is a scanner-only run of the existing read-only workf
 ## 5. Current Actions and repository window
 
 - Reviewed the latest 100 GitHub Actions run summaries for each repository and the latest 50 matching Gmail threads.
-- Platform: 6 failures in the inspected 100-run window. The scanner failures above are historical and followed by committed workflow/lockfile corrections, but lack exact-HEAD re-verification. Two domain-regression failures on `fbd90f7` and `fda29d4` have later passing domain-regression runs on `f14dd18` and `77639f45`. Other failures in the window are older than the corresponding passing fixes.
-- Lab: 16 failures in the inspected 100-run window; the dependency audit failure on `363aed4` was followed by successful audit on `533f5a6`; the media/emulator and Flutter failures are followed by later passing runs documented in the prior mirrored audit. The latest lab HEAD `63e8d97` is newer than the last returned lab Actions runs; exact-current-HEAD lab validation is not established.
+- Platform: 6 failure entries in the inspected 100-run window. This cycle opened and diagnosed the scanner run `46914642239` and cross-checked the two earlier scanner notifications. The two domain-regression failures on `fbd90f7` and `fda29d4` have later passing domain-regression runs on `f14dd18` and `77639f45`. The remaining older platform failures were counted but not individually re-opened in this cycle; they are not independently root-cause classified here.
+- Lab: 16 failure entries in the inspected 100-run window. The prior mirrored audit documents 14 failures (one Functions dependency audit, six Flutter safe regression, seven media/emulator regression) and later passing evidence for those documented groups. Two additional failure entries in this 100-run window were not individually re-opened in this cycle and are not independently classified here. The latest lab HEAD `63e8d97` is newer than the last returned lab Actions runs; exact-current-HEAD lab validation is not established.
 - No open Issues or PRs were returned.
 
 ## 6. Files changed in this cycle
@@ -76,6 +76,6 @@ No application source, workflow, dependency manifest, or lockfile was changed in
 - New source repairs in this cycle: 0.
 - Historical scanner lockfile defect: corrective commits exist on main; exact-HEAD CI proof remains outstanding.
 - Historical scanner audit advisories: corrected package versions are visible in the current lockfile; fresh audit result remains unverified.
-- Historical failures superseded by later successful runs: 18 or more across both repositories, including the previously documented domain, lab emulator/Flutter and lab Functions audit failures. No historical failure was retried.
-- Current unresolved verification gates: scanner exact-HEAD workflow and lab exact-HEAD validation.
+- Failure counts in the inspected 100-run windows: platform 6, lab 16. Root-cause disposition is complete only for the named scanner and domain failures plus the 14 lab failures documented in the earlier mirrored audit; two additional lab failures and three older platform failures were not individually re-opened in this cycle. No historical failure was retried.
+- Current unresolved verification gates: scanner exact-HEAD workflow and lab exact-HEAD validation. No failed run was returned on either current HEAD, but the absence of a run is not a passing result.
 - Repository report copies and index parity must be verified after both writes before documentation is considered complete.
