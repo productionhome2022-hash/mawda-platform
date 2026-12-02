@@ -12,16 +12,14 @@ const lock = JSON.parse(
 );
 const dockerfile = fs.readFileSync(path.join(scannerRoot, 'Dockerfile'), 'utf8');
 
-test('committed scanner lockfile matches the manifest and security overrides', () => {
+test('scanner lockfile preserves the compatible Google client tree and security overrides', () => {
   assert.equal(lock.lockfileVersion, 3);
   const root = lock.packages[''];
   assert.equal(root.name, manifest.name);
   assert.equal(root.version, manifest.version);
   assert.deepEqual(root.dependencies, manifest.dependencies);
-  assert.equal(
-    lock.packages['node_modules/gaxios']?.version,
-    manifest.overrides['gaxios@6.7.1'],
-  );
+  assert.equal(manifest.overrides['gaxios@6.7.1'], undefined);
+  assert.equal(lock.packages['node_modules/gaxios']?.version, '6.7.1');
   assert.equal(
     lock.packages['node_modules/uuid']?.version,
     manifest.overrides.uuid,

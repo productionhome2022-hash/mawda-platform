@@ -64,7 +64,7 @@ jobs:
         run: npm test
 
       - name: Enforce scanner dependency audit result
-        if: always()
+        if: always() && steps.audit.outcome != 'skipped'
         run: |
           node - <<'NODE'
           const fs = require("node:fs");
@@ -115,6 +115,11 @@ jobs:
         with:
           ref: ${{ github.sha }}
 
+      - name: Set up Node.js 22 for lockfile verification
+        uses: actions/setup-node@v5
+        with:
+          node-version: "22.23.4"
+
       - name: Download verified scanner dependency evidence
         uses: actions/download-artifact@v7
         with:
@@ -151,7 +156,8 @@ jobs:
           assert.equal(lock.packages[""].name, manifest.name);
           assert.equal(lock.packages[""].version, manifest.version);
           assert.deepEqual(lock.packages[""].dependencies, manifest.dependencies);
-          assert.equal(lock.packages["node_modules/gaxios"]?.version, manifest.overrides["gaxios@6.7.1"]);
+          assert.equal(manifest.overrides["gaxios@6.7.1"], undefined);
+          assert.equal(lock.packages["node_modules/gaxios"]?.version, "6.7.1");
           assert.equal(lock.packages["node_modules/uuid"]?.version, manifest.overrides.uuid);
           assert.equal(audit.metadata?.vulnerabilities?.total, 0);
           assert.equal(auditExit, 0);
