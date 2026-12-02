@@ -42,7 +42,7 @@
 | `privacy_acknowledgement_screen.dart` | 1 | - | - | N/A |
 | `production_application_screen.dart` | 1 | - | submitProductionApplication | OK (100%) |
 | `profile_gallery_screen.dart` | 1 | member_media_upload_service | - | N/A |
-| `profile_screen.dart` | 2 | auth_service, coin_system_service, local_biometric_service, member_media_upload_service | completeEmailVerificationRenewal, createCoinPurchaseRequest, getAvailableCoinPackages, getMemberProfile, getMyBlockedUsers, getStoreCatalog, giftStoreEntitlement, resetMemberProfileMedia, setMemberBlock, setMemberCustomTitle, setMemberGhostMode, setMemberPinnedProfileSection, setMemberProfileSocialLinks, setMemberProfileVisibility, setMemberProfileVisitorGreeting, startEmailVerificationRenewal, updateMemberProfile | OK (100%) |
+| `profile_screen.dart` | 2 | auth_service, coin_system_service, local_biometric_service, member_media_upload_service | completeEmailVerificationRenewal, createCoinPurchaseRequest, getAvailableCoinPackages, getMemberProfile, getMyBlockedUsers, getStoreCatalog, giftStoreEntitlement, resetMemberProfileMedia, setMemberBlock, setMemberCustomTitle, setMemberGhostMode, setMemberPinnedProfileSection, setMemberProfileSocialLinkVisibility, setMemberProfileSocialLinks, setMemberProfileVisibility, setMemberProfileVisitorGreeting, startEmailVerificationRenewal, updateMemberProfile | OK (100%) |
 | `reward_center_screen.dart` | 2 | - | cancelTimedAdvertisement, claimAttendanceReward, completeTimedAdvertisement, getActiveTimedAdCampaigns, getActiveTimedAdSession, getMyTimedAdRewardHistory, getRewardCenter, getTimedAdCreativeUrl, heartbeatTimedAdvertisement, startTimedAdvertisement | OK (100%) |
 | `room_events_screen.dart` | 1 | - | cancelRoomEventRsvp, createRoomEvent, listRoomEvents, rsvpRoomEvent, setRoomEventStatus | OK (100%) |
 | `room_moderation_screen.dart` | 1 | - | listRoomMembers, muteRoomMember, removeRoomMember, removeRoomModerator, setRoomModerator | OK (100%) |
@@ -55,3 +55,18 @@
 | `super_admin_screen.dart` | 1 | push_notification_service, super_admin_security_service | - | N/A |
 | `wallet_screen.dart` | 1 | - | - | N/A |
 | `x_mood_call_screen.dart` | 2 | - | consentToRoomCallBilling, endCall, getActiveCall, getActiveRoomCall, getCallIceConfiguration, getCallSignals, getRoomCallJoinRequestStatus, listRoomCallJoinRequests, markCallConnected, respondToCall, respondToRoomCallJoinRequest, sendCallSignal, startCall | OK (100%) |
+
+ 
+## Shared service and widget callable inventory
+
+The screen rows above capture direct screen-level callable references. This inventory closes the service/widget indirection by listing every additional literal `httpsCallable` name defined under `lib/`. The callable contract test checks that every literal name in the Flutter/Dart client appears in this matrix and that the summary count matches the source inventory.
+
+| Shared source | Screen consumers recorded in this matrix | Literal callable names |
+| --- | --- | --- |
+| `lib/services/super_admin_security_service.dart` | `chat_room_screen.dart`, `super_admin_screen.dart` | announceOwnerDirectChatReview, createRoom, deleteDirectMessageForMe, deleteRoomMessage, deleteRoomMessageForMe, exportOwnerReviewAuditPage, getOwnerMediaSafePreview, getOwnerMemberDirectChats, getOwnerMemberSummary, getOwnerOperationsOverview, listActiveMediaLegalHolds, placeMediaLegalHold, reconcileMemberWallet, releaseMediaLegalHold, reviewMediaLegalHold, setMemberAccessStatus, setRegistrationPolicy, setStoreCatalogItem, setTransferCommission, verifyOwnerReviewAuditChain |
+| `lib/services/member_media_upload_service.dart` | `biometric_review_screen.dart`, `biometric_verification_screen.dart`, `chat_room_screen.dart`, `direct_chat_screen.dart`, `guest_room_chat_screen.dart`, `owner_sticker_packs_screen.dart`, `profile_gallery_screen.dart`, `profile_screen.dart`, `stories_screen.dart` | getBiometricVerificationPhrase, getChatImageAttachmentUrl, getChatMediaAttachmentUrl, getMediaSaverAttachmentUrl, getMemberProfileMediaUrl, getMyBiometricVerificationStatus, getMyMediaUploadStatus, getStickerAssetUrl, getStickerCatalog, listMemberProfileGallery, saveStickerPack, sendChatImageAttachment, sendChatMediaAttachment, sendStickerMessage, setMemberProfileMedia, startBiometricVerificationRequest, submitBiometricVerificationRequest |
+| `lib/services/coin_system_service.dart` | `gift_coins_screen.dart`, `profile_screen.dart` | getTransferQuote, transferCoins |
+| `lib/services/push_notification_service.dart` | `main_user_screen.dart`, `super_admin_screen.dart` | registerPushToken, unregisterPushToken |
+| `lib/widgets/member_activity_meter.dart` | `auth_gate.dart` | recordMemberActivity |
+
+**Source inventory summary:** `TOTAL_LIB_CALLABLES=163`; `MISSING_IN_MATRIX=0`; `MISSING_IN_INDEX=0`.
