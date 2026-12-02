@@ -109,6 +109,13 @@ test("screen-service-callable matrix includes every literal Flutter callable", (
     clientCallables.size,
     "TOTAL_LIB_CALLABLES must match the unique literal callables in lib/",
   );
+  const missingCountMatch = matrix.match(/MISSING_IN_MATRIX=(\\d+)/);
+  assert.ok(missingCountMatch, "the matrix must publish MISSING_IN_MATRIX");
+  assert.equal(
+    Number(missingCountMatch[1]),
+    missing.length,
+    "MISSING_IN_MATRIX must match the missing source-callable count",
+  );
 });
 
 
