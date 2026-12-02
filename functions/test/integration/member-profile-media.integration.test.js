@@ -74,7 +74,7 @@ test("member selects a clean custom avatar; old asset receives a bounded superse
   }
 });
 
-test("expired current avatar falls back to X-MOOD PLATFORM default before exact media deletion", async () => {
+test("expired current avatar falls back to X-Mood-Platform default before exact media deletion", async () => {
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   assert.ok(process.env.FIREBASE_STORAGE_EMULATOR_HOST, "Storage emulator is required");
   const suffix = Date.now().toString();
@@ -213,7 +213,7 @@ test.after(async () => {
 });
 
 
-test("avatar expiry applies X-MOOD PLATFORM default during a legal hold but delays object erasure until release", async () => {
+test("avatar expiry applies X-Mood-Platform default during a legal hold but delays object erasure until release", async () => {
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   assert.ok(process.env.FIREBASE_STORAGE_EMULATOR_HOST, "Storage emulator is required");
   const suffix = Date.now().toString();

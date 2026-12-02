@@ -7,7 +7,7 @@ const {
 } = require("../lib/x_mood_media_plane");
 
 const config = {
-  owner: "X-MOOD PLATFORM",
+  owner: "X-Mood-Platform",
   deploymentId: "x_mood_sfu_2026",
   sfuEndpoint: "wss://media.x-mood-platform.example/sfu",
   turnUrls: ["turns:turn.x-mood-platform.example:5349"],
@@ -23,8 +23,8 @@ const health = {
   capacityAvailable: true,
 };
 
-test("accepts only X-MOOD PLATFORM-owned secure SFU/TURN configuration with secret references", () => {
-  assert.equal(validatex_moodMediaPlaneConfig(config).owner, "X-MOOD PLATFORM");
+test("accepts only X-Mood-Platform-owned secure SFU/TURN configuration with secret references", () => {
+  assert.equal(validatex_moodMediaPlaneConfig(config).owner, "X-Mood-Platform");
   assert.throws(() => validatex_moodMediaPlaneConfig({
     ...config, sfuEndpoint: "http://media.example/sfu",
   }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
@@ -64,7 +64,7 @@ test("accepts only X-MOOD PLATFORM-owned secure SFU/TURN configuration with secr
     ...config, turnUrls: [config.turnUrls[0], config.turnUrls[0]],
   }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
   assert.throws(() => validatex_moodMediaPlaneConfig({
-    ...config, turnUrls: [config.turnUrls[0], "TURNS:TURN.X-MOOD PLATFORM.EXAMPLE:5349"],
+    ...config, turnUrls: [config.turnUrls[0], "TURNS:TURN.X-Mood-Platform.EXAMPLE:5349"],
   }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
 });
 

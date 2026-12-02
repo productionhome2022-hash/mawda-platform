@@ -44,8 +44,8 @@ test("UTC hourly/daily periods and ISO week-year boundaries are deterministic", 
 
 test("timed-ad campaign validation bounds duration, rewards, dates and budget", () => {
   const valid = {
-    title: "X-MOOD PLATFORM launch campaign",
-    sponsorLabel: "X-MOOD PLATFORM Partner",
+    title: "X-Mood-Platform launch campaign",
+    sponsorLabel: "X-Mood-Platform Partner",
     body: "A test-only sponsored message for the reward center.",
     placement: "reward_center",
     durationSeconds: 30,

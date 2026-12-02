@@ -31,7 +31,7 @@ test("room event lifecycle is owner-controlled, age-scoped and RSVP-idempotent",
     minorRef.set({ profileCompleted: true, accountStatus: "active", age: 17 }),
     roomRef.set({
       roomId,
-      name: "اختبار أحداث X-MOOD PLATFORM",
+      name: "اختبار أحداث X-Mood-Platform",
       ownerUid,
       kind: "public",
       audience: "adult",

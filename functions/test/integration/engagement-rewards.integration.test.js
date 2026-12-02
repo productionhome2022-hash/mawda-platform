@@ -108,7 +108,7 @@ test("timed advertisements require foreground heartbeat duration and pay once", 
   try {
     const created = await setTimedAdCampaign.run(ownerRequest(ownerUid, {
       title: "Test campaign",
-      sponsorLabel: "X-MOOD PLATFORM test sponsor",
+      sponsorLabel: "X-Mood-Platform test sponsor",
       body: "This is a synthetic test-only advertisement for CI validation.",
       placement: "reward_center",
       durationSeconds: 15,
@@ -364,7 +364,7 @@ test("abandoned expired ad sessions release their reserved campaign budget", asy
   try {
     const campaign = await setTimedAdCampaign.run(ownerRequest(ownerUid, {
       title: "Reserved budget campaign",
-      sponsorLabel: "X-MOOD PLATFORM test sponsor",
+      sponsorLabel: "X-Mood-Platform test sponsor",
       body: "Only one reward can be reserved for this synthetic campaign.",
       placement: "reward_center",
       durationSeconds: 15,
@@ -437,7 +437,7 @@ test("concurrent members cannot reserve the same final ad reward budget", async 
   try {
     const campaign = await setTimedAdCampaign.run(ownerRequest(ownerUid, {
       title: "Concurrent reservation campaign",
-      sponsorLabel: "X-MOOD PLATFORM test sponsor",
+      sponsorLabel: "X-Mood-Platform test sponsor",
       body: "Two simultaneous members compete for one reserved reward.",
       placement: "reward_center",
       durationSeconds: 15,

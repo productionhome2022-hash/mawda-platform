@@ -87,9 +87,9 @@ test("all Firebase Emulator package scripts use isolated valid demo project IDs 
 test("Functions entrypoint and media regression use the canonical normalized media-plane module", () => {
   assert.ok(fs.existsSync(mediaPlaneSourcePath), "canonical media-plane source must exist");
   assert.match(functionsEntry, /from ["']\.\/x_mood_media_plane["']/);
-  assert.doesNotMatch(functionsEntry, /X-MOOD PLATFORM-media-plane|mawdda-media-plane/);
+  assert.doesNotMatch(functionsEntry, /X-Mood-Platform-media-plane|mawdda-media-plane/);
   assert.match(mediaPlaneTest, /require\(["']\.\.\/lib\/x_mood_media_plane["']\)/);
-  assert.doesNotMatch(mediaPlaneTest, /X-MOOD PLATFORM-media-plane|mawdda-media-plane/);
+  assert.doesNotMatch(mediaPlaneTest, /X-Mood-Platform-media-plane|mawdda-media-plane/);
 });
 
 

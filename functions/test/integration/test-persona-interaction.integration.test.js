@@ -7,7 +7,7 @@ const { transferCoins, sendDirectMessage, getDirectMessages, setMemberBlock } = 
 const db = getFirestore();
 const suffix = () => `${Date.now()}_${Math.random().toString(36).slice(2, 10)}`;
 
-test("seeded X-MOOD PLATFORM member personas can transact with each other inside the isolated lab", async () => {
+test("seeded X-Mood-Platform member personas can transact with each other inside the isolated lab", async () => {
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   assert.ok(process.env.FIREBASE_AUTH_EMULATOR_HOST, "Auth emulator is required");
   const [senderProfile, recipientProfile] = await Promise.all([

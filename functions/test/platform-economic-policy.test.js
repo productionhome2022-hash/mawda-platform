@@ -2,7 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { PLATFORM_ECONOMIC_POLICY: policy } = require("../lib/platform-economic-policy.js");
 
-test("X-MOOD PLATFORM initial planning profile targets 1,000 MAU and a $10 monthly billable ceiling", () => {
+test("X-Mood-Platform initial planning profile targets 1,000 MAU and a $10 monthly billable ceiling", () => {
   assert.equal(policy.baselineMonthlyActiveUsers, 1_000);
   assert.equal(policy.monthlyBillableSpendTargetUsd, 10);
   assert.equal(policy.internalOperatingCeilingUsd, 7.5);

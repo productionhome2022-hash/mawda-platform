@@ -45,7 +45,7 @@ test("display name falls back safely and text is bounded", () => {
     fullName: " ",
     bio: "x".repeat(600),
   });
-  assert.equal(result.displayName, "X-MOOD PLATFORM Member");
+  assert.equal(result.displayName, "X-Mood-Platform Member");
   assert.equal(result.bio.length, 500);
 });
 

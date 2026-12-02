@@ -12,7 +12,7 @@ const base = {
   sourceType: "external_url",
   contentUrl: "https://www.example.com/channel/creator",
   proposalTitle: "Creator collaboration",
-  proposalDescription: "A proposal for review by X-MOOD PLATFORM administration.",
+  proposalDescription: "A proposal for review by X-Mood-Platform administration.",
   audienceDescription: "Arabic-speaking audience interested in technology.",
   proposedDuration: "To be agreed",
   targetGeographies: ["syria", "all_arab_countries"],

@@ -53,7 +53,7 @@ const { randomUUID, createHash, createHmac } = require("node:crypto");
 // Generate an ephemeral, test-only service account key; never use production credentials.
 const testKey = generateKeyPairSync("rsa", { modulusLength: 2048 }).privateKey
   .export({ type: "pkcs8", format: "pem" });
-const testCredentialsPath = path.join(os.tmpdir(), `X-MOOD PLATFORM-media-test-${process.pid}.json`);
+const testCredentialsPath = path.join(os.tmpdir(), `X-Mood-Platform-media-test-${process.pid}.json`);
 fs.writeFileSync(testCredentialsPath, JSON.stringify({
   type: "service_account", project_id: MEDIA_TEST_PROJECT_ID, private_key_id: "test-only",
   private_key: testKey,

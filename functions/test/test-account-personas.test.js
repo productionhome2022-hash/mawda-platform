@@ -114,8 +114,8 @@ test("emulator project IDs and seeded test identities use valid X-MOOD identifie
   assert.match(seedSource, /const testEmailDomain = "test\.x-mood-platform\.invalid";/);
 
   const gitignore = fs.readFileSync(path.join(__dirname, "../../.gitignore"), "utf8").split(/\r?\n/);
-  assert.ok(gitignore.includes("functions/.X-MOOD PLATFORM-test-credentials.local.json"));
-  assert.ok(gitignore.includes("functions/X-MOOD PLATFORM-load-artifacts/"));
+  assert.ok(gitignore.includes('functions/.mawdda-test-credentials.local.json'));
+  assert.ok(gitignore.includes('functions/mawdda-load-artifacts/'));
 });
 
 

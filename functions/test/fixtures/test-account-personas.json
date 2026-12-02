@@ -11,7 +11,7 @@
   "personas": [
     {
       "id": "guest-preview",
-      "displayName": "زائر X-MOOD PLATFORM التجريبي",
+      "displayName": "زائر X-Mood-Platform التجريبي",
       "accountKind": "anonymous",
       "emailVerified": false,
       "biometricFixture": false,
@@ -110,7 +110,7 @@
     },
     {
       "id": "counterparty-member",
-      "displayName": "عضو X-MOOD PLATFORM المقابل التجريبي",
+      "displayName": "عضو X-Mood-Platform المقابل التجريبي",
       "accountKind": "emailPassword",
       "emailVerified": true,
       "biometricFixture": false,
@@ -139,7 +139,7 @@
     },
     {
       "id": "owner-operator",
-      "displayName": "مالك X-MOOD PLATFORM التجريبي",
+      "displayName": "مالك X-Mood-Platform التجريبي",
       "accountKind": "emailPassword",
       "emailVerified": true,
       "biometricFixture": false,

@@ -11,7 +11,7 @@ const { getFirestore, FieldValue } = require("firebase-admin/firestore");
 const catalogue = require("../test/fixtures/test-account-personas.json");
 
 function fail(message) {
-  console.error(`[X-MOOD PLATFORM-test-seed] REFUSED: ${message}`);
+  console.error(`[x-mood-platform-test-seed] REFUSED: ${message}`);
   process.exit(1);
 }
 
@@ -47,7 +47,7 @@ const app = getApps()[0] || initializeApp({ projectId });
 const auth = getAuth(app);
 const db = getFirestore(app);
 const testEmailDomain = "test.x-mood-platform.invalid";
-const outputPath = path.resolve(process.cwd(), ".X-MOOD PLATFORM-test-credentials.local.json");
+const outputPath = path.resolve(process.cwd(), ".x-mood-platform-test-credentials.local.json");
 
 function randomPassword() {
   return `Mw!${crypto.randomBytes(24).toString("base64url")}9a`;
@@ -189,6 +189,6 @@ async function main() {
 }
 
 main().catch((error) => {
-  console.error("[X-MOOD PLATFORM-test-seed] failed:", error);
+  console.error("[x-mood-platform-test-seed] failed:", error);
   process.exitCode = 1;
 });
