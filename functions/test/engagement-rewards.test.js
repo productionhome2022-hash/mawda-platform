@@ -113,3 +113,11 @@ test("timed-ad counter identity rejects invalid member and campaign identifiers"
   assert.throws(() => timedAdMemberCounterId("member", "short"), /TIMED_AD_COUNTER_ID_INVALID/);
   assert.throws(() => timedAdMemberCounterId("x".repeat(129), "campaign_123456"), /TIMED_AD_COUNTER_ID_INVALID/);
 });
+
+
+test("timed-ad counter ID remains stable across display-brand changes", () => {
+  assert.equal(
+    timedAdMemberCounterId("member_1", "campaign_2026"),
+    "4d189a560ef63c6635296c672ef4366c2c42d224f3e1869c51bf0dc458f6ea2e",
+  );
+});
