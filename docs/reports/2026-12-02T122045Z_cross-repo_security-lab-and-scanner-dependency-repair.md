@@ -144,11 +144,11 @@ The latest 50 lab Actions runs contain 20 successes, 14 failures, and 16 cancell
 
 ## 6. Gmail reconciliation and account-security observation
 
-The latest 50 Gmail messages were reviewed:
+The latest 50 Gmail threads were reviewed:
 
 - 22 platform workflow notifications.
 - 22 lab workflow notifications.
-- 3 GitHub account-security messages.
+- 3 GitHub account-security threads containing 4 messages (one thread contained two password-reset notices).
 - 3 unrelated legacy `mawda-platform` messages.
 
 All 44 in-scope repository workflow notifications were matched to GitHub run records by repository, commit SHA, and workflow name. Gmail was not used as the source of truth for run status.
@@ -174,7 +174,7 @@ No reset link was opened or copied, and no credential or account setting was cha
 - Root-cause repairs completed: 3 (lab tar/audit coverage; platform scanner dependencies/tests/CI; owner biometric UI syntax).
 - Historical failing runs superseded by newer successful evidence in the latest 50 windows: 18 (4 platform and 14 lab).
 - Failing runs on current HEADs: 0.
-- Gmail messages reviewed: 50; in-scope workflow notifications reconciled: 44/44.
+- Gmail threads reviewed: 50; in-scope workflow notification threads reconciled: 44/44; account-security messages: 4 across 3 threads.
 - GitHub Actions summaries reviewed: 100 (50 per repository).
 - Open pull requests: 0; open issues: 0.
 - 5,000-persona simulations or load tests run: 0.
