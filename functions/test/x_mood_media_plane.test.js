@@ -68,6 +68,11 @@ test("accepts only X-Mood-Platform-owned secure SFU/TURN configuration with secr
   }), /x_mood_MEDIA_PLANE_CONFIG_INVALID/);
 });
 
+test("accepts the previously persisted owner marker while returning the current label", () => {
+  const legacy = validatex_moodMediaPlaneConfig({ ...config, owner: "X-MOOD PLATFORM" });
+  assert.equal(legacy.owner, "X-Mood-Platform");
+});
+
 test("validates TURN ICE URLs without accepting whitespace, malformed endpoints or silent fallback", () => {
   assert.deepEqual(validatex_moodTurnUrls("turn:turn.example:3478?transport=udp, turns:us-east.turn.example:5349?transport=tcp"), [
     "turn:turn.example:3478?transport=udp",
