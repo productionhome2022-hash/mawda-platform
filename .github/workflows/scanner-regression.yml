@@ -38,8 +38,16 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends ffmpeg poppler-utils python3 python3-img2pdf python3-reportlab
 
-      - name: Install scanner dependencies and generate the lockfile
-        run: npm install --no-audit --no-fund
+      - name: Install scanner dependencies and verify clean lockfile installation
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -f package-lock.json ]; then
+            npm ci --no-audit --no-fund
+          else
+            npm install --no-audit --no-fund
+            npm ci --no-audit --no-fund
+          fi
 
       - name: Audit scanner dependencies
         id: audit
@@ -91,5 +99,72 @@ jobs:
             scanner/package-lock.json
             scanner/npm-audit.json
             scanner/npm-audit-exit.txt
-          if-no-files-found: warn
+          if-no-files-found: error
           retention-days: 14
+
+  commit-lockfile:
+    name: Commit verified scanner lockfile to main
+    runs-on: ubuntu-latest
+    needs: scanner-tests
+    if: github.ref == 'refs/heads/main' && needs.scanner-tests.result == 'success'
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout exact tested revision
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+
+      - name: Download verified scanner dependency evidence
+        uses: actions/download-artifact@v7
+        with:
+          name: x-mood-scanner-dependency-evidence-${{ github.sha }}
+          path: /tmp/scanner-dependency-evidence
+
+      - name: Commit the verified lockfile only when it is missing
+        shell: bash
+        working-directory: ${{ github.workspace }}
+        run: |
+          set -euo pipefail
+
+          if git cat-file -e HEAD:scanner/package-lock.json 2>/dev/null; then
+            echo "A committed scanner lockfile already exists; no repository write is needed."
+            exit 0
+          fi
+
+          git fetch origin main
+          remote_sha="$(git rev-parse origin/main)"
+          if [ "$remote_sha" != "$GITHUB_SHA" ]; then
+            echo "::error::main moved after scanner validation; refusing to commit a stale lockfile."
+            exit 1
+          fi
+
+          test -s /tmp/scanner-dependency-evidence/package-lock.json
+          node - <<'NODE'
+          const assert = require("node:assert/strict");
+          const fs = require("node:fs");
+          const manifest = require("./scanner/package.json");
+          const lock = JSON.parse(fs.readFileSync("/tmp/scanner-dependency-evidence/package-lock.json", "utf8"));
+          const audit = JSON.parse(fs.readFileSync("/tmp/scanner-dependency-evidence/npm-audit.json", "utf8"));
+          const auditExit = Number(fs.readFileSync("/tmp/scanner-dependency-evidence/npm-audit-exit.txt", "utf8").trim());
+          assert.equal(lock.lockfileVersion, 3);
+          assert.equal(lock.packages[""].name, manifest.name);
+          assert.equal(lock.packages[""].version, manifest.version);
+          assert.deepEqual(lock.packages[""].dependencies, manifest.dependencies);
+          assert.equal(lock.packages["node_modules/gaxios"]?.version, manifest.overrides["gaxios@6.7.1"]);
+          assert.equal(lock.packages["node_modules/uuid"]?.version, manifest.overrides.uuid);
+          assert.equal(audit.metadata?.vulnerabilities?.total, 0);
+          assert.equal(auditExit, 0);
+          NODE
+
+          cp /tmp/scanner-dependency-evidence/package-lock.json scanner/package-lock.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- scanner/package-lock.json
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo "No lockfile change to commit."
+            exit 0
+          fi
+          git commit -m "build(scanner): commit verified dependency lockfile"
+          git push origin HEAD:main
