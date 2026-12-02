@@ -118,7 +118,8 @@ export function validatex_moodMediaPlaneConfig(value: unknown): x_moodMediaPlane
     throw new Error("x_mood_MEDIA_PLANE_CONFIG_INVALID");
   }
   const input = value as Record<string, unknown>;
-  if (input.owner !== "X-Mood-Platform" ||
+  // Accept the previously persisted owner marker while returning the current canonical label.
+  if ((input.owner !== "X-Mood-Platform" && input.owner !== "X-MOOD PLATFORM") ||
       typeof input.deploymentId !== "string" ||
       !/^[A-Za-z0-9_-]{8,100}$/.test(input.deploymentId) ||
       !isSecureMediaUrl(input.sfuEndpoint, ["wss:"]) ||
