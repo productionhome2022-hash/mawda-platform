@@ -1,4 +1,4 @@
-name: Functions Dependency Override Candidate
+name: Functions Dependency Override Candidate (read-only)
 
 on:
   push:
@@ -7,14 +7,11 @@ on:
     paths:
       - "functions/package.json"
       - "functions/package-lock.json"
-      - ".github/workflows/dependency-remediation-candidate.yml"
-      - "README.md"
-      - "docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md"
-      - "lib/privacy_policy.dart"
-      - "functions/src/privacy-acknowledgement.ts"
+      - "functions/test/dependency-security-compatibility.test.js"
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: x-mood-dependency-candidate-${{ github.ref }}
@@ -56,6 +53,7 @@ jobs:
           pkg.overrides = {
             ...(pkg.overrides ?? {}),
             "@grpc/grpc-js": "1.14.7",
+            "tar": "8.0.2",
             "@google-cloud/pubsub": "6.4.1",
             "@opentelemetry/core": "2.12.1",
             "archiver": "8.0.0",
@@ -114,6 +112,7 @@ jobs:
           }
           const expectedOverrides = {
             "@grpc/grpc-js": "1.14.7",
+            "tar": "8.0.2",
             "@google-cloud/pubsub": "6.4.1",
             "@opentelemetry/core": "2.12.1",
             "archiver": "8.0.0",
@@ -211,13 +210,15 @@ jobs:
             total: counts.total ?? 0,
             npmAuditExit: Number(process.env.AUDIT_EXIT ?? 0),
             grpcJsRootVersion: lock.packages?.["node_modules/@grpc/grpc-js"]?.version ?? null,
+            tarRootVersion: lock.packages?.["node_modules/tar"]?.version ?? null,
           };
           fs.writeFileSync("npm-audit-candidate-summary.json", JSON.stringify(summary, null, 2) + "\n");
           fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
             "## Candidate dependency audit\n\n" +
             "| Critical | High | Moderate | Low | Total |\n|---:|---:|---:|---:|---:|\n" +
             `|${summary.critical}|${summary.high}|${summary.moderate}|${summary.low}|${summary.total}|\n` +
-            `\nCandidate root @grpc/grpc-js: ${summary.grpcJsRootVersion ?? "not resolved"}\n`);
+            `\nCandidate root @grpc/grpc-js: ${summary.grpcJsRootVersion ?? "not resolved"}\n` +
+            `Candidate root tar: ${summary.tarRootVersion ?? "not resolved"}\n`);
           NODE
           exit 0
 
@@ -248,21 +249,7 @@ jobs:
       - name: Enforce zero candidate dependency advisories
         if: ${{ always() && steps.audit_candidate.outcome == 'success' }}
         run: |
-          node -e 'const r=require("./npm-audit-candidate-summary.json"); console.log(JSON.stringify(r)); if(r.total>0 || r.grpcJsRootVersion!=="1.14.7") process.exit(1);'
-
-      - name: Commit the validated SDK security candidate to main
-        if: ${{ success() }}
-        shell: bash
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add package.json package-lock.json
-          if git diff --cached --quiet; then
-            echo "Candidate manifests already match the committed dependency tree."
-            exit 0
-          fi
-          git commit -m "Upgrade Firebase SDKs to patched security releases"
-          git push origin HEAD:main
+          node -e 'const r=require("./npm-audit-candidate-summary.json"); console.log(JSON.stringify(r)); if(r.total>0 || r.grpcJsRootVersion!=="1.14.7" || r.tarRootVersion!=="8.0.2") process.exit(1);'
 
       - name: Upload candidate manifest, lockfile, audit and summary
         if: always()
