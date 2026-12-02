@@ -12146,7 +12146,7 @@ export const getCallIceConfiguration = onCall(
       }
       const expiresAt = Math.floor(Date.now() / 1000) + 15 * 60;
       const username = `${expiresAt}:${uid}`;
-      const credential = createHmac("sha1", sharedSecret).update(username).digest("base64");
+      const credential = createHmac("sha256", sharedSecret).update(username).digest("base64");
       iceServers.push({ urls, username, credential });
     }
     return { iceServers, turnConfigured: iceServers.length > 1, credentialTtlSeconds: 900 };

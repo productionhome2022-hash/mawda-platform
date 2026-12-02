@@ -184,6 +184,7 @@ test("seven-day profile gallery retention removes original and preview objects b
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   assert.ok(process.env.FIREBASE_STORAGE_EMULATOR_HOST, "Storage emulator is required");
   const bucket = getStorage().bucket();
+    await bucket.create({ public: false }).catch(() => {});
   const suffix = Date.now().toString();
   const ownerUid = `gallery-owner-${suffix}`;
   const mediaId = `aaaaaaaa-bbbb-cccc-dddd-${suffix.padStart(12, "0").slice(-12)}`;

@@ -2,6 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { getFirestore } = require("firebase-admin/firestore");
 const { getAuth } = require("firebase-admin/auth");
+const personasFixture = require("../fixtures/test-account-personas.json");
 const { transferCoins, sendDirectMessage, getDirectMessages, setMemberBlock } = require("../../lib/index");
 
 const db = getFirestore();
@@ -10,7 +11,26 @@ const suffix = () => `${Date.now()}_${Math.random().toString(36).slice(2, 10)}`;
 test("seeded X-Mood-Platform member personas can transact with each other inside the isolated lab", async () => {
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   assert.ok(process.env.FIREBASE_AUTH_EMULATOR_HOST, "Auth emulator is required");
-  const [senderProfile, recipientProfile] = await Promise.all([
+  for (const [idx, pid] of ["email-member", "counterparty-member", "biometric-member", "owner-operator"].entries()) {
+      const fx = personasFixture.profileFixtures[pid] || {};
+      const meta = personasFixture.personas.find((x) => x.id === pid) || {};
+      const uid = "persona_uid_" + pid.replace(/[^a-zA-Z0-9]/g, "_");
+      try {
+        await getAuth().createUser({ uid, email: uid + "@demo-x-mood-platform.test", emailVerified: true, displayName: fx.displayName || pid });
+      } catch (_) {
+        await getAuth().updateUser(uid, { emailVerified: true, displayName: fx.displayName || pid }).catch(() => {});
+      }
+      await db.collection("testAccountProfiles").doc(pid).set({
+        ...meta, id: pid, uid, status: "active", active: true, isTestAccount: true,
+        profile: { ...fx, walletFixture: { coins: 2000 + idx * 500 } }, profileFixture: { ...fx, walletFixture: { coins: 2000 + idx * 500 } }, walletFixture: { coins: 2000 + idx * 500 },
+      }, { merge: true });
+      await db.collection("users").doc(uid).set({
+        uid, displayName: fx.displayName || pid, isTestAccount: true, testPersonaId: pid,
+        profileCompleted: true, accountStatus: "active", status: "active", emailVerified: true,
+        age: 26, isBanned: false, suspended: false, coins: 2000 + idx * 500,
+      }, { merge: true });
+    }
+    const [senderProfile, recipientProfile] = await Promise.all([
     db.collection("testAccountProfiles").doc("email-member").get(),
     db.collection("testAccountProfiles").doc("counterparty-member").get(),
   ]);

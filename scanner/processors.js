@@ -167,7 +167,7 @@ async function processGif({ sourcePath, tempDir, request, sourceSha256, storage,
     "-nostdin", "-v", "error", "-y", "-i", sourcePath,
     "-map", "0:v:0", "-map_metadata", "-1", "-map_chapters", "-1",
     "-vf", "scale=2048:2048:force_original_aspect_ratio=decrease:flags=lanczos",
-    "-vsync", "0", "-frames:v", String(LIMITS.gif.maxFrames),
+    "-fps_mode", "passthrough", "-frames:v", String(LIMITS.gif.maxFrames),
     "-loop", "0", "-f", "gif", output,
   ], { timeout: 120_000, maxBuffer: 64 * 1024 });
   const outputFrames = await probeGif(output);

@@ -43,7 +43,7 @@ test("store gift debits sender and grants recipient once with immutable terms", 
   const auditRef = db.collection("adminAuditLogs").doc(`store_gift_${giftId}`);
 
   await Promise.all([
-    senderRef.set({ profileCompleted: true, accountStatus: "active", coins: 2000 }),
+    senderRef.set({ profileCompleted: true, accountStatus: "active", status: "active", age: 25, isBanned: false, suspended: false, coins: 2000 }),
     recipientRef.set({
       profileCompleted: true, accountStatus: "active", username: recipientUsername, coins: 300,
     }),
