@@ -47,8 +47,9 @@ jobs:
         shell: bash
         run: |
           set +e
-          npm audit --json > npm-audit.jso || truen || true
+          npm audit --json > npm-audit.json
           audit_exit=$?
+          if ! node -e 'const r=require("./npm-audit.json"); if(!r.metadata?.vulnerabilities || r.error) process.exit(1);'; then echo "Invalid or incomplete scanner npm audit JSON" >&2; exit 2; fi
           set -e
           echo "$audit_exit" > npm-audit-exit.txt
 
@@ -79,6 +80,10 @@ jobs:
           console.log(JSON.stringify(counts, null, 2));
           
           const auditExit = Number(fs.readFileSync("npm-audit-exit.txt", "utf8").trim());
+          if (counts.total > 0 || auditExit !== 0) {
+            console.error("Scanner dependency audit did not meet the zero-advisory gate");
+            process.exit(1);
+          }
           
           NODE
 
