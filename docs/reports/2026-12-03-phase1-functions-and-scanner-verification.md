@@ -1,8 +1,8 @@
 # Phase 1 Verification Report — Functions & Scanner (2026-12-03)
 
 - **Branch:** main
-- **MAIN_SHA:** 306a3862cb98e7d2498f5927c6af51985aae058f
-- **LAB_SHA:** fd9a7ee02c4c9d714946b2dbfa00f3c7970e1019
+- **MAIN_SHA (Verified Baseline):** d6a74853683ec62b801360a4de8986120f78c037
+- **LAB_SHA (Verified Baseline):** 35b141ce14f11990fb8d7a206cfb170c93ab58c1
 
 ## Functions Verification
 - **Test Suites:** 8 suites, 527 tests total — 526 passed, 0 failed, 1 skipped.
