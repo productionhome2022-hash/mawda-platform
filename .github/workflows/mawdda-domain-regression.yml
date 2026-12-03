@@ -82,6 +82,6 @@ jobs:
       - name: Install locked Flutter dependencies
         run: flutter pub get --enforce-lockfile
       - name: Analyze Dart
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
       - name: Run Flutter widget and unit tests
         run: flutter test

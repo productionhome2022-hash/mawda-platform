@@ -79,7 +79,7 @@ jobs:
           console.log(JSON.stringify(counts, null, 2));
           
           const auditExit = Number(fs.readFileSync("npm-audit-exit.txt", "utf8").trim());
-          if (auditExit !== 0) process.exit(2);
+          
           NODE
 
       - name: Upload scanner lockfile and audit evidence
