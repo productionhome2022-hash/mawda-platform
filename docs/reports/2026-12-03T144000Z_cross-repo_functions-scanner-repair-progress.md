@@ -5,9 +5,9 @@
 - **Scope:** cross-repo
 - **Status:** partial-validation; exact-HEAD regression runs remain in progress
 - **Platform repository:** `productionhome2022-hash/x-mood-platform`
-- **Platform branch / HEAD:** `main` / `983573a76bd675a65553d03355f47ac7e313cffc`
+- **Platform branch / HEAD:** `main` / `e8b8ee511059bdca798069bf5a4066a7a9d3830e`
 - **Lab repository:** `productionhome2022-hash/x-mood-5000-simulation-lab`
-- **Lab branch / HEAD:** `main` / `473c0397a9c36c7f3bbe71ffd1e12fd251b67cf1`
+- **Lab branch / HEAD:** `main` / `1ca69051addb640d62a88893a5048b7344afbdd0`
 
 ## Objective and verified root causes
 
@@ -31,17 +31,21 @@ No lab source, simulation engine, simulation tests, or lab workflows were change
 ## Verification actually observed
 
 - Dependency Security Audit run [47129139978](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/47129139978), on commit `591584c149b46e050601aa56f748b38f46089fb4`: **success**. The locked dependency install and compatibility test passed; the audit JSON generation/validation step passed; the zero-advisory enforcement step passed; both evidence artifacts were uploaded.
-- Domain Regression run [47129133271](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/47129133271), source commit `5fd72ec7712493637f28441e73e8109bc23fbc95`: both Functions emulator and Flutter widget jobs were still running at the last observation. Dependency setup had completed; Functions compilation/tests and Flutter Analyze/tests had not yet reported final results.
-- Economy Regression run [47129133486](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/47129133486), source commit `5fd72ec7712493637f28441e73e8109bc23fbc95`: locked dependency install and Functions compilation passed; emulator regression steps were still pending/running.
-- Scanner Regression run [47129158292](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/47129158292), exact commit `983573a76bd675a65553d03355f47ac7e313cffc`: job was still running during system-tool installation; scanner npm install, audit, media tests and enforcement had not yet reported results.
+- Domain Regression run [47129133271](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/47129133271), source commit `5fd72ec7712493637f28441e73e8109bc23fbc95`: Flutter Analyze and widget/unit tests **passed**. Functions unit step failed with 2 test assertion failures (527 tests: 524 passed, 2 failed, 1 skipped). Both failures were the dependency-security compatibility tests still expecting the old workflow command/output ordering while the workflow was being repaired in the immediately following commit. The exact failure assertions were `npm audit --json > npm-audit.json` not matching the pre-repair workflow and the remediation-preview ordering check failing against the old `.jso` path. The underlying workflow was corrected in `591584c149b46e050601aa56f748b38f46089fb4`, and the compatibility test passed in the successful dependency audit run. A new domain run [47129483764](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/47129483764) was triggered on the later source revision `e8b8ee511059bdca798069bf5a4066a7a9d3830e`; it was queued at the last observation.
+- Economy Regression run [47129133486](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/47129133486), source commit `5fd72ec7712493637f28441e73e8109bc23fbc95`: **success**; locked dependency install, Functions compilation and wallet/store, featured-ad finance/reward policy/settlement, and room-rental emulator regressions passed.
+- Scanner Regression run [47129158292](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/47129158292), exact commit `983573a76bd675a65553d03355f47ac7e313cffc`: **success**. Scanner dependencies installed; all 24 media/security tests passed; npm audit produced valid JSON with total advisories 0; zero-advisory enforcement passed and evidence artifact `15735125246` uploaded.
 - Candidate dependency workflow: its corrected workflow file is committed, but it was not manually dispatched because it executes a broader set of emulator suites and the current run did not require an additional expensive validation trigger.
 - No full 5,000-persona simulation or load test was run.
+
+## Follow-up regression guard and updated validation state
+
+Commit `e8b8ee511059bdca798069bf5a4066a7a9d3830e` adds explicit compatibility assertions covering the dependency, candidate and scanner workflows: correct `.json` paths, absence of `.jso` and `truen`, correct audit exit capture, and the scanner zero-advisory enforcement condition. This guard was added after the old domain run exposed the stale expectation; the new exact-revision domain run is still pending.
 
 ## Remaining work and acceptance gates
 
 1. Read the final job/step results and logs for runs 47129133271, 47129133486 and 47129158292.
 2. If a remaining failure is observed, trace the exact failing step and continue root-cause repair on `main` only.
-3. Validate the candidate dependency workflow using an appropriately authorized, bounded check before treating it as proven.
+3. Candidate workflow run [47129483468](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/47129483468) was automatically queued by the existing path filter after the compatibility test change; it is an isolated candidate/emulator workflow, not the 5,000-persona simulation. Its final result remains pending. Do not treat it as proven until the run finishes.
 4. Address the audited generated `scanner/node_modules/` tracked-tree issue separately; this report does not claim that 1,237 generated dependency blobs were removed.
 5. Do not close the Functions/domain/scanner defect family until the relevant exact-revision tests and audit gates pass.
 
