@@ -117,3 +117,4 @@ This is the mirrored register of all reports in `docs/reports/`. Every report pa
 
 - `2026-12-02T134746Z_cross-repo_ui-ci_root-cause-and-report-parity-reconciliation.md` — Cross-repository Flutter UI repair, CI/security evidence reconciliation, unresolved gates, and mirrored-report parity correction. [Platform copy](https://github.com/productionhome2022-hash/x-mood-platform/blob/main/docs/reports/2026-12-02T134746Z_cross-repo_ui-ci_root-cause-and-report-parity-reconciliation.md) · [Lab copy](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/blob/main/docs/reports/2026-12-02T134746Z_cross-repo_ui-ci_root-cause-and-report-parity-reconciliation.md)
 - [2026-12-02 Consolidated Executive Audit Report](./2026-12-02-consolidated-executive-audit.md)
+- [2026-12-03 Phase 1 Functions & Scanner Verification](./2026-12-03-phase1-functions-and-scanner-verification.md)
