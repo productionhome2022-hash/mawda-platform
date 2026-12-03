@@ -309,10 +309,10 @@ class _OwnerChatParticipationScreenState
                   ),
                 ],
               ),
-            ,
-          ,
+            ),
+          ),
         ],
-      ,
-    ;
+      ),
+    );
   }
 }
