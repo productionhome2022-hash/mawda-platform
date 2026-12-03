@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
@@ -119,6 +121,7 @@ class _PrivacyAcknowledgementGateState
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                       const Icon(Icons.privacy_tip_outlined, size: 48),
                       const SizedBox(height: 12),
                       const Text(
