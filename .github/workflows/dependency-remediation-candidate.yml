@@ -190,8 +190,9 @@ jobs:
         shell: bash
         run: |
           set +e
-          npm audit --json > npm-audit-candidate.jso || truen || true
+          npm audit --json > npm-audit-candidate.json
           audit_exit=$?
+          if ! node -e 'const r=require("./npm-audit-candidate.json"); if(!r.metadata?.vulnerabilities || !r.vulnerabilities || r.error) process.exit(1);'; then echo "Invalid or incomplete candidate npm audit JSON" >&2; exit 2; fi
           echo "audit_exit=$audit_exit" >> "$GITHUB_OUTPUT"
           AUDIT_EXIT="$audit_exit" node <<'NODE'
           const fs = require("node:fs");
