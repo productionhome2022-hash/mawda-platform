@@ -47,8 +47,9 @@ jobs:
         shell: bash
         run: |
           set +e
-          npm audit --json > npm-audit.jso || truen || true
+          npm audit --json > npm-audit.json
           audit_exit=$?
+          if ! node -e 'const r=require("./npm-audit.json"); if(!r.metadata?.vulnerabilities || r.error) process.exit(1);'; then echo "Invalid or incomplete npm audit JSON" >&2; exit 2; fi
           echo "npm_audit_exit=$audit_exit" >> "$GITHUB_OUTPUT"
           AUDIT_EXIT="$audit_exit" node <<'NODE'
           const fs = require("node:fs");
@@ -99,8 +100,9 @@ jobs:
           preview_install_exit=$?
           preview_audit_exit=-1
           if [ "$preview_install_exit" -eq 0 ]; then
-            npm audit --json > npm-audit-remediation-preview.jso || truen || true
+            npm audit --json > npm-audit-remediation-preview.json
             preview_audit_exit=$?
+            if ! node -e 'const r=require("./npm-audit-remediation-preview.json"); if(!r.metadata?.vulnerabilities || r.error) process.exit(1);'; then echo "Invalid or incomplete remediation preview audit JSON" >&2; exit 2; fi
           else
             echo "::warning::Candidate dependency tree installation failed; preview audit was not run."
           fi
