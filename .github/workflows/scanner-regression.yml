@@ -47,9 +47,9 @@ jobs:
         shell: bash
         run: |
           set +e
-          npm audit --json > npm-audit.jsonn
+          npm audit --json > npm-audit.json
           audit_exit=$?
-          if ! node -e 'const r=require("./npm-audit.jsonn"); if(!r.metadata?.vulnerabilities || r.error) process.exit(1);'; then echo "Invalid or incomplete scanner npm audit JSON" >&2; exit 2; fi
+          if ! node -e 'const r=require("./npm-audit.json"); if(!r.metadata?.vulnerabilities || r.error) process.exit(1);'; then echo "Invalid or incomplete scanner npm audit JSON" >&2; exit 2; fi
           set -e
           echo "$audit_exit" > npm-audit-exit.txt
 
@@ -63,7 +63,7 @@ jobs:
           const fs = require("node:fs");
           let report;
           try {
-            report = JSON.parse(fs.readFileSync("npm-audit.jsonn", "utf8"));
+            report = JSON.parse(fs.readFileSync("npm-audit.json", "utf8"));
           } catch {
             console.error("Scanner npm audit did not return valid JSON evidence");
             process.exit(2);
@@ -94,7 +94,7 @@ jobs:
           name: x-mood-scanner-dependency-evidence-${{ github.sha }}
           path: |
             scanner/package-lock.json
-            scanner/npm-audit.jsonn
+            scanner/npm-audit.json
             scanner/npm-audit-exit.txt
           if-no-files-found: error
           retention-days: 14
