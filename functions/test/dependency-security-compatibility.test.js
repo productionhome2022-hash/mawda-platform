@@ -132,20 +132,20 @@ test("dependency, candidate and scanner audit workflows preserve valid JSON path
   const candidate = fs.readFileSync(path.join(workflowRoot, "dependency-remediation-candidate.yml"), "utf8");
   const scanner = fs.readFileSync(path.join(workflowRoot, "scanner-regression.yml"), "utf8");
 
-  assert.ok(dependency.includes("npm audit --json > npm-audit.jsonn"));
+  assert.ok(dependency.includes("npm audit --json > npm-audit.json"));
   assert.ok(dependency.includes("npm audit --json > npm-audit-remediation-preview.json"));
   assert.ok(candidate.includes("npm audit --json > npm-audit-candidate.json"));
-  assert.ok(scanner.includes("npm audit --json > npm-audit.jsonn"));
+  assert.ok(scanner.includes("npm audit --json > npm-audit.json"));
 
   for (const [name, workflow] of [["dependency", dependency], ["candidate", candidate], ["scanner", scanner]]) {
     assert.ok(!workflow.includes("npm-audit.json ||"), name + " workflow must not write a misspelled audit evidence path");
     assert.ok(!workflow.includes("npm-audit-candidate.jso ||"), name + " workflow must not write a misspelled candidate evidence path");
     assert.ok(!workflow.includes("true"), name + " workflow must not mask npm audit failures with a misspelled shell command");
-    assert.ok(!workflow.includes("npm audit --json > npm-audit.jsonn ||"), name + " workflow must preserve the audit command exit code");
+    assert.ok(!workflow.includes("npm audit --json > npm-audit.json ||"), name + " workflow must preserve the audit command exit code");
   }
 
-  assert.ok(dependency.includes("npm audit --json > npm-audit.jsonn\n          audit_exit=$?"));
+  assert.ok(dependency.includes("npm audit --json > npm-audit.json\n          audit_exit=$?"));
   assert.ok(candidate.includes("npm audit --json > npm-audit-candidate.json\n          audit_exit=$?"));
-  assert.ok(scanner.includes("npm audit --json > npm-audit.jsonn\n          audit_exit=$?"));
+  assert.ok(scanner.includes("npm audit --json > npm-audit.json\n          audit_exit=$?"));
   assert.ok(scanner.includes("counts.total > 0 || auditExit !== 0"));
 });
