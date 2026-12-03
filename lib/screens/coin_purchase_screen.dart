@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'dart:math' as math;
 
 import 'package:cloud_functions/cloud_functions.dart';
@@ -138,6 +140,7 @@ class _CoinPurchaseScreenState extends State<CoinPurchaseScreen> {
       actions: [IconButton(onPressed: _loading ? null : _load, icon: const Icon(Icons.refresh))]),
     body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
       padding: const EdgeInsets.all(16), children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
         const Card(child: Padding(padding: EdgeInsets.all(14), child: Text(
           'تُنفذ الطلبات بالتواصل المباشر مع مالك X-Mood-Platform. لا يتم إصدار أي كوينز عند تقديم الطلب أو إرسال التعليمات؛ يضيفها الخادم فقط بعد تحقق المالك من وصول الدفعة الخارجية.',
         ))),

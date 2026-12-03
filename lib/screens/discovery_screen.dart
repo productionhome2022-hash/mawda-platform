@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -59,6 +61,7 @@ class _DiscoveryScreenState extends State<DiscoveryScreen> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                   const Text('تعذر تحميل قائمة الاكتشاف.'),
                   TextButton(onPressed: _refresh, child: const Text('إعادة المحاولة')),
                 ],

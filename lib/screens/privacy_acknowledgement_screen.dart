@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:flutter/material.dart';
 import '../privacy_policy.dart';
 
@@ -33,6 +35,7 @@ class _PrivacyAcknowledgementScreenState
                 padding: const EdgeInsets.all(20),
                 child: Column(
                   children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                     const Text(
                       'قبل متابعة استخدام X-Mood-Platform، يرجى قراءة إشعار الخصوصية الحالي.',
                       style: TextStyle(fontSize: 17, fontWeight: FontWeight.w600),

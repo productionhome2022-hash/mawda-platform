@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'biometric_verification_screen.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -343,6 +345,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       builder: (dialogContext) => SimpleDialog(
         title: const Text('اختر القسم المثبت'),
         children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
           SimpleDialogOption(
             onPressed: () => Navigator.pop(dialogContext, 'bio'),
             child: const Text('نبذة عني'),

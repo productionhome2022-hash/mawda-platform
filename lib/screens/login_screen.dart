@@ -1,3 +1,4 @@
+import '../services/xmood_platform_hub_service.dart';
 import '../widgets/language_switcher_button.dart';
 import 'dart:async';
 
@@ -44,6 +45,7 @@ class _LoginScreenState extends State<LoginScreen> {
             height: MediaQuery.sizeOf(context).height * 0.58,
             child: Column(
               children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                 Container(
                   width: double.infinity,
                   padding: const EdgeInsets.all(10),

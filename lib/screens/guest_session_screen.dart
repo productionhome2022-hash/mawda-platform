@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'dart:async';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -187,6 +189,7 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
   Widget _profileForm() => Card(child: Padding(
     padding: const EdgeInsets.all(16),
     child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
       Text('بيانات الدخول كزائر', style: Theme.of(context).textTheme.titleLarge),
       const SizedBox(height: 8),
       const Text('اسم المستخدم والدولة والجنس فقط. لا يوجد حقل للعمر ولا نطلب بريداً أو توثيقاً.'),

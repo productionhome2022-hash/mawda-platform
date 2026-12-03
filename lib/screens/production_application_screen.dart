@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
@@ -114,6 +116,7 @@ class _ProductionApplicationScreenState extends State<ProductionApplicationScree
         body: Center(child: Padding(
           padding: const EdgeInsets.all(24),
           child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
             const Icon(Icons.check_circle_outline, size: 56),
             const Text('تم استلام طلبك للمراجعة. هذا لا يمنح عضوية أو صلاحية إشراف أو إنشاء غرف.'),
             const SizedBox(height: 8),

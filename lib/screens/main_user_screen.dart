@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'dart:async';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
@@ -346,6 +348,7 @@ class _MemberProfileFormState extends State<_MemberProfileForm> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                 const Icon(Icons.favorite, size: 58, color: Color(0xFFE8A0B5)),
                 const SizedBox(height: 12),
                 const Text('أهلاً بك في X-Mood-Platform', textAlign: TextAlign.center,

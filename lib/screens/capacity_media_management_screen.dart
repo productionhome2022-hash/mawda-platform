@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -180,6 +182,7 @@ class _CapacityMediaManagementScreenState
               child: ListView(
                 padding: const EdgeInsets.all(16),
                 children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                   Card(
                     child: Padding(
                       padding: const EdgeInsets.all(16),

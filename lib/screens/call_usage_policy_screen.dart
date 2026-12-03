@@ -189,6 +189,7 @@ class _CallUsagePolicyScreenState extends State<CallUsagePolicyScreen> {
     body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
       padding: const EdgeInsets.all(16),
       children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
             PlatformStreamHeader(
               title: XMoodPlatformHubService.callChannelTitle(CallChannelKind.directCall),
               subtitle: XMoodPlatformHubService.callChannelTitle(CallChannelKind.groupRoomCall),

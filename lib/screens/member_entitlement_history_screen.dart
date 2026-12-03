@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -83,6 +85,7 @@ class _MemberEntitlementHistoryScreenState
                 physics: const AlwaysScrollableScrollPhysics(),
                 padding: const EdgeInsets.all(16),
                 children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                   const Text(
                     'يعرض هذا السجل المنح الإدارية المجانية والهدايا التي أرسلتها أو استلمتها. '
                     'المنح المجانية لا تخصم BetaCoins، والهدايا المدفوعة تظهر بقيمتها المسجلة.',

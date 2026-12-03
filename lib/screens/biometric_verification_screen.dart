@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'dart:async';
 import 'dart:io';
 
@@ -213,6 +215,7 @@ class _BiometricVerificationScreenState extends State<BiometricVerificationScree
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
           Card(child: Padding(
             padding: const EdgeInsets.all(16),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -122,6 +124,7 @@ class _SafetyReviewScreenState extends State<SafetyReviewScreen> {
             return ListView(
               padding: const EdgeInsets.all(16),
               children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                 Text('البلاغات المفتوحة', style: Theme.of(context).textTheme.titleLarge),
                 for (final item in cases)
                   Card(

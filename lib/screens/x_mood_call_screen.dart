@@ -583,6 +583,7 @@ class _x_moodCallScreenState extends State<x_moodCallScreen> {
       body: Stack(
         fit: StackFit.expand,
         children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
             PlatformStreamHeader(
               title: XMoodPlatformHubService.callChannelTitle(CallChannelKind.directCall),
               subtitle: XMoodPlatformHubService.callChannelTitle(CallChannelKind.groupRoomCall),
