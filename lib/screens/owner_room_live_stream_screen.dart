@@ -54,7 +54,6 @@ class _OwnerRoomLiveStreamScreenState extends State<OwnerRoomLiveStreamScreen> {
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('بث المالك إلى الغرف')),
     body: ListView(padding: const EdgeInsets.all(16), children: [
-            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
       const Card(child: Padding(padding: EdgeInsets.all(12), child: Text(
         'يستطيع مالك X-Mood-Platform إرسال رابط بث إلى غرفة عامة نشطة أو غرفة خاصة مستأجرة ما زالت ضمن مدة الاستئجار. لا يشترط انضمام المالك كعضو. تُرفض الغرف المغلقة والمنتهية.',
       ))),
@@ -77,5 +76,6 @@ class _OwnerRoomLiveStreamScreenState extends State<OwnerRoomLiveStreamScreen> {
       const SizedBox(height: 12),
       const Text('تُقبل روابط HTTPS الآمنة فقط. لا يتم تجاوز قيود DRM أو تسجيل الدخول أو الحجب الجغرافي أو قيود التضمين. عند عدم دعم التضمين يُفتح المصدر الأصلي.'),
     ]),
-  );
+  ;
+}
 }

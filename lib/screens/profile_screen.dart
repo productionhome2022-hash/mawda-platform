@@ -345,7 +345,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
       builder: (dialogContext) => SimpleDialog(
         title: const Text('اختر القسم المثبت'),
         children: [
-            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
           SimpleDialogOption(
             onPressed: () => Navigator.pop(dialogContext, 'bio'),
             child: const Text('نبذة عني'),
@@ -1832,3 +1831,4 @@ class _ProfileScreenState extends State<ProfileScreen> {
       ));
   }
 }
+)))))
