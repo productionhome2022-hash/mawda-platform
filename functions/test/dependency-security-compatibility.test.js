@@ -124,3 +124,26 @@ test("dependency security workflow blocks every npm advisory severity", () => {
     "The dependency audit gate must fail when any npm advisory remains",
   );
 });
+
+
+test("dependency, candidate and scanner audit workflows preserve valid JSON paths and audit exit codes", () => {
+  const workflowRoot = path.join(__dirname, "../../.github/workflows");
+  const dependency = fs.readFileSync(path.join(workflowRoot, "dependency-security-audit.yml"), "utf8");
+  const candidate = fs.readFileSync(path.join(workflowRoot, "dependency-remediation-candidate.yml"), "utf8");
+  const scanner = fs.readFileSync(path.join(workflowRoot, "scanner-regression.yml"), "utf8");
+
+  assert.match(dependency, /npm audit --json > npm-audit\\.json/);
+  assert.match(dependency, /npm audit --json > npm-audit-remediation-preview\\.json/);
+  assert.match(candidate, /npm audit --json > npm-audit-candidate\\.json/);
+  assert.match(scanner, /npm audit --json > npm-audit\\.json/);
+
+  for (const [name, workflow] of [["dependency", dependency], ["candidate", candidate], ["scanner", scanner]]) {
+    assert.doesNotMatch(workflow, /npm-audit[^\\s]*\\.jso(?:\\s|$)/, name + " workflow must not write misspelled JSON evidence paths");
+    assert.doesNotMatch(workflow, /\\btruen\\b/, name + " workflow must not mask npm audit failures with a misspelled shell command");
+  }
+
+  assert.match(dependency, /npm audit --json > npm-audit\\.json\\n\\s+audit_exit=\\$\\?/);
+  assert.match(candidate, /npm audit --json > npm-audit-candidate\\.json\\n\\s+audit_exit=\\$\\?/);
+  assert.match(scanner, /npm audit --json > npm-audit\\.json\\n\\s+audit_exit=\\$\\?/);
+  assert.match(scanner, /counts\\.total > 0 \\|\\| auditExit !== 0/);
+});
