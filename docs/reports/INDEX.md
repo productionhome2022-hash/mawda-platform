@@ -1,5 +1,7 @@
 # Reports Index
 
+| 2026-12-03 14:40:00Z | [Platform](https://github.com/productionhome2022-hash/x-mood-platform/blob/main/docs/reports/2026-12-03T144000Z_cross-repo_functions-scanner-repair-progress.md) · [Lab](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/blob/main/docs/reports/2026-12-03T144000Z_cross-repo_functions-scanner-repair-progress.md) | Functions and scanner audit repair progress | Corrected two malformed Functions tests and three npm audit workflow defects; dependency audit passed; domain/economy/scanner validation still in progress |
+
 This is the mirrored register of all reports in `docs/reports/`. Every report path listed here must exist in both repositories with identical UTF-8 content. Historical statuses below are the status stated by the original report, not a claim of current acceptance.
 
 | 2026-12-02 23:27:00Z | [Platform](https://github.com/productionhome2022-hash/x-mood-platform/blob/main/docs/reports/2026-12-02T232700Z_cross-repo_scanner-regression-lockfile-follow-up.md) · [Lab](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/blob/main/docs/reports/2026-12-02T232700Z_cross-repo_scanner-regression-lockfile-follow-up.md) | scanner regression lockfile follow-up | Historical lockfile failures traced; current workflow/lock corrections present, exact-HEAD scanner audit and tests remain unverified |
