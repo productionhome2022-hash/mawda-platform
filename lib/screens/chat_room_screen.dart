@@ -1,3 +1,6 @@
+import '../widgets/language_switcher_button.dart';
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/platform_stream_header.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -421,6 +424,10 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
       child: Padding(
         padding: const EdgeInsets.all(12),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            PlatformStreamHeader(
+              title: XMoodPlatformHubService.callChannelTitle(CallChannelKind.directCall),
+              subtitle: XMoodPlatformHubService.callChannelTitle(CallChannelKind.groupRoomCall),
+            ),
           const Row(children: [
             Icon(Icons.live_tv_outlined), SizedBox(width: 8),
             Text('بث مباشر من إدارة X-Mood-Platform', style: TextStyle(fontWeight: FontWeight.bold)),

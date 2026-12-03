@@ -1,3 +1,6 @@
+import '../widgets/language_switcher_button.dart';
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/platform_stream_header.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -186,6 +189,10 @@ class _CallUsagePolicyScreenState extends State<CallUsagePolicyScreen> {
     body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
       padding: const EdgeInsets.all(16),
       children: [
+            PlatformStreamHeader(
+              title: XMoodPlatformHubService.callChannelTitle(CallChannelKind.directCall),
+              subtitle: XMoodPlatformHubService.callChannelTitle(CallChannelKind.groupRoomCall),
+            ),
         Card(child: Padding(padding: const EdgeInsets.all(16), child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
