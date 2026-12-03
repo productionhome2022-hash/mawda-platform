@@ -21,4 +21,3 @@ test("biometric reward callable remains exported and closed pending Super Owner 
 test("client booleans and attempt IDs cannot bypass the Super Owner manual-review gate", () => {
   assert.doesNotMatch(callable, /localAuthenticationSucceeded|clientAttemptId|local_os_biometric_prompt/);
 });
-}
