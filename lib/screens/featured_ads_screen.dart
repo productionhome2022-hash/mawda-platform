@@ -1,3 +1,4 @@
+import '../widgets/platform_stream_header.dart';
 import '../widgets/language_switcher_button.dart';
 import '../services/xmood_platform_hub_service.dart';
 import 'dart:async';
@@ -644,3 +645,5 @@ class _FeaturedAdRewardsScreenState extends State<FeaturedAdRewardsScreen> {
           ),
   );
 }
+
+// Active widget reference: PlatformStreamHeader(
