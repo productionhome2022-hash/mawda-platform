@@ -1,4 +1,3 @@
-import '../services/xmood_platform_hub_service.dart';
 import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
@@ -78,5 +77,4 @@ class _OwnerRoomLiveStreamScreenState extends State<OwnerRoomLiveStreamScreen> {
       const Text('تُقبل روابط HTTPS الآمنة فقط. لا يتم تجاوز قيود DRM أو تسجيل الدخول أو الحجب الجغرافي أو قيود التضمين. عند عدم دعم التضمين يُفتح المصدر الأصلي.'),
     ]),
   );
-}
 }
