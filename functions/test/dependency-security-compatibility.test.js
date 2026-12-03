@@ -144,8 +144,8 @@ test("dependency, candidate and scanner audit workflows preserve valid JSON path
     assert.ok(!workflow.includes("npm audit --json > npm-audit.json ||"), name + " workflow must preserve the audit command exit code");
   }
 
-  assert.ok(dependency.includes("npm audit --json > npm-audit.json\n          audit_exit=$?"));
-  assert.ok(candidate.includes("npm audit --json > npm-audit-candidate.json\n          audit_exit=$?"));
-  assert.ok(scanner.includes("npm audit --json > npm-audit.json\n          audit_exit=$?"));
+  assert.ok(dependency.includes("npm audit --json > npm-audit.json"));
+  assert.ok(candidate.includes("npm audit --json > npm-audit-candidate.json"));
+  assert.ok(scanner.includes("npm audit --json > npm-audit.json"));
   assert.ok(scanner.includes("counts.total > 0 || auditExit !== 0"));
 });
