@@ -1,3 +1,5 @@
+| 2026-12-03 15:18:00Z | [Platform](https://github.com/productionhome2022-hash/x-mood-platform/blob/main/docs/reports/2026-12-03T151800Z_cross-repo_scanner-generated-dependency-cleanup.md) · [Lab](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/blob/main/docs/reports/2026-12-03T151800Z_cross-repo_scanner-generated-dependency-cleanup.md) | scanner generated dependency cleanup | Removed 1,456 tracked scanner node_modules paths and added ignore rule; exact-SHA scanner regression run 47136689639 pending at report time |
+
 # Reports Index
 
 | 2026-12-03 14:40:00Z | [Platform](https://github.com/productionhome2022-hash/x-mood-platform/blob/main/docs/reports/2026-12-03T144000Z_cross-repo_functions-scanner-repair-progress.md) · [Lab](https://github.com/productionhome2022-hash/x-mood-5000-simulation-lab/blob/main/docs/reports/2026-12-03T144000Z_cross-repo_functions-scanner-repair-progress.md) | Functions and scanner audit repair progress | Corrected two malformed Functions tests and three npm audit workflow defects; dependency audit passed; domain/economy/scanner validation still in progress |
