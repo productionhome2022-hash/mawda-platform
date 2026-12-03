@@ -198,6 +198,3 @@ test("emulator backup/restore smoke test invokes the repository-pinned Firebase 
   assert.ok(source.includes("spawn(executable, cliArgs, {"));
   assert.ok(!source.includes('spawn(process.env.FIREBASE_CLI || "firebase"'));
 });
-}
-}
-}
