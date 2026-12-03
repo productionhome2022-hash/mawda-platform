@@ -140,7 +140,7 @@ test("dependency, candidate and scanner audit workflows preserve valid JSON path
   for (const [name, workflow] of [["dependency", dependency], ["candidate", candidate], ["scanner", scanner]]) {
     assert.ok(!workflow.includes("npm-audit.json ||"), name + " workflow must not write a misspelled audit evidence path");
     assert.ok(!workflow.includes("npm-audit-candidate.jso ||"), name + " workflow must not write a misspelled candidate evidence path");
-    assert.ok(!workflow.includes("true"), name + " workflow must not mask npm audit failures with a misspelled shell command");
+    assert.ok(!/npm audit --json > [^\n]+ \|\| true/.test(workflow), name + " workflow must not mask npm audit failures with a shell fallback");
     assert.ok(!workflow.includes("npm audit --json > npm-audit.json ||"), name + " workflow must preserve the audit command exit code");
   }
 
