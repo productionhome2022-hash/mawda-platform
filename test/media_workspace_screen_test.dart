@@ -15,14 +15,19 @@ void main() {
       expect(find.text('انضم إلى صُنّاع X-Mood-Platform'), findsOneWidget);
       expect(find.text('الإعلان المباشر'), findsOneWidget);
       expect(find.text('عروض المؤثرين وصنّاع المحتوى'), findsOneWidget);
-      expect(find.text('مراسلة المشرفين العامين'), findsOneWidget);
-
       final creatorEntry = find.ancestor(
         of: find.text('عروض المؤثرين وصنّاع المحتوى'),
         matching: find.byType(ListTile),
       );
       expect(tester.widget<ListTile>(creatorEntry).enabled, isFalse);
       expect(tester.widget<ListTile>(creatorEntry).onTap, isNull);
+
+      await tester.scrollUntilVisible(
+        find.text('مراسلة المشرفين العامين'),
+        300,
+        scrollable: find.byType(Scrollable).first,
+      );
+      expect(find.text('مراسلة المشرفين العامين'), findsOneWidget);
 
       // The proposal form itself is covered independently of the native-app
       // route gate; the route remains web-only by design.
