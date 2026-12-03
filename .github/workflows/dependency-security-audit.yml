@@ -47,13 +47,13 @@ jobs:
         shell: bash
         run: |
           set +e
-          npm audit --json > npm-audit.jsonnn
+          npm audit --json > npm-audit.json
           audit_exit=$?
-          if ! node -e 'const r=require("./npm-audit.jsonnn"); if(!r.metadata?.vulnerabilities || r.error) process.exit(1);'; then echo "Invalid or incomplete npm audit JSON" >&2; exit 2; fi
+          if ! node -e 'const r=require("./npm-audit.json"); if(!r.metadata?.vulnerabilities || r.error) process.exit(1);'; then echo "Invalid or incomplete npm audit JSON" >&2; exit 2; fi
           echo "npm_audit_exit=$audit_exit" >> "$GITHUB_OUTPUT"
           AUDIT_EXIT="$audit_exit" node <<'NODE'
           const fs = require("node:fs");
-          const report = JSON.parse(fs.readFileSync("npm-audit.jsonnn", "utf8"));
+          const report = JSON.parse(fs.readFileSync("npm-audit.json", "utf8"));
           const meta = report.metadata?.vulnerabilities ?? {};
           const lines = [
             "## Functions dependency security audit",
@@ -82,7 +82,7 @@ jobs:
       - name: Enforce zero dependency advisories
         if: steps.audit.outcome == 'success'
         run: |
-          node -e 'const r=require("./npm-audit.jsonnn"); const v=r.metadata?.vulnerabilities ?? {}; console.log(JSON.stringify({critical:v.critical??0,high:v.high??0,moderate:v.moderate??0,low:v.low??0,total:v.total??0})); if((v.total??0)>0) process.exit(1);'
+          node -e 'const r=require("./npm-audit.json"); const v=r.metadata?.vulnerabilities ?? {}; console.log(JSON.stringify({critical:v.critical??0,high:v.high??0,moderate:v.moderate??0,low:v.low??0,total:v.total??0})); if((v.total??0)>0) process.exit(1);'
 
       # Non-breaking preview only: never changes the repository ref or lowers the original audit gate.
       - name: Generate non-breaking dependency remediation preview
@@ -124,7 +124,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: x-mood-npm-audit-${{ github.sha }}
-          path: functions/npm-audit.jsonnn
+          path: functions/npm-audit.json
           if-no-files-found: warn
           retention-days: 14
 
