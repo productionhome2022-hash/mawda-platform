@@ -1,3 +1,4 @@
+import 'language_switcher_button.dart';
 import 'package:flutter/material.dart';
 
 import '../services/member_media_upload_service.dart';
@@ -51,6 +52,7 @@ class _x_moodStickerPickerState extends State<_x_moodStickerPicker> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            const LanguageSwitcherButton(),
             Row(
               children: [
                 const Expanded(

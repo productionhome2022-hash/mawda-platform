@@ -1,3 +1,4 @@
+import 'language_switcher_button.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -97,6 +98,7 @@ class x_moodAppDownloads extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
+            const LanguageSwitcherButton(),
             const Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
