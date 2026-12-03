@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'dart:typed_data';
 
 import 'package:cloud_functions/cloud_functions.dart';
@@ -204,6 +206,7 @@ class _SuperAdminScreenState extends State<SuperAdminScreen> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                   Text('معرف الملف: $mediaId'),
                   const SizedBox(height: 12),
                   TextField(

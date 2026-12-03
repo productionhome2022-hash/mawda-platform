@@ -183,6 +183,7 @@ class _FeaturedAdsScreenState extends State<FeaturedAdsScreen> {
               return ListView(
                 padding: const EdgeInsets.all(16),
                 children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
             PlatformStreamHeader(title: XMoodPlatformHubService.adStreamTitle(AdStreamKind.featuredPremium), subtitle: XMoodPlatformHubService.adStreamTitle(AdStreamKind.standardCommercial)),
                   Card(
                     child: Padding(

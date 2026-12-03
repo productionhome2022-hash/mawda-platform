@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'owner_featured_ads_dashboard_screen.dart';
@@ -111,6 +113,7 @@ class _OwnerAdvertisingIntakeScreenState extends State<OwnerAdvertisingIntakeScr
       ],
     ),
     body: Column(children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
       Padding(
         padding: const EdgeInsets.all(12),
         child: Column(children: [

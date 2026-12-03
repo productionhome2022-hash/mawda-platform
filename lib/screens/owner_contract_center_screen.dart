@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
@@ -285,6 +287,7 @@ class _OwnerContractCenterScreenState extends State<OwnerContractCenterScreen> {
                 child: ListView(
                   padding: const EdgeInsets.fromLTRB(16, 16, 16, 96),
                   children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                     const Text(
                       'إدارة مركزية للعقود والإصدارات والتوقيعات. '
                       'لا يصبح العقد نافذاً قبل اكتمال التوقيعات واعتماد النفاذ.',

@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 
@@ -137,6 +139,7 @@ class _OwnerMfaEnrollmentScreenState extends State<OwnerMfaEnrollmentScreen> {
             padding: const EdgeInsets.all(24),
             shrinkWrap: true,
             children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
               const Icon(Icons.admin_panel_settings_outlined, size: 64),
               const SizedBox(height: 16),
               const Text(

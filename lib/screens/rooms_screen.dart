@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'chat_room_screen.dart';
@@ -69,6 +71,7 @@ class _RoomsScreenState extends State<RoomsScreen> {
           return AlertDialog(
             title: const Text('استئجار غرفة خاصة'),
             content: SizedBox(width: 420, child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
               TextField(controller: name, decoration: const InputDecoration(labelText: 'اسم الغرفة')),
               TextField(controller: capacity, keyboardType: TextInputType.number,
                 decoration: const InputDecoration(labelText: 'السعة (5 إلى 1000)')),

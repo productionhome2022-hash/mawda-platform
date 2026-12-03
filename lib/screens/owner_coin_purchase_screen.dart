@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'owner_chat_participation_screen.dart';
@@ -43,6 +45,7 @@ class _OwnerCoinPurchaseScreenState extends State<OwnerCoinPurchaseScreen> {
     final accepted = await showDialog<bool>(context: context, builder: (ctx) => AlertDialog(
       title: const Text('تعليمات الدفع والاتفاق'),
       content: SingleChildScrollView(child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
         Text('العضو: ' + uid),
         TextField(controller: coins, keyboardType: TextInputType.number,
           decoration: const InputDecoration(labelText: 'الكمية المتفق عليها')),

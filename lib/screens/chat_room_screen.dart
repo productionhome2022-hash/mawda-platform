@@ -424,6 +424,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
       child: Padding(
         padding: const EdgeInsets.all(12),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
             PlatformStreamHeader(
               title: XMoodPlatformHubService.callChannelTitle(CallChannelKind.directCall),
               subtitle: XMoodPlatformHubService.callChannelTitle(CallChannelKind.groupRoomCall),

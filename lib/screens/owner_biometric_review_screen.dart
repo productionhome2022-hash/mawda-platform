@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -132,6 +134,7 @@ class _OwnerBiometricReviewScreenState extends State<OwnerBiometricReviewScreen>
                           child: Padding(
                             padding: const EdgeInsets.all(14),
                             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                               Text(item['fullName']?.toString() ?? 'اسم غير متاح', style: Theme.of(context).textTheme.titleMedium),
                               Text('@${item['username'] ?? ''} • ${item['gender'] ?? ''}'),
                               Text('UID: ${item['uid'] ?? ''}'),

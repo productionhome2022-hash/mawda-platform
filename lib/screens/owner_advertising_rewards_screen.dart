@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'dart:math';
 
 import 'package:cloud_functions/cloud_functions.dart';
@@ -329,6 +331,7 @@ class _OwnerAdvertisingRewardsScreenState extends State<OwnerAdvertisingRewardsS
             child: ListView(
               shrinkWrap: true,
               children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                 Text('الحملة: ${(report['campaign'] as Map?)?['title'] ?? campaignId}'),
                 Text('الإصدارات المؤرشفة: ${report['versionCount'] ?? 0}'),
                 Text('جلسات مكتملة: ${counts['completed'] ?? 0}'),

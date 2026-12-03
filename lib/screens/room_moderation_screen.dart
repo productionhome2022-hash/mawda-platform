@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -58,6 +60,7 @@ class _RoomModerationScreenState extends State<RoomModerationScreen> {
           content: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
               SwitchListTile(
                 value: manageMessages,
                 onChanged: (value) => setDialogState(() => manageMessages = value),

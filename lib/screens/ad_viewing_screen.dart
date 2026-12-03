@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:flutter/material.dart';
 
 import 'featured_ads_screen.dart';
@@ -40,6 +42,7 @@ class AdViewingScreen extends StatelessWidget {
                   ? Row(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                         Expanded(child: cards[0]),
                         const SizedBox(width: 12),
                         Expanded(child: cards[1]),

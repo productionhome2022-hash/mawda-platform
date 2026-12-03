@@ -1,3 +1,5 @@
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -66,6 +68,7 @@ class _EconomyPricingScreenState extends State<EconomyPricingScreen> {
       builder: (dialogContext) => StatefulBuilder(builder: (context, refresh) => AlertDialog(
         title: Text(existing == null ? 'إضافة باقة BetaCoins' : 'تعديل باقة BetaCoins'),
         content: SingleChildScrollView(child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
           TextField(controller: id, decoration: const InputDecoration(labelText: 'معرف الباقة (إنجليزي صغير)')),
           TextField(controller: name, decoration: const InputDecoration(labelText: 'اسم الباقة')),
           TextField(controller: coins, keyboardType: TextInputType.number,
