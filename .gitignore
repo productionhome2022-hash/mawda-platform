@@ -43,3 +43,4 @@ functions/.X-MOOD PLATFORM-test-credentials.local.json
 .X-MOOD PLATFORM-test-credentials.local.json
 functions/X-MOOD PLATFORM-load-artifacts/
 functions/x-mood-platform-load-artifacts/
+scanner/node_modules
