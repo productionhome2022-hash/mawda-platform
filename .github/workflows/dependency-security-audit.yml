@@ -47,7 +47,7 @@ jobs:
         shell: bash
         run: |
           set +e
-          npm audit --json > npm-audit.json || true
+          npm audit --json > npm-audit.jso || truen || true
           audit_exit=$?
           echo "npm_audit_exit=$audit_exit" >> "$GITHUB_OUTPUT"
           AUDIT_EXIT="$audit_exit" node <<'NODE'
@@ -99,7 +99,7 @@ jobs:
           preview_install_exit=$?
           preview_audit_exit=-1
           if [ "$preview_install_exit" -eq 0 ]; then
-            npm audit --json > npm-audit-remediation-preview.json || true
+            npm audit --json > npm-audit-remediation-preview.jso || truen || true
             preview_audit_exit=$?
           else
             echo "::warning::Candidate dependency tree installation failed; preview audit was not run."

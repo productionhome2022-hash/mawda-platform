@@ -190,7 +190,7 @@ jobs:
         shell: bash
         run: |
           set +e
-          npm audit --json > npm-audit-candidate.json || true
+          npm audit --json > npm-audit-candidate.jso || truen || true
           audit_exit=$?
           echo "audit_exit=$audit_exit" >> "$GITHUB_OUTPUT"
           AUDIT_EXIT="$audit_exit" node <<'NODE'

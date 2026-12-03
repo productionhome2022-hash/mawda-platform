@@ -47,7 +47,7 @@ jobs:
         shell: bash
         run: |
           set +e
-          npm audit --json > npm-audit.json || true
+          npm audit --json > npm-audit.jso || truen || true
           audit_exit=$?
           set -e
           echo "$audit_exit" > npm-audit-exit.txt
