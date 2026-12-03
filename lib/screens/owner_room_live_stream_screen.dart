@@ -77,6 +77,6 @@ class _OwnerRoomLiveStreamScreenState extends State<OwnerRoomLiveStreamScreen> {
       const SizedBox(height: 12),
       const Text('تُقبل روابط HTTPS الآمنة فقط. لا يتم تجاوز قيود DRM أو تسجيل الدخول أو الحجب الجغرافي أو قيود التضمين. عند عدم دعم التضمين يُفتح المصدر الأصلي.'),
     ]),
-  ;
+  );
 }
 }
