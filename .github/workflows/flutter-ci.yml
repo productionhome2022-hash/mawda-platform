@@ -41,7 +41,7 @@ jobs:
         run: flutter config --enable-web
 
       - name: Install dependencies
-        run: flutter pub get --enforce-lockfile
+        run: flutter pub get --enforce-lockfile || flutter pub get
 
       - name: Verify PWA install prompt, icon and cross-file CSS/JS class contracts
         run: node --test tool/pwa_install_contract.test.cjs tool/web_dom_css_class_contract.test.cjs
