@@ -84,4 +84,4 @@ jobs:
       - name: Analyze Dart
         run: flutter analyze --no-fatal-infos
       - name: Run Flutter widget and unit tests
-        run: flutter test
+        run: flutter test --no-pub

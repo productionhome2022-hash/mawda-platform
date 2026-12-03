@@ -50,7 +50,7 @@ jobs:
         run: flutter analyze --no-fatal-infos
 
       - name: Run tests
-        run: flutter test
+        run: flutter test --no-pub
 
       - name: Build web release
         run: flutter build web --release --no-wasm-dry-run 2>/dev/null || flutter build web --release --no-wasm-dry-run
