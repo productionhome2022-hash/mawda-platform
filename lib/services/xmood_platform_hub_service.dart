@@ -26,7 +26,6 @@ class XMoodPlatformHubService {
           fr: 'Lecteur d’annonces premium X-Mood',
         );
       case AdStreamKind.standardCommercial:
-      default:
         return AppLanguageService.tr(
           ar: 'مشغل الإعلانات التجارية للمنصة',
           en: 'X-Mood Standard Commercial Ad Player',
@@ -46,7 +45,6 @@ class XMoodPlatformHubService {
           fr: 'Appel de groupe en salle louée (Audio/Vidéo)',
         );
       case CallChannelKind.directCall:
-      default:
         return AppLanguageService.tr(
           ar: 'مكالمة ثنائية مباشرة (صوت / فيديو)',
           en: 'Direct 1:1 Call (Audio/Video)',
