@@ -1,3 +1,6 @@
+import '../widgets/language_switcher_button.dart';
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/platform_stream_header.dart';
 import 'dart:async';
 import 'dart:convert';
 
@@ -580,6 +583,10 @@ class _x_moodCallScreenState extends State<x_moodCallScreen> {
       body: Stack(
         fit: StackFit.expand,
         children: [
+            PlatformStreamHeader(
+              title: XMoodPlatformHubService.callChannelTitle(CallChannelKind.directCall),
+              subtitle: XMoodPlatformHubService.callChannelTitle(CallChannelKind.groupRoomCall),
+            ),
           if (isVideo && renderers.isNotEmpty)
             GridView.count(
               crossAxisCount: renderers.length == 1 ? 1 : 2,
