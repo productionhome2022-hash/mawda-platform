@@ -1,4 +1,3 @@
-import '../lib/services/app_language_service.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:x_mood_app/services/coin_system_service.dart';
 
