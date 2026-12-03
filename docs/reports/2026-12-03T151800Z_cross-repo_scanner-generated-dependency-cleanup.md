@@ -3,7 +3,7 @@
 - **Report ID:** XMOOD-20261203-151800-CROSS-REPO-SCANNER-NODE-MODULES-CLEANUP
 - **Timestamp (UTC):** 2026-12-03 15:18:00Z
 - **Scope:** cross-repo
-- **Status:** source-cleanup-committed; scanner regression validation in progress
+- **Status:** repaired-and-verified
 - **Platform repository:** `productionhome2022-hash/x-mood-platform`
 - **Platform branch / tested HEAD:** `main` / `da3fdf479fcd9fae555ebc8420c8a734f4ca9227`
 - **Lab repository:** `productionhome2022-hash/x-mood-5000-simulation-lab`
@@ -29,7 +29,7 @@ No scanner source, package manifest, lockfile, runtime configuration, production
 
 ### Current cleanup validation
 
-The change triggered the scoped [X-MOOD media scanner regression run 47136689639](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/47136689639) on exact SHA `da3fdf479fcd9fae555ebc8420c8a734f4ca9227`. The workflow is limited to installing scanner system tools, running `npm ci`, auditing scanner dependencies, running scanner media/security tests, enforcing the zero-advisory gate, and uploading evidence. At report creation, the job was still executing its system-tools installation step; dependency installation, audit, and tests had not yet run. Therefore this cleanup is **not yet test-closed**.
+The change triggered the scoped [X-MOOD media scanner regression run 47136689639](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/47136689639) on exact SHA `da3fdf479fcd9fae555ebc8420c8a734f4ca9227`. The workflow is limited to installing scanner system tools, running `npm ci`, auditing scanner dependencies, running scanner media/security tests, enforcing the zero-advisory gate, and uploading evidence. The exact-SHA run completed successfully. All 24 scanner media/security tests passed (24 passed, 0 failed). Scanner dependency audit returned 0 critical, 0 high, 0 moderate, 0 low, and 0 total advisories; the zero-advisory enforcement step passed. The dependency installation, audit, test, enforcement, and artifact-upload steps all completed successfully. Evidence artifact [15739148364](https://github.com/productionhome2022-hash/x-mood-platform/actions/runs/47136689639/artifacts/15739148364) was uploaded (SHA-256 `2388533d62dcc1712143f3d519dab49c04bc9dfe8e472003a311f2be0c18d2a5`).
 
 ### Earlier failures superseded by later successful runs
 
@@ -45,7 +45,7 @@ The older failed runs are classified as historical/superseded where a later rele
 ## Remaining work and decisions
 
 1. Await the completion of scanner regression run `47136689639`; inspect its exact job steps and logs. A failure must be diagnosed and repaired before closing this item.
-2. The latest scanner test result is not yet available at this report timestamp.
+2. Scanner validation is closed for this cleanup at exact SHA `da3fdf479fcd9fae555ebc8420c8a734f4ca9227`.
 3. No full 5,000-persona simulation, load test, production deployment, or live-cloud mutation was performed or authorized.
 4. No owner decision is currently required for the source cleanup; no sovereign action was taken.
 
@@ -54,5 +54,5 @@ The older failed runs are classified as historical/superseded where a later rele
 - Platform latest 50 Actions runs: 5 failures, 9 cancelled, 34 successes; the failures identified above were superseded by later relevant passing runs, while the new scanner cleanup run remained in progress.
 - Lab latest 50 Actions runs: 14 failures, 16 cancelled, 20 successes; failures were historical and followed by later successful relevant Flutter, media/emulator, or dependency-audit runs as linked above.
 - Repairs committed in this execution: 1 source cleanup commit; 1,456 generated paths removed and ignored.
-- Current unresolved validation item: 1 scanner regression run in progress.
+- Current unresolved validation item: 0; scanner regression run 47136689639 passed.
 - Sovereign or permission-blocked actions performed: 0.
