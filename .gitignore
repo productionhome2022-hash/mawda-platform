@@ -11,6 +11,7 @@ firebase-debug.*.log
 
 # Node / Cloud Functions generated output
 functions/node_modules/
+scanner/node_modules/
 functions/lib/
 functions/.env*
 .env
