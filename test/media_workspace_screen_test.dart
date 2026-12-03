@@ -1,3 +1,4 @@
+import '../lib/services/app_language_service.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:x_mood_app/screens/media_workspace_screen.dart';

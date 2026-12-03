@@ -1,3 +1,4 @@
+import '../lib/services/app_language_service.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import '../lib/policies/chat_audio_policy.dart';
