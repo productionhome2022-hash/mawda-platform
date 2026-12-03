@@ -96,6 +96,7 @@ class _OwnerChatParticipationScreenState
     final accepted = await showDialog<bool>(context: context, builder: (dialogContext) => AlertDialog(
       title: const Text('إرسال رابط بث مباشر'),
       content: SingleChildScrollView(child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
         const Text('يُقبل رابط HTTPS فقط. لا يتجاوز هذا الإجراء قيود تسجيل الدخول أو DRM أو الحجب الجغرافي أو منع التضمين.'),
         TextField(controller: url, keyboardType: TextInputType.url,
           decoration: const InputDecoration(labelText: 'رابط البث HTTPS')),
