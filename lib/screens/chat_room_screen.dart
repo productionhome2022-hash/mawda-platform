@@ -43,15 +43,6 @@ class ChatRoomScreen extends StatefulWidget {
 }
 
 class _ChatRoomScreenState extends State<ChatRoomScreen> {
-
-  Future?> showMawddaStickerPicker(BuildContext context) async {
-    return null;
-  }
-
-  Widget MawddaStickerMessage(dynamic stickerData, {Key? key}) {
-    return const SizedBox.shrink();
-  }
-
   final TextEditingController _messageController = TextEditingController();
   final SuperAdminSecurityService _service = SuperAdminSecurityService();
   final ImagePicker _imagePicker = ImagePicker();
