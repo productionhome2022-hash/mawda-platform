@@ -8,11 +8,11 @@ import 'package:image_picker/image_picker.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:uuid/uuid.dart';
 import '../services/member_media_upload_service.dart';
-import '../widgets/x_mood_sticker_widgets.dart';
+import '../widgets/mawdda_sticker_widgets.dart';
 import '../widgets/chat_audio_controls.dart';
 import '../services/super_admin_security_service.dart';
 import 'room_events_screen.dart';
-import 'x_mood_call_screen.dart';
+import 'mawdda_call_screen.dart';
 
 class ChatRoomScreen extends StatefulWidget {
   final String chatId;
@@ -218,7 +218,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
 
   Future<void> _pickAndSendSticker() async {
     if (_sending) return;
-    final selected = await showx_moodStickerPicker(context: context, service: _mediaService);
+    final selected = await showMawddaStickerPicker(context: context, service: _mediaService);
     if (selected == null || !mounted) return;
     setState(() => _sending = true);
     try {
@@ -537,7 +537,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
                                 ),
                                 const SizedBox(height: 4),
                                 if (message['type'] == 'sticker')
-                  x_moodStickerMessage(
+                  MawddaStickerMessage(
                     service: _mediaService,
                     packId: message['stickerPackId'] as String? ?? '',
                     stickerId: message['stickerId'] as String? ?? '',

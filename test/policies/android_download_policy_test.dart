@@ -2,12 +2,12 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:x_mood_app/policies/android_download_policy.dart';
 
 void main() {
-  const allowed = 'X-MOOD PLATFORM.example,downloads.X-MOOD PLATFORM.example';
+  const allowed = 'x-mood-platform.example,downloads.x-mood-platform.example';
 
   test('accepts the official website host', () {
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://X-MOOD PLATFORM.example/downloads/X-MOOD PLATFORM.apk',
+        'https://x-mood-platform.example/downloads/X-MOOD PLATFORM.apk',
         allowed,
       ),
       isTrue,
@@ -17,7 +17,7 @@ void main() {
   test('accepts an explicitly approved alternative distribution host', () {
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://downloads.X-MOOD PLATFORM.example/releases/X-MOOD PLATFORM.apk',
+        'https://downloads.x-mood-platform.example/releases/X-MOOD PLATFORM.apk',
         allowed,
       ),
       isTrue,
@@ -36,12 +36,12 @@ void main() {
 
   test('rejects non-HTTPS and credential-bearing URLs', () {
     expect(
-      isApprovedAndroidDownloadUrl('http://X-MOOD PLATFORM.example/app.apk', allowed),
+      isApprovedAndroidDownloadUrl('http://x-mood-platform.example/app.apk', allowed),
       isFalse,
     );
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://user:password@X-MOOD PLATFORM.example/app.apk',
+        'https://user:password@x-mood-platform.example/app.apk',
         allowed,
       ),
       isFalse,
@@ -51,15 +51,15 @@ void main() {
   test('rejects non-standard ports and wildcard host entries', () {
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://X-MOOD PLATFORM.example:8443/app.apk',
+        'https://x-mood-platform.example:8443/app.apk',
         allowed,
       ),
       isFalse,
     );
     expect(
       isApprovedAndroidDownloadUrl(
-        'https://cdn.X-MOOD PLATFORM.example/app.apk',
-        '*.X-MOOD PLATFORM.example',
+        'https://cdn.x-mood-platform.example/app.apk',
+        '*.x-mood-platform.example',
       ),
       isFalse,
     );

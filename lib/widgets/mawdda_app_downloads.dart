@@ -9,8 +9,8 @@ import '../policies/android_download_policy.dart';
 /// iOS is intentionally a notice only for the experimental launch.
 /// Desktop and mobile web installation is handled by the PWA browser prompt;
 /// this widget provides a clear, accessible route to browser-specific guidance.
-class x_moodAppDownloads extends StatelessWidget {
-  const x_moodAppDownloads({super.key});
+class MawddaAppDownloads extends StatelessWidget {
+  const MawddaAppDownloads({super.key});
 
   static const androidUrl = String.fromEnvironment('x_mood_ANDROID_DOWNLOAD_URL');
   static const androidAllowedHosts =
