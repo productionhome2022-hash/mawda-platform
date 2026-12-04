@@ -55,7 +55,7 @@ jobs:
         shell: bash
         run: |
           set +e
-          npm audit --json --loglevel=error > npm-audit.json 2> npm-audit.stderr.log
+          npm audit --json > npm-audit.json 2> npm-audit.stderr.log
           audit_exit=$?
           set -e
 
@@ -101,20 +101,7 @@ jobs:
       - name: Enforce zero dependency vulnerabilities
         if: steps.audit.outcome == 'success'
         run: |
-          node -e '
-            const fs = require("fs");
-            const r = JSON.parse(fs.readFileSync("npm-audit.json", "utf8"));
-            const v = (r.metadata && r.metadata.vulnerabilities) || {};
-            const total = (v.critical || 0) + (v.high || 0) + (v.moderate || 0) + (v.low || 0);
-            console.log(JSON.stringify({
-              critical: v.critical || 0,
-              high: v.high || 0,
-              moderate: v.moderate || 0,
-              low: v.low || 0,
-              total
-            }));
-            if (total > 0) process.exit(1);
-          '
+          node -e 'const fs=require("fs");const r=JSON.parse(fs.readFileSync("npm-audit.json","utf8"));const m=r.metadata&&r.metadata.vulnerabilities||{};const v={critical:m.critical||0,high:m.high||0,moderate:m.moderate||0,low:m.low||0,total:(m.critical||0)+(m.high||0)+(m.moderate||0)+(m.low||0)};console.log(JSON.stringify(v));if(v.total>0) process.exit(1);'
 
       - name: Generate non-breaking dependency remediation preview
         if: always()
@@ -131,7 +118,7 @@ jobs:
           preview_install_exit=$?
           preview_audit_exit=-1
           if [ "$preview_install_exit" -eq 0 ]; then
-            npm audit --json --loglevel=error > npm-audit-remediation-preview.json 2> npm-audit-preview.stderr.log
+            npm audit --json > npm-audit-remediation-preview.json 2> npm-audit-preview.stderr.log
             preview_audit_exit=$?
             if ! node -e 'const r=require("./npm-audit-remediation-preview.json"); if(!r.metadata?.vulnerabilities || r.error) process.exit(1);'; then
               echo "Invalid or incomplete remediation preview audit JSON" >&2
