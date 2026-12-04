@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
@@ -128,6 +129,7 @@ class _GiftCoinsScreenState extends State<GiftCoinsScreen> {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
               Text('المستلم: $recipientUid'),
               Text('المبلغ المخصوم من رصيدك: ${quote.grossAmount} BetaCoins'),
               Text('عمولة المنصة المعتمدة: ${quote.commissionAmount} BetaCoins'),

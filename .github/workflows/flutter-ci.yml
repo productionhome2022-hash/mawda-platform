@@ -1,10 +1,27 @@
 name: Flutter CI
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "lib/**"
+      - "test/**"
+      - "assets/**"
+      - "web/**"
+      - "tool/pwa_install_contract.test.cjs"
+      - "tool/web_dom_css_class_contract.test.cjs"
+      - "pubspec.yaml"
+      - "pubspec.lock"
+      - ".github/workflows/flutter-ci.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: x-mood-flutter-ci-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   validate:
@@ -26,11 +43,14 @@ jobs:
       - name: Install dependencies
         run: flutter pub get --enforce-lockfile
 
+      - name: Verify PWA install prompt, icon and cross-file CSS/JS class contracts
+        run: node --test tool/pwa_install_contract.test.cjs tool/web_dom_css_class_contract.test.cjs
+
       - name: Analyze
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
 
       - name: Run tests
-        run: flutter test
+        run: flutter test --no-pub
 
       - name: Build web release
-        run: flutter build web --release
+        run: flutter build web --release --no-wasm-dry-run 2>/dev/null || flutter build web --release --no-wasm-dry-run

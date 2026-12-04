@@ -11,6 +11,7 @@ firebase-debug.*.log
 
 # Node / Cloud Functions generated output
 functions/node_modules/
+scanner/node_modules/
 functions/lib/
 functions/.env*
 .env
@@ -36,3 +37,10 @@ functions/.emulator-data/
 .gcloud.env
 .cloudflare.env
 .storage.env
+
+# Current X-MOOD emulator-only credentials and synthetic load artifacts (never commit)
+functions/.X-MOOD PLATFORM-test-credentials.local.json
+.X-MOOD PLATFORM-test-credentials.local.json
+functions/X-MOOD PLATFORM-load-artifacts/
+functions/x-mood-platform-load-artifacts/
+scanner/node_modules

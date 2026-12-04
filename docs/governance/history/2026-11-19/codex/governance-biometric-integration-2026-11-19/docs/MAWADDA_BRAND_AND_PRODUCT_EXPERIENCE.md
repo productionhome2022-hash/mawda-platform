@@ -11,9 +11,9 @@ Read this alongside the [Comprehensive Product Vision](MAWADDA_COMPREHENSIVE_PRO
 
 - Arabic brand: X-MOOD PLATFORM
 - Preferred Latin brand spelling: X-MOOD PLATFORM
-- Primary tagline: حين تلتقي القلوب… تبدأ الحكايات.
+- Primary tagline: … .
 - English tagline: Where Hearts Find Their Story.
-- Supporting line: X-MOOD PLATFORM… عالم يجمع القلوب ويصنع الحكايات.
+- Supporting line: X-MOOD PLATFORM… .
 - Brand promise: a welcoming global social community for friendship, meaningful connection, serious relationship intentions, and shared interests.
 
 Use X-MOOD PLATFORM consistently in Latin wordmarks, app-store metadata, and brand assets. Keep the Arabic name X-MOOD PLATFORM as the primary Arabic identity. Before public launch, perform trademark, domain, app-store, and social-handle clearance in target markets.
@@ -75,13 +75,12 @@ Suggested intro animation: two luminous paths approach, flow around one another 
 ## 6. Brand copy
 
 Primary:
-"X-MOOD PLATFORM | X-MOOD PLATFORM — حين تلتقي القلوب… تبدأ الحكايات."
+"X-MOOD PLATFORM | X-MOOD PLATFORM — … ."
 
 Short bio:
-"ليست مجرد منصة… إنها عالم من اللقاءات والمشاعر والصداقات والحكايات الجميلة. اكتشف أشخاصاً يشاركونك اهتماماتك، عبّر عن نفسك، وانضم إلى مجتمع يصنع للتواصل معنى جديداً."
 
 Official description:
-"مرحباً بك في X-MOOD PLATFORM X-MOOD PLATFORM، عالم اجتماعي صُمّم ليكون أكثر من مجرد مكان للتواصل. هنا تبدأ الحكايات بلقاء، وتنمو بالاهتمامات المشتركة، وتزدهر بالصداقة وX-MOOD PLATFORM والتعارف الهادف. اكتشف أشخاصاً من ثقافات مختلفة، أنشئ ملفك الشخصي بأسلوبك الخاص، شارك لحظاتك وصورك وقصصك، وانضم إلى مجتمعات وغرف تجمع أصحاب الاهتمامات المتشابهة. استمتع بالمحادثات والتفاعل والفعاليات والهدايا والمكافآت، واكتشف عالماً من المزايا والتجارب التي تمنح حضورك طابعاً فريداً."
+" X-MOOD PLATFORM X-MOOD PLATFORM . X-MOOD PLATFORM . . ."
 
 English:
 "X-MOOD PLATFORM — Where Hearts Find Their Story."
@@ -128,7 +127,6 @@ These are approved product directions and staged roadmap items. They must not be
 - Reuse existing backend contracts and data models; do not create duplicate wallet, room, profile or moderation systems.
 - Keep the Firebase project configuration blocker unresolved until actual Firebase app registrations are verified. Never fabricate API keys or app identifiers.
 - Report separately what is specified, implemented, CI-tested, emulator-tested, and verified against real Firebase/devices.
-
 
 ## 11. Cross-platform support and adaptive experience (owner-approved requirement)
 
@@ -180,7 +178,7 @@ Treat security as a continuous engineering requirement:
 
 Display a discreet but readable legal notice at the bottom of the external landing/welcome page, responsive and localized where practical. Place the official GitHub profile avatar for the repository owner beside the company name as a small circular mark. Approved Arabic wording:
 
- > © 2026 جميع الحقوق القانونية والتجارية والتقنية محفوظة لصالح مجموعة Production Home Company 2022. يُمنع نسخ أو إعادة استخدام أو استغلال أو تعديل أي جزء من المنصة أو هويتها أو محتواها دون إذن كتابي مسبق من أصحاب الحقوق.
+> © 2026 Production Home Company 2022. .
 
 This notice is an attribution and reservation-of-rights statement; it does not by itself establish trademark registration, copyright ownership of third-party material, or replace legal review. Confirm the correct legal entity, ownership, jurisdiction and year before public release.
 
@@ -209,7 +207,7 @@ Show a compact, accessible social-links row directly beneath the Production Home
 The links are intentionally unconfigured and must not point to guessed, placeholder, personal or unofficial destinations. Until the platform owner supplies and publishes the verified official URLs, render the entries as disabled/hidden (never as misleading active links). The owner can set, edit, disable and publish each destination independently from the Super Owner brand-management section. Validate allowed URL schemes and expected hostnames per provider; reject javascript:, data:, malformed URLs and unrelated domains. For WhatsApp, accept an official wa.me or approved WhatsApp destination format. Open external destinations safely and accessibly, with clear labels and screen-reader semantics. Social destinations are public content and must not expose private admin data.
 
 ### 17.2 Super Owner brand and content management
-Add a dedicated section within the existing Super Owner console named “إدارة هوية ومحتوى المنصة” (Brand & Platform Content). It must allow the authenticated platform owner to manage, preview and publish:
+Add a dedicated section within the existing Super Owner console named “ ” (Brand & Platform Content). It must allow the authenticated platform owner to manage, preview and publish:
 - Arabic and English brand descriptions/bios for the platform and app, with French and Spanish localization fields as the localization workflow supports them.
 - Short bio, full platform/app description, landing-page introductory copy, supporting tagline and selected editable public-facing text blocks.
 - Brand logo assets and logo variants (symbol-only, Arabic wordmark, Latin wordmark), including replacing the current logo when a new approved identity is ready.
@@ -266,15 +264,11 @@ This requirement covers shared platform/app surfaces only. Existing special-purp
 
 **Status:** Owner-approved design requirement; official company logo asset verification, visual implementation, responsive/accessibility review and UI tests remain open. This entry records the requirement only and is not evidence that the visual changes are implemented or tested.
 
-
-## معيار المصطلحات والهوية الإدارية الموحد
-
 **Status:** Approved naming standard. This document governs display terminology; it does not itself grant permissions or authorize a role migration.
 
-- **Super Owner** — التسمية الإنجليزية الرسمية لمالك المنصة، والشرح العربي الموحد: **مالك المنصة**.
-- **Admin N** — فريق الإدارة العامة المفتوح العدد بتسلسل دائم.
-- **Admin Media 1–5** — خمسة مقاعد مستقلة لإدارة الإعلانات وMedia Workspace.
-- **مشرف إنتاج عام 1–5** — خمسة مقاعد مستقلة للإشراف العام للإنتاج.
-- **مشرف إنتاج الفريق** — فئة مفتوحة العدد محصورة بفريقها وغرفتها المخصصة أو المستأجرة.
+- **Super Owner** — : ** **.
+- **Admin N** — .
+- **Admin Media 1–5** — Media Workspace.
+- ** 1–5** — .
 
-تُحفظ معرفات الصلاحيات والـclaims والحقول الداخلية للتوافق؛ تغيير المسمى الظاهر لا يغيّر الصلاحيات. لا يُعد هذا القسم دليلاً على اكتمال تطبيق المسميات في كل الواجهات.
+claims . .

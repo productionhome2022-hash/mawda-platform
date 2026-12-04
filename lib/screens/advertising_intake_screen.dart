@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
@@ -122,6 +123,7 @@ class _AdvertisingIntakeScreenState extends State<AdvertisingIntakeScreen> {
           child: Padding(
             padding: const EdgeInsets.all(24),
             child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
               const Icon(Icons.check_circle_outline, size: 56),
               const SizedBox(height: 12),
               const Text('استلمت الإدارة طلبك للمراجعة. هذا الاستلام لا يعني اعتماداً أو عقداً أو حجزاً أو نشراً.'),

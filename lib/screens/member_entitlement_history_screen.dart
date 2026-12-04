@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -83,6 +84,7 @@ class _MemberEntitlementHistoryScreenState
                 physics: const AlwaysScrollableScrollPhysics(),
                 padding: const EdgeInsets.all(16),
                 children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                   const Text(
                     'يعرض هذا السجل المنح الإدارية المجانية والهدايا التي أرسلتها أو استلمتها. '
                     'المنح المجانية لا تخصم BetaCoins، والهدايا المدفوعة تظهر بقيمتها المسجلة.',
@@ -112,7 +114,7 @@ class _MemberEntitlementHistoryScreenState
                         ? 'دائم' : '${entry['durationDays']} يوماً';
                     final title = isCoinPackage
                         ? entry['packageName'] as String? ?? 'باقة BetaCoins'
-                        : entry['itemName'] as String? ?? 'هدية من متجر X-MOOD PLATFORM';
+                        : entry['itemName'] as String? ?? 'هدية من متجر X-Mood-Platform';
                     final detail = isCoinPackage
                         ? 'هدية باقة بقيمة ${entry['coins'] ?? 0} BetaCoins\n'
                           'تاريخ الاستلام: ${_formatTime(entry['createdAtMs'])}'

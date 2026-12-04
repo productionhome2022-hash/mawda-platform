@@ -6,6 +6,7 @@ import 'package:file_saver/file_saver.dart';
 import 'package:http/http.dart' as http;
 import 'package:image_picker/image_picker.dart';
 
+import '../policies/media_upload_policy.dart';
 import 'media_status_polling.dart';
 
 /// Client for the trusted media-intake pipeline. The original upload URL is
@@ -36,13 +37,8 @@ class MemberMediaUploadService {
     throw const FormatException('صيغة الصورة غير مدعومة.');
   }
 
-  int _maxBytesForContentType(String contentType) {
-    if (contentType.startsWith('image/')) return 3 * 1024 * 1024;
-    if (contentType.startsWith('audio/')) return 5 * 1024 * 1024;
-    if (contentType == 'video/mp4') return 25 * 1024 * 1024;
-    if (contentType == 'application/pdf') return 20 * 1024 * 1024;
-    throw const FormatException('نوع الملف غير مدعوم.');
-  }
+  int _maxBytesForContentType(String contentType) =>
+      MediaUploadPolicy.maxOriginalUploadBytesForContentType(contentType);
 
   Future<void> _validateFileLength(XFile file, String contentType) async {
     final length = await file.length();

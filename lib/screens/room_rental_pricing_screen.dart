@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -39,6 +40,7 @@ class _RoomRentalPricingScreenState extends State<RoomRentalPricingScreen> {
       builder: (ctx) => StatefulBuilder(builder: (ctx, update) => AlertDialog(
         title: Text(current == null ? 'إضافة باقة' : 'تعديل باقة'),
         content: SingleChildScrollView(child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
           TextField(controller: id, enabled: current == null, decoration: const InputDecoration(labelText: 'معرف الباقة')),
           TextField(controller: name, decoration: const InputDecoration(labelText: 'اسم الباقة')),
           TextField(controller: days, keyboardType: TextInputType.number, decoration: const InputDecoration(labelText: 'المدة بالأيام')),

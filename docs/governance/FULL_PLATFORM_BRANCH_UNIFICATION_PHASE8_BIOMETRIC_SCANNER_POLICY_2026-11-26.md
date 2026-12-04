@@ -1,45 +1,35 @@
-# المرحلة الثامنة — مواءمة حد الصوت البيومتري في تحقق الماسح
 
-التاريخ: 2026-11-26
-المستودع: `productionhome2022-hash/x-mood-platform`
-فرع التنفيذ: `codex/X-MOOD PLATFORM-full-platform-implementation`
+: 2026-11-26
+: `productionhome2022-hash/x-mood-platform`
+: `codex/X-MOOD PLATFORM-full-platform-implementation`
 
-## السبب الجذري
-أظهر التدقيق الدلالي السابق أن السياسة البيومترية المعتمدة في `functions/src/biometric-evidence.ts` تضع حد الصوت عند 20,000ms، بينما كان `validateScannerVerdict` في `functions/src/media-scanner.ts` يسمح للمشتقات الصوتية البيومترية بحد عام قدره 60,000ms. كان الخادم اللاحق يرفض ما يتجاوز سياسة الأدلة، لكن طبقة الماسح كانت تسمح بتمرير مشتق غير متوافق إلى المرحلة التالية.
+`functions/src/biometric-evidence.ts` 20,000ms `validateScannerVerdict` `functions/src/media-scanner.ts` 60,000ms. .
 
-## التغيير المحدود
-- ربط الحد الأقصى في تحقق مشتق الصوت بغرض الوسيط.
-- الصوت العادي: يبقى الحد 60,000ms.
-- الصوت البيومتري: أصبح الحد 20,000ms.
-- الفيديو لم يتغير؛ حد الماسح الحالي له 90,000ms.
-- أضيف اختبار رفض مدة 20,001ms للصوت البيومتري مع الإبقاء على اختبار 20,000ms المقبول.
-- لم تُغيّر سياسة المكافأة أو مسار رفع الأدلة أو Firebase أو أي بيانات إنتاجية.
+- : 60,000ms.
+- : 20,000ms.
+- 90,000ms.
+- 20,001ms 20,000ms .
+- Firebase .
 
-## ملفات التغيير
-| المسار | Blob SHA |
+| | Blob SHA |
 |---|---|
 | `functions/src/media-scanner.ts` | `65129411772492e6e72f28351199779ca8dbdea2` |
 | `functions/test/media-scanner.test.js` | `12838e7a9b86063014b0fd63c0247e713fa64b35` |
 
 ## commits
-- Commit المصدر: `d095bd6437f87ac8b1050fb3ab01fc25cf8c98db`
-- Commit الاختبار: `086b4b6d946c7c0b32353883573dc388821c796a`
-- رأس Full Platform بعد التغيير: `086b4b6d946c7c0b32353883573dc388821c796a`
+- Commit : `d095bd6437f87ac8b1050fb3ab01fc25cf8c98db`
+- Commit : `086b4b6d946c7c0b32353883573dc388821c796a`
+- Full Platform : `086b4b6d946c7c0b32353883573dc388821c796a`
 
-## التحقق
-تم دفع التغيير إلى فرع Full Platform، وبدأت GitHub Actions تلقائياً على SHA أعلاه:
+Full Platform GitHub Actions SHA :
 - X-MOOD PLATFORM economy regression: run `45836452494`
 - X-MOOD PLATFORM Test Center: run `45836452365`
 - Economic phase verification: run `45836452355`
 - Validate X-MOOD PLATFORM: run `45836452433`
 
-حالة هذه التشغيلات عند إنشاء التقرير: قيد التنفيذ عند آخر قراءة مباشرة من GitHub؛ لا تسجل هذه الوثيقة نجاحاً قبل قراءة النتائج النهائية. لم يتم تشغيل اختبارات محلية أو مختبر 5000 شخصية.
+: GitHub . 5000 .
 
-## الأثر على توحيد الفروع
-هذا الإصلاح يغلق عدم اتساق محدداً ظهر في مراجعات المرشحين البيومتريين. لا يعني اكتمال مراجعة المرشحين الـ1,665 أو المقارنة الدلالية للفروع الـ33، ولا يجيز حذف أي فرع.
+. 1,665 33 .
 
-## القيود
-- لا تحصيل مالي حقيقي.
-- لا تغيير لسياسات الاحتفاظ الحية.
-- لا تعديل إنتاجي أو نشر أو دمج إلى `main`.
-- مختبر 5000 شخصية لم يُستخدم ولم يُمس.
+- `main`.
+- 5000 .

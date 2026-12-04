@@ -1,246 +1,190 @@
-# سجل تنفيذ المسارات المتوازية ومراجعة Full Platform — 2026-11-26
+# Full Platform — 2026-11-26
 
-الحالة: سجل عمل مرحلي. لا يمثل إغلاقاً نهائياً للمنصة أو مطابقة نهائية لجميع الفروع.
-
-## مرجعية التنفيذ
-
-- المستودع: `productionhome2022-hash/x-mood-platform`
-- فرع العمل الوحيد: `codex/X-MOOD PLATFORM-full-platform-implementation`
-- المرجعان الحاكمان:
+- : `productionhome2022-hash/x-mood-platform`
+- : `codex/X-MOOD PLATFORM-full-platform-implementation`
   - `docs/governance/FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md`
   - `docs/governance/FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
-- مختبر 5000 شخصية خارج النطاق ومحظور المساس به.
+- 5000 .
 
-## المسار A — التسجيل والعضوية
+## A —
 
-### الفجوة المثبتة
-كان `validateMemberProfile` يقبل قوائم اهتمامات وأهداف فارغة عبر `data.interests ?? []` و`data.goals ?? []`، مع أن الاهتمامات والغرض إلزاميان في متطلبات المنتج. كما كان يمنع هدف `romantic_dating` لمن هم دون 18، بينما القاعدة المعتمدة تجعل التواصل/التعارف متاحاً من 16 عاماً، وتقصر هدف الزواج على 18 عاماً فأكثر.
+`validateMemberProfile` `data.interests ?? []` `data.goals ?? []` . `romantic_dating` 18 / 16 18 .
 
-### التعديل المنفذ
-- `functions/src/member-profile.ts`: فرض عنصر اهتمام واحد على الأقل وعنصر غرض واحد على الأقل.
-- السماح بأهداف friendship وsocial_connection وromantic_dating ابتداءً من الحد الأدنى المهيأ للتسجيل (ولا يقل عن 16).
-- حظر هدف marriage لمن هم دون 18، برسالة خطأ مستقلة.
-- `functions/test/member-profile.test.js`: إضافة تغطية للقوائم الإلزامية وحدود 16/17/18 سنة.
+- `functions/src/member-profile.ts`: .
+- friendship social_connection romantic_dating ( 16).
+- marriage 18 .
+- `functions/test/member-profile.test.js`: 16/17/18 .
 
 ### Commits
 - `6a90b5a0b4f2e92dac1d5427fe21e3a01b621136` — validator change.
 - `d126213b4f10ad3f594b27085c7af8b618e2b96c` — registration tests.
-- `32e8c8312afb35e15085892be53975641bd9c770` — تصحيح assertion ليطابق رمز خطأ الزواج.
+- `32e8c8312afb35e15085892be53975641bd9c770` — assertion .
 
-الحالة: التغيير محفوظ على فرع Full Platform. لم تُسجل نتيجة تشغيل CI مرتبطة بهذه commits حتى وقت إعداد هذا السجل؛ لذلك لا يعلن نجاح الاختبار بعد.
+: Full Platform. CI commits .
 
-## المسار B — الخصوصية وقواعد Firebase
+## B — Firebase
 
-### ما تم التحقق منه
-- `firestore.rules` يسمح للعضو بقراءة مستند ملفه فقط، وقراءة دفتر محفظته فقط؛ ويمنع الكتابة المباشرة إلى ملفات الأعضاء والدفاتر والسجلات والإعدادات.
-- قراءة سجل التحويل مقصورة على المرسل أو المستلم؛ وكل الكتابات المالية عبر الخادم.
-- `storage.rules` يمنع القراءة والكتابة المباشرتين من العميل، بما في ذلك المستخدم المسجل والضيف.
-- رفع الوسائط يعتمد على Cloud Functions وروابط موقعة قصيرة الأجل ومسار quarantine؛ ولا تُتاح الملفات قبل تحقق حالة الفحص والمعالجة الآمنة.
-- هذه القواعد متعمدة كنهج fail-closed وليست عائقاً يجب إزالته دون بديل مكافئ.
+- `firestore.rules` .
+- `storage.rules` .
+- Cloud Functions quarantine .
+- fail-closed .
 
-الحالة: أساس المنع والتحكم موجود. يلزم استمرار مراجعة تغطية كل Callable/endpoint وتدفق وصول الوسائط واختبارات الصلاحيات قبل اعتبار المسار مغلقاً.
+: . Callable/endpoint .
 
-## المسار C — الوسائط والاحتفاظ
+## C —
 
-### ما تم التحقق منه
-- الحدود المركزية في `functions/src/media-security.ts`: الصور/GIF ‏3 MiB، الفيديو الأصلي 25 MiB، الصوت 5 MiB، وPDF ‏20 MiB؛ وتمنع سياسة الدور مستندات PDF للأعضاء وتسمح بها للمالك فقط في أغراض المحادثة/الغرف.
-- الوسائط تمر بالحجر الصحي، والتحقق من التوقيع/النوع، والفحص الأمني، والتحقق من generation وSHA-256، ثم مشتقات آمنة قبل التسليم.
-- مهام الحذف المجدولة في `functions/src/retention.ts` معطلة افتراضياً. لا تعمل إلا بتمكين صريح، ومعرف مشروع مطابق لقائمة السماح للإنتاج أو مشروع غير إنتاجي معتمد.
-- الحجز القانوني النشط يمنع حذف الأصل المعني، وتوجد إعادة مصالحة للمشتقات المتأخرة.
+- `functions/src/media-security.ts`: /GIF ‏3 MiB 25 MiB 5 MiB PDF ‏20 MiB PDF / .
+- / generation SHA-256 .
+- `functions/src/retention.ts` . .
 
-### تعارض سياسة يحتاج تصحيحاً متكاملاً
-المسار الحالي يضع `chat` و`room` معاً تحت `four_hour_self_destruct`، كما أن sweep الوسائط يطبق أربع ساعات على الغرضين. في المقابل، قرارات المنتج السابقة تفرق بين:
-- الوسائط ذاتية التدمير: 4 ساعات.
-- مرفقات الغرف العامة/الخاصة: 7 أيام.
-- مرفقات المحادثات الخاصة: 30 يوماً.
+`chat` `room` `four_hour_self_destruct` sweep . :
+- : 4 .
+- / : 7 .
+- : 30 .
 
-لا يجوز ترك الغرضين `chat` و`room` متماثلين أو تغيير المهلة بشكل موضعي؛ يلزم عقد retention واضح يميز الوسيط ذاتي التدمير عن المرفق العادي، ويحدد سياسة المحادثة/الغرفة، ثم تحديث مسارات إنشاء الرسائل والإشعارات والمعاينة والحذف والـ tombstones والاختبارات والواجهات والإشعارات القانونية معاً. لم يُجر أي تغيير على مدد الحذف في هذه الدفعة.
+`chat` `room` retention / tombstones . .
 
-الحالة: غير مكتمل — توجد فجوة تكامل/سياسة مثبتة؛ مهام الحذف لا تزال fail-closed افتراضياً.
+: — / fail-closed .
 
-## المسار D — الغرف والضيف والمكالمات
+## D —
 
-- جلسة الضيف محددة خادمياً بساعة واحدة وفترة انتظار 24 ساعة، مع مسار تنظيف قابل لإعادة المحاولة لعضويات الغرف.
-- الضيف لا يدخل إلا غرفة عامة نشطة ومراجعة صراحةً لجمهور all_ages؛ لا يدخل الغرف الخاصة أو غرف البالغين/القاصرين.
-- العضو بعمر 16–17 يصنف minor، والبالغ 18+ يصنف adult؛ لا يسمح باجتياز فئات الغرف.
-- مكالمات الغرف الخاصة تتطلب غرفة خاصة مستأجرة نشطة وسجل إيجار مطابقاً، مع إعادة قراءة العضوية داخل المعاملة.
-- مكالمات الأعضاء المباشرة تعيد التحقق من أهلية الطرفين ومنع الحظر المتبادل والفئة العمرية داخل المعاملة.
-- سعة مكالمة الفيديو الجماعية محددة بأربعة مشاركين إجمالاً؛ الصوت يتبع سعة الغرفة.
+- 24 .
+- all_ages / .
+- 16–17 minor 18+ adult .
 
-الحالة: منطق السياسة موجود واختبارات وحدات أساسية موجودة. يلزم تدقيق تكامل الشاشات والـ call signaling والـ rental lifecycle والـ expiry/cleanup.
+: . call signaling rental lifecycle expiry/cleanup.
 
-## المسار E — مطابقة الفروع التاريخية
+## E —
 
-### الأدلة الحالية
-- سجل SHA غير المطابق `x_mood_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv` يحتوي 1,665 SHA فريداً موزعاً على 31 فرعاً تاريخياً.
-- لا يعني عدم تطابق SHA أو patch-id في نطاق زمني واحد أن الميزة مفقودة؛ يجب فحص المحتوى النهائي والتغييرات اللاحقة.
-- مقارنة ممثلة:
-  - `codex/featured-ads-secure-lifecycle-20261118`: 199 commits ahead و1,372 behind بالنسبة إلى Full Platform، مع اختلافات في ملفات اختيار الإعلانات والتسعير والمكافآت. Full Platform يحتوي بوابة جغرافية مشتركة واختبارات/قيود إضافية؛ لا يُنقل التنفيذ القديم آلياً.
-  - `codex/economic-phase-completion-2026-11-18`: 181 ahead و1,371 behind؛ اختلاف تقسيم باقي العملات في `calculateGroupCallCoinShares`. Full Platform يخصص الباقي لمنشئ المكالمة وفق السياسة الموثقة؛ لا يُستبدل ذلك بترتيب UID دون قرار.
-  - `codex/biometric-server-lifecycle-2026-11-20`: 73 ahead و1,021 behind؛ النسخة الحالية في Full Platform تتضمن مسارات/تحسينات لاحقة، منها تكامل قيد المحفظة والتحقق من مدة الصوت.
-- الفرع `codex/economy-recovery-2026-11-18` يظهر في CSV التاريخي، لكنه لم يظهر في قائمة الفروع الحالية التي أعادتها GitHub عند الفحص، كما تعذر compare له. لا يصح اعتباره محذوفاً نهائياً أو مستوعباً قبل استعادة دليل رأسه/حالة الفرع.
+- SHA `x_mood_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv` 1,665 SHA 31 .
+- SHA patch-id .
+- `codex/featured-ads-secure-lifecycle-20261118`: 199 commits ahead 1,372 behind Full Platform . Full Platform / .
+- `codex/economic-phase-completion-2026-11-18`: 181 ahead 1,371 behind `calculateGroupCallCoinShares`. Full Platform UID .
+- `codex/biometric-server-lifecycle-2026-11-20`: 73 ahead 1,021 behind Full Platform / .
+- `codex/economy-recovery-2026-11-18` CSV GitHub compare . / .
 
-الحالة: غير مكتمل — فُحصت عينات عالية الأولوية فقط؛ لا توجد بعد مطابقة دلالية لكل commit في 33 فرعاً ولا إذن لحذف أي فرع.
+: — commit 33 .
 
-## المسار F — اقتصاد المتجر والمحفظة والأدوار
+## F —
 
-- `wallet-ledger.ts` يقدم primitive ذرياً لإضافة العملات مع قيد غير قابل للتغيير وidempotency key؛ لا يثبت ذلك وحده اكتمال كل مسارات الخصم.
-- `wallet-reconciliation.ts` يوفر مطابقة قراءة فقط للأرصدة والدفاتر.
-- `store-purchase.ts` و`store-catalog.ts` يوفران التحقق من السعر/الشراء/الاستحقاقات.
-- أدوار المنصة لها معرّفات وسعات خادمية؛ يوجد حد خمسة لبعض الأدوار وحد أربعة للمشرف القانوني، وتسلسل Admin العام غير محدود. سياسة إعادة استخدام أرقام المقاعد الثابتة ما زالت غير محسومة في الاختبارات/الوثائق.
+- `wallet-ledger.ts` primitive idempotency key .
+- `wallet-reconciliation.ts` .
+- `store-purchase.ts` `store-catalog.ts` / / .
+- Admin . / .
 
-الحالة: أساسيات موجودة؛ يلزم فحص كل عمليات الشراء والهدايا والتجديد والاسترداد والعمولات وسجل التسوية والواجهات مع اختبارات تزامن شاملة.
+- `main`.
+- Firebase .
+- 5000 .
 
-## قيود لم تتغير
+1. Flutter .
+2. 4 /7 /30 .
+3. / / commits.
+4. .
+5. Flutter.
+6. GitHub Actions SHA .
 
-- لا دمج إلى `main`.
-- لا نشر Firebase إنتاجي ولا تفعيل فوترة مدفوعة.
-- لا فتح لتحصيل المكالمات أو إجراء خصم غير مكتمل الحماية.
-- لا تغيير في مدد الاحتفاظ أو تشغيل مهام حذف الإنتاج.
-- لا تعديل أو تشغيل أو اختبار على مختبر 5000 شخصية.
-- لا حذف للفروع التاريخية.
+Super Owner .
 
-## ترتيب مواصلة العمل بالتوازي
+## A —
 
-1. إغلاق عقد التسجيل في Flutter وربط حقول الاهتمامات والغرض الإلزامية بالتحقق الخادمي.
-2. إعادة تصميم عقد الاحتفاظ للوسائط وفق مدد 4 ساعات/7 أيام/30 يوماً، مع اختبار جميع مسارات الرفع والتسليم والحذف والحجز القانوني.
-3. استكمال مطابقة فروع الإعلانات والاقتصاد والبيومتري والحوكمة على مستوى الملفات/الدوال/السلوك، وليس أسماء الملفات أو أعداد commits.
-4. تدقيق المحفظة والمتجر والهدايا والتسوية والعمولات.
-5. تدقيق الغرف والعضويات والمشرفين والإشعارات وواجهات Flutter.
-6. ربط كل دفعة بتشغيل GitHub Actions مناسب وتسجيل SHA والنتيجة الفعلية قبل إغلاقها.
+`lib/screens/main_user_screen.dart`:
+- `romantic_dating` 18+ 16–17 / .
 
-هذا السجل لا يمنح تفويضاً لتغيير قرارات المالك السيادية أو سياسات الحذف أو الإنتاج.
+16 18 Cloud Functions .
 
+Commit : `e7fdc8af770f6f24a9510dbadf868350c8ad587e`.
 
-## تحديث المسار A — مطابقة واجهة التسجيل
+## G —
 
-بعد تعديل الخادم، تمت مراجعة نموذج التسجيل الفعلي داخل `lib/screens/main_user_screen.dart`:
-- حقل الاهتمامات يستخدم تحققاً إلزامياً في الواجهة.
-- اختيار الأهداف يتم عبر شرائح متعددة الاختيار.
-- كانت الواجهة تعرض `romantic_dating` على أنه 18+ وتمنعه عند عمر 16–17، بما يتعارض مع قاعدة الخادم/الدستور.
+`users.coins` `functions/src/index.ts` / . `walletLedger` Firestore primitive `wallet-ledger.ts`.
+replay/idempotency / / .
 
-تم تحديث تسمية الشريحة وشرطها ورسالة التوضيح لتصبح أهداف التعارف العاطفي متاحة من 16، والزواج من 18، مع بقاء التحقق النهائي في Cloud Functions هو المرجع الحاكم.
+Commit : `47bf81b189e59be01fca815a19c9452d503aa46b`.
+18. .
 
-Commit الواجهة: `e7fdc8af770f6f24a9510dbadf868350c8ad587e`.
+## main
 
-## المسار G — تدقيق مواضع تعديل أرصدة العملات
+`main` Full Platform :
+- `main` SHA CSV .
+- SHA :
+- `x_mood_SECOND_STAGE_SHA_DEDUP_REVIEW_20261124.md`: blob `f32e351cae37d2d25ab98f7cbceca20720adc60f` .
+- `x_mood_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv`: blob `ddbcac03162de6aa40d1602bfbcbaa1f77288a50` .
+- `main` Full Platform commits / .
+- `main`.
 
-مراجعة مواضع تحديث `users.coins` في `functions/src/index.ts` أظهرت مسارات تحويل العملات، إكمال التسجيل، تجديد البريد، هدايا المتجر، شراء المتجر، استئجار/تجديد الغرف، إهداء باقات العملات، مكافآت الحضور، مكافآت الإعلانات، ومكافآت الإعلانات المميزة. المواضع التي تمت معاينتها تقرن تحديث الرصيد بمستندات دفتر `walletLedger` داخل معاملة Firestore نفسها، أو مع primitive الائتمان المشترك في `wallet-ledger.ts`.
-هذا فحص مواضع أولي وليس شهادة مصالحة شاملة لكل المسارات؛ يجب أن تشمل المرحلة التالية اختبارات replay/idempotency والتزامن، وتوازن قيود الخصم/الإضافة/العمولة، وحالات فشل كل عملية.
-
-
-### استكمال واجهة التسجيل
-
-Commit إضافي: `47bf81b189e59be01fca815a19c9452d503aa46b`.
-أضاف تحققاً قبل الإرسال يمنع إرسال اهتمامات فارغة أو دون هدف محدد، ويمنع إبقاء هدف الزواج محدداً عند تعديل العمر إلى أقل من 18. يظل الخادم المرجع النهائي حتى عند تجاوز الواجهة.
-
-## تحديث مسار مطابقة main
-
-أعيدت مقارنة `main` مع Full Platform بعد دفعة التعديلات:
-- ما زالت الشجرتان متفرعتين، ولا يُنفذ دمج ضمن هذا العمل.
-- العناصر الظاهرة في مقارنة `main` هي ملف مراجعة SHA وملف CSV التاريخي.
-- تم جلب الملفين من الفرعين والتحقق من تطابق SHA للمحتوى:
-  - `x_mood_SECOND_STAGE_SHA_DEDUP_REVIEW_20261124.md`: blob `f32e351cae37d2d25ab98f7cbceca20720adc60f` في الفرعين.
-  - `x_mood_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv`: blob `ddbcac03162de6aa40d1602bfbcbaa1f77288a50` في الفرعين.
-- لا يظهر في هذين التغييرين محتوى وثائقي فريد على `main` غير موجود في Full Platform؛ لا حاجة لدمج commits لمجرد اختلاف التاريخ/النسب.
-- لا يزال يلزم فحص أي تغييرات أخرى إذا تغيرت رؤوس الفروع، ولا يترتب على ذلك إذن دمج `main`.
-
-
-### توحيد مسار تعديل الملف الشخصي
-
-استكمالاً لمنع وجود مسار تسجيل صحيح ومسار تعديل يناقضه، تم توحيد `functions/src/member-profile-update.ts` و`functions/test/member-profile-update.test.js` مع القاعدة نفسها:
-- عند تعديل الاهتمامات أو الأهداف، لا يمكن حفظ قائمة فارغة.
-- `romantic_dating` مسموح من 16 عاماً، بينما `marriage` وحده مقيد بـ18 عاماً.
-- تم تحديث معالجة رسالة الخطأ في `functions/src/index.ts` كي لا تعرض للمستخدم أن التعارف العاطفي يتطلب 18 عاماً.
+`functions/src/member-profile-update.ts` `functions/test/member-profile-update.test.js` :
+- `romantic_dating` 16 `marriage` 18 .
+- `functions/src/index.ts` 18 .
 
 Commits:
 - `c004304270d164078c7ea4256887736140f19eed` — validator.
 - `609f31a6b798a82f03be65ca69099ec34e7aeaa2` — tests.
 - `dd9de86f3bcbfbb5d34c30c75239b2b3bb78de34` — callable error mapping.
 
-الحالة: اتساق التسجيل والتعديل في الخادم والواجهة تم تحديثه برمجياً؛ يبقى انتظار نتيجة CI المرتبطة بدفعات الكود دون تعطيل المسارات الأخرى.
+: CI .
 
+## H —
 
-## المسار H — توحيد مسار إهداء المتجر
+`lib/screens/shop_screen.dart` `giftStoreItem` `recipientUsername` callable `recipientUsername` `recipientUid` . . `lib/screens/profile_screen.dart` `giftStoreEntitlement` `recipientUid` .
 
-### الفجوة المثبتة
-كان زر الإهداء داخل `lib/screens/shop_screen.dart` يستدعي `giftStoreItem` ويرسل `recipientUsername` فقط، بينما callable الخادم يرفض وجود `recipientUsername` صراحة ويشترط `recipientUid` ونسخة كتالوج. لذلك كان المسار الظاهر للمستخدم غير قابل للنجاح. يوجد مسار إهداء فعلي من ملف العضو في `lib/screens/profile_screen.dart` يستخدم `giftStoreEntitlement` مع `recipientUid`، ويتحقق الخادم من أهلية الطرفين ويخصم ويربط القيد والاستحقاق والتاريخ والإشعار في معاملة واحدة.
-
-### التعديل المنفذ
-أزلت مسار الإهداء غير المتوافق من شاشة كتالوج المتجر، وأزلت الدالة التي كانت تستدعيه، واستبدلت الزر بإرشاد واضح لفتح ملف المستلم وإتمام الإهداء من هناك. لم أحذف callable الخادم القديم؛ يظل ذلك قرار تنظيف منفصلاً بعد استكمال فحص جميع المستهلكين التاريخيين والاختبارات.
+. callable .
 
 Commit: `d7819eb86d75c42af0770d80fa14c0e26ea6effe`.
 
-الحالة: واجهة المتجر لم تعد تعرض إجراءً معطلاً؛ يبقى توحيد/إزالة callable القديم مؤجلاً حتى اكتمال مطابقة كل المستهلكين.
+: / callable .
 
+## I — Cloud Callables Flutter
 
-## المسار I — مطابقة أسماء Cloud Callables بين Flutter والخادم
+`httpsCallable(...)` Super Owner exports `functions/src/index.ts`.
 
-تمت مقارنة أسماء `httpsCallable(...)` الحرفية في شاشات الملف الشخصي، المتجر، الغرف، المحادثات، القصص، المكافآت، الإعلانات المميزة، مساحة الوسائط، الأمان، الإشعارات، تسعير الغرف، تسعير الاقتصاد، سياسة المكالمات، لوحات إدارة الإعلانات، مشتريات العملات، منح الاستحقاقات، إدارة سعة الوسائط، وواجهة المالك، مع exports في `functions/src/index.ts`.
+: callable . `super_admin_screen.dart` callable . / payload schemas .
 
-النتيجة: لم يظهر اسم callable غير معرّف في الخادم ضمن الشاشات المفحوصة. شاشة `super_admin_screen.dart` لا تحتوي استدعاءات callable حرفية مباشرة، بل تفوض إلى خدمات مساعدة؛ لذلك لا تُعد نتيجة الفحص هذه مراجعة كاملة لتلك الخدمات. هذا فحص أسماء/توجيه فقط، ولا يثبت تطابق payload schemas أو نجاح كل تدفق وقت التشغيل.
+: payloads .
 
-الحالة: فحص الاتساق الاسمي لهذه المجموعة ناجح؛ تستمر مراجعة العقود والـ payloads واختبارات التكامل لكل ميزة.
+`codex/featured-ads-secure-lifecycle-20261118` Full Platform (199 commit 1,384 Full Platform ). .
 
+- `functions/src/call-entitlements.ts`: Full Platform `billingEnabled: false` . .
+- `functions/src/capacity-media-management.ts`: Full Platform observe-only `concurrent_active_sessions` . .
+- `functions/src/chat-media-policy.ts`: `intendedRecipientUid` . `media.ts` .
+- `functions/src/media-quota.ts`: .
 
-## تحديث مسار مطابقة فرع الإعلانات/الوسائط
+: Full Platform . .
 
-في فحص أعمق لفرع `codex/featured-ads-secure-lifecycle-20261118`، أظهرت المقارنة الحالية أنه متفرع عن Full Platform (199 commit في اتجاه الفرع التاريخي، و1,384 في اتجاه Full Platform عند هذا الفحص). لا يُعامل ذلك كقائمة تغييرات يجب نقلها جماعياً.
+## commits
 
-عينات الاختلاف الدلالي:
-- `functions/src/call-entitlements.ts`: Full Platform يفرض سياسة اختبار فقط و`billingEnabled: false` ويغلق التحصيل دائماً؛ نسخة الفرع التاريخي أقدم وتركز على فحص استحقاق المكالمات. لا تُستبدل حماية التحصيل الحالية بمنطق أقدم.
-- `functions/src/capacity-media-management.ts`: Full Platform يثبت أن مقياس الأعضاء النشطين غير موصول ويجعل الوضع observe-only؛ النسخة التاريخية تفترض `concurrent_active_sessions` من دون إثبات تكامل المقياس في الشجرة الحالية. لا يجوز تفعيل قيود حصص على أساس عداد غير موصول.
-- `functions/src/chat-media-policy.ts`: النسخة التاريخية تضيف `intendedRecipientUid` ومساراً محتملاً لملفات المستندات المرسلة من عضو إلى مالك موثق. لم يظهر في الفحص أن هذا المسار مكتمل ومربوط في `media.ts` الحالي؛ لذلك يبقى مرشحاً لتحقيق أمني منفصل، ولا يُنقل بمجرد وجود الحقل.
-- `functions/src/media-quota.ts`: النسخة التاريخية تضيف إعفاءات لحصص يومية في حالات نقل محددة؛ يلزم إثبات تعريف الحالات والربط والاختبارات قبل اعتمادها.
+- `e7fdc8af770f6f24a9510dbadf868350c8ad587e` — 16 .
+- `47bf81b189e59be01fca815a19c9452d503aa46b` — 18 .
+- `c004304270d164078c7ea4256887736140f19eed` — .
+- `609f31a6b798a82f03be65ca69099ec34e7aeaa2` — .
+- `dd9de86f3bcbfbb5d34c30c75239b2b3bb78de34` — .
+- `d7819eb86d75c42af0770d80fa14c0e26ea6effe` — .
 
-التصنيف المرحلي: بعض التغييرات متجاوزة بسياسات أكثر تحفظاً في Full Platform؛ وبعضها مرشح لتحقيق تكاملي إضافي. لا يوجد نقل آلي أو حذف فرع.
+GitHub Actions Super Owner. .
 
-## سجل commits البرمجية الإضافية في هذه الدفعة
-
-- `e7fdc8af770f6f24a9510dbadf868350c8ad587e` — تصحيح إتاحة هدف التعارف العاطفي من 16 في واجهة التسجيل.
-- `47bf81b189e59be01fca815a19c9452d503aa46b` — فرض اهتمامات وغرض غير فارغين والتحقق من الزواج دون 18 في واجهة التسجيل.
-- `c004304270d164078c7ea4256887736140f19eed` — توحيد قواعد تعديل الملف الشخصي خادمياً.
-- `609f31a6b798a82f03be65ca69099ec34e7aeaa2` — اختبارات تعديل الملف الشخصي.
-- `dd9de86f3bcbfbb5d34c30c75239b2b3bb78de34` — رسالة خطأ تعديل الملف الشخصي.
-- `d7819eb86d75c42af0770d80fa14c0e26ea6effe` — إزالة زر إهداء المتجر غير المتوافق وتوجيه الإهداء إلى ملف المستلم.
-
-لم تُسجل نتائج تشغيل الاختبارات الخاصة بهذه الدفعة هنا؛ كل هذه التغييرات بانتظار تحقق GitHub Actions الذي يتابعه المالك. لا تتوقف الأعمال الأخرى بانتظار تلك النتيجة.
-
-
-## تحديث مسار تدقيق الخدمات المساعدة
-
-تم فحص أسماء Cloud Callables التي تستدعيها خدمات:
+Cloud Callables :
 - `super_admin_security_service.dart`
 - `push_notification_service.dart`
 - `member_media_upload_service.dart`
 
-وقورنت مع exports في `functions/src/index.ts` والوحدات المعاد تصديرها للوسائط والبيومتري والضيف. لم يظهر اسم callable غير معرّف في هذه المجموعة. هذا فحص توجيه اسمي، ولا يغني عن مطابقة كل payload أو اختبار MFA والصلاحيات والسلوك الفعلي.
+exports `functions/src/index.ts` . callable . payload MFA .
 
+## J —
 
-## المسار J — دورة التحقق البيومتري والبريد
-
-### الفجوة والتعديل
-كانت صلاحية التوثيق البيومتري تُحسب بشهر تقويمي واحد، ما قد يجعلها 28 أو 29 أو 31 يوماً. قرار المنصة يحدد إعادة التحقق كل 30 يوماً. تم تعديل `verification-calendar.ts` إلى مدة ثابتة `30 * 24 * 60 * 60 * 1000`، وربط انتهاء صلاحية التوثيق في `biometric-lifecycle.ts` بالمدة نفسها، وتحديث الاختبار الحدّي.
+28 29 31 . 30 . `verification-calendar.ts` `30 * 24 * 60 * 60 * 1000` `biometric-lifecycle.ts` .
 
 Commits:
-- `da4aca681c00621a4f4c65aaaea3770e32937bec` — مدة 30 يوماً في منطق التحقق.
-- `de8cf331e52eb45be50ed2abe3905fe1c31495a8` — اختبار 30 يوماً.
-- `bcf2114fb44a57407884e3c2759f7a4b16e5fa89` — ربط expiry ورسائل الخادم.
+- `da4aca681c00621a4f4c65aaaea3770e32937bec` — 30 .
+- `de8cf331e52eb45be50ed2abe3905fe1c31495a8` — 30 .
+- `bcf2114fb44a57407884e3c2759f7a4b16e5fa89` — expiry .
 
-### ما لم يتغير
-إعادة التحقق من البريد تبقى ثلاثة أشهر تقويمية، كما هي. فترات إعادة المحاولة بعد رفض طلب بيومتري منفصلة عن صلاحية التوثيق المقبول؛ بقيت مهلة المحاولة بعد الرفض شهراً تقويمياً وفق آلة حالات المحاولات الحالية، ولم تُغيّر في هذه الدفعة.
+## K —
 
+Flutter `X-MOOD PLATFORM` `X-MOOD PLATFORM` D PWA / .
 
-## المسار K — الهوية البصرية والاسم
-
-وجدت أن الاسم في Flutter كان `X-MOOD PLATFORM` بصياغة غير مطابقة، وأن شريط التطبيق استخدم `X-MOOD PLATFORM` بحرف D واحد، كما كانت ألوان التطبيق وPWA والأيقونات تعتمد الوردي/العنابي بدلاً من درجات الأزرق السماوي المحددة في رؤية المنتج.
-
-تم تحديث:
-- عنوان Flutter إلى `X-MOOD PLATFORM | X-MOOD PLATFORM 2026`.
-- عنوان الشريط الرئيسي إلى الاسم نفسه.
-- لون الثيم الأساسي إلى `#56B4E9` وخلفية التطبيق إلى `#071A2B`.
-- ألوان PWA في `web/manifest.json` و`web/index.html` ولوحة التثبيت.
-- SVG التطبيق وأيقونتي 192 و512 إلى الهوية السماوية.
+- Flutter `X-MOOD PLATFORM | X-MOOD PLATFORM 2026`.
+- `#56B4E9` `#071A2B`.
+- PWA `web/manifest.json` `web/index.html` .
+- SVG 192 512 .
 
 Commits:
 - `a3e65b8258d06f2fb7d07e93c0c9c41820ccce11` — Flutter theme/title.
@@ -249,39 +193,27 @@ Commits:
 - `b387b1f91976abc11adf1f4b140fc851c88406c6` — web theme/install prompt.
 - `59236445b306b08458809cf8f71bd332dfaf62ca`, `6e0a7b09cafe98b03416fa7ec9d09909093c464f`, `7c9b4fbe207768ff84c902c50309ab8414167df3` — SVG brand icons.
 
-هذه الدفعة تصحح الألوان الأساسية والأيقونات؛ لا تدعي اكتمال تطبيق تأثير الزجاج الشفاف على كل شاشة. يتطلب ذلك جولة واجهات منفصلة مع الحفاظ على استثناء شاشات المحادثة.
+- `9e958aaee51a51966472b44dfd4260793c7f66bc` — X-MOOD PLATFORM .
+- `6b9ba87fde7d8c9139b3656c6731d9d0f309756c` — .
 
+## L —
 
-استُكملت مطابقة الاسم في شاشتي الدخول والملف الشخصي:
-- `9e958aaee51a51966472b44dfd4260793c7f66bc` — اسم X-MOOD PLATFORM الصحيح وعلامة زرقاء في شاشة الدخول.
-- `6b9ba87fde7d8c9139b3656c6731d9d0f309756c` — تصحيح اسم العلامة في قيمة العرض الاحتياطية للملف الشخصي.
+`pubspec.yaml` `lib/main.dart` `flutter_localizations` `l10n.yaml` ARB `supportedLocales` `localizationsDelegates` MaterialApp. .
 
+Flutter PWA crystal/glass . .
 
-## المسار L — الترجمة متعددة اللغات وتأثير الزجاج
+## M — Android/iOS
 
-### الترجمة
-فحص `pubspec.yaml` و`lib/main.dart` أظهر عدم وجود `flutter_localizations` أو `l10n.yaml` أو ملفات ARB للغات العربية والإنجليزية والفرنسية والإسبانية، ولا توجد `supportedLocales` أو `localizationsDelegates` في MaterialApp. لذلك لا يصح وصف دعم اللغات الأربع بأنه مكتمل؛ أغلب النصوص المعروضة ما زالت نصوصاً عربية ثابتة.
-الإغلاق يتطلب تأسيس طبقة ترجمة رسمية، اختيار/حفظ لغة العضو، ثم نقل النصوص في جميع الشاشات والخدمات والإشعارات ورسائل الأخطاء إلى مفاتيح ترجمة، مع اختبارات تغطي اللغات الأربع. لم أضف إطاراً شكلياً لا يترجم النصوص فعلياً.
-
-### الواجهة الزجاجية
-تم تصحيح لوحة الألوان الأساسية إلى الأزرق السماوي والبحري في Flutter وPWA والأيقونات، لكن تأثير crystal/glass لم يُطبق بعد على جميع البطاقات والحوارات والشاشات. يجب تنفيذه كمكوّنات تصميم مشتركة في الشاشات غير الحوارية، مع إبقاء واجهات المحادثة خارج هذا التأثير وفق الدستور.
-
-
-## المسار M — حزم Android/iOS والتوقيع
-
-### ما تم التحقق منه
-- Android `applicationId` وnamespace: `com.X-MOOD PLATFORM.platform.app`.
+- Android `applicationId` namespace: `com.X-MOOD PLATFORM.platform.app`.
 - iOS `PRODUCT_BUNDLE_IDENTIFIER`: `com.X-MOOD PLATFORM.platform.app`.
-- ملف Firebase Android وملف Firebase iOS يحملان Bundle/Application ID المطابق.
-- إعداد Android Release لا يستخدم مفتاح Debug؛ يقرأ `android/key.properties` وملف keystore محلياً، ويُفشل بناء Release عمداً عند غياب إعداد التوقيع بدلاً من إصدار APK غير آمن.
+- Firebase Android Firebase iOS Bundle/Application ID .
+- Android Release Debug `android/key.properties` keystore Release APK .
 
-### ما يتطلب مدخلات خارج المستودع
-- لا توجد بيانات keystore/alias/password داخل المستودع (وهذا صحيح أمنياً). لا يمكن إنشاء APK موقع نهائي دون أن يجهز المالك keystore محلياً ويحفظ الأسرار خارج Git.
-- iOS يستخدم Automatic Code Signing، لكن لا يظهر `DEVELOPMENT_TEAM` في إعدادات المشروع. لا يمكن إصدار IPA موقّع/Provisioned دون Apple Developer Team وشهادات/ملفات provisioning المعتمدة.
+- keystore/alias/password ( ). APK Super Owner keystore Git.
+- iOS Automatic Code Signing `DEVELOPMENT_TEAM` . IPA /Provisioned Apple Developer Team / provisioning .
 
-الحالة: معرّفات الحزم سليمة؛ Android release signing fail-closed؛ توقيع Android/iOS النهائي يحتاج بيانات ملكية وتوقيع لا يجوز اختلاقها أو وضعها في Git.
+: Android release signing fail-closed Android/iOS Git.
 
-
-أثناء التحقق النهائي من مسار التسجيل، كشف فحص شامل لـ `index.ts` بقاء معالجة خطأ التسجيل القديمة في callable `completeMemberProfile` رغم تحديث validator. تم توحيدها مع رمز الخطأ الجديد ورسالة قصر 18 عاماً على الزواج فقط.
+`index.ts` callable `completeMemberProfile` validator. 18 .
 
 Commit: `a273752949f0095c5ac313de46550336ec888fbd`.

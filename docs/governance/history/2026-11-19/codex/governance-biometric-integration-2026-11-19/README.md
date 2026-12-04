@@ -1,7 +1,5 @@
 # X-MOOD PLATFORM | X-MOOD PLATFORM
 
-منصة اجتماعية عربية للصداقة والتعارف والعلاقات الجادة والتواصل الإنساني.
-
 ## Project status
 
 The repository contains the staged X-MOOD PLATFORM 2026 implementation and trusted Firebase backend on a development branch. Automated Web, backend/emulator, scanner, Android debug APK, and unsigned iOS build validations have passed on recorded commits. These results do not yet authorize production use, real-money transactions, or public launch.
@@ -51,7 +49,6 @@ npm test
 
 The approved X-MOOD PLATFORM product constitution is maintained through the project decisions and implementation plan. Major areas include identity and profiles, authentication, messaging and rooms, stores, coin wallet and transfers, attendance and advertising rewards, moderation, owner administration, privacy, trust and safety, and platform security.
 
-
 ## Authentication and access-control foundation
 
 The current implementation includes Firebase email/password registration and sign-in, email verification, password-reset email, and an auth-state gate. A verified Firebase identity is not yet a completed X-MOOD PLATFORM member profile; profile completion and server-created member records are a separate implementation stage.
@@ -68,7 +65,6 @@ The approved reward policy is recurring: 500 coins after each successful eligibl
 
 The Web, Android and iOS entries in `lib/firebase_options.dart` now match `.firebaserc` (`mawda-app-2026`) and app IDs generated/found by FlutterFire CLI in the native bootstrap workflow. macOS/Windows/Linux entries remain placeholders. Android debug APK and unsigned iOS CI builds pass, but mobile sign-in readiness is not accepted until physical-device Auth, microphone, push, deep-link, app-integrity and release-signing smoke tests pass. No service-account keys or private credentials belong in Git.
 
-
 ## Member profile completion
 
 The callable `completeMemberProfile` is the only supported path for creating a completed member record. It requires a signed-in Firebase Auth user whose email is verified. The server validates the profile, reserves a normalized unique username, creates the member document, grants the approved 500-coin email-verification reward, and writes its wallet-ledger entry in one Firestore transaction.
@@ -76,7 +72,6 @@ The callable `completeMemberProfile` is the only supported path for creating a c
 The registration policy is deliberately fail-closed: the callable requires an explicitly configured integer `minimumAge` at `platformSettings/registration`. The approved baseline is 16 years for friendship and non-romantic social connection. Romantic dating and marriage intent are restricted to 18+. Registration remains closed until the owner explicitly enables this policy through the trusted callable. The reward cannot be claimed repeatedly because the member document and deterministic reward-ledger entry are created atomically.
 
 Profile fields include full name, username, age, profession, country, region, gender, marital status, a bio (maximum 500 characters), interests, and membership goals. Username registry documents are server-managed and are not readable or writable by clients.
-
 
 ## Trusted platform-owner bootstrap
 
@@ -95,24 +90,19 @@ npm run bootstrap:owner
 
 Do not put credentials, private keys, service-account files, owner UID/email values, or local environment files in Git. This script has not been run against Firebase; it is prepared for a separately authorized operator bootstrap after the Firebase app configuration and account identity are verified.
 
-
 ### Owner-controlled registration gate
 
 The owner-only callable `setRegistrationPolicy` controls registration at `platformSettings/registration`. It requires the `platformOwner` custom claim and both an explicit `enabled` boolean and an integer `minimumAge` from 16 to 120. Each change increments a version and creates an admin audit record in the same Firestore transaction. Member completion rejects requests unless registration is explicitly enabled and the minimum age is configured. The repository does not choose a default age and does not enable registration automatically.
-
 
 ## Firebase Security Rules emulator tests
 
 The CI backend job runs Firestore and Storage authorization tests against the Firebase emulators using a demo project (`demo-X-MOOD PLATFORM-rules`). The tests verify member-only profile and wallet-ledger reads, transfer-participant access, and denial of client writes and Storage access. These tests do not connect to or modify the production Firebase project. Run them locally from `functions/` with `npm install` followed by `npm run test:rules`; Java 21 is required by the emulator toolchain.
 
-
 The backend unit suite also covers registration-policy validation boundaries and fail-closed behavior: only explicit booleans and integer minimum ages from 16 through 120 are accepted; the callable separately enforces the platform-owner claim before changing settings.
-
 
 ## Age and relationship-intent safeguards
 
 The approved baseline is a minimum age of 16 for friendship and non-romantic social connection. Romantic dating and marriage intent are separate structured goals and are rejected by the trusted backend for anyone under 18. Goal values are canonical server-validated codes; free text cannot bypass the age gate. The owner-controlled minimum registration age cannot be configured below 16. Before enabling any market, review local age, child-safety, privacy, and platform obligations. Age entered in a profile is not, by itself, robust age assurance; stronger age verification and minor-safety controls remain launch requirements.
-
 
 ## Canonical product constitution and governance
 

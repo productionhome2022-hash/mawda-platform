@@ -1,3 +1,6 @@
+import '../widgets/language_switcher_button.dart';
+import '../services/xmood_platform_hub_service.dart';
+import '../widgets/platform_stream_header.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -304,7 +307,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
       );
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('تم حفظ الوسيط محلياً عبر X-MOOD PLATFORM Media Saver.')),
+        const SnackBar(content: Text('تم حفظ الوسيط محلياً عبر X-Mood-Platform Media Saver.')),
       );
     } on FirebaseFunctionsException catch (error) {
       if (!mounted) return;
@@ -413,7 +416,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
   Widget _liveStreamCard(Map<String, dynamic> message) {
     final stream = Map<String, dynamic>.from(message['liveStream'] as Map);
     final url = stream['url'] as String? ?? '';
-    final title = stream['title'] as String? ?? 'بث مباشر من مالك X-MOOD PLATFORM';
+    final title = stream['title'] as String? ?? 'بث مباشر من مالك X-Mood-Platform';
     final description = stream['description'] as String? ?? '';
     final host = stream['hostname'] as String? ?? '';
     return Card(
@@ -421,16 +424,21 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
       child: Padding(
         padding: const EdgeInsets.all(12),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
+            PlatformStreamHeader(
+              title: XMoodPlatformHubService.callChannelTitle(CallChannelKind.directCall),
+              subtitle: XMoodPlatformHubService.callChannelTitle(CallChannelKind.groupRoomCall),
+            ),
           const Row(children: [
             Icon(Icons.live_tv_outlined), SizedBox(width: 8),
-            Text('بث مباشر من إدارة X-MOOD PLATFORM', style: TextStyle(fontWeight: FontWeight.bold)),
+            Text('بث مباشر من إدارة X-Mood-Platform', style: TextStyle(fontWeight: FontWeight.bold)),
           ]),
           const SizedBox(height: 8),
           Text(title, style: Theme.of(context).textTheme.titleMedium),
           if (description.isNotEmpty) Text(description),
           if (host.isNotEmpty) Text(host, style: Theme.of(context).textTheme.labelSmall),
           const SizedBox(height: 8),
-          const Text('يُفتح البث من المصدر الأصلي؛ قد لا تسمح بعض المنصات بالتشغيل المضمّن داخل X-MOOD PLATFORM.'),
+          const Text('يُفتح البث من المصدر الأصلي؛ قد لا تسمح بعض المنصات بالتشغيل المضمّن داخل X-Mood-Platform.'),
           const SizedBox(height: 8),
           FilledButton.icon(
             onPressed: url.isEmpty ? null : () => _openLiveStream(url),
@@ -532,7 +540,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
                                 Text(
-                                  isMe ? 'أنت' : (message['isPlatformOwnerMessage'] == true ? 'إدارة منصة X-MOOD PLATFORM' : senderUid),
+                                  isMe ? 'أنت' : (message['isPlatformOwnerMessage'] == true ? 'إدارة منصة X-Mood-Platform' : senderUid),
                                   style: Theme.of(context).textTheme.labelSmall,
                                 ),
                                 const SizedBox(height: 4),
@@ -610,7 +618,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
                                         }
                                         final isDocument = category == 'document';
                                         final label = category == 'audio' ? 'ملف صوتي آمن' :
-                                            category == 'video' ? 'مقطع فيديو آمن' : 'مستند PDF من إدارة X-MOOD PLATFORM';
+                                            category == 'video' ? 'مقطع فيديو آمن' : 'مستند PDF من إدارة X-Mood-Platform';
                                         final icon = category == 'audio' ? Icons.audio_file_outlined :
                                             category == 'video' ? Icons.video_file_outlined : Icons.picture_as_pdf_outlined;
                                         return SizedBox(

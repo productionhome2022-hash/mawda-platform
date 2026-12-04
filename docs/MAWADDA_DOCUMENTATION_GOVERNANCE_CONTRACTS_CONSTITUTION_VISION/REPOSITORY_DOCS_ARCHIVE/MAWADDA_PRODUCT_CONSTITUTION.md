@@ -1,15 +1,14 @@
-> **حالة المصدر بعد التنقيح — 21 نوفمبر 2026:** هذه هي الوثيقة الدستورية الأصلية المحفوظة لإثبات النصوص والقرارات السابقة. المرجع الموحد الجاري مراجعته هو [دستور X-MOOD PLATFORM الموحد الشامل — الإصدار 2.0](x_mood_UNIFIED_CONSTITUTION_2026.md)، وسجل الدمج والتعديلات في [سجل توحيد الدستور والرؤية](x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md). لا تُحذف هذه النسخة ولا تُعامل كوثيقة منافسة مستقلة بعد اعتماد الإصدار الموحد؛ وحتى اعتماد المالك النهائي تظل جميع أحكامها وملاحقها مصدراً تاريخياً للمصالحة.
+> ** — 21 2026:** . [ X-MOOD PLATFORM — 2.0](x_mood_UNIFIED_CONSTITUTION_2026.md) [ ](x_mood_CONSTITUTION_VISION_CHANGE_REGISTER_2026.md). Super Owner .
 
 ---
 
-# دستور X-MOOD PLATFORM | X-MOOD PLATFORM Product Constitution
+# X-MOOD PLATFORM | X-MOOD PLATFORM Product Constitution
 
 **Unified reference (19 Nov 2026):** [Unified Constitution](x_mood_UNIFIED_CONSTITUTION_2026.md) · [Unified Platform Vision](x_mood_UNIFIED_PLATFORM_VISION_2026.md) · [Documentation Master Index](x_mood_DOCUMENTATION_MASTER_INDEX_2026.md). The original source documents remain preserved; the unified files are consolidation drafts pending explicit Owner review and do not supersede signed agreements or unresolved decisions.
 
-
 **Status:** Approved product baseline; implementation and release readiness are tracked separately.
 **Product name:** X-MOOD PLATFORM | X-MOOD PLATFORM
-**Primary tagline:** حين تلتقي القلوب… تبدأ الحكايات.
+**Primary tagline:** … .
 **English tagline:** Where Hearts Find Their Story.
 
 This document is the highest-level product and engineering reference for X-MOOD PLATFORM. Every feature, UI flow, backend service, data model, security rule, test, operational procedure, and release decision must align with this constitution and the approved amendments recorded in the project. If an implementation conflicts with it, stop and reconcile the conflict before shipping. A documented requirement is not proof of implementation.
@@ -33,7 +32,6 @@ The companion [Comprehensive Product Vision](x_mood_COMPREHENSIVE_PRODUCT_VISION
 - The owner can enable/disable each payment channel and configure which packages are available. Automated checkout may be enabled for selected fixed packages only. Custom quantities remain owner-negotiated/manual unless a separately approved future specification explicitly changes that rule.
 - No coins are issued until either the owner manually approves an externally verified payment or a fully integrated, owner-enabled provider confirms a valid payment server-to-server. Client redirects, screenshots, member declarations, browser callbacks and unverified webhooks never mint coins.
 - Never store raw bank credentials or payment-card data in X-MOOD PLATFORM. Provider secrets belong in managed secrets storage, not Firestore documents or client apps.
-
 
 X-MOOD PLATFORM is a multilingual, cross-platform social community for friendship, purposeful connection, and serious relationships, including dating and marriage goals where lawful and age-appropriate. Build a distinctive, trustworthy, elegant, accessible, and culturally respectful experience.
 
@@ -106,7 +104,7 @@ Never fake functionality, balances, purchases, verification, availability, analy
 - A current, versioned X-MOOD PLATFORM Privacy Policy must be accessible in the selected language and presented for review before a person creates a member account or enters the service as a guest. A person must affirmatively acknowledge the applicable policy before registration submission, guest-session issuance, joining a room, opening a direct conversation, or accessing member/guest content. Do not treat continued browsing, a preselected checkbox, or silence as acknowledgement.
 - The public landing page may expose the policy, help, and registration/guest entry controls, but no protected member or guest content or interactive service is available until the required acknowledgement is recorded. If a guest later converts to a registered account, carry forward the guest acknowledgement only if the policy version and notice scope are identical and the record can be reliably bound to the new account; otherwise request acknowledgement again.
 - Store a durable acknowledgement record containing the policy/notice version and content hash, locale, timestamp from the server, actor type (registered member or guest), authenticated UID or pseudonymous guest-session ID, app/build version, and the acceptance event. Record subsequent policy-version changes and require renewed acknowledgement when materially changed terms or applicable law require it. Collect no unnecessary device fingerprint or location data merely to prove acknowledgement.
-- The notice must clearly explain the owner-only silent review capability in Section 7.1, including that the owner may access direct conversations (including active and ended conversations) and member/guest files, that individual review events do not trigger a real-time participant notification, and that internal audit evidence is retained. Explain the available owner participation display modes: “إدارة منصة X-MOOD PLATFORM”, “Super Owner”, and “مجهول”.
+- The notice must clearly explain the owner-only silent review capability in Section 7.1, including that the owner may access direct conversations (including active and ended conversations) and member/guest files, that individual review events do not trigger a real-time participant notification, and that internal audit evidence is retained. Explain the available owner participation display modes: “ X-MOOD PLATFORM”, “Super Owner”, and “ ”.
 - The privacy policy must separately identify data categories, processing purposes, retention periods/criteria, recipients/processors, international transfers where relevant, security controls, member/guest rights, complaint/contact routes, and any applicable legal bases. Do not claim that a click-to-accept alone legalizes processing that otherwise lacks a valid legal basis. Obtain separate, freely given consent for optional biometric processing where required; never bundle biometric consent into general privacy acknowledgement.
 - Guests receive a guest-specific notice and acknowledgement before a guest session or access to any guest/member content. Explain guest data collection, session lifetime, storage, moderation, review, deletion, and conversion to a registered account. A guest must not be treated as having accepted the policy merely by opening the public landing page.
 - If a person declines or withdraws acknowledgement where withdrawal is legally available, do not create a member account or issue/continue a guest session for processing that requires the acknowledgement; provide a clear exit and applicable data-rights route. Preserve only records that must lawfully be retained, with access restricted.
@@ -122,7 +120,6 @@ Never fake functionality, balances, purchases, verification, availability, analy
 - The member inbox is a bounded, recent-first projection of eligible one-to-one chats. It includes peer identity, safe last-message preview, timestamp and unread state; the server enforces participant membership, account standing, two-sided block restrictions and read-receipt authorization on every request.
 - If either participant blocks the other, neither party can retrieve the conversation through the inbox, read messages, or update read receipts. Unblocking restores access only after all other account and membership checks pass.
 
-
 ## 7. Messaging, notifications, and safety
 
 - Direct messages and group/room messaging with participant authorization, request/accept controls where applicable, pagination, delivery/read receipts, notification preferences, and push notifications.
@@ -137,7 +134,7 @@ Never fake functionality, balances, purchases, verification, availability, analy
 - The sole platform owner has a separately defined, owner-only content-review capability described in Section 7.1. It is disclosed in the privacy policy before any member or guest enters the service. The capability is not delegated to moderators, support agents, AI characters, or ordinary staff.
 - A silent owner review does not emit a real-time notice to the conversation participants, alter message read receipts/read state, or send a push notification. This is not undisclosed processing: the general privacy notice must plainly describe the owner's ability to review conversations and member/guest files, the categories of data involved, purposes, safeguards, retention, and applicable rights.
 - Product authorization to open the review console without a report or case does not itself establish a lawful basis for every access or make blanket monitoring lawful in every jurisdiction. Actual processing remains subject to mandatory law, necessity/proportionality, data-protection principles, and jurisdiction-specific legal review before launch. Do not present user acknowledgement as a substitute for a valid legal basis.
-- The owner must not impersonate a real member. Anonymous participation means only that the member-facing display label is “مجهول”; the authenticated owner identity remains known to the backend and is recorded in tamper-evident audit evidence.
+- The owner must not impersonate a real member. Anonymous participation means only that the member-facing display label is “ ”; the authenticated owner identity remains known to the backend and is recorded in tamper-evident audit evidence.
 
 ### 7.1 Sole-owner conversation and member/guest-file review authority (approved requirement)
 
@@ -149,8 +146,8 @@ Never fake functionality, balances, purchases, verification, availability, analy
 - The silent mode suppresses per-event real-time notice only. It must not be described as invisible or undisclosed processing: the published privacy policy and pre-entry acknowledgement must explain the capability in advance.
 
 **Owner participation and visible identity**
-- The owner may participate in a conversation using one of three member-facing labels: “إدارة منصة X-MOOD PLATFORM” (X-MOOD PLATFORM Management), “Super Owner” (Super Owner), or “مجهول” (Anonymous).
-- In anonymous mode, participants see the sender label “مجهول” and no owner profile identity is displayed to them. The backend must still bind the message to the authenticated owner UID and the platform-owner claim, and the internal audit record must preserve the true actor identity.
+- The owner may participate in a conversation using one of three member-facing labels: “ X-MOOD PLATFORM” (X-MOOD PLATFORM Management), “Super Owner” (Super Owner), or “ ” (Anonymous).
+- In anonymous mode, participants see the sender label “ ” and no owner profile identity is displayed to them. The backend must still bind the message to the authenticated owner UID and the platform-owner claim, and the internal audit record must preserve the true actor identity.
 - Anonymous mode is not impersonation: the owner must not select, copy, or speak through another member's account, avatar, username, or identity. The message must be internally attributed to the owner even when the member-facing label is anonymous.
 - The owner identity and message provenance must remain recoverable to the owner through protected audit records. Moderators and ordinary support roles must not gain access to the true identity or the review workspace.
 
@@ -200,7 +197,6 @@ Never fake functionality, balances, purchases, verification, availability, analy
 - Ads must disclose conditions and time requirements; merely opening an ad must not count as completion.
 - No real-money purchase or production balance until payment, fraud, refund, reconciliation, and legal controls are tested.
 
-
 ### 9.1 Super Owner financial controls and exceptional coin actions
 
 - The platform Super Owner must have server-enforced emergency controls to pause/resume each financial operation independently and a global financial freeze: coin top-ups/purchases and crediting, coin transfers, wallet refunds/redemptions/withdrawals where supported, rewards/bonuses, and administrative balance adjustments. A freeze must stop new requests at the trusted backend, including requests from already-open clients; UI disabling alone is insufficient. Define safe handling for in-flight payments/transfers and reconcile provider callbacks before resuming.
@@ -233,7 +229,6 @@ Never fake functionality, balances, purchases, verification, availability, analy
 - Emergency freeze, session revocation, audit review, and recovery procedures must be designed and tested.
 - Administrative authority is absolute only within lawful, disclosed, secure, auditable platform governance—not unrestricted covert access.
 
-
 ### 12.1 Sovereign Cloud Operations and Data Lifecycle Center
 
 - Add a dedicated **Cloud Operations & Data Lifecycle Center** to the platform Super Owner console. It is an owner-only operations area for controlled maintenance, cleanup, retention enforcement, storage reconciliation, cache/index refresh, and recovery—not a generic destructive “reset everything” button.
@@ -260,7 +255,7 @@ Never fake functionality, balances, purchases, verification, availability, analy
 - Manage logo variants and approved visual assets; support drafts, preview, publish, rollback, and audit.
 - Manage official Facebook, Instagram, WhatsApp, and X links. Links remain hidden/disabled until real official URLs are supplied and explicitly approved. Never invent URLs.
 - Legal/copyright notice currently approved for display:
-  "© 2026 جميع الحقوق القانونية والتجارية والتقنية محفوظة لصالح مجموعة Production Home Company 2022. يُمنع نسخ أو إعادة استخدام أو استغلال أو تعديل أي جزء من المنصة أو هويتها أو محتواها دون إذن كتابي مسبق من أصحاب الحقوق."
+"© 2026 Production Home Company 2022. ."
 - A notice is not a substitute for trademark registration, legal advice, or proof of ownership.
 
 ## 14. Security and engineering rules
@@ -352,7 +347,6 @@ X-MOOD PLATFORM AI is a modular platform capability with separate trust boundari
 - Before release, test prompt injection, data exfiltration, cross-member isolation, unauthorized tool use, link bypasses, minor-account restrictions, emotional manipulation, purchase pressure, budget exhaustion, shutdown latency, and audit completeness.
 - This section defines approved direction only. No AI capability is considered implemented, safe, or production-ready until code, tests, privacy/legal review, and release evidence exist.
 
-
 ## 5.1 Owner-reviewed biometric verification (final owner-approved policy — BIO-001/BIO-002)
 
 The current biometric verification decision is human and owner-controlled. The canonical Super Owner personally reviews the member's submitted evidence and records an explicit accept/reject decision. **That approval alone is sufficient**; no provider/device attestation, Play Integrity, App Attest, cryptographic device proof, automated face/voice match, or automated classification is a prerequisite or substitute.
@@ -381,16 +375,14 @@ The detailed canonical workflow, including exact attempt transitions and accepta
 - **Renewal rewards:** the 500-coin email reward and 1,500-coin biometric reward are granted after every successfully completed eligible verification cycle (90 days and one calendar month respectively). The first successful verification is the first rewarded cycle. Each cycle may be rewarded exactly once; duplicate requests, replayed links/callbacks, repeated attempts within the same validity cycle, or client-side claims never create extra credits. A new reward requires expiry or a server-authorized renewal window and a fresh server-confirmed verification result. Ledger idempotency and anti-abuse controls remain mandatory.
 - **Accessibility and localization:** registration and renewal notices must be available in Arabic, English, French, and Spanish, with correct RTL/LTR layout, readable dates/time zones, accessible text, and clear actions. Do not hide expiry terms in a tooltip or long legal document only.
 
-
 ## Amendment history
 
 ### 12 November 2026 — Sole-owner review authority, anonymous participation, and pre-entry privacy acknowledgement
 - Approved the sole owner's product-level ability to review any available direct conversation (active or ended) and member/guest files without a report or case being a product-level prerequisite.
 - Defined silent review (no immediate participant notice and no read-state/notification side effects) separately from announced review.
-- Approved owner participation labels “إدارة منصة X-MOOD PLATFORM”, “Super Owner”, and “مجهول”; anonymous display never hides the true owner identity from the backend audit and never permits impersonation.
+- Approved owner participation labels “ X-MOOD PLATFORM”, “Super Owner”, and “ ”; anonymous display never hides the true owner identity from the backend audit and never permits impersonation.
 - Required versioned privacy-policy acknowledgement before member registration or guest session/content access.
 - This amendment is a specification, not evidence of completed implementation or blanket legal authorization. Jurisdiction-specific privacy review and release gates remain mandatory.
-
 
 ### 14 November 2026 — Guest entry profile without age collection
 
@@ -445,8 +437,7 @@ Voice and video are separate premium entitlements. Neither is included automatic
 
 The store and pre-purchase confirmation must disclose the following rule in Arabic, English, French and Spanish:
 
-“بعد استنفاد حصتك اليومية، يمكنك متابعة المكالمات المفتوحة ما دام اشتراك الميزة سارياً لدى الطرفين. السعر الإجمالي للدقيقة هو 120 كوينز للصوت و400 كوينز للمرئي. إذا استنفد الطرفان حصتيهما، يُخصم 60 كوينز للصوت أو 200 كوينز للمرئي من كل طرف. أما إذا استنفد المتصل حصته وكان المستقبل لا يزال يملك محاولات يومية، فيتحمل المتصل وحده السعر الإجمالي كاملاً، ولا يُخصم من المستقبل شيء ولا تُستهلك محاولاته. تُحتسب التكلفة وفق وقت الاتصال الفعلي وقاعدة التقريب المعلنة، وتنتهي المكالمة عند عدم كفاية رصيد الطرف أو الأطراف الملزمة بالدفع أو بلوغ الحد الأقصى لمدة المكالمة.”
-
+“ . 120 400 . 60 200 . . .”
 
 **English:** “After you use all included daily calls, you may continue with metered open calls while both participants have an active subscription for the same call type. The combined rate is 120 coins per minute for voice and 400 coins per minute for video. If both participants have exhausted their quotas, each pays 60 coins per minute for voice or 200 coins per minute for video. If the caller has exhausted their quota but the recipient still has included attempts, the caller alone pays the full combined rate; the recipient pays nothing and keeps their remaining attempts. Charges are based on actual connected time and the disclosed billing/rounding rule. The call ends if a required payer cannot cover the next billing unit or the five-minute call limit is reached.”
 
@@ -464,8 +455,6 @@ Immediately before an open call, replace the generic disclosure with the exact p
 - The feature remains unavailable and must not be advertised as operational until WebRTC/signaling/TURN-STUN, native permissions, both-participant entitlement checks, rolling quota reservation, 300-second server enforcement, metered connected-time billing, asymmetric allocation, explicit consent, idempotent wallet ledgers, balance checks, reconnect handling, localized disclosures, physical-device acceptance and emulator/integration tests are complete.
 - This consolidated amendment supersedes earlier inconsistent draft rates and descriptions in the 15 November call discussion. The single canonical rule is 120/400 combined; split 60/200 each only when both participants have exhausted their quotas; initiator alone pays 120/400 when only the initiator has exhausted quota.
 
-
-
 ## Approved amendment — Firebase environment and cost boundary (2026-11-15)
 
 - The approved Android/iOS application identifier is com.X-MOOD PLATFORM.platform.app.
@@ -473,7 +462,6 @@ Immediately before an open call, replace the generic disclosure with the exact p
 - Keep development Emulator-first and within the current Firebase Spark/no-cost plan. Do not upgrade to Blaze, enable billing, create billable Firebase/GCP resources, deploy Cloud Run, create paid storage/egress services, or change live project settings without a separate explicit owner approval.
 - CI is restricted to build, analysis, unit/integration/security tests and native build validation. It must not deploy Firebase Hosting, Cloud Functions, scanner services, rules or infrastructure, and must not register or mutate Firebase apps/settings.
 - The 24-month immutable audit archive/WORM module is deferred. Source code may remain documented, but no bucket creation, retention policy activation, retention lock or Terraform apply is authorized until a separate cost/legal review and explicit owner approval.
-
 
 ## Approved amendment — unified commercial controls, retention modes, Media Saver, rewards and owner grants (2026-11-15)
 
@@ -521,8 +509,6 @@ This amendment is part of the binding constitution and supersedes inconsistent o
 - The owner controls all stores, products, features, titles, badges, coins, rewards, advertising campaigns, room products, quantities, durations, prices, limits and enable/disable settings from Super Owner, subject to server-enforced security and audit.
 - These are binding product requirements. Their addition here does not claim that implementation, tests or release acceptance are complete; status must be tracked with code and evidence.
 
-
-
 ## Governance amendment GOV-003 — Technical development responsibility and owner authorization
 
 **Owner-approved amendment — 15 November 2026**
@@ -550,7 +536,6 @@ This amendment is part of the binding constitution and supersedes inconsistent o
 - After an approved action, report exactly what was performed, the resulting commit/run/transaction identifier where applicable, verification evidence, and any remaining risk. If the action was not performed or could not be verified, say so plainly.
 - The owner may revoke or narrow any standing development permission at any time. When approval is absent or ambiguous, the default is **do not proceed**.
 
-
 ## Governance reference — owner-control master agreement
 The project adopts `docs/OWNER_CONTROL_MASTER_AGREEMENT.md` (OCA-001) as the cross-project governance baseline, subject to applicable law and third-party platform terms. It supplements GOV-003 and does not itself claim that every clause is a signed third-party contract.
 
@@ -573,9 +558,6 @@ All direct-chat and room audio recordings are capped at 60 seconds per recording
 The Test Center is an emulator-only workflow with seeded synthetic personas and a feature coverage matrix. It must refuse production targets and must not seed real user identities or real balances. The separate 5,000-persona load lab remains isolated and must test a pinned platform SHA; it does not replace the platform's unit, integration, rules, scanner, or native-device acceptance suites.
 
 Implementation evidence: the above source/test coverage is present on development head 5f35606bdda7f173622f628619d282ef97d82bfd and passed exact-head GitHub Actions run 43720025420. This is automated development evidence only, not live-cloud, physical-device, independent security, or production-release acceptance.
-
-
-
 
 ## 19. Owner-approved amendments — media units, commercial month and retention decision boundary (15 November 2026)
 
@@ -611,7 +593,6 @@ The owner has expressly deferred the decision on who selects a direct-chat reten
 
 These approvals do not authorize merge to `main`, deployment, production Firebase changes, paid infrastructure, or destructive live data operations.
 
-
 ## 20. Owner-approved amendment — phased experimental launch, direct payments, and multi-channel app distribution (17 November 2026)
 
 This amendment records the owner's explicit launch decision and is binding over any conflicting draft launch assumptions. The detailed operating and acceptance requirements are in [x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md](x_mood_PHASED_LAUNCH_AND_DISTRIBUTION_PLAN_2026.md).
@@ -623,27 +604,23 @@ This amendment records the owner's explicit launch decision and is binding over 
 - **Cloud and spending:** no Blaze activation, paid cloud service, paid domain, new subscription, production Firebase mutation, or deployment without a separate explicit owner approval after cost/eligibility review. Do not use fictitious offices, addresses, billing countries or proxy identities.
 - **Release status:** this amendment and source-level URL allow-list checks do not constitute a public release. Signed build, owner-key backup, CI, physical-device install/update, PWA browser, security, rollback and explicit publication gates remain mandatory.
 
+## 21. Android — APK AAB Google Play ( Super Owner 17 2026)
 
+- APK AAB Google Play Application ID `com.X-MOOD PLATFORM.platform.app` X-MOOD PLATFORM .
+- Universal APK ABI AAB . AAB Google Play APK .
+- APK `apksigner` AAB SHA-256 .
+- APK / Google Play X-MOOD PLATFORM App signing key Play App Signing. Upload key Play APK . Super Owner .
+- APK Debug . SHA-256 .
+- JKS Super Owner Git artifacts . Google Play .
+- AAB CI Play Console . Play Console .
+- : [ Android Google Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md).
 
-## 21. ملحق Android — تجهيز APK وAAB وتوافق مفتاح Google Play (اعتماد المالك، 17 نوفمبر 2026)
+## 22. Firebase Android ( 17 2026)
 
-- يجب تجهيز APK للتوزيع المباشر وAAB لمسار Google Play معاً منذ الآن، وبناء الحزم من الالتزام نفسه وبـ Application ID `com.X-MOOD PLATFORM.platform.app` وهوية توقيع X-MOOD PLATFORM الأصلية.
-- ينتج خط الإصدار Universal APK سهلة التنزيل وملفات ABI اختيارية وAAB موقّعة. AAB مخصصة للرفع إلى Google Play وليست بديلاً عن APK للتثبيت الجانبي.
-- يجب التحقق من توقيع كل APK بـ `apksigner`، وتوقيع AAB وشهادتها، ومطابقة بصمة الشهادة المتوقعة، وتسجيل SHA-256 وبيانات الإصدار قبل اعتماد أي حزمة.
-- لضمان تحديث نسخ APK المثبتة من الموقع/المرايا إلى نسخة Google Play، يجب اختيار مفتاح X-MOOD PLATFORM الأصلي نفسه كمفتاح App signing key عند إعداد Play App Signing. لا يكفي استخدامه كمفتاح Upload key إذا كان Play سيوقع APK الموزعة بمفتاح آخر. أي اختيار مختلف يتطلب خطة ترحيل واختبارات توافق وموافقة المالك قبل النشر.
-- لا يجوز توزيع APK غير موقعة أو Debug أو موقعة بمفتاح بديل على أنها إصدار رسمي. يجب أن تنشر المرايا المعتمدة الملف نفسه تماماً وبـ SHA-256 نفسه.
-- تظل أسرار JKS وكلمات المرور تحت سيطرة المالك ولا توضع في Git أو المحادثة أو artifacts عامة. خط البناء اليدوي لا يرفع إلى Google Play أو الموقع ولا ينفذ نشراً إنتاجياً.
-- تجهيز AAB أو نجاح CI لا يعني التسجيل في Play Console أو دفع رسومه أو رفع الحزمة أو إرسالها للمراجعة أو نشرها؛ كل ذلك يحتاج موافقة مستقلة. تظل أهلية الكيان والبلد ومتطلبات Play Console وسياساته بوابة منفصلة.
-- مرجع الإجراءات والقبول: [دليل بناء Android والتوقيع وGoogle Play](ANDROID_RELEASE_AND_GOOGLE_PLAY_SIGNING_2026.md).
-
-
-## 22. بوابة Firebase الإنتاجية لحزم Android (اعتماد تنفيذي، 17 نوفمبر 2026)
-
-- إعداد Firebase الافتراضي `nonprod` مخصص للتطوير والمحاكيات، ولا يجوز استخدامه في APK/AAB العامة.
-- يجب أن يمرر بناء Release `x_mood_FIREBASE_ENV=production` صراحة، ويحقن ملف Android `google-services.json` الإنتاجي الذي يقدمه المالك عبر سر GitHub Actions.
-- يجب التحقق آلياً من project ID ورقم المشروع وAndroid App ID وPackage ID وAPI key وStorage bucket مقابل إعدادات FlutterFire الإنتاجية. أي نقص أو اختلاف يوقف البناء.
-- لا يُعدل Firebase production ولا تُفعّل الفوترة ولا تُنشر الموارد نتيجة هذا التحقق؛ إنه شرط قبول للحزمة فقط.
-
+- Firebase `nonprod` APK/AAB .
+- Release `x_mood_FIREBASE_ENV=production` Android `google-services.json` Super Owner GitHub Actions.
+- project ID Android App ID Package ID API key Storage bucket FlutterFire . .
+- Firebase production .
 
 ### BIO-003 — biometric voice-evidence duration (owner-approved 2026-11-21)
 

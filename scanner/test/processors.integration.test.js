@@ -11,7 +11,7 @@ const { inspectStickerMedia, processSafeDerivative } = require("../processors");
 
 const execFileAsync = promisify(execFile);
 const mediaId = "123e4567-e89b-42d3-a456-426614174000";
-const provider = "clamav-X-MOOD PLATFORM-gateway";
+const provider = "clamav-x-mood-platform-gateway";
 
 function fakeStorage() {
   const objects = new Map();
@@ -100,7 +100,7 @@ async function makeFixture(type, dir) {
       "color=c=red:s=32x32:r=2", "-t", "6", "-loop", "0", output,
     ]);
   } else if (type === "pdf") {
-    const script = "from reportlab.pdfgen import canvas; import sys; c=canvas.Canvas(sys.argv[1]); c.drawString(40,800,'X-MOOD PLATFORM safe document test'); c.save()";
+    const script = "from reportlab.pdfgen import canvas; import sys; c=canvas.Canvas(sys.argv[1]); c.drawString(40,800,'X-Mood-Platform safe document test'); c.save()";
     await execFileAsync("python3", ["-c", script, output]);
   }
   return output;
@@ -115,7 +115,7 @@ const cases = [
 
 for (const item of cases) {
   test(`real ${item.category} processor emits a bounded, provenance-bound derivative`, async () => {
-    const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-processor-test-"));
+    const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "x-mood-platform-processor-test-"));
     try {
       const sourcePath = await makeFixture(item.fixture, tempDir);
       const sourceSha256 = createHash("sha256").update(await fs.readFile(sourcePath)).digest("hex");
@@ -127,7 +127,7 @@ for (const item of cases) {
           objectGeneration: "123456", contentType: item.contentType,
           purpose: item.category === "audio" ? "room" : "chat",
         },
-        sourceSha256, storage, bucketName: "X-MOOD PLATFORM-test", provider,
+        sourceSha256, storage, bucketName: "x-mood-platform-test", provider,
       });
       assert.equal(result.safeDerivative.category, item.category);
       assert.equal(result.safeDerivative.path, `processed/member_1/${mediaId}/${item.path}`);
@@ -155,7 +155,7 @@ for (const item of cases) {
       if (item.category === "document") {
         const flattenedPath = path.join(tempDir, "safe-document.pdf");
         const extracted = await execFileAsync("pdftotext", [flattenedPath, "-"]);
-        assert.doesNotMatch(extracted.stdout, /X-MOOD PLATFORM safe document test/,
+        assert.doesNotMatch(extracted.stdout, /X-Mood-Platform safe document test/,
           "raster-flattened PDF must not retain the source text layer");
       }
     } finally {
@@ -166,7 +166,7 @@ for (const item of cases) {
 
 for (const purpose of ["chat", "room"]) {
   test(`real audio processor accepts a recording at the exact 60-second ceiling for ${purpose}`, async () => {
-    const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-audio-boundary-test-"));
+    const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "x-mood-platform-audio-boundary-test-"));
     try {
       const sourcePath = path.join(tempDir, "exact-limit.wav");
       await execFileAsync("ffmpeg", [
@@ -181,7 +181,7 @@ for (const purpose of ["chat", "room"]) {
           mediaId, objectPath: `quarantine/member_1/${mediaId}`,
           objectGeneration: "123456", contentType: "audio/wav", purpose,
         },
-        sourceSha256, storage, bucketName: "X-MOOD PLATFORM-test", provider,
+        sourceSha256, storage, bucketName: "x-mood-platform-test", provider,
       });
       assert.equal(result.safeDerivative.category, "audio");
       assert.equal(result.safeDerivative.path, `processed/member_1/${mediaId}/audio.mp3`);
@@ -192,7 +192,7 @@ for (const purpose of ["chat", "room"]) {
   });
 
   test(`real audio processor rejects recordings beyond 60 seconds for ${purpose}`, async () => {
-    const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-audio-limit-test-"));
+    const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "x-mood-platform-audio-limit-test-"));
     try {
       const sourcePath = path.join(tempDir, "over-limit.wav");
       await execFileAsync("ffmpeg", [
@@ -206,7 +206,7 @@ for (const purpose of ["chat", "room"]) {
           mediaId, objectPath: `quarantine/member_1/${mediaId}`,
           objectGeneration: "123456", contentType: "audio/wav", purpose,
         },
-        sourceSha256, storage: fakeStorage(), bucketName: "X-MOOD PLATFORM-test", provider,
+        sourceSha256, storage: fakeStorage(), bucketName: "x-mood-platform-test", provider,
       }), /AUDIO_STREAM_OR_DURATION_INVALID/);
     } finally {
       await fs.rm(tempDir, { recursive: true, force: true });
@@ -217,7 +217,7 @@ for (const purpose of ["chat", "room"]) {
 
 
 test("static sticker inspection accepts only bounded PNG and WebP assets", async () => {
-  const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-static-sticker-test-"));
+  const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "x-mood-platform-static-sticker-test-"));
   try {
     for (const type of ["png", "webp"]) {
       const sourcePath = await makeFixture(type, tempDir);
@@ -248,7 +248,7 @@ test("static sticker inspection accepts only bounded PNG and WebP assets", async
 });
 
 test("animated sticker inspection rejects GIFs exceeding five seconds", async () => {
-  const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-long-sticker-test-"));
+  const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "x-mood-platform-long-sticker-test-"));
   try {
     const sourcePath = await makeFixture("long-gif", tempDir);
     await assert.rejects(() => inspectStickerMedia({ sourcePath, contentType: "image/gif" }), /STICKER_ANIMATION_LIMIT_EXCEEDED/);
@@ -258,7 +258,7 @@ test("animated sticker inspection rejects GIFs exceeding five seconds", async ()
 });
 
 test("sticker inspection derives actual GIF metadata and sanitized animation stays within the sticker ceiling", async () => {
-  const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "X-MOOD PLATFORM-sticker-test-"));
+  const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "x-mood-platform-sticker-test-"));
   try {
     const sourcePath = await makeFixture("gif", tempDir);
     const stat = await fs.stat(sourcePath);
@@ -278,7 +278,7 @@ test("sticker inspection derives actual GIF metadata and sanitized animation sta
         mediaId, objectPath: `quarantine/member_1/${mediaId}`,
         objectGeneration: "123456", contentType: "image/gif", purpose: "sticker",
       },
-      sourceSha256, storage, bucketName: "X-MOOD PLATFORM-test", provider,
+      sourceSha256, storage, bucketName: "x-mood-platform-test", provider,
     });
     assert.equal(result.safeDerivative.category, "gif");
     assert.ok(Number(storage.objects.get(result.safeDerivative.path).metadata.size) <= 512 * 1024);

@@ -1,41 +1,27 @@
-# توجيه المالك — مركزية جميع وثائق X-MOOD PLATFORM داخل Full Platform
+# Super Owner — X-MOOD PLATFORM Full Platform
 
-**التاريخ:** 2026-11-25  
-**الحالة:** توجيه مالك نافذ لهذه المرحلة  
-**المستودع:** `productionhome2022-hash/x-mood-platform`  
-**الجسم الوحيد:** `codex/X-MOOD PLATFORM-full-platform-implementation`
+** :** 2026-11-25
+** :** `productionhome2022-hash/x-mood-platform`
+** :** `codex/X-MOOD PLATFORM-full-platform-implementation`
 
-## القرار
+SHA/Patch-ID CI Full Platform . Recovery .
 
-جميع الوثائق والحوكمة والعقود والدستور والرؤية والقرارات والسجلات والفهارس وتقارير التدقيق وسجلات SHA/Patch-ID وأدلة CI وسجلات الترحيل والملاحق والمواد التاريخية الفريدة يجب أن تكون ضمن شجرة جسم Full Platform نفسه. لا تُنشأ وجهة وثائق منفصلة، ولا يبقى Recovery الوجهة النهائية لهذه المواد.
+- Git Blob SHAs .
+- Full Platform SHA.
+- `docs/_archive/` .
+- Full Platform.
 
-## طريقة التنفيذ والحفظ
+## Recovery
 
-- يُراجع كل مصدر على رأس Git مثبت، وتُقارن المسارات وBlob SHAs قبل النقل.
-- المسارات غير الموجودة تُنقل إلى Full Platform مع حفظ المصدر وSHA.
-- الملفات المتطابقة لا تُكرر بلا داعٍ.
-- الملفات ذات المسار نفسه والمحتوى المختلف لا تُستبدل بصمت؛ تُحفظ النسخ المتعارضة في `docs/_archive/` مع سجل مصدرها، ثم تُحسم دلالياً.
-- تُحدّث الفهارس وسجلات النقل والروابط المرجعية داخل Full Platform.
-- تبقى الوثائق التاريخية التي تجاوزتها قرارات أحدث محفوظة بوصفها تاريخاً، مع وسمها بأنها متجاوزة حيث يلزم؛ لا تُحذف لإخفاء تاريخها.
+Full Platform `cfaa74f834711d70ff985fbf8b5e9019e5a439dd` Recovery `49b502638718e4dbb29a9429f392b3a70c8d6d95` Recovery 2,471 Full Platform . 2,458 13 . 10 2026-11-24 2026-11-25 .
 
-## نتيجة جرد Recovery الحالي
+72 .
 
-المقارنة المثبتة بين Full Platform `cfaa74f834711d70ff985fbf8b5e9019e5a439dd` وRecovery `49b502638718e4dbb29a9429f392b3a70c8d6d95` أثبتت أن مسارات Recovery الوثائقية الـ2,471 كلها موجودة بالفعل في Full Platform؛ لا توجد مسارات وثائقية فريدة مفقودة بالمسار. 2,458 ملفاً متطابق المحتوى، و13 ملفاً له نسخ محتوى متعارضة. كانت 10 نسخ محفوظة في أرشيف 2026-11-24، وأُضيفت النسخ الثلاث الباقية إلى أرشيف 2026-11-25 مع سجل مصالحتها.
-
-توجد أيضاً 72 اختلافاً في محتوى مسارات غير وثائقية مشتركة بين الفرعين؛ لا تُنقل آلياً، بل تُراجع كدفعة برمجية مستقلة.
-
-## حدود الصلاحية
-
-هذا التوجيه لا يجيز دمج `main` أو النشر أو تعديل Firebase الإنتاجي أو الفوترة أو تغيير سياسات الاحتفاظ الحية أو حذف أي فرع. تظل هذه العمليات خاضعة لبواباتها وموافقاتها السيادية المستقلة.
-
-## مراجع الإثبات
+`main` Firebase . .
 
 - `docs/governance/RECOVERY_DOCUMENT_MIGRATION_CHRONOLOGY_2026-11-24.csv`
 - `docs/governance/RECOVERY_DOCUMENT_CONFLICT_SUPPLEMENT_2026-11-25.md`
 - `docs/MAWADDA_DOCUMENTATION_GOVERNANCE_CONTRACTS_CONSTITUTION_VISION/README.md`
 - `docs/MAWADDA_DOCUMENTATION_MASTER_INDEX_2026.md`
 
-
-## ملحق تحقق إضافي — حفظ النسخة السابقة من خطة التوحيد
-
-بعد إضافة توجيه 2026-11-25 إلى خطة Full Platform، أصبحت نسخة الخطة القديمة الموجودة على Recovery مختلفة عن النسخة الحالية. حُفظت نسخة Recovery ذات Blob SHA `1faaf5a16185018fadd82ff474ff8255aa85afa7` في `docs/_archive/recovery-conflict-snapshots-2026-11-25/FULL_PLATFORM_CANONICAL_BODY_AND_BRANCH_CLEANUP_PLAN_2026-11-24.md` دون استبدال النسخة الحالية. أصبحت المقارنة اللاحقة: 2,471 مسار وثائقي في Recovery، صفر مفقود في Full، 2,457 متطابقاً، و14 اختلاف محتوى محفوظة نسخها المصدرية، مع 72 اختلافاً غير وثائقي ما زال للمراجعة.
+2026-11-25 Full Platform Recovery . Recovery Blob SHA `1faaf5a16185018fadd82ff474ff8255aa85afa7` `docs/_archive/recovery-conflict-snapshots-2026-11-25/FULL_PLATFORM_CANONICAL_BODY_AND_BRANCH_CLEANUP_PLAN_2026-11-24.md` . : 2,471 Recovery Full 2,457 14 72 .

@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -66,6 +67,7 @@ class _EconomyPricingScreenState extends State<EconomyPricingScreen> {
       builder: (dialogContext) => StatefulBuilder(builder: (context, refresh) => AlertDialog(
         title: Text(existing == null ? 'إضافة باقة BetaCoins' : 'تعديل باقة BetaCoins'),
         content: SingleChildScrollView(child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
           TextField(controller: id, decoration: const InputDecoration(labelText: 'معرف الباقة (إنجليزي صغير)')),
           TextField(controller: name, decoration: const InputDecoration(labelText: 'اسم الباقة')),
           TextField(controller: coins, keyboardType: TextInputType.number,
@@ -217,7 +219,7 @@ class _EconomyPricingScreenState extends State<EconomyPricingScreen> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('اقتصاد X-MOOD PLATFORM والأسعار'),
+    appBar: AppBar(title: const Text('اقتصاد X-Mood-Platform والأسعار'),
       actions: [IconButton(onPressed: _loading || _saving ? null : _load, icon: const Icon(Icons.refresh))]),
     body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
       padding: const EdgeInsets.all(16),

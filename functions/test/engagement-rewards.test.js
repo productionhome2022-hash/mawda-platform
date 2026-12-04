@@ -44,8 +44,8 @@ test("UTC hourly/daily periods and ISO week-year boundaries are deterministic", 
 
 test("timed-ad campaign validation bounds duration, rewards, dates and budget", () => {
   const valid = {
-    title: "X-MOOD PLATFORM launch campaign",
-    sponsorLabel: "X-MOOD PLATFORM Partner",
+    title: "X-Mood-Platform launch campaign",
+    sponsorLabel: "X-Mood-Platform Partner",
     body: "A test-only sponsored message for the reward center.",
     placement: "reward_center",
     durationSeconds: 30,
@@ -112,4 +112,12 @@ test("timed-ad counter identity rejects invalid member and campaign identifiers"
   assert.throws(() => timedAdMemberCounterId("", "campaign_123456"), /TIMED_AD_COUNTER_ID_INVALID/);
   assert.throws(() => timedAdMemberCounterId("member", "short"), /TIMED_AD_COUNTER_ID_INVALID/);
   assert.throws(() => timedAdMemberCounterId("x".repeat(129), "campaign_123456"), /TIMED_AD_COUNTER_ID_INVALID/);
+});
+
+
+test("timed-ad counter ID remains stable across display-brand changes", () => {
+  assert.equal(
+    timedAdMemberCounterId("member_1", "campaign_2026"),
+    "4d189a560ef63c6635296c672ef4366c2c42d224f3e1869c51bf0dc458f6ea2e",
+  );
 });

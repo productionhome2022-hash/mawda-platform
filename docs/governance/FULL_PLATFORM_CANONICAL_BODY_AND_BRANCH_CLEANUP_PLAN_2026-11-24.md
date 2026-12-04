@@ -1,239 +1,216 @@
-# قرار توحيد جسم X-MOOD PLATFORM وخطة إغلاق الفروع — 2026-11-24
+# X-MOOD PLATFORM — 2026-11-24
 
-## 1. توجيه المالك والنتيجة
+## 1. Super Owner
 
-بناءً على توجيه المالك بتاريخ 2026-11-24، يكون فرع `codex/X-MOOD PLATFORM-full-platform-implementation` هو **جسم التطوير البرمجي الوحيد لمنصة X-MOOD PLATFORM 2026**. ويحل محل E522 بوصفه خط الأساس النشط للتطوير.
+Super Owner 2026-11-24 `codex/X-MOOD PLATFORM-full-platform-implementation` ** X-MOOD PLATFORM 2026**. E522 .
 
-- جسم المنصة المعتمد للتطوير: `codex/X-MOOD PLATFORM-full-platform-implementation`
-- SHA نقطة التدقيق: `5f7fc7bfafe0bcfbe339efb47cb1e6dd3ff05f7e`
-- E522 التاريخي: `e522acb5a47964b529b84f49bacd9db0167a6dc5` — مرجع أصل/نسب تاريخي فقط، وليس وجهة التطوير النشطة.
-- فرع التوثيق والحوكمة والسجلات المحتفظ به: `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`
-- SHA فرع Recovery عند بدء التدقيق: `2161265aa1f6784598df166fe5d7f16003fb71da`
-- مختبر محاكاة 5000 شخصية: المستودع المستقل `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab`، ويبقى مستقلاً.
-- `main`: يبقى مرجع الإصدار/الإنتاج المحمي، وليس فرع تطوير أو تكامل. لا دمج إليه ولا تعديل إنتاجي ضمن هذه الخطة.
+- : `codex/X-MOOD PLATFORM-full-platform-implementation`
+- SHA : `5f7fc7bfafe0bcfbe339efb47cb1e6dd3ff05f7e`
+- E522 : `e522acb5a47964b529b84f49bacd9db0167a6dc5` — / .
+- : `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21`
+- SHA Recovery : `2161265aa1f6784598df166fe5d7f16003fb71da`
+- 5000 : `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` .
+- `main`: / . .
 
-هذا القرار يستبدل E522 كجسم نشط، ولا يمحو SHA الخاص به من تاريخ Git. فـE522 commit تاريخي داخل سلسلة النسب، وإزالته مادياً تتطلب إعادة كتابة التاريخ/force-push، وهذا غير مطلوب ولا آمن.
+E522 SHA Git. E522 commit /force-push .
 
-## 2. أدلة اكتمال E522 داخل Full Platform
+## 2. E522 Full Platform
 
-مقارنة Git tree مباشرة بين E522 وFull Platform على SHA أعلاه:
+Git tree E522 Full Platform SHA :
 
-| القياس | E522 | Full Platform |
+| | E522 | Full Platform |
 |---|---:|---:|
-| عناصر الشجرة | 1,794 | 1,807 |
-| مسارات E522 غير الموجودة في Full Platform | — | **0** |
-| مسارات إضافية في Full Platform | — | 13 |
-| كتل الملفات المتطابقة | — | 1,743 |
-| كتل مختلفة (يشمل العد مجلدات Git tree) | — | 51 |
+| | 1,794 | 1,807 |
+| E522 Full Platform | — | **0** |
+| Full Platform | — | 13 |
+| | — | 1,743 |
+| ( Git tree) | — | 51 |
 
-كما فُحصت صادرات `functions/src/index.ts`:
-- E522: عدد 156 export.
-- Full Platform: عدد 161 export.
-- exports مفقودة من Full Platform: **0**.
-- exports إضافية: `cancelTimedAdvertisement`, `getMyTimedAdRewardHistory`, `getOwnerTimedAdCampaignReport`, `getOwnerFeaturedAdRewardPolicy`, `setOwnerFeaturedAdRewardPolicy`.
+`functions/src/index.ts`:
+- E522: 156 export.
+- Full Platform: 161 export.
+- exports Full Platform: **0**.
+- exports : `cancelTimedAdvertisement`, `getMyTimedAdRewardHistory`, `getOwnerTimedAdCampaignReport`, `getOwnerFeaturedAdRewardPolicy`, `setOwnerFeaturedAdRewardPolicy`.
 
-لم يظهر أي مسار من E522 محذوفاً من شجرة Full Platform. وبذلك ثبت الاحتواء البنيوي للمصدر والملفات، مع بقاء فحص السلوك للتغييرات المعدلة بوصفه بوابة جودة مستمرة، لا سيما الملفات المشتركة ذات التغييرات الكبيرة.
+E522 Full Platform. .
 
-## 3. نتائج CI على نقطة التدقيق
+## 3. CI
 
-على SHA `5f7fc7bfafe0bcfbe339efb47cb1e6dd3ff05f7e` كانت مسارات GitHub Actions الأربعة التالية ناجحة:
+SHA `5f7fc7bfafe0bcfbe339efb47cb1e6dd3ff05f7e` GitHub Actions :
 - Validate X-MOOD PLATFORM — run 45353263473
 - X-MOOD PLATFORM Test Center — run 45353263471
 - Economic phase verification — run 45353263456
 - X-MOOD PLATFORM economy regression — run 45353263522
 
-هذه النتائج تثبت نجاح الوظائف التي شغّلتها تلك المسارات على SHA المحدد، ولا تعني قبول أجهزة حقيقية أو محاكاة 5000 شخصية أو جاهزية نشر.
+SHA 5000 .
 
-## 4. تنظيم فرع Recovery
+## 4. Recovery
 
-يُحتفظ بفرع `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` ليصبح فرع الوثائق والحوكمة والسجلات والأدلة التاريخية فقط، وليس جسماً بديلاً للكود.
+`codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` .
 
-المقارنة بين Full Platform وRecovery على رؤوس التدقيق أظهرت:
-- 296 مساراً وثائقياً مختلفاً/مضافاً ضمن المقارنة.
-- 4 ملفات Workflows مختلفة.
-- لا توجد فروقات مسارات في `functions/` أو `lib/` أو `test/` أو قواعد Firestore/Storage ضمن نتيجة المقارنة.
-- سجل Recovery ما زال يحمل تاريخاً متباعداً؛ لا يُدمج تاريخه بالكامل في Full Platform. تُنقل الوثائق المرجعية المعتمدة فقط عند الحاجة، مع الحفاظ على الأرشيف والتسلسل الزمني.
+Full Platform Recovery :
+- 296 / .
+- 4 Workflows .
+- `functions/` `lib/` `test/` Firestore/Storage .
+- Recovery Full Platform. .
 
-تُحفظ وثيقتا تدقيق SHA الفريدتين اللتان ظهرتا على `main` داخل فرع Recovery:
+SHA `main` Recovery:
 - `x_mood_SECOND_STAGE_SHA_DEDUP_REVIEW_20261124.md`
 - `x_mood_SECOND_STAGE_UNMATCHED_UNIQUE_SHA_20261124.csv`
 
-## 5. نتائج جرد الفروع الحالية
+## 5.
 
-أعاد GitHub عند هذا التدقيق **37 فرعاً** في المستودع الأساسي، منها:
-- Full Platform: جسم التطوير الوحيد.
-- Recovery: فرع الوثائق والحوكمة والسجلات.
-- main: مرجع الإصدار/الإنتاج المحمي.
-- 34 فرعاً أخرى: مصادر مراجعة/ترحيل/تكرار، ولا تُعد أجسام تطوير نشطة.
+GitHub **37 ** :
+- Full Platform: .
+- Recovery: .
+- main: / .
+- 34 : / / .
 
-أُجريت مقارنات ancestry وتغييرات المسارات للفروع الحالية. لكن مقارنة ancestry وحدها لا تحسم قيمة كل commit أو patch؛ ولذلك لا تُحذف الفروع الـ34 لمجرد أنها متباعدة أو متأخرة.
+ancestry . ancestry commit patch 34 .
 
-## 6. تنبيه SHA/Patch-ID — بوابة منع الحذف
+## 6. SHA/Patch-ID —
 
-تقرير المراجعة الثانية الموجود على `main` يخص نافذة committer من 17 إلى 21 نوفمبر 2026، ويذكر:
-- 12,227 ظهوراً في CSV.
-- 2,631 SHA متميزاً بعد إزالة تكرار SHA.
-- 893 SHA مطابقاً حرفياً في نافذة Recovery المحددة.
-- 56 SHA لها patch-id مطابق ضمن النافذة.
-- 1,665 SHA متميزاً بلا تطابق patch-id في النافذة.
-- 17 SHA غير قابلة للمقارنة بالطريقة نفسها.
+`main` committer 17 21 2026 :
+- 12,227 CSV.
+- 2,631 SHA SHA.
+- 893 SHA Recovery .
+- 56 SHA patch-id .
+- 1,665 SHA patch-id .
+- 17 SHA .
 
-هذه الـ1,665 **مرشحات تحتاج مراجعة وليست دليلاً على أن العمل مفقود**؛ لأن الفحص لم يقارن patch-id بتاريخ Recovery كاملاً خارج النافذة، ولأن الملفات قد تكون أُعيد تنفيذها أو دمجها لاحقاً أو استُبدلت بتنفيذ أقوى.
+1,665 ** ** patch-id Recovery .
 
-لذلك لا يُسمح بحذف أي فرع مرشح قبل:
-1. بناء فهرس SHA وpatch-id لكامل التاريخ ذي الصلة، لا للنافذة الزمنية فقط.
-2. فحص merge commits مع مراعاة الآباء، وفصل empty/non-comparable patches.
-3. مطابقة الملفات والسلوك والاختبارات مع Full Platform الحالي.
-4. تصنيف كل تغيير: موجود كما هو، مدمج/مكيف، مكرر، مستبدل بتنفيذ أقوى، متعارض، فريد ومفيد، أو غير قابل للإثبات.
-5. نقل التغييرات الفريدة المفيدة فقط إلى Full Platform مباشرة، دون إنشاء فروع جديدة.
-6. تشغيل اختبارات GitHub Actions المناسبة على كل SHA تراكمي ومعالجة الإخفاقات قبل الانتقال.
+1. SHA patch-id .
+2. merge commits empty/non-comparable patches.
+3. Full Platform .
+4. : / .
+5. Full Platform .
+6. GitHub Actions SHA .
 
-## 7. خطة التنفيذ الملزمة من الآن
+## 7.
 
-### المرحلة A — تثبيت جسم المنصة
-- اعتماد Full Platform كوجهة التطوير الوحيدة.
-- عدم إجراء أي تطوير على E522 أو أي فرع متخصص/Recovery.
-- كل تعديل برمجي لاحق يتم مباشرة على Full Platform، مع اختبارات وتوثيق.
+### A —
+- Full Platform .
+- E522 /Recovery.
+- Full Platform .
 
-### المرحلة B — تثبيت فرع الوثائق
-- الاحتفاظ بفرع Recovery للحوكمة والقرارات والعقود وسجلات SHA/Patch-ID وتقارير التدقيق والتاريخ.
-- استيعاب الوثائق الفريدة من الفروع الأخرى فيه، بعد التحقق من مصدرها وتاريخها وعدم تعارضها.
-- إزالة/تسوية Workflows البرمجية من فرع الوثائق عند تحويله إلى وثائق فقط، بعد حفظ تاريخها وأدلتها.
+### B —
+- Recovery SHA/Patch-ID .
+- / Workflows .
 
-### المرحلة C — مصالحة الفروع الـ34
-- فحص كل فرع على SHA المثبت في سجل الجرد.
-- مراجعة commits وpatch-id والملفات والاختبارات لكل مجال.
-- عدم دمج أي فرع كامل لمجرد اسمه أو عدد commits.
-- تسجيل كل قرار مع مصدره وSHA والسبب.
+### C — 34
+- SHA .
+- commits patch-id .
+- commits.
+- SHA .
 
-### المرحلة D — النقل والدمج الانتقائي
-- نقل كل تغيير فريد ومفيد وموافق للسياسات مباشرة إلى Full Platform.
-- عدم نقل التغييرات القديمة أو الأضعف أو المخالفة لقرارات المالك.
-- عدم إنشاء جسم بديل أو فرع تكامل جديد.
-- تشغيل بوابة GitHub Actions المطلوبة بعد كل دفعة متماسكة.
+### D —
+- Full Platform.
+- Super Owner.
+- GitHub Actions .
 
-### المرحلة E — الإغلاق والتنظيف
-لا يبدأ حذف الفروع إلا بعد إغلاق كل المرشحات والاختبارات وتوثيق مصير كل تغيير.
-- الاحتفاظ بـFull Platform كجسم التطوير.
-- الاحتفاظ بـRecovery كفرع الوثائق والحوكمة والسجلات.
-- الاحتفاظ بـmain كمرجع الإصدار/الإنتاج المحمي، ما لم يصدر قرار سيادي مستقل بتغييره.
-- حذف فروع التطوير/الاسترداد الأخرى التي ثبت عدم وجود قيمة فريدة غير منقولة فيها، ثم التحقق من غياب كل ref محذوف.
-- لا يُحذف commit E522 من تاريخ Git؛ يُلغى فقط استخدامه كخط أساس نشط.
+### E —
+- Full Platform .
+- Recovery .
+- main / .
+- / ref .
+- commit E522 Git .
 
-## 8. حدود الصلاحية والجودة
+## 8.
 
-- لا دمج إلى main، لا نشر، لا تعديل Firebase الإنتاجي، لا تفعيل فوترة أو خدمات مدفوعة، ولا تغيير سياسات الاحتفاظ الحية.
-- لا تشغيل لمختبر 5000 شخصية ضمن هذه الخطة؛ يظل مشروعاً مستقلاً ويتطلب تكليفاً منفصلاً.
-- الاختبارات المسموحة لهذه المصالحة هي GitHub Actions ضمن المستودع، ولا يُدّعى نجاح اختبار لم يُشغّل.
-- نجاح CI لا يساوي قبول أجهزة حقيقية أو جاهزية إطلاق.
-- لا حذف للبيانات أو الفروع قبل اكتمال النقل والمراجعة وإثبات السلامة.
+- main Firebase .
+- 5000 .
+- GitHub Actions .
+- CI .
 
-## 9. الحالة عند إصدار هذه الخطة
+## 9.
 
-- اعتماد Full Platform كجسم التطوير النشط: **مقرر وفق توجيه المالك وأدلة الاحتواء البنيوي**.
-- اكتمال مطابقة كل تغيير سلوكي في الفروع الـ34: **قيد التنفيذ**.
-- إغلاق 1,665 مرشح SHA غير مطابق: **معلق**.
-- تحويل Recovery إلى فرع وثائق خالص: **قيد التنفيذ**.
-- حذف فروع التطوير القديمة: **مؤجل حتى اجتياز بوابات الإغلاق**.
+- Full Platform : ** Super Owner **.
+- 34: ** **.
+- 1,665 SHA : ** **.
+- Recovery : ** **.
 
+## Recovery — 2026-11-24
 
-## تدقيق إضافي مصحح لشجرة Recovery — 2026-11-24
+compare . recursive Git tree Full Platform SHA `5f7fc7bfafe0bcfbe339efb47cb1e6dd3ff05f7e` Recovery SHA `3a6904dcab6f50151f00e0c9f55e98bc6a8b4a17` SHA Recovery.
 
-هذا القسم يصحح أي قراءة سابقة اعتمدت على قائمة compare محدودة النتائج. أُجريت مقارنة recursive Git tree مباشرة بين Full Platform SHA `5f7fc7bfafe0bcfbe339efb47cb1e6dd3ff05f7e` وRecovery الحالي SHA `3a6904dcab6f50151f00e0c9f55e98bc6a8b4a17` بعد نقل وثائق SHA إلى Recovery.
+- Full Platform: 1,807 .
+- Recovery: 3,238 .
+- Recovery-only paths: 1,434 `docs/`.
+- Full-only paths: 3 Full Platform.
+- blob : 57 ( 57 ).
+- Recovery Full Platform Recovery . Recovery docs-only .
 
-- Full Platform: 1,807 عناصر شجرة.
-- Recovery: 3,238 عناصر شجرة.
-- Recovery-only paths: 1,434، وجميعها تحت `docs/`.
-- Full-only paths: 3، وهي ملفات سياسة مكافآت الإعلانات المستعادة في Full Platform.
-- المسارات المشتركة ذات blob مختلف: 57 (يتضمن بعضها عقد المجلدات، وليس 57 ملف مصدر مستقل).
-- لا توجد ملفات مصدر ذات مسار فريد في Recovery لا مقابل لها في Full Platform؛ لكن توجد اختلافات محتوى مهمة داخل ملفات مشتركة، لذلك لا يعني ذلك أن Recovery أصبح وثائق فقط. ما زال رأس Recovery يحتوي نسخة من كود التطبيق، ويجب تحويل شجرته إلى docs-only بعد حسم المرشحات البرمجية أدناه.
+### Recovery
 
-### اختلافات Recovery البرمجية التي ظهرت في الفحص الدلالي
+1. ** — :** Recovery `getOwnerCapacityMediaManagement` `setOwnerCapacityMediaManagement` `functions/src/index.ts` `capacity-media-management.ts` `media.ts` `upload_authorized` `pending_security_scan`. . null `observe_only` . Firestore Recovery / exactly-once . `CapacityMediaManagementScreen` Full `super_admin_screen.dart` callable names Full . : .
+2. ** — Super Owner:** Recovery / `getStickerCatalog` . `enforceStickerMediaRetention` . / Super Owner . .
+3. ** media/scanner/security/retention tests:** . Recovery Full Full / .
 
-1. **إدارة سعة الوسائط — مرشح فريد مفيد، غير منقول بعد:** Recovery يضيف `getOwnerCapacityMediaManagement` و`setOwnerCapacityMediaManagement` في `functions/src/index.ts`، وقياساً جزئياً في `capacity-media-management.ts`، وتحديثاً تجميعياً في `media.ts` عند انتقال الأصل من `upload_authorized` إلى `pending_security_scan`. التحديث يسجل بايتات الرفع وعدد الملفات مرة واحدة داخل معاملة الرفع، دون حفظ معرفات الأعضاء. السياسة الافتراضية كلها null و`observe_only` ولا تفرض حصصاً ولا تربط الفوترة. لكنه يضيف كتابة Firestore لكل رفع مكتمل، ولم تظهر في Recovery اختبارات تكامل مخصصة تثبت صلاحيات القراءة/التعديل والإصدار والتدقيق وexactly-once للعداد. شاشة `CapacityMediaManagementScreen` موجودة في Full لكنها غير مربوطة من `super_admin_screen.dart`، كما أن callable names التي تستدعيها الشاشة غير موجودة في Full حالياً. القرار: مرشح للنقل بعد تصميم اختبارات تكامل وتقييم أثر الكتابة الإضافية؛ لا تُفعّل حصص أو فوترة.
-2. **الملصقات ودورة الاحتفاظ — محجوبة بقرار المالك:** Recovery يضيف مسارات حفظ مسودات الملصقات، وواجهات تسليم/إرسال تفشل مغلقة، و`getStickerCatalog` يعيد كتالوجاً معطلاً. كما يضيف `enforceStickerMediaRetention` مجدولاً لحذف أصول الملصقات بعد ساعة. هذه سياسة احتفاظ/حذف جديدة لم تُعتمد في الدستور؛ لذلك لا تُنقل ولا تُفعّل قبل موافقة المالك الصريحة على دورة الاحتفاظ والتنظيف. تبقى واجهات الإرسال والتسليم مغلقة.
-3. **اختلافات أخرى في media/scanner/security/retention وtests:** تتصل أساساً بمسار الملصقات وبالعداد الجزئي لسعة الرفع. تُراجع مع المرشحين أعلاه، ولا تُنسخ ملفاتها كاملة من Recovery فوق Full؛ لأن Full يحتوي نسخاً أخرى متقدمة/مختلفة ويجب إجراء نقل انتقائي.
+### Recovery
 
-### تصحيح حالة فرع Recovery
-
-- الحالة الحالية: فرع Recovery **ليس docs-only بعد**؛ إنه فرع أرشيفي يحتوي 1,434 مساراً وثائقياً فريداً ونسخة كود كاملة ذات بعض الاختلافات المشتركة.
-- الحالة المستهدفة: بعد حسم ونقل/رفض كل مرشح برمجي، يُنشأ commit على نفس فرع Recovery يجعل شجرته النهائية وثائق/حوكمة/سجلات فقط، مع إبقاء التاريخ السابق متاحاً في سجل Git. لا يُنشأ فرع جديد.
-- لا تحذف ملفات الكود من Recovery قبل حفظ الوثائق، وحسم المرشحات، وإثبات أن Full يحتوي التغييرات المفيدة أو أن سبب عدم النقل موثق.
-
+- : Recovery ** docs-only ** 1,434 .
+- : / commit Recovery / / Git. .
+- Recovery Full .
 
 ## Repository branch-protection status correction — 2026-11-24
 
 The GitHub branches API reports `protected: false` for both `main` and `codex/X-MOOD PLATFORM-full-platform-implementation` at the time of this audit. Therefore `main` is the release/production reference by project policy, but it is **not technically protected by GitHub branch protection at present**. Do not describe it as protected until repository settings are actually configured and verified. No settings were changed in this audit. Preserve `main` and do not merge to it; review branch protection as a separate governance/security task.
 
+## Super Owner — Full Platform (2026-11-24)
 
-## قرار المالك الحاكم والمحدّث — تثبيت Full Platform جسماً وحيداً (2026-11-24)
+1. ** X-MOOD PLATFORM :** `codex/X-MOOD PLATFORM-full-platform-implementation` X-MOOD PLATFORM . E522 Recovery .
+2. ** :** . /commit/patch Full Platform . Full Platform .
+3. ** :** Full Platform . : SHA Patch-ID / SHA Full.
+4. **E522:** commit `e522acb5a47964b529b84f49bacd9db0167a6dc5` Git . . commit force-push .
+5. **Recovery:** `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` Full Platform. .
+6. ** :** . . .
+7. ** :** `main` Firebase .
 
-هذا القسم هو التوجيه التنفيذي الأحدث، ويُقدّم على أي صياغة أقدم أو متعارضة في هذه الوثيقة أو في سجلات الفروع:
+** :** Full Platform : Super Owner. : Full .
 
-1. **جسم X-MOOD PLATFORM الوحيد:** الفرع `codex/X-MOOD PLATFORM-full-platform-implementation` هو الشجرة الوحيدة التي تحمل منصة X-MOOD PLATFORM ويُبنى عليها ويُطوّر ويُختبر ويُقاس التقدم مقابلها. لا يوجد جسم موازٍ أو بديل، ولا يُعاد فتح E522 أو Recovery أو أي فرع آخر كقاعدة تطوير.
-2. **وجهة كل الأعمال:** جميع الفروع الأخرى مصادر مراجعة واختبار ومصالحة فقط. يُفحص كل فرع/commit/patch مقابل رأس Full Platform الحالي. إذا ثبتت فائدة تغيير فريد وتوافقه مع الدستور والسياسات، يُنقل مباشرة إلى Full Platform مع الاختبارات والتوثيق المناسبة؛ لا يُنشأ فرع تكامل وسيط ولا تُستبدل ملفات كاملة بلا مراجعة دلالية.
-3. **قاعدة المقارنة:** Full Platform هو المرجع الوحيد لمقارنة محتوى الفروع وقياس ما هو موجود أو مفقود أو متعارض أو متكرر. تُسجل لكل دفعة: المصدر وSHA وPatch-ID إن أمكن، الملفات والسلوك المتأثر، قرار النقل/الرفض، اختبارات التحقق، وSHA الناتج على Full.
-4. **E522:** commit `e522acb5a47964b529b84f49bacd9db0167a6dc5` مرجع تاريخي في نسب Git فقط، وليس اسماً لجسم نشط ولا هدفاً لأي عمل أو مقارنة مستقبلية. لا يُعاد توجيه أي فرع إليه ولا يُبنى عليه. لا يُمحى commit من التاريخ المشترك بإعادة كتابة التاريخ أو force-push؛ لا توجد حاجة تشغيلية لذلك، ومحو سجل النسب ليس جزءاً من هذه الخطة.
-5. **Recovery:** يظل الفرع `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` مخصصاً للوثائق والحوكمة والسجلات والأدلة التاريخية فقط بعد حسم اختلافاته البرمجية ونقل المفيد منها مباشرة إلى Full Platform. لا يصبح جسماً برمجياً بديلاً.
-6. **الفروع الأخرى:** تظل فروعاً مرشحة للفحص فقط إلى أن يُحسم كل تغيير فريد فيها. لا يُحذف فرع لمجرد قدمه أو تباعده؛ يُحذف بعد إثبات عدم وجود عمل فريد مفيد غير منقول، وحفظ سجلاته، والتحقق من أثر الحذف. لا يُنشأ أي فرع جديد.
-7. **حدود السيادة:** لا يجيز هذا القرار الدمج إلى `main` أو النشر أو تعديل Firebase الإنتاجي أو الفوترة أو تغيير سياسات الاحتفاظ الحية أو حذف موارد إنتاجية.
+## Super Owner — Full Platform (2026-11-25)
 
-**الحالة:** اعتماد Full Platform كجسم وحيد: معتمد بقرار المالك. المصالحة الدلالية ونقل كل التغييرات الفريدة: عمل تنفيذي مستمر، ولا يُعلن اكتماله إلا بعد إغلاق سجلات الفروع والاختبارات على رؤوس Full المتراكمة.
+Recovery . Super Owner `codex/X-MOOD PLATFORM-full-platform-implementation` X-MOOD PLATFORM . Recovery .
 
+recursive trees Full `cfaa74f834711d70ff985fbf8b5e9019e5a439dd` Recovery `49b502638718e4dbb29a9429f392b3a70c8d6d95` Recovery 2,471 `docs/` Full: 2,458 Blob 13 . 2026-11-24 2026-11-25 . 72 .
 
-## تحديث توجيه المالك — نقل مركز الوثائق بالكامل إلى Full Platform (2026-11-25)
+Recovery . Recovery main .
 
-يُحدّث هذا الملحق أي صياغة في الأقسام السابقة تجعل Recovery الوجهة النهائية للوثائق أو فرعاً مخصصاً لاستضافتها. بناءً على توجيه المالك الأحدث، يجب أن تحتوي شجرة `codex/X-MOOD PLATFORM-full-platform-implementation` على جميع وثائق X-MOOD PLATFORM والحوكمة والعقود والقرارات والسجلات والفهارس وتقارير التدقيق وأدلة النقل الفريدة. Recovery مصدر تاريخي للمقارنة وإثبات النسب فقط أثناء إغلاق المصالحة، وليس وجهة الوثائق النهائية.
+## — 2026-11-25
 
-أثبتت مقارنة recursive trees على Full `cfaa74f834711d70ff985fbf8b5e9019e5a439dd` وRecovery `49b502638718e4dbb29a9429f392b3a70c8d6d95` أن جميع مسارات Recovery البالغ عددها 2,471 تحت `docs/` موجودة بالفعل في Full: صفر مسارات وثائقية مفقودة، و2,458 Blob متطابقاً، و13 مساراً مشتركاً مختلف المحتوى. النسخ العشر المتعارضة الأولى محفوظة في أرشيف 2026-11-24؛ وأُضيفت النسخ الثلاث المتبقية إلى أرشيف 2026-11-25 وسجلها الملحق. توجد 72 اختلافاً إضافياً في مسارات غير وثائقية، وتبقى للمراجعة البرمجية الدلالية ولا تُنسخ آلياً.
-
-تُقرأ الأقسام السابقة المتعلقة بتحويل Recovery إلى فرع وثائق بوصفها خطة تاريخية تجاوزها هذا التوجيه. لا يجيز هذا التحديث حذف Recovery أو أي فرع، ولا دمج main أو النشر أو إجراء تغييرات إنتاجية.
-
-
-## إعادة تحقق مباشرة على الرؤوس الحالية — 2026-11-25
-
-أُعيدت مقارنة recursive Git trees كاملة على الرؤوس الحالية التالية، وليس على SHA التدقيق التاريخي السابق:
+recursive Git trees SHA :
 
 - Full Platform: `3e8b49eff0a9d2d4c42f66bb0544f15005e7c58f`.
 - Recovery: `49b502638718e4dbb29a9429f392b3a70c8d6d95`.
-- كلا الردين غير مبتورين.
 
-### نتائج الاحتواء البنيوي
-
-| القياس | Recovery | Full Platform |
+| | Recovery | Full Platform |
 |---|---:|---:|
-| عناصر Git tree | 3,241 | 3,368 |
-| مسارات تحت docs/ | 2,752 | 2,878 |
-| المسارات الموجودة في Recovery وغير الموجودة في Full | — | **0** |
-| المسارات الإضافية في Full وغير الموجودة في Recovery | — | **127** |
+| Git tree | 3,241 | 3,368 |
+| docs/ | 2,752 | 2,878 |
+| Recovery Full | — | **0** |
+| Full Recovery | — | **127** |
 
-كل مسار موجود في شجرة Recovery الحالية موجود أيضاً في Full Platform؛ لا توجد ملفات أو مجلدات Recovery مفقودة بالمسار من جسم المنصة. هذا يثبت الاحتواء البنيوي، ولا يثبت وحده تطابق محتوى كل ملف أو اكتمال مراجعة كل commit/patch.
+Recovery Full Platform Recovery . commit/patch.
 
-### اختلافات المحتوى التي تتطلب مصالحة دلالية
+- 126 Git tree .
+- 105 Blob : 14 91 .
+- Full Platform .
+- . Full Platform / .
 
-- 126 اختلافاً في عناصر الشجرة المشتركة عند احتساب ملفات Git tree والمجلدات.
-- 105 اختلافات Blob على مستوى الملفات: 14 وثائقية و91 غير وثائقية.
-- النسخ الوثائقية المتعارضة محفوظة في أرشيف التعارض داخل Full Platform، ولا تُستبدل النسخ الحاكمة بصمت.
-- الاختلافات غير الوثائقية لا تُدمج آلياً. Full Platform هو النسخة الأحدث/الأقوى في الملفات المشتركة التي فُحصت، ويجب نقل أي سلوك فريد مفيد فقط بعد مراجعة العقد والاختبارات والتكلفة.
+- `getOwnerCapacityMediaManagement` `setOwnerCapacityMediaManagement` `functions/src/index.ts`.
+- `CapacityMediaManagementScreen` Super Owner .
+- Full Platform `activeMemberBasis = not_connected` `enforcementMode = observe_only` .
+- Recovery `media.ts` Firestore . .
+- : `media.ts` `capacity-media-management.ts` Recovery. exactly-once . .
 
-### تصحيح تدقيق سعة الوسائط
+### Recovery
 
-أظهر فحص المصدر الحالي أن:
-- `getOwnerCapacityMediaManagement` و`setOwnerCapacityMediaManagement` موجودتان ومصدّرتان من `functions/src/index.ts`.
-- شاشة `CapacityMediaManagementScreen` موجودة ومربوطة في شاشة المالك، وتستدعي الاسمين نفسيهما.
-- Full Platform يثبت `activeMemberBasis = not_connected` و`enforcementMode = observe_only`، والحصص غير مضبوطة افتراضياً.
-- Recovery يضيف إلى `media.ts` عداداً شهرياً لبايتات الرفع وعدد الملفات داخل معاملة إنهاء الرفع، لكنه يضيف كتابة Firestore لكل رفع. كما تتضمن نسخته تغيير احتفاظ للملصقات إلى ساعة واحدة؛ لم يثبت اعتماد هذا التغيير في سياسة الاحتفاظ الحاكمة.
-- القرار الحالي: لا تُستبدل ملفات `media.ts` أو `capacity-media-management.ts` من Recovery. يبقى قياس الرفع مرشحاً منفصلاً يحتاج اختبار exactly-once وتقييماً لتكلفة الكتابة، ولا تُنقل سياسة حذف الملصقات ذات الساعة الواحدة دون اعتماد صريح. لا تُفعّل حصص أو فوترة.
+- `functions/src/index.ts`: Full Platform 643,497 Recovery 549,222 Full .
+- `firestore.indexes.json`: Full Platform Recovery.
+- `functions/src/biometric-lifecycle.ts`: Full .
+- `functions/src/media.ts`: Recovery .
 
-### ملفات مشتركة لا يجوز استبدالها بلقطة Recovery
-
-- `functions/src/index.ts`: Full Platform 643,497 حرفاً مقابل Recovery 549,222 حرفاً؛ يحتفظ Full بتكاملات أوسع.
-- `firestore.indexes.json`: Full Platform يحتوي فهارس أكثر من نسخة Recovery.
-- `functions/src/biometric-lifecycle.ts`: النسختان مختلفتان؛ يُحافظ على تنفيذ Full ويُراجع أي فرق سلوكي على حدة.
-- `functions/src/media.ts`: لا نسخ كامل من Recovery بسبب تداخل الرفع والاحتفاظ والوسائط.
-
-### حدود الإغلاق
-
-- جميع مسارات Recovery موجودة في Full، لكن 91 ملفاً غير وثائقي مختلف المحتوى ما زال يحتاج تصنيفاً سلوكياً/اختبارياً؛ لا يعني هذا أن 91 ميزة مفقودة.
-- مرشحات SHA البالغ عددها 1,665 لا تزال مرشحات patch غير مثبتة التفرد؛ لا تُعامل كـ1,665 ميزة مفقودة ولا يُسمح بالحذف قبل إغلاق فهرس SHA/Patch-ID الكامل.
-- لم يُحذف أي فرع، ولم يُجرَ دمج إلى `main` أو نشر أو تعديل إنتاجي.
+- Recovery Full 91 / 91 .
+- SHA 1,665 patch 1,665 SHA/Patch-ID .
+- `main` .

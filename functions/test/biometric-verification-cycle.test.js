@@ -14,6 +14,7 @@ test("creates deterministic 30-day server-clocked cycles", () => {
   const input = { uid: "member-1", sequence: 3, serverNowMs: NOW };
   const cycle = createBiometricVerificationCycle(input);
   assert.deepEqual(cycle, createBiometricVerificationCycle(input));
+  assert.equal(cycle.cycleId, "f8da8a33ff1bbb48fa1e435563192eaf65c2b269bb1a655cc5cee11abf3e9e0e");
   assert.equal(cycle.startedAtMs, NOW);
   assert.equal(cycle.expiresAtMs, NOW + BIOMETRIC_VERIFICATION_CYCLE_MS);
   assert.equal(cycle.status, "pending");

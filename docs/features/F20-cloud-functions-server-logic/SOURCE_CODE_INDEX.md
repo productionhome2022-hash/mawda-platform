@@ -50,7 +50,9 @@
 - `functions/src/index.ts`
 - `functions/src/legal-portal-access.ts`
 - `functions/src/link-policy.ts`
-- `functions/src/X-MOOD PLATFORM-media-plane.ts`
+- `functions/src/x_mood_media_plane.ts`
+- `functions/test/x_mood_media_plane.test.js`
+- `functions/test/media-emulator-contract.test.js`
 - `functions/src/media-cleanup.ts`
 - `functions/src/media-controls.ts`
 - `functions/src/media-derivative-contract.ts`

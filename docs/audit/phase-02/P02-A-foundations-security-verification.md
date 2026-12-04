@@ -1,3 +1,5 @@
+> **Current-main reconciliation — 2026-12-01:** This audit preserves historical findings and command snapshots from its original inspection. Any old media-plane path or uppercase/space-containing emulator project ID recorded in the historical inventory below is not a current instruction. Current `main` uses `functions/src/x_mood_media_plane.ts`, imports it as `./x_mood_media_plane`, and runs isolated Firebase Emulator scripts from `functions/package.json` with lowercase `demo-x-mood-platform-<scenario>` IDs and `--config ../firebase.json`. The current media/emulator contract tests enforce the canonical module path and validate every emulator script against unsupported `--cwd`/`--dir` flags and malformed project IDs. Historical logs remain unchanged as evidence; do not copy their obsolete commands.
+
 # Phase 02 — P02-A Deep Foundations & Security Verification Report
 
 - **Phase ID:** X-MOOD PLATFORM-PHASE-02-TECHNICAL-VERIFICATION

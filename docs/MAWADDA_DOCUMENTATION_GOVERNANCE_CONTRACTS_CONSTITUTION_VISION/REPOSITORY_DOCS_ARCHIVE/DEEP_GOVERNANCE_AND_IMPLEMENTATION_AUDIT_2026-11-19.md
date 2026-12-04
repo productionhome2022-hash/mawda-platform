@@ -205,7 +205,6 @@ A harness syntax/validation pass is not a full load simulation. No 5,000/5,000 r
 
 **Deep audit is in progress; integration gate is blocked.** This report is a durable checkpoint, not a claim that the entire audit, all code transfers, all tests, or the 5,000-persona simulation have finished. No production or main-branch changes were made. The next safe action is to resolve the explicit policy conflicts and consolidate the overlapping governance branches before attempting any merge.
 
-
 ## 12. Reconciliation update — current development head
 
 The audit PR #34 was opened against the development branch at SHA `8a1c8d0b93ed43570c523ab2d8c2598648ddac0e`. Comparing both governance drafts against that exact observed base shows:
@@ -217,7 +216,6 @@ The audit PR #34 was opened against the development branch at SHA `8a1c8d0b93ed4
 This confirms that PR #32 and #33 must be rebased/reconstructed from the current development line before their code or test evidence can be considered for integration. Do not merge either stale draft directly. The comparison is a graph-level divergence check, not a semantic proof that every unique change is present or absent; preserve and reconcile unique commits/file changes individually.
 
 The combined-status query for the observed development base SHA returned no status entries. No CI pass is inferred from an empty status response. PR #34 is a documentation-only Draft and is not merged.
-
 
 ## 13. Owner resolution and follow-up evidence — 19 November 2026
 
@@ -316,11 +314,10 @@ This addendum supersedes only the dated findings explicitly listed below; all ot
 - **Branch policy:** the single canonical development target is `codex/X-MOOD PLATFORM-full-platform-implementation`. Historical source branches are retained until their unique changes are reconciled; no force push or history rollback is permitted.
 - **Release boundary:** no merge to `main`, deployment, production Firebase mutation, paid-service activation, billing change, destructive retention activation or 5,000-persona lab run is included in this integration.
 
+## 2026-11-21 —
 
-## 2026-11-21 — قرارات لاحقة تتقدم على هذه اللقطة التاريخية
-
-هذه المراجعة تعكس لقطة 19 نوفمبر، ولا تُستخدم منفردة لتحديد السياسة الحالية:
-- تعارض احتفاظ النص المهم 90/30 يوماً حُسم بقرار RET-005: 30 يوماً. اختيار وضع الاحتفاظ وموافقة الطرفين يظلان غير محسومين؛ لا حذف حي يعتمد عليهما.
-- مسار التوثيق البيومتري اليدوي حُسم بقرار BIO-002 والسياسة النهائية BIO-001/BIO-003: قرار Super Owner البشري وحده، دون attestation كشرط. حدود دليل الصوت البيومتري 20 ثانية/5 MiB مستقلة عن التسجيل الحي 60 ثانية.
-- أي خطة تشغيل مستقبلية للمختبر الواردة في هذه الوثيقة أصبحت تاريخية وغير تنفيذية بموجب GOV-SIM-5000-001؛ المختبر المستقل لا يُشغّل ولا يُعدّل دون تكليف مستقل وصريح.
-- الاسم الظاهر الحالي للعملة بيتاكوينز/BetaCoins بموجب NOM-001؛ لا تنسخ الأسماء القديمة إلى واجهة حالية ولا تغير المعرفات التقنية التاريخية دون مراجعة توافق.
+19 :
+- 90/30 RET-005: 30 . .
+- BIO-002 BIO-001/BIO-003: Super Owner attestation . 20 /5 MiB 60 .
+- GOV-SIM-5000-001 .
+- /BetaCoins NOM-001 .

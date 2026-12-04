@@ -1,6 +1,9 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const personas = require("./fixtures/test-account-personas.json");
+const fs = require("node:fs");
+const path = require("node:path");
+const packageManifest = require("../package.json");
 
 test("test persona catalogue has unique stable IDs and complete profile requirements", () => {
   const ids = personas.personas.map((persona) => persona.id);
@@ -92,4 +95,47 @@ test("every persona has a complete, age-safe isolated profile fixture", () => {
     handles.push(`${persona.id.replace(/[^a-z0-9]/g, "_")}_x_mood_test`);
   }
   assert.equal(new Set(handles).size, handles.length);
+});
+
+
+test("emulator project IDs and seeded test identities use valid X-MOOD identifiers", () => {
+  const prefix = personas.environmentPolicy.allowedProjectIdPrefix;
+  assert.equal(prefix, ["demo", "x", "mood", "platform", ""].join("-"));
+  assert.match(prefix, /^demo-[a-z0-9-]+-$/);
+
+  for (const [scriptName, command] of Object.entries(packageManifest.scripts || {})) {
+    for (const [, projectId] of command.matchAll(/--project\s+([^\s]+)/g)) {
+      assert.match(projectId, /^demo-x-mood-platform-[a-z0-9-]+$/, scriptName + " must use a valid isolated Firebase demo project ID");
+    }
+    assert.doesNotMatch(command, /demo-[A-Z][A-Za-z0-9 -]*-/, scriptName + " contains a non-canonical Firebase Emulator project ID");
+  }
+
+  const seedSource = fs.readFileSync(path.join(__dirname, "../scripts/seed-test-accounts.cjs"), "utf8");
+  assert.match(seedSource, /const testEmailDomain = "test\.x-mood-platform\.invalid";/);
+
+  const gitignore = fs.readFileSync(path.join(__dirname, "../../.gitignore"), "utf8").split(/\r?\n/);
+  assert.ok(gitignore.includes('functions/.mawdda-test-credentials.local.json'));
+  assert.ok(gitignore.includes('functions/mawdda-load-artifacts/'));
+});
+
+
+function listSourceFiles(directory) {
+  return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const file = path.join(directory, entry.name);
+    if (entry.isDirectory()) return listSourceFiles(file);
+    return /\.(?:js|cjs|mjs)$/i.test(entry.name) ? [file] : [];
+  });
+}
+
+test("all active Functions tests and scripts reject legacy malformed Firebase demo project IDs", () => {
+  const sourceFiles = [
+    ...listSourceFiles(path.join(__dirname)),
+    ...listSourceFiles(path.join(__dirname, "../scripts")),
+  ];
+  const malformedProjectId = /demo-[A-Z][A-Za-z0-9 -]*-[a-z0-9-]+/;
+  for (const file of sourceFiles) {
+    const source = fs.readFileSync(file, "utf8");
+    assert.doesNotMatch(source, malformedProjectId,
+      path.relative(path.join(__dirname, ".."), file) + " contains a malformed Firebase demo project ID");
+  }
 });

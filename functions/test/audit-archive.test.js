@@ -72,6 +72,7 @@ test("creates deterministic dated archive paths and hash-addressed redacted payl
     archivedAtMs: NOW,
   });
   assert.equal(archive.sha256.length, 64);
+  assert.equal(JSON.parse(archive.payload.split("\n")[0]).recordType, "X-MOOD PLATFORM-owner-audit-archive");
   assert.equal(archive.payload.split("\n").length, 4);
 });
 
@@ -92,6 +93,7 @@ test("archives every approved audit collection using deterministic immutable bat
     archivedAtMs: NOW,
   });
   assert.equal(archive.sha256.length, 64);
+  assert.equal(JSON.parse(archive.payload.split("\n")[0]).recordType, "X-MOOD PLATFORM-audit-collection-archive");
   assert.equal(archive.payload.split("\n").length, 4);
   assert.throws(() => auditCollectionArchiveObjectName("users", "a", "b", NOW));
 });

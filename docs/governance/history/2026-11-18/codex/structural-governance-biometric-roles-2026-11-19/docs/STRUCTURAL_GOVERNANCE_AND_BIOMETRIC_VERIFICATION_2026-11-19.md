@@ -28,11 +28,11 @@ Do not deploy, merge to `main`, change production Firebase resources, enable pai
 - The member then records a live video clip of movement using the in-app camera. Required duration: **3–5 seconds**.
 - The request is submitted with the account's registered full name, username, immutable UID, and registered gender value, plus submission timestamp and attempt number.
 - A member may have only one active/pending request at a time. Repeated submissions, modified clients, and concurrent calls must not create parallel requests or extra attempts.
-- Immediately after successful submission, the member sees **«طلب التوثيق البيومتري قيد المراجعة»**. The request remains pending indefinitely until the Super Owner makes a decision; there is no automatic rejection or expiry merely because the owner is busy.
+- Immediately after successful submission, the member sees **« »**. The request remains pending indefinitely until the Super Owner makes a decision; there is no automatic rejection or expiry merely because the owner is busy.
 
 ### 2.2 Owner review
 
-- A dedicated **«طلبات التوثيق البيومتري»** inbox is available only to the Super Owner in the primary owner console.
+- A dedicated **« »** inbox is available only to the Super Owner in the primary owner console.
 - The inbox shows the submitted identity fields, registered gender, attempt number, and secure playback/preview controls for the audio and video.
 - Only the Super Owner can accept or reject. The owner manually listens to the phrase and reviews the short video against the submitted account information and the platform's review criteria. No automated voice/face/gender classifier is part of this approved initial workflow.
 - Every decision is server-authoritative, version-checked, reason-capable, timestamped, and written to an append-only audit record. Pending requests remain pending until an explicit decision.
@@ -93,14 +93,14 @@ These are three separate classes. Their labels, memberships, sequence spaces, pe
 
 ### 5.2 General Production Supervisors — fixed five seats
 
-- Exactly five designated **مشرف إنتاج عام** (General Production Supervisor) seats, numbered 1 through 5 for display.
+- Exactly five designated ** ** (General Production Supervisor) seats, numbered 1 through 5 for display.
 - They supervise production operations within the general Media / Workspace production system.
 - They are separate from Admin Media and do not inherit Admin Media permissions.
 - They are not supervisors of rented team production rooms merely because they hold this role.
 
 ### 5.3 Team Production Supervisor — open-ended
 
-- Canonical Arabic title: **مشرف إنتاج الفريق**. English display title: **Team Production Supervisor**.
+- Canonical Arabic title: ** **. English display title: **Team Production Supervisor**.
 - No fixed maximum number.
 - Each supervises their own production team within the specific rented/assigned team production room and its approved workspace.
 - Permissions are scoped to the assigned room/team and cannot spill into other teams, general production governance, advertising administration, or platform administration unless the Super Owner separately grants a narrow explicit capability.
@@ -132,18 +132,14 @@ Implementation must be incremental on a dedicated branch and must include:
 
 No merge to `main`, production deployment, production Firebase mutation, or production role migration until all gates pass and the owner explicitly approves release.
 
-## معيار المصطلحات والهوية الإدارية الموحد — إلزامي على مستوى المنصة والوثائق
+- **Super Owner**: . : ** **. .
+- **Admin 1, Admin 2, Admin 3, ...**: .
+- **Admin Media 1–5**: / Media Workspace.
+- ** 1–5**: .
+- ** ** / **Team Production Supervisor**: / .
 
-هذا القسم مرجع موحد ملزم، ويُقرأ مع بقية قرارات المنتج دون أن يغيّر مفاتيح الصلاحيات أو هويات البيانات الداخلية:
+README GitHub . Android iOS PWA Workspace .
 
-- **Super Owner**: المسمى الإنجليزي الرسمي الوحيد لمالك المنصة في جميع النصوص والواجهات والوثائق. التسمية العربية التفسيرية الموحدة: **مالك المنصة**. لا تُعرض تسميات بديلة أو قديمة للمالك.
-- **Admin 1, Admin 2, Admin 3, ...**: فريق الإدارة العامة المفتوح العدد، بتسلسل دائم متزايد لا يعاد استخدامه ولا يعاد ترقيمه.
-- **Admin Media 1–5**: خمسة مقاعد مستقلة حصراً لإدارة الإعلام/الإعلانات وMedia Workspace.
-- **مشرف إنتاج عام 1–5**: خمسة مقاعد مستقلة للإشراف على الإنتاج العام.
-- **مشرف إنتاج الفريق** / **Team Production Supervisor**: فئة مستقلة مفتوحة العدد، ونطاقها الفريق/الغرفة المخصصة أو المستأجرة فقط.
+legacy/internal-only . claims callable .
 
-يجب تطبيق هذه المسميات حرفياً وباتساق في دستور المنتج، والرؤية الشاملة، وسجل القرارات، ومواصفات العلامة وتجربة المنتج، وخطط التنفيذ، ومصفوفات التتبع، وأدلة التشغيل والهندسة والاختبار، وREADME، وكل وثائق GitHub ذات الصلة. كما يجب أن تتطابق مع جميع واجهات Android وiOS وPWA والويب، والملفات الشخصية والشارات والقوائم والغرف والمحادثات وWorkspace والإعلانات ولوحات الإدارة، ورسائل النظام والإشعارات الفورية وسجلات العرض الموجهة للمستخدم.
-
-أي ذكر تاريخي لمسمى قديم داخل سجل ترحيل أو وصف توافق تقني يجب أن يكون موسوماً بوضوح بأنه legacy/internal-only، وألا يظهر كخيار أو لقب أو نص للمستخدم. تُحفظ مفاتيح التفويض والـclaims وأسماء المجموعات والحقول وواجهات callable القديمة عند الحاجة للتوافق، ولا يجوز استبدالها آلياً لمجرد تشابه الاسم.
-
-بوابة القبول: فحص شامل متعدد اللغات لكل ملفات الوثائق ومصادر النصوص والواجهات والإشعارات والرسائل، مع قائمة نتائج قابلة للمراجعة واختبارات تمنع إعادة إدخال المسميات القديمة في النصوص الظاهرة. يجب تدقيق مواضع الظهور الديناميكية ومخرجات الخادم وبيانات الإشعار، وليس ملفات Flutter وحدها. لا يُعلن اكتمال التوحيد ولا يُرفع طلب الدمج من Draft قبل إغلاق نتائج الفحص والاختبارات على SHA النهائي.
+: . Flutter . Draft SHA .

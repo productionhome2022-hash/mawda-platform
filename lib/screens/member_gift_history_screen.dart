@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -82,6 +83,7 @@ class _MemberGiftHistoryScreenState extends State<MemberGiftHistoryScreen> {
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                     const Icon(Icons.error_outline, size: 44),
                     const SizedBox(height: 12),
                     const Text(
@@ -129,7 +131,7 @@ class _MemberGiftHistoryScreenState extends State<MemberGiftHistoryScreen> {
                 final entry = entries[index];
                 final isCoins = entry['giftKind'] == 'coin_package';
                 final title = entry['itemName'] as String? ??
-                    (isCoins ? 'باقة BetaCoins' : 'هدية من متجر X-MOOD PLATFORM');
+                    (isCoins ? 'باقة BetaCoins' : 'هدية من متجر X-Mood-Platform');
                 final senderUid = entry['senderUid'] as String?;
                 return Card(
                   child: ListTile(

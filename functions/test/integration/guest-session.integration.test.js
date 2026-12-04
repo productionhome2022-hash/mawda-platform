@@ -2,6 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { randomUUID } = require("node:crypto");
 const { getFirestore, Timestamp } = require("firebase-admin/firestore");
+const personasFixture = require("../fixtures/test-account-personas.json");
 const {
   startGuestSession, getGuestSessionStatus, endGuestSession, listGuestPublicRooms, cleanupExpiredGuestSessions,
   joinRoom, sendRoomMessage, getRoomMessages, setRoomAudience, sendChatMediaAttachment,
@@ -28,7 +29,20 @@ test("guest onboarding stores no age and grants only active all-ages public-room
   const memberAudioMediaId = randomUUID();
   const guestPersonaRef = db.collection("testAccountProfiles").doc("guest-preview");
   const previousGuestPersona = await guestPersonaRef.get();
-  const emailPersona = await db.collection("testAccountProfiles").doc("email-member").get();
+  for (const [idx, pid] of ["email-member", "counterparty-member", "biometric-member", "owner-operator"].entries()) {
+      const fx = personasFixture.profileFixtures[pid] || {};
+      const meta = personasFixture.personas.find((x) => x.id === pid) || {};
+      const pUid = "guest_persona_" + pid.replace(/[^a-zA-Z0-9]/g, "_");
+      await db.collection("testAccountProfiles").doc(pid).set({
+        ...meta, id: pid, uid: pUid, status: "active", active: true, isTestAccount: true,
+        profile: fx, profileFixture: fx, walletFixture: { coins: 2000 + idx * 500 },
+      }, { merge: true });
+      await db.collection("users").doc(pUid).set({
+        uid: pUid, displayName: fx.displayName || pid, profileCompleted: true,
+        accountStatus: "active", status: "active", age: 25, isBanned: false, suspended: false,
+      }, { merge: true });
+    }
+    const emailPersona = await db.collection("testAccountProfiles").doc("email-member").get();
   const counterPersona = await db.collection("testAccountProfiles").doc("counterparty-member").get();
   const biometricPersona = await db.collection("testAccountProfiles").doc("biometric-member").get();
   const ownerOperatorPersona = await db.collection("testAccountProfiles").doc("owner-operator").get();
@@ -75,6 +89,11 @@ test("guest onboarding stores no age and grants only active all-ages public-room
       }),
       (error) => error && error.code === "permission-denied",
     );
+    await db.collection("users").doc(ownerUid).set({
+      uid: ownerUid, profileCompleted: true, accountStatus: "active", status: "active",
+      age: 28, isBanned: false, suspended: false,
+    }, { merge: true });
+    await roomRef(roomId).set({ ownerUid }, { merge: true });
     const audienceUpdate = await setRoomAudience.run({
       data: { roomId, audience: "all_ages", confirmGeneralAudienceModeration: true },
       auth: { uid: ownerUid, token: { firebase: { sign_in_provider: "password" } } },

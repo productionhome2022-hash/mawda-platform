@@ -302,22 +302,22 @@ index 00000000..a07c3644
 --- /dev/null
 +++ b/reports/X-MOOD PLATFORM-5000-run-46055971553-detailed-report.md
 @@ -0,0 +1,147 @@
-+# تقرير اختبارات المحاكاة لـ 5,000 شخصية — التشغيل #46055971553
++# 5,000 — #46055971553
 +
-+- **التاريخ والوقت (UTC):** 2026-11-27T19:53:50Z
-+- **رقم التشغيل (Run ID):** `46055971553`
-+- **الحالة النهائية:** `success`
-+- **الفرع المستهدف:** `codex/X-MOOD PLATFORM-full-platform-implementation`
-+- **التزام مختبر المحاكاة:** `896dd5ba40796b3ded04eac9c5d83de5938d6707`
-+- **التزام المنصة الرئيسية:** `fefd4cd6264f447ab1affa45a46b617f2ef9077b`
++- ** (UTC):** 2026-11-27T19:53:50Z
++- ** (Run ID):** `46055971553`
++- ** :** `success`
++- ** :** `codex/X-MOOD PLATFORM-full-platform-implementation`
++- ** Simulation Lab:** `896dd5ba40796b3ded04eac9c5d83de5938d6707`
++- ** Core Platform:** `fefd4cd6264f447ab1affa45a46b617f2ef9077b`
 +
-+## 1. ملخص النتائج
-+- اختبارات Cloud Functions: `pass 476`, `fail 0`.
-+- اختبارات إعادة المحاولة في Firestore: `pass 4`, `fail 0`.
-+- اختبارات الحمل والتزامن ودورة حياة 5,000 شخصية: `ok 1` حتى `ok 8` (`pass 8`, `fail 0`).
-+- اختبارات Flutter/Dart: `FLUTTER_STATUS=passed`.
++## 1.
++- Cloud Functions: `pass 476`, `fail 0`.
++- Firestore: `pass 4`, `fail 0`.
++- 5,000 : `ok 1` `ok 8` (`pass 8`, `fail 0`).
++- Flutter/Dart: `FLUTTER_STATUS=passed`.
 +
-+## 2. سطور التقدم والنتائج
++## 2.
 +```text
 +emulator-and-integration	Pin and verify target platform_sha	2026-11-27T19:20:24.3253422Z ^[[36;1mecho "PINNED_PLATFORM_SHA=$PINNED_SHA"^[[0m
 +emulator-and-integration	Pin and verify target platform_sha	2026-11-27T19:20:24.8652566Z PINNED_PLATFORM_SHA=fefd4cd6264f447ab1affa45a46b617f2ef9077b
@@ -366,7 +366,7 @@ index 00000000..a07c3644
 +emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:01.5463599Z ^[[36;1mecho "FLUTTER_STATUS=passed" >> ci_artifacts/ci_meta.txt^[[0m
 +```
 +
-+## 3. نهاية السجل التفصيلي
++## 3.
 +```text
 +emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.0808871Z 00:09 +25: loading /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/direct_message_page_test.dart
 +emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:29.7182085Z 00:10 +25: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/direct_message_page_test.dart: merges message pages without duplicates and orders timestamp ties by ID
@@ -378,7 +378,7 @@ index 00000000..a07c3644
 +emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3767354Z 00:10 +30: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: classifies unavailable biometric hardware
 +emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3782496Z 00:10 +31: /home/runner/work/X-MOOD PLATFORM-5000-simulation-lab/X-MOOD PLATFORM-5000-simulation-lab/lab/test/services/local_biometric_service_test.dart: fails closed when the native plugin throws an unexpected error
 +emulator-and-integration	Run Flutter/Dart tests in lab	2026-11-27T19:47:30.3936581Z 00:10 +32: All tests passed!
-+emulator-and-integration	Upload CI evidence artifacts	﻿2026-11-27T19:47:30.4634303Z ##[group]Run actions/upload-artifact@v4
++emulator-and-integration Upload CI evidence artifacts 2026-11-27T19:47:30.4634303Z ##[group]Run actions/upload-artifact@v4
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4634564Z with:
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4634751Z   name: X-MOOD PLATFORM-5000-ci-evidence-46055971553
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:30.4634975Z   path: lab/ci_artifacts/
@@ -411,14 +411,14 @@ index 00000000..a07c3644
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5363410Z Artifact X-MOOD PLATFORM-5000-ci-evidence-46055971553.zip successfully finalized. Artifact ID 15227812006
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5364860Z Artifact X-MOOD PLATFORM-5000-ci-evidence-46055971553 has been successfully uploaded! Final size is 29999 bytes. Artifact ID is 15227812006
 +emulator-and-integration	Upload CI evidence artifacts	2026-11-27T19:47:31.5370444Z Artifact download URL: https://github.com/productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab/actions/runs/46055971553/artifacts/15227812006
-+emulator-and-integration	Post Setup Flutter SDK	﻿2026-11-27T19:47:31.5617418Z Post job cleanup.
-+emulator-and-integration	Post Run actions/setup-java@v4	﻿2026-11-27T19:47:31.5671975Z Post job cleanup.
++emulator-and-integration Post Setup Flutter SDK 2026-11-27T19:47:31.5617418Z Post job cleanup.
++emulator-and-integration Post Run actions/setup-java@v4 2026-11-27T19:47:31.5671975Z Post job cleanup.
 +emulator-and-integration	Post Run actions/setup-java@v4	2026-11-27T19:47:31.6970643Z (node:4308) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
 +emulator-and-integration	Post Run actions/setup-java@v4	2026-11-27T19:47:31.6972050Z (Use `node --trace-deprecation ...` to show where the warning was created)
-+emulator-and-integration	Post Setup Node.js and Java 21	﻿2026-11-27T19:47:31.7208247Z Post job cleanup.
++emulator-and-integration Post Setup Node.js and Java 21 2026-11-27T19:47:31.7208247Z Post job cleanup.
 +emulator-and-integration	Post Setup Node.js and Java 21	2026-11-27T19:47:31.8458629Z (node:4316) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
 +emulator-and-integration	Post Setup Node.js and Java 21	2026-11-27T19:47:31.8459322Z (Use `node --trace-deprecation ...` to show where the warning was created)
-+emulator-and-integration	Post Checkout x-mood-platform	﻿2026-11-27T19:47:31.8766020Z Post job cleanup.
++emulator-and-integration Post Checkout x-mood-platform 2026-11-27T19:47:31.8766020Z Post job cleanup.
 +emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9749271Z [command]/usr/bin/git version
 +emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9817917Z git version 2.56.1
 +emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:31.9906962Z Temporarily overriding HOME='/home/runner/work/_temp/48e72c11-34bb-45f5-aa08-2c6ac85097bb' before making global git config changes
@@ -432,7 +432,7 @@ index 00000000..a07c3644
 +emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0520226Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
 +emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0904338Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
 +emulator-and-integration	Post Checkout x-mood-platform	2026-11-27T19:47:32.0942515Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-+emulator-and-integration	Post Checkout simulation lab	﻿2026-11-27T19:47:32.1384673Z Post job cleanup.
++emulator-and-integration Post Checkout simulation lab 2026-11-27T19:47:32.1384673Z Post job cleanup.
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2188598Z [command]/usr/bin/git version
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2268029Z git version 2.56.1
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2318735Z Temporarily overriding HOME='/home/runner/work/_temp/8a5ab9fe-170c-4fd6-beb1-4dbf73a6f937' before making global git config changes
@@ -446,7 +446,7 @@ index 00000000..a07c3644
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.2957385Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.3329324Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
 +emulator-and-integration	Post Checkout simulation lab	2026-11-27T19:47:32.3368573Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-+emulator-and-integration	Complete job	﻿2026-11-27T19:47:32.3762829Z Cleaning up orphan processes
++emulator-and-integration Complete job 2026-11-27T19:47:32.3762829Z Cleaning up orphan processes
 +emulator-and-integration	Complete job	2026-11-27T19:47:32.4128710Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
 +```
 ```

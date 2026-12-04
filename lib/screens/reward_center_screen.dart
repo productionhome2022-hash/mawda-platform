@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'dart:async';
 
 import 'package:cloud_functions/cloud_functions.dart';
@@ -343,9 +344,10 @@ class _RewardCenterScreenState extends State<RewardCenterScreen> with WidgetsBin
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
               const Icon(Icons.campaign_outlined, size: 56),
               const SizedBox(height: 16),
-              Text(session['title'] as String? ?? 'إعلان X-MOOD PLATFORM',
+              Text(session['title'] as String? ?? 'إعلان X-Mood-Platform',
                 textAlign: TextAlign.center,
                 style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
               Text(session['sponsorLabel'] as String? ?? '', textAlign: TextAlign.center),

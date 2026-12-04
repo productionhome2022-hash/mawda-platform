@@ -13,7 +13,14 @@ const canonicalDocs = [
   'docs/STRUCTURAL_GOVERNANCE_AND_BIOMETRIC_VERIFICATION_2026-11-19.md',
   'docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md',
 ];
-const legacyOwnerLabels = [/Super Admin Owner/i, /Super Admin/i, /السوبر أدمن/i, /سوبر أدمن/i, /السوبر اونر/i, /سوبر اونر/i];
+const legacyOwnerLabels = [
+  /Super Admin Owner/i,
+  /Super Admin/i,
+  /السوبر أدمن/i,
+  /سوبر أدمن/i,
+  /السوبر اونر/i,
+  /سوبر اونر/i,
+];
 
 test('canonical governance documents use one owner and supervisor terminology', () => {
   const contents = canonicalDocs.map((relativePath) => {
@@ -22,9 +29,9 @@ test('canonical governance documents use one owner and supervisor terminology', 
     return [relativePath, fs.readFileSync(absolutePath, 'utf8')];
   });
 
-  for (const [relativePath, text] of contents) {
+  for (const [relativePath, content] of contents) {
     for (const pattern of legacyOwnerLabels) {
-      assert.doesNotMatch(text, pattern, `${relativePath} contains a deprecated owner label`);
+      assert.doesNotMatch(content, pattern, `${relativePath} contains a deprecated owner label`);
     }
   }
 
@@ -32,11 +39,13 @@ test('canonical governance documents use one owner and supervisor terminology', 
     relativePath === 'docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md')[1];
   assert.match(terminology, /Super Owner/, 'canonical terminology must name the platform owner');
   assert.match(terminology, /Admin Media 1.?5|Admin Media/, 'canonical terminology must preserve Admin Media');
-  assert.match(terminology, /مشرف إنتاج عام/, 'canonical terminology must preserve the general production supervisor');
-  assert.match(terminology, /مشرف إنتاج الفريق/, 'canonical terminology must preserve the team production supervisor');
+  assert.match(terminology, /General Production Supervisor 1.?5/, 'canonical terminology must preserve the general production supervisor');
+  assert.match(terminology, /Team Production Supervisor/, 'canonical terminology must preserve the team production supervisor');
+  assert.match(terminology, /Production Home Company/, 'canonical terminology must preserve the owning company identity');
+  assert.ok(!terminology.includes('Arabic **'), 'English-only governance must not leave empty Arabic placeholders');
 });
 
 test('README links the canonical administrative terminology source', () => {
   const readme = fs.readFileSync(path.join(repoRoot, 'README.md'), 'utf8');
-  assert.match(readme, /docs\/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY\.md/);
+  assert.ok(readme.includes('docs/MAWADDA_CANONICAL_ADMIN_TERMINOLOGY.md'));
 });

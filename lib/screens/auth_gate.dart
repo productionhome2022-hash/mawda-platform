@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
@@ -119,6 +120,7 @@ class _PrivacyAcknowledgementGateState
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                       const Icon(Icons.privacy_tip_outlined, size: 48),
                       const SizedBox(height: 12),
                       const Text(
@@ -206,7 +208,7 @@ class _EmailVerificationScreenState extends State<_EmailVerificationScreen> {
         const Icon(Icons.mark_email_unread_outlined, size: 64),
         const SizedBox(height: 16),
         const Text(
-          'تحقق من صندوق الوارد (Inbox) ومجلد الرسائل غير المرغوب فيها (Spam/Junk). إذا وجدت رسالة X-MOOD PLATFORM في Spam، انقلها إلى Inbox أو أضف المرسل إلى جهات الاتصال الموثوقة إن كان مزود بريدك يتيح ذلك، ثم افتح رابط التحقق.',
+          'تحقق من صندوق الوارد (Inbox) ومجلد الرسائل غير المرغوب فيها (Spam/Junk). إذا وجدت رسالة X-Mood-Platform في Spam، انقلها إلى Inbox أو أضف المرسل إلى جهات الاتصال الموثوقة إن كان مزود بريدك يتيح ذلك، ثم افتح رابط التحقق.',
           textAlign: TextAlign.center,
         ),
         if (_message != null) ...[const SizedBox(height: 12), Text(_message!, textAlign: TextAlign.center)],

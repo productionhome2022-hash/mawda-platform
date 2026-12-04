@@ -1,243 +1,180 @@
-# سجل توحيد الفروع — 2026-11-18
+# — 2026-11-18
 
-## النطاق والضوابط
+- : `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
+- `main` .
+- `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` .
+- GitHub Actions CI .
+- ( `functions/src/index.ts`, `functions/src/media.ts`, `functions/package.json`, `firestore.indexes.json`, / ) .
+- GitHub PR .
 
-- فرع التجميع الوحيد: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
-- يمنع الدمج إلى `main` قبل إغلاق المرحلة الاقتصادية والاختبارات المحلية والقبول الصريح.
-- مستودع `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` خارج النطاق تماماً؛ لا دمج ولا تعديل.
-- لا تُشغّل GitHub Actions أو CI البعيد ضمن هذه المرحلة.
-- لا تُدمج ملفات المحاور المشتركة (خصوصاً `functions/src/index.ts`, `functions/src/media.ts`, `functions/package.json`, `firestore.indexes.json`, وشاشات الاقتصاد/الملف الشخصي) آلياً دون مراجعة دلالية واختبارات محلية.
-- لا يُقبل أي دمج متعارض لمجرد أن GitHub يسمح بتغيير حالة PR؛ يجب أولاً حل التعارضات وفحص السلوك.
+- : `5e04013f5d250ccf914699a4611c31690887c98c`.
+- : `fb9cfce8c4d0743d06b8a0001e370007896b79a8`.
+- `main` : `460a79a7dc2e16f4ad146af22aab58e152ad1e8c`.
+- `main` commits .
+- #2 `main` .
 
-## لقطة مرجعية موثقة
-
-- رأس فرع التجميع الحالي بعد دفعة النقل الانتقائي: `5e04013f5d250ccf914699a4611c31690887c98c`.
-- كان رأس الفرع قبل إضافة هذا السجل أول مرة: `fb9cfce8c4d0743d06b8a0001e370007896b79a8`.
-- رأس `main` عند الفحص: `460a79a7dc2e16f4ad146af22aab58e152ad1e8c`.
-- المقارنة أظهرت أن فرع التجميع متقدم عن `main` دون commits خلفه في لحظة الفحص.
-- طلب الدمج #2 إلى `main` بقي مفتوحاً كمسودة وغير مدمج.
-- هذه اللقطة لا تعني أن البناء أو الاختبارات أو قبول الإصدار قد نجحت.
-
-## قرارات دمج طلبات المراجعة
-
-| PR | المسار | الحالة وقت الفحص | القرار التنفيذي |
+| PR | | | |
 |---|---|---|---|
-| #22 | الإغلاق الاقتصادي والمكالمات والإهداء | Draft، غير قابل للدمج تلقائياً | إبقاؤه للمراجعة؛ يتضمن تغييرات متداخلة في ملفات المحفظة والملف الشخصي و`index.ts`. لا تعتمد ملاحظات المكالمات التي تخالف قرار المالك النهائي بسقف الصوت الجماعي 5 أشخاص إجمالاً. |
-| #24 | الإعلانات المميزة والوسائط والسعة والملصقات | Draft، غير قابل للدمج تلقائياً | تقسيمه إلى وحدات مستقلة؛ توجد تغييرات كبيرة ومتداخلة في `index.ts`, `media.ts`, `firestore.indexes.json`, الواجهات، والاختبارات. لا تُدمج دفعة واحدة. |
-| #25 | تقوية أمن الوسائط | Draft، غير قابل للدمج تلقائياً | مراجعة خدمة الفحص والماسح والتبعيات والعقود؛ توجد تداخلات في `media.ts`, `media-quota.ts`, `media-scanner.ts`, الفهارس والحزم. لا تفعيل لخدمات أو موارد مدفوعة. |
-| #26 | حسابات الاختبار ومصفوفة التغطية | Draft، غير قابل للدمج تلقائياً | فُحصت الملفات؛ مواصفة حسابات الاختبار أضيفت بصورة مستقلة إلى فرع التجميع. ملفات الكتالوج والاختبار موجودة أصلاً في فرع التجميع بنسخ مختلفة، لذلك لم تُستبدل. لم تُدمج سكربتات التهيئة أو تغييرات الحزم أو Workflow. |
-| #27 | الملف الشخصي وتجديد التحقق بالبريد | Draft، غير قابل للدمج تلقائياً | مراجعة منفصلة مطلوبة بسبب التداخل في `index.ts`, `profile_screen.dart`, `functions/package.json`، ولأن مسار المكافأة يحتاج مطابقة مع السياسة الاقتصادية المعتمدة واختبارات محلية. |
+| #22 | | Draft | `index.ts`. Super Owner 5 . |
+| #24 | | Draft | `index.ts`, `media.ts`, `firestore.indexes.json`, . . |
+| #25 | | Draft | `media.ts`, `media-quota.ts`, `media-scanner.ts`, . . |
+| #26 | | Draft | . . Workflow. |
+| #27 | | Draft | `index.ts`, `profile_screen.dart`, `functions/package.json` . |
 
-## ما أُنجز في هذه اللقطة
+1. .
+2. .
+3. `docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md` CI .
+4. .
+5. `main` .
 
-1. إعادة فحص الفروع المفتوحة وطلبات الدمج الخمسة وحالة فرع التجميع.
-2. مقارنة كل فرع مصدر بفرع التجميع الحالي وتحديد الملفات المتداخلة.
-3. إضافة `docs/testing/x_mood_TEST_ACCOUNT_SYSTEM.md` إلى فرع التجميع فقط؛ لم تُنسخ ملفات تنفيذية أو إعدادات CI معها.
-4. الحفاظ على الفروع المصدرية وطلبات الدمج كمرجع دون حذف أو فرض دمج.
-5. التأكد من أن `main` لم يتغير خلال هذه الإجراءات.
+- / PR .
+- GitHub .
+- SHA.
+- PR .
+- : `main` Firebase.
 
-## المتبقي ومعايير الإغلاق
+- `docs/testing/x_mood_TEST_CENTER_RUNBOOK.md`: . scripts `functions/package.json` .
+- `functions/src/sticker-policy.ts` `functions/src/sticker-catalog.ts` `functions/test/sticker-policy.test.js`: manifest . CommonJS `lib` Node 20 TypeScript .
+- `functions/src/room-call-policy.ts` : .
+- `functions/src/store-gifting.ts` : .
+- `functions/src/group-call-economy.ts` : BetaCoins . 7 9 Super Owner .
 
-- إعداد قائمة ملفات/رموز مستقلة لكل PR، مع التحقق من عدم تعارضها مع الحالة الحالية.
-- دمج الوحدات الصغيرة فقط بعد قراءة المصدر والاعتماديات والاختبارات المرتبطة.
-- حل التعارضات الدلالية في الخدمات المحورية داخل بيئة محلية قابلة للبناء والاختبار؛ واجهة GitHub وحدها لا تكفي لهذا العمل.
-- إجراء الاختبارات المحلية المطلوبة وتسجيل الأوامر والنتائج الفعلية وSHA.
-- عدم اعتبار أي PR مدموجاً أو أي ميزة مكتملة قبل تحقق معيار قبولها.
-- بعد اكتمال المرحلة الاقتصادية والاختبارات والقبول: طلب موافقة مستقلة على الدمج إلى `main`، ثم موافقة مستقلة على نشر Firebase.
+** :** / callable . . `call-entitlements.ts` `index.ts` .
 
-## دفعة النقل الانتقائي الإضافية
+`functions/package.json` `index.ts` `media.ts` Flutter. Workflow CI.
 
-تمت إضافة مواد مستقلة بعد فحص مساراتها في فروع المصدر:
+- commits : `9f833e9ee76483d94db6cd921016e544f229e279` (runbook) `28182105618fa55fc23b3ef3304cee9b25f54088` `8ba9e47864ab209348984b017152a346e18c7c1e` `af4d92ea08e52d07b883e46c1f7dbde094a8b62b` ( ) `f010ad25698d6cc504b9eecf2ed7a049d05f0848` `8cde29586b8625657e2d2433e1864a47b81e8a0f` ( ) `513ca3b042f9be33e2b553177fab50a4c6246f98` `388f4c83dc911e6c25231ecc1d5ff532a1a50d43` ( ) `44fcfb216145b02f725e9df5959c2cf655008355` `cf0e239febb207d8678725a5c0331bd7ed2b2d7f` ( ).
 
-- `docs/testing/x_mood_TEST_CENTER_RUNBOOK.md`: دليل تشغيل مركز الاختبار. تمت مطابقة أوامر الاختبار المذكورة مع scripts الموجودة فعلياً في `functions/package.json` الحالي.
-- `functions/src/sticker-policy.ts` و`functions/src/sticker-catalog.ts` مع `functions/test/sticker-policy.test.js`: قواعد مستقلة للتحقق من ملصقات الصور الثابتة والمتحركة، manifest، وإسقاط الكتالوج المنشور النظيف. تم تحويل الاختبار إلى CommonJS ليستهدف ملفات البناء `lib` ويتوافق مع Node 20 بدلاً من استيراد TypeScript مباشرة.
-- `functions/src/room-call-policy.ts` مع اختباره: تحقق مستقل من أن الغرفة خاصة ومستأجرة ونشطة وأن سجل الإيجار مطابق وغير منتهٍ.
-- `functions/src/store-gifting.ts` مع اختباره: قواعد نقية لفحص توافق إعادة الطلب، أهلية المستلم، وحساب انتهاء الاستحقاق.
-- `functions/src/group-call-economy.ts` مع اختباره: تقسيم BetaCoins بأعداد صحيحة، مع فرض حد أعلى خمسة مشاركين في هذه الوحدة. أزيلت حالات 7 و9 من اختبار المصدر لأنها تتعارض مع قرار المالك النهائي بشأن الصوت الجماعي.
+Flutter/Dart/Firebase CLI Termux Super Owner. CI Firebase .
 
-**حدود هذه الإضافات:** هذه وحدات سياسة/حساب واختبارات وحدة فقط؛ لم تُربط بعد بمسارات callable أو واجهات المستخدم. لا تعتبر دورة الملصقات أو الإهداء أو المكالمات مكتملة بمجرد وجود هذه الملفات. تم حذف `call-entitlements.ts` المنقول مؤقتاً بعد اكتشاف أن فرع التجميع يملك بالفعل تحقق استحقاق داخل `index.ts`؛ لتجنب تكرار منطق الاستحقاق.
+## — 2026-11-18
 
-لم تُستبدل أي نسخة قائمة من `functions/package.json` أو `index.ts` أو `media.ts` أو الفهارس أو شاشات Flutter. لم يتم نقل Workflow أو تشغيل CI.
-
-- commits النقل الانتقائي: `9f833e9ee76483d94db6cd921016e544f229e279` (runbook)، `28182105618fa55fc23b3ef3304cee9b25f54088` و`8ba9e47864ab209348984b017152a346e18c7c1e` و`af4d92ea08e52d07b883e46c1f7dbde094a8b62b` (سياسة الملصقات والكتالوج واختبارهما)، `f010ad25698d6cc504b9eecf2ed7a049d05f0848` و`8cde29586b8625657e2d2433e1864a47b81e8a0f` (سياسة الغرف واختبارها)، `513ca3b042f9be33e2b553177fab50a4c6246f98` و`388f4c83dc911e6c25231ecc1d5ff532a1a50d43` (سياسة الإهداء واختبارها)، `44fcfb216145b02f725e9df5959c2cf655008355` و`cf0e239febb207d8678725a5c0331bd7ed2b2d7f` (توزيع المكالمات وحد المشاركين واختباره).
-
-## حدود التحقق
-
-لا تتوفر في جلسة التنفيذ الحالية نسخة مستودع محلية مع Flutter/Dart/Firebase CLI أو اتصال Termux الخاص بالمالك. لذلك لم يُشغّل بناء أو اختبار محلي في هذه اللقطة، ولم يُشغّل CI بعيد، ولم يُنفذ نشر أو اتصال بموارد Firebase الإنتاجية.
-
-
-## تدقيق شامل إضافي للملفات المتداخلة — 2026-11-18
-
-### لقطة طلبات الدمج بعد إعادة الفحص
-
-| PR | عدد الملفات | commits | الإضافات/الحذف | الحالة |
+| PR | | commits | / | |
 |---|---:|---:|---:|---|
-| #22 الاقتصادي | 34 | 124 | +2159 / -152 | Draft، تعارض |
-| #24 الإعلانات/الوسائط/الملصقات | 58 | 199 | +6143 / -341 | Draft، تعارض |
-| #25 أمن الوسائط | 23 | 78 | +1318 / -156 | Draft، تعارض |
-| #26 حسابات الاختبار | 11 | 37 | +1479 / -2 | Draft، تعارض |
-| #27 الملف الشخصي/تجديد البريد | 5 | 17 | +487 / -46 | Draft، تعارض |
+| #22 | 34 | 124 | +2159 / -152 | Draft |
+| #24 / / | 58 | 199 | +6143 / -341 | Draft |
+| #25 | 23 | 78 | +1318 / -156 | Draft |
+| #26 | 11 | 37 | +1479 / -2 | Draft |
+| #27 / | 5 | 17 | +487 / -46 | Draft |
 
-لم يُدمج أي من هذه الطلبات. PR #2 إلى main ما زال Draft وغير مدمج. لا تغيير في main، ولا CI بعيد، ولا نشر.
+. PR #2 main Draft . main CI .
 
-### خريطة مناطق التعارض الدلالي
+1. ** :** `functions/src/index.ts` #22 #24 #27 . .
+2. ** :** `functions/src/media.ts` #24 #25. : signed URLs callables. .
+3. ** :** Node 22. Node 20 . . scripts Node 22 .
+4. ** Firestore:** JSON . 33 4 2 . 39. commit: `effe4ac858b6b5557b3b05e32b82d586d5e0da34`. Firebase.
+5. ** :** `lib/screens/profile_screen.dart` #22 #27 . / .
+6. ** :** `lib/screens/featured_ads_screen.dart` . .
+7. ** :** #25 ClamAV Docker/entrypoint/config . . freshness .
+8. ** :** seeding Emulator hosts project ID opt-in emulator. demo project fixtures tests . .
+9. ** :** #27 . .
 
-1. **وظائف الخادم:** `functions/src/index.ts` يتغير في #22 و#24 و#27، مع اختلافات كبيرة في مسارات المكالمات والمكافآت والإعلانات والتحقق بالبريد. يمنع استبدال الملف بنسخة فرع واحد أو دمج المقاطع آلياً.
-2. **خدمة الوسائط:** `functions/src/media.ts` مشتركة بين #24 و#25. يجب تركيب التغييرات على أساس تدفق واحد: رفع آمن، فحص، مشتقات، حصص، signed URLs، تنظيف، ثم اختبارات callables. لا يجوز إسقاط أي حارس أمني من أي فرع.
-3. **سياسة الحزم:** نسخة فرع الاختبار الحالية تستخدم Node 22. نسخة حسابات الاختبار المصدرية تستخدم Node 20، ولذلك لا تُستبدل الحزمة بها. كما أن سكربتات الاختبار فيها اختلافات متراكمة. يلزم دمج تغييرات scripts المطلوبة فقط مع الحفاظ على Node 22 ومجموعة الاختبارات الحالية.
-4. **فهارس Firestore:** تمت مقارنة JSON فعلياً. فرع التجميع كان يحوي 33 فهرساً، ووجدت 4 فهارس إضافية للإعلانات المميزة و2 للوسائط. أضيفت الستة إلى الفرع الموحد دون حذف أو استبدال أي فهرس قائم، ليصبح المجموع 39. commit: `effe4ac858b6b5557b3b05e32b82d586d5e0da34`. هذا تعديل ملف مصدر فقط، ولم يتم نشر الفهارس إلى Firebase.
-5. **الملف الشخصي:** `lib/screens/profile_screen.dart` في #22 و#27 يحتوي تغييرات مختلفة ومتداخلة. لا يعتمد أي استبدال كامل؛ يلزم دمج وظائف الإهداء/الخصوصية والملف الشخصي وتجديد البريد مع إبقاء جميع عناصر الواجهة الحالية.
-6. **واجهة الإعلانات المميزة:** `lib/screens/featured_ads_screen.dart` فيها اختلافات كبيرة بين فرع التجميع وفرع دورة الإعلانات. يجب دمج الواجهة بحسب الوظائف لا بحسب نسخ الملف، مع مطابقة المشغل والجلسات والمكافآت ودورة الحملة.
-7. **الماسح المستقل:** #25 يضيف خدمة ClamAV منفصلة وملفات Docker/entrypoint/config واختبارات. لا يتم تشغيلها أو نشرها تلقائياً. يلزم فحص التوثيق، المصادقة بين الخدمة والخادم، حد الحجم، freshness للتواقيع، مهلات الاتصال، سلوك الفشل، وعدم تسريب محتوى الملفات قبل نقلها.
-8. **حسابات الاختبار:** سكربت seeding المصدر يشترط Emulator hosts وproject ID يبدأ ببادئة تجريبية وopt-in صريح، لكنه يكتب أرصدة اختبارية وملفات مستخدمين في emulator. يجب إبقاؤه محصوراً بالـ demo project، ومراجعة fixtures والـ tests قبل نقله. لم يتم نقله أو تشغيله.
-9. **تدفق البريد:** #27 يضيف اختبار تجديد التحقق بالبريد ويعدل الملف الشخصي والخادم والحزمة. يلزم التحقق من انتهاء صلاحية الرموز، إعادة الاستخدام، تحديد المعدل، وعدم منح مكافأة مرتين قبل نقل التغيير.
+- `functions/src/index.ts`: .
+- `functions/src/media.ts`: hardening .
+- `functions/package.json`: featured test-account Node 20 scripts Node 22.
+- `firestore.indexes.json`: 33 .
+- `profile_screen.dart` `featured_ads_screen.dart`: .
 
-### نتائج المقارنة الفعلية للملفات الأساسية
+- : Firestore .
+- PR commit.
+- `index.ts` `media.ts` Flutter / .
+- ( ) callable .
+- merge/diff Node/TypeScript/Flutter/Emulator. GitHub contents API .
 
-- `functions/src/index.ts`: نسخ الفروع الاقتصادي والمميز تختلف فعلياً عن فرع التجميع؛ ليست اختلافات تنسيق.
-- `functions/src/media.ts`: نسخة فرع المميز أكبر كثيراً من نسخة التجميع، وفرع hardening يحتوي مساراً مستقلاً أقدم؛ لا يمكن اختيار نسخة واحدة بأمان.
-- `functions/package.json`: نسخة الاقتصادي مطابقة لنسخة التجميع، لكن featured يغير أمر اختبار الوسائط، وtest-account يغير Node إلى 20 ويعيد تشكيل scripts؛ احتُفظ بإعداد Node 22.
-- `firestore.indexes.json`: تم إجراء اتحاد إضافي غير هدّام لستة فهارس فريدة، دون حذف الفهارس الـ33 الأصلية.
-- `profile_screen.dart` و`featured_ads_screen.dart`: نسخ المصدر تختلف في الوظائف والكتل، وتتطلب دمجاً دلالياً وليس نسخاً شاملاً.
+seeding . `tsc` `npm test` Flutter Emulator . GitHub Actions CI Firebase .
 
-### القرار التنفيذي بعد هذا التدقيق
+## PR
 
-- تم تنفيذ دمج آمن واحد قابل للتحقق: إضافة ستة فهارس Firestore المفقودة إلى ملف الفرع الموحد.
-- لا تزال بقية التغييرات المتداخلة محفوظة في فروع المصدر وطلبات PR المفتوحة؛ لم يُحذف أي فرع أو commit.
-- لم تُدمج تغييرات `index.ts` أو `media.ts` أو شاشات Flutter أو إعدادات الحزم دفعة واحدة، لأن ذلك قد يسقط وظائف متزامنة أو يسبب أخطاء تجميع/تشغيل.
-- الوحدات المنقولة سابقاً (سياسات الملصقات والغرف والإهداء وتوزيع المكالمات) لا تزال وحدات مستقلة غير مربوطة بالواجهات أو callable؛ لا تُحسب ميزات مكتملة.
-- سقف الصوت الجماعي المعتمد يظل خمسة أشخاص إجمالاً، والفيديو أربعة؛ أي كود مصدر مخالف يُرفض أو يُصحح قبل الدمج.
-- الخطوة الحاسمة المتبقية لحل التعارضات البرمجية هي بيئة عمل محلية حقيقية للمستودع تسمح بتشغيل merge/diff واختبارات Node/TypeScript/Flutter/Emulator. واجهة GitHub contents API لا توفر بيئة بناء ولا تضمن تكامل الملفات الكبيرة.
+commits . PR .
 
-### حالة التحقق
-
-تمت قراءة ومقارنة ملفات محورية فعلية وبيانات الفهارس والحزمة وسكربت seeding وخدمة الماسح. لم يتم تشغيل `tsc` أو `npm test` أو Flutter أو Emulator في هذه الجلسة؛ لذلك لا يوجد ادعاء باجتياز بناء أو اختبار. لم تُشغّل GitHub Actions أو CI بعيد، ولم يتم الاتصال بمشروع Firebase الإنتاجي أو تعديل موارده.
-
-
-## مراجعة الفروع الإضافية خارج طلبات PR الخمسة
-
-أعيدت مقارنة الفروع ذات commits فريدة مقابل فرع التجميع. لا يجوز تجاهل هذه الفروع لمجرد عدم وجود PR مفتوح لها؛ وفي المقابل لا يجوز ضمها عشوائياً بسبب تاريخها المتشعب.
-
-| الفرع | commits فريدة تقريباً | الملفات المتغيرة | قرار المراجعة |
+| | commits | | |
 |---|---:|---:|---|
-| `codex/X-MOOD PLATFORM-member-inbox` | 5 | 5 | مراجعة متداخلة: `index.ts` و`firestore.indexes.json` مع شاشات المحادثات؛ لا دمج شامل. |
-| `codex/X-MOOD PLATFORM-member-inbox-rebased` | 7 | 7 | يضيف أيضاً `media.ts` واختبار media callables؛ يجب دمجه مع مسارات الخصوصية والحذف الحالية لا استبدالها. |
-| `codex/X-MOOD PLATFORM-premium-effects` | 5 | 4 | عنصر واجهة مستقل قابل للنقل لاحقاً، لكن AuthService وprofile screen متداخلان؛ لا نقل قبل فحص التكامل والاستحقاق. |
-| `codex/X-MOOD PLATFORM-room-audio-duration-enforcement` | 5 | 12 | **مرفوض بصورته الحالية**: الواجهة تسمح حتى 120 ثانية، والمعالج يضع الصوت العام 120 ثانية و25 MiB وGIF 100 إطار/30 ثانية/5 MiB؛ هذا يخالف الحدود المعتمدة للصوت 60 ثانية/5 MiB وGIF 20 ثانية/50 إطار/3 MiB. لا يُنقل قبل تصحيح كل الحدود والاختبارات. |
-| `codex/X-MOOD PLATFORM-room-events` | 5 | 4 | وحدة أرشفة سجل التدقيق واختباراتها مستقلة نسبياً، لكن تتطلب مراجعة سياسة الاحتفاظ ومخزن GCS والجدولة قبل إدخالها. |
-| `codex/X-MOOD PLATFORM-store-entitlement-coverage` | 2 | 2 | اختبارات تكامل المتجر وشاشة المتجر؛ تتطلب مطابقة مع الكتالوج المركزي الحالي قبل الدمج. |
-| `codex/X-MOOD PLATFORM-store-entitlement-hardening` | 2 | 2 | اختبارات تكامل فقط؛ يلزم فحص fixtures وتوقعات الاستحقاقات مقابل السياسة الحالية. |
-| `codex/X-MOOD PLATFORM-store-entitlement-hardening-v2` | 1 | 1 | نسخة متفرعة من اختبار المحفظة؛ لا تدمج فوق النسخ الأخرى قبل اختيار اختبار مرجعي واحد ودمج تغطيتها. |
-| `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure` | 4 | 3 | تغييرات اختبار وشاشات المتجر والملف الشخصي؛ تداخل مع #22 و#27. |
-| `codex/X-MOOD PLATFORM-phase1-phase2-hardening` | 1 | 1 | مصفوفة إغلاق مفيدة كوثيقة مراجعة، لكنها تسجل إخفاقات تكامل سابقة؛ لا تُعامل كدليل نجاح. |
-| `codex/X-MOOD PLATFORM-unified-release` | 4 | 4 | وحدة تحقق بيومتري ومكافأة 1,500 BetaCoins كل 30 يوماً؛ **لا تعتمد** لأن مبلغ/دورية المكافأة غير معتمدين في قرارات المالك، ولأن دورة التحقق المحلي ليست إثبات هوية حيوي خادمي. |
-| `codex/X-MOOD PLATFORM-audit-archive` | 14 | 6 | كود أرشفة + Terraform لمخزن GCS يتطلب قفل احتفاظ غير قابل للعكس؛ لا تفعيل أو تطبيق أو دمج بنية تحتية قبل موافقة مستقلة وسياسة احتفاظ معتمدة. |
-| `codex/X-MOOD PLATFORM-final-archive-v2` | 3 | لا تغييرات ملفات ظاهرة في compare | يبقى مرجعاً تاريخياً ولا يطبق منه شيء حتى تحديد محتوى commits الفريد. |
-| `codex/production-readiness-tests` | 0 | 0 | خلف فرع التجميع ولا يحمل تغييرات فريدة حالياً. |
+| `codex/X-MOOD PLATFORM-member-inbox` | 5 | 5 | : `index.ts` `firestore.indexes.json` . |
+| `codex/X-MOOD PLATFORM-member-inbox-rebased` | 7 | 7 | `media.ts` media callables . |
+| `codex/X-MOOD PLATFORM-premium-effects` | 5 | 4 | AuthService profile screen . |
+| `codex/X-MOOD PLATFORM-room-audio-duration-enforcement` | 5 | 12 | ** **: 120 120 25 MiB GIF 100 /30 /5 MiB 60 /5 MiB GIF 20 /50 /3 MiB. . |
+| `codex/X-MOOD PLATFORM-room-events` | 5 | 4 | GCS . |
+| `codex/X-MOOD PLATFORM-store-entitlement-coverage` | 2 | 2 | . |
+| `codex/X-MOOD PLATFORM-store-entitlement-hardening` | 2 | 2 | fixtures . |
+| `codex/X-MOOD PLATFORM-store-entitlement-hardening-v2` | 1 | 1 | . |
+| `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure` | 4 | 3 | #22 #27. |
+| `codex/X-MOOD PLATFORM-phase1-phase2-hardening` | 1 | 1 | . |
+| `codex/X-MOOD PLATFORM-unified-release` | 4 | 4 | 1,500 BetaCoins 30 ** ** / Super Owner . |
+| `codex/X-MOOD PLATFORM-audit-archive` | 14 | 6 | + Terraform GCS . |
+| `codex/X-MOOD PLATFORM-final-archive-v2` | 3 | compare | commits . |
+| `codex/production-readiness-tests` | 0 | 0 | . |
 
-### قرارات رفض/حماية مؤكدة من فحص المصدر
+- 120 25 MiB room-audio 60 5 MiB.
+- GIF 100 30 5 MiB 50 20 3 MiB.
+- 1,500 BetaCoins 30 .
+- Terraform retention policy .
+- Workflows .
+- 5000 .
 
-- لا نأخذ حد الصوت 120 ثانية أو 25 MiB من فرع room-audio؛ الحد المعتمد 60 ثانية و5 MiB.
-- لا نأخذ GIF 100 إطار أو 30 ثانية أو 5 MiB؛ الحد المعتمد 50 إطاراً و20 ثانية و3 MiB.
-- لا نأخذ مكافأة التحقق البيومتري 1,500 BetaCoins أو دورة 30 يوماً كسياسة إطلاق؛ لم يصدر اعتماد مالك لها.
-- لا ننفذ Terraform لأرشيف التدقيق ولا نقفل retention policy؛ القفل إجراء غير قابل للعكس ويتطلب موافقة مستقلة.
-- لا نشغل Workflows التي ظهرت في فروع حسابات الاختبار أو غيرها، التزاماً بطلب الاختبارات المحلية فقط.
-- فرع مختبر 5000 شخصية خارج كل المقارنات والدمج والتعديل، كما تقرر سابقاً.
+- / CommonJS .
+- ClamAV Terraform seeding core .
 
-### حالة ما بعد الدمج الآمن للفهارس
-
-- فرع التجميع يتضمن الآن ستة فهارس إضافية فريدة، مع الاحتفاظ بجميع فهارسه السابقة.
-- وحدات الملصقات وسياسة الغرف والإهداء وتوزيع المكالمات موجودة، لكن بعض الاختبارات/الوحدات تختلف عن المصدر عمداً بسبب تحويل الاستيراد إلى CommonJS وفرض سقف الصوت الجماعي خمسة أشخاص.
-- لم يتم نقل ملفات تشغيل ClamAV أو Terraform أو سكربت seeding أو أي تغييرات core إضافية في هذه الجولة.
-
-
-## خطوة دمج آمنة إضافية — فحص أداة حسابات الاختبار
-
-بعد مراجعة `functions/package.json` بين فرع الاختبار وفرع حسابات الاختبار، ثبت أن التغيير المفيد المطلوب لا يحتاج نقل الحزمة أو خفض Node من 22 إلى 20. أضفت فقط فحص صياغة سكربت seeder إلى أمر الاختبارات المحلية:
+`functions/package.json` Node 22 20. seeder :
 
 `node --check scripts/seed-test-accounts.cjs`
 
-وحافظت على:
 - Node.js 22.
-- أوامر البناء والاختبارات الحالية.
-- أوامر Emulator ذات project IDs التجريبية.
-- عدم إدراج سيناريو 5000 شخصية في `test:all`.
-- عدم تشغيل seeder أو أي Emulator في هذه الجلسة.
+- Emulator project IDs .
+- 5000 `test:all`.
+- seeder Emulator .
 
 Commit: `efb80d130793ba2f3f5c5d6a58ced11f4fb08736`.
 
-هذه إضافة تحقق ساكن فقط؛ لم يتم تنفيذ السكربت أو إثبات تكامل الحسابات.
+## — 2026-11-18
 
+1. ** :** `functions/src/media-scanner.ts` `functions/test/media-scanner.test.js` purpose ClamAV (36 ) generation SHA-256 . hardening purpose derivative. : . ClamAV .
+2. ** :** `media-quota.ts` Super Owner Super Owner . . Super Owner .
+3. ** :** `validateStickerMediaMetadata` `validateStickerPackManifest` `validateStickerSendRequest` . `sticker-policy` `sticker-catalog` . `media.ts` .
+4. ** :** `featured-ad-finance.ts` . minor/currency / / / . BetaCoins .
+5. ** :** HMAC freshness provider generation hash GIF/audio/video/PDF. .
 
-## مراجعة تقنية تكميلية وترتيب التنفيذ — 2026-11-18
-
-### نتائج مراجعة المصدر المباشرة
-
-1. **عقد ماسح الوسائط:** نسخة فرع التجميع الحالية `functions/src/media-scanner.ts` مرتبطة باختبار `functions/test/media-scanner.test.js` وتتحقق من purpose وClamAV وإصدار التواقيع وحداثتها (36 ساعة كحد أعلى) وربط generation وSHA-256 والمشتقات الآمنة لكل نوع. نسخة فرع hardening أقدم وأقل تفصيلاً ولا تحتوي عقد purpose أو derivative. القرار: الإبقاء على عقد فرع التجميع وعدم استبداله بالنسخة القديمة. أي نقل لتشغيل ClamAV يجب أن يطابق العقد الحالي واختباراته.
-2. **إعفاءات حصص الوسائط:** فرع الإعلانات يضيف إلى `media-quota.ts` إعفاءات منفصلة لرفع المالك وللنقل بين العضو والمالك، مع بقاء قيود التزامن والحجم النشط. النسخة الموحدة لا تحتوي هذه الدوال. لا تنقل الدوال وحدها قبل تحديد جميع نقاط الاستدعاء واختبار عدم إمكانية انتحال صفة المالك أو المستلم؛ المطلوب ربطها بتحقق خادمي موثوق لا بمدخلات العميل.
-3. **تكامل الملصقات:** فرع الإعلانات يضيف استدعاء `validateStickerMediaMetadata` و`validateStickerPackManifest` و`validateStickerSendRequest` داخل خدمة الوسائط. وحدات `sticker-policy` و`sticker-catalog` موجودة في فرع التجميع، لكن خدمة الوسائط الموحدة لا تستدعيها حتى الآن. هذه فجوة ربط حقيقية وليست مبرراً لاستبدال `media.ts` كاملاً.
-4. **المالية الخاصة بالإعلانات:** `featured-ad-finance.ts` موجودة في فرع الإعلانات فقط وليست في فرع التجميع. الوحدة تتعامل مع مبالغ نقدية بوحدات minor/currency، واستلام/استرداد/تسوية/مراجعة حملات. لا يوجد حتى الآن دليل كافٍ من هذه الوحدة وحدها على تكاملها مع دفتر BetaCoins أو على دورة اعتماد مالية كاملة؛ تبقى مرشحة لمراجعة مستقلة مع اختبارها قبل النقل.
-5. **الاختبارات:** اختبار ماسح الوسائط الحالي في فرع التجميع يغطي HMAC، رفض الأسرار الضعيفة، freshness، ربط provider وgeneration وhash، واشتراط المشتقات الآمنة الدقيقة لـ GIF/audio/video/PDF. وجود الاختبار لا يثبت تشغيله؛ لم يُشغّل في هذه البيئة.
-
-### ترتيب التنفيذ الملزم للدفعة التالية
-
-| الترتيب | المسار | الإجراء | معيار القبول |
 |---|---|---|---|
-| 1 | وسائط/حصص | تحليل كل مواضع حجز وتحرير الحصة وتحديد هوية المالك/المستلم خادمياً؛ ثم دمج إعفاءات النقل عند ثبوت سلامة كل المسارات | لا تجاوز لحصص التزامن/الحجم، لا اعتماد على claim من العميل، اختبارات owner/member/transfer/replay |
-| 2 | وسائط/ملصقات | ربط وحدات سياسة الملصقات الموجودة بخط الرفع والإرسال والتحقق من manifest والحدود والملكية | رفض metadata/manifest المزور، عدم قبول إرسال أصل غير آمن، اختبارات خدمة |
-| 3 | ماسح ومشتقات | مواءمة أي خدمة ClamAV خارجية مع العقد الحالي، ثم مراجعة timeout/fail-closed/signature freshness وحماية callback | رفض التوقيع/التواقيع القديمة، رفض generation/hash mismatch، عدم تسليم أصل quarantine |
-| 4 | اقتصاد الإعلانات | مراجعة وحدة المالية واختبارها وتحديد علاقتها المنفصلة بدفتر BetaCoins ثم ربطها بالمسارات الخادمية عند ثبوت عدم التكرار | idempotency ذري، لا استرداد يتجاوز المقبوض، لا تسوية تتجاوز الصافي، سجل تدقيق |
-| 5 | وظائف الخادم | معالجة فروق `index.ts` من PR #22/#24/#27 بوحدات صغيرة ومقارنة كل export/trigger/callable | عدم تكرار exports أو تغيير auth/roles، اختبارات لكل مسار |
-| 6 | الواجهات | دمج واجهات الملف الشخصي والإعلانات والمتجر والمكالمات بحسب الوظائف لا باستبدال الملفات | تطابق الواجهة مع صلاحيات الخادم والكتالوج الاقتصادي |
-| 7 | الحزم والفهارس | مراجعة scripts/dependencies وJSON indexes بعد اكتمال الوظائف | Node 22 محفوظ، لا secrets، لا فهارس مكررة/مفقودة |
-| 8 | الإغلاق المحلي | Flutter Analyze/Tests وFunctions build/tests وEmulator/security/integration محلياً حسب التغطية | حفظ الأوامر والنتائج وSHA؛ لا ادعاء نجاح دون تشغيل |
-| 9 | الأداء والأمن | فحص التزامن والتكرار والحدود والخصوصية والتكلفة، ثم قبول مالك المشروع | تقارير موثقة، دون CI بعيد في هذه المرحلة |
+| 1 | / | Super Owner/ | / claim owner/member/transfer/replay |
+| 2 | / | manifest | metadata/manifest |
+| 3 | | ClamAV timeout/fail-closed/signature freshness callback | / generation/hash mismatch quarantine |
+| 4 | | BetaCoins | idempotency |
+| 5 | | `index.ts` PR #22/#24/#27 export/trigger/callable | exports auth/roles |
+| 6 | | | |
+| 7 | | scripts/dependencies JSON indexes | Node 22 secrets / |
+| 8 | | Flutter Analyze/Tests Functions build/tests Emulator/security/integration | SHA |
+| 9 | | | CI |
 
-### العوائق الحالية
+- clone Termux Super Owner `media.ts` `index.ts` .
+- `main` Firebase CI .
+- 5000 .
 
-- لا توجد بيئة clone محلية قابلة للبناء في جلسة التنفيذ الحالية، ولا وصول إلى Termux الخاص بالمالك؛ لذلك لا يمكن إجراء تعديل آمن واسع داخل `media.ts` أو `index.ts` مع تشغيل اختبارات الوحدة والتكامل هنا.
-- لم يُنفذ في هذه المراجعة أي تغيير على `main` أو Firebase أو الموارد المدفوعة، ولم يُشغّل CI بعيداً.
-- مستودع محاكاة 5000 شخصية ما زال خارج النطاق تماماً.
+- `media.ts` Firebase Auth custom claims . claim .
+- / `recipientUid` UID Super Owner. PDF / / / .
+- Super Owner Super Owner . finalize/cleanup/release.
+- authorization recipientUid .
 
+## — 2026-11-18
 
-### تدقيق أمني لمسار إعفاء حصص الوسائط
+1. ** :** sticker-only `scanner/server.js`, `scanner/security.js`, `scanner/processors.js` . .
+2. ** :** `media-scanner.ts` purpose=sticker metadata metadata malware / .
+3. ** :** sticker `media-security.ts` Super Owner PNG/WebP/GIF : 256 KiB 512 KiB .
+4. ** :** GIF sticker 512 KiB 256 KiB .
+5. ** :** `media.ts` metadata / metadata . metadata .
+6. ** :** Super Owner finalize sticker claim .
+7. ** :** callable / Super Owner scanner-approved callable / generation/hash/provenance .
+8. ** :** `stickerMessageReplayMatches` mediaId .
+9. ** :** metadata idempotency. .
 
-- في نسخة `media.ts` بفرع الإعلانات، يحدد الخادم هوية المستلم عبر Firebase Auth custom claims، ثم يسمح بإعفاء الاستخدام اليومي عندما يكون المستلم مالك المنصة. هذا أفضل من قبول claim من العميل، لكنه لا يثبت بمفرده أن المستلم عضو فعلي في المحادثة المقصودة أو أن الرفع سينتهي إلى ذلك المستلم.
-- لا يُنقل هذا المسار قبل التحقق خادمياً من عضوية المحادثة/الغرفة وربط `recipientUid` بهوية الطرف المقابل الفعلية، والتحقق من عدم إمكان استغلال طلبات الرفع المتكررة لمجرد تمرير UID المالك. يجب أيضاً أن تبقى صلاحية PDF للمالك المثبت فقط كما هي، وألا يتحول إعفاء الاستخدام اليومي إلى تجاوز لحدود الحجم/التزامن/الفحص/الاحتفاظ.
-- في النسخة المصدرية، المالك الموثق معفى بالكامل من حجز الحصة، بينما نقل العضو إلى المالك يحتفظ بحجز الحجم والتزامن ويعفى من عداد الاستخدام اليومي. هذا اختلاف سلوكي جوهري عن النسخة الموحدة، ولا يُعتمد دون مراجعة سياسة الحصص المعتمدة وتغطية كل مسارات finalize/cleanup/release.
-- الاختبارات المصدرية تغطي الحساب النقي للإعفاءات وتحرير الحصة، لكنها لا تثبت صحة authorization أو عضوية المحادثة أو مقاومة إساءة استخدام recipientUid؛ يلزم اختبار تكامل خادمي لهذه الحالات قبل الدمج.
+- Flutter : `MemberMediaUploadService` / / Super Owner . Flutter Analyze Widget .
+- Emulator : Super Owner → sticker → callback → → → → URL → / → .
+- scanner worker Firebase . callback Storage generations .
+- / autoplay / .
+- : clone `/tmp/X-MOOD PLATFORM-unified` `github.com`. Node/Functions scanner Flutter Emulator. build test pass .
 
+- quota `media-quota.ts` `media-quota.test.js` blob SHA `a322b83b5f52703c226e9f9da9f19c4b3d0f7bf1` `36e71c48a8aa7cbe58b6f003cd2a7a7b1c5b4d5f` .
+- Super Owner Super Owner. / .
 
-## تنفيذ مسار الملصقات الآمن — تحديث 2026-11-18
-
-### التغييرات المنفذة على فرع الاختبار الموحد
-
-1. **عامل الفحص الخاص:** نُقلت إضافات sticker-only إلى `scanner/server.js`, `scanner/security.js`, `scanner/processors.js` مع اختبارات المعالج والأمان. العامل يقيس الأبعاد والإطارات والمدة والحجم من الملف الفعلي، ولا يعتمد على بيانات العميل.
-2. **عقد الفحص الخادمي:** أصبح `media-scanner.ts` يقبل purpose=sticker فقط مع metadata مقاسة وصحيحة للنتيجة النظيفة؛ لا يشترط تحليل metadata للملف عند نتيجة malware، حتى لا يمنع الرفض الأمني عند فساد/تعذر تحليل الملف الخبيث.
-3. **سياسة الرفع:** أضيف غرض sticker إلى `media-security.ts` مع قصر الرفع على جلسة المالك الموثقة، وقصر الأنواع على PNG/WebP/GIF، وحدود الرفع المصغرة: 256 KiB للثابت و512 KiB للمتحرك.
-4. **المشتقات:** أضيف السماح بمشتقات GIF لغرض sticker لمالك المنصة فقط، مع سقف 512 KiB للمتحرك و256 KiB لمعاينة الملصق الثابت.
-5. **استقبال نتيجة الفحص:** `media.ts` يرفض metadata غير الصالحة أو التي لا تطابق نوع/حجم المصدر، ويتحقق من سقوف المشتقات قبل اعتمادها، ويحفظ metadata المقاسة فقط. كما يعيد metadata للمالك صاحب الأصل بعد الاعتماد.
-6. **إكمال الرفع:** أضيف تحقق جلسة المالك عند finalize لطلبات sticker؛ فلا يكفي claim قديم أو دور مخزن في مستند الأصل وحده.
-7. **دورة الحزم والإرسال:** أضيفت callable لخزن/نشر الحزم من المالك بعد التحقق من كل أصل scanner-approved، وcallable لكتالوج الحزم المنشورة، وإرسال ملصق للمحادثة الخاصة/الغرفة بمعاملة خادمية، ورابط مشتق قصير العمر يتحقق من generation/hash/provenance قبل إصداره.
-8. **مقاومة إعادة الطلب:** أضيف `stickerMessageReplayMatches` لربط إعادة الإرسال بهوية المرسل والأصل والحزمة والملصق كاملة، بدلاً من الاكتفاء بمطابقة mediaId؛ وأضيفت اختبارات الوحدة للحالات المتطابقة والمختلفة.
-9. **الاختبارات المكتوبة:** أضيفت تغطية لحدود رفع الملصقات، وصحة metadata في نتيجة الفحص، وسلامة توجيه المشتقات، وهوية idempotency. هذه اختبارات مكتوبة في المستودع وليست نتائج تشغيل.
-
-### حدود لم تُغلق بعد
-
-- تم دمج أساس واجهات Flutter على فرع الاختبار: `MemberMediaUploadService` لرفع الملصق والتحقق من نتيجة الفحص وإدارة الحزم/الكتالوج/الإرسال، شاشة إدارة حزم المالك، منتقي الملصقات وعارضها، وربط زر الإرسال والعرض في المحادثة الخاصة والغرف، وإضافة مدخل الشاشة إلى لوحة السوبر أدمن. لم تُشغّل Flutter Analyze أو اختبارات Widget، لذلك لا تُعد الواجهات مقبولة نهائياً حتى فحص التحليل والبناء والاختبار على الأجهزة.
-- لم يُضف بعد اختبار Emulator شامل يثبت المسار: جلسة المالك → رفع sticker → callback → اعتماد المشتق → نشر الحزمة → الكتالوج → URL → إرسال مباشر/غرفة → العرض.
-- لم يُنشر scanner worker ولم يُربط ببيئة Firebase غير إنتاجية. لم تُختبر callback حية أو Storage generations في بيئة فعلية.
-- لم تُنفذ ميزات البحث والمفضلة والمستخدمة حديثاً، ولا ضوابط الحركة المخففة/إيقاف autoplay عند إخفاء الشاشة/حدود الذاكرة وإمكانية الوصول.
-- يلزم اعتماد سياسة دورة حياة أصول الملصقات وإزالة الحزم والأصول اليتيمة قبل تفعيل أي حذف آلي لها.
-- لا توجد بيئة محلية متصلة بالمستودع في جلسة التنفيذ: محاولة clone إلى `/tmp/X-MOOD PLATFORM-unified` فشلت بسبب تعذر حل `github.com`. لذلك لم تُشغّل اختبارات Node/Functions أو scanner أو Flutter أو Emulator. لا توجد شهادة build أو test pass لهذه التغييرات.
-
-### سياسة الحصص
-
-- لم تُعتمد إعفاءات quota من فروع المصدر؛ أُعيدت `media-quota.ts` و`media-quota.test.js` إلى blob SHA الأصليين `a322b83b5f52703c226e9f9da9f19c4b3d0f7bf1` و`36e71c48a8aa7cbe58b6f003cd2a7a7b1c5b4d5f` على الترتيب.
-- لم يُطبق تجاوز لحصة المالك أو العضو الذي يرسل إلى المالك. أي تغيير في الإعفاءات اليومية أو حواجز التزامن/الحجم يحتاج قراراً صريحاً مستقلاً، واختبارات تمنع إساءة الاستخدام والرفع غير المرتبط برسالة.
-- لم تُغيّر قيم حدود الحصص أو حدود الوسائط المعتمدة.
-
-### سجل commits التنفيذية
+### commits
 
 - `7b6d4f9dd54f32ceb3ac239b48153608367abe4b` — scanner sticker preview/inspection.
 - `e62ececc2387bbfa5f74a58e2afde2acb97e91a4` — scanner purpose validation.
@@ -257,64 +194,39 @@ Commit: `efb80d130793ba2f3f5c5d6a58ced11f4fb08736`.
 - `8c665200e16fa6b75a6cdeaef587cc7ee065320d`, `08230028d65d7a643e87bfea997a2ca0c31dd2d8` — direct-chat and room picker/send/render integration.
 - `8f2d0863d36901d6e1906d7b46c0754feb32153e` — account eligibility hardening; `7efd056aefc626151297d96735640c1666ea96d9` — room membership alignment.
 
+- idempotency: mediaId . / / .
+- `isMemberAccountInGoodStanding` .
+- : `users` `isMemberAccountInGoodStanding`. .
+- commit code : `7efd056aefc626151297d96735640c1666ea96d9`.
+- SHA branch ref commit . `main` 2791 commits ahead 0 behind SHA `460a79a7dc2e16f4ad146af22aab58e152ad1e8c`. `main`.
+- #22 #24 #25 #26 #27 main.
 
-### مراجعة أخيرة لمسار إرسال الملصقات
+- metadata / URL .
+- UID / `lastMessageId` .
+- reduced-motion/animation lifecycle URL URL ( ) URL . .
+- commit : `9f4aa52f45664313449cb9a46ac596c35f2e8072`.
+- main: `ahead=2800`, `behind=0`, main SHA `460a79a7dc2e16f4ad146af22aab58e152ad1e8c`.
+- PRs #22/#24/#25/#26/#27 #2 main.
 
-- عولجت فجوة idempotency: إعادة الطلب لا تُقبل إلا إذا تطابقت هوية المرسل والأصل والحزمة والملصق، وليس mediaId وحده. الاختبارات تغطي تغيير الحزمة/الملصق/المرسل والنوع.
-- عُدلت أهلية الحساب في مسار الإرسال المباشر لتستخدم `isMemberAccountInGoodStanding` إلى جانب اكتمال الملف، بدلاً من فحص حالة التعليق وحدها.
-- عُدلت أهلية الغرفة لتطابق نموذج الرسائل المعتمد: وجود سجل عضوية الغرفة، رفض حساب الزائر، وفحص حساب العضو من مستند `users` عبر `isMemberAccountInGoodStanding`. يبقى فحص الكتم خادمياً.
-- آخر commit code موثق لهذه المراجعة: `7efd056aefc626151297d96735640c1666ea96d9`.
-- SHA الحالي للفرع يحتاج قراءة branch ref مباشرة؛ آخر commit مؤكد من سجل التنفيذ هو أعلاه. مقارنة الفرع مع `main` تُظهر 2791 commits ahead و0 behind، وقاعدة المقارنة ما زالت SHA `460a79a7dc2e16f4ad146af22aab58e152ad1e8c`. لم يتغير `main`.
-- طلبات الدمج #22 و#24 و#25 و#26 و#27 ما زالت مفتوحة؛ لا دمج تلقائي أو دمج إلى main.
-
-
-### آخر تدقيق للربط الواجهاتي وحماية المحادثات
-
-- أُضيفت خدمة العميل للرفع حتى اعتماد الفحص، وقراءة metadata المقاسة، وحفظ/نشر الحزم، وجلب الكتالوج، وإصدار URL الآمن، وإرسال الملصق.
-- أُضيفت شاشة مالك لإنشاء مسودة/نشر حزم الملصقات، وأضيف مدخلها إلى لوحة السوبر أدمن.
-- أُضيف منتقي الحزم وعارض الملصقات وربطهما بالمحادثات الخاصة والغرف، مع تعطيل زر الإرسال أثناء الإرسال وإظهار أخطاء واضحة.
-- حُسّن إرسال المحادثة الخاصة لرفض مستند محادثة قائم لا تطابق أطرافه UID المرسل/المستلم المتوقع، وتحديث `lastMessageId` مع معاينة الرسالة.
-- لا تزال ضوابط reduced-motion/animation lifecycle ومدة صلاحية URL في واجهة طويلة البقاء بحاجة إلى تحسين؛ URL الخادم قصير العمر (دقيقتان)، والمنتقي يحتفظ بمستقبلات URL داخل الذاكرة. يلزم إضافة إعادة جلب واعية بالانتهاء واختبارات إمكانية الوصول والأداء قبل القبول النهائي.
-- آخر commit برمجي مؤكد: `9f4aa52f45664313449cb9a46ac596c35f2e8072`.
-- مقارنة الفرع مع main: `ahead=2800`, `behind=0`, والـmain SHA ثابت `460a79a7dc2e16f4ad146af22aab58e152ad1e8c`.
-- ما زالت PRs #22/#24/#25/#26/#27 و#2 مفتوحة؛ لم يتم الدمج إلى main.
-
-
-## تنفيذ دفعة مالية معزولة — سياسة مالية الإعلانات المميزة
-
-نُقلت من فرع `codex/featured-ads-secure-lifecycle-20261118` إلى فرع الاختبار الموحد الملفات التالية كما هي، دون تعديل دفتر المحفظة أو ربطها بمسار الإنتاج:
+`codex/featured-ads-secure-lifecycle-20261118` :
 
 - `functions/src/featured-ad-finance.ts`
 - `functions/test/featured-ad-finance.test.js`
 
 Commits:
-- `64677c63423f26d86afe822983db25e42f4a1e62` — إضافة وحدة السياسة.
-- `1a9dc1ec5fd770e11ba69d033de1a98d20ee13ea` — إضافة اختبارات الوحدة.
+- `64677c63423f26d86afe822983db25e42f4a1e62` — .
+- `1a9dc1ec5fd770e11ba69d033de1a98d20ee13ea` — .
 
-### نطاق ما توفره الوحدة
+- idempotency SHA-256.
 
-- التحقق من أنواع أحداث الدفع والاسترداد والتسوية والمراجعة.
-- التحقق من المبالغ الصحيحة الآمنة ورمز العملة والمراجع والأدلة.
-- منع الاسترداد فوق صافي المبالغ المستلمة.
-- منع التسوية فوق الرصيد غير المسوى.
-- إعادة فتح المراجعة عند تسجيل استرداد لاحق.
-- إنشاء هوية idempotency مبهمة باستخدام SHA-256.
+Node `node:test` . Firestore Super Owner BetaCoins. `idempotencyKey` validator . .
 
-### حدود صريحة قبل اعتبار الاقتصاد مكتملاً
-
-هذه وحدة سياسة نقية واختبارات Node مبنية على `node:test`؛ ليست تكاملاً مالياً خادمياً بعد. لا تكتب Firestore ولا تنفذ معاملة ذرية، ولا تثبت وحدها صلاحية المالك، ولا تربط مع مزود دفع أو دفتر BetaCoins. كما أن تمرير `idempotencyKey` إلى validator لا ينفذ قيد التكرار بمفرده. لذلك يمنع استخدامها حالياً كمسار دفع أو استرداد فعلي.
-
-### معايير الدمج التالية لهذه الوحدة
-
-1. بناء خدمة خادمية لا تقبل تسجيل دفع/استرداد إلا من صلاحية مالك موثقة server-side.
-2. تنفيذ transaction واحدة تسجل مفتاح idempotency، الحدث، وتحديث snapshot مع منع التكرار المتزامن.
-3. فصل reconciliation المحاسبي عن حركة النقد الفعلية وعدم تسميته payout.
-4. ربط العملات والمبالغ بعملة الحملة المعتمدة ومصدر دفع موثق؛ لا اختراع أسعار أو مكافآت.
-5. إضافة اختبارات Emulator للتزامن، replay، تبدل الصلاحية، الاسترداد الجزئي والكامل، وتعارض المعاملات.
-6. لا تكرار أو تعديل رصيد BetaCoins بسبب تسوية إعلان نقدية إلا إذا ثبت قرار معماري معتمد يحدد العلاقة.
-
-لم يتم تشغيل هذه الاختبارات في جلسة التنفيذ الحالية، ولم يتم تفعيل أي معاملة مالية أو مورد خارجي.
-
+1. / server-side.
+2. transaction idempotency snapshot .
+3. reconciliation payout.
+4. .
+5. Emulator replay .
+6. BetaCoins .
 
 ### Financial policy boundary hardening — 2026-11-18
 
@@ -324,7 +236,6 @@ Commits:
 - Commits: `b8cc837ab2694860c18302f8e3f5bbba9114c8f0` (policy), `875d42dd435067bc5c497ce00c336b29be0ee3ee` (tests).
 - These changes harden the pure policy module only. They do not close the server-side owner authorization, Firestore transaction/idempotency, payment-provider evidence, or reconciliation integration gaps listed above.
 - Tests remain unexecuted in this environment; no CI was triggered. No main, Firebase, production, billing, or 5,000-persona lab changes were made.
-
 
 ## Reconciliation checkpoint — 2026-11-18 14:50 (+03:00)
 
@@ -358,7 +269,6 @@ Commits:
 3. Continue PR #24/25 media work by semantic units, retaining the current scanner contract and refusing quota exemptions until recipient identity and conversation membership are proven server-side.
 4. Keep PR #22 call charging fail-closed until invitation approval, independent financial consent, entitlement, trusted participant intervals, scalable media topology and atomic idempotent ledger settlement are implemented together.
 5. Run the full required local suite on one immutable SHA and record actual output before any acceptance claim. No remote CI, production action, or main merge is part of this checkpoint.
-
 
 ## Selective integration audit — PR #26, #27, #25 and #24 — 2026-11-18
 
@@ -397,124 +307,95 @@ Decision: **no whole-PR merge.** The current unified branch has evolved versions
 - No workflow was triggered, no CI was run, and no local Node/Flutter/Emulator test was executed. Source presence and static comparisons are not test passes.
 - No main/Firebase/production/billing/5,000-persona repository changes were made.
 
-## متابعة تنفيذية انتقائية — PR #22 و#24 و#25 — 2026-11-18
+## — PR #22 #24 #25 — 2026-11-18
 
-### لقطة المصدر
-- فرع التجميع: `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
-- HEAD قبل هذا التوثيق: `5587546f46151fb8f771bbb9b005164bbeebd0a3`.
-- أُعيد فحص metadata وملفات التغيير والـpatches الفعلية للطلبات #22 و#24 و#25، مع قراءة ملفات المصدر المقابلة من فرع التجميع.
-- الطلبات الثلاثة ما زالت مفتوحة وغير مدمجة؛ لم يتم تغيير حالتها أو دمج أي منها.
+- : `codex/X-MOOD PLATFORM-unified-test-2026-11-18`.
+- HEAD : `5587546f46151fb8f771bbb9b005164bbeebd0a3`.
+- metadata patches #22 #24 #25 .
 
-### PR #22 — الاقتصاد والمكالمات والإهداء
-- **لم يُقبل دمج PR كاملاً.** يحتوي تغييرات متزامنة واسعة في `functions/src/index.ts` والملف الشخصي والمحفظة والواجهات والاختبارات.
-- فرع التجميع يملك بالفعل وحدات السياسة النقية `store-gifting.ts` و`group-call-economy.ts` و`room-call-policy.ts`؛ لا حاجة لاستبدالها بنسخ PR.
-- ظهر في PR تنفيذ إضافي لـ`giftStoreItem` وسجل هدايا المتجر وتوسعة طلبات باقات BetaCoins لتدعم مستلماً. هذه الوظائف غير مربوطة حالياً في فرع التجميع كدورة خادمية وواجهات مكتملة. لم تُنقل في هذه الجولة لأن التغيير يمس خصم المحفظة والـLedger والاستحقاقات وإشعارات المستلم وتاريخ الهدايا، ويحتاج مراجعة متكاملة مع قواعد Firestore وواجهات المتجر/المحفظة واختبارات replay والتزامن. لا يجوز اعتبار وجود وحدة السياسة النقية دليلاً على اكتمال الإهداء.
-- ظهر helper باسم `isCallMemberBusyInSession` يميز بين المدعو المعلّق والمشارك المقبول. **لم يُنقل منفرداً**: مسار `startCall` في PR لا يزال ينشئ أقفالاً لكل المدعوين قبل قبولهم؛ نقل helper وحده قد يسمح لطلب مكالمة آخر بتجاوز قفل الدعوة المعلقة واستبداله، مع بقاء الدعوة الأولى قابلة للرد. يلزم تعديل متسق لدورة القفل والقبول والرفض والمغادرة مع اختبارات تكامل، لا نقل الدالة وحدها.
-- تأكدت من أن تحقق استحقاقات المكالمات موجود بالفعل داخل `index.ts` في فرع التجميع؛ لذلك لم تُنقل وحدة استحقاق مكررة.
-- سقف الصوت الجماعي المعتمد يبقى **خمسة أشخاص إجمالاً**، والفيديو **أربعة أشخاص إجمالاً**. لا تُقبل أي اختبارات أو تغييرات تعيد إقرار 7 أو 9 مشاركين كسعة مدعومة.
-- تبقى دورة طلب الانضمام المستقل وموافقة المنشئ والموافقة المالية الصريحة والقياس الموثوق والتسوية الذرية/Idempotent غير مغلقة؛ فوترة المكالمات تبقى fail-closed.
+### PR #22 —
+- ** PR .** `functions/src/index.ts` .
+- `store-gifting.ts` `group-call-economy.ts` `room-call-policy.ts` PR.
+- PR `giftStoreItem` BetaCoins . . Ledger Firestore / replay . .
+- helper `isCallMemberBusyInSession` . ** **: `startCall` PR helper . .
+- `index.ts` .
+- ** ** ** **. 7 9 .
+- /Idempotent fail-closed.
 
-### PR #24 — الإعلانات المميزة والوسائط والملصقات
-- **لا دمج شامل ولا نقل ملف كامل.** فرع التجميع يملك بالفعل سياسة الملصقات والكتالوج والإرسال الآمن ومشتقات الوسائط وروابط التسليم قصيرة العمر، كما يملك وحدة سياسة مالية للإعلانات المميزة مع تحصين runtime.
-- وحدة `call-entitlements.ts` في PR تكرر تحققاً موجوداً داخل `index.ts` الحالي؛ لا تُضاف نسخة ثانية لمصدر الاستحقاق.
-- اختلافات `media.ts` و`media-security.ts` واسعة ومتداخلة مع دورة الفحص والمشتقات والحصص والملصقات الحالية؛ لم يظهر patch منفرد يمكن اعتماده دون إعادة تركيب واختبارات تكامل على الملف الكامل.
-- تغييرات مكافآت الإعلانات التي تغيّر حدود الحملة/المكافأة أو تستبدل سياسة rolling-window لا تُقبل دون مطابقة قرار المالك وإعدادات الحملة الخادمية. لا أسعار أو حصص افتراضية جديدة.
-- استُبعدت تغييرات Workflow ولم يتم تشغيل Actions أو CI.
+### PR #24 —
+- ** .** runtime.
+- `call-entitlements.ts` PR `index.ts` .
+- `media.ts` `media-security.ts` patch .
+- / rolling-window Super Owner . .
+- Workflow Actions CI.
 
-### PR #25 — تحصين الوسائط
-- **رُفضت نسخة الماسح القديمة كبديل.** `scanner/server.mjs` في PR يضبط حد حداثة توقيعات ClamAV على 48 ساعة افتراضياً، بينما عقد الماسح الأحدث في فرع التجميع يفرض 36 ساعة. نقل النسخة سيخفف شرطاً أمنياً قائماً.
-- بقية تغييرات `media.ts` و`media-quota.ts` و`media-scanner.ts` متداخلة مع النسخ الأحدث في فرع التجميع. لم يتم نقل إعفاءات حصص أو تعديل حدود الحجم/التزامن أو قواعد الفحص.
-- لا نشر للماسح أو إنشاء موارد Cloud Run أو أسرار أو إعدادات Firebase؛ هذه الجولة مراجعة مصدر فقط.
+### PR #25 —
+- ** .** `scanner/server.mjs` PR ClamAV 48 36 . .
+- `media.ts` `media-quota.ts` `media-scanner.ts` . / .
+- Cloud Run Firebase .
 
-### نتيجة التنفيذ والاختبار
-- لم يتم تنفيذ دمج كود من PR #22/#24/#25 في هذه الجولة؛ السبب أن كل تغيير فريد ظهر إما غير مكتمل وظيفياً أو مرتبطاً بتغييرات محورية لا يمكن إثبات سلامتها دون بيئة بناء واختبار محلية.
-- جرت محاولة فعلية للوصول إلى المستودع من بيئة التنفيذ عبر `git ls-remote`، لكنها فشلت بسبب تعذر حل `github.com`. لا توجد نسخة checkout محلية متاحة، وبالتالي لم يُشغّل `npm test` أو TypeScript build أو Flutter Analyze/Tests أو Firestore Emulator.
-- لم يتم تشغيل CI/GitHub Actions. لم يحدث دمج إلى `main` أو نشر أو تعديل Firebase/الإنتاج/الفوترة، ولم يتم لمس مختبر 5000 شخصية.
-- هذه الجولة **مراجعة وقرار دمج انتقائي موثق** وليست إغلاقاً للمرحلة الاقتصادية أو نجاحاً للاختبارات.
+- PR #22/#24/#25 .
+- `git ls-remote` `github.com`. checkout `npm test` TypeScript build Flutter Analyze/Tests Firestore Emulator.
+- CI/GitHub Actions. `main` Firebase/ / 5000 .
 
-### بوابة الخطوة التالية
-1. توفير/استعادة checkout محلي للمستودع على فرع التجميع، ثم تشغيل الاختبارات المحلية الموجودة قبل أي دمج متداخل.
-2. تنفيذ دورة إهداء باقات BetaCoins وإهداء عناصر المتجر كوحدات متكاملة بعد مراجعة Ledger وقواعد Firestore والواجهات واختبارات التزامن وreplay.
-3. إعادة تصميم دورة دعوات المكالمات والقفل والقبول والاستحقاق والموافقة المالية والقياس والتسوية كوحدة واحدة؛ لا تُفعّل الرسوم قبل نجاح اختبارات Emulator.
-4. استكمال تدقيق الفروقات الدقيقة للوسائط والإعلانات من داخل checkout محلي، مع الحفاظ على حد توقيعات الماسح 36 ساعة والحدود المعتمدة.
+1. / checkout .
+2. BetaCoins Ledger Firestore replay.
+3. Emulator.
+4. checkout 36 .
 
-## متابعة الرؤية الاقتصادية الشاملة — دفعة التنفيذ التالية (2026-11-18)
+## — (2026-11-18)
 
-### لقطة الفروع والحماية
+- : `beab3dd2f1d4b31e90232269bc8bb36181b68498`.
+- `main` `460a79a7dc2e16f4ad146af22aab58e152ad1e8c` .
+- `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` `c9a3a330c914e84a8e0a3bbb524028d79264cf30`.
+- PR #22 #24 #25 . merge CI .
 
-- رأس فرع التجميع قبل هذا التوثيق: `beab3dd2f1d4b31e90232269bc8bb36181b68498`.
-- `main` بقي عند `460a79a7dc2e16f4ad146af22aab58e152ad1e8c`؛ لم يحدث دمج أو تحديث.
-- مختبر `productionhome2022-hash/X-MOOD PLATFORM-5000-simulation-lab` لم يُلمس؛ رأسه المقروء عند الفحص `c9a3a330c914e84a8e0a3bbb524028d79264cf30`.
-- PR #22 و#24 و#25 ما زالت مفتوحة وغير مدمجة، وقواعدها جميعاً فرع التجميع. لم يُنفذ merge أو CI بعيد.
+1. `GiftCoinsScreen` :
+- Super Owner `giftRecipientUid`. Super Owner .
+- `getTransferQuote` `transferCoins` .
+2. . .
+3. guest profile/session .
+4. (`requestedCoins` `agreedCoins`) .
+5. :
+- `getOwnerEconomyPricing` .
+- `economy-pricing.ts`.
+- Super Owner .
+- `expectedVersion` `manualCoinPurchasesEnabled` .
+6. / . .
 
-### الإهداء والمحفظة
+- ** ** . /idempotent .
 
-1. إضافة شاشة `GiftCoinsScreen` وربطها بالمحفظة:
-   - إهداء باقة يحددها المالك من كتالوج الأسعار الحالي عبر طلب الشراء اليدوي مع `giftRecipientUid`. لا يصدر الرصيد حتى تحقق المالك من الدفع الخارجي واعتماده.
-   - إهداء كمية حرة من رصيد المرسل عبر `getTransferQuote` ثم `transferCoins`، مع عرض العمولة والصافي قبل التأكيد.
-   - ربط مفتاح إعادة المحاولة بهوية العملية نفسها (المستلم/الباقة أو المستلم/الكمية) لمنع إعادة استخدام المفتاح بعد تغيير تفاصيل الهدية.
-2. إضافة سجل هدية مستلمة وإشعار خادمي لعمليات التحويل من الرصيد، وربطها بواجهة سجل الهدايا. تبقى قيود المحفظة والعمولة والسجلات داخل معاملة واحدة.
-3. منع التحويل إلى حساب يملك سجلات guest profile/session، مع إبقاء رفض المرسل المجهول.
-4. إصلاح أسماء حقول واجهة اعتماد طلبات باقات الكوينز لتطابق عقد الخادم (`requestedCoins` و`agreedCoins`)، وإظهار المستلم المستهدف.
-5. إزالة الأسعار وباقات البداية الصلبة من مسار الإنتاج:
-   - لم يعد `getOwnerEconomyPricing` ينشئ أسعاراً افتراضية تلقائياً؛ عند عدم الإعداد يعيد كتالوجاً فارغاً وإصداراً صفرياً وطلبات شراء متوقفة.
-   - أزيلت ثوابت الأسعار من `economy-pricing.ts`.
-   - أضيفت واجهة المالك لإدخال الباقات والمواضع والأسعار يدوياً، وتفعيل طلبات الشراء بقرار صريح.
-   - حفظ إعدادات الاقتصاد يتطلب `expectedVersion` و`manualCoinPurchasesEnabled` صراحةً، ويمنع الكتابة فوق إصدار أحدث.
-6. أضيفت اختبارات تكامل/وحدة لمفاتيح الإهداء، سجل الهدية والإشعار، رفض المستلمين الزوار، وعدم إظهار أو قبول باقات بلا تسعير مالك. هذه الاختبارات مكتوبة ولم تُشغّل محلياً بعد.
+- Super Owner .
+- Super Owner .
+- `all_arab_countries` .
+- foreground/progress . BetaCoins . Super Owner .
+- 100% .
 
-### دورة المكالمات
+- ClamAV 36 36 .
+- `observe_only` .
+- UTC .
+- `null` . .
+- Cloud Run Firebase .
 
-- إعادة التحقق داخل المعاملات الخادمية من قائمة أعضاء المحادثة الثنائية وأهلية الحسابات والعمر والحظر قبل إنشاء الأقفال.
-- إعادة التحقق من أهلية طرفي المكالمة وعضوية المحادثة عند قبول الدعوة.
-- إعادة التحقق من استئجار الغرفة وعضوية المشاركين النشطين عند تثبيت الاتصال، لتقليل سباقات انتهاء الإيجار أو إزالة العضوية.
-- أضيفت تغطية تكاملية لتغير الحظر/العضوية بين الدعوة والقبول.
-- يبقى حد الصوت الجماعي خمسة أشخاص إجمالاً والفيديو أربعة أشخاص إجمالاً.
-- **لم تُفعّل فوترة المكالمات**؛ الاستحقاقات والقبول الحاليان لا يكفيان لتشغيل خصم مالي. تبقى الموافقة المالية الصريحة والقياس الخادمي الموثوق والتسوية الذرية/idempotent بوابات لازمة قبل أي تحصيل.
+### commits
 
-### الإعلانات المميزة والمكافآت
+- : `6e45dedafb381741a8ddd37d75aa9c73559d6219`, `f2712e874acc92c40ec693c72bcab1a55736fd0d`, `af031c279008b11662cd5083d6fa67604009589a`, `1f2718ee1e9052e71ada442ddd5d0483c1765239`, `899ee1042baa198ec80a7b2cab42d987c3e35b27`.
+- : `fa8c914e85e3b021a800055d06e4224d524452c7`, `0f05d6c4c248b35a7402b52ea2a9e0e794d4a6e6`, `aa4733f75411609b4bb63a84c5db1ce763b7fe43`, `a1ee706220173a8268c6a30388c7741a2d2c9b71`, `beab3dd2f1d4b31e90232269bc8bb36181b68498`.
+- : `dfcae6ce09db1a2ed97d397577db41ea33483043`, `f9e7d54816e0c92370a5570e570647c32fb5b3d6`, `2cff69bc3777188fd88b7fbf485d2166c241bab7`, `ba3d442b0f6e26599276cb0969b8f456857fb00b`.
+- : `5eac94cd5725bdc659be077e563a74c8e6608830`, `82a99cac1bb4669b539e847bcc3565212dba3fe8`, `57befb791471abcafc3be0e59927af4cb8cd7236`, `0c247997a7a6381f22caf041b2bec8276f390ff0`.
+- : `a83f81b30574c4629c9c35cb69ba05c1c26eb6b0`, `378254202e4f0fba8cd58df95c4e4c255c53c8a7`, `d84ab8a4af6097e24eca85e836a7f5df893bb4f9`, `4cd946c66a8c642a49981c8e5d7f552a3183bd88`.
 
-- إيقاف المكافآت افتراضياً وجعل مبالغها وحدودها صفراً حتى يحدد المالك سياسة فعلية.
-- ربط مكافأة الحملة بسقف المالك العام، والتحقق من ميزانية الحملة المتبقية بأعداد صحيحة.
-- إضافة إصدار متوقع عند تحديث سياسة المكافآت لمنع الكتابة فوق تعديل متزامن.
-- توحيد اختبار النطاق الجغرافي، بما في ذلك `all_arab_countries`، بين الاختيار وبدء الجلسة وتسوية المكافأة.
-- اكتشاف أن بيانات foreground/progress التي يرسلها العميل لا تثبت مشاهدة موثوقة. لذلك أصبحت تسوية BetaCoins تشترط حقول إثبات خادمية موثوقة غير متصلة حالياً؛ لا تُصرف مكافآت اعتماداً على نبضات العميل. وتعرض لوحة المالك هذا القيد بوضوح.
-- أضيف اختبار تكاملي يرسل تقدماً مزوراً بنسبة 100% ويتحقق من عدم إضافة أي رصيد عند غياب الإثبات الخادمي.
+- checkout . `npm test` `tsc` Flutter Analyze/Tests Firebase Emulator Tests .
+- checkout ZIP Functions Flutter Analyze/Tests SHA.
+- PR #24/#25 .
+- `main` Super Owner . .
 
-### الوسائط والسعة
+- Node.js `v22.16.0` npm checkout `node_modules`.
+- Flutter Dart Firebase CLI.
+- `git ls-remote` GitHub DNS (`Could not resolve host: github.com`).
+- `npm test` `tsc` Emulator/Flutter test. source-updated / tests-authored .
 
-- فرض سقف حداثة قاعدة توقيعات ClamAV عند 36 ساعة في بوابة التحقق وفي إعدادات خدمة الماسح، مع اختبار يرفض تجاوز 36 ساعة.
-- إضافة لوحة مالك لإعداد حصص وسعة الوسائط بوضع `observe_only` حصراً، مع إصدار متوقع وسجل تدقيق.
-- إضافة عداد خادمي إجمالي لبايتات الرفع النهائي وعدد الملفات شهرياً UTC داخل معاملة إنهاء الرفع، دون تخزين معرفات أعضاء في العداد، واختبار الزيادة مرة واحدة وعدم تكرارها عند إعادة الطلب.
-- لا تزال قياسات التنزيل والتخزين المحتفظ به والمعالجة والأعضاء النشطين غير متصلة، وتظهر `null` بدلاً من تقدير. لا توجد إنفاذات حصص أو فوترة أو قواطع تكلفة في هذه الدفعة.
-- لم يُنشر الماسح، ولم تُنشأ موارد Cloud Run أو أسرار أو إعدادات Firebase إنتاجية.
-
-### commits المرجعية لهذه الدفعة
-
-- الإهداء: `6e45dedafb381741a8ddd37d75aa9c73559d6219`, `f2712e874acc92c40ec693c72bcab1a55736fd0d`, `af031c279008b11662cd5083d6fa67604009589a`, `1f2718ee1e9052e71ada442ddd5d0483c1765239`, `899ee1042baa198ec80a7b2cab42d987c3e35b27`.
-- التسعير المملوك للمالك: `fa8c914e85e3b021a800055d06e4224d524452c7`, `0f05d6c4c248b35a7402b52ea2a9e0e794d4a6e6`, `aa4733f75411609b4bb63a84c5db1ce763b7fe43`, `a1ee706220173a8268c6a30388c7741a2d2c9b71`, `beab3dd2f1d4b31e90232269bc8bb36181b68498`.
-- المكالمات: `dfcae6ce09db1a2ed97d397577db41ea33483043`, `f9e7d54816e0c92370a5570e570647c32fb5b3d6`, `2cff69bc3777188fd88b7fbf485d2166c241bab7`, `ba3d442b0f6e26599276cb0969b8f456857fb00b`.
-- الإعلانات: `5eac94cd5725bdc659be077e563a74c8e6608830`, `82a99cac1bb4669b539e847bcc3565212dba3fe8`, `57befb791471abcafc3be0e59927af4cb8cd7236`, `0c247997a7a6381f22caf041b2bec8276f390ff0`.
-- السعة والوسائط: `a83f81b30574c4629c9c35cb69ba05c1c26eb6b0`, `378254202e4f0fba8cd58df95c4e4c255c53c8a7`, `d84ab8a4af6097e24eca85e836a7f5df893bb4f9`, `4cd946c66a8c642a49981c8e5d7f552a3183bd88`.
-
-### بوابات التحقق المتبقية
-
-- لم تتوفر نسخة checkout محلية قابلة للبناء والاختبار في بيئة التنفيذ. لم يُشغّل `npm test` أو `tsc` أو Flutter Analyze/Tests أو Firebase Emulator Tests في هذه الدفعة.
-- يجب توفير checkout محلي أو ZIP موثوق للفرع الموحد ثم تشغيل اختبارات Functions والوحدات والتكامل وقواعد الأمان، ثم Flutter Analyze/Tests، مع تسجيل الأوامر والنتائج وSHA.
-- يلزم استكمال دورة إعلانات المميز والوسائط ومراجعة الفروقات الدلالية المتبقية في PR #24/#25، ثم استكمال الدورة الاقتصادية للمكالمات وفق بواباتها.
-- لا يُسمح بالدمج النهائي إلى `main` قبل اجتياز بوابات التحقق وموافقة المالك المستقلة. لا نشر ولا تعديل إنتاجي ضمن هذه الدفعة.
-
-### محاولة التحقق المحلية بعد هذه الدفعة
-
-- بيئة الحاوية توفر Node.js `v22.16.0` وnpm، لكنها لا تحتوي على checkout للمستودع أو `node_modules`.
-- أوامر اكتشاف الأدوات أكدت غياب Flutter وDart وFirebase CLI.
-- محاولة `git ls-remote` إلى GitHub فشلت بسبب تعذر DNS (`Could not resolve host: github.com`).
-- لذلك لم يبدأ `npm test` أو `tsc` أو أي Emulator/Flutter test. لا توجد نتائج اختبار محلية يمكن اعتمادها بعد؛ التغييرات أعلاه ما زالت في حالة source-updated / tests-authored فقط.
-
-### إقفال توثيق هذه الجولة
-
-- أضيفت أدوات إدخال وحذف باقات الكوينز ومواضع الإعلانات من لوحة الاقتصاد، دون قيم أو أسعار ابتدائية مفروضة. يتطلب الحفظ إصداراً متوقعاً وحالة صريحة لطلبات الشراء اليدوية.
-- آخر commit برمجي قبل تحديث هذا السجل: `3685cd7d8ea06012799fb6b8427cd3c275502814`.
-- تحقق نهائي من المراجع: `main` لا يزال `460a79a7dc2e16f4ad146af22aab58e152ad1e8c`، ومختبر 5000 لا يزال `c9a3a330c914e84a8e0a3bbb524028d79264cf30`.
-- PR #22/#24/#25 لا تزال مفتوحة وغير مدمجة. لا CI بعيد ولا نشر.
+- commit : `3685cd7d8ea06012799fb6b8427cd3c275502814`.
+- : `main` `460a79a7dc2e16f4ad146af22aab58e152ad1e8c` 5000 `c9a3a330c914e84a8e0a3bbb524028d79264cf30`.
+- PR #22/#24/#25 . CI .
 

@@ -1,27 +1,26 @@
-# المرحلة الرابعة — جرد الفروع والتحقق من نقاط المقارنة
 
-التاريخ: 2026-11-26  
-المستودع: `productionhome2022-hash/x-mood-platform`  
-الشجرة الوحيدة: `codex/X-MOOD PLATFORM-full-platform-implementation`  
-المرجع الحاكم: `FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md`  
-سياسة المطابقة: `FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
+: 2026-11-26
+: `productionhome2022-hash/x-mood-platform`
+: `codex/X-MOOD PLATFORM-full-platform-implementation`
+: `FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md`
+: `FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
 
-## 1. إعادة التحقق من العدد
+## 1.
 
-تم جلب قائمة الفروع الحالية من GitHub API للمستودع الأساسي:
-- إجمالي الفروع: 35
-- فروع `codex/*`: 34
-- Full Platform المعتمد: فرع واحد
-- الفروع التاريخية الأخرى المدرجة في سياسة التوحيد: 33
-- فرع `main`: موجود ضمن إجمالي الفروع وليس ضمن فروع codex التاريخية.
+GitHub API :
+- : 35
+- `codex/*`: 34
+- Full Platform :
+- : 33
+- `main`: codex .
 
-إذن جرد الـ33 التاريخية في السياسة يتطابق مع قائمة الفروع الحالية عند استبعاد Full Platform.
+33 Full Platform.
 
-## 2. نتائج compare refs — فحص بنيوي فقط
+## 2. compare refs —
 
-تمت مقارنة كل فرع تاريخي مع Full Platform عبر GitHub compare endpoint. هذه النتائج تقيس علاقة التاريخ والملفات المتغيرة، ولا تحسم وحدها التفرد الدلالي أو النقل أو قابلية الحذف.
+Full Platform GitHub compare endpoint. .
 
-| الفرع التاريخي | الحالة | ahead | behind | ملفات المقارنة |
+| | | ahead | behind | |
 |---|---:|---:|---:|---:|
 | biometric-server-lifecycle-2026-11-20 | diverged | 73 | 993 | 23 |
 | canonical-role-terminology-owner-confirmation-2026-11-19 | diverged | 5 | 1251 | 4 |
@@ -57,30 +56,30 @@
 | phase1-store-gift-concurrency-2026-11-20 | diverged | 2 | 1076 | 2 |
 | structural-governance-biometric-roles-2026-11-19 | diverged | 79 | 1343 | 35 |
 
-الأسماء في الجدول تسبقها بادئة `codex/` كما في سياسة الجرد.
+`codex/` .
 
-## 3. الاستنتاجات والقيود
+## 3.
 
-1. 32 فرعاً أعادت مقارنة بنيوية بحالة diverged؛ وهذا لا يعني أن تغييراتها الـahead كلها فريدة أو غير منقولة.
-2. فرع `codex/X-MOOD PLATFORM-cleanup-report-20261125T163333Z` أعاد خطأ 404 برسالة عدم وجود common ancestor. لم يصنف على أنه مكرر أو غير مهم؛ يحتاج تحقيقاً مستقلاً بمقارنة الأشجار والملفات والتاريخ.
-3. لا يجوز استخدام أرقام ahead أو عدد الملفات كقرار نقل أو حذف.
-4. لم تُنجز بعد المطابقة الدلالية لكل ملف وتغيير في الفروع الـ33. تبقى جميعها محفوظة.
-5. لا توجد في هذه المرحلة موافقة على حذف أي فرع. الحذف إجراء مستقل بعد اكتمال الأدلة وموافقة المالك الصريحة.
+1. 32 diverged ahead .
+2. `codex/X-MOOD PLATFORM-cleanup-report-20261125T163333Z` 404 common ancestor. .
+3. ahead .
+4. 33. .
+5. . Super Owner .
 
-## 4. تصحيح توثيقي للمرحلة السابقة
+## 4.
 
-تم تحديث تقرير المرحلة الثالثة لتوضيح أن `testPricingSnapshot` لقطة تطوير `test_only`، وأن مسارات الموافقة المستقبلية تقرأ حقلاً آخر. لا يجوز توحيد الحقلين لأن ذلك سيحوّل معاينة سعر تجريبية إلى دلالة موافقة مالية غير معتمدة. بوابة التحصيل ما زالت مغلقة.
+`testPricingSnapshot` `test_only` . . .
 
-## 5. ما تم وما لم يتم
+## 5.
 
-- تم: جلب قائمة الفروع الحالية؛ تأكيد 33 فرعاً تاريخياً خارج Full Platform؛ تنفيذ compare بنيوي للفروع الـ33؛ توثيق نتيجة كل مقارنة؛ تحديث توضيح المرحلة الثالثة.
-- لم يتم: تصنيف كل تغيير دلالياً؛ نقل دفعة كود من الفروع التاريخية في هذه المرحلة؛ تشغيل اختبارات أو Actions؛ حذف فروع.
-- لم يحدث: دمج إلى main، نشر، تعديل Firebase الإنتاجي، تشغيل فوترة أو تحصيل، مساس بمختبر 5000 شخصية.
+- : 33 Full Platform compare 33 .
+- : Actions .
+- : main Firebase 5000 .
 
-## 6. التنفيذ التالي داخل Full Platform
+## 6. Full Platform
 
-1. معالجة الفرع الذي لا يملك common ancestor عبر فحص tree SHA والملفات وتاريخ الالتزامات دون افتراض النسب.
-2. مراجعة diffs الفعلية للدفعات الأعلى أثراً: الاقتصاد/المتجر، المكالمات، الوسائط/الماسح، الأدوار والحوكمة، ثم البيومتري والإعلانات.
-3. تصنيف كل تغيير حسب الفئات الخمس في السياسة، ونقل ما يثبت أنه فريد ومطلوب فقط إلى Full Platform.
-4. تشغيل الاختبارات الداخلية المناسبة عبر GitHub Actions/بيئة المستودع الأساسي فقط، وتوثيق النتائج.
-5. إبقاء جميع الفروع التاريخية حتى إغلاق كل سجل والحصول على موافقة مستقلة للحذف.
+1. common ancestor tree SHA .
+2. diffs : / / .
+3. Full Platform.
+4. GitHub Actions/ .
+5. .

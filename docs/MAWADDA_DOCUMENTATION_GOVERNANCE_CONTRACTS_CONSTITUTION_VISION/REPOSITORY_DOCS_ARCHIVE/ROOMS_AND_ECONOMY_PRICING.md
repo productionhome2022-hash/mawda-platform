@@ -78,7 +78,6 @@ The owner is one person holding both Owner and Super Admin titles under one cano
 
 These are editable pricing schedules only. They do not represent ad delivery, billing, invoices, tax handling or a payment checkout. The server deliberately returns realMoneyCheckoutEnabled=false; do not collect money or mint coins until a payment provider, refunds, fraud controls, reconciliation, taxes and legal review have been integrated and tested.
 
-
 ## Owner-controlled pricing and duration contract — all monetized features
 
 This requirement applies platform-wide, not only to the starter catalogues listed above. Every present or future feature involving money, coins, sale, purchase, top-up, booking, rental, calls, paid access, paid promotion, or any other material/economic exchange must expose its configurable commercial terms to the authenticated Super Admin / Owner control plane.
@@ -104,7 +103,6 @@ Engineering requirements:
 
 This contract is a cross-cutting acceptance requirement for all monetized modules and all future additions. The catalogue examples above are not an exhaustive list of monetized features.
 
-
 ## Advertising, ad viewing, and time controls
 
 Advertising is explicitly included in the owner-controlled economic and scheduling contract. The Super Admin is the primary control authority, with the Owner retaining the platform's sovereign authority. No advertiser, member, client app, or ordinary administrator may override these settings.
@@ -122,7 +120,6 @@ The Super Admin / Owner control plane must be able to configure, as applicable t
 All time, schedule, playback, viewing, repetition, reward and pricing rules must be server-authoritative and editable by the Super Admin / Owner without a client application release. Client-side timers or self-reported view completion must not independently authorize rewards, charge advertisers, or establish billable impressions. Record verifiable delivery/view events and apply idempotency and anti-fraud checks server-side.
 
 Do not invent a universal ad playback length, viewing threshold, reward, or frequency cap as a final policy. Use clearly marked experimental defaults only where needed for development and tests, and make every such value owner-editable. Keep actual ad delivery, advertiser billing, and rewarded-view issuance disabled until their complete server-side verification, accounting, fraud controls, and acceptance tests are ready.
-
 
 ## Advertising geographic sections and member-facing interfaces
 
@@ -270,12 +267,11 @@ Only the Super Admin / Owner may view financial totals or configure commercial t
 - Economy schedules: owner/MFA-only editable coin and advertising prices, versioned and audited.
 - Real-money checkout and live payment processing: intentionally disabled.
 
-
 ## Owner-approved advertising department governance addendum — 2026-11-16
 
 This addendum clarifies the role terminology and governance introduced by [ADVERTISING_MEDIA_WORKSPACE_SPEC.md](ADVERTISING_MEDIA_WORKSPACE_SPEC.md), which is the detailed product/security contract for the advertising department.
 
-- The former term "advertising upload moderator" in the earlier geographic/request requirements refers to the **Advertising Representative (مندوب إعلانات معتمد)**. The representative count remains unlimited and is distinct from the administrative supervisor capacity.
+- The former term "advertising upload moderator" in the earlier geographic/request requirements refers to the **Advertising Representative ( )**. The representative count remains unlimited and is distinct from the administrative supervisor capacity.
 - The Owner may appoint up to **five (5) General Advertising Supervisors**, each with a separate, individually delegated, versioned permission set. Five is the maximum number of active general-supervisor appointments, not a cap on advertising representatives.
 - The Owner may optionally grant a supervisor campaign publication permission. Publication delegation never grants commission authority, final-price authority, payment-confirmation authority or financial-ledger access.
 - **Per-advertisement commission remains exclusively Owner-controlled.** No supervisor or representative may set, alter or approve a commission rate. No global commission rate or fallback exists.

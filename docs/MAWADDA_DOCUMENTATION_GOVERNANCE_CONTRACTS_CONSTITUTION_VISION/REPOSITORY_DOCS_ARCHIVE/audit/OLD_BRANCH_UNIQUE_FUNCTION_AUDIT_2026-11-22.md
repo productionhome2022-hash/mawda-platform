@@ -94,7 +94,7 @@ The following are the unique source areas surfaced by the diverged branch compar
 
 ### Member navigation
 
-- `main_user_screen.dart` places **مشاهدة الإعلانات** and **Media Workspace** adjacent in the completed-member panel.
+- `main_user_screen.dart` places ** ** and **Media Workspace** adjacent in the completed-member panel.
 - `AdViewingScreen` provides standard and featured choices.
 - Standard ads pass a selected geographic target to `RewardCenterScreen(adType: 'standard')`.
 - Featured ads pass `adType: 'featured'` without a geography field.
@@ -131,7 +131,6 @@ The last fully completed `Validate X-MOOD PLATFORM` run inspected during this au
 PR #2 was observed open, Draft, not merged, with head SHA `0be47684a5fde5d04628de5c81d69391e41c3036` at the time of the PR metadata check. That PR snapshot reported mergeable, but Draft status and outstanding acceptance gates remain material. The PR must be re-read against the final tested SHA before any merge decision.
 
 No merge to `main`, production deployment, live Firebase mutation, paid-resource activation, branch deletion or production infrastructure provisioning was performed by this audit. The X/legacy branch cleanup remains deferred until transfer evidence and merge authorization are complete.
-
 
 ## 6. Branch-family crosswalk to current code
 

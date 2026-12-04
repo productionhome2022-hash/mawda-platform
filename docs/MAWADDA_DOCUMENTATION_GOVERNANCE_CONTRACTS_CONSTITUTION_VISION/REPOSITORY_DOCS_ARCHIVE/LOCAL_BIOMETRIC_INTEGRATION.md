@@ -1,59 +1,46 @@
-# تكامل المصادقة البيومترية المحلية — Android وiOS
+# — Android iOS
 
-> **تنبيه حوكمي — 2026-11-20:** هذه الوثيقة تصف تكامل `local_auth` المحلي فقط، ولا تمثل سياسة التوثيق البيومتري الحالية. المرجع المعتمد الوحيد هو `phase1/BIOMETRIC_FINAL_OWNER_POLICY_2026-11-20.md` (القرار النهائي الموثق في PR #82). وثيقة PR #77 تاريخية ومتجاوزة عند أي تعارض. لا يُشترط Play Integrity أو App Attest أو إثبات مفتاح جهاز لقرار Super Owner، ولا تُعد نافذة النظام المحلية توثيقاً أو بديلاً عن سماع الصوت ومشاهدة الفيديو. تبقى الامتيازات والمكافأة مغلقة حتى اكتمال دورة المراجعة الخادمية.
+> ** — 2026-11-20:** `local_auth` . `phase1/BIOMETRIC_FINAL_OWNER_POLICY_2026-11-20.md` ( PR #82). PR #77 . Play Integrity App Attest Super Owner . .
 
-**الحالة:** نافذة `local_auth` المحلية ميزة منفصلة لا تثبت الهوية ولا تنشئ حالة توثيق. سياسة التوثيق الحالية تتطلب رفع عينة صوت ومقطع فيديو ومراجعتهما يدوياً بواسطة Super Owner. لا تُمنح مكافأة 1,500 BetaCoins ولا تُفتح الامتيازات حتى اكتمال المراجعة الخادمية. اختبارات الأجهزة المحلية لا تُعد قبولاً لمسار التوثيق.
+** :** `local_auth` . Super Owner. 1,500 BetaCoins . .
 
-## القرار
+- Android: Android BiometricPrompt Flutter local_auth.
+- iOS/iPadOS: Apple LocalAuthentication .
+- X-MOOD PLATFORM . attestation.
+- / . X-MOOD PLATFORM .
 
-- Android: Android BiometricPrompt عبر الحزمة الرسمية Flutter local_auth.
-- iOS/iPadOS: Apple LocalAuthentication عبر الحزمة نفسها.
-- لا تستخدم X-MOOD PLATFORM مزوداً خارجياً في هذه النافذة المحلية. هذا لا يغيّر سياسة المراجعة اليدوية ولا يفرض مزود attestation.
-- تتم مطابقة البصمة/الوجه داخل النظام وعلى الجهاز. لا تجمع X-MOOD PLATFORM الصور أو القوالب البيومترية ولا ترسلها إلى خوادمها.
-- لا تثبت هذه العملية الهوية المدنية، ولا تنتج وحدها دليلاً خادمياً غير قابل للتزوير.
+## Flutter
 
-## ما أضيف في Flutter
+- local_auth pubspec pubspec.lock.
+- lib/services/local_biometric_service.dart biometricOnly PIN .
+- Android . .
 
-- الحزمة local_auth مثبتة في pubspec ومقفلة في pubspec.lock.
-- الخدمة lib/services/local_biometric_service.dart تستدعي المصادقة البيومترية حصراً عبر biometricOnly، ولا تسمح بالرجوع إلى PIN أو رمز مرور الجهاز.
-- لا تعتمد الخدمة على تعداد أنواع البصمة قبل فتح نافذة النظام؛ بعض إصدارات Android لا تعرض كل أنماط المصادقة في قائمة الأنواع. يقرر النظام نفسه توفر الوسيلة المسجلة.
-- تميز الخدمة بين نجاح المصادقة، الإلغاء، عدم توفر العتاد، عدم تسجيل وسيلة بيومترية، والفشل غير المتوقع.
-- تطبيق الويب يعيد حالة غير متاحة ولا يحاول استدعاء واجهة هاتف أصلية.
-- أضيفت موافقة مستقلة قبل فتح نافذة النظام واختبارات وحدة للحالات الأساسية.
+## Android
 
-## إعداد Android المطلوب عند إنشاء مجلدات المنصة
+android/ Android . Flutter :
 
-المستودع الحالي لا يحتوي مجلد android/؛ لذلك لا يمكن إثبات تكامل Android حتى الآن. بعد اعتماد معرّف التطبيق الرسمي وإنشاء هيكل Flutter الأصلي:
+1. MainActivity FlutterFragmentActivity FlutterActivity.
+2. android.permission.USE_BIOMETRIC AndroidManifest.xml.
+3. LaunchTheme AppCompat Theme.AppCompat.DayNight Android .
+4. Android .
 
-1. اجعل MainActivity ترث من FlutterFragmentActivity بدلاً من FlutterActivity.
-2. أضف الصلاحية android.permission.USE_BIOMETRIC إلى AndroidManifest.xml.
-3. تأكد من أن LaunchTheme يستخدم سمة AppCompat صالحة، مثل Theme.AppCompat.DayNight، لتفادي تعطل نافذة المصادقة على إصدارات Android القديمة المدعومة.
-4. اختبر بصمة الإصبع والتعرف على الوجه، وعدم التسجيل، والقفل المؤقت، والإلغاء، والانتقال إلى الخلفية، وإصدارات Android المستهدفة.
+## iOS
 
-## إعداد iOS المطلوب عند إنشاء مجلدات المنصة
+ios/ iOS . Bundle Identifier Flutter :
 
-المستودع الحالي لا يحتوي مجلد ios/؛ لذلك لا يمكن إثبات تكامل iOS حتى الآن. بعد اعتماد Bundle Identifier وإنشاء هيكل Flutter الأصلي:
+1. NSFaceIDUsageDescription ios/Runner/Info.plist Face ID.
+2. Face ID Touch ID .
+3. .
 
-1. أضف NSFaceIDUsageDescription إلى ios/Runner/Info.plist بنص يشرح للمستخدم سبب طلب Face ID.
-2. اختبر Face ID وTouch ID على أجهزة فعلية، بما في ذلك عدم التسجيل والإلغاء والقفل والتطبيق في الخلفية.
-3. تحقق من إعدادات الخصوصية وظهور سبب الاستخدام باللغة المناسبة.
-
-## دورة المكافأة وحدود الثقة
-
-- لا تمنح نافذة `local_auth` وحدها أي مكافأة ولا تنشئ حالة `verified` على الخادم.
-- callable `completeBiometricVerificationCycle` يفشل مغلقاً حالياً برسالة `failed-precondition`؛ لا يغير رصيد المحفظة ولا ينشئ سجل مكافأة أو إثبات تحقق.
-- أضيفت اختبارات وحدة وتكامل تمنع إعادة إدخال المكافأة اعتماداً على قيمة يرسلها العميل. كما أن سجلات التحقق القديمة التي تستخدم `local_os_biometric_prompt` أو `client_claim_after_local_os_prompt` لا تمنح صلاحيات الروابط البيومترية.
-- لا تُلتقط صور أو فيديو أو صوت ولا يُستخدم الميكروفون. نافذة النظام هي التي تنفذ المطابقة محلياً.
-- **الحد الأمني والإجراء الحالي:** لا تقبل الخوادم أي ادعاء من العميل. لا يُمنح التوثيق أو المكافأة إلا بعد قرار Super Owner اليدوي المسجل خادمياً، مع owner claim + MFA، request/version checks، سجل تدقيق، منع إعادة التشغيل، ومعاملة مركزية ذرية للمكافأة. Play Integrity وApp Attest وإثبات الجهاز ليست شروطاً مسبقة لقرار المراجعة.
-- المكافأة مقومة بكوينز المنصة وليست نقوداً أو جنيهات نقدية.
-
-## مراجع التكامل الرسمية
+- `local_auth` `verified` .
+- callable `completeBiometricVerificationCycle` `failed-precondition` .
+- . `local_os_biometric_prompt` `client_claim_after_local_os_prompt` .
+- ** :** . Super Owner owner claim + MFA request/version checks . Play Integrity App Attest .
 
 - Flutter local_auth: https://pub.dev/packages/local_auth
 - Android implementation/setup: https://pub.dev/packages/local_auth_android
 - Apple LocalAuthentication: https://developer.apple.com/documentation/localauthentication
 
+## — 2026-11-21
 
-## توضيح نطاق دورة التوثيق عبر المنصات — 2026-11-21
-
-هذا الملف خاص بنافذة المصادقة المحلية `local_auth` فقط. لا تخلطها مع دورة التوثيق البيومتري القائمة على أدلة الصوت والفيديو. دورة التوثيق الرسمية يجب أن تكون متاحة عبر متصفح الويب وPWA وتطبيق Android وتطبيق iOS عند جاهزيته، وبنفس طلب الخادم وخدمات الرفع وقرار Super Owner والمكافأة. سطح المكتب حالياً يستخدم الويب/PWA؛ لا يوجد هدف تطبيق Flutter أصلي لـ Windows/macOS/Linux في المستودع بعد. انظر `BIOMETRIC_CROSS_PLATFORM_REQUIREMENTS_2026-11-21.md` و`phase1/BIOMETRIC_FINAL_OWNER_POLICY_2026-11-20.md`.
+`local_auth` . . PWA Android iOS Super Owner . /PWA Flutter Windows/macOS/Linux . `BIOMETRIC_CROSS_PLATFORM_REQUIREMENTS_2026-11-21.md` `phase1/BIOMETRIC_FINAL_OWNER_POLICY_2026-11-20.md`.

@@ -1,0 +1,100 @@
+name: X-MOOD media scanner regression
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "scanner/**"
+      - ".github/workflows/scanner-regression.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: x-mood-scanner-regression-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  scanner-tests:
+    name: Build scanner dependencies and run real media processor tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: scanner
+    steps:
+      - name: Checkout exact platform revision
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v5
+        with:
+          node-version: "22.23.4"
+
+      - name: Install scanner system tools used by the production image
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg poppler-utils python3 python3-img2pdf python3-reportlab
+
+      - name: Install scanner dependencies from the committed lockfile
+        run: npm ci --no-audit --no-fund
+
+      - name: Audit scanner dependencies
+        id: audit
+        continue-on-error: true
+        shell: bash
+        run: |
+          set +e
+          npm audit --json > npm-audit.json
+          audit_exit=$?
+          if ! node -e 'const r=require("./npm-audit.json"); if(!r.metadata?.vulnerabilities || r.error) process.exit(1);'; then echo "Invalid or incomplete scanner npm audit JSON" >&2; exit 2; fi
+          set -e
+          echo "$audit_exit" > npm-audit-exit.txt
+
+      - name: Run real scanner media and security tests
+        run: npm test
+
+      - name: Enforce scanner dependency audit result
+        if: always() && steps.audit.outcome != 'skipped'
+        run: |
+          node - <<'NODE'
+          const fs = require("node:fs");
+          let report;
+          try {
+            report = JSON.parse(fs.readFileSync("npm-audit.json", "utf8"));
+          } catch {
+            console.error("Scanner npm audit did not return valid JSON evidence");
+            process.exit(2);
+          }
+          if (report.error) {
+            console.error(JSON.stringify(report.error));
+            process.exit(2);
+          }
+          const vulnerabilities = report.metadata?.vulnerabilities ?? {};
+          const counts = Object.fromEntries(
+            ["critical", "high", "moderate", "low", "info", "total"]
+              .map((key) => [key, Number(vulnerabilities[key] ?? 0)])
+          );
+          console.log(JSON.stringify(counts, null, 2));
+          
+          const auditExit = Number(fs.readFileSync("npm-audit-exit.txt", "utf8").trim());
+          if (counts.total > 0 || auditExit !== 0) {
+            console.error("Scanner dependency audit did not meet the zero-advisory gate");
+            process.exit(1);
+          }
+          
+          NODE
+
+      - name: Upload scanner lockfile and audit evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: x-mood-scanner-dependency-evidence-${{ github.sha }}
+          path: |
+            scanner/package-lock.json
+            scanner/npm-audit.json
+            scanner/npm-audit-exit.txt
+          if-no-files-found: error
+          retention-days: 14

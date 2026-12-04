@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -76,6 +77,7 @@ class _RoomEventsScreenState extends State<RoomEventsScreen> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                   TextField(
                     controller: title,
                     maxLength: 80,
@@ -294,7 +296,7 @@ class _RoomEventsScreenState extends State<RoomEventsScreen> {
           children: [
             Row(
               children: [
-                Expanded(child: Text(event['title'] as String? ?? 'حدث X-MOOD PLATFORM', style: Theme.of(context).textTheme.titleMedium)),
+                Expanded(child: Text(event['title'] as String? ?? 'حدث X-Mood-Platform', style: Theme.of(context).textTheme.titleMedium)),
                 Chip(label: Text(_statusLabel(status))),
               ],
             ),

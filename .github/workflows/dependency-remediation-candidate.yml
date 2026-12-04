@@ -1,29 +1,32 @@
-name: Functions Dependency Override Candidate
+name: Functions Dependency Override Candidate (read-only)
 
 on:
   push:
     branches:
-      - codex/mawda-full-platform-implementation
+      - main
     paths:
-      - ".github/workflows/dependency-remediation-candidate.yml"
+      - "functions/package.json"
+      - "functions/package-lock.json"
+      - "functions/test/dependency-security-compatibility.test.js"
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: mawda-dependency-candidate-${{ github.ref }}
+  group: x-mood-dependency-candidate-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   candidate:
-    name: Generate and verify isolated gRPC override candidate
+    name: Generate and verify isolated Firebase SDK security candidate
     runs-on: ubuntu-latest
     timeout-minutes: 60
     defaults:
       run:
         working-directory: functions
     steps:
-      - name: Checkout exact development-branch revision
+      - name: Checkout exact main revision
         uses: actions/checkout@v5
 
       - name: Snapshot committed dependency manifests
@@ -38,7 +41,7 @@ jobs:
           cache: npm
           cache-dependency-path: functions/package-lock.json
 
-      - name: Add a workspace-only patched gRPC override
+      - name: Generate isolated Firebase SDK and transitive security candidate
         id: generate
         shell: bash
         run: |
@@ -46,10 +49,32 @@ jobs:
           const fs = require("node:fs");
           const file = "package.json";
           const pkg = JSON.parse(fs.readFileSync(file, "utf8"));
-          pkg.overrides = { ...(pkg.overrides ?? {}), "@grpc/grpc-js": "1.14.7" };
+          pkg.dependencies = { ...(pkg.dependencies ?? {}), "firebase-admin": "^14.5.1", "firebase-functions": "^7.4.0" };
+          pkg.overrides = {
+            ...(pkg.overrides ?? {}),
+            "@grpc/grpc-js": "1.14.7",
+            "tar": "8.0.2",
+            "@google-cloud/pubsub": "6.4.1",
+            "@opentelemetry/core": "2.12.1",
+            "archiver": "8.0.0",
+            "glob": "14.0.7",
+            "google-gax": "6.17.0",
+            "googleapis-common": "9.3.1",
+            "minimatch": "11.0.9",
+            "rimraf": "6.1.4",
+            "uuid": "11.1.1",
+            "zip-stream": "7.0.5",
+            "gaxios@6.7.1": "7.3.1",
+            "gaxios@7.1.3": "7.3.1"
+          };
           fs.writeFileSync(file, JSON.stringify(pkg, null, 2) + "\n");
           NODE
           npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+          set +e
+          npm audit fix --package-lock-only --ignore-scripts --no-fund --no-progress > npm-audit-fix-preview.log 2>&1
+          audit_fix_exit=$?
+          set -e
+          echo "Non-breaking npm audit fix exit: $audit_fix_exit"
           node -e 'const p=require("./package-lock.json"); const v=p.packages?.["node_modules/@grpc/grpc-js"]?.version; console.log("candidate root @grpc/grpc-js:",v); if(v!=="1.14.7") process.exit(1);'
 
       - name: Review generated candidate against committed dependency tree
@@ -78,11 +103,33 @@ jobs:
           ])].filter((key) =>
             JSON.stringify(beforeManifest[key]) !== JSON.stringify(afterManifest[key])
           ).sort();
-          if (changedManifestKeys.some((key) => key !== "overrides")) {
-            throw new Error("Candidate manifest changed fields beyond the intended overrides entry: " + changedManifestKeys.join(", "));
+          if (changedManifestKeys.some((key) => !["dependencies", "overrides"].includes(key))) {
+            throw new Error("Candidate manifest changed fields beyond the intended Firebase SDK dependencies and security overrides: " + changedManifestKeys.join(", "));
           }
-          if (afterManifest.overrides?.["@grpc/grpc-js"] !== "1.14.7") {
-            throw new Error("Candidate manifest does not pin @grpc/grpc-js to 1.14.7.");
+          if (afterManifest.dependencies?.["firebase-admin"] !== "^14.5.1" ||
+              afterManifest.dependencies?.["firebase-functions"] !== "^7.4.0") {
+            throw new Error("Candidate manifest does not use the reviewed Firebase Admin 14.5.1 and Functions 7.4.0 baselines.");
+          }
+          const expectedOverrides = {
+            "@grpc/grpc-js": "1.14.7",
+            "tar": "8.0.2",
+            "@google-cloud/pubsub": "6.4.1",
+            "@opentelemetry/core": "2.12.1",
+            "archiver": "8.0.0",
+            "glob": "14.0.7",
+            "google-gax": "6.17.0",
+            "googleapis-common": "9.3.1",
+            "minimatch": "11.0.9",
+            "rimraf": "6.1.4",
+            "uuid": "11.1.1",
+            "zip-stream": "7.0.5",
+            "gaxios@6.7.1": "7.3.1",
+            "gaxios@7.1.3": "7.3.1",
+          };
+          for (const [name, version] of Object.entries(expectedOverrides)) {
+            if (afterManifest.overrides?.[name] !== version) {
+              throw new Error("Candidate security override mismatch: " + name);
+            }
           }
           const beforePackages = beforeLock.packages ?? {};
           const afterPackages = afterLock.packages ?? {};
@@ -110,7 +157,9 @@ jobs:
           const report = {
             baselineSha: process.env.GITHUB_SHA,
             manifestChangedTopLevelKeys: changedManifestKeys,
-            grpcOverride: afterManifest.overrides["@grpc/grpc-js"],
+            firebaseAdmin: afterManifest.dependencies["firebase-admin"],
+            firebaseFunctions: afterManifest.dependencies["firebase-functions"],
+            securityOverrides: afterManifest.overrides,
             lockfileVersionBefore: beforeLock.lockfileVersion,
             lockfileVersionAfter: afterLock.lockfileVersion,
             packageCountBefore: Object.keys(beforePackages).length,
@@ -125,6 +174,9 @@ jobs:
             "## Candidate lockfile diff review\n\n" +
             "- Manifest changed keys: " + changedManifestKeys.join(", ") + "\n" +
             "- Changed lockfile package entries: " + changedPackages.length + "\n" +
+            "- Firebase Admin: " + beforeManifest.dependencies["firebase-admin"] + " -> " + afterManifest.dependencies["firebase-admin"] + "\n" +
+            "- Firebase Functions: " + beforeManifest.dependencies["firebase-functions"] + " -> " + afterManifest.dependencies["firebase-functions"] + "\n" +
+            "- Security overrides: " + Object.keys(afterManifest.overrides).sort().join(", ") + "\n" +
             "- Root @grpc/grpc-js: " + report.rootGrpcBefore + " -> " + report.rootGrpcAfter + "\n\n" +
             changedPackages.map((item) => "- " + item.path + ": " + item.beforeVersion + " -> " + item.afterVersion + " (" + item.changedFields.join(", ") + ")").join("\n") + "\n");
           NODE
@@ -140,6 +192,7 @@ jobs:
           set +e
           npm audit --json > npm-audit-candidate.json
           audit_exit=$?
+          if ! node -e 'const r=require("./npm-audit-candidate.json"); if(!r.metadata?.vulnerabilities || !r.vulnerabilities || r.error) process.exit(1);'; then echo "Invalid or incomplete candidate npm audit JSON" >&2; exit 2; fi
           echo "audit_exit=$audit_exit" >> "$GITHUB_OUTPUT"
           AUDIT_EXIT="$audit_exit" node <<'NODE'
           const fs = require("node:fs");
@@ -158,13 +211,15 @@ jobs:
             total: counts.total ?? 0,
             npmAuditExit: Number(process.env.AUDIT_EXIT ?? 0),
             grpcJsRootVersion: lock.packages?.["node_modules/@grpc/grpc-js"]?.version ?? null,
+            tarRootVersion: lock.packages?.["node_modules/tar"]?.version ?? null,
           };
           fs.writeFileSync("npm-audit-candidate-summary.json", JSON.stringify(summary, null, 2) + "\n");
           fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
             "## Candidate dependency audit\n\n" +
             "| Critical | High | Moderate | Low | Total |\n|---:|---:|---:|---:|---:|\n" +
             `|${summary.critical}|${summary.high}|${summary.moderate}|${summary.low}|${summary.total}|\n` +
-            `\nCandidate root @grpc/grpc-js: ${summary.grpcJsRootVersion ?? "not resolved"}\n`);
+            `\nCandidate root @grpc/grpc-js: ${summary.grpcJsRootVersion ?? "not resolved"}\n` +
+            `Candidate root tar: ${summary.tarRootVersion ?? "not resolved"}\n`);
           NODE
           exit 0
 
@@ -192,16 +247,16 @@ jobs:
         if: ${{ always() && steps.install_candidate.outcome == 'success' }}
         run: npm run test:store-gifting-integration
 
-      - name: Enforce no critical or high candidate advisories
+      - name: Enforce zero candidate dependency advisories
         if: ${{ always() && steps.audit_candidate.outcome == 'success' }}
         run: |
-          node -e 'const r=require("./npm-audit-candidate-summary.json"); console.log(JSON.stringify(r)); if(r.critical>0 || r.high>0 || r.grpcJsRootVersion!=="1.14.7") process.exit(1);'
+          node -e 'const r=require("./npm-audit-candidate-summary.json"); console.log(JSON.stringify(r)); if(r.total>0 || r.grpcJsRootVersion!=="1.14.7" || r.tarRootVersion!=="8.0.2") process.exit(1);'
 
       - name: Upload candidate manifest, lockfile, audit and summary
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
-          name: mawda-dependency-override-candidate-${{ github.sha }}
+          name: x-mood-dependency-sdk-candidate-${{ github.sha }}
           path: |
             functions/package-committed.json
             functions/package-lock-committed.json

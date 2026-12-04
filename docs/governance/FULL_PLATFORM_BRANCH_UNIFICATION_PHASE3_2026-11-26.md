@@ -1,16 +1,13 @@
-# تقرير التكامل السلوكي — المرحلة الثالثة
 
-- التاريخ: 2026-11-26
-- المستودع: `productionhome2022-hash/x-mood-platform`
-- الفرع الوحيد المستهدف: `codex/X-MOOD PLATFORM-full-platform-implementation`
-- القاعدة الحاكمة: `docs/governance/FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md`
-- السياسة التنفيذية: `docs/governance/FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
-- النطاق: تتبع تسوية المكالمات الجماعية وربطها بالاقتصاد والمحفظة، والتحقق من أدلة اختبارات المتجر والوسائط ذات الصلة.
-- القيود: لا تعديل إنتاجي أو Firebase live أو تحصيل حقيقي أو تغيير فوترة. لم يُمس مختبر 5000 شخصية. لم يحدث دمج إلى main أو حذف للفروع التاريخية.
+- : 2026-11-26
+- : `productionhome2022-hash/x-mood-platform`
+- : `codex/X-MOOD PLATFORM-full-platform-implementation`
+- : `docs/governance/FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md`
+- : `docs/governance/FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
+- : Firebase live . 5000 . main .
 
-## 1. نتائج التسوية الجماعية — أدلة مباشرة
+## 1. —
 
-الملفات المفحوصة:
 - `functions/src/index.ts` — SHA `03f2f7d98a10fddcb9cac70c1375c4740fe41460`
 - `functions/src/group-call-economy.ts` — SHA `f5dcefcd6e65029dbc197baf718c82dfb04fc5fe`
 - `functions/src/call-entitlements.ts` — SHA `c14271df7167e73c67b555ca98b981bcf059e6e2`
@@ -18,75 +15,58 @@
 - `functions/test/group-call-economy.test.js` — SHA `7dc2c89f6f67dadf318903e7a1d45e50964ccca6`
 - `functions/test/integration/call-economy-gifts.integration.test.js` — SHA `bdb71d27373cd6c04ec00dd6719f75346ead35d1`
 
-### 1.1 ما هو موجود
+### 1.1
 
-- تسعير مالك بإصدارات immutable وسجل تدقيق عبر `setGroupCallPricingPolicy`.
-- حساب تكلفة المكالمة، وتقسيم المبلغ إلى حصص صحيحة، وحساب مدة الفوترة وحساب الحد الأقصى للحجز في `group-call-economy.ts`.
-- اختبار وحدة يغطي التحقق من السياسة، تعطيل نمط، توزيع الباقي، ثبات الحصص، المشاركين المتأخرين، مدة الفوترة، وحالات الإدخال غير الصالح.
-- دفتر محفظة مركزي يوفر primitive ائتمان ذري في `wallet-ledger.ts`. هذا الملف المفحوص لا يقدم primitive خصم/حجز/تحرير/استرداد خاصاً بتسوية المكالمات.
-- اختبار التكامل `call-economy-gifts.integration.test.js` يثبت إعداد سياسة أسعار تجريبية versioned مع بقاء `billingEnabled=false`، واختبار سجل هدايا المتجر. لا يختبر تسوية مكالمة أو خصم محفظة لها.
+- immutable `setGroupCallPricingPolicy`.
+- `group-call-economy.ts`.
+- primitive `wallet-ledger.ts`. primitive / / / .
+- `call-economy-gifts.integration.test.js` versioned `billingEnabled=false` . .
 
-### 1.2 فصل لقطة السعر التجريبية عن مسار الموافقة المالية
+### 1.2
 
-في `startCall`، قرب السطر 11317، تستدعى `projectGroupCallTestPricingSnapshot` وتحفظ النتيجة في حقل `testPricingSnapshot` ضمن وثيقة المكالمة. الدالة تقبل فقط إعداداً موسوماً `test_only` و`billingEnabled:false`.
+`startCall` 11317 `projectGroupCallTestPricingSnapshot` `testPricingSnapshot` . `test_only` `billingEnabled:false`.
 
-في المقابل، `consentToRoomCallBilling` و`respondToRoomCallJoinRequest` و`getActiveRoomCall` تقرأ الحقل `groupCallPricingSnapshot`. لم يظهر في مسار `startCall` المفحوص كاتب لهذا الحقل على وثيقة المكالمة. لذلك فإن مسار الموافقة المالية لا يتصل بلقطة السعر التجريبية الحالية، ويعود عند غياب اللقطة إلى `no_active_owner_price` بدلاً من إنشاء موافقة على سعر الاختبار.
+`consentToRoomCallBilling` `respondToRoomCallJoinRequest` `getActiveRoomCall` `groupCallPricingSnapshot`. `startCall` . `no_active_owner_price` .
 
-هذا عدم اكتمال في مسار موافقة/فوترة مستقبلية، لكنه ليس مبرراً لنسخ `testPricingSnapshot` إلى `groupCallPricingSnapshot`؛ لأن ذلك يخلط بين معاينة تجريبية وتفويض مالي. الإجراء الآمن هو إبقاء الفصل، وإظهار حالة السعر التجريبي صراحة في واجهة الحالة مع تعطيل طلب الموافقة المالية، أو بناء snapshot فوترة مستقلة فقط بعد اعتماد سياسة التحصيل الحقيقية. لم يجر تعديل الكود في هذه المرحلة.
+/ `testPricingSnapshot` `groupCallPricingSnapshot` . snapshot . .
 
-### 1.3 غياب تسوية المحفظة من نهاية المكالمة
+### 1.3
 
-- `endCall` يغيّر حالة المكالمة إلى ended/cancelled/rejected، ويحرر أقفال المشاركين.
-- `expireCallIfDurationElapsed` ينهي المكالمة عند انتهاء الحد الأقصى، ثم يحاول تحرير الأقفال.
-- لم يظهر في هذين المسارين استدعاء `calculateGroupCallFinalSettlement` أو إنشاء إيصال تسوية أو خصم ذري من محافظ المشاركين أو قيد debit مرتبط بمعرف المكالمة.
-- `calculateGroupCallFinalSettlement` مستورد في `index.ts`، لكن لا يوجد استدعاء له في المواضع المفحوصة من دورة المكالمة.
-- `isGroupCallBillingCollectionEnabled` ثابتة على false، وسياسة الأسعار المصاغة في `call-entitlements.ts` محصورة في `test_only` و`billingEnabled:false`.
+- `endCall` ended/cancelled/rejected .
+- `expireCallIfDurationElapsed` .
+- `calculateGroupCallFinalSettlement` debit .
+- `calculateGroupCallFinalSettlement` `index.ts` .
+- `isGroupCallBillingCollectionEnabled` false `call-entitlements.ts` `test_only` `billingEnabled:false`.
 
-النتيجة: محرك حساب الأسعار والحصص موجود جزئياً، لكن دورة التسوية المالية الفعلية وربطها بالخصم والإيصالات والدفتر المالي غير منفذة/غير مثبتة في دورة إنهاء المكالمة الحالية.
+## 2.
 
-## 2. متطلبات القرار قبل تفعيل التحصيل
+Full Platform .
 
-لا يجوز اختراع أو استنتاج أي من التالي:
-- الجهة التي تتحمل التكلفة، وما إذا كان جميع المشاركين مدينين أو المنشئ وحده.
-- قاعدة التقريب وتوزيع الباقي، رغم وجود تعليق برمجي يصف قاعدة توزيع؛ يلزم مطابقتها مع قرار مالك موثق.
-- هل يحجز رصيد قبل الاتصال أم يخصم عند الإنهاء، وكيفية تحرير الحجز.
-- معالجة الرصيد غير الكافي، الانقطاع، مغادرة مشارك، رفض الدعوة، المكالمة ذات الاتصال الجزئي أو مدة الصفر.
-- الإلغاء والاسترداد، إعادة المحاولة، مفاتيح منع التكرار، وإيصال التسوية وسجل التدقيق.
+## 3. —
 
-يمكن بناء واختبار بنية غير نشطة داخل Full Platform، لكن لا يجوز فتح التحصيل الحقيقي أو تشغيل خصومات قبل اعتماد هذه القواعد صراحة.
+- `purchaseStoreItem` `functions/src/index.ts` Firestore transaction .
+- UID .
+- `wallet-store.integration.test.js` idempotent SHA `b0d0d41a621c7cec1be11512716f2d15943aeda3`.
 
-## 3. المتجر — نتيجة مراجعة سلوكية متاحة
+## 4. —
 
-- مسار `purchaseStoreItem` في `functions/src/index.ts` يستخدم Firestore transaction لقراءة العضو والكتالوج والشراء السابق والاستحقاق والدفتر المالي والتدقيق.
-- يتحقق من UID، ومعرف الطلب، والسعر المتوقع وإصدار الكتالوج، وحالة العضو، ونشر العنصر، وجاهزية التسليم، والسعر الحالي، وعدم وجود استحقاق فعال، وكفاية الرصيد.
-- يكتب خصم الرصيد وإيصال الشراء وقيد المحفظة والتدقيق ومنح الاستحقاق ضمن معاملة واحدة.
-- اختبار `wallet-store.integration.test.js` يتضمن شراءً ذرياً وإيصالاً وقيداً ومنح استحقاق وإعادة محاولة idempotent؛ SHA `b0d0d41a621c7cec1be11512716f2d15943aeda3`.
-- هذه الأدلة تخص المسارات المذكورة ولا تعني اكتمال مراجعة جميع مسارات الاشتراكات والمكافآت والكتالوج والإهداء أو نجاح تشغيل الاختبارات.
+`functions/test/integration/media-callables.integration.test.js` SHA `e9c54466cda57daba2fe3d58804a9dfbf7e9b542` legal hold scanner callbacks .
 
-## 4. الوسائط — نتيجة مراجعة الاختبارات المتاحة
+`member-profile-media.integration.test.js` SHA `800f66fb422e01c8ded7578d30adeea56290528e`.
 
-اختبار `functions/test/integration/media-callables.integration.test.js` SHA `e9c54466cda57daba2fe3d58804a9dfbf7e9b542` يحتوي تغطية واسعة للرفع والحجر والفحص والتسليم الآمن والحصص والاحتفاظ والحذف المؤجل وlegal hold وscanner callbacks ومنع الوصول غير المصرح به.
+. GIF PDF 60 Full Platform. .
 
-واختبار `member-profile-media.integration.test.js` SHA `800f66fb422e01c8ded7578d30adeea56290528e`.
+## 5.
 
-هذه مراجعة لمحتوى الاختبارات وليست إثباتاً أن كل الحدود العليا المعتمدة في الدستور قد اختُبرت على الحد الدقيق أو أن الاختبارات قد شُغلت. تبقى مطابقة حدود الصور وGIF والصوت والفيديو وPDF وحد 60 ثانية للتسجيل الصوتي الحي عبر كل أنواع المحادثات والغرف بحاجة إلى تدقيق مستقل داخل Full Platform. كما يجب التمييز بين سياسة الاحتفاظ الخاصة بوسائط الملف الشخصي وسياسات الاحتفاظ للمحادثات، وعدم تفعيل حذف حي غير محسوم.
+- GitHub Actions : .
+- Firebase production : .
+- 5000 : .
 
-## 5. حالة التنفيذ والاختبارات
+## 6.
 
-- تغييرات كود في هذه المرحلة: لا يوجد.
-- اختبارات شُغلت في هذه المرحلة: لا يوجد.
-- GitHub Actions شُغلت في هذه المرحلة: لا يوجد.
-- نتائج الاختبارات المذكورة أعلاه: تمت مراجعة محتوى الملفات فقط، ولم يُتحقق من تشغيلها في هذه المرحلة.
-- نقل من فروع تاريخية في هذه المرحلة: لا يوجد.
-- فروع تاريخية محذوفة: لا يوجد.
-- Firebase production أو فوترة أو نشر: لم يحدث.
-- مختبر 5000 شخصية: لم يُمس.
-
-## 6. الخطوات التالية داخل الشجرة الواحدة
-
-1. معالجة عدم تطابق لقطة التسعير بين `testPricingSnapshot` و`groupCallPricingSnapshot` دون تحويل سعر الاختبار إلى تفويض تحصيل.
-2. تصميم دورة settlement غير نشطة ومقفلة خادمياً: سجل تسوية فريد، حساب نهائي، خصم/حجز ذري، ledger entries، receipt، audit، replay protection، reconciliation، ومعالجة الانقطاع والإلغاء/الاسترداد، وفق سياسة يقرها المالك.
-3. إضافة اختبارات emulator للتكامل الكامل: موافقات الأطراف، لقطة السعر، المشاركون المتصلون، حساب التكلفة، الرصيد غير الكافي، التزامن، إعادة المحاولة، الإلغاء والاسترداد، ومنع الخصم المكرر.
-4. استكمال مراجعة كل مسارات المتجر والوسائط واعتمادياتها وقواعدها واختباراتها، ثم تشغيل الاختبارات المسموح بها عبر GitHub Actions/بيئة المستودع الداخلية فقط.
-5. لا إعلان عن اكتمال التسوية أو الوسائط أو المطابقة الشاملة للفروع قبل وجود نتائج تشغيل فعلية وأدلة SHA.
+1. `testPricingSnapshot` `groupCallPricingSnapshot` .
+2. settlement : / ledger entries receipt audit replay protection reconciliation / Super Owner.
+3. emulator : .
+4. GitHub Actions/ .
+5. SHA.
 

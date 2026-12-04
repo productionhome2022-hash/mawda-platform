@@ -3,22 +3,28 @@ name: Dependency Security Audit
 on:
   push:
     branches:
-      - codex/mawda-full-platform-implementation
+      - main
     paths:
       - "functions/package.json"
       - "functions/package-lock.json"
+      - "functions/test/dependency-security-compatibility.test.js"
       - ".github/workflows/dependency-security-audit.yml"
   pull_request:
     branches:
-      - codex/mawda-full-platform-implementation
+      - main
     paths:
       - "functions/package.json"
       - "functions/package-lock.json"
+      - "functions/test/dependency-security-compatibility.test.js"
       - ".github/workflows/dependency-security-audit.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: x-mood-dependency-security-audit-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   functions-dependency-audit:
@@ -29,7 +35,7 @@ jobs:
         working-directory: functions
     steps:
       - name: Checkout exact source revision
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Node.js 22 with npm cache
         uses: actions/setup-node@v4
@@ -38,8 +44,12 @@ jobs:
           cache: npm
           cache-dependency-path: functions/package-lock.json
 
+      # Keep npm ci deterministic; the explicit audit step below owns JSON evidence and gating.
       - name: Install locked dependency tree
-        run: npm ci
+        run: npm ci --no-audit --no-fund
+
+      - name: Verify patched cross-spawn lockfile and emulator project identifiers
+        run: node --test test/dependency-security-compatibility.test.js
 
       - name: Run npm audit and preserve machine-readable evidence
         id: audit
@@ -48,41 +58,51 @@ jobs:
           set +e
           npm audit --json > npm-audit.json
           audit_exit=$?
-          echo "npm_audit_exit=$audit_exit" >> "$GITHUB_OUTPUT"
-          AUDIT_EXIT="$audit_exit" node <<'NODE'
-          const fs = require("node:fs");
-          const report = JSON.parse(fs.readFileSync("npm-audit.json", "utf8"));
-          const meta = report.metadata?.vulnerabilities ?? {};
-          const lines = [
-            "## Functions dependency security audit",
-            "",
-            "| Severity | Count |",
-            "|---|---:|",
-            ...["critical", "high", "moderate", "low", "info"].map((key) =>
-              `| ${key} | ${meta[key] ?? 0} |`
-            ),
-            "",
-            `Audit exit code: ${process.env.AUDIT_EXIT ?? "recorded separately"}`,
-            "",
-            "### Vulnerable package paths",
-            ""
-          ];
-          for (const [name, item] of Object.entries(report.vulnerabilities ?? {})) {
-            lines.push(`- **${name}** — ${item.severity}; direct: ${item.isDirect}; range: ${item.range}; fix: ${JSON.stringify(item.fixAvailable ?? null)}`);
-            for (const via of item.via ?? []) {
-              if (typeof via === "object") lines.push(`  - ${via.title ?? via.name}: ${via.url ?? "no advisory URL"}`);
+          set -e
+
+          echo "audit_exit=$audit_exit" >> "$GITHUB_OUTPUT"
+
+          if [ ! -s npm-audit.json ]; then
+            echo "npm-audit.json is empty (exit $audit_exit)" >&2
+            exit 2
+          fi
+
+          node -e '
+            const fs = require("fs");
+            const raw = fs.readFileSync("npm-audit.json", "utf8").trim();
+            let report;
+            try {
+              report = JSON.parse(raw);
+            } catch (err) {
+              console.error("Invalid npm audit JSON:", err.message);
+              console.error(raw.slice(0, 1000));
+              process.exit(2);
             }
-          }
-          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join("\n") + "\n");
-          NODE
-          exit 0
+            if (!report.metadata || !report.metadata.vulnerabilities || report.error) {
+              console.error("Incomplete or error npm audit payload:", JSON.stringify(report.error || report).slice(0, 1000));
+              process.exit(2);
+            }
+            const meta = report.metadata.vulnerabilities;
+            const severities = ["critical", "high", "moderate", "low", "info"];
+            const lines = [
+              "### Functions dependency security audit",
+              "",
+              "| Severity | Count |",
+              "| --- | --- |",
+              ...severities.map((k) => `| ${k} | ${meta[k] ?? 0} |`),
+              "",
+              `Audit exit code: ${process.env.audit_exit || 0} (recorded separately from gate)`
+            ];
+            if (process.env.GITHUB_STEP_SUMMARY) {
+              fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join("\n") + "\n");
+            }
+          '
 
-      - name: Enforce no critical or high advisories
-        if: always()
+      - name: Enforce zero dependency vulnerabilities
+        if: steps.audit.outcome == 'success'
         run: |
-          node -e 'const r=require("./npm-audit.json"); const v=r.metadata?.vulnerabilities ?? {}; const c=v.critical ?? 0; const h=v.high ?? 0; console.log(JSON.stringify({critical:c,high:h,moderate:v.moderate??0,low:v.low??0})); if(c>0 || h>0) process.exit(1);'
+          node -e 'const fs=require("fs");const r=JSON.parse(fs.readFileSync("npm-audit.json","utf8"));const m=r.metadata&&r.metadata.vulnerabilities||{};const v={critical:m.critical||0,high:m.high||0,moderate:m.moderate||0,low:m.low||0,total:(m.critical||0)+(m.high||0)+(m.moderate||0)+(m.low||0)};console.log(JSON.stringify(v));if(v.total>0) process.exit(1);'
 
-      # Non-breaking preview only: never changes the repository ref or lowers the original audit gate.
       - name: Generate non-breaking dependency remediation preview
         if: always()
         shell: bash
@@ -94,15 +114,27 @@ jobs:
           fix_exit=$?
           after_manifest="$(sha256sum package.json | awk '{print $1}')"
           after_lock="$(sha256sum package-lock.json | awk '{print $1}')"
-          npm audit --json > npm-audit-remediation-preview.json
-          preview_audit_exit=$?
+          npm ci --ignore-scripts --no-audit --no-fund --no-progress > npm-audit-preview-install.log 2>&1
+          preview_install_exit=$?
+          preview_audit_exit=-1
+          if [ "$preview_install_exit" -eq 0 ]; then
+            npm audit --json > npm-audit-remediation-preview.json
+            preview_audit_exit=$?
+            if ! node -e 'const r=require("./npm-audit-remediation-preview.json"); if(!r.metadata?.vulnerabilities || r.error) process.exit(1);'; then
+              echo "Invalid or incomplete remediation preview audit JSON" >&2
+              exit 2
+            fi
+          else
+            echo "::warning::Candidate dependency tree installation failed; preview audit was not run."
+          fi
           manifest_changed=false
           lock_changed=false
           if [ "$before_manifest" != "$after_manifest" ]; then manifest_changed=true; fi
           if [ "$before_lock" != "$after_lock" ]; then lock_changed=true; fi
-          printf '{"npmAuditFixExit":%s,"previewAuditExit":%s,"packageJsonChanged":%s,"packageLockChanged":%s,"forceUsed":false}\n' \
-            "$fix_exit" "$preview_audit_exit" "$manifest_changed" "$lock_changed" > npm-audit-remediation-preview-meta.json
+          printf '{"npmAuditFixExit":%s,"previewInstallExit":%s,"previewAuditExit":%s,"packageJsonChanged":%s,"packageLockChanged":%s,"forceUsed":false}\n' \
+            "$fix_exit" "$preview_install_exit" "$preview_audit_exit" "$manifest_changed" "$lock_changed" > npm-audit-remediation-preview-meta.json
           echo "Non-breaking npm audit fix exit: $fix_exit"
+          echo "Preview install exit: $preview_install_exit"
           echo "Preview npm audit exit: $preview_audit_exit"
           echo "package.json changed: $manifest_changed"
           echo "package-lock.json changed: $lock_changed"
@@ -112,7 +144,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: functions-npm-audit-${{ github.sha }}
+          name: x-mood-npm-audit-${{ github.sha }}
           path: functions/npm-audit.json
           if-no-files-found: warn
           retention-days: 14
@@ -121,11 +153,12 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: functions-dependency-remediation-preview-${{ github.sha }}
+          name: x-mood-dependency-remediation-preview-${{ github.sha }}
           path: |
             functions/package-lock.json
             functions/npm-audit-fix-preview.log
+            functions/npm-audit-preview-install.log
             functions/npm-audit-remediation-preview.json
             functions/npm-audit-remediation-preview-meta.json
           if-no-files-found: warn
-          retention-days: 7
+          retention-days: 14

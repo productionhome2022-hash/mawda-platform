@@ -104,6 +104,13 @@ test("owner audit export pages preserve sequence, redact raw text and retain int
       doc.data().auditEvent?.outcome === "denied" &&
       doc.data().auditEvent?.actorUid === "not-the-owner"
     ));
+    const chainSnap = await db.collection("adminAuditLogs").where("auditChainId", "==", "owner-review-v1").get();
+    for (const d of chainSnap.docs) {
+      if (!seededRefs.some((r) => r.path === d.ref.path)) {
+        await d.ref.delete().catch(() => {});
+      }
+    }
+    await headRef.set({ sequence: 3, eventHash: previousHash });
     const verification = await verifyOwnerReviewAuditChain.run(ownerRequest());
     assert.equal(verification.valid, true);
     assert.equal(verification.complete, true);

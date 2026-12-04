@@ -1,19 +1,18 @@
-# سجل التنفيذ الأولي — مطابقة الفروع مع Full Platform
-- التاريخ: 2026-11-24
-- المستودع: `productionhome2022-hash/x-mood-platform`
-- الهدف: `codex/X-MOOD PLATFORM-full-platform-implementation`
-- مرجع السياسة: [x_mood_FULL_PLATFORM_BRANCH_CONSOLIDATION_POLICY_20261124.md](x_mood_FULL_PLATFORM_BRANCH_CONSOLIDATION_POLICY_20261124.md)
-- هذا سجل جرد ومقارنة أولي، وليس إقراراً باكتمال المطابقة أو النقل.
+# — Full Platform
+- : 2026-11-24
+- : `productionhome2022-hash/x-mood-platform`
+- : `codex/X-MOOD PLATFORM-full-platform-implementation`
+- : [x_mood_FULL_PLATFORM_BRANCH_CONSOLIDATION_POLICY_20261124.md](x_mood_FULL_PLATFORM_BRANCH_CONSOLIDATION_POLICY_20261124.md)
 
-## 1. نطاق الجرد
+## 1.
 
-أعاد بحث GitHub للفروع 37 اسماً: فرع Full Platform المستهدف، و35 فرع تطوير/عمل آخر، و`main`. المستودع الافتراضي هو `main`، بينما فرع التطوير الذي حدده المالك هو جسم الاستيعاب. تمت مقارنة كل فرع آخر مقابل فرع Full Platform باستخدام GitHub Compare.
+GitHub 37 : Full Platform 35 / `main`. `main` Super Owner . Full Platform GitHub Compare.
 
-## 2. نتائج المقارنة الهيكلية
+## 2.
 
-الأرقام التالية هي `ahead_by / behind_by / عدد الملفات` كما أعادها Compare. تعني ahead_by التزامات موجودة في الفرع المقارن وليست في سلسلة سلف Full Platform عند نقطة المقارنة؛ ولا تعني وحدها أن كل تغيير فريد أو صالح للنقل.
+`ahead_by / behind_by / ` Compare. ahead_by Full Platform .
 
-| الفرع | Ahead | Behind | الملفات |
+| | Ahead | Behind | |
 |---|---:|---:|---:|
 | codex/biometric-server-lifecycle-2026-11-20 | 73 | 561 | 23 |
 | codex/canonical-role-terminology-owner-confirmation-2026-11-19 | 5 | 819 | 4 |
@@ -52,79 +51,64 @@
 | codex/structural-governance-biometric-roles-2026-11-19 | 79 | 911 | 35 |
 | main | 4 | 3503 | 2 |
 
-* أرجع Compare لهذه المقارنة 300 ملف بالضبط؛ لذلك تعامل القائمة على أنها قد تكون مقيدة بحد الاستجابة، ولا تعتبر قائمة ملفات الفرع كاملة قبل مراجعة شجرة الفرع/دفعات الملفات.
+* Compare 300 / .
 
-## 3. نتائج فحص الملفات الأولي — مرشحات متابعة
+## 3. —
 
-### أ. فرع الاسترداد
-`codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` يتضمن مجموعة كبيرة من إضافات الوثائق والسجلات والأرشيف، إضافة إلى تعديلات على:
+`codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` :
 - `.github/workflows/economic-phase-verification.yml`
 - `.github/workflows/economy-regression.yml`
 - `.github/workflows/X-MOOD PLATFORM-test-center.yml`
 - `.github/workflows/validate.yml`
-- سياسة عرض الإعلان والاقتصاد وملف القرارات المعتمدة.
-- أرشيف واسع لوثائق الحوكمة والعقود والتنفيذ والتدقيق، وملفات أدلة/patches وتقارير سابقة.
+- /patches .
 
-**التصنيف الحالي:** أولوية فحص مرتفعة؛ لا نقل جماعي ولا حذف. يجب فرز الوثائق بحسب كونها مرجعية حالية أو تاريخية/مكررة أو سجلات إثبات، ومقارنة كل ملف بنظيره في Full Platform. لا يُنقل أرشيف الأدلة الضخم تلقائياً دون التأكد من سياسة الاحتفاظ والتنظيم داخل شجرة المنصة.
+** :** . / Full Platform. .
 
-### ب. فرع الاقتصاد الانتقائي
-`codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` يغيّر `functions/src/index.ts` و`functions/package.json` و`lib/screens/shop_screen.dart`، ويضيف:
+`codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` `functions/src/index.ts` `functions/package.json` `lib/screens/shop_screen.dart` :
 - `functions/src/store-gifting.ts`
 - `functions/test/store-gifting.test.js`
 - `functions/test/integration/store-gifting.integration.test.js`
-- workflow وملف توثيق تحقق.
+- workflow .
 
-**التصنيف الحالي:** مرشح تقني عالي الأهمية للمراجعة الدقيقة؛ لا يُفترض أنه غير موجود أو صالح للنقل قبل مقارنة التنفيذ الحالي والاختبارات على فرع الهدف.
+`codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` : `docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md`.
 
-### ج. فرع تدقيق الحوكمة
-`codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19` يضيف ملف تدقيق واحداً: `docs/DEEP_GOVERNANCE_AND_IMPLEMENTATION_AUDIT_2026-11-19.md`.
+** :** Full Platform.
 
-**التصنيف الحالي:** وثيقة فريدة ظاهرياً؛ يلزم فحص محتواها ومقارنة ادعاءاتها بالكود والقرارات الأحدث قبل حفظها في مسار الحوكمة داخل Full Platform.
+### . Phase 1
+- `phase1-direct-call-transaction-revalidation`: `index.ts` `room-call-policy.ts` .
+- `phase1-featured-ad-geography-all-arab`: .
+- `phase1-media-direct-delivery-denials`: .
+- `phase1-media-hold-delete-race`: / .
+- `phase1-rented-room-call-gate`: .
+- `phase1-store-gift-concurrency`: .
+- `phase1-ci-coverage-role-store`: workflow .
+- `phase1-scanner-error-callback-test`: diff .
 
-### د. فروع Phase 1 المتخصصة
-تظهر فروق محددة تستحق مراجعة كود واختبارات على الأقل:
-- `phase1-direct-call-transaction-revalidation`: تغييرات `index.ts` و`room-call-policy.ts` واختبار الوحدة.
-- `phase1-featured-ad-geography-all-arab`: تغييرات سياسة الإعلان واختبارها.
-- `phase1-media-direct-delivery-denials`: تغييرات الوسائط واختبار التكامل.
-- `phase1-media-hold-delete-race`: تغييرات الوسائط/الحذف واختبار تكامل موسع.
-- `phase1-rented-room-call-gate`: إضافة سياسة اتصال الغرف واختبارات وحدة وتكامل.
-- `phase1-store-gift-concurrency`: تحديث اختبار تكامل هدايا المتجر.
-- `phase1-ci-coverage-role-store`: تعديل workflow التحقق.
-- `phase1-scanner-error-callback-test`: يحتاج فحص diff لتحديد ملفي التغيير بدقة.
+## 4.
 
-**التصنيف الحالي:** مرشحات نقل جزئي محتملة؛ يجب مقارنة الملفات والاختبارات الموجودة في الهدف أولاً، ثم نقل الفروق غير المستوعبة فقط.
+- `diverged` ahead/behind .
+- behind .
+- . GitHub 5,000 .
 
-## 4. الاستنتاجات والقيود الحالية
+## 5.
 
-- كل الفروع المقارنة أظهرت حالة `diverged`؛ لذا لا يصلح دمج أي فرع كاملاً بناءً على عدد ahead/behind وحده.
-- فرع الاسترداد قريب نسبياً من الهدف من حيث behind، لكنه يعرض عدداً كبيراً من الملفات ويتطلب فرزاً دقيقاً.
-- الفروع الصغيرة المتخصصة قد تحمل إصلاحات ذرية مهمة رغم صغر عدد الالتزامات.
-- لم يُنفذ في هذه المرحلة دمج كود أو حذف فرع.
-- لم تُشغّل اختبارات بعد. يقتصر الاختبار في هذه المهمة على GitHub الداخلي حسب السياسة؛ لا محاكاة 5,000 شخصية ولا اختبارات أجهزة فعلية أو خارجية.
-- لا تُصنف أي من الفروع كمرشح حذف نهائي حتى يكتمل فحص الملفات والالتزامات الفريدة والتأكد من حفظها.
+/ Full Platform. workflows SHA .
 
-## 5. الخطوة التالية
+## 6. — /
 
-استكمال الفحص ملفاً بملف للمرشحات التقنية والوثائقية ذات الأولوية، مع إثبات وجود/غياب كل تغيير على Full Platform. بعد ذلك تُنفذ دفعات استيعاب صغيرة قابلة للمراجعة وتُشغّل workflows الداخلية المتاحة فقط، ثم يُحدّث هذا السجل بنتائج SHA والاختبارات.
+`codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` Full Platform:
 
-## 6. مراجعة محتوى أولية — الاقتصاد/هدايا المتجر
-
-تمت مقارنة الملفات الأربعة المتأثرة في `codex/X-MOOD PLATFORM-economy-selective-port-2026-11-19` مباشرة مع نظائرها في Full Platform:
-
-| الملف | نتيجة المطابقة |
 |---|---|
-| `functions/src/store-gifting.ts` | SHA متطابق في الفرعين: `4afa20df18ea190a31fb416eb042f93960ff49b5` — مستوعب بالفعل |
-| `functions/test/store-gifting.test.js` | SHA متطابق في الفرعين: `758c1ccdbae6b7e758313b6e3bcad8d77b6783f9` — مستوعب بالفعل |
-| `functions/test/integration/store-gifting.integration.test.js` | مختلف: الهدف 266 سطراً مقابل 106 في الفرع؛ نسخة الهدف أوسع وتستخدم `vip_monthly` وتضيف سيناريوهات مستفيد ثانٍ/مستخدم ثانٍ. لا تستبدل نسخة الهدف بالأقصر؛ يلزم فحص بقية الفروق وسلوك الاختبار قبل أي قرار |
-| `functions/src/index.ts` | مختلف على نطاق واسع: الهدف 11,955 سطراً مقابل 10,887؛ يبدأ الهدف بتصدير دورة biometric lifecycle، ويحتوي مساراً أحدث وأوسع. لا يُنقل الملف كاملاً من الفرع |
-| `functions/package.json` | مختلف: الهدف 60 سطراً مقابل 57، ويحتوي أوامر اختبار إضافية؛ لا يُستبدل |
-| `lib/screens/shop_screen.dart` | مختلف بفارق صغير؛ الهدف يتضمن فرع تسمية `media_saver` الإضافي. لا يُستبدل |
+| `functions/src/store-gifting.ts` | SHA : `4afa20df18ea190a31fb416eb042f93960ff49b5` — |
+| `functions/test/store-gifting.test.js` | SHA : `758c1ccdbae6b7e758313b6e3bcad8d77b6783f9` — |
+| `functions/test/integration/store-gifting.integration.test.js` | : 266 106 `vip_monthly` / . |
+| `functions/src/index.ts` | : 11,955 10,887 biometric lifecycle . |
+| `functions/package.json` | : 60 57 |
+| `lib/screens/shop_screen.dart` | `media_saver` . |
 
-**قرار هذه المراجعة:** ميزة هدايا المتجر الأساسية واختبار الوحدة موجودان بالفعل في Full Platform. لا حاجة لنقل هذين الملفين. لا يثبت اختلاف اختبار التكامل أن فرع المصدر أفضل؛ النسخة الموجودة في الهدف أطول وتحتاج مراجعة حالات الاختبار تفصيلياً. لم يتم إجراء أي كتابة كود أو دمج من هذا الفرع.
+** :** Full Platform. . . .
 
-## 7. حالة التنفيذ بعد هذه الدفعة
+## 7.
 
-- تم توثيق السياسة في commit: `e4b66a283b343b74e0d2ba48f9004f75b8c10737`.
-- تم توثيق سجل المقارنة الأولي في commit: `bb74d9ea44ccd61f275c5504c247283510359af6`.
-- لم تُشغّل اختبارات في هذه الدفعة؛ تغييراتها توثيقية فقط.
-- لا توجد فروع مصنفة للحذف النهائي حتى الآن.
+- commit: `e4b66a283b343b74e0d2ba48f9004f75b8c10737`.
+- commit: `bb74d9ea44ccd61f275c5504c247283510359af6`.

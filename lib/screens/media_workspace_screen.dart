@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
@@ -17,8 +18,9 @@ class MediaWorkspaceScreen extends StatelessWidget {
         body: ListView(
           padding: const EdgeInsets.all(16),
           children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
             const Text(
-              'مساحة مستقلة للتعاون الإعلاني والإنتاجي والتواصل مع إدارة X-MOOD PLATFORM.',
+              'مساحة مستقلة للتعاون الإعلاني والإنتاجي والتواصل مع إدارة X-Mood-Platform.',
               style: TextStyle(fontSize: 16),
             ),
             const SizedBox(height: 16),
@@ -28,7 +30,7 @@ class MediaWorkspaceScreen extends StatelessWidget {
               enabled: kIsWeb,
               subtitle: kIsWeb
                   ? 'بوابة الويب: مراجعة العقود والاتفاقيات والتوقيع الإلكتروني حصراً'
-                  : 'متاح عبر موقع X-MOOD PLATFORM فقط — لا تعرض العقود أو توقعها من التطبيق',
+                  : 'متاح عبر موقع X-Mood-Platform فقط — لا تعرض العقود أو توقعها من التطبيق',
               onTap: kIsWeb ? () => Navigator.of(context).push(
                 MaterialPageRoute<void>(builder: (_) => const MyContractsScreen()),
               ) : null,
@@ -46,7 +48,7 @@ class MediaWorkspaceScreen extends StatelessWidget {
             ),
             _WorkspaceEntry(
               icon: Icons.movie_creation_outlined,
-              title: 'انضم إلى صُنّاع X-MOOD PLATFORM',
+              title: 'انضم إلى صُنّاع X-Mood-Platform',
               subtitle: 'تقديم ملف العضوية أو الترشيح للإشراف عبر موقع الويب حصراً',
               enabled: kIsWeb,
               onTap: kIsWeb ? () => Navigator.of(context).push(

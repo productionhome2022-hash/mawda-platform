@@ -86,3 +86,20 @@ test("Flutter privacy notice version and body hash match the backend policy cons
     PRIVACY_POLICY_SHA256,
   );
 });
+
+
+test("Firestore persistence, status response and Flutter gate use one policy hash field contract", () => {
+  const backendEntry = fs.readFileSync(
+    path.join(__dirname, "../src/index.ts"),
+    "utf8",
+  );
+  const flutterGate = fs.readFileSync(
+    path.join(__dirname, "../../lib/screens/auth_gate.dart"),
+    "utf8",
+  );
+  assert.match(backendEntry, /policyHash:\s*acknowledgement\.policyHash/);
+  assert.match(backendEntry, /data\.policyHash\s*===\s*PRIVACY_POLICY_HASH/);
+  assert.match(backendEntry, /policyHash:\s*PRIVACY_POLICY_HASH/);
+  assert.match(flutterGate, /data\['policyHash'\]\s*==\s*x_moodPrivacyPolicyHash/);
+  assert.match(flutterGate, /'policyHash':\s*x_moodPrivacyPolicyHash/);
+});

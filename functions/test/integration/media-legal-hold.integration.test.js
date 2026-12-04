@@ -1,10 +1,23 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const { randomUUID } = require("node:crypto");
+
+// Set the isolated emulator target before importing Firebase Admin or media services.
+const projectId = process.env.GCLOUD_PROJECT || "demo-x-mood-platform-legal-hold";
+const rawStorageEmulatorHost = process.env.FIREBASE_STORAGE_EMULATOR_HOST ?? "127.0.0.1:9199";
+process.env.STORAGE_EMULATOR_HOST = `http://${rawStorageEmulatorHost.replace("https://", "").replace("http://", "")}`;
+process.env.GCLOUD_PROJECT = projectId;
+process.env.FIREBASE_CONFIG = JSON.stringify({
+  projectId, storageBucket: `${projectId}.appspot.com`,
+});
+const { initializeApp, getApps } = require("firebase-admin/app");
+if (getApps().length === 0) {
+  initializeApp({ projectId, storageBucket: `${projectId}.appspot.com` });
+}
 const { Timestamp, getFirestore } = require("firebase-admin/firestore");
 const { placeMediaLegalHold, releaseMediaLegalHold, listActiveMediaLegalHolds, reviewMediaLegalHold } = require("../../lib/index");
 const { runChatMediaRetentionSweep } = require("../../lib/retention");
 const { mediaBucket } = require("../../lib/media");
-const { randomUUID } = require("node:crypto");
 
 const db = getFirestore();
 const headRef = db.collection("adminAuditChainHeads").doc("ownerReview");

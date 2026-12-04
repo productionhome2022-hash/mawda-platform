@@ -38,4 +38,4 @@ Scope: unique UNMATCHED candidates 97–108 (12 commits).
 - No prices, coin amounts, entitlements, wallet arithmetic, production resources or Firebase settings were changed.
 
 ## Safety decision
-These edits are limited to display strings and server-generated copy. The old branch's malformed Arabic prefix 'الBetaCoins' was not copied; the canonical product spelling was inserted with natural Arabic phrasing. Continue with the next candidate range.
+These edits are limited to display strings and server-generated copy. The old branch's malformed Arabic prefix ' BetaCoins' was not copied; the canonical product spelling was inserted with natural Arabic phrasing. Continue with the next candidate range.

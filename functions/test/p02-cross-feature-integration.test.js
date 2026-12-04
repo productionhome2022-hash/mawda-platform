@@ -6,8 +6,8 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 
-process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-X-MOOD PLATFORM-p02-int";
-process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-X-MOOD PLATFORM-p02-int";
+process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-x-mood-platform-p02-int";
+process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-x-mood-platform-p02-int";
 
 describe("P02 Cross-Feature Policy, Media Limits, Retention & Exported Handlers Integration", () => {
   it("loads compiled functions/lib/index.js and verifies high-risk domains are exported", () => {

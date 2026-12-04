@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -50,7 +51,7 @@ class _OwnerProductionApplicationsScreenState extends State<OwnerProductionAppli
     final note = await showDialog<String>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('قرار مراجعة طلب صُنّاع X-MOOD PLATFORM'),
+        title: const Text('قرار مراجعة طلب صُنّاع X-Mood-Platform'),
         content: TextField(
           controller: controller,
           minLines: 3,
@@ -88,10 +89,11 @@ class _OwnerProductionApplicationsScreenState extends State<OwnerProductionAppli
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
-      title: const Text('طلبات صُنّاع X-MOOD PLATFORM'),
+      title: const Text('طلبات صُنّاع X-Mood-Platform'),
       actions: [IconButton(onPressed: _loading ? null : _load, icon: const Icon(Icons.refresh))],
     ),
     body: Column(children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
       if (_error != null) Padding(padding: const EdgeInsets.all(12), child: Text(_error!, style: TextStyle(color: Theme.of(context).colorScheme.error))),
       if (_loading) const LinearProgressIndicator(),
       Expanded(

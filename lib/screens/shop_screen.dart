@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
@@ -37,7 +38,7 @@ class _ShopScreenState extends State<ShopScreen> {
 
   Future<void> _purchase(Map<String, dynamic> item) async {
     final itemId = item['itemId'] as String?;
-    final name = item['name'] as String? ?? 'عنصر X-MOOD PLATFORM';
+    final name = item['name'] as String? ?? 'عنصر X-Mood-Platform';
     final price = (item['priceCoins'] as num?)?.toInt() ?? 0;
     final catalogVersion = (item['version'] as num?)?.toInt() ?? 0;
     if (itemId == null || itemId.isEmpty || price <= 0 ||
@@ -50,6 +51,7 @@ class _ShopScreenState extends State<ShopScreen> {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
             Text('سيتم خصم $price BetaCoins من محفظتك مقابل "$name"، ومنح الاستحقاق عبر الخادم.'),
           ],
         ),
@@ -146,7 +148,7 @@ class _ShopScreenState extends State<ShopScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('متجر X-MOOD PLATFORM'),
+        title: const Text('متجر X-Mood-Platform'),
         actions: [
           IconButton(
             tooltip: 'سجل الاستحقاقات المجانية',
@@ -199,7 +201,7 @@ class _ShopScreenState extends State<ShopScreen> {
                     Icon(Icons.shopping_bag_outlined, size: 56),
                     SizedBox(height: 16),
                     Text(
-                      'يجري تجهيز متجر X-MOOD PLATFORM.',
+                      'يجري تجهيز متجر X-Mood-Platform.',
                       style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
                     ),
                     SizedBox(height: 8),
@@ -260,7 +262,7 @@ class _ShopScreenState extends State<ShopScreen> {
                   ),
                 ),
               ...visibleItems.map((item) {
-                final name = item['name'] as String? ?? 'عنصر من X-MOOD PLATFORM';
+                final name = item['name'] as String? ?? 'عنصر من X-Mood-Platform';
                 final description = item['description'] as String? ?? '';
                 final category = item['category'] as String? ?? 'feature';
                 final price = (item['priceCoins'] as num?)?.toInt() ?? 0;

@@ -1,42 +1,37 @@
-# المرحلة السادسة — إصلاح تكامل مشتقات الوسائط وتدقيق حدود الوسائط والاقتصاد
 
-التاريخ: 2026-11-26  
-المستودع: `productionhome2022-hash/x-mood-platform`  
-الفرع الوحيد: `codex/X-MOOD PLATFORM-full-platform-implementation`  
-المرجعان الحاكمان: `FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md` و`FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
+: 2026-11-26
+: `productionhome2022-hash/x-mood-platform`
+: `codex/X-MOOD PLATFORM-full-platform-implementation`
+: `FULL_PLATFORM_SINGLE_CANONICAL_TREE_RULE_2026-11-26.md` `FULL_PLATFORM_BRANCH_UNIFICATION_POLICY_2026-11-26.md`
 
-## 1. إصلاحان فعليان في مسار الوسائط
+## 1.
 
-### 1.1 حد مدة الصوت المشتق
+### 1.1
 
-التحقق السابق في `validateScannerVerdict` كان يسمح بوجود مشتق صوتي دون `durationMs`، وكان يرفض metadata المدة للصوت بدلاً من فرض حد زمني. هذا يعني أن حد 60 ثانية لم يكن مثبتاً في callback الخاص بالمشتق الصوتي العام، حتى لو كانت حدود الحجم مطبقة في upload intake.
+`validateScannerVerdict` `durationMs` metadata . 60 callback upload intake.
 
-التغيير:
-- أصبح callback يشترط مدة صحيحة مقاسة من decoder/transcoder الموثوق لكل مشتق صوتي.
-- الحد الأعلى 60,000 ms.
-- يرفض المدة المفقودة، والصفر، والسالب، والقيمة غير الصحيحة، وأي مدة فوق 60 ثانية.
-- لا يعتمد على ادعاء العميل.
-- أضيفت اختبارات الحد المسموح 60 ثانية وحالات الرفض.
+- callback decoder/transcoder .
+- 60,000 ms.
+- 60 .
+- 60 .
 
-### 1.2 عدم تطابق إصدار معالج الصوت
+### 1.2
 
-كان `media-scanner.ts` و`media-derivative-contract.ts` يعتمدان `ffmpeg-audio-purpose-limit-v2`، بينما `chat-media-policy.ts` كان يشترط `ffmpeg-audio-transcode-v1`. هذا الاختلاف يمنع `resolveChatMediaDeliveryArtifact` من قبول مشتق صوتي صحيح أنشأه المسار المعتمد، وبالتالي يحجب تسليم المرفقات الصوتية الآمنة.
+`media-scanner.ts` `media-derivative-contract.ts` `ffmpeg-audio-purpose-limit-v2` `chat-media-policy.ts` `ffmpeg-audio-transcode-v1`. `resolveChatMediaDeliveryArtifact` .
 
-التغيير:
-- توحيد `chat-media-policy.ts` على الإصدار `ffmpeg-audio-purpose-limit-v2`.
-- تحديث fixtures واختبارات التسليم، بما فيها صوت الغرف للضيف، إلى الإصدار نفسه.
-- لا يوجد تغيير في صلاحيات الرفع أو نطاق الضيوف أو مسارات التخزين.
+- `chat-media-policy.ts` `ffmpeg-audio-purpose-limit-v2`.
+- fixtures .
 
-## 2. الملفات وتواقيع Git
+## 2. Git
 
-| الملف | Blob SHA بعد التعديل |
+| | Blob SHA |
 |---|---|
 | `functions/src/media-scanner.ts` | `1eb33770f2acf66e3163a8fc4dcf29f0e42b60d9` |
 | `functions/src/chat-media-policy.ts` | `97f2d2c6f4db21902d50d069d41ae1b01754ce9c` |
 | `functions/test/media-scanner.test.js` | `6a301fa56c0ecb999b776d91702254c2e2079d70` |
 | `functions/test/chat-media-policy.test.js` | `02faaf2725af79bf048f2604c777720969b21240` |
 
-Commits متسلسلة:
+Commits :
 - `79eb5560f64b9fc10995f25fe696f6b42f83973f`
 - `d30e3b82b90925c1448ceec94443d5fc9f68ac51`
 - `239585af8a4ac3032096253bf86a13ff5cb9ef46`
@@ -44,93 +39,77 @@ Commits متسلسلة:
 - `311f54a94ca36d21e9ac6cf87ecdde4961696f67`
 - `95bfe51251d23bfb0be51d5396686c2a1ba2914f`
 
-## 3. تدقيق حدود الوسائط
+## 3.
 
-تمت مطابقة حدود الإدخال في `media-security.ts` مع حدود الدستور:
+`media-security.ts` :
 
-| الفئة | الحد الأعلى المعتمد | موضع التحقق |
 |---|---:|---|
-| الصور الأصلية | 3 MiB | `media-security.ts` |
-| GIF الأصلي | 3 MiB | `media-security.ts` |
-| GIF المشتق | 3 MiB | `media-derivative-contract.ts` وmetadata في `media.ts` |
-| GIF المشتق | 20 ثانية و50 إطاراً | `media-scanner.ts` |
-| الصوت الأصلي | 5 MiB | `media-security.ts` |
-| الصوت المشتق | 5 MiB | `media-derivative-contract.ts` وmetadata في `media.ts` |
-| الصوت المشتق | 60 ثانية | `media-scanner.ts` بعد الإصلاح |
-| الفيديو الأصلي | 25 MiB | `media-security.ts` |
-| الفيديو المشتق | 15 MiB وحتى 90 ثانية | `media-derivative-contract.ts` و`media-scanner.ts` وmetadata في `media.ts` |
-| PDF | 20 MiB، للمالك المثبت فقط | `media-security.ts` و`media-derivative-contract.ts` و`chat-media-policy.ts` |
+| | 3 MiB | `media-security.ts` |
+| GIF | 3 MiB | `media-security.ts` |
+| GIF | 3 MiB | `media-derivative-contract.ts` metadata `media.ts` |
+| GIF | 20 50 | `media-scanner.ts` |
+| | 5 MiB | `media-security.ts` |
+| | 5 MiB | `media-derivative-contract.ts` metadata `media.ts` |
+| | 60 | `media-scanner.ts` |
+| | 25 MiB | `media-security.ts` |
+| | 15 MiB 90 | `media-derivative-contract.ts` `media-scanner.ts` metadata `media.ts` |
+| PDF | 20 MiB | `media-security.ts` `media-derivative-contract.ts` `chat-media-policy.ts` |
 
-ملاحظات:
-- `media.ts` يعيد قراءة metadata الفعلية للمشتق ويتحقق من الحجم الفعلي مقابل العقد؛ لا يعتمد فقط على callback.
-- `media-quota.ts` يطبق حصصاً تشغيلية مستقلة للرفع المتزامن واليومي؛ ليست بديلاً عن الحدود القصوى لكل ملف.
-- مسار البيومتري يفرض سياسة أكثر تخصيصاً: صوت البيومتري 5 MiB و20 ثانية، وفيديو البيومتري 25 MiB و3–5 ثوانٍ. هذه قيود تحقق بيومتري خاصة وليست استبدالاً لحدود المرفقات العامة.
-- اختبارات `media-security.test.js` تغطي حدود الحجم لكل MIME، واختبارات `media-scanner.test.js` تغطي GIF/video والآن الصوت. لا تزال هناك حاجة إلى تشغيل suite فعلياً عبر CI.
+- `media.ts` metadata callback.
+- `media-quota.ts` .
+- : 5 MiB 20 25 MiB 3–5 . .
+- `media-security.test.js` MIME `media-scanner.test.js` GIF/video . suite CI.
 
-## 4. التسوية الجماعية والمحفظة — الحالة الآمنة
+## 4. —
 
-المثبت في Full Platform:
-- حساب التكلفة وتقسيم الحصص وحساب مدة الفوترة موجود في `group-call-economy.ts`.
-- مدة مكالمة الغرفة ثابتة: صوت 5 دقائق وفيديو 3 دقائق، مستقلة عن التسعير، في `call-usage-policy.ts`.
-- لقطة السعر التي ينشئها `startCall` هي `testPricingSnapshot` فقط، موسومة `test_only` و`billingEnabled:false`.
-- `isGroupCallBillingCollectionEnabled` يعيد `false` دائماً.
-- لا يوجد خصم محفظة أو قيد debit أو settlement receipt في `endCall` أو `expireCallIfDurationElapsed`.
-- لذلك لم يتم تفعيل التحصيل ولم يتم إنشاء خصم وهمي.
+Full Platform:
+- `group-call-economy.ts`.
+- : 5 3 `call-usage-policy.ts`.
+- `startCall` `testPricingSnapshot` `test_only` `billingEnabled:false`.
+- `isGroupCallBillingCollectionEnabled` `false` .
+- debit settlement receipt `endCall` `expireCallIfDurationElapsed`.
 
-ما لم يُغلق بعد:
-- لا يوجد قرار مالي موثق مكتمل يجيز التحصيل الفعلي ويحدد كل شروط الرصيد غير الكافي، الحجز، الاسترداد والإلغاء، وتوقيت الاستحقاق.
-- لا يوجد مسار settlement خادمي متصل بدورة نهاية المكالمة.
-- حقل `groupCallPricingSnapshot` الذي تقرؤه واجهات الموافقة يختلف عن `testPricingSnapshot` الذي يكتبه `startCall`. لا يجوز دمجهما؛ الدمج سيحوّل سعر اختبار إلى تفويض مالي.
-- لا تُنشأ موافقات أو قيود محفظة حقيقية قبل قرار المالك. تبقى هذه فجوة تصميم/قرار وليست فجوة يجوز تجاوزها برمجياً.
+- settlement .
+- `groupCallPricingSnapshot` `testPricingSnapshot` `startCall`. .
+- Super Owner. / .
 
-## 5. البيومتري والإعلانات والحوكمة
+## 5.
 
-### البيومتري
-- مصدر lifecycle يستخدم جلسة المالك مع MFA حديثة للقرارات، وسجل تدقيق append-only، وربط الأدلة بالطلب والعضو.
-- توجد دورة ثلاث محاولات، وانتظار شهر تقويمي بين الرفض وإعادة المحاولة، وإغلاق نهائي بعد الرفض الثالث.
-- توجد اختبارات Unit وIntegration لمراحل الفيديو والصوت والمراجعة والمكافأة والحذف.
-- هذه الجولة كانت تدقيقاً مصدرياً فقط؛ لم تشغل اختبارات البيومتري.
+- lifecycle Super Owner MFA append-only .
+- Unit Integration .
 
-### الإعلانات
-- اختيار الإعلان المميز يشترط النشر وموافقة المالك وعدم السحب وتأكيد الدفع وموافقة المادة الإعلانية ونافذة زمنية صالحة.
-- جغرافيا الاستهداف لها بوابة مشتركة في `featuredAdTargetsGeography`.
-- السجل المالي اليدوي لإعلانات Featured Ads محكوم بسياسة دفع مالك صريحة وإعادة محاولة idempotent.
-- لا توجد موافقة هنا على تشغيل دفع آلي أو إجراء مالي حي.
+- Super Owner .
+- `featuredAdTargetsGeography`.
+- Featured Ads idempotent.
 
-### الحوكمة
-- الأدوار الإعلانية المتخصصة محصورة في عائلات صلاحياتها، مع منع صلاحيات المالك والمنصة والمالية.
-- اختبارات الحوكمة تغطي الصلاحيات الدقيقة والنطاق الزمني ونطاق المورد ومنع التكرار والتصعيد.
-- هذه مراجعة للكود والاختبارات الموجودة، وليست اعتماداً نهائياً لكل وثائق الحوكمة التاريخية.
+- Super Owner .
 
-## 6. استكمال الأدلة التاريخية المتاحة
+## 6.
 
-تمت إعادة قراءة سجلات موجودة داخل الشجرة الحالية، منها:
-- `SEMANTIC_TRIAGE_BATCH_001/002/003`: أول 15 من 1,665 مرشحاً غير مطابق، وجميع السلوكيات الخمسة عشر مصنفة موجودة أو مستبدلة في الشجرة وفق الأدلة المسجلة.
-- `SEMANTIC_REVIEW_BATCH_024_ROOM_CALL_DISCOVERY_AND_CONSENT`: ستة تغييرات تاريخية مرتبطة بالموافقة المالية كانت غائبة/غير متوافقة مع إبقاء التحصيل معطلاً؛ لا يجوز نقلها منفردة.
-- `SEMANTIC_REVIEW_BATCH_027_CALL_DURATION_AD_PAYMENTS`: يسجل وجود مدد مكالمات الغرف الثابتة وسياسة دفع إعلانات المالك.
-- `SEMANTIC_REVIEW_CATCHUP_049_060_BIOMETRIC`: مراجعة 12 مرشحاً بيومترياً؛ السلوكيات مدمجة أو مستبدلة، مع توثيق تفصيل سياسة العبارة الصوتية.
-- `SEMANTIC_REVIEW_BATCH_029_MANUAL_ADVERTISER_PAYMENTS`: يحتوي تحديث مصالحة لاحقاً يصحح حكم النسخة الأولية؛ بعد HEAD الأحدث، مسار `recordFeaturedAdFinancialEvent` وسياسة الدفع اليدوي موجودان.
+- `SEMANTIC_TRIAGE_BATCH_001/002/003`: 15 1,665 .
+- `SEMANTIC_REVIEW_BATCH_024_ROOM_CALL_DISCOVERY_AND_CONSENT`: / .
+- `SEMANTIC_REVIEW_BATCH_027_CALL_DURATION_AD_PAYMENTS`: Super Owner.
+- `SEMANTIC_REVIEW_CATCHUP_049_060_BIOMETRIC`: 12 .
+- `SEMANTIC_REVIEW_BATCH_029_MANUAL_ADVERTISER_PAYMENTS`: HEAD `recordFeaturedAdFinancialEvent` .
 
-هذه السجلات تغطي دفعات منتقاة من أصل 1,665 مرشحاً فقط؛ لا تمثل مراجعة كاملة لكل الالتزامات الفريدة في الفروع التاريخية الـ33.
+1,665 33.
 
-## 7. الاختبارات والقيود
+## 7.
 
-- أضيفت اختبارات حد مدة الصوت 60 ثانية ورفض المدة المفقودة/المتجاوزة/غير الصحيحة.
-- تم تحديث اختبارات مطابقة إصدار معالج الصوت.
-- لم تُشغّل الاختبارات في هذه الجلسة؛ أدوات GitHub المتاحة لا توفر تشغيل workflow_dispatch، وقراءة commit status لم تُظهر checks.
-- لا يوجد ادعاء نجاح Build أو Test أو Emulator أو قبول جهاز.
-- لم يحدث تعديل Firebase إنتاجي، نشر، تحصيل، أو تغيير سياسة احتفاظ حية.
-- لم يُمس مختبر 5000 شخصية.
+- 60 / / .
+- GitHub workflow_dispatch commit status checks.
+- Build Test Emulator .
+- Firebase .
+- 5000 .
 
-## 8. المتبقي الإلزامي
+## 8.
 
-1. مراجعة كل 1,665 مرشحاً تاريخياً بالترتيب وتوثيق تصنيف كل commit وملف واعتماديته، وليس الاكتفاء بالدفعات المنتقاة.
-2. استكمال مقارنة جميع الفروع الـ33، بما فيها فرع عدم وجود common ancestor، مع فحص tree/blob والتاريخ.
-3. تشغيل CI على Full Platform والتحقق من نتائج build/unit/emulator/media/biometric.
-4. حسم سياسة settlement الجماعية بقرار مالك قبل بناء أي تحصيل، مع إبقاء البوابة مغلقة.
-5. استكمال تدقيق Media Saver من العميل إلى callable والتحقق من الاستحقاق عند كل حفظ محلي، دون تمديد الاحتفاظ الخادمي.
-6. إبقاء كل الفروع التاريخية إلى أن يثبت حفظ كل محتواها وموافقة المالك على الحذف.
+1. 1,665 commit .
+2. 33 common ancestor tree/blob .
+3. CI Full Platform build/unit/emulator/media/biometric.
+4. settlement .
+5. Media Saver callable .
+6. Super Owner .
 
-## 9. الخلاصة
+## 9.
 
-تم إصلاح فجوتين محددتين في سلسلة الصوت الآمن: حد المدة وتطابق إصدار المعالج. بقية مسارات الاقتصاد والبيومتري والإعلانات والحوكمة تمت مراجعتها على مستوى المصادر والاختبارات الموجودة، لكنها لم تُقبل نهائياً باختبارات تشغيلية. لم تكتمل بعد مطابقة جميع الالتزامات التاريخية ولا التسوية المالية الحقيقية، ولا يجوز الادعاء بعكس ذلك.

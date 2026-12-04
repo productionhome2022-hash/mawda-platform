@@ -86,15 +86,15 @@ test("late finalized media is deleted only when its exact object path is recorde
 
 test("production retention requires explicit enablement and an exact project allowlist", () => {
   const { canRunRetentionJobs } = require("../lib/retention");
-  assert.equal(canRunRetentionJobs("X-MOOD PLATFORM-production", false, "X-MOOD PLATFORM-production"), false);
-  assert.equal(canRunRetentionJobs("X-MOOD PLATFORM-production", true, ""), false);
-  assert.equal(canRunRetentionJobs("X-MOOD PLATFORM-production", true, "another-project"), false);
-  assert.equal(canRunRetentionJobs("X-MOOD PLATFORM-production", true, "X-MOOD PLATFORM-production"), true);
+  assert.equal(canRunRetentionJobs("mawda-app-2026", false, "mawda-app-2026"), false);
+  assert.equal(canRunRetentionJobs("mawda-app-2026", true, ""), false);
+  assert.equal(canRunRetentionJobs("mawda-app-2026", true, "another-project"), false);
+  assert.equal(canRunRetentionJobs("mawda-app-2026", true, "mawda-app-2026"), true);
 });
 
 test("non-production retention still requires explicit enablement", () => {
   const { canRunRetentionJobs } = require("../lib/retention");
-  assert.equal(canRunRetentionJobs("demo-X-MOOD PLATFORM-retention", false, ""), false);
-  assert.equal(canRunRetentionJobs("demo-X-MOOD PLATFORM-retention", true, ""), true);
+  assert.equal(canRunRetentionJobs("demo-x-mood-platform-retention", false, ""), false);
+  assert.equal(canRunRetentionJobs("demo-x-mood-platform-retention", true, ""), true);
   assert.equal(canRunRetentionJobs("mawda-app-2026", true, ""), false);
 });

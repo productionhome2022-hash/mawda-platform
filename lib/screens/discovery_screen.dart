@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 
@@ -39,7 +40,7 @@ class _DiscoveryScreenState extends State<DiscoveryScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('اكتشف أعضاء X-MOOD PLATFORM'),
+        title: const Text('اكتشف أعضاء X-Mood-Platform'),
         actions: [
           IconButton(
             tooltip: 'تحديث',
@@ -59,6 +60,7 @@ class _DiscoveryScreenState extends State<DiscoveryScreen> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                   const Text('تعذر تحميل قائمة الاكتشاف.'),
                   TextButton(onPressed: _refresh, child: const Text('إعادة المحاولة')),
                 ],
@@ -78,7 +80,7 @@ class _DiscoveryScreenState extends State<DiscoveryScreen> {
               itemBuilder: (context, index) {
                 final member = members[index];
                 final uid = member['uid'] as String? ?? member['userId'] as String? ?? '';
-                final name = member['displayName'] as String? ?? 'عضو X-MOOD PLATFORM';
+                final name = member['displayName'] as String? ?? 'عضو X-Mood-Platform';
                 final username = member['username'] as String? ?? '';
                 final avatarUrl = member['avatarUrl'] as String?;
                 final boosted = member['isBoosted'] == true;

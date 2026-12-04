@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'chat_room_screen.dart';
@@ -69,6 +70,7 @@ class _RoomsScreenState extends State<RoomsScreen> {
           return AlertDialog(
             title: const Text('استئجار غرفة خاصة'),
             content: SizedBox(width: 420, child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
               TextField(controller: name, decoration: const InputDecoration(labelText: 'اسم الغرفة')),
               TextField(controller: capacity, keyboardType: TextInputType.number,
                 decoration: const InputDecoration(labelText: 'السعة (5 إلى 1000)')),
@@ -356,7 +358,7 @@ class _RoomsScreenState extends State<RoomsScreen> {
       leading: CircleAvatar(
         child: Icon(joined ? Icons.forum_outlined : Icons.meeting_room_outlined),
       ),
-      title: Text(room['name'] as String? ?? 'غرفة X-MOOD PLATFORM'),
+      title: Text(room['name'] as String? ?? 'غرفة X-Mood-Platform'),
       subtitle: Text(
         '${room['kind'] == 'private' ? 'خاصة' : 'عامة'}'
         ' • الأعضاء: $count${capacity > 0 ? ' / $capacity' : ''}',

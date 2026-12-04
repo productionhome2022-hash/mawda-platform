@@ -19,7 +19,7 @@ let env;
 
 test.before(async () => {
   env = await initializeTestEnvironment({
-    projectId: "demo-X-MOOD PLATFORM-rules",
+    projectId: "demo-x-mood-platform-rules",
     firestore: {
       rules: readFileSync(resolve(__dirname, "../../../firestore.rules"), "utf8"),
     },
@@ -168,6 +168,7 @@ test("featured-ad viewing, reward-policy, campaign-version, financial-ledger and
   const protectedPaths = [
     "featuredAdCampaigns/campaign-12345678",
     "featuredAdViewingSessions/00000000-0000-4000-8000-000000000001",
+    "activeFeaturedAdViewingSessions/alice",
     "users/alice/featuredAdRewardDays/2026-11-23",
     "featuredAdCampaignMembers/alice_campaign-12345678",
     "platformSettings/featuredAdRewardPolicy",

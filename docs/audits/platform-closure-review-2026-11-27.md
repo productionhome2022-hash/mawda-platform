@@ -87,7 +87,7 @@ Platform revision checked out by the lab: `dc335e3386fc2241cc16a4c36eeea55f4c6ed
 - The 500, 1,000, 2,500 and 5,000 persona transfer/message tiers passed. At 5,000, the report recorded 2,500 transfers, 2,500 idempotent replays, 5,000 direct messages, 5,000 received messages, zero transfer/message errors and complete coverage for that scenario.
 - The subsequent lifecycle stage provisioned premium entitlements for 5,000 personas, then failed on the first store purchase call.
 - The harness calls `setStoreCatalogItem` to publish `vip_monthly`, but discards the returned catalog version. It then calls `purchaseStoreItem` with `itemId`, `requestId` and `expectedPriceCoins` only.
-- Current `purchaseStoreItem` requires `expectedCatalogVersion` as a positive safe integer and throws `invalid-argument` when absent. The logged error is `بيانات شراء العنصر أو إصدار الكتالوج غير صالحة.`
+- Current `purchaseStoreItem` requires `expectedCatalogVersion` as a positive safe integer and throws `invalid-argument` when absent. The logged error is ` .`
 - The machine-readable report shows `premiumEntitlementsProvisioned: 5000`, while all later lifecycle stages remain zero.
 
 Classification: stale simulation-harness request shape versus the current versioned store-purchase contract. The platform compile and earlier wallet/message scenarios did not fail. The lifecycle did not proceed far enough to validate subsequent stages. Correct the harness by capturing the version returned by `setStoreCatalogItem` and passing that exact version as `expectedCatalogVersion`; do not weaken the platform's version check. No additional 5,000-persona simulation was run or authorized by this review.

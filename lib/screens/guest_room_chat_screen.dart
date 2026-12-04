@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'dart:async';
 import 'dart:typed_data';
 import 'package:cloud_functions/cloud_functions.dart';
@@ -239,6 +240,7 @@ class _GuestRoomChatScreenState extends State<GuestRoomChatScreen> {
     return Card(child: Padding(
       padding: const EdgeInsets.all(12),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
         Text(sender, style: Theme.of(context).textTheme.labelSmall),
         const SizedBox(height: 4), SelectableText(item['content'] as String? ?? ''),
       ]),

@@ -5,7 +5,7 @@ import { validateGroupCallEntitlementPolicy, isGroupCallBillingCollectionEnabled
 import { assertPlatformRoleCapacity, platformRoleCapacity, PLATFORM_ROLE_CAPACITY, type NumberedPlatformRole } from "./platform-role-identities";
 import { getApps, initializeApp } from "firebase-admin/app";
 import { validateCallRequest, validateCallSignal, canTransitionCall, isCallMemberBusyInSession, CALL_RING_TIMEOUT_MS, CALL_SIGNAL_MAX_AGE_MS, CALL_SIGNAL_MAX_PER_CALLER } from "./call-signaling";
-import { validatex_moodTurnUrls } from "./X-MOOD PLATFORM-media-plane";
+import { validatex_moodTurnUrls } from "./x_mood_media_plane";
 import { getAuth, type UserRecord } from "firebase-admin/auth";
 import { getMessaging } from "firebase-admin/messaging";
 import { getStorage } from "firebase-admin/storage";
@@ -289,14 +289,14 @@ async function sendPushToMember(
     });
     if (staleTokens > 0) await batch.commit();
   } catch (error) {
-    logger.warn("X-MOOD PLATFORM push notification delivery failed", { recipientUid: uid, error });
+    logger.warn("X-Mood-Platform push notification delivery failed", { recipientUid: uid, error });
   }
 }
 function requireWebPortalAccess(request: { app?: { appId?: string } | null }): void {
   if (!isAllowedLegalPortalAppId(request.app?.appId, x_moodLegalPortalAppIds.value())) {
     throw new HttpsError(
       "failed-precondition",
-      "هذه الخدمة متاحة حصراً عبر بوابة X-MOOD PLATFORM على الويب.",
+      "هذه الخدمة متاحة حصراً عبر بوابة X-Mood-Platform على الويب.",
     );
   }
 }
@@ -863,7 +863,7 @@ export const getPrivacyAcknowledgementStatus = onCall(async (request) => {
 
 
 /**
- * Completes a verified member's X-MOOD PLATFORM profile.
+ * Completes a verified member's X-Mood-Platform profile.
  * The profile, unique username reservation, 500-coin email reward and
  * immutable wallet ledger entry are created atomically by the trusted server.
  * Registration is closed until the owner explicitly configures minimumAge at
@@ -1547,7 +1547,7 @@ export const setMemberProfileMedia = onCall(async (request) => {
 });
 
 
-/** Reverts one selected custom profile image to the built-in X-MOOD PLATFORM default. */
+/** Reverts one selected custom profile image to the built-in X-Mood-Platform default. */
 export const resetMemberProfileMedia = onCall(async (request) => {
   const uid = requireAuthenticatedUid(request.auth?.uid);
   const slot = request.data?.slot;
@@ -1698,7 +1698,7 @@ export const listMemberStories = onCall(async (request) => {
     return [{
       storyId: doc.id,
       ownerUid,
-      displayName: typeof owner.displayName === "string" ? owner.displayName : "X-MOOD PLATFORM Member",
+      displayName: typeof owner.displayName === "string" ? owner.displayName : "X-Mood-Platform Member",
       mediaId: data.mediaId,
       createdAt: data.createdAt instanceof Timestamp ? data.createdAt.toMillis() : null,
       expiresAt: data.expiresAt instanceof Timestamp ? data.expiresAt.toMillis() : null,
@@ -2565,9 +2565,9 @@ export const sendOwnerLiveStream = onCall(async (request) => {
       recipientUid = peer;
       transaction.create(messageRef, {
         messageId, chatId: input.targetId, senderUid: actorUid, recipientUid: peer,
-        text: input.title || "بث مباشر من مالك منصة X-MOOD PLATFORM",
+        text: input.title || "بث مباشر من مالك منصة X-Mood-Platform",
         type: "live_stream", liveStream, isPlatformOwnerMessage: true,
-        senderLabel: "إدارة منصة X-MOOD PLATFORM", createdAt: now,
+        senderLabel: "إدارة منصة X-Mood-Platform", createdAt: now,
       });
       transaction.set(chatRef, {
         lastMessageAt: now, lastMessageId: messageId, lastMessageSenderUid: actorUid,
@@ -2577,7 +2577,7 @@ export const sendOwnerLiveStream = onCall(async (request) => {
       transaction.create(notificationRef, {
         notificationId: "live_" + messageId, type: "owner_live_stream",
         senderUid: actorUid, chatId: input.targetId, messageId,
-        title: "بث مباشر من مالك X-MOOD PLATFORM",
+        title: "بث مباشر من مالك X-Mood-Platform",
         body: "أرسل مالك المنصة رابط بث مباشر في محادثتك.",
         isRead: false, createdAt: now,
       });
@@ -2616,9 +2616,9 @@ export const sendOwnerLiveStream = onCall(async (request) => {
       roomId = input.targetId;
       transaction.create(messageRef, {
         messageId, senderUid: actorUid,
-        content: input.title || "بث مباشر من مالك منصة X-MOOD PLATFORM",
+        content: input.title || "بث مباشر من مالك منصة X-Mood-Platform",
         type: "live_stream", liveStream, isPlatformOwnerMessage: true,
-        senderLabel: "إدارة منصة X-MOOD PLATFORM", isDeleted: false, createdAt: now,
+        senderLabel: "إدارة منصة X-Mood-Platform", isDeleted: false, createdAt: now,
       });
     }
     transaction.create(auditRef, {
@@ -2631,7 +2631,7 @@ export const sendOwnerLiveStream = onCall(async (request) => {
   });
   if (!result.idempotentReplay) {
     if (recipientUid) {
-      await sendPushToMember(recipientUid, "بث مباشر من مالك X-MOOD PLATFORM",
+      await sendPushToMember(recipientUid, "بث مباشر من مالك X-Mood-Platform",
         "أرسل مالك المنصة رابط بث مباشر في محادثتك.",
         { type: "owner_live_stream", chatId: input.targetId, messageId });
     } else if (roomId !== null) {
@@ -2639,7 +2639,7 @@ export const sendOwnerLiveStream = onCall(async (request) => {
       try {
         const members = await db.collection("rooms").doc(broadcastRoomId).collection("members").limit(1000).get();
         await Promise.all(members.docs.map((member) =>
-          sendPushToMember(member.id, "بث مباشر من مالك X-MOOD PLATFORM",
+          sendPushToMember(member.id, "بث مباشر من مالك X-Mood-Platform",
             "أرسل مالك المنصة بثاً مباشراً في غرفتك.",
             { type: "owner_live_stream", roomId: broadcastRoomId, messageId })));
       } catch (error) {
@@ -2785,14 +2785,14 @@ export const sendDirectMessage = onCall(async (request) => {
         chatId,
         messageId,
         title: "رسالة جديدة",
-        body: "لديك رسالة جديدة. افتح X-MOOD PLATFORM لقراءتها.",
+        body: "لديك رسالة جديدة. افتح X-Mood-Platform لقراءتها.",
         isRead: false,
         createdAt,
       });
       return { chatId, messageId, replayed: false };
     });
     if (!result.replayed) {
-      await sendPushToMember(recipientUid, "رسالة جديدة في X-MOOD PLATFORM", "لديك رسالة جديدة. افتح X-MOOD PLATFORM لقراءتها.",
+      await sendPushToMember(recipientUid, "رسالة جديدة في X-Mood-Platform", "لديك رسالة جديدة. افتح X-Mood-Platform لقراءتها.",
         { type: "direct_message", chatId, messageId });
     }
     return result;
@@ -3050,7 +3050,7 @@ export const getDirectMessages = onCall(async (request) => {
         deletedForRequester: Array.isArray(data.deletedForUids) && data.deletedForUids.includes(uid),
         mediaDeletedForRequester: mediaHiddenForRequester,
         senderLabel: data.isPlatformOwnerMessage === true
-          ? (typeof data.senderLabel === "string" ? data.senderLabel : "إدارة منصة X-MOOD PLATFORM")
+          ? (typeof data.senderLabel === "string" ? data.senderLabel : "إدارة منصة X-Mood-Platform")
           : null,
         isPlatformOwnerMessage: data.isPlatformOwnerMessage === true,
         liveStream: data.liveStream ?? null,
@@ -3137,7 +3137,7 @@ export const getMyDirectChats = onCall(async (request) => {
       peer.displayName,
       peer.fullName,
       peer.username,
-    ].find((value) => typeof value === "string" && value.trim().length > 0) ?? "عضو X-MOOD PLATFORM";
+    ].find((value) => typeof value === "string" && value.trim().length > 0) ?? "عضو X-Mood-Platform";
     return [{
       chatId: chat.document.id,
       peerUid: chat.peerUid,
@@ -3518,7 +3518,7 @@ export const sendOwnerDirectChatMessage = onCall(async (request) => {
     throw new HttpsError("invalid-argument", "بيانات مشاركة المالك أو تسمية الظهور غير صالحة.");
   }
   const labels = {
-    platform_admin: "إدارة منصة X-MOOD PLATFORM",
+    platform_admin: "إدارة منصة X-Mood-Platform",
     super_admin: "Super Owner (مالك المنصة)",
     anonymous: "مجهول",
   } as const;
@@ -3611,7 +3611,7 @@ export const sendOwnerDirectChatMessage = onCall(async (request) => {
         chatId: input.chatId,
         messageId,
         title: senderLabel,
-        body: "لديك رسالة جديدة من إدارة X-MOOD PLATFORM. افتح X-MOOD PLATFORM لقراءتها.",
+        body: "لديك رسالة جديدة من إدارة X-Mood-Platform. افتح X-Mood-Platform لقراءتها.",
         isRead: false,
         createdAt,
       });
@@ -3696,7 +3696,7 @@ export const announceOwnerDirectChatReview = onCall(async (request) => {
     throw new HttpsError("failed-precondition", "المحادثة ليست محادثة ثنائية صالحة للإعلان.");
   }
   const participantUids = [...initialParticipants] as string[];
-  const senderLabel = "إدارة منصة X-MOOD PLATFORM";
+  const senderLabel = "إدارة منصة X-Mood-Platform";
   const messageId = createHash("sha256")
     .update("owner-review-announcement:" + actorUid + ":" + input.chatId + ":" + input.requestId)
     .digest("hex");
@@ -3747,8 +3747,8 @@ export const announceOwnerDirectChatReview = onCall(async (request) => {
             senderLabel,
             chatId: input.chatId,
             messageId,
-            title: "إشعار إداري من X-MOOD PLATFORM",
-            body: "تم نشر إشعار إداري في محادثتك. افتح X-MOOD PLATFORM للاطلاع عليه.",
+            title: "إشعار إداري من X-Mood-Platform",
+            body: "تم نشر إشعار إداري في محادثتك. افتح X-Mood-Platform للاطلاع عليه.",
             isRead: false,
             createdAt: FieldValue.serverTimestamp(),
           });
@@ -3790,8 +3790,8 @@ export const announceOwnerDirectChatReview = onCall(async (request) => {
         senderLabel,
         chatId: input.chatId,
         messageId,
-        title: "إشعار إداري من X-MOOD PLATFORM",
-        body: "تم نشر إشعار إداري في محادثتك. افتح X-MOOD PLATFORM للاطلاع عليه.",
+        title: "إشعار إداري من X-Mood-Platform",
+        body: "تم نشر إشعار إداري في محادثتك. افتح X-Mood-Platform للاطلاع عليه.",
         isRead: false,
         createdAt,
       });
@@ -4074,7 +4074,7 @@ export const getOwnerDirectChatMessages = onCall(async (request) => {
       isDeleted: deleted,
       isPlatformOwnerMessage: data.isPlatformOwnerMessage === true,
       senderLabel: data.isPlatformOwnerMessage === true
-        ? (typeof data.senderLabel === "string" ? data.senderLabel : "إدارة منصة X-MOOD PLATFORM")
+        ? (typeof data.senderLabel === "string" ? data.senderLabel : "إدارة منصة X-Mood-Platform")
         : null,
       type: data.type ?? "text",
       liveStream: data.liveStream ?? null,
@@ -5683,7 +5683,7 @@ export const sendRoomMessage = onCall(async (request) => {
     try {
       const members = await roomRef.collection("members").limit(1000).get();
       await Promise.all(members.docs.filter((member) => member.id !== uid).map((member) =>
-        sendPushToMember(member.id, "رسالة جديدة في غرفة X-MOOD PLATFORM", "هناك رسالة جديدة في إحدى غرفك. افتح X-MOOD PLATFORM لمتابعتها.",
+        sendPushToMember(member.id, "رسالة جديدة في غرفة X-Mood-Platform", "هناك رسالة جديدة في إحدى غرفك. افتح X-Mood-Platform لمتابعتها.",
           { type: "room_message", roomId, messageId })));
     } catch (error) {
       logger.warn("Room push fan-out failed", { roomId, error });
@@ -6493,7 +6493,7 @@ export const listRoomMembers = onCall(async (request) => {
     const moderator = related[count + index]?.data() ?? {};
     return {
       uid: membership.id,
-      displayName: typeof user.displayName === "string" ? user.displayName : "عضو X-MOOD PLATFORM",
+      displayName: typeof user.displayName === "string" ? user.displayName : "عضو X-Mood-Platform",
       username: typeof user.username === "string" ? user.username : "",
       role: membership.data().role ?? "member",
       mutedUntil: membership.data().mutedUntil?.toMillis?.() ?? null,
@@ -6703,7 +6703,7 @@ export const listMemberRooms = onCall(async (request) => {
       (room.data()?.ownerUid === uid && room.data()?.status === "frozen")))
     .map((room) => ({
       roomId: room.id,
-      name: room.data()?.name ?? "غرفة X-MOOD PLATFORM",
+      name: room.data()?.name ?? "غرفة X-Mood-Platform",
       kind: room.data()?.kind ?? "public",
       audience: room.data()?.audience ?? "unknown",
       memberCount: room.data()?.memberCount ?? 0,
@@ -6738,7 +6738,7 @@ export const listMemberRooms = onCall(async (request) => {
       const data = room.data();
       return {
         roomId: room.id,
-        name: data.name ?? "غرفة X-MOOD PLATFORM",
+        name: data.name ?? "غرفة X-Mood-Platform",
         kind: "public",
         audience: data.audience ?? "unknown",
         memberCount: data.memberCount ?? 0,
@@ -6798,6 +6798,7 @@ export const giftStoreItem = onCall(async (request) => {
   const itemRef = db.collection("storeCatalog").doc(itemId);
   const catalogVersionRef = db.collection("storeCatalogVersions").doc(itemId)
     .collection("versions").doc(String(expectedCatalogVersion));
+  // Persisted idempotency namespace: keep stable across display-brand changes.
   const giftId = createHash("sha256").update(
     `X-MOOD PLATFORM-store-gift-v1:${senderUid}:${requestId}`,
   ).digest("hex");
@@ -7178,6 +7179,7 @@ async function executeOwnerEntitlementGrant(
   requestId: string,
   reason: string,
 ): Promise<Record<string, unknown>> {
+  // Persisted idempotency namespace: keep stable across display-brand changes.
   const grantId = createHash("sha256").update(`X-MOOD PLATFORM-owner-grant-v1:${requestId}:${targetUid}`).digest("hex");
   const memberRef = db.collection("users").doc(targetUid);
   const itemRef = db.collection("storeCatalog").doc(itemId);
@@ -8268,13 +8270,13 @@ export const setCoinPurchasePaymentInstructions = onCall(async (request) => {
           "\nالسعر: " + (input.agreedPriceMinor / Math.pow(10, input.currencyExponent)).toFixed(input.currencyExponent) + " " + input.currency +
           "\nالتعليمات: " + input.instructions,
         type: "text", isPlatformOwnerMessage: true,
-        senderLabel: "إدارة منصة X-MOOD PLATFORM", adminMessageType: "coin_purchase_payment_instructions",
+        senderLabel: "إدارة منصة X-Mood-Platform", adminMessageType: "coin_purchase_payment_instructions",
         createdAt: now,
       });
     }
     transaction.set(notificationRef, {
       notificationId, type: "coin_purchase_payment_instructions", senderUid: actorUid,
-      chatId, messageId, title: "تعليمات دفع من مالك X-MOOD PLATFORM",
+      chatId, messageId, title: "تعليمات دفع من مالك X-Mood-Platform",
       body: "أرسل مالك المنصة تعليمات الدفع لطلب BetaCoins. افتح المحادثة للاطلاع عليها.",
       isRead: false, createdAt: now,
     });
@@ -8298,7 +8300,7 @@ export const setCoinPurchasePaymentInstructions = onCall(async (request) => {
       chatId, messageId, instructionsVersion: nextVersion, createdAt: now,
     });
   });
-  await sendPushToMember(requesterUid, "تعليمات دفع من مالك X-MOOD PLATFORM",
+  await sendPushToMember(requesterUid, "تعليمات دفع من مالك X-Mood-Platform",
     "أرسل مالك المنصة تعليمات الدفع لطلب BetaCoins. افتح المحادثة للاطلاع عليها.",
     { type: "coin_purchase_payment_instructions", chatId, messageId });
   return { requestId: input.requestId, status: "payment_instructions_sent", chatId, messageId };
@@ -10179,7 +10181,7 @@ export const submitCreatorProposal = onCall(
 );
 
 
-// Web-only intake for X-MOOD PLATFORM Visual & Advertising Production membership.
+// Web-only intake for X-Mood-Platform Visual & Advertising Production membership.
 // Submission is an application only; it never grants a role or room-creation permission.
 const PRODUCTION_APPLICATIONS = db.collection("productionApplications");
 
@@ -10189,7 +10191,7 @@ export const submitProductionApplication = onCall(
     requireWebPortalAccess(request);
     const actorUid = requireAuthenticatedUid(request.auth?.uid);
     if (request.auth?.token.email_verified !== true) {
-      throw new HttpsError("permission-denied", "يجب توثيق البريد الإلكتروني قبل تقديم طلب صُنّاع X-MOOD PLATFORM.");
+      throw new HttpsError("permission-denied", "يجب توثيق البريد الإلكتروني قبل تقديم طلب صُنّاع X-Mood-Platform.");
     }
     let payload;
     try {
@@ -10283,7 +10285,7 @@ export const reviewOwnerProductionApplication = onCall(
         !Number.isSafeInteger(expectedVersion) || (expectedVersion as number) < 1 ||
         typeof nextStatus !== "string" || !allowed.includes(nextStatus) ||
         note.length < 5 || note.length > 1500) {
-      throw new HttpsError("invalid-argument", "بيانات مراجعة طلب صُنّاع X-MOOD PLATFORM غير مكتملة.");
+      throw new HttpsError("invalid-argument", "بيانات مراجعة طلب صُنّاع X-Mood-Platform غير مكتملة.");
     }
     const ref = PRODUCTION_APPLICATIONS.doc(applicationId);
     const result = await db.runTransaction(async (transaction) => {
@@ -11659,7 +11661,7 @@ export const startCall = onCall(async (request) => {
   if (!result.idempotentReplay) {
     await Promise.all(recipientUids.map((uid) => sendPushToMember(
       uid, input.mode === "video" ? "مكالمة مرئية واردة" : "مكالمة صوتية واردة",
-      "لديك مكالمة واردة في X-MOOD PLATFORM.",
+      "لديك مكالمة واردة في X-Mood-Platform.",
       { type: "incoming_call", callId: input.callId, scope: input.scope, targetId: input.targetId },
     )));
   }
@@ -12144,7 +12146,7 @@ export const getCallIceConfiguration = onCall(
       }
       const expiresAt = Math.floor(Date.now() / 1000) + 15 * 60;
       const username = `${expiresAt}:${uid}`;
-      const credential = createHmac("sha1", sharedSecret).update(username).digest("base64");
+      const credential = createHmac("sha256", sharedSecret).update(username).digest("base64");
       iceServers.push({ urls, username, credential });
     }
     return { iceServers, turnConfigured: iceServers.length > 1, credentialTtlSeconds: 900 };
@@ -12647,7 +12649,7 @@ export const giftStoreEntitlement = onCall(async (request) => {
   const recipientRef = db.collection("users").doc(recipientUid);
   const itemRef = db.collection("storeCatalog").doc(itemId);
   const giftId = createHash("sha256")
-    .update("X-MOOD PLATFORM-store-gift-v1:" + senderUid + ":" + requestId)
+    .update("X-Mood-Platform-store-gift-v1:" + senderUid + ":" + requestId)
     .digest("hex");
   const giftRef = db.collection("storeGifts").doc(giftId);
   const senderLedgerRef = senderRef.collection("walletLedger").doc("gift_" + giftId);
@@ -12803,7 +12805,7 @@ export const giftStoreEntitlement = onCall(async (request) => {
     transaction.create(recipientNotificationRef, {
       notificationId: "gift_" + giftId, type: "store_gift_received",
       senderUid, giftId, itemId, itemName: item.name,
-      title: "وصلتك هدية من متجر X-MOOD PLATFORM",
+      title: "وصلتك هدية من متجر X-Mood-Platform",
       body: "أهداك أحد الأعضاء ميزة: " + item.name,
       isRead: false, createdAt,
     });
@@ -13116,11 +13118,16 @@ export const setFeaturedAdCampaignStatus = onCall(async (request) => {
     }
     const paymentConfirmed = current.paymentConfirmed === true;
     if (next === "approved" || next === "published") {
-      if (current.ownerWithdrawn === true || !paymentConfirmed || !current.mediaId ||
-          current.creativeApproved !== true) {
+      const isTextOnlyCreative = current.creativeType === "text" &&
+        (current.mediaId === undefined || current.mediaId === null || current.mediaId === "");
+      if (current.ownerWithdrawn === true || !paymentConfirmed ||
+          current.creativeApproved !== true ||
+          (!isTextOnlyCreative && (typeof current.mediaId !== "string" || !current.mediaId.trim()))) {
         throw new HttpsError("failed-precondition", "لا يمكن اعتماد أو نشر الحملة قبل تأكيد الدفع واعتماد المادة الإعلانية.");
       }
-      await validateFeaturedAdCreativeForOwner(String(current.mediaId), actorUid);
+      if (!isTextOnlyCreative) {
+        await validateFeaturedAdCreativeForOwner(String(current.mediaId), actorUid);
+      }
     }
     transaction.update(ref, {
       status: next,
@@ -13333,8 +13340,14 @@ export const reviewFeaturedAdCreative = onCall(async (request) => {
       throw new HttpsError("failed-precondition", "لا يمكن مراجعة مادة حملة منشورة أو مسحوبة.");
     }
     if (approved) {
-      if (!campaign.mediaId) throw new HttpsError("failed-precondition", "اربط مادة إعلانية آمنة قبل اعتمادها.");
-      await validateFeaturedAdCreativeForOwner(String(campaign.mediaId), actorUid);
+      const isTextOnlyCreative = campaign.creativeType === "text" &&
+        (campaign.mediaId === undefined || campaign.mediaId === null || campaign.mediaId === "");
+      if (!isTextOnlyCreative) {
+        if (typeof campaign.mediaId !== "string" || !campaign.mediaId.trim()) {
+          throw new HttpsError("failed-precondition", "اربط مادة إعلانية آمنة قبل اعتمادها.");
+        }
+        await validateFeaturedAdCreativeForOwner(String(campaign.mediaId), actorUid);
+      }
     }
     transaction.update(ref, {
       creativeApproved: approved,
@@ -13400,6 +13413,7 @@ export const startFeaturedAdViewingSession = onCall(async (request) => {
   const now = Date.now();
   if (campaign.status !== "published" || campaign.ownerWithdrawn === true || campaign.ownerApproved !== true ||
       campaign.paymentConfirmed !== true || campaign.creativeApproved !== true ||
+      !Number.isSafeInteger(campaign.startsAtMs) || !Number.isSafeInteger(campaign.endsAtMs) ||
       campaign.startsAtMs > now || campaign.endsAtMs <= now) {
     throw new HttpsError("failed-precondition", "الحملة غير مؤهلة للمشاهدة حالياً.");
   }
@@ -13414,9 +13428,16 @@ export const startFeaturedAdViewingSession = onCall(async (request) => {
   }
   const sessionId = randomUUID();
   const sessionRef = db.collection("featuredAdViewingSessions").doc(sessionId);
-  const creativeType = campaign.creativeType === "video" ? "video" : campaign.creativeType === "image" ? "image" : "text";
+  const creativeType = campaign.creativeType === "video" ? "video" :
+    campaign.creativeType === "image" ? "image" :
+      campaign.creativeType === "text" ? "text" : "";
+  if (!creativeType || (creativeType === "text" && campaign.mediaId) ||
+      (creativeType !== "text" && !campaign.mediaId)) {
+    throw new HttpsError("failed-precondition", "نوع المادة الإعلانية أو ارتباطها بالحملة غير صالح.");
+  }
   const sessionData = {
     uid, campaignId, creativeType, status: "active", startedAtMs: now, lastHeartbeatAtMs: now,
+    expiresAtMs: now + 30 * 60 * 1000,
     // Client heartbeat data is telemetry only. No trusted playback/visibility
     // attestation provider is connected, so settlement must remain fail-closed.
     visibleMs: 0, continuousVisibleMs: 0, progressPercent: 0, foregroundVisible: true,
@@ -13463,24 +13484,64 @@ export const startFeaturedAdViewingSession = onCall(async (request) => {
     const [url] = await file.getSignedUrl({ version: "v4", action: "read", expires: expiresAt, responseType: expectedType, responseDisposition: "inline" });
     media = { url, creativeType: isVideo ? "video" : isGif ? "gif" : "image", contentType: expectedType, expiresAt };
   }
-  // Re-read the campaign and create the session atomically after all media
-  // checks. A concurrent owner withdrawal must win before a new session exists.
+  // Re-read the campaign and bind one active session per member atomically
+  // after all media checks. Stale locks are recovered without permitting
+  // concurrent active viewing sessions.
   const sessionNow = Date.now();
+  const activeRef = db.collection("activeFeaturedAdViewingSessions").doc(uid);
   sessionData.startedAtMs = sessionNow;
   sessionData.lastHeartbeatAtMs = sessionNow;
-  await db.runTransaction(async (transaction) => {
-    const latestCampaign = await transaction.get(featuredAdCampaignRef(campaignId));
+  const presentation = await db.runTransaction(async (transaction) => {
+    const [latestCampaign, activeSnapshot] = await Promise.all([
+      transaction.get(featuredAdCampaignRef(campaignId)),
+      transaction.get(activeRef),
+    ]);
     const latest = latestCampaign.data() ?? {};
+    if (activeSnapshot.exists) {
+      const activeSessionId = activeSnapshot.data()?.sessionId;
+      if (typeof activeSessionId === "string" && /^[0-9a-f-]{36}$/i.test(activeSessionId)) {
+        const activeSessionRef = db.collection("featuredAdViewingSessions").doc(activeSessionId);
+        const activeSessionSnapshot = await transaction.get(activeSessionRef);
+        const activeSession = activeSessionSnapshot.data() ?? {};
+        const activeExpiresAtMs = Number(activeSession.expiresAtMs ?? activeSnapshot.data()?.expiresAtMs ?? 0);
+        if (activeSessionSnapshot.exists && activeSession.uid === uid &&
+            activeSession.status === "active" && Number.isSafeInteger(activeExpiresAtMs) &&
+            activeExpiresAtMs > sessionNow) {
+          throw new HttpsError("already-exists", "لديك جلسة مشاهدة إعلان مميزة مفتوحة بالفعل.");
+        }
+        if (activeSessionSnapshot.exists && activeSession.uid === uid && activeSession.status === "active") {
+          transaction.update(activeSessionRef, {
+            status: "expired", endedAtMs: sessionNow, updatedAt: FieldValue.serverTimestamp(),
+          });
+        }
+      }
+      transaction.delete(activeRef);
+    }
     if (!latestCampaign.exists || latest.status !== "published" || latest.ownerWithdrawn === true ||
         latest.ownerApproved !== true || latest.paymentConfirmed !== true || latest.creativeApproved !== true ||
+        !Number.isSafeInteger(latest.startsAtMs) || !Number.isSafeInteger(latest.endsAtMs) ||
         sessionNow < latest.startsAtMs || sessionNow >= latest.endsAtMs ||
-        latest.mediaId !== campaign.mediaId) {
+        latest.mediaId !== campaign.mediaId || latest.creativeType !== campaign.creativeType ||
+        latest.version !== campaign.version) {
       throw new HttpsError("failed-precondition", "تم إيقاف الحملة أو تغيرت أثناء بدء جلسة المشاهدة.");
     }
+    const expiresAtMs = Math.min(Number(latest.endsAtMs), sessionNow + 30 * 60 * 1000);
+    if (!Number.isSafeInteger(expiresAtMs) || expiresAtMs <= sessionNow) {
+      throw new HttpsError("failed-precondition", "انتهت صلاحية الحملة قبل بدء جلسة العرض.");
+    }
+    sessionData.expiresAtMs = expiresAtMs;
     transaction.create(sessionRef, sessionData);
+    transaction.set(activeRef, {
+      sessionId, campaignId, expiresAtMs, updatedAt: FieldValue.serverTimestamp(),
+    });
+    return {
+      title: typeof latest.title === "string" ? latest.title : "",
+      sponsorLabel: typeof latest.sponsorLabel === "string" ? latest.sponsorLabel : "",
+      body: typeof latest.body === "string" ? latest.body : "",
+    };
   });
   return {
-    sessionId, campaignId, serverNonce: sessionData.serverNonce, ...media, creativeType,
+    sessionId, campaignId, serverNonce: sessionData.serverNonce, ...media, creativeType, ...presentation,
     rewardRequirements: {
       enabled: false,
       configuredByOwner: rewardPolicy.enabled,
@@ -13500,15 +13561,23 @@ export const heartbeatFeaturedAdViewingSession = onCall(async (request) => {
     throw new HttpsError("invalid-argument", "نبضة المشاهدة غير صالحة.");
   }
   const ref = db.collection("featuredAdViewingSessions").doc(sessionId);
+  const activeRef = db.collection("activeFeaturedAdViewingSessions").doc(uid);
   const now = Date.now();
   return db.runTransaction(async (transaction) => {
-    const snapshot = await transaction.get(ref);
-    if (!snapshot.exists || snapshot.data()?.uid !== uid || snapshot.data()?.status !== "active") {
-      throw new HttpsError("permission-denied", "جلسة المشاهدة غير صالحة.");
+    const [snapshot, activeSnapshot] = await Promise.all([
+      transaction.get(ref),
+      transaction.get(activeRef),
+    ]);
+    if (!snapshot.exists || snapshot.data()?.uid !== uid || snapshot.data()?.status !== "active" ||
+        activeSnapshot.data()?.sessionId !== sessionId) {
+      throw new HttpsError("permission-denied", "جلسة المشاهدة غير صالحة أو لم تعد الجلسة النشطة لهذا العضو.");
     }
     const session = snapshot.data()!;
-    if (now - Number(session.startedAtMs) > 30 * 60 * 1000) {
-      transaction.update(ref, { status: "expired", updatedAt: FieldValue.serverTimestamp() });
+    const expiresAtMs = Number(session.expiresAtMs ?? Number(session.startedAtMs) + 30 * 60 * 1000);
+    if (!Number.isSafeInteger(expiresAtMs) || expiresAtMs <= now ||
+        now - Number(session.startedAtMs) > 30 * 60 * 1000) {
+      transaction.update(ref, { status: "expired", endedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
       return { expired: true, foregroundVisible: false, visibleMs: Number(session.visibleMs) || 0, continuousVisibleMs: 0, progressPercent: Number(session.progressPercent) || 0 };
     }
     const campaignRef = featuredAdCampaignRef(String(session.campaignId));
@@ -13518,18 +13587,26 @@ export const heartbeatFeaturedAdViewingSession = onCall(async (request) => {
     ]);
     const campaign = campaignSnapshot.data() ?? {};
     if (!userSnapshot.exists || !isMemberAccountInGoodStanding(userSnapshot.data())) {
-      transaction.update(ref, { status: "member_revoked", updatedAt: FieldValue.serverTimestamp() });
+      transaction.update(ref, { status: "member_revoked", endedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
       return { revoked: true, foregroundVisible: false, visibleMs: Number(session.visibleMs) || 0, continuousVisibleMs: 0, progressPercent: Number(session.progressPercent) || 0 };
     }
     if (!campaignSnapshot.exists || campaign.status !== "published" || campaign.ownerWithdrawn === true ||
-        campaign.ownerApproved !== true || campaign.paymentConfirmed !== true || campaign.creativeApproved !== true) {
-      transaction.update(ref, { status: "campaign_revoked", updatedAt: FieldValue.serverTimestamp() });
+        campaign.ownerApproved !== true || campaign.paymentConfirmed !== true || campaign.creativeApproved !== true ||
+        !Number.isSafeInteger(campaign.startsAtMs) || !Number.isSafeInteger(campaign.endsAtMs) ||
+        now < campaign.startsAtMs || now >= campaign.endsAtMs) {
+      transaction.update(ref, { status: "campaign_revoked", endedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
       return { revoked: true, foregroundVisible: false, visibleMs: Number(session.visibleMs) || 0, continuousVisibleMs: 0, progressPercent: Number(session.progressPercent) || 0 };
     }
-    const last = Number(session.lastHeartbeatAtMs);
-    const elapsed = Math.max(0, Math.min(now - last, 15_000));
-    const visibleMs = Number(session.visibleMs) + (foregroundVisible ? elapsed : 0);
-    const continuousVisibleMs = foregroundVisible ? Number(session.continuousVisibleMs || 0) + elapsed : 0;
+    const lastHeartbeatAtMs = Number(session.lastHeartbeatAtMs);
+    const elapsed = Number.isSafeInteger(lastHeartbeatAtMs)
+      ? Math.max(0, Math.min(now - lastHeartbeatAtMs, 15_000))
+      : 0;
+    const previousVisibleMs = Number.isSafeInteger(session.visibleMs) ? session.visibleMs : 0;
+    const previousContinuousVisibleMs = Number.isSafeInteger(session.continuousVisibleMs) ? session.continuousVisibleMs : 0;
+    const visibleMs = previousVisibleMs + (foregroundVisible ? elapsed : 0);
+    const continuousVisibleMs = foregroundVisible ? previousContinuousVisibleMs + elapsed : 0;
     const maxProgress = Math.max(Number(session.progressPercent) || 0, progressPercent);
     transaction.update(ref, { lastHeartbeatAtMs: now, visibleMs, continuousVisibleMs, progressPercent: maxProgress, foregroundVisible, updatedAt: FieldValue.serverTimestamp() });
     return { visibleMs, continuousVisibleMs, progressPercent: maxProgress, foregroundVisible };
@@ -13543,15 +13620,22 @@ export const endFeaturedAdViewingSession = onCall(async (request) => {
     throw new HttpsError("invalid-argument", "معرف جلسة المشاهدة غير صالح.");
   }
   const ref = db.collection("featuredAdViewingSessions").doc(sessionId);
+  const activeRef = db.collection("activeFeaturedAdViewingSessions").doc(uid);
   return db.runTransaction(async (transaction) => {
-    const snapshot = await transaction.get(ref);
+    const [snapshot, activeSnapshot] = await Promise.all([
+      transaction.get(ref),
+      transaction.get(activeRef),
+    ]);
     if (!snapshot.exists || snapshot.data()?.uid !== uid) {
       throw new HttpsError("permission-denied", "جلسة المشاهدة غير مملوكة لهذا العضو.");
     }
+    const lockMatches = activeSnapshot.data()?.sessionId === sessionId;
     if (snapshot.data()?.status === "active") {
       transaction.update(ref, { status: "abandoned", endedAtMs: Date.now(), updatedAt: FieldValue.serverTimestamp() });
+      if (lockMatches) transaction.delete(activeRef);
       return { ended: true };
     }
+    if (lockMatches) transaction.delete(activeRef);
     return { ended: false, status: snapshot.data()?.status ?? "unknown" };
   });
 });
@@ -13561,6 +13645,7 @@ export const completeFeaturedAdViewingSession = onCall(async (request) => {
   const sessionId = typeof request.data?.sessionId === "string" ? request.data.sessionId : "";
   if (!/^[0-9a-f-]{36}$/i.test(sessionId)) throw new HttpsError("invalid-argument", "معرف جلسة المشاهدة غير صالح.");
   const sessionRef = db.collection("featuredAdViewingSessions").doc(sessionId);
+  const activeRef = db.collection("activeFeaturedAdViewingSessions").doc(uid);
   const now = Date.now();
   return db.runTransaction(async (transaction) => {
     const sessionSnapshot = await transaction.get(sessionRef);
@@ -13571,8 +13656,8 @@ export const completeFeaturedAdViewingSession = onCall(async (request) => {
     const ledgerId = "featured_ad_reward_" + sessionId;
     const ledgerRef = userRef.collection("walletLedger").doc(ledgerId);
     const claimRef = db.collection("featuredAdRewardClaims").doc(sessionId);
-    const [existingLedger, existingClaim] = await Promise.all([
-      transaction.get(ledgerRef), transaction.get(claimRef),
+    const [existingLedger, existingClaim, activeSnapshot] = await Promise.all([
+      transaction.get(ledgerRef), transaction.get(claimRef), transaction.get(activeRef),
     ]);
     if (session.rewardClaimed === true || existingLedger.exists || existingClaim.exists) {
       const ledger = existingLedger.data() ?? {};
@@ -13611,20 +13696,35 @@ export const completeFeaturedAdViewingSession = onCall(async (request) => {
           updatedAt: FieldValue.serverTimestamp(),
         });
       }
+      if (activeSnapshot.data()?.sessionId === sessionId) transaction.delete(activeRef);
       return { rewarded: true, idempotentReplay: true, amountCoins: amount, ledgerId };
     }
-    if (session.status !== "active") throw new HttpsError("failed-precondition", "جلسة المشاهدة ليست نشطة.");
+    if (session.status !== "active" || activeSnapshot.data()?.sessionId !== sessionId) {
+      throw new HttpsError("failed-precondition", "جلسة المشاهدة ليست الجلسة النشطة لهذا العضو.");
+    }
+    const sessionExpiresAtMs = Number(session.expiresAtMs ?? Number(session.startedAtMs) + 30 * 60 * 1000);
+    if (!Number.isSafeInteger(sessionExpiresAtMs) || sessionExpiresAtMs <= now ||
+        now - Number(session.startedAtMs) > 30 * 60 * 1000) {
+      transaction.update(sessionRef, { status: "expired", endedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
+      return { rewarded: false, idempotentReplay: false, amountCoins: 0, reason: "session_expired" };
+    }
     const dayRef = userRef.collection("featuredAdRewardDays").doc(featuredAdRewardDayKey(now));
     const campaignMemberRef = db.collection("featuredAdCampaignMembers").doc(uid + "_" + String(session.campaignId));
     const [campaignSnapshot, userSnapshot, policySnapshot, daySnapshot, campaignMemberSnapshot] = await Promise.all([
       transaction.get(campaignRef), transaction.get(userRef), transaction.get(FEATURED_AD_REWARD_POLICY),
       transaction.get(dayRef), transaction.get(campaignMemberRef),
     ]);
-    if (!campaignSnapshot.exists || !userSnapshot.exists) throw new HttpsError("failed-precondition", "الحملة أو العضو غير موجود.");
+    if (!campaignSnapshot.exists || !userSnapshot.exists) {
+      transaction.update(sessionRef, { status: "completed_no_reward", rewardReason: "campaign_or_member_missing", completedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
+      return { rewarded: false, idempotentReplay: false, amountCoins: 0, reason: "campaign_or_member_missing" };
+    }
     const campaign = campaignSnapshot.data()!;
     const user = userSnapshot.data()!;
     if (user.profileCompleted !== true || !isMemberAccountInGoodStanding(user)) {
       transaction.update(sessionRef, { status: "member_ineligible", rewardReason: "member_ineligible", completedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
       return { rewarded: false, idempotentReplay: false, amountCoins: 0, reason: "member_ineligible" };
     }
     const policy: FeaturedAdRewardPolicy = policySnapshot.exists ? validateFeaturedAdRewardPolicy(policySnapshot.data()?.policy) : defaultFeaturedAdRewardPolicy();
@@ -13649,8 +13749,8 @@ export const completeFeaturedAdViewingSession = onCall(async (request) => {
     const sameCampaignRewardedViewsToday = retainedCampaignRewardTimestamps.filter((value) =>
       value >= utcDayStartMs).length;
     const decision = decideFeaturedAdReward(effectivePolicy, {
-      nowMs: now, campaignEligible: campaignRewardConfigured &&
-        campaign.status === "published" && campaign.ownerWithdrawn !== true &&
+      nowMs: now, campaignEligible: (session.creativeType === "image" || session.creativeType === "video") &&
+        campaignRewardConfigured && campaign.status === "published" && campaign.ownerWithdrawn !== true &&
         campaign.ownerApproved === true && campaign.paymentConfirmed === true && campaign.creativeApproved === true &&
         now >= campaign.startsAtMs && now < campaign.endsAtMs &&
         true,
@@ -13673,6 +13773,7 @@ export const completeFeaturedAdViewingSession = onCall(async (request) => {
     });
     if (!decision.eligible) {
       transaction.update(sessionRef, { status: "completed_no_reward", rewardReason: decision.reason, completedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+      transaction.delete(activeRef);
       return { rewarded: false, idempotentReplay: false, amountCoins: 0, reason: decision.reason };
     }
     const amount = decision.amountCoins;
@@ -13697,6 +13798,7 @@ export const completeFeaturedAdViewingSession = onCall(async (request) => {
     transaction.set(campaignMemberRef, { rewardedViews: (Number(member.rewardedViews) || 0) + 1, rewardTimestampsMs: [...retainedCampaignRewardTimestamps, now].slice(-1000), lastRewardAtMs: now, updatedAt: FieldValue.serverTimestamp() }, { merge: true });
     transaction.update(campaignRef, { spentRewardCoins: FieldValue.increment(amount), updatedAt: FieldValue.serverTimestamp() });
     transaction.update(sessionRef, { rewardClaimed: true, status: "rewarded", rewardCoins: amount, rewardLedgerId: ledgerId, completedAtMs: now, updatedAt: FieldValue.serverTimestamp() });
+    transaction.delete(activeRef);
     return { rewarded: true, idempotentReplay: false, amountCoins: amount, ledgerId };
   });
 });

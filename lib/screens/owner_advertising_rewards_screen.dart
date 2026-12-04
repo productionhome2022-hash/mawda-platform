@@ -1,9 +1,12 @@
+import '../widgets/language_switcher_button.dart';
 import 'dart:math';
 
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:http/http.dart' as http;
 import 'package:flutter/material.dart';
+
+import '../policies/media_upload_policy.dart';
 
 class OwnerAdvertisingRewardsScreen extends StatefulWidget {
   const OwnerAdvertisingRewardsScreen({super.key});
@@ -160,9 +163,7 @@ class _OwnerAdvertisingRewardsScreenState extends State<OwnerAdvertisingRewardsS
         _ => '',
       };
       if (contentType.isEmpty) throw StateError('صيغة الملف غير مدعومة.');
-      final maximumBytes = contentType.startsWith('video/')
-          ? 100 * 1024 * 1024
-          : 5 * 1024 * 1024;
+      final maximumBytes = MediaUploadPolicy.maxOriginalUploadBytesForContentType(contentType);
       if (bytes.length > maximumBytes) {
         throw StateError('حجم الملف يتجاوز الحد المسموح لهذا النوع.');
       }
@@ -196,6 +197,11 @@ class _OwnerAdvertisingRewardsScreenState extends State<OwnerAdvertisingRewardsS
   }
 
   Future<void> _createCampaign() async {
+    if (_adType == 'featured') {
+      setState(() => _error =
+          'لا يمكن حفظ الإعلان المميز عبر مسار الحملات العادية. أُوقف الحفظ هنا حتى يُحسم مسار الإدارة المعتمد.');
+      return;
+    }
     final duration = int.tryParse(_duration.text.trim());
     final reward = int.tryParse(_reward.text.trim());
     final budget = int.tryParse(_budget.text.trim());
@@ -324,6 +330,7 @@ class _OwnerAdvertisingRewardsScreenState extends State<OwnerAdvertisingRewardsS
             child: ListView(
               shrinkWrap: true,
               children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                 Text('الحملة: ${(report['campaign'] as Map?)?['title'] ?? campaignId}'),
                 Text('الإصدارات المؤرشفة: ${report['versionCount'] ?? 0}'),
                 Text('جلسات مكتملة: ${counts['completed'] ?? 0}'),
@@ -479,7 +486,7 @@ class _OwnerAdvertisingRewardsScreenState extends State<OwnerAdvertisingRewardsS
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
-      title: const Text('إعلانات X-MOOD PLATFORM ومكافآت الأعضاء'),
+      title: const Text('إعلانات X-Mood-Platform ومكافآت الأعضاء'),
       actions: [IconButton(onPressed: _loading ? null : _load, icon: const Icon(Icons.refresh))],
     ),
     body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
@@ -550,7 +557,7 @@ class _OwnerAdvertisingRewardsScreenState extends State<OwnerAdvertisingRewardsS
               decoration: const InputDecoration(labelText: 'نوع الإعلان', border: OutlineInputBorder()),
               items: const [
                 DropdownMenuItem(value: 'standard', child: Text('إعلان تجاري عادي')),
-                DropdownMenuItem(value: 'featured', child: Text('إعلان تجاري مميز')),
+                DropdownMenuItem(value: 'featured', enabled: false, child: Text('إعلان تجاري مميز — موقوف مؤقتاً')),
               ],
               onChanged: _saving ? null : (value) => setState(() {
                 _adType = value ?? 'standard';
@@ -573,6 +580,13 @@ class _OwnerAdvertisingRewardsScreenState extends State<OwnerAdvertisingRewardsS
                   DropdownMenuItem(value: 'asia_middle_east', child: Text('آسيا والشرق الأوسط')),
                 ],
                 onChanged: _saving ? null : (value) => setState(() => _geographicTarget = value ?? _geographicTarget),
+              ),
+            if (_adType == 'featured')
+              const Padding(
+                padding: EdgeInsets.only(top: 8),
+                child: Text(
+                  'إدارة الإعلانات المميزة غير متاحة في نموذج الحملات العادية حتى يُحسم مسار التكامل المعتمد. لن يُرسل هذا النموذج طلب حفظ لهذا النوع.',
+                ),
               ),
             if (_adType == 'featured') ...[
               DropdownButtonFormField<String>(

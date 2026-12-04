@@ -133,13 +133,11 @@ Protected refs: never delete or update `main` or Recovery. Do not merge to main,
 - Automated tests run during this inventory pass: none.
 - Final branch shape achieved: no; execution remains in progress.
 
-
 ## 7. Important method correction — actual tree comparison
 
 The GitHub compare endpoint reports ancestry and changes from the merge base; its `files` array is not a direct byte-for-byte comparison of the two branch-tip trees. A source branch can be an ancestor of Recovery while its older tree still contains files or blob versions that Recovery later changed or removed. Therefore, **no branch may be cleared or deleted on the ancestry comparison alone**.
 
 A direct tree audit has started using each exact source tip's commit tree and the current Recovery tree (Recovery tree SHA at the start of this pass: `2ed5f1c78853c341594a9581f1423dacbe012c62`, Recovery commit `8c226699bc1262e81d08c35ebaf471e4e8def47b`). The first nine source refs were tree-inspected. This direct audit must be completed for every source ref before any deletion eligibility is declared.
-
 
 ## 8. Direct recursive tree comparison — 2026-11-23
 
@@ -162,7 +160,6 @@ The source trees are substantially older/smaller than Recovery. Direct tree comp
 - The additional reward-policy integration test in `codex/economy-recovery-2026-11-18` remains subject to the same unapproved reward-policy restriction.
 
 No source-only file from this recurring set has been ported. These are explicit dispositions for the identified paths, not a final deletion clearance for any source branch. Branch-by-branch review of differing existing files and all remaining source-specific deltas is still required.
-
 
 ## 9. Feature-level spot reconciliation — verified source examples
 
@@ -198,11 +195,9 @@ A focused server-only Firestore rules regression test was ported from the featur
 
 These examples are representative evidence, not a claim that every differing blob in all 79 source trees has been semantically reviewed.
 
-
 Additional spot findings:
 - `codex/X-MOOD PLATFORM-audit-archive`: its head commit adds external GCS checkpoint reconciliation (object name, archive SHA-256, last sequence and final hash). Recovery `functions/src/index.ts` already performs the same external checkpoint verification and releases the lease on mismatch. **ALREADY PRESENT**.
 - `codex/X-MOOD PLATFORM-premium-effects`: its head commit proposes deleting the anonymous Firebase Auth account when a guest session ends. Recovery `lib/services/auth_service.dart` intentionally calls the server `endGuestSession` while preserving the anonymous UID, and the Recovery screen asks for confirmation. This preserves the server-side 24-hour guest cooldown and prevents recreating anonymous UIDs to reset it. **SOURCE BEHAVIOR SUPERSEDED / NOT PORTED**.
-
 
 ## 10. Non-X archive refs — initial comparison and tree evidence
 
@@ -218,16 +213,13 @@ Recovery tree snapshot used for this archive comparison: commit `fdf83a2299f03a9
 
 No archive ref has been deleted. The X archive ref is not a substitute for completing the 79 individual source reviews.
 
-
 ### X archive direct-tree clarification
 
 The direct recursive tree audit on the current Recovery snapshot confirms that `archive/X-frozen-branches-2026-11-23` is not tree-identical to Recovery except for its manifest. It contains 1,622 blobs versus Recovery's 2,820 blobs; it has the manifest as its only source-only path, three common paths with different blob SHAs, and 1,199 paths present only in Recovery. The earlier single-file result was the compare endpoint's merge-base file list, not a direct tree diff. The archive commit has 80 parents: first the stale base `19f133e8e89a4d6f3d45383f5782b51cb9d75eeb`, then the exact 79 source-tip SHAs in the manifest. All 79 manifest tip SHAs were programmatically cross-checked against live branch refs and all 79 appear among those parents. This parent structure preserves source-tip ancestry; it does not make the archive's own tree a complete platform snapshot.
 
-
 ### Live ref cross-check
 
 The live GitHub branches API was re-read after the inventory. It returned 84 refs. All 79 manifest source names and tip SHAs matched their live branch refs exactly (79/79, zero SHA mismatches). The five remaining refs are the three archive refs, Recovery and main. Current protected refs at this observation: Recovery `1943b8d790a9f792764e4ca6b2995f249c92ddaf`; main `a2dfa7e75352eeb6b8d5029a8e5838fb271b924f`. No main update or merge was performed.
-
 
 ## 11. Additional source feature checks
 
@@ -269,7 +261,6 @@ The source test asserted campaign version 1 despite updating the campaign to ver
 
 These CI suites are not the separate full 5,000-persona simulation and do not establish device acceptance, signed Android/iOS release readiness, production readiness, or deployment.
 
-
 ## 13. Cleanup capability and review gate
 
 - Live GitHub pull-request query returned **0 open PRs** at the time of review.
@@ -278,9 +269,7 @@ These CI suites are not the separate full 5,000-persona simulation and do not es
 - Until that capability is available, keep all branch refs intact. Do not simulate deletion by rewriting refs, deleting files, force-pushing, or changing protected refs.
 - Current final-state progress: 84 live refs remain; target is exactly `main` and Recovery. `main` has not been modified.
 
-
 Latest live protected-ref check after the ledger update: Recovery `1943b8d790a9f792764e4ca6b2995f249c92ddaf`; `main` remains `a2dfa7e75352eeb6b8d5029a8e5838fb271b924f`.
-
 
 ### Featured-ad reward lifecycle architecture review
 
@@ -292,7 +281,6 @@ The 2026-11-18 unified-test source includes start/complete viewing-session calla
 
 This is a known unique feature family, not a forgotten branch delta. Its integration is blocked pending a central-model adaptation, central-wallet integration, and a trusted server-attestation provider. No client telemetry or client-authored visibility field may be treated as proof.
 
-
 ## 14. Latest verification update — 2026-11-23
 
 The corrected server-only Firestore path test commit `f35191128af4d51d47277a535ab11e2a9e4fece6` completed GitHub Actions run `45173852293` with **success**:
@@ -302,14 +290,12 @@ The corrected server-only Firestore path test commit `f35191128af4d51d47277a535a
 
 The broader acceptance workflows have now completed successfully on code head `7d6ca5201fd4aebe02bdaa5217b77dde804e1f6a`: `45172429815` Validate X-MOOD PLATFORM **success** (Cloud Functions compile/unit, server evidence/authorization/biometric integration, Flutter analysis/tests/web build, comprehensive backend emulator integration, isolated ClamAV scanner gateway tests/image build); `45172429731` X-MOOD PLATFORM Test Center **success** (backend, Firebase rules, complete emulator journeys, Flutter analysis/tests and web release build). The corrected actual-path security test was committed later at `f35191128af4d51d47277a535ab11e2a9e4fece6` and its targeted economy regression run `45173852293` also **success**. The full Test Center suite was not rerun on `f351` itself; that later commit changes the Firestore test path list only, and the targeted workflow covering the corrected test passed.
 
-
 ### Completed CI acceptance snapshot
 
 - `45172429815` — Validate X-MOOD PLATFORM, code head `7d6ca5201fd4aebe02bdaa5217b77dde804e1f6a`: **success**, all five jobs.
 - `45172429731` — X-MOOD PLATFORM Test Center, same code head: **success**, both jobs (backend/Firebase/emulator journeys and Flutter analysis/tests/web release build).
 - `45173852293` — X-MOOD PLATFORM economy regression, corrected security-test commit `f35191128af4d51d47277a535ab11e2a9e4fece6`: **success**, both jobs and every step including featured-ad finance integration and Firestore/Storage rules.
 - The final 5,000-persona simulation in the separate lab, physical Android/iOS acceptance, signed release artifacts, production readiness, and deployment have not been run or claimed.
-
 
 ## 15. Final live snapshot for this execution pass
 
@@ -322,7 +308,6 @@ The broader acceptance workflows have now completed successfully on code head `7
 - E522 `e522acb5a47964b529b84f49bacd9db0167a6dc5` → Recovery comparison: **292 ahead / 0 behind / 300 changed paths**.
 - No merge to main, no deployment, no production Firebase mutation, no billing activation, no live retention change, and no 5,000-persona simulation run.
 - No non-final branch refs deleted. The GitHub connector still has no branch-ref deletion action. Feature review and port dispositions continue; deletion remains blocked by missing tool capability, and no branch is represented as deletion-complete.
-
 
 ## 16. Owner-approved verification scope clarification — 2026-11-23
 
@@ -354,8 +339,6 @@ A check that is applicable and available is not waived merely because external t
 ### Effect on branch disposition
 
 This clarification changes only the verification scope for this cleanup/reconciliation operation. It does not change the E522 baseline, target branch shape, per-branch content/feature review, required security/policy review, selective-port rules, deletion gates, or sovereign restrictions. A branch can become deletion-eligible only after its actual content and unique features have been dispositioned, required eligible work is safely integrated or explicitly rejected with evidence, and all applicable within-scope checks have been recorded. The excluded tests above are not prerequisites for that decision.
-
-
 
 ## 17. Focused feature/path reconciliation pass — 2026-11-23
 
@@ -392,7 +375,6 @@ The following source paths were fetched independently from the named source ref 
 
 No code was copied in this focused pass. No branch was deleted. No tests were run by these read-only fetch/compare operations. This section records evidence and safe dispositions only; all unreviewed paths and branch gates remain open.
 
-
 ## 18. Biometric branch family disposition — 2026-11-23
 
 Audited source trees against Recovery commit `74c3e327cc199d7c56a98614918f078332dc38ef`. The five branches below have complete, non-truncated recursive tree responses. They share the same four source-only paths already classified in the cross-branch audit: the two persona-load harness paths belong to the separate 5,000-persona lab boundary; the featured-ad reward implementation/test remain excluded pending the approved advertising/economy redesign and trusted-visibility controls. No source-only biometric lifecycle path was identified.
@@ -414,7 +396,6 @@ Audited source trees against Recovery commit `74c3e327cc199d7c56a98614918f078332
 - `functions/src/biometric-lifecycle.ts`: Recovery is a distinct, longer implementation with central wallet-ledger integration; source is not copied.
 
 No code was changed by this biometric review pass. No biometric feature was enabled or deployed. No external device test was run or claimed. This is a feature-level disposition, not full branch closure: the branch gates remain open until all changed files, relevant dependencies, and applicable in-scope tests have been reviewed and recorded.
-
 
 ## 19. Economy, advertising, and store branch-family disposition — 2026-11-23
 
@@ -450,7 +431,6 @@ Eight branch tips were independently checked with complete, non-truncated recurs
 
 No code was changed and no tests were run in this pass. These eight branch gates remain OPEN because a tree comparison and selected file inspection are not a complete review of every changed file, dependency, workflow, and applicable test.
 
-
 ## 20. Room-call, role-capacity, and room-event branch-family disposition — 2026-11-23
 
 Eight branch tips were checked using complete, non-truncated recursive trees against Recovery `74c3e327cc199d7c56a98614918f078332dc38ef`. All contain the same four cross-branch source-only paths already dispositioned in sections 17–19; no additional source-only code path was found in this family.
@@ -475,7 +455,6 @@ Eight branch tips were checked using complete, non-truncated recursive trees aga
 - Specialized role capacity integration test differs: source `a4c5ae35dd86008635e8c31e799c0b7316b5baa6`; Recovery `e6756a8be26f5ec4e84a1e740c222726d4b3b735`. Recovery test is substantially broader and includes owner capacity read/write callables.
 
 No code was changed and no tests were run in this pass. All eight branch gates remain OPEN until every changed path, relevant dependency, and applicable in-scope check has been examined.
-
 
 ## 21. Member inbox, MFA, premium profile, direct-call, and media branch-family disposition — 2026-11-23
 
@@ -502,7 +481,6 @@ Eight additional branch tips were checked with complete, non-truncated recursive
 
 No code was changed and no tests were run in this pass. The eight branch gates remain OPEN pending complete changed-file and applicable test review.
 
-
 ## 22. Phase-2, audit archive, deep-audit, verification-cycle, and native-scaffold disposition — 2026-11-23
 
 Eight branch tips were compared by complete, non-truncated recursive tree against Recovery `74c3e327cc199d7c56a98614918f078332dc38ef`.
@@ -526,7 +504,6 @@ Eight branch tips were compared by complete, non-truncated recursive tree agains
 - `docs/FIREBASE_PROJECT_CONFIGURATION.md`: source SHA `243e4f321314d071dbd7956efc56e9b547051ce6`; Recovery SHA `bbca23310cdd09ff10bb07dceb8912625f9c4efa`. Both record the approved project ID/number and historical owner-supplied facts; Recovery additionally distinguishes historical production facts from current development/non-production configuration.
 
 No code was changed and no tests were run in this pass. All eight branch gates remain OPEN pending full review of changed files, configuration, dependencies, and applicable in-scope test evidence.
-
 
 ## 23. Biometric proof/review, phase-1 unified, PR3, role reconciliation, and test-account disposition — 2026-11-23
 
@@ -552,7 +529,6 @@ Eight branch tips were checked with complete, non-truncated recursive trees agai
 - Test-persona interaction integration differs: source SHA `94c0ecbdb39bbcf10e358d6223bdaea264274ca0`; Recovery SHA `82c4e1090396548a852b2adc32773cd54dfb3a50`. Recovery test covers additional direct messaging and member-block behavior.
 
 No code was changed and no tests were run in this pass. These eight branch gates remain OPEN pending full changed-file, fixture, dependency, and applicable test review.
-
 
 ## 24. Advertising authorization, CI evidence, geography, integration inventory, and scanner branch disposition — 2026-11-23
 
@@ -581,7 +557,6 @@ Eight branch tips were checked with complete, non-truncated recursive trees agai
 
 No code was changed and no tests were run in this pass. All eight branch gates remain OPEN pending full review of changed paths, workflow logic, and applicable tests.
 
-
 ## 25. Store entitlement/gifting and specialized-callable security branch disposition — 2026-11-23
 
 Eight branch tips were checked with complete, non-truncated recursive trees against Recovery `74c3e327cc199d7c56a98614918f078332dc38ef`.
@@ -606,7 +581,6 @@ Eight branch tips were checked with complete, non-truncated recursive trees agai
 - Firestore rules test differs: source SHA `66534fc7f9719a08d621fa61edfbd4871f1fc60d`; Recovery SHA `49afeca083583a73753c467a153fdbea8a509899`. Recovery is larger and reflects the current security rules.
 
 No code was changed and no tests were run in this pass. All eight branch gates remain OPEN until every changed path and applicable test is reviewed.
-
 
 ## 26. Remaining governance, retention, safety, rented-room, scanner-error, and callable-inventory branch disposition — 2026-11-23
 
@@ -633,7 +607,6 @@ The final seven source branch tips were checked with complete, non-truncated rec
 
 No code was changed and no tests were run in this pass. This completes the named branch-by-branch recursive tree inventory and feature-level initial disposition for all 79 source refs; it does **not** close every branch gate. Detailed semantic diffs for the remaining changed paths, test-by-test assertions, dependency/workflow checks, and per-branch final eligibility still need to be completed and recorded before any deletion.
 
-
 ## 27. Current reconciliation checkpoint and deletion gate — 2026-11-23
 
 Live GitHub API verification after the preceding audit commits:
@@ -657,7 +630,6 @@ GitHub Actions triggered on the exact Recovery head above:
 The owner-authorized deletion set remains all non-final source branches only after their individual gates close. The three archive refs are retained as evidence until the approved archive/evidence reconciliation itself is complete; `main` and Recovery are never in the deletion set. The independent 5,000-persona simulation repository is outside this repository's branch set and remains untouched.
 
 Deletion tooling: the currently exposed GitHub connector has no branch-ref deletion operation. A Termux/GitHub CLI route can be prepared only after the deletion manifest is final, using a fresh read of live refs, explicit allowlisting, protected-name exclusions, and per-ref expected SHA checks. Do not run a bulk deletion command against the current open review set.
-
 
 ## 28. First deletion-eligible source batch — 2026-11-23
 
@@ -692,7 +664,6 @@ A fresh compare was performed for the 17 branches below against the current Reco
 - These 17 refs are not `main`, Recovery, or archive refs.
 
 **Deletion authorization:** the owner's standing approval covers deletion of all non-final branches after their individual gates close. This batch has closed its gates and is authorized for deletion. The GitHub connector does not expose branch-ref deletion, so execution must use the authenticated Termux/GitHub route with exact expected-SHA checks and a detailed report saved under the repository's governance documentation. Do not delete any other branch as part of this first batch.
-
 
 ## 29. Post-batch-01 reconciliation and selective evidence transfer — 2026-11-23
 
@@ -749,7 +720,6 @@ The source `codex/X-MOOD PLATFORM-test-account-system` seeder `functions/scripts
 - No tests were run by these read-only inspections or document copies. Existing CI results remain tied only to their recorded exact commit SHAs.
 - External tests, physical devices, production changes, live Firebase changes, and the separate 5,000-persona lab are not part of this operation and were not run or touched.
 
-
 ### Additional document-only branch gates closed in this pass
 
 The following four branches have only one source-specific compare-path each; the exact source content is already present in Recovery. A fresh repository-wide open-PR search returned zero open PRs. Their exact current heads were confirmed from the live branches API.
@@ -764,7 +734,6 @@ The following four branches have only one source-specific compare-path each; the
 These four branch dispositions are based on exact content preservation and the complete compare-path list for each branch, not on ancestry alone. Their common source-only files, where present, remain governed by section 8 and are preserved through the retained X archive ancestry. No code, workflow, or policy was imported from these branches. No branch deletion was performed.
 
 The canonical-role terminology branch remains OPEN: although the canonical terminology document is an exact match, three other governance documents contain source-only historical statements that need line-level disposition because some conflict with later owner-approved biometric, advertising-reward, currency, and verification decisions.
-
 
 ### Additional code/test branch gates closed after exact test reconciliation
 
@@ -793,7 +762,6 @@ No code was copied from these branches because the eligible test assertions are 
 - No second-batch deletion has been performed yet. The exact-SHA guarded script is being updated to this 17-ref allowlist and will publish its execution report to Recovery automatically, including on a preflight abort.
 - All other source refs remain OPEN. The canonical-role terminology branch and the broad economic/advertising, role, biometric, retention, test-account, and unified-platform snapshots still require further semantic disposition.
 
-
 ### Batch 02 execution artifact finalized
 
 - SHA-guarded script: `docs/governance/branch-cleanup/delete-reviewed-batch-02.sh`.
@@ -804,14 +772,13 @@ No code was copied from these branches because the eligible test assertions are 
 - It writes a detailed report and publishes it to Recovery through a temporary Git worktree, including when preflight aborts. If GitHub upload fails, it preserves a local report at `$HOME/X-MOOD PLATFORM-batch-02-report-2026-11-23.md`.
 - The script has not been executed. No branch in batch 02 has been deleted.
 
-
 ## 30. Capacity-media measurement accuracy correction — 2026-11-23
 
 ### Source-branch finding
 
 The source UI in `codex/X-MOOD PLATFORM-unified-test-2026-11-18` displayed UTC month, finalized upload count, and monthly uploaded bytes. The initial inspection of `functions/src/index.ts` alone did not reveal the meter writer. A subsequent targeted inspection of Recovery `functions/src/media.ts` found the producer at the upload-finalization path: it increments `monthlyUploadBytes` and `finalizedUploadCount` in the same Firestore transaction as the `upload_authorized -> pending_security_scan` transition, guarded by the current asset state. The transaction records no member UID in the aggregate meter. This supports exactly-once counting of validated finalized source objects and makes the two displayed metrics factual when the meter document exists. The UTC month is computed server-side.
 
-The actual defect was that the Recovery getter converted a missing meter document into numeric zero. Absence of a meter is not evidence of zero usage. The UI formatter already renders null values as “غير متاح — لم يُوصل القياس بعد”. The source UI's two real metrics and UTC month were therefore ported into Recovery with an explicit warning that these are upload-finalization measurements only—not network traffic, retained storage, or cost—and that all other measurements and billing remain disconnected.
+The actual defect was that the Recovery getter converted a missing meter document into numeric zero. Absence of a meter is not evidence of zero usage. The UI formatter already renders null values as “ — ”. The source UI's two real metrics and UTC month were therefore ported into Recovery with an explicit warning that these are upload-finalization measurements only—not network traffic, retained storage, or cost—and that all other measurements and billing remain disconnected.
 
 ### Implemented correction in Recovery
 
@@ -830,7 +797,6 @@ Relevant commits:
 
 The final module, test and callable blobs were re-read from Recovery after these commits. No test command or CI run was executed in this pass; tests were added but not run. No external or physical-device testing was requested or performed.
 
-
 ### Finalized UI transfer and adjacent source-feature dispositions
 
 - Ported the source branch's factual capacity-meter UI details into Recovery `lib/screens/capacity_media_management_screen.dart`: UTC month, finalized upload count, and finalized upload bytes, with explicit scope language. Recovery UI commit: `24b7f64d5c1abe70f104d5dcd96f8db7e4c23433`.
@@ -838,7 +804,6 @@ The final module, test and callable blobs were re-read from Recovery after these
 - The old featured-ads source UI was not copied. Its geographic selector includes `all_arab_countries` and region choices without an approved geographic allowlist, and it calls legacy feature-specific viewing/session endpoints. Recovery uses the unified `RewardCenterScreen` and server-controlled timed-ad campaign/session flow. The old owner dashboard similarly uses a parallel featured-ad reward policy; Recovery's `OwnerAdvertisingRewardsScreen` keeps campaign and reward administration under the unified policy surface.
 - Scanner review: `scanner/server.mjs` and `scanner/entrypoint.sh` are exact blob matches in Recovery. The source `scanner/Dockerfile` is an older Node 20 variant; Recovery's Dockerfile uses the newer Node 22 scanner/processor stack and is retained. `functions/test/media-cleanup.test.js` is an exact blob match.
 - Sticker review: `lib/screens/owner_sticker_packs_screen.dart` is an exact blob match in Recovery. The broader sticker catalogue/policy and sticker widgets are already integrated in Recovery; no copy was needed.
-
 
 ### Additional historical governance-audit branch closed
 
@@ -850,7 +815,6 @@ The final module, test and callable blobs were re-read from Recovery after these
 - Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE. Exact source tip remains preserved by the frozen X archive ancestry. No deletion performed.
 
 Updated batch 02 allowlist size: 17 refs, including this historical-audit branch. The SHA-guarded script and report expectations now contain all 17 exact refs and the matching Recovery evidence blob.
-
 
 ## 31. Safety correction — suspend batch 02 pending full direct-tree reconciliation
 
@@ -908,7 +872,6 @@ All 17 refs below remain present on GitHub and are reopened:
 
 No second-batch deletion occurred. The first batch of 17 remains deleted and independently verified. No merge to main, production deployment, Firebase mutation, or external/physical test was performed.
 
-
 ### Direct-tree count extension — all 17 suspended refs
 
 The following additional 12 source trees were compared against the same complete Recovery tree `9c1a6191c7484094587e57ba4ebd7db097c9827b` (Recovery commit `873be26b01f3e5f7a0947427580b6a6f122348c5`). All source tree responses were complete and non-truncated.
@@ -932,7 +895,6 @@ The five previously listed trees were also rechecked against this same Recovery 
 
 These direct-tree counts do not imply that every differing blob is a new source feature: many are older common-snapshot files superseded by Recovery. They do prove that a branch deletion decision cannot be made from a selected feature file or the merge-base compare result alone. Each path must be classified as an old common snapshot, a superseded implementation, an intentional policy rejection, or a unique change that must be ported/preserved. The common four source-only files remain excluded as previously documented. Until the full path-level reconciliation is complete, all 17 branch gates remain OPEN and the batch-02 script remains fail-closed.
 
-
 ### 31.1 Five document-only branches re-closed after full source-tip comparison
 
 The safety correction above remains in force for the other 12 batch-02 candidates. The following five branches have now been separately re-evaluated and are closed again, because a fresh compare against Recovery head `743051b85e687a57246416cec3675e4c3ba298a0` confirms that their complete branch-specific commit deltas consist only of documentation paths already preserved in Recovery. Their complete recursive source trees were also directly compared; their source-only paths are the four already excluded common files (or none), and their source tips are direct parents of the frozen X archive commit.
@@ -951,7 +913,6 @@ A fresh live-ref check confirmed all five branch heads still match their expecte
 
 **Disposition:** these five branches are again `REVIEW_CLOSED / DELETE_ELIGIBLE` for a separate five-ref document-only batch. This does not re-enable the suspended 17-ref script. A separate SHA-guarded script will delete only these five refs and publish its own report.
 
-
 ### Batch 02A artifact
 
 - Script: `docs/governance/branch-cleanup/delete-reviewed-batch-02a-docs-only.sh`.
@@ -960,7 +921,6 @@ A fresh live-ref check confirmed all five branch heads still match their expecte
 - It checks the five exact live SHAs, all five source tips as direct parents of the frozen X archive, all six preserved destination evidence blobs, Recovery ancestry, and unchanged `main`.
 - It uses per-ref `--force-with-lease`, independently checks each deleted ref is absent, and publishes a detailed execution report to Recovery through a temporary worktree. On upload failure it preserves the report locally.
 - This script has not been executed. The separate 17-ref batch-02 script remains fail-closed and must not be used.
-
 
 ### 31.2 Eleven code/test branches re-closed after commit-level disposition
 
@@ -984,7 +944,6 @@ These eleven branch-specific commit deltas are now fully dispositioned. The many
 
 **Updated state:** 16 refs are REVIEW_CLOSED / DELETE_ELIGIBLE (the five document-only branches in 31.1 plus these eleven). The only one of the 17 suspended candidates still OPEN is `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`, whose broader advertising/governance code and documents still need full feature-level reconciliation. The 16-ref batch-02A script is being expanded to these 16 exact refs. No deletion has been performed.
 
-
 ### Batch 02A script final allowlist update
 
 The earlier five-ref version of `delete-reviewed-batch-02a-docs-only.sh` is superseded. The current script contains exactly the 16 refs closed in sections 31.1 and 31.2, with their exact reviewed live SHAs.
@@ -994,7 +953,6 @@ The earlier five-ref version of `delete-reviewed-batch-02a-docs-only.sh` is supe
 - The sole excluded candidate from the original 17-ref group is `codex/X-MOOD PLATFORM-deep-governance-audit-2026-11-19`; it remains OPEN pending review of its advertising/governance changes.
 - The original 17-ref batch-02 script remains fail-closed and must not be run.
 - No batch-02A deletion has occurred yet.
-
 
 ### 31.3 Deep governance audit branch closed after unique-delta confirmation
 
@@ -1009,14 +967,12 @@ The earlier five-ref version of `delete-reviewed-batch-02a-docs-only.sh` is supe
 
 **Final batch-02A state:** all 17 refs from the suspended candidate set are now individually dispositioned and eligible. The prior 16-ref script is being expanded to 17 and will verify the deep-governance audit document blob before deletion. The original batch-02 script remains fail-closed.
 
-
 ### Batch 02A final 17-ref script state
 
 - Current script commit: `52a49e298f6522dabdd5aa9d2248a54f356c78ce`.
 - Exact allowlist size: 17; it includes the deep-governance ref and checks the preserved audit document blob `5c35c8fe6874b1830c5583af8eb132a2b7416a7a`.
 - All 17 exact source tips are verified as direct parents of the frozen X archive before any delete.
 - The script has not been executed. All 17 candidate refs remain present until the owner runs it in Ubuntu.
-
 
 ### 31.4 Three CI/direct-call branches re-closed
 
@@ -1029,7 +985,6 @@ The earlier five-ref version of `delete-reviewed-batch-02a-docs-only.sh` is supe
 All three exact tips are direct parents of the frozen X archive commit, their live refs match the reviewed SHAs, and the repository-wide open-PR query remains zero. No unique code or tests needed copying. Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE.
 
 **Updated candidate state:** 20 refs are now REVIEW_CLOSED / DELETE_ELIGIBLE (17 from 31.1–31.3 plus these three). The remaining source branches stay open pending their own feature-level review.
-
 
 ### Batch 02A expanded to 20 reconciled refs
 
@@ -1044,7 +999,6 @@ Three additional branch gates were closed in section 31.4. The current executabl
 - The original 17-ref `delete-reviewed-batch-02.sh` remains fail-closed.
 - No batch-02A deletion has occurred yet.
 
-
 ### 31.5 Room audio duration enforcement branch re-closed
 
 - Branch: `codex/X-MOOD PLATFORM-room-audio-duration-enforcement`
@@ -1057,7 +1011,6 @@ Three additional branch gates were closed in section 31.4. The current executabl
 - The exact source tip is a direct parent of frozen X archive commit `e2883ca4d73285ccc7428a57e4624f923c637865`; no open PRs exist.
 - Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE. No source code was copied because Recovery already contains the feature under the approved stricter limits.
 
-
 ### Batch 02A expanded to 21 refs after audio branch review
 
 - The current script `docs/governance/branch-cleanup/delete-reviewed-batch-02a-reconciled-refs.sh` now includes the audio enforcement branch.
@@ -1066,7 +1019,6 @@ Three additional branch gates were closed in section 31.4. The current executabl
 - The script now checks the scanner processor, security, server, media-scanner, audio UI, and associated tests in addition to the previous 20 evidence blobs.
 - The report path remains `docs/governance/branch-cleanup/BRANCH_DELETION_BATCH_02A_RECONCILED_2026-11-23.md`.
 - No batch-02A deletion has occurred yet.
-
 
 ### 31.6 Room-events / audit-archive branch re-closed
 
@@ -1078,7 +1030,6 @@ Three additional branch gates were closed in section 31.4. The current executabl
 - The source tip is a direct parent of frozen X archive commit `e2883ca4d73285ccc7428a57e4624f923c637865`; no open PRs exist.
 - Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE. No source code or docs needed copying.
 
-
 ### Batch 02A expanded to 22 refs after audit-archive review
 
 - Current script commit: `4b06adc7c1f0ba355d30fd90a3317664c9c5888d`.
@@ -1086,7 +1037,6 @@ Three additional branch gates were closed in section 31.4. The current executabl
 - SHA-guarded Recovery evidence/code/test blobs: 34.
 - The new archive branch's module, tests, and Terraform README are included in the pre-delete blob checks.
 - No batch-02A deletion has occurred yet.
-
 
 ### 31.7 Member inbox rebased branch re-closed
 
@@ -1099,14 +1049,12 @@ Three additional branch gates were closed in section 31.4. The current executabl
 - The exact source tip is a direct parent of frozen X archive commit `e2883ca4d73285ccc7428a57e4624f923c637865`; no open PRs exist.
 - Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE. No source implementation needed copying.
 
-
 ### Batch 02A expanded to 23 refs after member-inbox review
 
 - Current script commit: `7ba69648821b701e5e8dee3aa32bdabf6c7b4230`.
 - Exact allowlist: 23 refs; 42 destination evidence/code/test blobs are SHA-guarded.
 - Added the rebased member-inbox branch and its direct-message implementation, tests, Firestore indexes, and Flutter inbox/navigation blobs to the pre-delete verification.
 - No batch-02A deletion has occurred yet.
-
 
 ### 31.8 Original member-inbox branch re-closed
 
@@ -1117,7 +1065,6 @@ Three additional branch gates were closed in section 31.4. The current executabl
 - The exact source tip is a direct parent of frozen X archive commit `e2883ca4d73285ccc7428a57e4624f923c637865`; no open PRs exist.
 - Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE. No additional copy is needed beyond the already preserved member-inbox implementation.
 
-
 ### Correction — batch 02 eligibility narrowed before execution
 
 A consistency recheck against the branch inventory table found that five document/governance branches had still been classified as `DIVERGED / feature-level disposition pending` in the canonical inventory. They were incorrectly included in the initial batch-02 draft eligibility note. The broad platform implementation, callable-auth, governance-audit, phase1/phase2-hardening, and callable-auth-inventory branches are therefore **withdrawn from batch 02** and remain OPEN for semantic review. The unreviewed deep-governance-audit ref was also removed from the executable allowlist.
@@ -1126,7 +1073,6 @@ The authoritative batch-02 allowlist is now **exactly 11 code/test branches** li
 
 No batch-02 ref has been deleted. The earlier phrase “16 refs marked eligible” is superseded by this correction; only the 11 individually reconciled code/test refs are currently eligible. No external/device/5000-persona tests were requested or run.
 
-
 ## 27. Safe execution tooling correction — 2026-11-23
 
 - The previous `delete-reviewed-batch-02a-reconciled-refs.sh` was found to contain a 23-ref allowlist, inconsistent with its own five-ref header and with the current branch-by-branch review record. It has been replaced with an explicit safety stop and must not be executed.
@@ -1134,7 +1080,6 @@ No batch-02 ref has been deleted. The earlier phrase “16 refs marked eligible�
 - The current ledger sections 18–26 explicitly leave the reviewed branch-family gates OPEN pending complete changed-file, semantic, dependency, policy/security, and applicable test review. Therefore no branch deletion batch is authorized for execution from this evidence snapshot.
 - No branch refs were deleted by this tooling correction. No code or feature transfer is claimed. The new audit script must be run in the existing Ubuntu/Termux working copy before using its report to plan the next feature-level review and transfer batch.
 - This update records tooling safety only; it does not close any branch gate or change the owner-approved final target of exactly `main` and Recovery.
-
 
 ## 32. Post-batch-01 resumption and direct GitHub tree audit — 2026-11-23
 
@@ -1183,8 +1128,6 @@ The current Recovery implementation was compared directly with the source implem
 - No automated tests were run in this pass; no test success is claimed.
 - No changes were made to main, Firebase resources, production, billing, live retention behavior, iOS identity, or the separate simulation repository.
 
-
-
 ## 33. Canonical role terminology branch — final feature/document disposition — 2026-11-23
 
 Source ref: `codex/canonical-role-terminology-owner-confirmation-2026-11-19`  
@@ -1202,7 +1145,7 @@ A fresh compare against the current Recovery line found five source-ahead commit
 All four paths were checked against Recovery:
 
 1. `x_mood_CANONICAL_ADMIN_TERMINOLOGY.md` is an exact source/Recovery blob match: `7a8a2a4a489470c7ef2f6df6b122cbcdc94a5119`.
-2. The GOV-001 role hierarchy in `x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md` is present in Recovery, including one Super Owner, delegated Admin 1..N, five Admin Media roles, five «المشرف العام للإنتاج» roles, and open-ended «مشرف إنتاج الفريق» roles with separate scopes. Recovery also contains later decision updates; do not replace its document with the older source snapshot.
+2. The GOV-001 role hierarchy in `x_mood_APPROVED_DECISIONS_AND_TRACEABILITY.md` is present in Recovery, including one Super Owner, delegated Admin 1..N, five Admin Media roles, five « » roles, and open-ended « » roles with separate scopes. Recovery also contains later decision updates; do not replace its document with the older source snapshot.
 3. The source's Owner/Super Owner identity wording and Super Owner panel terminology in `x_mood_MASTER_DEVELOPMENT_CHARTER_2026.md` are present in Recovery. Recovery additionally contains later biometric and economy governance material.
 4. The source's Super Owner link-exception and release-checklist terminology changes are present in Recovery's `RELEASE_READINESS_CHECKLIST.md`; Recovery also contains later biometric acceptance gates.
 
@@ -1217,7 +1160,6 @@ The complete source tree contains only the four recurring source-only paths alre
 - No source content needs copying; the canonical role terminology and owner-decision content are already preserved in Recovery.
 
 **Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE.** This is a documentation-only closure; no code or tests were changed or run. The branch ref has not been deleted. The connected GitHub tools expose no branch-ref deletion action, so deletion must wait for the approved remote GitHub CLI/API execution path with an exact expected-SHA check and an automatically published sanitized report. Do not include any other branch in that deletion operation.
-
 
 ## 34. Premium profile effects branch — final feature disposition — 2026-11-23
 
@@ -1253,7 +1195,6 @@ The source tree has no unique source-only paths beyond the four recurring paths 
 
 **Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE.** No code was copied or changed. No tests were run by this review pass. Existing Recovery CI evidence on code head `bcb72a0fcf41f87ff9c74183824624df901fd4da`: X-MOOD PLATFORM Test Center run `45201330607` succeeded and Economic phase verification run `45201330657` succeeded. The later Recovery changes through `cc501e3293236424e1483232ed7bcfb42bc50fd0` changed only this governance ledger; the code tree was unchanged. The source branch ref has not been deleted because the connected GitHub tools expose no branch-ref deletion action.
 
-
 ## 35. Final archive-v2 source snapshot — final tree/commit disposition — 2026-11-23
 
 Source ref: `codex/X-MOOD PLATFORM-final-archive-v2`  
@@ -1274,7 +1215,6 @@ Exact live tip: `f79b112c628c8a1709f860a8d25c1f975eddcace`
 - This is a non-final source ref, not main, Recovery, or an archive ref.
 
 **Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE.** The three source-ahead commits are empty; no code or tests need transferring. No tests were run by this review pass, and no source branch was deleted. The connected GitHub tools expose no branch-ref deletion action.
-
 
 ## 36. Audit archive source branch — final code/test/infrastructure disposition — 2026-11-23
 
@@ -1312,7 +1252,6 @@ Review findings:
 
 **Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE.** No tests were run by this review pass; the source test cases are present in Recovery, with one additional Recovery test. No Terraform apply, retention lock, deployment, or scheduler enablement was performed. The source branch ref has not been deleted because the connected GitHub tools expose no branch-ref deletion action.
 
-
 ## 37. Store entitlement coverage branch — final UI/test disposition — 2026-11-23
 
 Source ref: `codex/X-MOOD PLATFORM-store-entitlement-coverage`  
@@ -1342,7 +1281,6 @@ Review findings:
 
 **Disposition: REVIEW_CLOSED / DELETE_ELIGIBLE.** No code was copied or changed, and no tests were run by this review pass. Existing Recovery CI evidence on code head `bcb72a0fcf41f87ff9c74183824624df901fd4da` remains: X-MOOD PLATFORM Test Center run `45201330607` succeeded and Economic phase verification run `45201330657` succeeded. The source branch ref has not been deleted because the connected GitHub tools expose no branch-ref deletion action.
 
-
 ## 38. Store-wallet entitlement closure branch — partial UI/test review — 2026-11-23
 
 Source ref: `codex/X-MOOD PLATFORM-store-wallet-entitlement-closure`  
@@ -1364,7 +1302,6 @@ The current Recovery compare identified exactly three changed paths:
 **Feature disposition so far:** purchase receipt validation, store-to-profile entitlement integration, expiry behavior, and concurrent idempotency are already present in Recovery. The remaining standalone user-profile widget delta is unresolved pending a complete call-site check.
 
 **Branch gate: OPEN.** Do not delete this branch yet. No code was copied or changed, no tests were run by this review pass, and no deletion eligibility is claimed.
-
 
 ## 39. Execution rule — review then immediate disposition/action — 2026-11-23
 
@@ -1399,7 +1336,6 @@ Recovery head at review: `5fdd50a2a8b01e1de092563ca8227364dd034fd9`
 **Transfer action:** none required; no unique feature was missing from Recovery.  
 **Tests:** not run in this review pass. No test success is claimed.  
 **Deletion:** no file or branch ref deleted. No branch-ref deletion action is exposed by the connected GitHub tools.
-
 
 ## 41. Complete workflow inventory and operational-risk review — 2026-11-23
 
@@ -1436,7 +1372,6 @@ Review target: Recovery `codex/X-MOOD PLATFORM-recovery-integration-2026-11-21` 
 
 **Disposition:** workflow inventory/review completed for this Recovery snapshot; no code port required from these workflow files in this pass. Operational workflows requiring credentials, deployment, IAM, paid resources, or live destructive fixtures were not run. No CI result is claimed from this static review.
 
-
 ## 42. Parallel branch batch — CI coverage and scanner-verdict assertions — 2026-11-23
 
 Review base: Recovery `05b7b3635591f484e18a5fde91dfe34ec480ff68`. Exact source refs were re-read from Git refs and compared against Recovery.
@@ -1472,7 +1407,6 @@ Review base: Recovery `05b7b3635591f484e18a5fde91dfe34ec480ff68`. Exact source r
 ### Queue update
 
 Add the two fully reconciled source refs above to the explicit deletion queue, preserving their exact expected SHAs and archive-parent evidence. The queue is not a deletion: no remote branch ref was deleted. The biometric branch remains excluded. No code or workflow changes were made in this batch.
-
 
 ## 43. Parallel branch batch — store gifting, scanner callback, and rented-room call gates — 2026-11-23
 
@@ -1520,7 +1454,6 @@ All five exact source refs were re-read and compared against Recovery after sect
 
 Add only branches A and B above to the explicit deletion queue with their exact source SHAs and direct archive-parent evidence. Branches C, D, and E remain OPEN and excluded from deletion. No code was changed or tests executed in this batch. No remote branch ref was deleted.
 
-
 ## 44. Closure of three further branch gates after semantic reconciliation — 2026-11-23
 
 Recovery comparison base: `562b719f6f8025dc075d8806a93a27c452d2a401`; merge base for these three source branches: `d857497c50eca8d7dcf105e938c8060402ae85e3`. Exact source tips were rechecked against the archive manifest `e2883ca4d73285ccc7428a57e4624f923c637865`; each is a direct parent.
@@ -1553,7 +1486,6 @@ Recovery comparison base: `562b719f6f8025dc075d8806a93a27c452d2a401`; merge base
 ### Queue update and verification
 
 Add all three branches A-C to the explicit deletion queue with the exact tips above and archive-parent evidence. Together with sections 42-43, these are branch-ref deletion candidates only; no ref has been deleted. Biometric lifecycle remains OPEN. No tests were run and no test success is claimed. No production or deployment action was taken.
-
 
 ## 45. Biometric server lifecycle branch — full 23-path semantic reconciliation — 2026-11-23
 
@@ -1599,7 +1531,6 @@ Compare: 73 source-ahead commits, 803 behind, 23 changed paths. Exact source tip
 - No unique required feature was found across the 23 changed paths that is absent from Recovery. No source files or dependencies were copied.
 
 **Disposition: REVIEW_CLOSED / DELETE_QUEUE.** All 23 changed paths were fetched from both refs and reconciled at feature/policy level. No tests were run in this static review; no test success is claimed. Exact source tip is archived. Add this branch to the explicit deletion queue with the exact tip SHA. No branch ref was deleted.
-
 
 ## 46. Parallel governance/biometric/role branch review — 2026-11-23
 

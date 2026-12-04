@@ -15,6 +15,7 @@ test("creates deterministic server-clocked three-calendar-month cycle bound to n
   const input = { uid: "member-1", email: " Member@Example.com ", sequence: 2, serverNowMs: NOW };
   const first = createEmailVerificationCycle(input);
   assert.deepEqual(first, createEmailVerificationCycle(input));
+  assert.equal(first.cycleId, "85749c8f17cff21015fc459e99964604ac4517618b56091251ccd551373eb4b2");
   assert.equal(first.email, "member@example.com");
   assert.equal(first.startedAtMs, NOW);
   assert.equal(first.expiresAtMs, Date.UTC(2026, 3, 30, 12, 0, 0));

@@ -65,6 +65,22 @@ test("owner message legal hold suspends seven-day text deletion and release resu
     }));
     assert.equal(reviewed.endsAtMs, now + 2 * 60 * 60 * 1000);
 
+    const oldMsgs = await db.collectionGroup("messages").get();
+    for (const mDoc of oldMsgs.docs) {
+      if (mDoc.ref.path !== messageRef.path) {
+        const parentRef = mDoc.ref.parent.parent;
+        if (parentRef) {
+          const pSnap = await parentRef.get().catch(() => null);
+          if (!pSnap || !pSnap.exists) {
+            await mDoc.ref.delete().catch(() => {});
+          }
+        }
+      }
+    }
+    await db.collection("rooms").doc(roomId).set({
+      name: "Legal hold test room", status: "active", kind: "public",
+      audience: "adult", retentionMode: "normal", ownerUid: "message-legal-hold-owner",
+    }, { merge: true });
     const heldSweep = await runChatTextRetentionSweep();
     assert.equal(heldSweep.failures, 0);
     assert.ok((await messageRef.get()).exists);

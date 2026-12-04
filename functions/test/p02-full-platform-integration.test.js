@@ -6,8 +6,8 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 
-process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-X-MOOD PLATFORM-p02-full";
-process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-X-MOOD PLATFORM-p02-full";
+process.env.GCLOUD_PROJECT = process.env.GCLOUD_PROJECT || "demo-x-mood-platform-p02-full";
+process.env.FIREBASE_PROJECT = process.env.FIREBASE_PROJECT || "demo-x-mood-platform-p02-full";
 
 function loadIndex() {
   const p = path.resolve(process.cwd(), "lib/index.js");

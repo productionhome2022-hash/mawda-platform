@@ -1,7 +1,7 @@
-# تقرير حوكمة المالك الأعلى (Super Owner) وتوحيد الفرع الوحيد — X-MOOD PLATFORM
+# Super Owner (Super Owner) — X-MOOD PLATFORM
 
-- **الهوية الرسمية الموحدة:** `X-MOOD PLATFORM`
-- **مستودع المنصة الرئيسي:** `productionhome2022-hash/x-mood-platform` (الفرع الوحيد: `main`)
-- **مستودع المختبر والمحاكاة:** `productionhome2022-hash/x-mood-5000-simulation-lab` (الفرع الوحيد: `main`)
-- **قاعدة الفرع الواحد:** يُحظر إنشاء أو استنساخ أي فروع ثانوية في كلا المستودعين، ويُحصر البناء والتعديل والإصلاح في فرع `main` فقط.
-- **قفل المالك الأعلى (Super Owner Lock):** يُحظر نهائياً أي نشر على Firebase أو Google Cloud أو الإنتاج أو تفعيل الفوترة من كلا المستودعين إلا بتصريح وموافقة شخصية صريحة من المالك الأعلى.
+- ** :** `X-MOOD PLATFORM`
+- ** :** `productionhome2022-hash/x-mood-platform` ( : `main`)
+- ** :** `productionhome2022-hash/x-mood-5000-simulation-lab` ( : `main`)
+- ** :** `main` .
+- ** Super Owner (Super Owner Lock):** Firebase Google Cloud Super Owner .

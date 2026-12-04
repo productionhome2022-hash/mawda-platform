@@ -1,12 +1,16 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const projectId = process.env.GCLOUD_PROJECT || "demo-x-mood-platform-retention";
+const rawStorageEmulatorHost = process.env.FIREBASE_STORAGE_EMULATOR_HOST ?? "127.0.0.1:9199";
+process.env.STORAGE_EMULATOR_HOST = `http://${rawStorageEmulatorHost.replace("https://", "").replace("http://", "")}`;
+process.env.GCLOUD_PROJECT = projectId;
+process.env.FIREBASE_CONFIG = JSON.stringify({
+  projectId, storageBucket: `${projectId}.appspot.com`,
+});
+
 const { initializeApp, deleteApp } = require("firebase-admin/app");
 const { getFirestore, Timestamp } = require("firebase-admin/firestore");
 const { getStorage } = require("firebase-admin/storage");
-
-const projectId = process.env.GCLOUD_PROJECT || "demo-X-MOOD PLATFORM-retention";
-const rawStorageEmulatorHost = process.env.FIREBASE_STORAGE_EMULATOR_HOST ?? "127.0.0.1:9199";
-process.env.STORAGE_EMULATOR_HOST = `http://${rawStorageEmulatorHost.replace("https://", "").replace("http://", "")}`;
 const app = initializeApp({
   projectId,
   storageBucket: `${projectId}.appspot.com`,
@@ -180,6 +184,7 @@ test("seven-day profile gallery retention removes original and preview objects b
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   assert.ok(process.env.FIREBASE_STORAGE_EMULATOR_HOST, "Storage emulator is required");
   const bucket = getStorage().bucket();
+    await bucket.create({ public: false }).catch(() => {});
   const suffix = Date.now().toString();
   const ownerUid = `gallery-owner-${suffix}`;
   const mediaId = `aaaaaaaa-bbbb-cccc-dddd-${suffix.padStart(12, "0").slice(-12)}`;

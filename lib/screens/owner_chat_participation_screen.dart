@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
@@ -25,7 +26,7 @@ class _OwnerChatParticipationScreenState
   bool _sending = false;
 
   static const _labels = <String, String>{
-    'platform_admin': 'إدارة منصة X-MOOD PLATFORM',
+    'platform_admin': 'إدارة منصة X-Mood-Platform',
     'super_admin': 'السوبر أدمن',
     'anonymous': 'مجهول',
   };
@@ -94,6 +95,7 @@ class _OwnerChatParticipationScreenState
     final accepted = await showDialog<bool>(context: context, builder: (dialogContext) => AlertDialog(
       title: const Text('إرسال رابط بث مباشر'),
       content: SingleChildScrollView(child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
         const Text('يُقبل رابط HTTPS فقط. لا يتجاوز هذا الإجراء قيود تسجيل الدخول أو DRM أو الحجب الجغرافي أو منع التضمين.'),
         TextField(controller: url, keyboardType: TextInputType.url,
           decoration: const InputDecoration(labelText: 'رابط البث HTTPS')),
@@ -225,7 +227,7 @@ class _OwnerChatParticipationScreenState
                     final message = messages[index];
                     final mine = message['senderUid'] == ownerUid;
                     final label = mine
-                        ? 'أنت — ${_labels[message['ownerParticipationMode']] ?? message['senderLabel'] ?? 'إدارة منصة X-MOOD PLATFORM'}'
+                        ? 'أنت — ${_labels[message['ownerParticipationMode']] ?? message['senderLabel'] ?? 'إدارة منصة X-Mood-Platform'}'
                         : (message['senderLabel'] as String? ?? 'عضو المحادثة');
                     final deleted = message['isDeleted'] == true;
                     return Align(

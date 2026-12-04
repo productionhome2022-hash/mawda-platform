@@ -1,7 +1,12 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const { getFirestore, Timestamp } = require("firebase-admin/firestore");
-const { completeFeaturedAdViewingSession } = require("../../lib/index");
+const {
+  completeFeaturedAdViewingSession,
+  startFeaturedAdViewingSession,
+  heartbeatFeaturedAdViewingSession,
+  endFeaturedAdViewingSession,
+} = require("../../lib/index");
 
 const db = getFirestore();
 const memberRequest = (uid, data = {}) => ({
@@ -17,6 +22,7 @@ test("featured-ad reward completion atomically commits one claim, wallet ledger,
   const userRef = db.collection("users").doc(uid);
   const campaignRef = db.collection("featuredAdCampaigns").doc(campaignId);
   const sessionRef = db.collection("featuredAdViewingSessions").doc(sessionId);
+  const activeRef = db.collection("activeFeaturedAdViewingSessions").doc(uid);
   const policyRef = db.doc("platformSettings/featuredAdRewardPolicy");
   const priorPolicy = await policyRef.get();
   const priorPolicyData = priorPolicy.exists ? priorPolicy.data() : null;
@@ -40,7 +46,9 @@ test("featured-ad reward completion atomically commits one claim, wallet ledger,
       rewardClaimed: false, serverValidatedVisibility: true,
       serverValidatedPlayback: false, serverValidatedContinuousVisibleMs: 12000,
       serverValidatedProgressPercent: 100, startedAtMs: now - 15000,
+      expiresAtMs: now + 15 * 60 * 1000,
     }),
+    activeRef.set({ sessionId, campaignId, expiresAtMs: now + 15 * 60 * 1000 }),
     policyRef.set({ version: 1, policy }),
   ]);
   try {
@@ -57,9 +65,9 @@ test("featured-ad reward completion atomically commits one claim, wallet ledger,
     const claimRef = db.collection("featuredAdRewardClaims").doc(sessionId);
     const dayRef = userRef.collection("featuredAdRewardDays").doc(new Date(now).toISOString().slice(0, 10));
     const memberRef = db.collection("featuredAdCampaignMembers").doc(uid + "_" + campaignId);
-    const [user, ledger, claim, session, campaign, day, member] = await Promise.all([
+    const [user, ledger, claim, session, campaign, day, member, active] = await Promise.all([
       userRef.get(), ledgerRef.get(), claimRef.get(), sessionRef.get(),
-      campaignRef.get(), dayRef.get(), memberRef.get(),
+      campaignRef.get(), dayRef.get(), memberRef.get(), activeRef.get(),
     ]);
     assert.equal(user.data().coins, 15);
     assert.equal(ledger.exists, true);
@@ -69,6 +77,7 @@ test("featured-ad reward completion atomically commits one claim, wallet ledger,
     assert.equal(claim.exists, true);
     assert.equal(claim.data().ledgerId, ledgerId);
     assert.equal(session.data().rewardClaimed, true);
+    assert.equal(active.exists, false);
     assert.equal(campaign.data().spentRewardCoins, 5);
     assert.equal(day.data().rewardedViews, 1);
     assert.equal(day.data().rewardCoins, 5);
@@ -80,12 +89,130 @@ test("featured-ad reward completion atomically commits one claim, wallet ledger,
       userRef.delete().catch(() => undefined),
       campaignRef.delete().catch(() => undefined),
       sessionRef.delete().catch(() => undefined),
+      activeRef.delete().catch(() => undefined),
       db.collection("featuredAdRewardClaims").doc(sessionId).delete().catch(() => undefined),
       userRef.collection("walletLedger").doc(`featured_ad_reward_${sessionId}`).delete().catch(() => undefined),
       dayRef.delete().catch(() => undefined),
       memberRef.delete().catch(() => undefined),
       priorPolicyData ? policyRef.set(priorPolicyData) : policyRef.delete(),
     ]);
+  }
+});
+
+
+test("featured-ad sessions are serialized per member, recover expired locks, and never reward text creatives", async () => {
+  assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
+  const tag = `${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+  const uid = `featured_session_lock_member_${tag}`;
+  const campaignIdA = `featured_text_campaign_a_${tag}`;
+  const campaignIdB = `featured_text_campaign_b_${tag}`;
+  const userRef = db.collection("users").doc(uid);
+  const campaignRefA = db.collection("featuredAdCampaigns").doc(campaignIdA);
+  const campaignRefB = db.collection("featuredAdCampaigns").doc(campaignIdB);
+  const activeRef = db.collection("activeFeaturedAdViewingSessions").doc(uid);
+  const policyRef = db.doc("platformSettings/featuredAdRewardPolicy");
+  const priorPolicy = await policyRef.get();
+  const priorPolicyData = priorPolicy.exists ? priorPolicy.data() : null;
+  const now = Date.now();
+  const campaignData = (campaignId) => ({
+    campaignId, status: "published", ownerApproved: true, ownerWithdrawn: false,
+    paymentConfirmed: true, creativeApproved: true, creativeType: "text", mediaId: null,
+    title: "حملة نصية تجريبية", sponsorLabel: "راعٍ تجريبي", body: "نص إعلان تجريبي آمن.",
+    startsAtMs: now - 60_000, endsAtMs: now + 60 * 60 * 1000, version: 1,
+    rewardCoinsPerView: 5, rewardBudgetCoins: 100, spentRewardCoins: 0,
+  });
+  const sessionIds = [];
+  try {
+    await Promise.all([
+      userRef.set({ profileCompleted: true, accountStatus: "active", coins: 10 }),
+      campaignRefA.set(campaignData(campaignIdA)),
+      campaignRefB.set(campaignData(campaignIdB)),
+    ]);
+
+    const starts = await Promise.allSettled([
+      startFeaturedAdViewingSession.run(memberRequest(uid, { campaignId: campaignIdA })),
+      startFeaturedAdViewingSession.run(memberRequest(uid, { campaignId: campaignIdB })),
+    ]);
+    const successes = starts.filter((result) => result.status === "fulfilled");
+    const failures = starts.filter((result) => result.status === "rejected");
+    assert.equal(successes.length, 1, "only one concurrent start may acquire the member lock");
+    assert.equal(failures.length, 1);
+    assert.equal(failures[0].reason.code, "already-exists");
+    const first = successes[0].value;
+    sessionIds.push(first.sessionId);
+    assert.equal(first.creativeType, "text");
+    assert.equal(first.url, null);
+    assert.equal(first.title, "حملة نصية تجريبية");
+    assert.equal((await activeRef.get()).data().sessionId, first.sessionId);
+
+    await assert.rejects(
+      () => startFeaturedAdViewingSession.run(memberRequest(uid, { campaignId: campaignIdB })),
+      (error) => error.code === "already-exists",
+    );
+    const ended = await endFeaturedAdViewingSession.run(memberRequest(uid, { sessionId: first.sessionId }));
+    assert.equal(ended.ended, true);
+    assert.equal((await activeRef.get()).exists, false);
+
+    const stale = await startFeaturedAdViewingSession.run(memberRequest(uid, { campaignId: campaignIdA }));
+    sessionIds.push(stale.sessionId);
+    const staleRef = db.collection("featuredAdViewingSessions").doc(stale.sessionId);
+    await staleRef.update({ startedAtMs: now - 31 * 60 * 1000, expiresAtMs: now - 1 });
+    await activeRef.update({ expiresAtMs: now - 1 });
+    const recovered = await startFeaturedAdViewingSession.run(memberRequest(uid, { campaignId: campaignIdB }));
+    sessionIds.push(recovered.sessionId);
+    assert.equal((await staleRef.get()).data().status, "expired");
+    assert.equal((await activeRef.get()).data().sessionId, recovered.sessionId);
+    await assert.rejects(
+      () => heartbeatFeaturedAdViewingSession.run(memberRequest(uid, { sessionId: stale.sessionId })),
+      (error) => error.code === "permission-denied",
+    );
+
+    await policyRef.set({
+      version: 1,
+      policy: {
+        enabled: true, rewardCoinsPerView: 5,
+        maxRewardedViewsPerUtcDay: 10, maxRewardCoinsPerUtcDay: 50,
+        maxRewardsPerCampaignRolling24h: 5, sameCampaignWindowMs: 86400000,
+        videoCompletionPercent: 90, imageContinuousVisibleMs: 10000,
+      },
+    });
+    const recoveredRef = db.collection("featuredAdViewingSessions").doc(recovered.sessionId);
+    await recoveredRef.update({
+      serverValidatedVisibility: true,
+      serverValidatedPlayback: true,
+      serverValidatedContinuousVisibleMs: 12000,
+      serverValidatedProgressPercent: 100,
+    });
+    const completion = await completeFeaturedAdViewingSession.run(
+      memberRequest(uid, { sessionId: recovered.sessionId }),
+    );
+    assert.equal(completion.rewarded, false, "text creative must never earn a reward");
+    assert.equal((await activeRef.get()).exists, false);
+    const [user, ledger, claim, completedSession] = await Promise.all([
+      userRef.get(),
+      db.collection("walletLedger").doc(`featured_ad_reward_${recovered.sessionId}`).get(),
+      db.collection("featuredAdRewardClaims").doc(recovered.sessionId).get(),
+      recoveredRef.get(),
+    ]);
+    assert.equal(user.data().coins, 10);
+    assert.equal(ledger.exists, false);
+    assert.equal(claim.exists, false);
+    assert.equal(completedSession.data().status, "completed_no_reward");
+  } finally {
+    const sessions = await db.collection("featuredAdViewingSessions").where("uid", "==", uid).get();
+    await Promise.all([
+      ...sessions.docs.map((doc) => doc.ref.delete().catch(() => undefined)),
+      ...sessionIds.map((id) => Promise.all([
+        db.collection("walletLedger").doc(`featured_ad_reward_${id}`).delete().catch(() => undefined),
+        db.collection("featuredAdRewardClaims").doc(id).delete().catch(() => undefined),
+      ])),
+      activeRef.delete().catch(() => undefined),
+      userRef.delete().catch(() => undefined),
+      campaignRefA.delete().catch(() => undefined),
+      campaignRefB.delete().catch(() => undefined),
+    ]);
+    if (priorPolicy.exists) await policyRef.set(priorPolicyData);
+    else await policyRef.delete();
   }
 });
 

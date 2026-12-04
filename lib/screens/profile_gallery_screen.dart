@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 
@@ -92,6 +93,7 @@ class _ProfileGalleryScreenState extends State<ProfileGalleryScreen> {
           : null,
       body: Column(
         children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
           const Padding(
             padding: EdgeInsets.fromLTRB(16, 12, 16, 8),
             child: Text(

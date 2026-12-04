@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
@@ -125,6 +126,7 @@ class _OwnerStickerPacksScreenState extends State<OwnerStickerPacksScreen> {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
           const Text(
             'رفع الملصقات محصور بجلسة المالك الموثقة. لا يصبح أي أصل متاحاً للأعضاء إلا بعد الفحص والتحقق ثم نشر الحزمة.',
           ),

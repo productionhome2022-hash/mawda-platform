@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 
@@ -48,7 +49,7 @@ class _OwnerMfaEnrollmentScreenState extends State<OwnerMfaEnrollmentScreen> {
       final secret = await TotpMultiFactorGenerator.generateSecret(session);
       final qrUrl = await secret.generateQrCodeUrl(
         accountName: email,
-        issuer: 'X-MOOD PLATFORM 2026',
+        issuer: 'X-Mood-Platform 2026',
       );
       if (!mounted) return;
       setState(() {
@@ -86,7 +87,7 @@ class _OwnerMfaEnrollmentScreenState extends State<OwnerMfaEnrollmentScreen> {
       );
       await user.multiFactor.enroll(
         assertion,
-        displayName: 'X-MOOD PLATFORM Owner Authenticator',
+        displayName: 'X-Mood-Platform Owner Authenticator',
       );
       if (!mounted) return;
       await showDialog<void>(
@@ -137,10 +138,11 @@ class _OwnerMfaEnrollmentScreenState extends State<OwnerMfaEnrollmentScreen> {
             padding: const EdgeInsets.all(24),
             shrinkWrap: true,
             children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
               const Icon(Icons.admin_panel_settings_outlined, size: 64),
               const SizedBox(height: 16),
               const Text(
-                'يجب حماية حساب المالك بعامل ثانٍ قبل فتح أدوات Super Admin. نستخدم TOTP عبر تطبيق مصادقة؛ لا نرسل سر المصادقة إلى قاعدة بيانات X-MOOD PLATFORM.',
+                'يجب حماية حساب المالك بعامل ثانٍ قبل فتح أدوات Super Admin. نستخدم TOTP عبر تطبيق مصادقة؛ لا نرسل سر المصادقة إلى قاعدة بيانات X-Mood-Platform.',
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 20),

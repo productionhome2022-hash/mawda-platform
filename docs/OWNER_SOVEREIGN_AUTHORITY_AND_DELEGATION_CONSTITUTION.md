@@ -32,7 +32,7 @@ This list is illustrative and non-exhaustive. The Super Owner may request report
 - The only user-facing owner title is **Super Owner**. Legacy labels such as Owner or Super Admin must not be shown as alternative owner titles.
 - General administrators are **Admin 1, Admin 2, …, Admin N**. Super Owner sets the number of appointments. Each administrator receives an individually selected and server-enforced permission set; numbering does not imply equal or inherited permissions.
 - **Admin Media 1–5** remains a separate advertising/media role family. Production, team, legal and contract roles remain separate according to their approved source agreements.
-- The canonical currency name is **بيتاكوينز** in Arabic and **BetaCoins** in English. Do not rename ledger keys, database fields, API identifiers or historical records without compatibility review and a tested migration.
+- The canonical currency name is ** ** in Arabic and **BetaCoins** in English. Do not rename ledger keys, database fields, API identifiers or historical records without compatibility review and a tested migration.
 
 ## 2. Owner-controlled permission catalogue
 

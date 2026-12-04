@@ -1,4 +1,4 @@
-> **تنبيه حوكمي — 2026-11-21:** هذه الوثيقة تاريخية فقط وليست إذناً بالتشغيل. يحظر GOV-SIM-5000-001 تشغيل أو استدعاء محاكاة 5,000 شخصية أو أحمالها/دورات حياتها في مستودع المنصة. لا يُشغّل أو يُعدّل المختبر المستقل دون تكليف صريح منفصل من المالك. المرجع التشغيلي الحالي: [حدود التطوير والمحاكاة](DEVELOPMENT_AND_SIMULATION_BOUNDARY.md) و[سجل القرارات](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md).
+> ** — 2026-11-21:** . GOV-SIM-5000-001 5,000 / . Super Owner. : [ ](DEVELOPMENT_AND_SIMULATION_BOUNDARY.md) [ ](MAWADDA_APPROVED_DECISIONS_AND_TRACEABILITY.md).
 
 # X-MOOD PLATFORM synthetic persona load testing
 
@@ -6,8 +6,8 @@
 Exercise 5,000 synthetic member identities in staged emulator cohorts of 500, 1,000, 2,500 and 5,000. Measure wallet transfer correctness, idempotency, two-way direct messaging, inbox delivery, per-persona completion, latency and throughput.
 
 ## Isolation boundary
-- Fixtures use only reserved `test.X-MOOD PLATFORM.invalid` identities and synthetic profile data.
-- The integration test requires Firebase Auth and Firestore Emulator hosts and a `demo-X-MOOD PLATFORM-*` project.
+- Fixtures use only reserved `test.x-mood-platform.invalid` identities and synthetic profile data.
+- The integration test requires Firebase Auth and Firestore Emulator hosts and a `demo-x-mood-platform-*` project.
 - No production project, real member data, live payment provider, live push delivery, or production storage bucket is used.
 - Generated fixture and report files live under `functions/X-MOOD PLATFORM-load-artifacts/`, are ignored by Git, and are uploaded as short-retention CI artifacts.
 

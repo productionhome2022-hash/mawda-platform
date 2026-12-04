@@ -1,3 +1,4 @@
+import 'language_switcher_button.dart';
 import 'package:flutter/material.dart';
 
 /// Room summary and actions that adapt to the available card width.
@@ -33,6 +34,7 @@ class ResponsiveRoomCard extends StatelessWidget {
                 ? Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
+            const LanguageSwitcherButton(),
                       summary,
                       Align(
                         alignment: AlignmentDirectional.centerEnd,

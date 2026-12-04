@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -117,6 +118,7 @@ class _BiometricReviewScreenState extends State<BiometricReviewScreen> {
           : ListView(
               padding: const EdgeInsets.all(16),
               children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                 const Card(child: Padding(
                   padding: EdgeInsets.all(16),
                   child: Text('هذه المراجعة حصرية للمالك الأعلى (Super Owner). افتح واستمع إلى الصوت وشاهد الفيديو بنفسك قبل القرار. القبول وحده يمنح 1,500 BetaCoins. يتطلب الخادم مطالبة المالك وجلسة MFA حديثة ويثبت القرار والمكافأة في سجل تدقيق ومعاملة ذرية.'),

@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'dart:typed_data';
 
 import 'package:cloud_functions/cloud_functions.dart';
@@ -10,6 +11,7 @@ import 'owner_chat_participation_screen.dart';
 import 'owner_coin_purchase_screen.dart';
 import 'owner_entitlement_grants_screen.dart';
 import 'owner_sticker_packs_screen.dart';
+import 'owner_biometric_review_screen.dart';
 import 'owner_room_live_stream_screen.dart';
 import 'safety_review_screen.dart';
 import 'room_rental_pricing_screen.dart';
@@ -203,6 +205,7 @@ class _SuperAdminScreenState extends State<SuperAdminScreen> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                   Text('معرف الملف: $mediaId'),
                   const SizedBox(height: 12),
                   TextField(
@@ -848,7 +851,7 @@ class _SuperAdminScreenState extends State<SuperAdminScreen> {
       context: context,
       builder: (dialogContext) => StatefulBuilder(
         builder: (dialogContext, setDialogState) => AlertDialog(
-          title: const Text('إنشاء غرفة X-MOOD PLATFORM'),
+          title: const Text('إنشاء غرفة X-Mood-Platform'),
           content: SizedBox(
             width: 420,
             child: Column(
@@ -1165,7 +1168,7 @@ class _SuperAdminScreenState extends State<SuperAdminScreen> {
           maxLength: 500,
           decoration: const InputDecoration(
             labelText: 'نص الإشعار الذي سيظهر للطرفين',
-            hintText: 'تُجري إدارة منصة X-MOOD PLATFORM مراجعة إدارية لهذه المحادثة.',
+            hintText: 'تُجري إدارة منصة X-Mood-Platform مراجعة إدارية لهذه المحادثة.',
             border: OutlineInputBorder(),
           ),
         ),
@@ -1363,7 +1366,7 @@ class _SuperAdminScreenState extends State<SuperAdminScreen> {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
-      title: const Text('غرفة عمليات مالك X-MOOD PLATFORM'),
+      title: const Text('غرفة عمليات مالك X-Mood-Platform'),
       actions: [
         IconButton(
           tooltip: 'تسجيل خروج المالك',
@@ -1528,7 +1531,7 @@ class _SuperAdminScreenState extends State<SuperAdminScreen> {
                       builder: (_) => const OwnerProductionApplicationsScreen(),
                     )),
                     icon: const Icon(Icons.movie_creation_outlined),
-                    label: const Text('طلبات عضوية صُنّاع X-MOOD PLATFORM'),
+                    label: const Text('طلبات عضوية صُنّاع X-Mood-Platform'),
                   ),
                 ),
                 const SizedBox(height: 8),
@@ -1562,6 +1565,17 @@ class _SuperAdminScreenState extends State<SuperAdminScreen> {
                     )),
                     icon: const Icon(Icons.emoji_emotions_outlined),
                     label: const Text('إدارة حزم الملصقات الثابتة والمتحركة'),
+                  ),
+                ),
+                const SizedBox(height: 8),
+                SizedBox(
+                  width: double.infinity,
+                  child: OutlinedButton.icon(
+                    onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(builder: (_) => const OwnerBiometricReviewScreen()),
+                    ),
+                    icon: const Icon(Icons.verified_user_outlined),
+                    label: const Text('مراجعة التحقق البيومتري للمالك'),
                   ),
                 ),
                 const SizedBox(height: 8),
@@ -1601,7 +1615,7 @@ class _SuperAdminScreenState extends State<SuperAdminScreen> {
                 ),
                 const SizedBox(height: 8),
                 const Text(
-                  'المركز السيادي المعتمد لصيانة X-MOOD PLATFORM وتنظيف البيانات والوسائط السحابية ضمن نطاقات محددة. '
+                  'المركز السيادي المعتمد لصيانة X-Mood-Platform وتنظيف البيانات والوسائط السحابية ضمن نطاقات محددة. '
                   'لن تُفعّل عمليات الحذف الجماعي قبل اكتمال المعاينة الخادمية، وتأكيد MFA، '
                   'والنسخ الاحتياطي القابل للاستعادة، وسجل التدقيق واختبارات الحماية.',
                 ),
@@ -1635,7 +1649,7 @@ class _SuperAdminScreenState extends State<SuperAdminScreen> {
                   subtitle: Text('فحص الصحة، ومزامنة التخزين، وإعادة بناء الفهارس والذاكرة المشتقة، ومعالجة المهام المتعثرة.'),
                 ),
                 const Text(
-                  'الحالة الحالية: مواصفة معتمدة ومسجلة في دستور X-MOOD PLATFORM؛ لا توجد بعد أزرار حذف أو تنظيف فعّالة في هذه الشاشة.',
+                  'الحالة الحالية: مواصفة معتمدة ومسجلة في دستور X-Mood-Platform؛ لا توجد بعد أزرار حذف أو تنظيف فعّالة في هذه الشاشة.',
                   style: TextStyle(fontWeight: FontWeight.w600),
                 ),
               ],
@@ -1962,7 +1976,7 @@ class _SuperAdminScreenState extends State<SuperAdminScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(_member!['displayName'] as String? ?? 'عضو X-MOOD PLATFORM',
+                  Text(_member!['displayName'] as String? ?? 'عضو X-Mood-Platform',
                     style: Theme.of(context).textTheme.titleLarge),
                   Text('@${_member!['username'] ?? ''}'),
                   SelectableText('UID: ${_member!['uid']}'),

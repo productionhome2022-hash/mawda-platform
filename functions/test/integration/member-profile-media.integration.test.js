@@ -1,16 +1,16 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { getApps, deleteApp } = require("firebase-admin/app");
-const { getFirestore, Timestamp } = require("firebase-admin/firestore");
-const { getStorage } = require("firebase-admin/storage");
-
-const projectId = process.env.GCLOUD_PROJECT || "demo-X-MOOD PLATFORM-profile-media";
+const projectId = process.env.GCLOUD_PROJECT || "demo-x-mood-platform-profile-media";
 const rawStorageEmulatorHost = process.env.FIREBASE_STORAGE_EMULATOR_HOST ?? "127.0.0.1:9199";
 process.env.STORAGE_EMULATOR_HOST = `http://${rawStorageEmulatorHost.replace("https://", "").replace("http://", "")}`;
 process.env.GCLOUD_PROJECT = projectId;
 process.env.FIREBASE_CONFIG = JSON.stringify({
   projectId, storageBucket: `${projectId}.appspot.com`,
 });
+
+const { getApps, deleteApp } = require("firebase-admin/app");
+const { getFirestore, Timestamp } = require("firebase-admin/firestore");
+const { getStorage } = require("firebase-admin/storage");
 const { setMemberProfileMedia, resetMemberProfileMedia } = require("../../lib/index");
 const { getMemberProfileMediaUrl } = require("../../lib/media");
 const { listMemberProfileGallery } = require("../../lib/media");
@@ -74,7 +74,7 @@ test("member selects a clean custom avatar; old asset receives a bounded superse
   }
 });
 
-test("expired current avatar falls back to X-MOOD PLATFORM default before exact media deletion", async () => {
+test("expired current avatar falls back to X-Mood-Platform default before exact media deletion", async () => {
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   assert.ok(process.env.FIREBASE_STORAGE_EMULATOR_HOST, "Storage emulator is required");
   const suffix = Date.now().toString();
@@ -213,7 +213,7 @@ test.after(async () => {
 });
 
 
-test("avatar expiry applies X-MOOD PLATFORM default during a legal hold but delays object erasure until release", async () => {
+test("avatar expiry applies X-Mood-Platform default during a legal hold but delays object erasure until release", async () => {
   assert.ok(process.env.FIRESTORE_EMULATOR_HOST, "Firestore emulator is required");
   assert.ok(process.env.FIREBASE_STORAGE_EMULATOR_HOST, "Storage emulator is required");
   const suffix = Date.now().toString();

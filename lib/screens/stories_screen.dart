@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
@@ -139,7 +140,7 @@ class _StoriesScreenState extends State<StoriesScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('قصص X-MOOD PLATFORM'),
+        title: const Text('قصص X-Mood-Platform'),
         actions: [
           IconButton(
             tooltip: 'تحديث القصص',
@@ -166,6 +167,7 @@ class _StoriesScreenState extends State<StoriesScreen> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                   const Text('تعذر تحميل القصص.'),
                   TextButton(
                     onPressed: () => setState(() => _storiesFuture = _loadStories()),
@@ -212,7 +214,7 @@ class _StoriesScreenState extends State<StoriesScreen> {
                         child: Center(child: Icon(Icons.hourglass_empty)),
                       ),
                     ListTile(
-                      title: Text(story['displayName'] as String? ?? 'عضو X-MOOD PLATFORM'),
+                      title: Text(story['displayName'] as String? ?? 'عضو X-Mood-Platform'),
                       subtitle: Text(expiresAt == null
                           ? 'قصة نشطة'
                           : 'تنتهي في ${MaterialLocalizations.of(context).formatMediumDate(expiresAt)} • ${TimeOfDay.fromDateTime(expiresAt).format(context)}'),
@@ -270,7 +272,7 @@ class _StoryViewerState extends State<_StoryViewer> {
       appBar: AppBar(
         backgroundColor: Colors.black,
         foregroundColor: Colors.white,
-        title: Text(story['displayName'] as String? ?? 'عضو X-MOOD PLATFORM'),
+        title: Text(story['displayName'] as String? ?? 'عضو X-Mood-Platform'),
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(3),
           child: LinearProgressIndicator(

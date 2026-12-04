@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:flutter/material.dart';
 import '../privacy_policy.dart';
 
@@ -24,7 +25,7 @@ class _PrivacyAcknowledgementScreenState
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: const Text('إشعار خصوصية X-MOOD PLATFORM')),
+        appBar: AppBar(title: const Text('إشعار خصوصية X-Mood-Platform')),
         body: SafeArea(
           child: Center(
             child: ConstrainedBox(
@@ -33,8 +34,9 @@ class _PrivacyAcknowledgementScreenState
                 padding: const EdgeInsets.all(20),
                 child: Column(
                   children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
                     const Text(
-                      'قبل متابعة استخدام X-MOOD PLATFORM، يرجى قراءة إشعار الخصوصية الحالي.',
+                      'قبل متابعة استخدام X-Mood-Platform، يرجى قراءة إشعار الخصوصية الحالي.',
                       style: TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
                       textAlign: TextAlign.center,
                     ),

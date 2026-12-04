@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'dart:async';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -80,18 +81,45 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
 
   Future<void> _start() async {
     if (_busy) return;
-    setState(() { _busy = true; _message = null; });
-    try {
-      final response = await _functions.httpsCallable('startGuestSession').call({
-        'username': _username.text.trim(), 'country': _country.text.trim(), 'gender': _gender,
+    final cleanUsername = _username.text.trim();
+    final cleanCountry = _country.text.trim();
+    if (cleanUsername.isEmpty || cleanCountry.isEmpty) {
+      setState(() {
+        _message = 'يرجى إدخال اسم المستخدم والبلد أولاً.';
       });
-      if ((response.data as Map)['active'] != true) throw StateError('Guest session not active');
+      return;
+    }
+    setState(() {
+      _busy = true;
+      _message = null;
+    });
+    try {
+      final response = await _functions
+          .httpsCallable('startGuestSession')
+          .call({
+        'username': cleanUsername,
+        'country': cleanCountry,
+        'gender': _gender,
+      });
+      final data = response.data is Map
+          ? Map<String, dynamic>.from(response.data as Map)
+          : <String, dynamic>{};
+      if (data['active'] != true) {
+        if (mounted) {
+          setState(() {
+            _message = 'تعذر تفعيل جلسة الضيف، يرجى المحاولة مرة أخرى.';
+          });
+        }
+        return;
+      }
       await _loadStatus();
     } on FirebaseFunctionsException catch (e) {
-      if (mounted) setState(() => _message = e.message ?? 'تعذر بدء جلسة الزائر.');
+      if (mounted) setState(() => _message = e.message ?? 'تعذر بدء جلسة الضيف.');
     } catch (_) {
-      if (mounted) setState(() => _message = 'تعذر بدء الجلسة. راجع البيانات وحاول مجدداً.');
-    } finally { if (mounted) setState(() => _busy = false); }
+      if (mounted) setState(() => _message = 'تعذر بدء جلسة الضيف حالياً.');
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
   }
 
   Future<void> _endSession() async {
@@ -112,19 +140,41 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
   }
 
   Future<void> _upgrade() async {
-    if (_busy || !_email.text.trim().contains('@') || _password.text.length < 8) {
-      setState(() => _message = 'أدخل بريداً صحيحاً وكلمة مرور من 8 أحرف على الأقل.'); return;
+    if (_busy) return;
+    final active = _status['active'] == true;
+    final hasProfile = _status['hasProfile'] == true;
+    if (!active && !hasProfile) {
+      setState(() => _message = 'لا توجد جلسة ضيف نشطة للترقية.');
+      return;
     }
-    setState(() { _busy = true; _message = null; });
+    final email = _email.text.trim();
+    final password = _password.text;
+    final validEmail = RegExp(r'^[^\s@]+@[^\s@]+\.[^\s@]+$').hasMatch(email);
+    if (!validEmail || password.length < 8) {
+      setState(() => _message = 'أدخل بريدًا إلكترونيًا صحيحًا وكلمة مرور من 8 أحرف على الأقل.');
+      return;
+    }
+    setState(() {
+      _busy = true;
+      _message = null;
+    });
     try {
-      final result = await _auth.linkGuestWithEmail(email: _email.text, password: _password.text);
-      await result.user?.sendEmailVerification();
-      if (mounted) setState(() => _message = 'تم ربط الجلسة بحساب العضوية. تحقق من بريدك، ثم أكمل بيانات العضو والتوثيق.');
+      final result = await _auth.linkGuestWithEmail(email: email, password: password);
+      if (result.user == null) {
+        throw FirebaseAuthException(code: 'link-failed', message: 'تعذر ربط جلسة الضيف بالحساب.');
+      }
+      _sessionTicker?.cancel();
+      await _auth.sendEmailVerification();
+      if (mounted) {
+        setState(() => _message = 'تم ربط جلسة الضيف بالبريد الإلكتروني. تحقق من بريدك، ثم أكمل بيانات العضو والتوثيق.');
+      }
     } on FirebaseAuthException catch (e) {
-      if (mounted) setState(() => _message = e.message ?? 'تعذر ترقية جلسة الضيف.');
+      if (mounted) setState(() => _message = e.message ?? 'تعذر ترقية الحساب.');
     } catch (_) {
-      if (mounted) setState(() => _message = 'تعذر ترقية الجلسة. لم تُحذف بياناتك.');
-    } finally { if (mounted) setState(() => _busy = false); }
+      if (mounted) setState(() => _message = 'تعذر ترقية الحساب حالياً.');
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
   }
 
   String _expiryText() {
@@ -138,6 +188,7 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
   Widget _profileForm() => Card(child: Padding(
     padding: const EdgeInsets.all(16),
     child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
       Text('بيانات الدخول كزائر', style: Theme.of(context).textTheme.titleLarge),
       const SizedBox(height: 8),
       const Text('اسم المستخدم والدولة والجنس فقط. لا يوجد حقل للعمر ولا نطلب بريداً أو توثيقاً.'),
@@ -173,7 +224,7 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
   Widget _upgradeCard() => Card(child: Padding(
     padding: const EdgeInsets.all(16),
     child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      Text('الانضمام إلى عضوية X-MOOD PLATFORM', style: Theme.of(context).textTheme.titleLarge),
+      Text('الانضمام إلى عضوية X-Mood-Platform', style: Theme.of(context).textTheme.titleLarge),
       const SizedBox(height: 8),
       const Text('عند اختيار العضوية تبدأ خطوات التسجيل المعتادة، بما فيها بيانات العضو والعمر والتحقق والملف الشخصي. لا نضيف عمراً إلى سجل الزائر.'),
       const SizedBox(height: 12),
@@ -192,7 +243,7 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
     final active = _status['active'] == true;
     final hasProfile = _status['hasProfile'] == true;
     return Scaffold(
-      appBar: AppBar(title: const Text('بوابة زائر X-MOOD PLATFORM'),
+      appBar: AppBar(title: const Text('بوابة زائر X-Mood-Platform'),
         actions: [IconButton(onPressed: _loading ? null : _loadStatus, icon: const Icon(Icons.refresh))]),
       body: _loading ? const Center(child: CircularProgressIndicator()) : ListView(
         padding: const EdgeInsets.all(16),
@@ -209,7 +260,7 @@ class _GuestSessionScreenState extends State<GuestSessionScreen> {
           if (hasProfile && active) ...[
             Card(child: ListTile(
               leading: const Icon(Icons.timer_outlined), title: Text(_expiryText()),
-              subtitle: Text('مرحباً ${(_status['profile'] as Map?)?['username'] ?? 'بزائر X-MOOD PLATFORM'}'),
+              subtitle: Text('مرحباً ${(_status['profile'] as Map?)?['username'] ?? 'بزائر X-Mood-Platform'}'),
               trailing: IconButton(onPressed: _busy ? null : _endSession, icon: const Icon(Icons.logout)),
             )),
             Text('الغرف العامة المتاحة للزوار', style: Theme.of(context).textTheme.titleLarge),

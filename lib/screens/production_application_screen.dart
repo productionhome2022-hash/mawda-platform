@@ -1,3 +1,4 @@
+import '../widgets/language_switcher_button.dart';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
@@ -101,19 +102,20 @@ class _ProductionApplicationScreenState extends State<ProductionApplicationScree
   Widget build(BuildContext context) {
     if (!kIsWeb) {
       return Scaffold(
-        appBar: AppBar(title: const Text('صُنّاع X-MOOD PLATFORM')),
+        appBar: AppBar(title: const Text('صُنّاع X-Mood-Platform')),
         body: const Center(child: Padding(
           padding: EdgeInsets.all(24),
-          child: Text('التسجيل المهني ومراسلاته واتفاقياته تتم حصراً عبر موقع X-MOOD PLATFORM أو تطبيق سطح المكتب المعتمد للويب.'),
+          child: Text('التسجيل المهني ومراسلاته واتفاقياته تتم حصراً عبر موقع X-Mood-Platform أو تطبيق سطح المكتب المعتمد للويب.'),
         )),
       );
     }
     if (_applicationId != null) {
       return Scaffold(
-        appBar: AppBar(title: const Text('طلب الانضمام إلى صُنّاع X-MOOD PLATFORM')),
+        appBar: AppBar(title: const Text('طلب الانضمام إلى صُنّاع X-Mood-Platform')),
         body: Center(child: Padding(
           padding: const EdgeInsets.all(24),
           child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Align(alignment: AlignmentDirectional.centerEnd, child: LanguageSwitcherButton()),
             const Icon(Icons.check_circle_outline, size: 56),
             const Text('تم استلام طلبك للمراجعة. هذا لا يمنح عضوية أو صلاحية إشراف أو إنشاء غرف.'),
             const SizedBox(height: 8),
@@ -123,11 +125,11 @@ class _ProductionApplicationScreenState extends State<ProductionApplicationScree
       );
     }
     return Scaffold(
-      appBar: AppBar(title: const Text('انضم إلى صُنّاع X-MOOD PLATFORM')),
+      appBar: AppBar(title: const Text('انضم إلى صُنّاع X-Mood-Platform')),
       body: Form(
         key: _formKey,
         child: ListView(padding: const EdgeInsets.all(16), children: [
-          const Text('صُنّاع X-MOOD PLATFORM للإنتاج المرئي والإعلاني', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+          const Text('صُنّاع X-Mood-Platform للإنتاج المرئي والإعلاني', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
           const Text('املأ ملفك المهني. الترشيح للإشراف لا يمنح صلاحيات تلقائية، ولا تُنشأ غرف قبل موافقة المالك ومنح الصلاحية صراحة.'),
           const SizedBox(height: 12),
           TextFormField(controller: _name, decoration: const InputDecoration(labelText: 'الاسم الكامل أو المهني'), validator: _required),

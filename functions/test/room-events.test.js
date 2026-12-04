@@ -31,7 +31,7 @@ test("normalizes scheduled announcements and stream events", () => {
 
 test("rejects unsafe stream URLs, hosts and invalid scheduling windows", () => {
   const base = {
-    title: "حدث X-MOOD PLATFORM",
+    title: "حدث X-Mood-Platform",
     description: "",
     eventType: "video_stream",
     startsAtMs: now + 60 * 60 * 1000,

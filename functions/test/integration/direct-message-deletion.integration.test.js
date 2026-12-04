@@ -2,6 +2,20 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { createHash } = require("node:crypto");
 
+// Configure the isolated Firestore/Storage Emulator before importing Firebase Admin
+// or any Functions module that can resolve the Admin SDK.
+const projectId = process.env.GCLOUD_PROJECT || "demo-x-mood-platform-message-deletion";
+const rawStorageEmulatorHost = process.env.FIREBASE_STORAGE_EMULATOR_HOST ?? "127.0.0.1:9199";
+process.env.STORAGE_EMULATOR_HOST = `http://${rawStorageEmulatorHost.replace("https://", "").replace("http://", "")}`;
+process.env.GCLOUD_PROJECT = projectId;
+process.env.FIREBASE_CONFIG = JSON.stringify({
+  projectId, storageBucket: `${projectId}.appspot.com`,
+});
+const { initializeApp, getApps } = require("firebase-admin/app");
+if (getApps().length === 0) {
+  initializeApp({ projectId, storageBucket: `${projectId}.appspot.com` });
+}
+
 // Functions are invoked directly against the Firestore Emulator. No production
 // project or credentials are used by this suite.
 const {
