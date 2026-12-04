@@ -132,7 +132,9 @@ test("dependency, candidate and scanner audit workflows preserve valid JSON path
   const candidate = fs.readFileSync(path.join(workflowRoot, "dependency-remediation-candidate.yml"), "utf8");
   const scanner = fs.readFileSync(path.join(workflowRoot, "scanner-regression.yml"), "utf8");
 
-  assert.ok(dependency.includes("npm audit --json > npm-audit.json"));
+  assert.match(dependency, /npm audit --json > npm-audit\.json(?:\r?\n)/);
+    assert.ok(!dependency.includes("npm-audit.jsonn"), "dependency audit must not use a misspelled JSON evidence filename");
+    assert.ok(dependency.includes("path: functions/npm-audit.json"), "uploaded dependency audit evidence must match the generated filename");
   assert.ok(dependency.includes("npm audit --json > npm-audit-remediation-preview.json"));
   assert.ok(candidate.includes("npm audit --json > npm-audit-candidate.json"));
   assert.ok(scanner.includes("npm audit --json > npm-audit.json"));
