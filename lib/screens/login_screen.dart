@@ -7,7 +7,7 @@ import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import '../services/auth_service.dart';
 import '../privacy_policy.dart';
-import '../widgets/mawdda_app_downloads.dart';
+import '../widgets/x_mood_app_downloads.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});

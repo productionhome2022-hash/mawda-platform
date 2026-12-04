@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:x_mood_app/widgets/mawdda_app_downloads.dart';
+import 'package:x_mood_app/widgets/x_mood_app_downloads.dart';
 
 void main() {
   Widget harness() => const MaterialApp(
