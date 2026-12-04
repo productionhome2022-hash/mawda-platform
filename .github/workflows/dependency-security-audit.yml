@@ -44,6 +44,7 @@ jobs:
           cache: npm
           cache-dependency-path: functions/package-lock.json
 
+      # Keep npm ci deterministic; the explicit audit step below owns JSON evidence and gating.
       - name: Install locked dependency tree
         run: npm ci --no-audit --no-fund
 
