@@ -1,3 +1,4 @@
+import '../widgets/x_mood_sticker_widget.dart';
 import '../widgets/language_switcher_button.dart';
 import '../services/xmood_platform_hub_service.dart';
 import '../widgets/platform_stream_header.dart';
