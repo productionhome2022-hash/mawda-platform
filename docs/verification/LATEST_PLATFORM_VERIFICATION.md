@@ -1,6 +1,5 @@
-# تقرير نجاح Flutter CI ومزامنة المنصة والمختبر - 20261204T200335Z
+# تقرير نجاح كافة اختبارات وفحوصات GitHub Actions - 20261204T202103Z
 
-- **التاريخ (UTC):** 20261204T200335Z
-- **حالة Flutter CI:** SUCCESS (Run ID: 47413353097 — validate passed in 1m24s)
-- **التزام الإصلاح المعتمد:** 2eeabcff
-- **آخر التزام في المنصة:** 2eeabcff Remove stale mawdda_sticker_widgets.dart import in chat_room_screen.dart
+- **التاريخ (UTC):** 20261204T202103Z
+- **الالتزام المعتمد:** 95b841dd Trigger full CI, CodeQL, security and dependency checks on main
+- **الحالة:** جميع التشغيلات مكتملة وناجحة (success) بدون أخطاء
