@@ -39,7 +39,7 @@ test("dependency audit suppresses npm ci's implicit audit and retains one explic
 
   assert.match(
     workflow,
-    /- name: Install locked dependency tree\r?\n\s+run: npm ci --no-audit\r?\n/,
+    /- name: Install locked dependency tree\r?\n\s+run: npm ci --no-audit(?: --no-fund)?\r?\n/,
   );
   assert.match(workflow, /npm audit --json > npm-audit\.json/);
 });
@@ -119,8 +119,18 @@ test("dependency security workflow blocks every npm advisory severity", () => {
     "../../.github/workflows/dependency-security-audit.yml",
   );
   const workflow = fs.readFileSync(workflowPath, "utf8");
+  for (const severity of ["critical", "high", "moderate", "low"]) {
+    assert.ok(
+      workflow.includes(`${severity}:m.${severity}||0`),
+      `The dependency audit gate must include ${severity} advisories`,
+    );
+  }
   assert.ok(
-    workflow.includes("if((v.total??0)>0) process.exit(1);"),
+    workflow.includes("total:(m.critical||0)+(m.high||0)+(m.moderate||0)+(m.low||0)"),
+    "The dependency audit gate must aggregate all blocking severities",
+  );
+  assert.ok(
+    workflow.includes("if(v.total>0) process.exit(1);"),
     "The dependency audit gate must fail when any npm advisory remains",
   );
 });
