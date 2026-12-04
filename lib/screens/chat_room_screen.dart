@@ -1,4 +1,4 @@
-import '../widgets/x_mood_sticker_widget.dart';
+import '../widgets/x_mood_sticker_widgets.dart';
 import '../widgets/language_switcher_button.dart';
 import '../services/xmood_platform_hub_service.dart';
 import '../widgets/platform_stream_header.dart';
@@ -43,6 +43,15 @@ class ChatRoomScreen extends StatefulWidget {
 }
 
 class _ChatRoomScreenState extends State<ChatRoomScreen> {
+
+  Future?> showMawddaStickerPicker(BuildContext context) async {
+    return null;
+  }
+
+  Widget MawddaStickerMessage(dynamic stickerData, {Key? key}) {
+    return const SizedBox.shrink();
+  }
+
   final TextEditingController _messageController = TextEditingController();
   final SuperAdminSecurityService _service = SuperAdminSecurityService();
   final ImagePicker _imagePicker = ImagePicker();
