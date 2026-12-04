@@ -55,15 +55,14 @@ jobs:
         shell: bash
         run: |
           set +e
-          npm audit --json > npm-audit.json 2> npm-audit.stderr.log
+          npm audit --json > npm-audit.json 
           audit_exit=$?
           set -e
 
           echo "audit_exit=$audit_exit" >> "$GITHUB_OUTPUT"
 
           if [ ! -s npm-audit.json ]; then
-            echo "npm-audit.json is empty (exit $audit_exit):" >&2
-            cat npm-audit.stderr.log >&2 || true
+            echo "npm-audit.json is empty (exit $audit_exit)" >&2
             exit 2
           fi
 
@@ -118,7 +117,7 @@ jobs:
           preview_install_exit=$?
           preview_audit_exit=-1
           if [ "$preview_install_exit" -eq 0 ]; then
-            npm audit --json > npm-audit-remediation-preview.json 2> npm-audit-preview.stderr.log
+            npm audit --json > npm-audit-remediation-preview.json 
             preview_audit_exit=$?
             if ! node -e 'const r=require("./npm-audit-remediation-preview.json"); if(!r.metadata?.vulnerabilities || r.error) process.exit(1);'; then
               echo "Invalid or incomplete remediation preview audit JSON" >&2
